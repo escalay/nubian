@@ -24,15 +24,13 @@ Usage:
 
 import argparse
 import json
-import os
 import re
-import sys
 import time
 from html.parser import HTMLParser
 from pathlib import Path
 from typing import Optional
 
-from dotenv import load_dotenv
+from env import require_env
 from unified_schema import NubianEntry, DialectForm, Cognate, SourceRef, save_entries
 
 
@@ -62,10 +60,7 @@ def extract_screenshots(pdf_path: Path, output_dir: Path, page_start: int, page_
 
 def ocr_pages(pdf_path: Path, output_dir: Path, page_start: int, page_end: int,
               batch_size: int = 10):
-    load_dotenv("local.env")
-    api_key = os.environ.get("DATALAB_API_KEY")
-    if not api_key: print("Error: DATALAB_API_KEY not set"); sys.exit(1)
-    os.environ["DATALAB_API_KEY"] = api_key
+    require_env("DATALAB_API_KEY")
 
     from datalab_sdk import DatalabClient, ConvertOptions
     client = DatalabClient()

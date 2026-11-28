@@ -20,6 +20,8 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+from env import require_env
+
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 PIPELINE_LLM_DIR = ROOT_DIR / "pipeline-llm"
@@ -108,9 +110,7 @@ def main() -> None:
     parser.add_argument("--force", action="store_true", help="Reprocess pages even when page JSON already exists")
     args = parser.parse_args()
 
-    if not os.environ.get("OPENROUTER_API_KEY"):
-        print("Error: OPENROUTER_API_KEY is required.", file=sys.stderr)
-        sys.exit(1)
+    require_env("OPENROUTER_API_KEY")
 
     start, end = parse_page_range(args.page_range)
     results = []

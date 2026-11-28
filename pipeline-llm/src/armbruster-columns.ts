@@ -15,8 +15,9 @@ import { openrouter } from 'funcai/providers/openrouter';
 import { z } from 'zod';
 import fs from 'fs';
 import path from 'path';
+import { requireEnv } from './env.js';
 
-const OPENROUTER_API_KEY = process.env.OPENROUTER_API_KEY;
+const OPENROUTER_API_KEY = requireEnv('OPENROUTER_API_KEY');
 
 if (!OPENROUTER_API_KEY) {
   console.error('Error: OPENROUTER_API_KEY is required for Armbruster LLM extraction.');

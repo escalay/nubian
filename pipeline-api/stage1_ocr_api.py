@@ -27,7 +27,7 @@ Usage:
 
 Requirements:
     pip install datalab-python-sdk python-dotenv
-    DATALAB_API_KEY in local.env or environment
+    DATALAB_API_KEY in the repo-root .env or the environment
 """
 
 import argparse
@@ -38,19 +38,14 @@ import sys
 import time
 from pathlib import Path
 
-from dotenv import load_dotenv
+from env import require_env
 
 
 BATCH_SIZE = 10  # pages per API request
 
 
 def load_api_key() -> str:
-    load_dotenv("local.env")
-    key = os.environ.get("DATALAB_API_KEY")
-    if not key:
-        print("Error: DATALAB_API_KEY not found. Set it in local.env or environment.")
-        sys.exit(1)
-    return key
+    return require_env("DATALAB_API_KEY")
 
 
 def split_html_pages(html: str) -> dict[int, str]:
