@@ -10,6 +10,20 @@ This project extracts, structures, and cross-references vocabulary from five maj
 
 The goal: a unified corpus that can power a Duolingo-style language learning app for Nubian.
 
+**New here?** Read [docs/CONTEXT.md](docs/CONTEXT.md) first. It covers the current state, the rules,
+the decisions and the history. Agents start at [AGENTS.md](AGENTS.md).
+
+```mermaid
+flowchart LR
+  books["5 printed books<br/>(scanned PDFs)"] --> extract["Extraction<br/>OCR or LLM vision,<br/>one method per book"]
+  extract --> stages["output/&lt;book&gt;/<br/>every stage kept"]
+  stages --> merger["unified_corpus_merger.py"]
+  merger --> corpus["unified_corpus.json<br/>14,140 source records"]
+  corpus --> canonical["canonical_words.json<br/>279 cross-book matches"]
+  corpus --> app["output/app/<br/>flashcards, search index"]
+  corpus --> dmlex["dmlex/<br/>DMLex dictionaries"]
+```
+
 ## What's Inside
 
 ### Source Books
@@ -24,18 +38,31 @@ The goal: a unified corpus that can power a Duolingo-style language learning app
 
 ### Extracted Data
 
-| Source | Entries | Method | Quality |
-|---|---|---|---|
-| Murray 1923 | **3,517** | LLM canonical (Gemini 3 Flash) | 100% clean, 18 fields per entry |
-| Armbruster 1965 | **3,436** (partial) | Column OCR + deterministic parser | 89% with English, ˘ preserved |
-| Sambaj | **1,776** | OCR + enrichment pipeline | 98.5% quality score |
-| Proverbs | **500** | OCR + proverb parser | 100% coverage |
-| Satzinger | **241** | OCR + topic parser | 100% with categories |
-| **Total** | **9,470 + 500 proverbs** | | |
+Counts are records in `output/corpus/unified_corpus.json`, checked 2026-11-28.
+
+| Source | Entries | Method |
+|---|---|---|
+| Armbruster 1965 | **8,218** (pages 18–222, complete) | Column OCR + parser for pp. 18–103 (3,436), LLM column reads for the rest (4,782) |
+| Murray 1923 | **3,517** | LLM canonical (Gemini 3 Flash), 18 fields per entry |
+| Sambaj | **1,664** | OCR + enrichment pipeline |
+| Proverbs | **500** | OCR + proverb parser |
+| Satzinger | **241** | OCR + topic parser |
+| **Total** | **14,140** | |
 
 ## Architecture
 
-Three extraction pipelines, each suited to different source material:
+Three extraction pipelines, each suited to different source material. Each book is routed by its
+page layout ([ADR 0001](docs/adr/0001-route-each-book-to-its-own-extraction-method.md)):
+
+```mermaid
+flowchart TD
+  layout{"What does the page look like?"}
+  layout -->|"clean table or born-digital<br/>Sambaj, Satzinger, Proverbs"| ocr["Datalab OCR<br/>+ regex parser"]
+  layout -->|"two columns OCR merges<br/>Murray"| llm["Gemini vision<br/>+ Zod schema"]
+  layout -->|"three dense columns, tiny ˘<br/>Armbruster"| split["Split into columns at 4x"]
+  split -->|"pp. 18–103"| ocr
+  split -->|"pp. 104–222"| llm
+```
 
 ### 1. OCR Pipeline (`pipeline-api/`)
 
@@ -127,31 +154,36 @@ All books feed into a unified `NubianEntry` schema (`pipeline-api/unified_schema
 
 The [DMLex module guide](dmlex/README.md) explains which corpus file to use, how to build and validate the 500-proverb dictionary, and how to check the remaining records before exporting them.
 
+## History
+
+```mermaid
+timeline
+  title How the corpus came together (2026)
+  27 Mar : Local GPU prototype : ˘ lost, entries mis-segmented
+  28 Mar : Datalab OCR and per-book parsers : Gemini vision for Murray (3,517) : Armbruster split into 4x columns
+  29–30 Mar : README : API keys moved to the environment
+  25 Apr : Unified corpus merger : Armbruster finished with LLM column reads
+  28 Nov : Source conventions committed : DMLex export of 500 proverbs : In-repo KB in docs/
+```
+
+Commit by commit: [docs/timeline.md](docs/timeline.md).
+
 ## How to Continue
 
-### Finish Armbruster (pages 104-222)
+### Rebuild the Unified Corpus
 
-The column images are ready — just need OCR or LLM processing:
-
-```bash
-# Option A: Top up Datalab credits ($2-3), then:
-cd pipeline-api
-python armbruster_pipeline.py ocr --page-range 104-222
-python armbruster_pipeline.py parse --page-range 18-222
-
-# Option B: Use LLM (no Datalab needed, uses OpenRouter):
-cd pipeline-llm
-npx tsx src/armbruster-columns.ts --pages 104-222
-```
-
-### Build the Unified Corpus
-
-Merge all 5 books into one cross-referenced JSON:
+Runs locally from the stage folders in `output/<book>/`, with no API calls:
 
 ```bash
-cd pipeline-api
-python unified_corpus_merger.py  # (to be built)
+python pipeline-api/unified_corpus_merger.py all
 ```
+
+Each step can also run on its own; see [docs/pipelines.md](docs/pipelines.md).
+
+### Export the Remaining Words to DMLex
+
+5,457 non-proverb records can be exported as they are; 8,183 need a language or meaning rule first.
+Start with `python3 dmlex/readiness.py` and the [DMLex module guide](dmlex/README.md).
 
 ### Build the Language Learning App
 
@@ -161,6 +193,8 @@ With ~14,000 structured entries across all dialects, you have enough data to bui
 - Sentence building exercises (500 proverbs as sentence corpus)
 - Dialect comparison tools
 - Progressive difficulty levels (beginner → advanced)
+
+Other open work is in [docs/notes.md](docs/notes.md).
 
 ## Tech Stack
 

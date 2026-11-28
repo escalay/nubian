@@ -11,10 +11,8 @@ last_verified: 2026-11-28 f69a18b
 
 ## 2026-11-28
 
-- **The root README is out of date.** "Finish Armbruster (pages 104–222)" is done: the corpus holds
-  8,218 Armbruster entries across pages 18–222. "`unified_corpus_merger.py` (to be built)" exists
-  (`e5c8112`). The Armbruster count in "Extracted Data" (3,436) only covers the OCR pages. The README
-  needs an update and a link to `docs/CONTEXT.md`.
+- **Done:** root README brought up to date (Armbruster complete at 8,218 entries, merger commands,
+  diagrams, links to this KB). `AGENTS.md` and a `CLAUDE.md` pointer added.
 - **DMLex word export**: export the 5,457 candidates into one dictionary per language, and list the
   8,183 held IDs with their reasons. Validate every file. (source: `dmlex/README.md`)
 - **Mark printed fields apart from LLM fields.** Murray's canonical entries mix the book's glosses
