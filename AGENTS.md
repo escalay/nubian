@@ -8,6 +8,7 @@ page. The learning app isn't built yet.
 - [docs/CONTEXT.md](docs/CONTEXT.md): current state, reading order, where things live.
 - [docs/invariants.md](docs/invariants.md): read before changing a parser, the merger or an export.
 - [docs/pipelines.md](docs/pipelines.md): commands, keys, outputs.
+- [docs/structure.md](docs/structure.md): every folder, tracked or local, and where `dmlex/` fits.
 - `/kb` resolves to `docs/` (in-repo KB). Record decisions as `docs/adr/NNNN-*.md` and follow-ups in
   `docs/notes.md`, then rebuild the index:
   `node ~/.claude/skills/kb/scripts/build-index.mjs docs`.

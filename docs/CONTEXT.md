@@ -20,6 +20,7 @@ doesn't exist yet.
 1. **This page** for the current state.
 2. [timeline.md](./timeline.md): what was built when, and why the approach changed.
 3. [pipelines.md](./pipelines.md): how each book is extracted, the commands, and where the output lands.
+   [structure.md](./structure.md) maps every folder, tracked or local.
 4. [invariants.md](./invariants.md): rules any change must keep.
 5. [adr/](./adr/): the five decisions that shaped the repo.
 6. [notes.md](./notes.md): open follow-ups and known stale docs.

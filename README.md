@@ -89,7 +89,8 @@ Original prototype using [Chandra OCR](https://huggingface.co/datalab-to/chandra
 
 ## Output Structure
 
-Each book has its own output folder with every pipeline stage preserved separately:
+The full map of tracked and local folders, including `dmlex/` and `docs/`, is in
+[docs/structure.md](docs/structure.md). Each book has its own output folder with every pipeline stage preserved separately:
 
 ```
 output/

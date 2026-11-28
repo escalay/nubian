@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T08:23:39.513Z",
-  "count": 11,
+  "generatedAt": "2026-11-28T08:27:00.869Z",
+  "count": 12,
   "missingFrontMatter": [],
   "products": {
     "nubian": [
@@ -14,6 +14,7 @@
       "nubian-invariants",
       "nubian-notes",
       "nubian-pipelines",
+      "nubian-structure",
       "nubian-timeline"
     ]
   },
@@ -111,6 +112,15 @@
       "title": "Pipelines",
       "summary": "How each book is extracted, the commands to rebuild the corpus, required keys, and where every stage writes.",
       "path": "pipelines.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-structure",
+      "type": "reference",
+      "product": "nubian",
+      "title": "Folder structure",
+      "summary": "Folder-by-folder map of the repo — what each folder holds, which files are tracked, how data moves from books to corpus to DMLex, and local-only disk usage.",
+      "path": "structure.md",
       "hasFrontMatter": true
     },
     {
