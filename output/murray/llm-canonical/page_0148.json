@@ -1,0 +1,647 @@
+{
+  "book_page_number": 100,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kíri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kíri"
+        },
+        {
+          "dialect": "KDM",
+          "form": "kírrí"
+        }
+      ],
+      "english": [
+        "mass",
+        "amount",
+        "quantity",
+        "property",
+        "goods",
+        "stock",
+        "baggage"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "kēra",
+          "meaning": "group/people (Tigre)"
+        }
+      ],
+      "arabic_translation": "kammiyya",
+      "arabic_script": "كمية",
+      "ipa": "/ˈki.ri/",
+      "simple_roman": "kiri",
+      "categories": [
+        "grammar",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kíri nira-n-ka bū. = Look at the mass of things."
+    },
+    {
+      "headword": "kirī",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kirī"
+        }
+      ],
+      "english": [
+        "perhaps"
+      ],
+      "variant_forms": [
+        "kirī-gi"
+      ],
+      "usage_examples": [
+        "kirī-gi"
+      ],
+      "arabic_translation": "rubbamā",
+      "arabic_script": "ربما",
+      "simple_roman": "kirii",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kirig",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kirig"
+        },
+        {
+          "dialect": "M",
+          "form": "kirič-ē"
+        }
+      ],
+      "english": [
+        "cow's urine and dust of the byre",
+        "used as manure or in plaster"
+      ],
+      "variant_forms": [
+        "kirič-ē"
+      ],
+      "arabic_translation": "samād",
+      "arabic_script": "سماد",
+      "simple_roman": "kirig",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "root": "kirn",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kiriñ",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "κπιρ"
+        }
+      ],
+      "english": [
+        "complete",
+        "finish"
+      ],
+      "arabic_translation": "yukmil",
+      "arabic_script": "يكمل",
+      "simple_roman": "kiriny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kirn",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kirn"
+        }
+      ],
+      "english": [
+        "dust-devil",
+        "sand-storm"
+      ],
+      "variant_forms": [
+        "kirn-ad",
+        "kirn-ar"
+      ],
+      "arabic_translation": "zawba'a",
+      "arabic_script": "زوبعة",
+      "simple_roman": "kirn",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kirsba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kirsba"
+        }
+      ],
+      "english": [
+        "large unbaked mud cylinder for storing grain"
+      ],
+      "arabic_translation": "kirsa",
+      "arabic_script": "كرسة",
+      "simple_roman": "kirsba",
+      "categories": [
+        "agriculture",
+        "tool",
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Sudanese Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kirša",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kirša"
+        }
+      ],
+      "english": [
+        "corpulent"
+      ],
+      "variant_forms": [
+        "kirša-gō"
+      ],
+      "arabic_translation": "karsh",
+      "arabic_script": "كرش",
+      "simple_roman": "kirsha",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kis",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kis"
+        },
+        {
+          "dialect": "M",
+          "form": "kas"
+        }
+      ],
+      "english": [
+        "spin"
+      ],
+      "variant_forms": [
+        "kis-ir"
+      ],
+      "arabic_translation": "ghazl",
+      "arabic_script": "غزل",
+      "simple_roman": "kis",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kīs",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kīs"
+        }
+      ],
+      "english": [
+        "fumigate"
+      ],
+      "variant_forms": [
+        "kīs-īd"
+      ],
+      "arabic_translation": "yubakkhiru",
+      "arabic_script": "يبخر",
+      "simple_roman": "kiis",
+      "categories": [
+        "action",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kīsi",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kīsi"
+        },
+        {
+          "dialect": "Mid",
+          "form": "iči"
+        },
+        {
+          "dialect": "Bir",
+          "form": "kizi-di"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kid"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kīdū"
+        }
+      ],
+      "english": [
+        "winter",
+        "winter-sowing"
+      ],
+      "variant_forms": [
+        "kīsi-gi"
+      ],
+      "usage_examples": [
+        "kīsi-gi éwed-āg-ru K. we are sowing our winter-crops."
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ḳazákḳaza",
+          "meaning": "be cold (Amharic)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ḳazḳaz",
+          "meaning": "cold (Khamir)"
+        }
+      ],
+      "arabic_translation": "shitā'",
+      "arabic_script": "شتاء",
+      "simple_roman": "kiisi",
+      "categories": [
+        "time",
+        "weather",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kisi-gi éwed-āg-ru. = We are sowing our winter-crops."
+    },
+    {
+      "headword": "kīsib",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kīsib",
+          "plural": "kizb-í"
+        }
+      ],
+      "english": [
+        "large earthenware dish"
+      ],
+      "arabic_translation": "ṭabaq fakhārī",
+      "arabic_script": "طبق فخاري",
+      "simple_roman": "kiisib",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kīsir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kīsir"
+        }
+      ],
+      "english": [
+        "lute"
+      ],
+      "arabic_translation": "ṭanbūr",
+      "arabic_script": "طنبور",
+      "simple_roman": "kiisir",
+      "categories": [
+        "music"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Greek κίθαρα",
+      "is_archaic": false
+    },
+    {
+      "headword": "kissē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kissē"
+        },
+        {
+          "dialect": "ON",
+          "form": "κισσε"
+        }
+      ],
+      "english": [
+        "church",
+        "ruins of a church or other brick building"
+      ],
+      "arabic_translation": "kanīsa",
+      "arabic_script": "كنيسة",
+      "simple_roman": "kissee",
+      "categories": [
+        "religion",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Greek ἐκκλησία",
+      "is_archaic": false
+    },
+    {
+      "headword": "kíssi",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kíssi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kuttu"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kutū"
+        }
+      ],
+      "english": [
+        "female genitalia"
+      ],
+      "variant_forms": [
+        "kíssi-n amir-kū",
+        "kíssi-n tū",
+        "kíssi-n kumat-ē"
+      ],
+      "arabic_translation": "farj",
+      "arabic_script": "فرج",
+      "simple_roman": "kissi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic kuss",
+      "is_archaic": false
+    },
+    {
+      "headword": "kíssur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kíssur"
+        },
+        {
+          "dialect": "K",
+          "form": "kóssor"
+        }
+      ],
+      "english": [
+        "scissors",
+        "shears"
+      ],
+      "arabic_translation": "miqaṣṣ",
+      "arabic_script": "مقص",
+      "simple_roman": "kissur",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kiš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kiš"
+        }
+      ],
+      "english": [
+        "spit",
+        "grunt"
+      ],
+      "arabic_translation": "baṣaqa",
+      "arabic_script": "بصق",
+      "simple_roman": "kish",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kiš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kiš"
+        }
+      ],
+      "english": [
+        "be overcome with fatigue",
+        "hunger"
+      ],
+      "variant_forms": [
+        "kiši-bū"
+      ],
+      "arabic_translation": "irhāq",
+      "arabic_script": "إرهاق",
+      "simple_roman": "kish",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic kaša'",
+      "is_archaic": false
+    },
+    {
+      "headword": "kišir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kišir"
+        },
+        {
+          "dialect": "M",
+          "form": "kijir"
+        }
+      ],
+      "english": [
+        "husk",
+        "pod",
+        "shell"
+      ],
+      "arabic_translation": "qishra",
+      "arabic_script": "قشرة",
+      "simple_roman": "kishir",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kit"
+        }
+      ],
+      "english": [
+        "stone"
+      ],
+      "arabic_translation": "ḥajar",
+      "arabic_script": "حجر",
+      "simple_roman": "kit",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kit-ka nira. = Look at the stone."
+    },
+    {
+      "headword": "kit",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kit"
+        }
+      ],
+      "english": [
+        "bone"
+      ],
+      "variant_forms": [
+        "ī-n kit"
+      ],
+      "usage_examples": [
+        "kit aigi jūg-būn D. I am angry, lit. 'my bones burn'."
+      ],
+      "arabic_translation": "‘aẓma",
+      "arabic_script": "عظمة",
+      "simple_roman": "kit",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kit aigi jūg-būn. = I am angry (lit. my bones burn)."
+    },
+    {
+      "headword": "kit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kit"
+        }
+      ],
+      "english": [
+        "louse"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kide",
+          "meaning": "insect (Barya)"
+        }
+      ],
+      "arabic_translation": "qamla",
+      "arabic_script": "قملة",
+      "simple_roman": "kit",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kitt",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kitt"
+        }
+      ],
+      "english": [
+        "be silent"
+      ],
+      "variant_forms": [
+        "kítte-būl"
+      ],
+      "usage_examples": [
+        "kítt-er-u! be silent!",
+        "kítte-būl silent."
+      ],
+      "arabic_translation": "uṣmut",
+      "arabic_script": "اصمت",
+      "simple_roman": "kitt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kítt-er-u! = be silent!"
+    }
+  ],
+  "extraction_notes": "Extracted from page 100 of Murray's 1923 dictionary. Note: 'kit' has three distinct entries with different meanings (stone in M, bone in KD, louse in K). Loanwords identified from Greek and Arabic sources as noted in the text."
+}

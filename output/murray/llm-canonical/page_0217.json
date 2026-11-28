@@ -1,0 +1,516 @@
+{
+  "book_page_number": 169,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "torō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "torō"
+        }
+      ],
+      "english": [
+        "scale"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "mīzān",
+      "arabic_script": "ميزان",
+      "ipa": "/ˈtoroː/",
+      "simple_roman": "toro",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "torob",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "torob"
+        }
+      ],
+      "english": [
+        "gain on"
+      ],
+      "variant_forms": [
+        "torob-tor"
+      ],
+      "usage_examples": [
+        "āhar-di torob-torōsum the latter came in first."
+      ],
+      "arabic_translation": "sabaqa",
+      "arabic_script": "سبق",
+      "ipa": "/ˈtorob/",
+      "simple_roman": "torob",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "torof",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "torof"
+        }
+      ],
+      "english": [
+        "unripe"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "The successive names for ripening dates are 1. gállo, 2. gállo torof, 3. bétti kórgos."
+      ],
+      "arabic_translation": "nī’",
+      "arabic_script": "نيء",
+      "simple_roman": "torof",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "torti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "torti"
+        }
+      ],
+      "english": [
+        "half"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "úgū-n torti KD., awa-n torti M. mid-night."
+      ],
+      "arabic_translation": "niṣf",
+      "arabic_script": "نصف",
+      "ipa": "/ˈtorti/",
+      "simple_roman": "torti",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "torutir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "torutir"
+        }
+      ],
+      "english": [
+        "wail"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "‘awīl",
+      "arabic_script": "عويل",
+      "ipa": "/ˈtorutir/",
+      "simple_roman": "torutir",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tōser-ūsi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tōser-ūsi"
+        }
+      ],
+      "english": [
+        "middle finger"
+      ],
+      "variant_forms": [
+        "tōser-otti"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "al-iṣba‘ al-wusṭā",
+      "arabic_script": "الإصبع الوسطى",
+      "simple_roman": "tooser-uusi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "ūsi",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tosk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tosk"
+        },
+        {
+          "dialect": "M",
+          "form": "túsk-ud"
+        }
+      ],
+      "english": [
+        "cough"
+      ],
+      "variant_forms": [
+        "toski-de"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "su‘āl",
+      "arabic_script": "سعال",
+      "ipa": "/tosk/",
+      "simple_roman": "tosk",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tosk-",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tósk-u"
+        },
+        {
+          "dialect": "D",
+          "form": "tósk-i"
+        },
+        {
+          "dialect": "M",
+          "form": "tús-k-ō"
+        },
+        {
+          "dialect": "ON",
+          "form": "TOYCHO"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "tuge"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tōdyu"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tasi"
+        }
+      ],
+      "english": [
+        "three"
+      ],
+      "variant_forms": [
+        "tosk-ínti",
+        "tosk-ítti",
+        "toski-rē"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "thalāthah",
+      "arabic_script": "ثلاثة",
+      "ipa": "/ˈtosku/",
+      "simple_roman": "tosku",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tóssi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tóssi"
+        }
+      ],
+      "english": [
+        "Nile",
+        "Nile in flood"
+      ],
+      "variant_forms": [
+        "torsi",
+        "torhi"
+      ],
+      "usage_examples": [
+        "aman tóssi dawū M.",
+        "tóssi iinge D."
+      ],
+      "arabic_translation": "an-nīl",
+      "arabic_script": "النيل",
+      "ipa": "/ˈtossi/",
+      "simple_roman": "tossi",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tot",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tot"
+        }
+      ],
+      "english": [
+        "slave-woman"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "amah",
+      "arabic_script": "أمة",
+      "ipa": "/tot/",
+      "simple_roman": "tot",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "tū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tū"
+        },
+        {
+          "dialect": "ON",
+          "form": "TOY"
+        },
+        {
+          "dialect": "Dai",
+          "form": "to"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tū-r"
+        }
+      ],
+      "english": [
+        "belly",
+        "internal organs",
+        "inside",
+        "interior",
+        "mind"
+      ],
+      "variant_forms": [
+        "tū-ndi",
+        "ōsi-n tū",
+        "tū-la",
+        "tū-arō-kōl"
+      ],
+      "usage_examples": [
+        "kā-n tūr inside the house, at home."
+      ],
+      "arabic_translation": "baṭn",
+      "arabic_script": "بطن",
+      "ipa": "/tuː/",
+      "simple_roman": "tuu",
+      "categories": [
+        "body",
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tua-ń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tua-ń"
+        }
+      ],
+      "english": [
+        "gourd"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "qar‘",
+      "arabic_script": "قرع",
+      "simple_roman": "tuany",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tub",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tub"
+        }
+      ],
+      "english": [
+        "cultivate",
+        "hoe the ground"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ḥarath",
+      "arabic_script": "حرث",
+      "ipa": "/tub/",
+      "simple_roman": "tub",
+      "categories": [
+        "agriculture",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tub",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tub"
+        },
+        {
+          "dialect": "M",
+          "form": "tau"
+        }
+      ],
+      "english": [
+        "dislodge",
+        "displace",
+        "knock down dates",
+        "shake out clothes",
+        "brush or sweep away dust"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "khala‘a",
+      "arabic_script": "خلع",
+      "simple_roman": "tub",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tub",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tub"
+        }
+      ],
+      "english": [
+        "ford",
+        "wade through"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "‘abara",
+      "arabic_script": "عبر",
+      "simple_roman": "tub",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tūb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tūb"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tob"
+        }
+      ],
+      "english": [
+        "brick"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ṭūb",
+      "arabic_script": "طوب",
+      "simple_roman": "tuub",
+      "categories": [
+        "house",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 169. Note multiple distinct verbal meanings for the headword 'tub' in Kenzi dialect. The number 'three' (tosk-) shows significant variation across all major Nubian dialects."
+}

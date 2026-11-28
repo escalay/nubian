@@ -1,0 +1,618 @@
+{
+  "book_page_number": 38,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "doñin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "doñin"
+        },
+        {
+          "dialect": "K",
+          "form": "doin"
+        },
+        {
+          "dialect": "K",
+          "form": "dógin"
+        }
+      ],
+      "english": [
+        "hip",
+        "thigh"
+      ],
+      "variant_forms": [
+        "jógin"
+      ],
+      "arabic_translation": "wark",
+      "arabic_script": "ورك",
+      "ipa": "/ˈdo.ɲin/",
+      "simple_roman": "donyin",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "doño",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "doño"
+        },
+        {
+          "dialect": "K",
+          "form": "dogōr"
+        }
+      ],
+      "english": [
+        "over",
+        "above"
+      ],
+      "arabic_translation": "fawq",
+      "arabic_script": "فوق",
+      "ipa": "/ˈdo.ɲo/",
+      "simple_roman": "donyo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dón",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dón"
+        },
+        {
+          "dialect": "K",
+          "form": "doi"
+        }
+      ],
+      "english": [
+        "bring up",
+        "educate"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "den",
+          "meaning": "understand"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ndoyo",
+          "meaning": "read"
+        }
+      ],
+      "arabic_translation": "yurbiya",
+      "arabic_script": "يربي",
+      "ipa": "/ˈdon/",
+      "simple_roman": "don",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dóñir",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dóñir"
+        },
+        {
+          "dialect": "K",
+          "form": "doyir"
+        }
+      ],
+      "english": [
+        "ram",
+        "wether"
+      ],
+      "variant_forms": [
+        "doöl"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḍā'in",
+          "meaning": "gelded ram"
+        }
+      ],
+      "arabic_translation": "kabsh",
+      "arabic_script": "كبش",
+      "simple_roman": "donyir",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dor",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "dor"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "do"
+        }
+      ],
+      "english": [
+        "skin"
+      ],
+      "usage_examples": [
+        "kate-n do = eye-lid"
+      ],
+      "arabic_translation": "jild",
+      "arabic_script": "جلد",
+      "simple_roman": "dor",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dōr"
+        }
+      ],
+      "english": [
+        "creep"
+      ],
+      "variant_forms": [
+        "dār"
+      ],
+      "usage_examples": [
+        "kúrtiči-ged dōr = crawl on hands and knees."
+      ],
+      "arabic_translation": "yazhaf",
+      "arabic_script": "يزحف",
+      "simple_roman": "door",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dōr",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "dōr"
+        },
+        {
+          "dialect": "K",
+          "form": "id dōr"
+        }
+      ],
+      "english": [
+        "perhaps",
+        "in time",
+        "maybe"
+      ],
+      "variant_forms": [
+        "oddōr"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "dūra-t",
+          "meaning": "turn of fortune"
+        }
+      ],
+      "arabic_translation": "rubbama",
+      "arabic_script": "ربما",
+      "simple_roman": "door",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dor",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dor"
+        },
+        {
+          "dialect": "K",
+          "form": "dūr"
+        },
+        {
+          "dialect": "M",
+          "form": "dūw"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tora"
+        }
+      ],
+      "english": [
+        "reach",
+        "overtake",
+        "happen",
+        "grow up",
+        "grow old",
+        "aged"
+      ],
+      "variant_forms": [
+        "dūr-bū",
+        "doro",
+        "dūru",
+        "doro-tōd"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dōr",
+          "meaning": "follow"
+        },
+        {
+          "language": "Nilotic",
+          "form": "tēr",
+          "meaning": "grow old"
+        }
+      ],
+      "arabic_translation": "yasil",
+      "arabic_script": "يصل",
+      "simple_roman": "dor",
+      "categories": [
+        "action",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōr-k",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "dōr-k"
+        }
+      ],
+      "english": [
+        "bake",
+        "knead"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "der",
+          "meaning": "cook"
+        }
+      ],
+      "arabic_translation": "yakhbiz / ya'jin",
+      "arabic_script": "يخبز / يعجن",
+      "ipa": "/ˈdoːrk/",
+      "simple_roman": "doork",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōro",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dōro"
+        },
+        {
+          "dialect": "D",
+          "form": "durō"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tora"
+        }
+      ],
+      "english": [
+        "fat",
+        "strong",
+        "thick"
+      ],
+      "variant_forms": [
+        "dōro-gid",
+        "ā-na dōro-gid"
+      ],
+      "arabic_translation": "samin",
+      "arabic_script": "سمين",
+      "simple_roman": "dooro",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōro",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dōro"
+        }
+      ],
+      "english": [
+        "east",
+        "sunrise",
+        "over",
+        "above",
+        "upon"
+      ],
+      "usage_examples": [
+        "dōro táwo mir-in = he runs up and down."
+      ],
+      "arabic_translation": "sharq",
+      "arabic_script": "شرق",
+      "simple_roman": "dooro",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dos",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "dos"
+        }
+      ],
+      "english": [
+        "run away",
+        "escape"
+      ],
+      "arabic_translation": "yahrab",
+      "arabic_script": "يهرب",
+      "ipa": "/dos/",
+      "simple_roman": "dos",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Dib-kir dós-össum. = He escaped to Aswan."
+    },
+    {
+      "headword": "doš-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "doš-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "noš-ē"
+        }
+      ],
+      "english": [
+        "itch"
+      ],
+      "arabic_translation": "yahukk",
+      "arabic_script": "يحك",
+      "simple_roman": "doshee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "doš",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "doš"
+        }
+      ],
+      "english": [
+        "mad",
+        "insane",
+        "foolish"
+      ],
+      "variant_forms": [
+        "dušū",
+        "duš-ād",
+        "duš-ē",
+        "doš-an",
+        "doš-an-būl"
+      ],
+      "arabic_translation": "majnun",
+      "arabic_script": "مجنون",
+      "simple_roman": "dosh",
+      "categories": [
+        "religion",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "dōš"
+        }
+      ],
+      "english": [
+        "stack",
+        "fasten skin to a drum"
+      ],
+      "arabic_translation": "yaruss",
+      "arabic_script": "يرص",
+      "simple_roman": "doosh",
+      "categories": [
+        "tool",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "došo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "došo"
+        }
+      ],
+      "english": [
+        "catfish"
+      ],
+      "arabic_translation": "samak al-bayad",
+      "arabic_script": "سمك البياض",
+      "simple_roman": "dosho",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōtu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "dōtu"
+        }
+      ],
+      "english": [
+        "horn"
+      ],
+      "variant_forms": [
+        "nōni",
+        "nuttu",
+        "niši"
+      ],
+      "arabic_translation": "qarn",
+      "arabic_script": "قرن",
+      "simple_roman": "dootu",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōud",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "dōud"
+        },
+        {
+          "dialect": "KD",
+          "form": "núgud"
+        }
+      ],
+      "english": [
+        "slave"
+      ],
+      "variant_forms": [
+        "duñ",
+        "dugud"
+      ],
+      "arabic_translation": "abd",
+      "arabic_script": "عبد",
+      "simple_roman": "doud",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "du",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "du"
+        }
+      ],
+      "english": [
+        "dwell",
+        "be"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "daue",
+          "meaning": ""
+        }
+      ],
+      "arabic_translation": "yaskun",
+      "arabic_script": "يسكن",
+      "simple_roman": "du",
+      "categories": [
+        "house",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    }
+  ],
+  "extraction_notes": "Entries on this page cover the 'DO' and 'DU' ranges. Includes terms for anatomy (hip/skin), nature (east/catfish), and social status (slave). Several entries highlight dialectal differences between Kenzi (K) and Mahas (M), as well as Old Nubian (ON) and regional Kordofan varieties."
+}

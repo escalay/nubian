@@ -1,0 +1,656 @@
+{
+  "page_number": 205,
+  "total_entries": 23,
+  "entries": [
+    {
+      "headword": "šúkk(ı)",
+      "headword_simple": "shukki",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 129"
+      ],
+      "english": [
+        "wash",
+        "wash inanimate objects"
+      ],
+      "verb_forms": {
+        "present": "aî˘šúkkıri˘; perf. aî˘šúkkigori˘; def. perf. aî˘šūkkóskori˘; part. pres. šúkkıl (one) that washes; washer, washerman, washing, obj. kílg(ı)˘, -gi˘."
+      },
+      "usage_examples": [
+        {
+          "nubian": "kadénčiš˘šúkkıl",
+          "english": "washer of clothes; washerman."
+        },
+        {
+          "nubian": "washắ n˘égın˘šúkkıran",
+          "english": "if (when) ((s)he's, they're § 4647) dirty they wash it (him, her, them)."
+        },
+        {
+          "nubian": "gezázıš˘šúkkosır",
+          "english": "wash (each of) the bottles out."
+        }
+      ],
+      "etymology": "< *šúgk(ı) < šúg drive away the dirt from + -k intensive RSN, § 129",
+      "arabic_translation": "غسل",
+      "ipa": "ˈʃuk.ki",
+      "categories": [
+        "household",
+        "cleaning"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 205
+    },
+    {
+      "headword": "šúkkar",
+      "headword_simple": "shukkar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff."
+      ],
+      "english": [
+        "washing"
+      ],
+      "verb_forms": {
+        "participle": "Variant: šúkkíd (§§ 2256ff.)"
+      },
+      "usage_examples": [],
+      "arabic_translation": "غسيل",
+      "ipa": "ˈʃuk.kar",
+      "categories": [
+        "cleaning"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 205
+    },
+    {
+      "headword": "šūkkīdk˘ır˘šúkk(ı)",
+      "headword_simple": "shukkidkirshukki",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4156",
+        "4160"
+      ],
+      "english": [
+        "wash thoroughly",
+        "wash completely"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ér˘hodārkı˘šūkkītkır˘šúkkıgoná",
+          "english": "you thoroughly washed the vegetables."
+        }
+      ],
+      "categories": [
+        "household",
+        "cleaning"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 205
+    },
+    {
+      "headword": "šúkk˘an",
+      "headword_simple": "shukkan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "§ 695"
+      ],
+      "english": [
+        "tell to wash",
+        "cause to wash"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álig˘éŋ˘kádeš˘šúkkan",
+          "english": "let Ali wash his (own) clothes."
+        }
+      ],
+      "categories": [
+        "cleaning"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 205
+    },
+    {
+      "headword": "šúkkı˘bū-",
+      "headword_simple": "shukkibu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a state of being washed",
+        "be washed"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "káde˘šúkkıbūn",
+          "english": "the cloth is (has been) washed."
+        }
+      ],
+      "categories": [
+        "status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 205
+    },
+    {
+      "headword": "šūkkı˘ɛ˘ğū˘bū-",
+      "headword_simple": "shukkir-e-ghu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 4069"
+      ],
+      "english": [
+        "be on one's way to wash (coming)"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "cleaning",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 205
+    },
+    {
+      "headword": "šūkkos˘nís",
+      "headword_simple": "shukkosnis",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 629",
+        "§§ 4180ff."
+      ],
+      "english": [
+        "wash something after washing something else"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nógo˘kádeš˘šūkkonnísın",
+          "english": "the female slave washes the cloth(es) after washing (them)."
+        }
+      ],
+      "categories": [
+        "cleaning"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 205
+    },
+    {
+      "headword": "šúlug",
+      "headword_simple": "shulug",
+      "pos": "v.t., v.i.",
+      "english": [
+        "shake",
+        "shake up (especially a liquid)",
+        "become agitated"
+      ],
+      "verb_forms": {
+        "present": "aî˘šúlug(ı)ri˘; perf. aî˘šúlugkori˘ (-úkko-). subj. past aî˘šúlugsi˘ (-uksi˘)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "dówwaš˘šúluk",
+          "english": "shake the medicine."
+        },
+        {
+          "nubian": "dówwag˘éssírro˘šúlug˘sáwın",
+          "english": "shake up the medicine in the bottle to mix."
+        },
+        {
+          "nubian": "éssıb˘béñgeš˘šúlugran",
+          "english": "shake (the) water in a (the) skin."
+        }
+      ],
+      "etymology": "[imit.]",
+      "arabic_translation": "خض، رج",
+      "ipa": "ˈʃu.luɡ",
+      "categories": [
+        "motion",
+        "physical activity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 205
+    },
+    {
+      "headword": "šúlugar˘ / šulugíd˘",
+      "headword_simple": "šulugar / šulugid",
+      "pos": "n.",
+      "english": [
+        "shaking",
+        "agitation"
+      ],
+      "verb_forms": {
+        "present": "šúlugar˘"
+      },
+      "categories": [
+        "physics",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "šúlug-an˘",
+      "headword_simple": "šulug-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to shake",
+        "let shake"
+      ],
+      "verb_forms": {
+        "present": "šúlug-an"
+      },
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "šúlug-bū-",
+      "headword_simple": "šulug-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a shaken condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dáwa˘šúlugbūno",
+          "english": "the medicine has (has been) shaken."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "šulugíng-ır",
+      "headword_simple": "šuluging-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause to shake",
+        "allow to shake"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "šulúg-kattı-",
+      "headword_simple": "šulug-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be shaken"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dáwa˘gezāzır˘šulúkkattıno",
+          "english": "the medicine is shaken in the bottle."
+        },
+        {
+          "nubian": "éssıgon˘sérkon˘éssírro˘šulukkátıbigéndıno",
+          "english": "if water and gravel are shaken in a (the) bottle it will get clean."
+        }
+      ],
+      "categories": [
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "šúna˘",
+      "headword_simple": "šuna",
+      "pos": "n.",
+      "english": [
+        "heap",
+        "pile",
+        "stack"
+      ],
+      "verb_forms": {
+        "present": "šúna"
+      },
+      "usage_examples": [
+        {
+          "nubian": "teššā́š˘béntın˘šúnan˘tórtığ˘ğārkegon",
+          "english": "travelling merchant (has) bought and removed half of the heap of dates."
+        },
+        {
+          "nubian": "bérn˘šúnancíb˘babůrn˘íller˘āğun",
+          "english": "they are (making) stacks of wood (i.e. fuel) for the steamer."
+        },
+        {
+          "nubian": "máren˘šúnas˘sokkóskoran",
+          "english": "they have removed the heap of durra and put it into the store."
+        },
+        {
+          "nubian": "íllen˘šúnak˘kúbır˘uskuróskoran",
+          "english": "they have put the heap of wheat in the boat."
+        }
+      ],
+      "categories": [
+        "measurement",
+        "quantifiers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "šúnd(ı)˘",
+      "headword_simple": "šundi",
+      "pos": "n.",
+      "english": [
+        "lip"
+      ],
+      "verb_forms": {
+        "present": "šúndı"
+      },
+      "usage_examples": [],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "šúrba˘",
+      "headword_simple": "šurba",
+      "pos": "n.",
+      "english": [
+        "draught",
+        "draught of liquid",
+        "soup"
+      ],
+      "verb_forms": {
+        "present": "šúrba"
+      },
+      "usage_examples": [],
+      "arabic_translation": "شوربة",
+      "arabic_script": "شوربة",
+      "categories": [
+        "food",
+        "liquids"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "†šur(r)áb˘",
+      "headword_simple": "+šurrab",
+      "pos": "n.",
+      "english": [
+        "stocking",
+        "sock"
+      ],
+      "verb_forms": {
+        "present": "šurráb"
+      },
+      "usage_examples": [
+        {
+          "nubian": "†šurábkes˘sóllıgıddan",
+          "english": "what they hang the sock(s) with, sock-suspenders."
+        }
+      ],
+      "arabic_translation": "شراب",
+      "arabic_script": "شراب",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "šurúd˘",
+      "headword_simple": "šurud",
+      "pos": "n.",
+      "english": [
+        "contract",
+        "compact",
+        "bargain"
+      ],
+      "verb_forms": {
+        "present": "šurúd"
+      },
+      "usage_examples": [
+        {
+          "nubian": "šurútked",
+          "english": "according to the contract."
+        }
+      ],
+      "categories": [
+        "legal",
+        "business"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "šurūdk-ā́u",
+      "headword_simple": "šurudk-au",
+      "pos": "v.",
+      "english": [
+        "make a contract"
+      ],
+      "verb_forms": {
+        "present": "šurūdkā́u"
+      },
+      "usage_examples": [
+        {
+          "nubian": "šurūdkā́uro",
+          "english": "let us make a contract."
+        }
+      ],
+      "categories": [
+        "legal",
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "šurūdk-awos-āššuglé",
+      "headword_simple": "šurudk-awos-aššugle",
+      "pos": "v.i.",
+      "english": [
+        "be engaged in work on contract",
+        "habitually work on contract"
+      ],
+      "verb_forms": {
+        "present": "šurūdkawosāššuglé"
+      },
+      "usage_examples": [
+        {
+          "nubian": "šurūtkawoggāššugléran",
+          "english": "they are working (habitually work) on contract."
+        }
+      ],
+      "categories": [
+        "work"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 205
+    },
+    {
+      "headword": "šúš",
+      "headword_simple": "šuš",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1394",
+        "§2409"
+      ],
+      "english": [
+        "pillar (of spindle)"
+      ],
+      "object_form": "šúšk(ı)˘, -ki˘",
+      "plural_form": "šúši˘",
+      "usage_examples": [
+        {
+          "nubian": "núbron˘šúš",
+          "english": "pillar of spindle."
+        }
+      ],
+      "etymology": "[app. < شوشة crest, tuft § 1394, § 2409]",
+      "arabic_translation": "عمود",
+      "arabic_script": "شوشة",
+      "categories": [
+        "Tools",
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 205
+    },
+    {
+      "headword": "-t˘... ?",
+      "headword_simple": "t",
+      "pos": "particle",
+      "grammar_refs": [
+        "§1122"
+      ],
+      "english": [
+        "interrogative particle and sign of predication",
+        "is it that?",
+        "is?"
+      ],
+      "categories": [
+        "Grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 205
+    },
+    {
+      "headword": "tá",
+      "headword_simple": "ta",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§944",
+        "§1122",
+        "§807",
+        "§5014",
+        "§947",
+        "§1742",
+        "§939",
+        "§3744",
+        "§5713"
+      ],
+      "english": [
+        "come"
+      ],
+      "verb_forms": {
+        "present": "aî˘tári˘, er˘tán˘ (tā́n˘, tā́n˘; occ. ...taā˘ §944); fut. aî˘bıtári˘ (˘but-); perf. aî˘tágori˘ (N. ˘táko-, ˘táho-). neg. ind. pres. aî˘támunun˘ (-munū̆, -munu˘, -mun˘ §947); perf. aî˘tágo-munun˘ (-munū̆, -munu˘, -mun˘). neg. interr. ind. pres. aî˘támendi?; perf. aî˘tágomendi? def. ind. pres. aî˘tárosri˘; perf. aî˘táróskori˘. def. imperat. sg. tárel˘ (tāré!, tāré!). subj. past aî˘tásı˘ (-su˘). part. pres. tál˘ (one) that comes, comer, coming, obj. tálg(ı)˘, -gi˘; táln-d(ı)˘ (tánd(ı)˘ §807; §5014) cpx. adj. appertaining to the comer, of the coming. part. past tárel˘ (one) that came, comer, coming, obj. tárélg(ı)˘, -gi˘; perf. tágõl˘ (N. táköl˘, táhöll˘) (one) that came (has come), comer, having come, obj. tágólg(ı)˘, -gi˘; fut. bitál˘ (butál˘) (one) that will come, comer, coming, obj. -álg(ı)˘, -gi˘. def. imperat. sg. tárel˘ (tāré!, tāré!)."
+      },
+      "compounds": [
+        {
+          "form": "kıráge˘tál˘ (§4794)",
+          "meaning": "next Sunday"
+        },
+        {
+          "form": "kıráge˘tálg(ı)˘, -gi˘ (§4665)",
+          "meaning": "on Sunday next."
+        },
+        {
+          "form": "kıráge˘tállo˘",
+          "meaning": "on Sunday next."
+        },
+        {
+          "form": "kıráge˘tállı˘ (§6039)",
+          "meaning": "it is (they are) on Sunday next."
+        },
+        {
+          "form": "kıráge˘tálgı˘bıtáran˘ and kıráge˘tállo˘bıtáran˘",
+          "meaning": "they will come next Sunday."
+        },
+        {
+          "form": "kágaddı˘táróskoran˘",
+          "meaning": "they have come towards the house."
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "índo˘tá! (índó˘ta!) and tá˘índo!",
+          "english": "come here!"
+        },
+        {
+          "nubian": "índo˘táwε! (˘táwέ!)",
+          "english": "come (pl.) here!"
+        },
+        {
+          "nubian": "ı̄sáiged˘tán? and sáı̆gét˘ta? (§944)",
+          "english": "which way does (s)he (it) come?"
+        },
+        {
+          "nubian": "mudír˘ékkı˘tár˘έ",
+          "english": "the manager (governor) wants to see (i.e. has summoned) you, lit. the manager says 'come!' to you."
+        },
+        {
+          "nubian": "ékkı˘índo˘tár˘egó",
+          "english": "(s)he (has) called you, lit. (s)he (has) said 'come here!' to you."
+        },
+        {
+          "nubian": "súgırtōn˘ǧutáru˘",
+          "english": "we're just going to the market and back."
+        },
+        {
+          "nubian": "íng˘oǧósta˘ (˘oǧótta˘)",
+          "english": "just take this away and come (back)."
+        }
+      ],
+      "arabic_translation": "يأتي",
+      "categories": [
+        "Verbs",
+        "Motion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 205
+    }
+  ]
+}

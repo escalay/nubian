@@ -1,0 +1,168 @@
+{
+  "generated_at": "2026-11-28T08:38:38+00:00",
+  "summary": {
+    "issue_count": 4,
+    "errors": 0,
+    "warnings": 4,
+    "murray_page_entry_sum": 3517,
+    "murray_combined_total": 3517,
+    "armbruster_breve_rate": 0.0041
+  },
+  "sources": {
+    "sambaj": {
+      "entries": 1664,
+      "missing_english": 17,
+      "duplicate_normalized_headwords": 0,
+      "duplicate_samples": {}
+    },
+    "satzinger": {
+      "entries": 241,
+      "missing_english": 0,
+      "duplicate_normalized_headwords": 8,
+      "duplicate_samples": {
+        "response": 11,
+        "goodnight": 2,
+        "please": 2,
+        "brick": 2,
+        "basin": 2,
+        "knife": 2,
+        "iron": 2,
+        "oil": 2
+      }
+    },
+    "proverbs": {
+      "entries": 500,
+      "missing_english": 0,
+      "duplicate_normalized_headwords": 1,
+      "duplicate_samples": {
+        "eddiweejerkajelewmun": 2
+      }
+    },
+    "murray": {
+      "entries": 3517,
+      "missing_english": 0,
+      "duplicate_normalized_headwords": 446,
+      "duplicate_samples": {
+        "a": 6,
+        "ab": 4,
+        "aba": 2,
+        "abad": 2,
+        "abag": 2,
+        "abal": 2,
+        "abar": 2,
+        "abras": 2,
+        "adi": 3,
+        "af": 2,
+        "ag": 2,
+        "agor": 2,
+        "ai": 4,
+        "air": 2,
+        "ajin": 2,
+        "ak": 2,
+        "al": 2,
+        "ale": 2,
+        "ali": 2,
+        "all": 2
+      }
+    },
+    "armbruster": {
+      "entries": 3436,
+      "missing_english": 413,
+      "duplicate_normalized_headwords": 266,
+      "duplicate_samples": {
+        "a": 4,
+        "adulko": 2,
+        "ab": 4,
+        "abar": 3,
+        "aban": 2,
+        "abkatti": 2,
+        "abd": 3,
+        "abbag": 3,
+        "abbar": 2,
+        "abber": 2,
+        "abbokki": 2,
+        "addeg": 2,
+        "adden": 2,
+        "addigir": 2,
+        "ag": 2,
+        "agab": 2,
+        "agar": 2,
+        "agark": 3,
+        "agau": 2,
+        "agegecce": 2
+      }
+    }
+  },
+  "issues": [
+    {
+      "severity": "warning",
+      "code": "armbruster_missing_ocr_columns",
+      "message": "Armbruster has columns that have not been OCR processed yet.",
+      "details": {
+        "count": 359,
+        "first_missing": [
+          "page_0039_col2",
+          "page_0090_col1",
+          "page_0104_col1",
+          "page_0104_col2",
+          "page_0104_col3",
+          "page_0105_col1",
+          "page_0105_col2",
+          "page_0105_col3",
+          "page_0106_col1",
+          "page_0106_col2"
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "armbruster_missing_parsed_pages",
+      "message": "Armbruster has pages missing parsed JSON output.",
+      "details": {
+        "count": 120,
+        "first_missing": [
+          32,
+          104,
+          105,
+          106,
+          107,
+          108,
+          109,
+          110,
+          111,
+          112
+        ],
+        "last_missing": [
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "sambaj_missing_english",
+      "message": "sambaj has entries without English glosses.",
+      "details": {
+        "count": 17,
+        "total": 1664
+      }
+    },
+    {
+      "severity": "warning",
+      "code": "armbruster_missing_english",
+      "message": "armbruster has entries without English glosses.",
+      "details": {
+        "count": 413,
+        "total": 3436
+      }
+    }
+  ]
+}

@@ -1,0 +1,1615 @@
+{
+  "metadata": {
+    "source": "Murray 1923 — An English-Nubian Comparative Dictionary",
+    "method": "Hybrid: Gemini 3 Flash (thinking=high) + OCR HTML hints",
+    "model": "google/gemini-3-flash-preview",
+    "reasoning": "high",
+    "pages_processed": 4,
+    "total_entries": 70
+  },
+  "pages": [
+    {
+      "pdf_page": 49,
+      "extraction": {
+        "book_page_number": 1,
+        "letter_section": "A",
+        "page_header": "a — aba",
+        "entries": [
+          {
+            "headword": "a",
+            "pos": "v.t",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "a"
+              },
+              {
+                "dialect": "D",
+                "romanization": "an"
+              }
+            ],
+            "english": [
+              "say",
+              "speak"
+            ],
+            "variant_forms": [
+              "an"
+            ]
+          },
+          {
+            "headword": "-a",
+            "pos": "suffix",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "-a"
+              },
+              {
+                "dialect": "Mid",
+                "romanization": "-a"
+              }
+            ],
+            "english": [
+              "predicative suffix"
+            ],
+            "variant_forms": [
+              "an"
+            ],
+            "usage_examples": [
+              "ašri-a M. my daughter is beautiful.",
+              "pesi ayr-a ha arr-a Mid. is the gazelle male or female?"
+            ]
+          },
+          {
+            "headword": "-ā",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "-ā"
+              },
+              {
+                "dialect": "M",
+                "romanization": "-ē"
+              }
+            ],
+            "english": [
+              "interrogative particle"
+            ],
+            "usage_examples": [
+              "ai tōgri-á? am I striking?"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "Kham. -ā"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Sa. 'Af. -ay"
+              },
+              {
+                "language": "Nilotic",
+                "form": "Shi. -ā"
+              }
+            ]
+          },
+          {
+            "headword": "ā",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KD",
+                "romanization": "ā"
+              },
+              {
+                "dialect": "M",
+                "romanization": "āi"
+              },
+              {
+                "dialect": "M",
+                "romanization": "āil"
+              }
+            ],
+            "english": [
+              "heart",
+              "soul",
+              "mind",
+              "self"
+            ],
+            "variant_forms": [
+              "ā-n bētti heart",
+              "ā-n etti gall",
+              "ā-na kōgor-kanē fortitude",
+              "ā-na kōgor-kanē hardness of heart",
+              "ā-dūl pride",
+              "ā-dūl-kōl proud",
+              "ārōkōl pure in heart",
+              "ā-jagadel-kōl kind-hearted"
+            ],
+            "usage_examples": [
+              "ai an ā, er en ā, ter ten ā I myself, thou thyself, he himself.",
+              "ten ā-gi wētir-kōn he has said in his heart."
+            ]
+          },
+          {
+            "headword": "ā",
+            "forms": [
+              {
+                "dialect": "KM",
+                "romanization": "ā"
+              }
+            ],
+            "english": [
+              "prefixed to the verb to express habit",
+              "denote a trade"
+            ],
+            "variant_forms": [
+              "āg"
+            ],
+            "usage_examples": [
+              "ā-nīj-il tailor",
+              "ā-mer-ti-j-ír-il executioner"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "Mas. a-",
+                "meaning": "in words such as a-rešō-ni trapper, a-barnō-ni barber"
+              }
+            ]
+          },
+          {
+            "headword": "-ā",
+            "pos": "conj",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "-ā"
+              }
+            ],
+            "english": [
+              "in order that"
+            ],
+            "variant_forms": [
+              "-eiā",
+              "-iā"
+            ]
+          },
+          {
+            "headword": "-ab",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "-ab"
+              }
+            ],
+            "english": [
+              "children of"
+            ],
+            "usage_examples": [
+              "Ali-ab children of Aly",
+              "Bisin-čī-n-ab children of the Bosnians"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "Bed. -ab"
+              }
+            ]
+          },
+          {
+            "headword": "ab",
+            "pos": "v.t",
+            "forms": [
+              {
+                "dialect": "KD",
+                "romanization": "ab"
+              },
+              {
+                "dialect": "M",
+                "romanization": "af"
+              }
+            ],
+            "english": [
+              "throw",
+              "rock in the arms"
+            ]
+          },
+          {
+            "headword": "āb",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "āb"
+              }
+            ],
+            "english": [
+              "small steep bank of alluvium"
+            ],
+            "variant_forms": [
+              "s."
+            ]
+          },
+          {
+            "headword": "āb",
+            "pos": "v.t",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "āb"
+              }
+            ],
+            "english": [
+              "catch",
+              "catch in the arms",
+              "catch in a net",
+              "scoop up",
+              "skim"
+            ],
+            "variant_forms": [
+              "ābe fishing net",
+              "āb-ō fishing net",
+              "ab-il fisherman"
+            ]
+          },
+          {
+            "headword": "aba",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "aba"
+              }
+            ],
+            "english": [
+              "some one",
+              "any one"
+            ],
+            "variant_forms": [
+              "s."
+            ],
+            "usage_examples": [
+              "aba wēr some one, any one"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "pdf_page": 50,
+      "extraction": {
+        "book_page_number": 2,
+        "letter_section": "A",
+        "page_header": "abā — abi-n",
+        "entries": [
+          {
+            "headword": "abā",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "abā"
+              }
+            ],
+            "english": [
+              "trousseau"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "ḥibā'",
+                "meaning": "gift"
+              }
+            ]
+          },
+          {
+            "headword": "ábad",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "ábad"
+              },
+              {
+                "dialect": "D",
+                "romanization": "hábit"
+              },
+              {
+                "dialect": "K",
+                "romanization": "ábit"
+              }
+            ],
+            "english": [
+              "a plant",
+              "Calotropis procera"
+            ],
+            "variant_forms": [
+              "ábad-nába M. (locust-like insect feeding on Calotropis)",
+              "ábit-mágga K. (locust-like insect feeding on Calotropis)"
+            ],
+            "cross_references": [
+              "s. hábit"
+            ]
+          },
+          {
+            "headword": "abad",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "abad"
+              }
+            ],
+            "english": [
+              "eternity"
+            ],
+            "variant_forms": [
+              "abad-la (for ever)"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "abad"
+              }
+            ]
+          },
+          {
+            "headword": "abāg",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "DM",
+                "romanization": "abāg"
+              }
+            ],
+            "english": [
+              "estate",
+              "property in land"
+            ],
+            "cross_references": [
+              "cf. ugub K."
+            ]
+          },
+          {
+            "headword": "abāg",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "DM",
+                "romanization": "abāg"
+              }
+            ],
+            "english": [
+              "posterior",
+              "backside",
+              "stern",
+              "end"
+            ],
+            "variant_forms": [
+              "abāg-log M. (behind, after)",
+              "abāg-ir D. (behind, after)",
+              "abāg-lakin M. (backwards)",
+              "abāga-kir v.t. M. (delay, put off)",
+              "abāg-an D. (retreat, withdraw)",
+              "abāg-ań M. (retreat, withdraw)"
+            ],
+            "usage_examples": [
+              "sigir-in abāg (the stern of the ship)",
+              "abāg ěl-gōn kirkummun M. (the end is not yet)"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "Ba. fuń-öt",
+                "meaning": "buttocks"
+              },
+              {
+                "language": "Nilotic",
+                "form": "Di. amog",
+                "meaning": "buttocks"
+              },
+              {
+                "language": "Nilotic",
+                "form": "Shi. bań",
+                "meaning": "behind"
+              }
+            ]
+          },
+          {
+            "headword": "aba-kúr-do",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "aba-kúr-do"
+              },
+              {
+                "dialect": "K",
+                "romanization": "aburkódro"
+              }
+            ],
+            "english": [
+              "white eagle"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "koru, kolu Dai.",
+                "meaning": "eagle"
+              }
+            ],
+            "cross_references": [
+              "s. abi-n"
+            ]
+          },
+          {
+            "headword": "abal",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "D",
+                "romanization": "abal"
+              }
+            ],
+            "english": [
+              "bud"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "'abl"
+              }
+            ]
+          },
+          {
+            "headword": "abal",
+            "pos": "v.i",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "abal"
+              }
+            ],
+            "english": [
+              "hasten"
+            ],
+            "variant_forms": [
+              "abal-la (quickly)"
+            ]
+          },
+          {
+            "headword": "abal-án",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "abal-án"
+              },
+              {
+                "dialect": "K",
+                "romanization": "ábǎl-āy"
+              }
+            ],
+            "english": [
+              "ape",
+              "Cercopithecus griseo-viridis"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "Beb. abal-áy, habel-áy"
+              },
+              {
+                "language": "Nilotic",
+                "form": "Ku. gabel-ā"
+              }
+            ]
+          },
+          {
+            "headword": "abań",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Dai",
+                "romanization": "abań"
+              }
+            ],
+            "english": [
+              "grandfather"
+            ]
+          },
+          {
+            "headword": "abar",
+            "pos": "v.i.?/v.t.",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "abar"
+              }
+            ],
+            "english": [
+              "revile",
+              "abuse"
+            ],
+            "variant_forms": [
+              "abar-kir M.",
+              "abāre-kir v.t. D."
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "abar",
+                "meaning": "cry, weep"
+              }
+            ]
+          },
+          {
+            "headword": "abār",
+            "pos": "v.i",
+            "forms": [
+              {
+                "dialect": "DM",
+                "romanization": "abār"
+              }
+            ],
+            "english": [
+              "be giddy"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "'abar",
+                "meaning": "inflammation of the eyes"
+              }
+            ],
+            "cross_references": [
+              "s. habbu"
+            ]
+          },
+          {
+            "headword": "abbu",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "abbu"
+              },
+              {
+                "dialect": "KD",
+                "romanization": "habbu"
+              }
+            ],
+            "english": [
+              "gonorrhoea",
+              "smallpox"
+            ],
+            "cross_references": [
+              "s. habbu KD"
+            ]
+          },
+          {
+            "headword": "abdemām",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "D",
+                "romanization": "abdemām"
+              },
+              {
+                "dialect": "M",
+                "romanization": "dimō"
+              }
+            ],
+            "english": [
+              "liver"
+            ]
+          },
+          {
+            "headword": "ábdigēr",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "ábdigēr"
+              }
+            ],
+            "english": [
+              "large snake"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "Bed. abdergaga"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Som. abguri"
+              }
+            ]
+          },
+          {
+            "headword": "ábid",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "ábid"
+              },
+              {
+                "dialect": "D",
+                "romanization": "abd"
+              }
+            ],
+            "english": [
+              "side",
+              "direction"
+            ],
+            "variant_forms": [
+              "abdi, apti, atti, abdi-gi, abd-ir postpos. D. (to, into, against)",
+              "ábidi, ábi-r postpos. K. (to, into, against)"
+            ],
+            "usage_examples": [
+              "Hirudus-k' ábidi K. (to Herod)",
+              "ai-godōn menil aig' ábid-um K. (he that is not with me is against me)"
+            ],
+            "cognates": [
+              {
+                "language": "Semitic",
+                "form": "Ge'ez gaba",
+                "meaning": "near, beside"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Bil. De. Qu. gab-á"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Kham. guā"
+              }
+            ],
+            "cross_references": [
+              "cf. āwti D., auti K., atti M. near"
+            ]
+          },
+          {
+            "headword": "abi-n",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "abi-n"
+              }
+            ],
+            "english": [
+              "father of",
+              "possessing",
+              "pertaining to"
+            ],
+            "variant_forms": [
+              "abi-n dákki (shield bearing, turtle)",
+              "abin gummēs (pertaining to the sycamore)",
+              "abin gēs (pertaining to the sycamore)"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "abu + Nubian genitive particle -n"
+              }
+            ]
+          }
+        ],
+        "extraction_notes": "Entry 'ábdigēr' corrected from OCR 'ábdiagēr' based on image. Entry 'ábad' contains insect sub-variants feeding on the Calotropis plant. Entry 'ábid' functions as both a noun (side, direction) and a postposition in various forms."
+      }
+    },
+    {
+      "pdf_page": 51,
+      "extraction": {
+        "book_page_number": 3,
+        "letter_section": "A",
+        "page_header": "abir—ádem",
+        "entries": [
+          {
+            "headword": "abi-n",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "abi-n"
+              }
+            ],
+            "english": [
+              "large black ant",
+              "white eagle"
+            ],
+            "variant_forms": [
+              "abin kôdro"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "qadr",
+                "meaning": "power"
+              }
+            ]
+          },
+          {
+            "headword": "abir",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "abir"
+              },
+              {
+                "dialect": "K",
+                "romanization": "awir"
+              }
+            ],
+            "english": [
+              "arm"
+            ],
+            "variant_forms": [
+              "abir-togō",
+              "awir-togō"
+            ],
+            "cross_references": [
+              "áwir"
+            ]
+          },
+          {
+            "headword": "ábit",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "ábit"
+              },
+              {
+                "dialect": "D",
+                "romanization": "hábit"
+              },
+              {
+                "dialect": "M",
+                "romanization": "abad"
+              }
+            ],
+            "english": [
+              "plant",
+              "Calotropis procera"
+            ],
+            "cross_references": [
+              "hábit"
+            ]
+          },
+          {
+            "headword": "abnobéddi",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "abnobéddi"
+              }
+            ],
+            "english": [
+              "plant",
+              "Nitraria retusa"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "anab el zīb"
+              }
+            ]
+          },
+          {
+            "headword": "abō",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "abō"
+              },
+              {
+                "dialect": "KD",
+                "romanization": "ambāb"
+              }
+            ],
+            "english": [
+              "my father"
+            ],
+            "variant_forms": [
+              "abo-n énga(r)",
+              "abo-n énga-n as",
+              "abo-n énga-n tōd"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "abuy"
+              }
+            ],
+            "cross_references": [
+              "bāb"
+            ]
+          },
+          {
+            "headword": "abra",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "abra"
+              }
+            ],
+            "english": [
+              "leather bag"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "habra-t"
+              }
+            ]
+          },
+          {
+            "headword": "abras",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KM",
+                "romanization": "abras"
+              }
+            ],
+            "english": [
+              "leprosy"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "baraş"
+              },
+              {
+                "language": "Coptic",
+                "form": "ehpoc"
+              }
+            ]
+          },
+          {
+            "headword": "ábras",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KM",
+                "romanization": "ábras"
+              }
+            ],
+            "english": [
+              "lizard",
+              "Agama sp."
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "burş"
+              },
+              {
+                "language": "Arabic",
+                "form": "abu bi-reiş"
+              }
+            ]
+          },
+          {
+            "headword": "absēya",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "absēya"
+              },
+              {
+                "dialect": "M",
+                "romanization": "fasīya"
+              }
+            ],
+            "english": [
+              "water-wagtail"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "abu fasāda-t"
+              }
+            ]
+          },
+          {
+            "headword": "abti",
+            "pos": "adv",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "abti"
+              }
+            ],
+            "english": [
+              "nigh",
+              "near"
+            ],
+            "variant_forms": [
+              "abti-kir"
+            ],
+            "cross_references": [
+              "ábid",
+              "āwti"
+            ]
+          },
+          {
+            "headword": "ábtūr",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "ábtūr"
+              }
+            ],
+            "english": [
+              "safflower",
+              "Carthamus tinctorius"
+            ]
+          },
+          {
+            "headword": "ábūg",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KD",
+                "romanization": "ábūg"
+              },
+              {
+                "dialect": "KD",
+                "romanization": "ábuk"
+              },
+              {
+                "dialect": "M",
+                "romanization": "fāk"
+              },
+              {
+                "dialect": "M",
+                "romanization": "fāg"
+              }
+            ],
+            "english": [
+              "wool",
+              "cotton"
+            ],
+            "cognates": [
+              {
+                "language": "Nilotic",
+                "form": "abangi",
+                "meaning": "Gule"
+              },
+              {
+                "language": "Nilotic",
+                "form": "byōng",
+                "meaning": "Dinka"
+              },
+              {
+                "language": "Nilotic",
+                "form": "byog",
+                "meaning": "Dinka"
+              }
+            ]
+          },
+          {
+            "headword": "ā-bul",
+            "pos": "participle",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "ā-bul"
+              }
+            ],
+            "english": [
+              "made",
+              "finished"
+            ],
+            "usage_examples": [
+              "participle for āw-būl"
+            ],
+            "cross_references": [
+              "āw"
+            ]
+          },
+          {
+            "headword": "ábur-ē",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "ábur-ē"
+              },
+              {
+                "dialect": "M",
+                "romanization": "ábir-ē"
+              },
+              {
+                "dialect": "M",
+                "romanization": "hábir-ē"
+              }
+            ],
+            "english": [
+              "senna",
+              "Cassia acutifolia",
+              "thin cakes of bread",
+              "very bitter",
+              "eaten in Ramadan"
+            ],
+            "variant_forms": [
+              "šáddi"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "şabir",
+                "meaning": "juice of bitter plants"
+              },
+              {
+                "language": "Arabic",
+                "form": "şabīra-t",
+                "meaning": "thin bread cakes"
+              }
+            ]
+          },
+          {
+            "headword": "aburkôdro",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "aburkôdro"
+              },
+              {
+                "dialect": "K",
+                "romanization": "abitkôdro"
+              },
+              {
+                "dialect": "K",
+                "romanization": "abinkôdro"
+              },
+              {
+                "dialect": "M",
+                "romanization": "abakúrdō"
+              },
+              {
+                "dialect": "M",
+                "romanization": "arabkôdro"
+              }
+            ],
+            "english": [
+              "white eagle"
+            ],
+            "cross_references": [
+              "abi-n",
+              "aba-kúr-do"
+            ]
+          },
+          {
+            "headword": "ačč",
+            "pos": "v.t",
+            "forms": [
+              {
+                "dialect": "KD",
+                "romanization": "ačč"
+              },
+              {
+                "dialect": "M",
+                "romanization": "ač"
+              }
+            ],
+            "english": [
+              "bite"
+            ],
+            "cross_references": [
+              "ajj-ē"
+            ]
+          },
+          {
+            "headword": "aččē",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "aččē"
+              }
+            ],
+            "english": [
+              "we who have married into the same family"
+            ],
+            "variant_forms": [
+              "aččē-čī",
+              "tiččē-čī"
+            ],
+            "usage_examples": [
+              "in pl. aččē-čī 'we who have married into the same family'. Called by others tiččē-čī 'they who have, &c.'"
+            ]
+          },
+          {
+            "headword": "āči",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "āči"
+              }
+            ],
+            "english": [
+              "bark of trees"
+            ]
+          },
+          {
+            "headword": "ād",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KM",
+                "romanization": "ād"
+              },
+              {
+                "dialect": "KM",
+                "romanization": "at"
+              },
+              {
+                "dialect": "Dai",
+                "romanization": "id"
+              }
+            ],
+            "english": [
+              "wood",
+              "timber",
+              "tree"
+            ],
+            "cognates": [
+              {
+                "language": "Egyptian",
+                "form": "āt",
+                "meaning": "staff"
+              },
+              {
+                "language": "Egyptian",
+                "form": "at",
+                "meaning": "staff"
+              },
+              {
+                "language": "Central African",
+                "form": "uddu",
+                "meaning": "Zaghawa"
+              }
+            ]
+          },
+          {
+            "headword": "áda",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "áda"
+              }
+            ],
+            "english": [
+              "wicker-basket"
+            ],
+            "usage_examples": [
+              "abā-n áda the basket in which the bridesmaids carry the trousseau."
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "adā-t"
+              }
+            ]
+          },
+          {
+            "headword": "ádem",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "ádem"
+              }
+            ],
+            "english": [
+              "man"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "adam"
+              }
+            ]
+          }
+        ],
+        "extraction_notes": "Extracted all headwords including the fragment starting at the top of the page (abi-n). Cleaned definitions to remove dialect codes and internal references. Captured botanical Latin names in the English array. Standardized dialect codes."
+      }
+    },
+    {
+      "pdf_page": 52,
+      "extraction": {
+        "book_page_number": 4,
+        "letter_section": "A",
+        "page_header": "ā-di—agāb",
+        "entries": [
+          {
+            "headword": "ā-di",
+            "pos": "pron",
+            "forms": [
+              {
+                "dialect": "Mid",
+                "romanization": "ā-di"
+              }
+            ],
+            "english": [
+              "we"
+            ],
+            "usage_examples": [
+              "only used of Midobis"
+            ]
+          },
+          {
+            "headword": "adi",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "adi"
+              },
+              {
+                "dialect": "K",
+                "romanization": "edi"
+              },
+              {
+                "dialect": "D",
+                "romanization": "ēdi"
+              }
+            ],
+            "english": [
+              "hyena"
+            ],
+            "variant_forms": [
+              "ādi"
+            ]
+          },
+          {
+            "headword": "ádi",
+            "pos": "interj",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "ádi"
+              }
+            ],
+            "english": [
+              "see!",
+              "behold!"
+            ],
+            "usage_examples": [
+              "ai ádi nógsi See! I am gone."
+            ]
+          },
+          {
+            "headword": "adin",
+            "pos": "pron",
+            "forms": [
+              {
+                "dialect": "KM",
+                "romanization": "adin"
+              }
+            ],
+            "english": [
+              "this",
+              "these"
+            ],
+            "variant_forms": [
+              "adīni"
+            ]
+          },
+          {
+            "headword": "adir",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "adir"
+              }
+            ],
+            "english": [
+              "winter"
+            ]
+          },
+          {
+            "headword": "adl",
+            "pos": "v.i.",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "adl"
+              }
+            ],
+            "english": [
+              "stoop"
+            ]
+          },
+          {
+            "headword": "adla",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "adla"
+              }
+            ],
+            "english": [
+              "ditch",
+              "canal"
+            ]
+          },
+          {
+            "headword": "adw",
+            "pos": "v.i.",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "adw"
+              }
+            ],
+            "english": [
+              "fear",
+              "be hostile"
+            ],
+            "variant_forms": [
+              "adw-ir threaten",
+              "adúwi enemy"
+            ]
+          },
+          {
+            "headword": "af",
+            "pos": "v.t.",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "af"
+              },
+              {
+                "dialect": "KD",
+                "romanization": "ab"
+              }
+            ],
+            "english": [
+              "throw",
+              "rock a child in one's arms"
+            ]
+          },
+          {
+            "headword": "af",
+            "pos": "v.t.",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "af"
+              },
+              {
+                "dialect": "KD",
+                "romanization": "āb"
+              },
+              {
+                "dialect": "KD",
+                "romanization": "hab"
+              }
+            ],
+            "english": [
+              "catch",
+              "skim cold liquids"
+            ]
+          },
+          {
+            "headword": "afas-ē",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "afas-ē"
+              }
+            ],
+            "english": [
+              "rope that binds the pots to the water-wheel"
+            ]
+          },
+          {
+            "headword": "affa",
+            "pos": "postpos",
+            "forms": [
+              {
+                "dialect": "O.N.",
+                "romanization": "ⲁⲛⲛⲁ"
+              },
+              {
+                "dialect": "O.N.",
+                "romanization": "ⲁⲃⲃⲁ"
+              }
+            ],
+            "english": [
+              "for"
+            ]
+          },
+          {
+            "headword": "affāki",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "affāki"
+              }
+            ],
+            "english": [
+              "date-buds"
+            ]
+          },
+          {
+            "headword": "áffi",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "áffi"
+              }
+            ],
+            "english": [
+              "child",
+              "boy"
+            ],
+            "variant_forms": [
+              "áffi-tōd child, boy",
+              "áffi-an be a child, grow childish",
+              "áffi-kanē childhood"
+            ]
+          },
+          {
+            "headword": "afoggi",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "O.N.",
+                "romanization": "ⲁⲡⲟⲣⲣⲓ̄"
+              },
+              {
+                "dialect": "O.N.",
+                "romanization": "ⲁⲃⲟⲣⲣⲓ̄"
+              }
+            ],
+            "english": [
+              "sailor"
+            ]
+          },
+          {
+            "headword": "afti",
+            "pos": "adv",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "afti"
+              }
+            ],
+            "english": [
+              "near"
+            ]
+          },
+          {
+            "headword": "ag",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "ag"
+              }
+            ],
+            "english": [
+              "paternal uncle"
+            ],
+            "usage_examples": [
+              "ambann-ag paternal uncle"
+            ]
+          },
+          {
+            "headword": "āg",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "āg"
+              },
+              {
+                "dialect": "M",
+                "romanization": "āk"
+              }
+            ],
+            "english": [
+              "mouth"
+            ]
+          },
+          {
+            "headword": "āg",
+            "pos": "v.i.",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "āg"
+              },
+              {
+                "dialect": "O.N.",
+                "romanization": "ἄκ"
+              },
+              {
+                "dialect": "O.N.",
+                "romanization": "ἄρ"
+              },
+              {
+                "dialect": "Dai",
+                "romanization": "āku"
+              }
+            ],
+            "english": [
+              "be",
+              "exist",
+              "continue",
+              "live",
+              "sit"
+            ],
+            "usage_examples": [
+              "ai āgsi kirin, bu-tēgri D. where I was, I will stay.",
+              "Prefixed to the verbal stem, it denotes habit, wont (generally contracted to ā)—mándo ged ā-tūbsi."
+            ]
+          },
+          {
+            "headword": "agāb",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "agāb"
+              }
+            ],
+            "english": [
+              "patch",
+              "remnant"
+            ]
+          },
+          {
+            "headword": "agāb",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "agāb"
+              },
+              {
+                "dialect": "M",
+                "romanization": "abāg"
+              }
+            ],
+            "english": [
+              "end"
+            ],
+            "variant_forms": [
+              "agāb-an return, turn back"
+            ],
+            "usage_examples": [
+              "ósi-n agāb heel",
+              "kūb-in agāb stem",
+              "élédru-n agāb-ir after ye have found him."
+            ]
+          }
+        ],
+        "extraction_notes": "Extracted from page 4. Comparative cognates were matched against headwords based on column alignment. O.N. forms extracted using original script when legible."
+      }
+    }
+  ]
+}

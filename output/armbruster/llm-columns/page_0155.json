@@ -1,0 +1,879 @@
+{
+  "page_number": 155,
+  "total_entries": 37,
+  "entries": [
+    {
+      "headword": "mánk˘eg˘",
+      "headword_simple": "mank-eg",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§§4415, 5984"
+      ],
+      "english": [
+        "so",
+        "in that way"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mánkeg˘áukattímunon˘",
+          "english": "it isn’t (can’t be) done in that way."
+        }
+      ],
+      "categories": [
+        "adverb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "mán˘kırı˘",
+      "headword_simple": "man-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2539-40"
+      ],
+      "english": [
+        "resembling that",
+        "of that kind"
+      ],
+      "categories": [
+        "comparative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "mángu˘kırı˘",
+      "headword_simple": "mangu-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2539-40"
+      ],
+      "english": [
+        "resembling those"
+      ],
+      "categories": [
+        "comparative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "maníndı˘kırı˘",
+      "headword_simple": "manindi-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2651"
+      ],
+      "english": [
+        "like that appertaining to that"
+      ],
+      "categories": [
+        "possession",
+        "comparative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "mángùndí˘kırı˘",
+      "headword_simple": "mangundi-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2651"
+      ],
+      "english": [
+        "like that appertaining to those"
+      ],
+      "categories": [
+        "possession",
+        "comparative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "maníndinčı˘kırı˘",
+      "headword_simple": "manindinchi-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2651"
+      ],
+      "english": [
+        "like those appertaining to that"
+      ],
+      "categories": [
+        "possession",
+        "comparative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "mángùndínčı˘kırı˘",
+      "headword_simple": "mangundinchi-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2651"
+      ],
+      "english": [
+        "like those appertaining to those"
+      ],
+      "categories": [
+        "possession",
+        "comparative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "manám˘",
+      "headword_simple": "manam",
+      "pos": "n.",
+      "english": [
+        "dream"
+      ],
+      "verb_forms": {
+        "present": "manámg(ı)˘, -gi˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "manámg˘ınálkori˘",
+          "english": "I (have) had (lit. saw, have seen) a dream."
+        },
+        {
+          "nubian": "manámır˘nálkori˘",
+          "english": "I saw (have seen) him (her, it, them) in a dream (in dreams §6288)."
+        },
+        {
+          "nubian": "manámır˘nalíkkori˘",
+          "english": "I saw (have seen) them in a dream (in dreams)."
+        }
+      ],
+      "etymology": "[< Ar. منام id.]",
+      "categories": [
+        "sleep"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "mánd˘",
+      "headword_simple": "mand",
+      "grammar_refs": [
+        "§1122"
+      ],
+      "english": [
+        "there"
+      ],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "mansűr˘",
+      "headword_simple": "mansur",
+      "pos": "adj.",
+      "english": [
+        "victorious"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "mánke˘",
+      "headword_simple": "manke",
+      "english": [
+        "so"
+      ],
+      "categories": [
+        "adverb"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "már˘",
+      "headword_simple": "mar",
+      "pos": "n.",
+      "english": [
+        "village"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ám˘már˘urúp-taran˘",
+          "english": "my (our) village is Urub."
+        },
+        {
+          "nubian": "ám˘márro˘dámunon˘",
+          "english": "there’s none in my (our) village."
+        }
+      ],
+      "categories": [
+        "geography",
+        "settlements"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "márag˘",
+      "headword_simple": "marag",
+      "pos": "n.",
+      "english": [
+        "broth",
+        "soup",
+        "gravy"
+      ],
+      "verb_forms": {
+        "present": "marágk(ı)˘, -ákk(ı)˘, -ki˘"
+      },
+      "usage_examples": [],
+      "etymology": "[ < Ar. مرق id. ]",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "marawárt(ı)˘",
+      "headword_simple": "marawarti",
+      "pos": "n.",
+      "english": [
+        "Marawarti (on map), a small island west of Argo Island near its northern end, opposite Gurúnti."
+      ],
+      "categories": [
+        "geography",
+        "place names"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "márawı˘",
+      "headword_simple": "marawi",
+      "pos": "n.",
+      "english": [
+        "Merowe, a village on the left bank of the Nile now headquarters of Dóngola Province"
+      ],
+      "categories": [
+        "geography",
+        "place names"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "máre˘",
+      "headword_simple": "mare",
+      "pos": "n.",
+      "english": [
+        "great millet",
+        "Sorghum vulgare"
+      ],
+      "verb_forms": {
+        "present": "-rєg˘"
+      },
+      "usage_examples": [],
+      "etymology": "[BSP, 663] [RSN, §80, RBW s.v. 'âr; cp. ON nappe id., napor bread GNT s.v.; §2182]. [> Sudan Ar. مريق id. AESA s.v. Dura]",
+      "categories": [
+        "plants",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "marén˘d(ı)˘",
+      "headword_simple": "maren-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to great millet"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "máris˘",
+      "headword_simple": "maris",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§4953"
+      ],
+      "english": [
+        "small in quantity or number",
+        "scanty",
+        "little",
+        "few"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "measurement"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 155
+    },
+    {
+      "headword": "máris-",
+      "headword_simple": "maris-",
+      "english": [
+        "failing",
+        "failure",
+        "scanty",
+        "little"
+      ],
+      "object_form": "marísk(ı)˘, -ki˘",
+      "plural_form": "márısı",
+      "verb_forms": {
+        "present": "márısun"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éssı˘márısun",
+          "english": "the water is scanty."
+        },
+        {
+          "nubian": "dúngı˘márısun",
+          "english": "the money is little."
+        },
+        {
+          "nubian": "tínn˘íčči˘márısun",
+          "english": "they have little milk, lit. their milk is little."
+        }
+      ],
+      "categories": [
+        "Quantity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "máris-an-",
+      "headword_simple": "maris-an-",
+      "pos": "v.i.",
+      "english": [
+        "become scanty"
+      ],
+      "verb_forms": {
+        "present": "márisan-"
+      },
+      "categories": [
+        "Quantity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "márısaṃ-bū-",
+      "headword_simple": "marisam-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state or condition of becoming scanty"
+      ],
+      "verb_forms": {
+        "present": "márısaṃ-bū-"
+      },
+      "categories": [
+        "Quantity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "márısanɛd-āg-",
+      "headword_simple": "marisaned-ag-",
+      "pos": "v.i.",
+      "english": [
+        "be in a condition of having become scanty"
+      ],
+      "verb_forms": {
+        "present": "márısanɛd-āg-"
+      },
+      "categories": [
+        "Quantity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "marís-sēr˘",
+      "headword_simple": "maris-seer",
+      "pos": "indef. pron.",
+      "english": [
+        "a little",
+        "a few"
+      ],
+      "verb_forms": {
+        "present": "marís-sēr"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íčči˘maríssēr˘dā̂",
+          "english": "there is a little milk."
+        },
+        {
+          "nubian": "marıssḗd˘dóllan",
+          "english": "they want a little."
+        },
+        {
+          "nubian": "éssı˘marıssḗg˘éttagoran",
+          "english": "they (have) brought a little water."
+        },
+        {
+          "nubian": "ékken˘érıd˘maríssēr˘fadlērősko, šellállo˘nálkattın",
+          "english": "few hippopotami are left now; it (the h.) is seen in the cataract(s)."
+        }
+      ],
+      "categories": [
+        "Quantity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "marís-sōd˘",
+      "headword_simple": "maris-sod",
+      "pos": "adj.",
+      "english": [
+        "very small in quantity or number",
+        "very little",
+        "very few",
+        "just a little",
+        "just a few"
+      ],
+      "verb_forms": {
+        "present": "marís-sōd"
+      },
+      "usage_examples": [
+        {
+          "nubian": "maríssodun",
+          "english": "it is just a little."
+        }
+      ],
+      "categories": [
+        "Quantity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "marıssőđ-dēr˘",
+      "headword_simple": "marissod-deer",
+      "pos": "indef. pron.",
+      "english": [
+        "a very little",
+        "just a few"
+      ],
+      "verb_forms": {
+        "present": "marıssőđ-dēr"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íčči˘marıssőddḗd˘dā̂",
+          "english": "there is a very little milk."
+        },
+        {
+          "nubian": "bēr˘marıssőddḗd˘dā̂",
+          "english": "there is a very little wood."
+        },
+        {
+          "nubian": "búm˘marıssőddḗd˘dóllan",
+          "english": "they want a very little coffee."
+        },
+        {
+          "nubian": "íngurtōm˘marıssőddērséren",
+          "english": "just a few of these are good."
+        }
+      ],
+      "categories": [
+        "Quantity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "marıssókk-ır-",
+      "headword_simple": "marissokk-ir-",
+      "english": [
+        "give very little"
+      ],
+      "verb_forms": {
+        "present": "marıssókk-ır-"
+      },
+      "etymology": "< *marıssódk-ır- §568",
+      "categories": [
+        "Quantity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "marıssókkır-děn",
+      "headword_simple": "marissokkir-den",
+      "pos": "v.t.",
+      "english": [
+        "give very little to the speaker"
+      ],
+      "verb_forms": {
+        "present": "marıssókkır-děn"
+      },
+      "categories": [
+        "Quantity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "marıssókkır-tır",
+      "headword_simple": "marissokkir-tir",
+      "pos": "v.t.",
+      "english": [
+        "give very little to someone else"
+      ],
+      "verb_forms": {
+        "present": "marıssókkır-tır"
+      },
+      "categories": [
+        "Quantity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "markū́b˘",
+      "headword_simple": "markuub",
+      "pos": "n.",
+      "english": [
+        "slipper",
+        "shoe",
+        "native footwear"
+      ],
+      "verb_forms": {
+        "present": "markū́b"
+      },
+      "etymology": "[< مَرْكُوب id.]",
+      "arabic_translation": "حذاء سوداني",
+      "arabic_script": "مَرْكُوب",
+      "ipa": "/marˈkuːb/",
+      "categories": [
+        "Clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "mā́ro˘",
+      "headword_simple": "maaro",
+      "pos": "n.",
+      "english": [
+        "great millet"
+      ],
+      "verb_forms": {
+        "present": "mā́ro"
+      },
+      "usage_examples": [
+        {
+          "nubian": "S. márog˘ewírran",
+          "english": "they grow great millet."
+        }
+      ],
+      "categories": [
+        "Agriculture",
+        "Plants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "marón-d(ı)˘",
+      "headword_simple": "maron-d(i)",
+      "pos": "adj.",
+      "english": [
+        "appertaining to great millet"
+      ],
+      "verb_forms": {
+        "present": "marón-d(ı)"
+      },
+      "categories": [
+        "Agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "mắro˘",
+      "headword_simple": "maro",
+      "pos": "n.",
+      "english": [
+        "manure from old sites"
+      ],
+      "verb_forms": {
+        "present": "mắro"
+      },
+      "categories": [
+        "Agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 155
+    },
+    {
+      "headword": "mărón-d(ı)˘",
+      "headword_simple": "maron-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to manure"
+      ],
+      "arabic_translation": "متعلق بالسماد",
+      "ipa": "/maˈrondi/",
+      "categories": [
+        "agriculture",
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 155
+    },
+    {
+      "headword": "márra˘",
+      "headword_simple": "marra",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 469b d",
+        "§ 5170"
+      ],
+      "english": [
+        "time",
+        "occasion"
+      ],
+      "object_form": "-rag˘",
+      "plural_form": "-ranč(ı)˘",
+      "compounds": [
+        {
+          "form": "márra˘tóskıg˘",
+          "meaning": "three times"
+        },
+        {
+          "form": "márra˘dıgríg˘",
+          "meaning": "many times, often"
+        },
+        {
+          "form": "márra˘mıŋkottégi?",
+          "meaning": "how many times?"
+        },
+        {
+          "form": "márra˘wég˘ed˘",
+          "meaning": "(a) at once, on the same occasion; (b) all at once, suddenly"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "márra˘tóskığ˘ğómkorı˘",
+          "english": "I (have) struck him (her, it) three times."
+        },
+        {
+          "nubian": "márra˘mıŋkottén˘nókkoran?",
+          "english": "how many times did they go (have they been)?"
+        },
+        {
+          "nubian": "tókkom˘mállem˘márra˘wég˘es˘sókkemen˘",
+          "english": "don't take it all (away) at once."
+        },
+        {
+          "nubian": "ter˘márra˘wég˘et˘táğon˘",
+          "english": "(s)he (it) came suddenly."
+        }
+      ],
+      "etymology": "[ < مَرَّة id.]",
+      "arabic_translation": "مرة / زمان",
+      "arabic_script": "مَرَّة",
+      "ipa": "/ˈmarra/",
+      "categories": [
+        "time",
+        "adverbial"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 155
+    },
+    {
+      "headword": "marrağá˘",
+      "headword_simple": "marraga",
+      "pos": "n.",
+      "english": [
+        "Maragha (on map), a village on the left bank of the Nile just below Urdi"
+      ],
+      "object_form": "-áğag˘",
+      "etymology": "[ < مراغة Wallowing-place]",
+      "arabic_translation": "مراغة",
+      "arabic_script": "مراغة",
+      "ipa": "/marraˈɣa/",
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 155
+    },
+    {
+      "headword": "marragăd˘",
+      "headword_simple": "marragad",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1000",
+        "§§ 1027, 1273",
+        "§§ 2462"
+      ],
+      "english": [
+        "broth",
+        "soup",
+        "gravy"
+      ],
+      "object_form": "-ádk(ı)˘, -átk(ı)˘, -átt(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "kúsum˘marragăd˘",
+          "english": "meat broth."
+        }
+      ],
+      "etymology": "[ < مَرَقَات a pl. of مَرَقَة id. § 2397]",
+      "arabic_translation": "مرق",
+      "arabic_script": "مَرَقَة",
+      "ipa": "/marːaˈgad/",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 155
+    },
+    {
+      "headword": "˘más",
+      "headword_simple": "mas",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§ 4388",
+        "§ 4561",
+        "§§ 5858, 5911"
+      ],
+      "english": [
+        "without"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúŋgır˘más",
+          "english": "without money."
+        },
+        {
+          "nubian": "dúŋgım˘másır˘",
+          "english": "(s)he (it) is (they are) without money."
+        },
+        {
+          "nubian": "dúŋgır˘másıró?",
+          "english": "is (s)he (it), are they) without money?"
+        },
+        {
+          "nubian": "índo˘más",
+          "english": "without this (that)."
+        },
+        {
+          "nubian": "ínım˘másır˘",
+          "english": "(s)he (it) is (they are) without this (that)."
+        }
+      ],
+      "etymology": "[app. or. a noun *absence (m- neg. § 4561); ˘másır˘ *in absence]",
+      "arabic_translation": "بدون / من غير",
+      "ipa": "/mas/",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 155
+    }
+  ]
+}

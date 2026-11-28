@@ -1,0 +1,916 @@
+{
+  "page_number": 167,
+  "total_entries": 29,
+  "entries": [
+    {
+      "headword": "nalos-úwɛ",
+      "headword_simple": "nalos-uwe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4180-4",
+        "§4185",
+        "§625"
+      ],
+      "english": [
+        "call on seeing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ar˘álin˘nalosúwɛgoru˘",
+          "english": "on seeing ɛáli we called him"
+        }
+      ],
+      "categories": [
+        "perception",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 167
+    },
+    {
+      "headword": "nalos-wıdı-tá",
+      "headword_simple": "nalos-widi-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§724",
+        "§4205",
+        "§625"
+      ],
+      "english": [
+        "come back on (after) seeing"
+      ],
+      "verb_forms": {
+        "imperative": "naloswídɛta!"
+      },
+      "categories": [
+        "perception",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 167
+    },
+    {
+      "headword": "nál",
+      "headword_simple": "nal",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1350",
+        "§4696d"
+      ],
+      "english": [
+        "sole",
+        "sandal"
+      ],
+      "object_form": "nálg(ı)˘, -gi˘",
+      "plural_form": "nálı˘",
+      "etymology": "[< Sudan Ar. نعل]",
+      "arabic_translation": "نعل",
+      "arabic_script": "نعل",
+      "categories": [
+        "clothing",
+        "body parts"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 167
+    },
+    {
+      "headword": "nālé",
+      "headword_simple": "naale",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1351"
+      ],
+      "english": [
+        "curse"
+      ],
+      "verb_forms": {
+        "present": "aı˘nālérı˘"
+      },
+      "etymology": "[< Sudan Ar. نعل > لعن id. + -é]",
+      "arabic_translation": "لعن",
+      "arabic_script": "نعل",
+      "categories": [
+        "speech",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 167
+    },
+    {
+      "headword": "nálu˘",
+      "headword_simple": "nalu",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2337-8"
+      ],
+      "english": [
+        "sleep"
+      ],
+      "object_form": "-lug˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "biological processes"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 167
+    },
+    {
+      "headword": "nalu-kátt(ı)˘",
+      "headword_simple": "nalu-katti",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2534-5"
+      ],
+      "english": [
+        "addicted to sleep",
+        "lazy"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tinč(ı)˘",
+      "categories": [
+        "personality"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 167
+    },
+    {
+      "headword": "nálu-kıññ(ı)˘",
+      "headword_simple": "nalu-kinnni",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "sleepless"
+      ],
+      "categories": [
+        "biological processes"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 167
+    },
+    {
+      "headword": "nálukıññıg-ır˘",
+      "headword_simple": "nalukinnig-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§§3703",
+        "5708"
+      ],
+      "english": [
+        "cause or be sleepless"
+      ],
+      "categories": [
+        "biological processes"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 167
+    },
+    {
+      "headword": "nalun-έr˘",
+      "headword_simple": "nalun-er",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2244",
+        "§4626"
+      ],
+      "english": [
+        "sleepiness",
+        "drowsiness"
+      ],
+      "object_form": "-έrk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "âıgı˘nalunέr˘árın˘",
+          "english": "I am sleepy."
+        },
+        {
+          "nubian": "nalunέr˘âıg˘árın˘",
+          "english": "I am sleepy."
+        }
+      ],
+      "categories": [
+        "biological processes"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 167
+    },
+    {
+      "headword": "˘náman˘",
+      "headword_simple": "naman",
+      "pos": "subord.",
+      "grammar_refs": [
+        "§§4482-3",
+        "§§6194-5",
+        "§5377"
+      ],
+      "english": [
+        "till",
+        "not (till)",
+        "while",
+        "as long as"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tı r˘náman˘táram˘bókkon˘índo˘",
+          "english": "wait here till they come."
+        },
+        {
+          "nubian": "aı˘náman˘tárı˘móŋkon˘índo˘",
+          "english": "wait (pl.) here till I come."
+        },
+        {
+          "nubian": "âı˘námam˘bówwırı˘bókkon˘tεn˘... támen˘",
+          "english": "don't come while I am eating."
+        },
+        {
+          "nubian": "tírgı˘náman˘εr˘nálım˘móŋkon˘... gúñči˘",
+          "english": "watch them as long as you can see them."
+        }
+      ],
+      "etymology": "[< Sudan Ar. نامن till]",
+      "arabic_translation": "حتى",
+      "arabic_script": "نامن",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 167
+    },
+    {
+      "headword": "nár˘",
+      "headword_simple": "nar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2171a",
+        "§4750"
+      ],
+      "english": [
+        "side of river",
+        "river-bank",
+        "water-side"
+      ],
+      "object_form": "nárk(ı)˘, -ki˘",
+      "plural_form": "nárı˘",
+      "usage_examples": [
+        {
+          "nubian": "éssi˘nár˘",
+          "english": "waterside"
+        },
+        {
+          "nubian": "úrun˘ár˘",
+          "english": "river-bank"
+        }
+      ],
+      "etymology": "[= á r ˘, gá r ˘] [< á r ˘ id.; n- is the adjectival -n of the preceding word]",
+      "categories": [
+        "nature",
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 167
+    },
+    {
+      "headword": "uru-nár˘",
+      "headword_simple": "urunar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2364"
+      ],
+      "english": [
+        "river-bank"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nárro˘tép˘",
+          "english": "wait on the river-bank"
+        },
+        {
+          "nubian": "kúb˘nárro˘tébīn˘",
+          "english": "the boat waits on the bank"
+        }
+      ],
+      "ipa": "uru'nar",
+      "categories": [
+        "geography",
+        "landscape"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 167
+    },
+    {
+      "headword": "-năr˘",
+      "headword_simple": "nar",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§4304",
+        "§4305",
+        "§5858",
+        "§5859",
+        "§5860",
+        "§5874",
+        "§5875",
+        "§5876",
+        "§628b",
+        "§5369b",
+        "§677",
+        "§1786",
+        "§537",
+        "§4224",
+        "§1966",
+        "§1009",
+        "§5845"
+      ],
+      "english": [
+        "beside",
+        "by",
+        "at",
+        "at the dwelling of",
+        "with",
+        "in the possession of",
+        "to",
+        "towards",
+        "have",
+        "have got"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tágír-nār˘wórsiɡori˘",
+          "english": "I tried to find (it) at the merchant's."
+        },
+        {
+          "nubian": "ánnār˘ta!",
+          "english": "come to me!; come near!"
+        },
+        {
+          "nubian": "kánār˘nóɡriá?",
+          "english": "shall I go to his house?"
+        },
+        {
+          "nubian": "ténnār˘teleɡráfki˘ɡóm˘",
+          "english": "send him (it) a telegram."
+        },
+        {
+          "nubian": "kúšar˘búrunār˘",
+          "english": "the girl has the key."
+        },
+        {
+          "nubian": "kúšar˘ánnār˘",
+          "english": "I have the key."
+        },
+        {
+          "nubian": "kúšar˘énnār˘",
+          "english": "you have the key."
+        },
+        {
+          "nubian": "kúšar˘ténnār˘",
+          "english": "(s)he has the key."
+        },
+        {
+          "nubian": "kúšar˘ánnār˘",
+          "english": "we have the key."
+        },
+        {
+          "nubian": "kúšar˘ínnar˘",
+          "english": "you (pl.) have the key."
+        },
+        {
+          "nubian": "kúšar˘tínnar˘",
+          "english": "they have the key."
+        },
+        {
+          "nubian": "ánnar˘",
+          "english": "I have it (I've got it)."
+        },
+        {
+          "nubian": "hánu˘tínnäd˘dā˘",
+          "english": "they have the (a) donkey."
+        },
+        {
+          "nubian": "kúšar˘ánnárun˘",
+          "english": "I have the key."
+        },
+        {
+          "nubian": "kúšar˘ánnaré?",
+          "english": "have I (got) the key?"
+        },
+        {
+          "nubian": "kánd˘énnaró?",
+          "english": "have you the knife?"
+        }
+      ],
+      "etymology": "unstressed, enclitic form of nár˘ (water)side",
+      "arabic_translation": "عند, لـ",
+      "arabic_script": "عند, لـ",
+      "ipa": "năr",
+      "categories": [
+        "grammar",
+        "possession",
+        "location"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 167
+    },
+    {
+      "headword": "-när-tŏn˘",
+      "headword_simple": "nar-ton",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§713",
+        "§939",
+        "§4311",
+        "§4312",
+        "§5858",
+        "§5859",
+        "§5860",
+        "§5874",
+        "§5875",
+        "§5876",
+        "§4224",
+        "§5845",
+        "§5884"
+      ],
+      "english": [
+        "from",
+        "off"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ambábnarton˘néukori˘",
+          "english": "I (have) inherited it from my father."
+        },
+        {
+          "nubian": "ár˘inɡi˘tínnartōn˘εwirtirårkoru˘",
+          "english": "I (have) got this from them in exchange."
+        },
+        {
+          "nubian": "tén˘tóm˘mírwε!",
+          "english": "push (pl.) him (her) off me!"
+        },
+        {
+          "nubian": "ín˘ténnartōn˘",
+          "english": "this is from him (her)."
+        },
+        {
+          "nubian": "ín˘énnartónun˘",
+          "english": "this is from you."
+        },
+        {
+          "nubian": "tínnartōndé?",
+          "english": "is (s)he (it) from them?"
+        },
+        {
+          "nubian": "wắran, ánnartōn˘",
+          "english": "no, (s)he (it) is from me (us)."
+        },
+        {
+          "nubian": "ín˘ténnartōnó?",
+          "english": "is this from him (her)?"
+        }
+      ],
+      "arabic_translation": "من",
+      "ipa": "nær'ton",
+      "categories": [
+        "grammar",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 167
+    },
+    {
+      "headword": "nárd(ı)˘",
+      "headword_simple": "nardi",
+      "pos": "adj.",
+      "english": [
+        "sour",
+        "bitter",
+        "salt"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nádd(ı)˘",
+          "english": "sour, bitter, salt"
+        }
+      ],
+      "ipa": "/ˈnard(i)/",
+      "categories": [
+        "sensory"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "náwε",
+      "headword_simple": "nawe",
+      "pos": "n.",
+      "english": [
+        "Naui (on map), a village on the right bank of the Nile, about 14 miles above Handag"
+      ],
+      "verb_forms": {
+        "present": "náwεg˘, náwég˘"
+      },
+      "usage_examples": [],
+      "ipa": "/ˈnawɛ/",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "náwud˘",
+      "headword_simple": "nawud",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1202",
+        "§1154",
+        "§2171a",
+        "§2462"
+      ],
+      "english": [
+        "adze"
+      ],
+      "object_form": "nawúdk(ı)˘, -útk(ı)˘, -útt(ı)˘, -kì(n)˘, -tì(n)˘",
+      "plural_form": "náwudı˘, náuudı˘",
+      "usage_examples": [
+        {
+          "nubian": "nāuútkεm˘mérran˘",
+          "english": "they cut it with an adze"
+        }
+      ],
+      "etymology": "[< *náwıd˘ (§1202) < *nawíd˘ (§1154) < -n˘awíd˘, i.e. genitival -n + awíd˘ working (etc. s.v. áu) in some such common phrase as ánn˘awíd˘ my (sc. tool for) working taken as án˘*nawíd˘ my *tool; §2171a]",
+      "ipa": "/ˈnawud/",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "názır˘",
+      "headword_simple": "nazir",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1521"
+      ],
+      "english": [
+        "superintendent"
+      ],
+      "object_form": "názırk(ı)˘, -kì(n)˘",
+      "plural_form": "názırı˘",
+      "usage_examples": [
+        {
+          "nubian": "máháttan˘názır˘",
+          "english": "station-master"
+        }
+      ],
+      "etymology": "[< ناظر id.]",
+      "arabic_translation": "ناظر",
+      "arabic_script": "ناظر",
+      "ipa": "/ˈnaːzˤir/",
+      "categories": [
+        "occupations",
+        "people"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "náfεs˘",
+      "headword_simple": "nafes",
+      "pos": "n.",
+      "english": [
+        "breath"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "néfεs˘",
+          "english": "breath"
+        }
+      ],
+      "arabic_translation": "نفس",
+      "ipa": "/ˈnafɛs/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "náfıs˘",
+      "headword_simple": "nafis",
+      "pos": "n.",
+      "english": [
+        "spirit",
+        "self"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "néfıs˘",
+          "english": "spirit, self"
+        }
+      ],
+      "ipa": "/ˈnafis/",
+      "categories": [
+        "human"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "nāhár˘",
+      "headword_simple": "nahar",
+      "pos": "n.",
+      "english": [
+        "day"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nahár˘",
+          "english": "day"
+        }
+      ],
+      "arabic_translation": "نهار",
+      "ipa": "/naːˈhar/",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "nébεd˘",
+      "headword_simple": "nebed",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1014",
+        "§2462"
+      ],
+      "english": [
+        "cream"
+      ],
+      "object_form": "nebédk(ı)˘, -étk(ı)˘, -étt(ı)˘, -kì(n)˘, -tì(n)˘",
+      "verb_forms": {
+        "present": "némεd˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íććın˘nébεd˘",
+          "english": "cream of milk"
+        },
+        {
+          "nubian": "míssın˘nébεd˘",
+          "english": "rheum of the eye, mucous discharge of the eye"
+        }
+      ],
+      "ipa": "/ˈnɛbɛd/",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "nébı˘",
+      "headword_simple": "nebi",
+      "pos": "n.",
+      "english": [
+        "prophet"
+      ],
+      "object_form": "-bíg˘",
+      "plural_form": "nebínč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "nébı-wēr˘sınnárr˘ımbelóskon˘",
+          "english": "a prophet has arisen in Sennár"
+        }
+      ],
+      "etymology": "(cp. εnnébı˘) [< نبي id.]",
+      "arabic_translation": "نبي",
+      "arabic_script": "نبي",
+      "ipa": "/ˈnɛbi/",
+      "categories": [
+        "religion",
+        "people"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "nebíd˘",
+      "headword_simple": "nebid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462",
+        "§4696b"
+      ],
+      "english": [
+        "wine (description of manufacture AZN s.v.)"
+      ],
+      "object_form": "-bídk(ı)˘, -bítk(ı)˘, -bítt(ı)˘, -kì(n)˘, -tì(n)˘",
+      "usage_examples": [
+        {
+          "nubian": "énčı˘nebíttı˘béntırtōn˘āuran˘",
+          "english": "the women make wine from dates"
+        }
+      ],
+      "etymology": "[Ar. نبيد id.]",
+      "arabic_translation": "نبيذ",
+      "arabic_script": "نبيذ",
+      "ipa": "/nɛˈbiːd/",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "néd˘",
+      "headword_simple": "ned",
+      "pos": "n.",
+      "grammar_refs": [
+        "§129",
+        "§2462",
+        "§§2545 ff."
+      ],
+      "english": [
+        "tongue"
+      ],
+      "object_form": "nédk(ı)˘, nétk(ı)˘, nétt(ı)˘, -kì(n)˘, -tì(n)˘",
+      "plural_form": "nédı˘",
+      "usage_examples": [
+        {
+          "nubian": "nédn-d(ı)˘",
+          "english": "appertaining to the tongue, tongue's, lingual"
+        }
+      ],
+      "etymology": "[RSN, §129]",
+      "ipa": "/nɛd/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "nεd-nosó-kōl˘",
+      "headword_simple": "ned-noso-kol",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2578"
+      ],
+      "english": [
+        "impudent",
+        "insolent in speech"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nεd-nosó-kōl˘",
+          "english": "lit. having a long (-nosó-) tongue"
+        }
+      ],
+      "ipa": "/nɛd nɔˈsoː ˌkoːl/",
+      "categories": [
+        "personality"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "nεdmé˘",
+      "headword_simple": "nedme",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3616",
+        "§625"
+      ],
+      "english": [
+        "regret",
+        "be sorry about",
+        "repent of"
+      ],
+      "verb_forms": {
+        "present": "āı˘nεdmérı˘; perf. āı˘nεdmégorı"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āı˘íng˘áusın˘nεdmérı˘",
+          "english": "I regret that I did this (that)"
+        }
+      ],
+      "etymology": "[Ar. ندم id. or نادم repentant + -é- §3616]",
+      "arabic_translation": "ندم",
+      "arabic_script": "ندم / نادم",
+      "ipa": "/nɛdˈmɛ/",
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "nεdmérar˘",
+      "headword_simple": "nedmerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2207",
+        "§§2256ff.",
+        "2260"
+      ],
+      "english": [
+        "regret",
+        "repentance"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nεdmĕříd˘",
+          "english": "regret, repentance"
+        }
+      ],
+      "ipa": "/nɛdˈmɛrar/",
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 167
+    },
+    {
+      "headword": "nεdmé-bū-˘",
+      "headword_simple": "nedme-bu",
+      "pos": "v.i. stat. / v.t. stat.",
+      "grammar_refs": [
+        "§3934"
+      ],
+      "english": [
+        "be in a regretted state"
+      ],
+      "ipa": "/nɛdˈmɛ buː/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 167
+    }
+  ]
+}

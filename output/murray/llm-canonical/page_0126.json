@@ -1,0 +1,541 @@
+{
+  "book_page_number": 78,
+  "letter_section": "J",
+  "entries": [
+    {
+      "headword": "iya",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "iya"
+        },
+        {
+          "dialect": "K",
+          "form": "iyo"
+        },
+        {
+          "dialect": "K",
+          "form": "iyōyō"
+        }
+      ],
+      "english": [
+        "my mother"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "ēn",
+          "meaning": "mother"
+        }
+      ],
+      "arabic_translation": "أمي",
+      "arabic_script": "أمي",
+      "ipa": "/ˈi.ja/",
+      "simple_roman": "iya",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "i",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "iya mán-ga ā-tir. = My mother gave me bread."
+    },
+    {
+      "headword": "īyi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "īyi"
+        },
+        {
+          "dialect": "M",
+          "form": "īi"
+        },
+        {
+          "dialect": "KD",
+          "form": "ēye"
+        },
+        {
+          "dialect": "KD",
+          "form": "eiyē"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ē-r"
+        }
+      ],
+      "english": [
+        "neck"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "eiyē",
+          "meaning": "neck"
+        }
+      ],
+      "arabic_translation": "عنق",
+      "arabic_script": "عنق",
+      "ipa": "/ˈiː.ji/",
+      "simple_roman": "iiyi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay ēye-gi ǧāb-ri. = I touch the neck."
+    },
+    {
+      "headword": "īyi-n",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "īyi-n"
+        },
+        {
+          "dialect": "KD",
+          "form": "ī-n"
+        },
+        {
+          "dialect": "M",
+          "form": "īy-on"
+        },
+        {
+          "dialect": "ON",
+          "form": "exono"
+        },
+        {
+          "dialect": "Dai",
+          "form": "oin"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "wēnū"
+        }
+      ],
+      "english": [
+        "right",
+        "right side"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Copt. ϣⲱⲁⲗⲗ",
+          "meaning": "right side"
+        },
+        {
+          "language": "Central African",
+          "form": "Zagl. iggi",
+          "meaning": "right"
+        }
+      ],
+      "arabic_translation": "يمين",
+      "arabic_script": "يمين",
+      "ipa": "/ˈiː.jin/",
+      "simple_roman": "iiyin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "īyi-n ēki-r kōn-ir. = It is on the right side."
+    },
+    {
+      "headword": "-j",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-j"
+        },
+        {
+          "dialect": "KDM",
+          "form": "-ij"
+        },
+        {
+          "dialect": "KDM",
+          "form": "-č"
+        }
+      ],
+      "english": [
+        "intensive suffix",
+        "intransitive suffix"
+      ],
+      "usage_examples": [
+        "báš-ij tear to pieces",
+        "sám-ij be ashamed of oneself"
+      ],
+      "cognates": [
+        {
+          "language": "Causative",
+          "form": "Kafa -j",
+          "meaning": "causative/reflexive"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Ba. -ja",
+          "meaning": "intensive"
+        }
+      ],
+      "arabic_translation": "لاحقة توقيد للفعل",
+      "arabic_script": "لاحقة توكيد",
+      "simple_roman": "j",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jāb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jāb"
+        }
+      ],
+      "english": [
+        "touch",
+        "handle",
+        "stroke",
+        "rub"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Som. dab",
+          "meaning": "touch"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Di. tap",
+          "meaning": "handle"
+        }
+      ],
+      "arabic_translation": "لمس",
+      "arabic_script": "لمس",
+      "ipa": "/jaːb/",
+      "simple_roman": "jaab",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay ēn-gi jāb-ri. = I touch you."
+    },
+    {
+      "headword": "jāb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "jāb"
+        }
+      ],
+      "english": [
+        "compress",
+        "pack tightly"
+      ],
+      "variant_forms": [
+        "jāb-kir",
+        "jābi-tōgu"
+      ],
+      "usage_examples": [
+        "jāb-kir iskir pack together",
+        "jābi-tōgu sit down and be quiet!"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḍabb",
+          "meaning": "hold in one's grasp tightly"
+        }
+      ],
+      "arabic_translation": "ضغط",
+      "arabic_script": "رص",
+      "simple_roman": "jaab",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jāb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jāb"
+        }
+      ],
+      "english": [
+        "cook",
+        "fry"
+      ],
+      "usage_examples": [
+        "kārē-gi jābi-kiru fry fish!"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "Di. ňop",
+          "meaning": "cook"
+        }
+      ],
+      "arabic_translation": "طبخ",
+      "arabic_script": "طبخ",
+      "ipa": "/jaːb/",
+      "simple_roman": "jaab",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kārē-gi jābi-kiru! = Fry the fish!"
+    },
+    {
+      "headword": "jāba(d)",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jāba(d)"
+        },
+        {
+          "dialect": "K",
+          "form": "jabə"
+        }
+      ],
+      "english": [
+        "hip"
+      ],
+      "variant_forms": [
+        "jáb-deg"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḡanb",
+          "meaning": "side/hip"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Bil. danbí",
+          "meaning": "hip"
+        }
+      ],
+      "arabic_translation": "ورك",
+      "arabic_script": "ورك",
+      "simple_roman": "jaabad",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jabas",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "jabas"
+        },
+        {
+          "dialect": "M",
+          "form": "ńibis"
+        }
+      ],
+      "english": [
+        "pus from sore eyes"
+      ],
+      "arabic_translation": "غمص العين",
+      "arabic_script": "غمص",
+      "ipa": "/ja.bas/",
+      "simple_roman": "jabas",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jābi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jābi"
+        }
+      ],
+      "english": [
+        "canal"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḡubb",
+          "meaning": "well, ditch"
+        }
+      ],
+      "arabic_translation": "قناة",
+      "arabic_script": "قناة",
+      "simple_roman": "jaabi",
+      "categories": [
+        "water",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jabí",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jabí"
+        }
+      ],
+      "english": [
+        "stud goat"
+      ],
+      "variant_forms": [
+        "mógor jabí"
+      ],
+      "arabic_translation": "تيس",
+      "arabic_script": "تيس",
+      "ipa": "/ja.ˈbi/",
+      "simple_roman": "jabi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jab-ir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jab-ir"
+        }
+      ],
+      "english": [
+        "watch intently",
+        "spy",
+        "peep round a corner",
+        "deceive"
+      ],
+      "usage_examples": [
+        "wěl ūlug-ki jabir-ed-āgin the dog pricks up his ears",
+        "er-kanē-kōnī-gi āg-jabir-ri I spy on the bridal pair",
+        "wičir-gi jabir-kāg hold a stick behind one's back"
+      ],
+      "arabic_translation": "تجسس",
+      "arabic_script": "تجسس",
+      "simple_roman": "jab-ir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jād",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jād"
+        },
+        {
+          "dialect": "D",
+          "form": "jādd"
+        }
+      ],
+      "english": [
+        "suck"
+      ],
+      "variant_forms": [
+        "jāddi-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. kaɖ",
+          "meaning": "suck"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Ga. hod",
+          "meaning": "suck"
+        }
+      ],
+      "arabic_translation": "رضع",
+      "arabic_script": "رضع",
+      "ipa": "/jaːd/",
+      "simple_roman": "jaad",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jāddi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "jāddi"
+        },
+        {
+          "dialect": "KD",
+          "form": "jat"
+        },
+        {
+          "dialect": "K",
+          "form": "jéde"
+        }
+      ],
+      "english": [
+        "natron"
+      ],
+      "arabic_translation": "نطرون",
+      "arabic_script": "نطرون",
+      "ipa": "/ˈjaːd.di/",
+      "simple_roman": "jaaddi",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 78 under letter J. Includes phonetic variations and loanword indicators for terms like 'jābi' and 'jāba(d)'."
+}

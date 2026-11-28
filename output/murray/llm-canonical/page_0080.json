@@ -1,0 +1,504 @@
+{
+  "book_page_number": 32,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "dās",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dās"
+        }
+      ],
+      "english": [
+        "be hoarse",
+        "husky"
+      ],
+      "usage_examples": [
+        "dās-bū be hoarse, husky."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḍazz",
+          "meaning": "speak indistinctly"
+        }
+      ],
+      "arabic_translation": "بُحَّ",
+      "arabic_script": "بحة",
+      "ipa": "/ˈdaːs/",
+      "simple_roman": "daas",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ay dās-bū-re. = I am hoarse."
+    },
+    {
+      "headword": "datt",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "datt"
+        }
+      ],
+      "english": [
+        "hop",
+        "skip"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "naṭṭ",
+          "meaning": "jump"
+        }
+      ],
+      "arabic_translation": "يقفز",
+      "arabic_script": "قفز",
+      "ipa": "/ˈdat/",
+      "simple_roman": "datt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kade-g datti-re. = I skip on the ground."
+    },
+    {
+      "headword": "dau",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dau"
+        },
+        {
+          "dialect": "KD",
+          "form": "dog"
+        }
+      ],
+      "english": [
+        "kiss"
+      ],
+      "cognates": [
+        {
+          "language": "Old Nubian",
+          "form": "دائ-دفا",
+          "meaning": "become friendly"
+        }
+      ],
+      "arabic_translation": "قبّل",
+      "arabic_script": "قبلة",
+      "ipa": "/ˈdaw/",
+      "simple_roman": "dau",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tōd-ka dau-re. = I kiss the boy."
+    },
+    {
+      "headword": "daw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "daw"
+        }
+      ],
+      "english": [
+        "touch",
+        "handle"
+      ],
+      "arabic_translation": "لمس",
+      "arabic_script": "لمس",
+      "ipa": "/ˈdaw/",
+      "simple_roman": "daw",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ind-ga daw-re. = I handle the cloth."
+    },
+    {
+      "headword": "dāwa",
+      "pos": "s.",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "dāwa"
+        }
+      ],
+      "english": [
+        "thing",
+        "affair"
+      ],
+      "usage_examples": [
+        "ai dāwa kō-menim adīni barē-r K. I had nothing to do with these people."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "da'wa-t",
+          "meaning": "claim, call"
+        }
+      ],
+      "arabic_translation": "أمر",
+      "arabic_script": "شيء",
+      "ipa": "/ˈdaː.wa/",
+      "simple_roman": "daawa",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ai dāwa kō-menim adīni barē-r. = I had nothing to do with these people."
+    },
+    {
+      "headword": "dawas",
+      "pos": "s.",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dawas"
+        }
+      ],
+      "english": [
+        "footstool"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "dūs",
+          "meaning": "tread under foot"
+        }
+      ],
+      "arabic_translation": "مسند للقدم",
+      "arabic_script": "مسند للقدم",
+      "ipa": "/ˈda.was/",
+      "simple_roman": "dawas",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "dawas-ka tókka-r kō-re. = I have a footstool under the bed."
+    },
+    {
+      "headword": "dawi",
+      "pos": "s.",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dawi"
+        }
+      ],
+      "english": [
+        "light"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḍau'",
+          "meaning": "light"
+        }
+      ],
+      "arabic_translation": "ضوء",
+      "arabic_script": "ضوء",
+      "ipa": "/ˈda.wi/",
+      "simple_roman": "dawi",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "mashil-na dawi. = The light of the sun."
+    },
+    {
+      "headword": "dáwi",
+      "pos": "s.",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dáwi"
+        },
+        {
+          "dialect": "M",
+          "form": "dau"
+        },
+        {
+          "dialect": "ON",
+          "form": "دائ"
+        }
+      ],
+      "english": [
+        "way",
+        "road"
+      ],
+      "variant_forms": [
+        "daw-īdi"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Somali dau",
+          "meaning": "road"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Bagirmi dobu",
+          "meaning": "road"
+        }
+      ],
+      "arabic_translation": "طريق",
+      "arabic_script": "طريق",
+      "ipa": "/ˈda.wi/",
+      "simple_roman": "dawi",
+      "categories": [
+        "place",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dáwi-l on-na. = The road is long."
+    },
+    {
+      "headword": "dáwil",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dáwil"
+        },
+        {
+          "dialect": "M",
+          "form": "dábal"
+        }
+      ],
+      "english": [
+        "roll up"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "daul",
+          "meaning": "rotation/circulation"
+        }
+      ],
+      "arabic_translation": "لف",
+      "arabic_script": "لف",
+      "ipa": "/ˈda.wil/",
+      "simple_roman": "dawil",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ind-ga dáwil-le. = Roll up the cloth."
+    },
+    {
+      "headword": "dawū-r",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dawū-r"
+        },
+        {
+          "dialect": "M",
+          "form": "dawi-r"
+        },
+        {
+          "dialect": "ON",
+          "form": "دائى"
+        },
+        {
+          "dialect": "KD",
+          "form": "dū-l"
+        }
+      ],
+      "english": [
+        "great",
+        "old"
+      ],
+      "variant_forms": [
+        "dawu-ń",
+        "dawir-ań",
+        "dawu-gid"
+      ],
+      "arabic_translation": "كبير",
+      "arabic_script": "كبير",
+      "ipa": "/daˈwuːr/",
+      "simple_roman": "dawuur",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id dawū-r-re. = The man is old."
+    },
+    {
+      "headword": "-dē",
+      "pos": "particle",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-dē"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ḍe"
+        }
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "usage_examples": [
+        "min-dē for min-rē",
+        "ted-dē for ter-rē"
+      ],
+      "arabic_translation": "أداة استفهام",
+      "arabic_script": "أداة استفهام",
+      "ipa": "/deː/",
+      "simple_roman": "dee",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "min-dē? = What is it?"
+    },
+    {
+      "headword": "ded",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ded"
+        }
+      ],
+      "english": [
+        "gather"
+      ],
+      "arabic_translation": "جمع",
+      "arabic_script": "جمع",
+      "ipa": "/ded/",
+      "simple_roman": "ded",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ti-ga ded-re. = I gather the stones."
+    },
+    {
+      "headword": "dēfān",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dēfān"
+        }
+      ],
+      "english": [
+        "until"
+      ],
+      "arabic_translation": "حتى",
+      "arabic_script": "حتى",
+      "ipa": "/deːˈfaːn/",
+      "simple_roman": "deefaan",
+      "categories": [
+        "time",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "dūe-fā-mini",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "deg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "deg"
+        },
+        {
+          "dialect": "K",
+          "form": "dig"
+        },
+        {
+          "dialect": "D",
+          "form": "dokk"
+        }
+      ],
+      "english": [
+        "stick to",
+        "adhere to",
+        "be fastened",
+        "be moored",
+        "land"
+      ],
+      "variant_forms": [
+        "deg-ir",
+        "dég-ač",
+        "díg-ir",
+        "digir-ti",
+        "digdig"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Somali deg",
+          "meaning": "stay, land"
+        },
+        {
+          "language": "Hausa",
+          "form": "tanke",
+          "meaning": "bind"
+        }
+      ],
+      "arabic_translation": "ربط",
+      "arabic_script": "التصق",
+      "ipa": "/deg/",
+      "simple_roman": "deg",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kub-il deg-re. = The boat is moored."
+    }
+  ],
+  "extraction_notes": "Extracted from page 32. Key grammatical particles and verbs relating to physical attachment/movement were highlighted. Note the distinction between 'dawi' (Arabic loan for light) and 'dáwi' (indigenous word for road)."
+}

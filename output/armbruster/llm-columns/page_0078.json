@@ -1,0 +1,918 @@
+{
+  "page_number": 78,
+  "total_entries": 38,
+  "entries": [
+    {
+      "headword": "étta- (continued)",
+      "headword_simple": "etta",
+      "pos": "v.t.",
+      "english": [
+        "bring",
+        "fetch",
+        "hand",
+        "give"
+      ],
+      "verb_forms": {
+        "present": "éttar"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āi˘εttǎróskori",
+          "english": "def. perf. [I brought]"
+        },
+        {
+          "nubian": "sáig˘éttari?",
+          "english": "which am I to (shall I) bring?"
+        },
+        {
+          "nubian": "ékkenε˘béttari",
+          "english": "I shall bring him (her, it, them, some) now."
+        },
+        {
+          "nubian": "saíttı˘nírε˘béttā?",
+          "english": "who will fetch Sa'íd?"
+        },
+        {
+          "nubian": "kól˘bitán",
+          "english": "he'll come by himself."
+        },
+        {
+          "nubian": "íngı˘n˘εttǎgó?",
+          "english": "who brought this (person, thing)?"
+        },
+        {
+          "nubian": "āi˘εttǎgori",
+          "english": "I did."
+        },
+        {
+          "nubian": "íngı˘ténnartōn˘étta",
+          "english": "bring this back from him (her)."
+        },
+        {
+          "nubian": "íng˘étta",
+          "english": "hand me that."
+        },
+        {
+          "nubian": "āi˘bústar˘nóggūri, ǧawábıg˘étta",
+          "english": "I am going to the post, give (me) the letters (for it)."
+        },
+        {
+          "nubian": "íng˘éttāl˘sáiré?",
+          "english": "where is the bringer of ((s)he that brings) this?"
+        },
+        {
+          "nubian": "íng˘éttarél˘sέ?",
+          "english": "where is (s)he that brought this?"
+        },
+        {
+          "nubian": "íng˘éttarɛl˘nókkoná?",
+          "english": "has (s)he that brought this gone?"
+        },
+        {
+          "nubian": "ettarélgı˘tέban",
+          "english": "let the one that brought it (them) wait."
+        },
+        {
+          "nubian": "sāmıl˘ékkı˘dúng˘énnar˘dálg˘éttar έ",
+          "english": "the chief says that you are to bring what money you have."
+        },
+        {
+          "nubian": "εr˘ánn˘īllār˘míng˘ettǎgōn˘έ?",
+          "english": "(s)he asks 'what have you brought for me?'"
+        },
+        {
+          "nubian": "āi˘εttǎgori˘dǎmun",
+          "english": "I haven't brought anything."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "εttārar",
+      "headword_simple": "ettarar",
+      "pos": "n.",
+      "english": [
+        "bringing",
+        "fetching"
+      ],
+      "verb_forms": {
+        "participle": "εttārid"
+      },
+      "usage_examples": [],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "εttǎr-an",
+      "headword_simple": "ettar-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to bring",
+        "let bring"
+      ],
+      "verb_forms": {
+        "present": "εttǎran"
+      },
+      "usage_examples": [],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "éttar-an",
+      "headword_simple": "ettar-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to bring",
+        "let bring"
+      ],
+      "verb_forms": {
+        "present": "éttaran"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ahmétk˘ettarándiá?",
+          "english": "shall I tell Ahmad to bring him (her, it, them)?"
+        },
+        {
+          "nubian": "dúngıg˘éttawan",
+          "english": "let them bring the money."
+        }
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "εtta-bǎǧ",
+      "headword_simple": "etta-baǧ",
+      "pos": "v.t.",
+      "english": [
+        "write after bringing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "índ˘árōr˘ettabǎč",
+          "english": "bring (it) here and write (it) in the light."
+        }
+      ],
+      "categories": [
+        "compounds"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "étta-děn",
+      "headword_simple": "etta-den",
+      "pos": "v.t.",
+      "english": [
+        "give after bringing",
+        "bring to the speaker",
+        "bring for the speaker"
+      ],
+      "verb_forms": {
+        "imperative": "éttaděn!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éssı˘toddέg˘éttádēn",
+          "english": "bring me a little water."
+        }
+      ],
+      "categories": [
+        "compounds"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "εttǎr-εg-ăǧ-",
+      "headword_simple": "ettar-eg-aǧ-",
+      "pos": "v.t.",
+      "english": [
+        "be about to bring"
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "εttǎr-ε-dól-",
+      "headword_simple": "ettar-e-dol-",
+      "pos": "v.t.",
+      "english": [
+        "be about to bring"
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "εttǎr-ε-mǎ-",
+      "headword_simple": "ettar-e-ma-",
+      "pos": "v.t.",
+      "english": [
+        "become unable to bring"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "εttǎr-ε-nóg-",
+      "headword_simple": "ettar-e-nog-",
+      "pos": "v.t.",
+      "english": [
+        "go to fetch"
+      ],
+      "categories": [
+        "compounds"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "εttǎr-ε-nóg-bǔ-",
+      "headword_simple": "ettar-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "english": [
+        "be going to fetch",
+        "be on one's way to fetch"
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "εttǎrɛd-ǎǧ-",
+      "headword_simple": "ettared-aǧ-",
+      "pos": "v.t.",
+      "english": [
+        "be in the position of having brought"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ar˘íngı˘búgartōn˘εttaredǎgru",
+          "english": "we have brought this from Omdurmán."
+        }
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 78
+    },
+    {
+      "headword": "ettăros-tá",
+      "headword_simple": "ettaros-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§714",
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "come after fetching",
+        "come bringing"
+      ],
+      "verb_forms": {
+        "present": "-ottá-ostá-ozgı-oggı-"
+      },
+      "arabic_translation": "يأتي بشيء",
+      "ipa": "/etːarostá/",
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 78
+    },
+    {
+      "headword": "ettǎrostǎr-an",
+      "headword_simple": "ettarostar-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890",
+        "3899",
+        "3905"
+      ],
+      "english": [
+        "tell to come after fetching",
+        "let come after fetching"
+      ],
+      "verb_forms": {
+        "present": "-ottǎr-"
+      },
+      "arabic_translation": "يطلب إحضار شيء",
+      "ipa": "/etːarostaran/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 78
+    },
+    {
+      "headword": "ettăros-wídε",
+      "headword_simple": "ettaros-wide",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§724",
+        "§§4180-4",
+        "§4185",
+        "§5369b",
+        "§5083"
+      ],
+      "english": [
+        "go back again after bringing"
+      ],
+      "verb_forms": {
+        "present": "-owwí- -osgıwí- -ozgı- -oggı- -wıdέ -wᵘdέ"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âı˘ettarowwıdέrı",
+          "english": "I'll bring him (her, it, them) and go back."
+        },
+        {
+          "nubian": "ğawábk˘ettarowwudέgô",
+          "english": "after bringing the letter (s)he went back."
+        }
+      ],
+      "arabic_translation": "يعود بشيء",
+      "ipa": "/etːaroswidɛ/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 78
+    },
+    {
+      "headword": "étta-tɪr",
+      "headword_simple": "etta-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§1532",
+        "1557",
+        "§4000"
+      ],
+      "english": [
+        "after bringing give (to other than the speaker)",
+        "bring to or for (other than the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éssı˘toddέg˘éttátɪr",
+          "english": "bring him (her, it) a little water."
+        }
+      ],
+      "arabic_translation": "يحضر ويعطي لشخص آخر",
+      "ipa": "/étːatɪr/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 78
+    },
+    {
+      "headword": "ettágong-ɪr",
+      "headword_simple": "ettagong-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3695"
+      ],
+      "english": [
+        "cause or allow to have brought"
+      ],
+      "verb_forms": {
+        "present": "ettágongıddi"
+      },
+      "arabic_translation": "يتسبب أو يسمح بالإحضار",
+      "ipa": "/etːaɡoŋɡir/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 78
+    },
+    {
+      "headword": "-εd",
+      "headword_simple": "-ed",
+      "pos": "particle",
+      "grammar_refs": [
+        "§§3789ff.",
+        "§4193",
+        "§624"
+      ],
+      "english": [
+        "forms a definitive conjugation"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wέlgı˘šūgonnókkoran",
+          "english": "after driving off the dog they went (away)."
+        },
+        {
+          "nubian": "wέlgı˘šūgennókkoran",
+          "english": "they went (away) driving the dog off with them."
+        }
+      ],
+      "arabic_translation": "لاحقة تصريفية",
+      "ipa": "/ed/",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 78
+    },
+    {
+      "headword": "-εd",
+      "headword_simple": "-ed",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§469",
+        "§966",
+        "§§4341-4",
+        "§4287",
+        "§5706",
+        "§§5858-60"
+      ],
+      "english": [
+        "with",
+        "by",
+        "according to",
+        "for",
+        "at",
+        "together with",
+        "because of",
+        "on account of",
+        "out of",
+        "from",
+        "on",
+        "in",
+        "towards"
+      ],
+      "compounds": [
+        {
+          "form": "-εt˘",
+          "meaning": "may imply predication"
+        },
+        {
+          "form": "-έ˘",
+          "meaning": "may imply predication"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kušárkεk˘kóbbūn",
+          "english": "it is locked, lit. it is (has been) shut with (by means of) a key."
+        },
+        {
+          "nubian": "íŋgı˘míŋgεm˘mέrrı?",
+          "english": "what shall I cut this with?"
+        },
+        {
+          "nubian": "jă˘kándıgej˘jă˘kısórkέ",
+          "english": "either with a knife or with scissors."
+        },
+        {
+          "nubian": "márεk˘kέlagεd˘ǎskoran",
+          "english": "they (have) ascertained the amount of millet with a measure."
+        },
+        {
+          "nubian": "ulúkkεg˘gığırkáttımunan, soríñgεg˘gığırkáttıran",
+          "english": "they are not perceived by the ear, they are perceived by the nose."
+        },
+        {
+          "nubian": "élım˘tέnn˘έuget˘tóğın",
+          "english": "the crocodile lashes with its tail."
+        },
+        {
+          "nubian": "túpkεd˘ăğğóñrandé?",
+          "english": "are they building in brick?"
+        }
+      ],
+      "etymology": "[stereotyped form of έd take, so originally taking (λαβών, ἔχων) as means or instrument, as method, as price or rate, as cause, as companion or accompaniment, as position or direction.]",
+      "arabic_translation": "بواسطة / مع",
+      "ipa": "/ed/",
+      "categories": [
+        "grammar",
+        "postpositions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 78
+    },
+    {
+      "headword": "éssigɛm˘míssegōn",
+      "headword_simple": "essigemmissegon",
+      "grammar_refs": [
+        "§600"
+      ],
+      "english": [
+        "(s)he (has) sprinkled it with water"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éssigɛm˘míssegōn",
+          "english": "(s)he (has) sprinkled it with water."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "telegráfkew˘wḗtīr",
+      "headword_simple": "telegrafkewwetir",
+      "grammar_refs": [
+        "§718"
+      ],
+      "english": [
+        "inform him (her) by telegram"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "telegráfkew˘wḗtīr",
+          "english": "inform him (her) by telegram."
+        }
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "siwíttēb˘bḗkattigoran",
+      "headword_simple": "siwittebbekattigoran",
+      "grammar_refs": [
+        "§518"
+      ],
+      "english": [
+        "they fell",
+        "they were killed by the sword"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "siwíttēb˘bḗkattigoran",
+          "english": "they fell (lit. were killed) by the sword."
+        }
+      ],
+      "categories": [
+        "warfare"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "diárkēh˘hukmḗgon",
+      "headword_simple": "diarkehukmegon",
+      "grammar_refs": [
+        "§558"
+      ],
+      "english": [
+        "he (has) sentenced him to death"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "diárkēh˘hukmḗgon",
+          "english": "he (has) sentenced him to (lit. with) death."
+        }
+      ],
+      "arabic_translation": "حكم عليه بالموت",
+      "arabic_script": "حَكَمَ عَلَيْهِ بِالْمَوْتِ",
+      "categories": [
+        "legal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "gezázīk˘kúlugeš˘šúkkosīr",
+      "headword_simple": "gezazikkulugessukkosir",
+      "grammar_refs": [
+        "§694",
+        "§4696d"
+      ],
+      "english": [
+        "wash the bottles out with stones"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gezázīk˘kúlugeš˘šúkkosīr",
+          "english": "wash the bottles out with stones, sc. shaking stones and water in them."
+        }
+      ],
+      "categories": [
+        "household"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "máror˘rahā́īgɛn˘nórran",
+      "headword_simple": "marorrahaiigennorran",
+      "grammar_refs": [
+        "§669",
+        "§624"
+      ],
+      "english": [
+        "they grind the millet in a hand-mill"
+      ],
+      "categories": [
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "síğam˘míngek˘káččīran",
+      "headword_simple": "sigammingekkacciran",
+      "grammar_refs": [
+        "§601",
+        "§568"
+      ],
+      "english": [
+        "what do they play síğa with?"
+      ],
+      "categories": [
+        "games"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "jā˘korótkɛd˘jā˘kámlīn˘túrkɛt",
+      "headword_simple": "jakorotkedjakamlinturket",
+      "english": [
+        "either with pebbles or with camels' dung"
+      ],
+      "categories": [
+        "materials"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "síğaw˘wḗl˘arrekeimískɛk˘káččīran",
+      "headword_simple": "sigawwelarrekeimiskekkacciran",
+      "grammar_refs": [
+        "§719",
+        "§568"
+      ],
+      "english": [
+        "they play síğa with 24 pieces"
+      ],
+      "categories": [
+        "games"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "úrub˘bumúkkīran",
+      "headword_simple": "urubbumukkiran",
+      "grammar_refs": [
+        "§519"
+      ],
+      "english": [
+        "they will cross the river"
+      ],
+      "categories": [
+        "travel"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "āl˘káčkeb˘bīğúrī",
+      "headword_simple": "alkackebbiğuri",
+      "grammar_refs": [
+        "§518"
+      ],
+      "english": [
+        "I shall travel on horseback",
+        "I shall go for a ride"
+      ],
+      "categories": [
+        "travel"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "ter˘kámgɛt˘tā́gon",
+      "headword_simple": "terkamget tagon",
+      "english": [
+        "(s)he came by camel"
+      ],
+      "categories": [
+        "travel"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "hánuigɛn˘nogóskoran",
+      "headword_simple": "hanuigennogoskoran",
+      "grammar_refs": [
+        "§624"
+      ],
+      "english": [
+        "they have gone on donkeys"
+      ],
+      "categories": [
+        "travel"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "ténn˘óssigɛn˘nógīn",
+      "headword_simple": "tennossigennogin",
+      "grammar_refs": [
+        "§624"
+      ],
+      "english": [
+        "(s)he goes on foot"
+      ],
+      "categories": [
+        "travel"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "ğawā́pk˘ālígɛd˘īšíŋkori",
+      "headword_simple": "ğawápkaligedisinkori",
+      "english": [
+        "I (have) sent the letter by Ali"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "íččīk˘kébɛgɛn˘níran",
+      "headword_simple": "iccikkebegenniran",
+      "grammar_refs": [
+        "§624"
+      ],
+      "english": [
+        "they drink the milk from the gourd"
+      ],
+      "categories": [
+        "food",
+        "daily life"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "íŋgɛm˘mḗr",
+      "headword_simple": "ingemmer",
+      "grammar_refs": [
+        "§600"
+      ],
+      "english": [
+        "cut it with this"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "mám˘bā́pkɛb˘bḗlkō",
+      "headword_simple": "mambapkebbbelko",
+      "grammar_refs": [
+        "§518"
+      ],
+      "english": [
+        "(s)he came out by that door",
+        "(s)he went out by that other door"
+      ],
+      "categories": [
+        "travel",
+        "building"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    },
+    {
+      "headword": "ín˘darúpkɛd˘egéttīré?",
+      "headword_simple": "indarupkedegettire",
+      "english": [
+        "is this the nearest way?",
+        "by this path is it near?"
+      ],
+      "categories": [
+        "travel",
+        "questions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 78
+    }
+  ]
+}

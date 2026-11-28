@@ -1,0 +1,743 @@
+{
+  "book_page_number": 14,
+  "letter_section": "a",
+  "entries": [
+    {
+      "headword": "arraïh-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "arraïh-ē"
+        }
+      ],
+      "english": [
+        "please",
+        "make contented"
+      ],
+      "usage_examples": [
+        "in aigi arraïhēn that pleases me.",
+        "newérti-gi arraïhē-munum you are sulky."
+      ],
+      "cognates": [],
+      "arabic_translation": "أرضى",
+      "arabic_script": "أرضى",
+      "ipa": "/arˈra.i.heː/",
+      "simple_roman": "arraihee",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "arāha",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in aigi arraïhēn. = That pleases me."
+    },
+    {
+      "headword": "arrāsas",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "arrāsas"
+        },
+        {
+          "dialect": "K",
+          "form": "rasās"
+        }
+      ],
+      "english": [
+        "lead (metal)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "rašāš",
+          "meaning": "lead"
+        }
+      ],
+      "arabic_translation": "رصاص",
+      "arabic_script": "رصاص",
+      "ipa": "/arˈraː.sas/",
+      "simple_roman": "arrasas",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "arrāsas man-ir. = Lead is heavy."
+    },
+    {
+      "headword": "arrauwe",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "arrauwe"
+        }
+      ],
+      "english": [
+        "smear"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "rawy",
+          "meaning": "satisfy by drinking water or milk, moisten with oil or grease"
+        }
+      ],
+      "arabic_translation": "يدهن",
+      "arabic_script": "يدهن",
+      "ipa": "/arˈrau.we/",
+      "simple_roman": "arrauwe",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ay tē-gi arrauwe-ri. = I smear the oil."
+    },
+    {
+      "headword": "árrē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "árrē"
+        },
+        {
+          "dialect": "D",
+          "form": "árre"
+        },
+        {
+          "dialect": "M",
+          "form": "árri"
+        }
+      ],
+      "english": [
+        "cataract",
+        "waterfall"
+      ],
+      "cognates": [],
+      "arabic_translation": "شلال",
+      "arabic_script": "شلال",
+      "ipa": "/ˈar.reː/",
+      "simple_roman": "arre",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "root": "arō",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "árrē ēn kōn-ir. = The waterfall is in the river."
+    },
+    {
+      "headword": "arrid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "arrid"
+        }
+      ],
+      "english": [
+        "thunder"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ra'ad",
+          "meaning": "thunder"
+        }
+      ],
+      "arabic_translation": "رعد",
+      "arabic_script": "رعد",
+      "ipa": "/arˈrid/",
+      "simple_roman": "arrid",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "arrid-gi ág-giri-sum. = I heard the thunder."
+    },
+    {
+      "headword": "arro",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "arro"
+        }
+      ],
+      "english": [
+        "clothes"
+      ],
+      "cognates": [],
+      "arabic_translation": "ملابس",
+      "arabic_script": "ملابس",
+      "ipa": "/ˈar.ro/",
+      "simple_roman": "arro",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "arro tōg-ri. = I wash the clothes."
+    },
+    {
+      "headword": "arru",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "arru"
+        }
+      ],
+      "english": [
+        "bow"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "auo",
+          "meaning": "bow"
+        }
+      ],
+      "arabic_translation": "قوس",
+      "arabic_script": "قوس",
+      "ipa": "/ˈar.ru/",
+      "simple_roman": "arru",
+      "categories": [
+        "tool",
+        "military"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "arru kōn-ir. = He has a bow."
+    },
+    {
+      "headword": "árte",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "árte"
+        }
+      ],
+      "english": [
+        "shade",
+        "patch of shade"
+      ],
+      "cognates": [],
+      "arabic_translation": "ظل",
+      "arabic_script": "ظل",
+      "ipa": "/ˈar.te/",
+      "simple_roman": "arte",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tūra-n árte-ir ág-giss-i. = Let us sit in the shade of the tree."
+    },
+    {
+      "headword": "ár-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ár-ti"
+        }
+      ],
+      "english": [
+        "island"
+      ],
+      "cognates": [],
+      "arabic_translation": "جزيرة",
+      "arabic_script": "جزيرة",
+      "ipa": "/ˈar.ti/",
+      "simple_roman": "arti",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "root": "ar-ē",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ár-ti dōl-ir. = The island is large."
+    },
+    {
+      "headword": "arti-ndi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "arti-ndi"
+        },
+        {
+          "dialect": "M",
+          "form": "arti-nni"
+        }
+      ],
+      "english": [
+        "islander"
+      ],
+      "cognates": [],
+      "arabic_translation": "جزائري",
+      "arabic_script": "جزائري",
+      "ipa": "/ar.ti.ndi/",
+      "simple_roman": "artindi",
+      "categories": [
+        "family",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "root": "arti",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tār arti-ndi-wē. = He is an islander."
+    },
+    {
+      "headword": "artí",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "artí"
+        }
+      ],
+      "english": [
+        "God",
+        "rain-giver"
+      ],
+      "cognates": [],
+      "arabic_translation": "إله",
+      "arabic_script": "إله",
+      "ipa": "/arˈti/",
+      "simple_roman": "arti",
+      "categories": [
+        "religion",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "root": "ar (sky)",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "artí aiga kōn-ir. = God is with me."
+    },
+    {
+      "headword": "árū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "árū"
+        },
+        {
+          "dialect": "M",
+          "form": "áwu"
+        },
+        {
+          "dialect": "ON",
+          "form": "apōr"
+        },
+        {
+          "dialect": "Dai",
+          "form": "are"
+        },
+        {
+          "dialect": "Mid",
+          "form": "arri"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ar-ū"
+        }
+      ],
+      "english": [
+        "rain"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "rua",
+          "meaning": "rain (Hausa)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ru",
+          "meaning": "to water (Bari)"
+        }
+      ],
+      "arabic_translation": "مطر",
+      "arabic_script": "مطر",
+      "ipa": "/ˈa.ruː/",
+      "simple_roman": "aruu",
+      "categories": [
+        "nature",
+        "weather",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "árū dumm-ir. = It is raining (Rain falls)."
+    },
+    {
+      "headword": "aru",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "aru"
+        },
+        {
+          "dialect": "M",
+          "form": "haru"
+        }
+      ],
+      "english": [
+        "twigs of the date-palm"
+      ],
+      "cognates": [],
+      "arabic_translation": "جريد النخل",
+      "arabic_script": "جريد النخل",
+      "ipa": "/ˈa.ru/",
+      "simple_roman": "aru",
+      "categories": [
+        "nature",
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aru tōg-ir. = He gathers date-palm twigs."
+    },
+    {
+      "headword": "árub",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "árub"
+        }
+      ],
+      "english": [
+        "fold up",
+        "bend"
+      ],
+      "variant_forms": [
+        "árub-kir (v.t. fold)"
+      ],
+      "cognates": [],
+      "arabic_translation": "طوى",
+      "arabic_script": "طوى",
+      "ipa": "/ˈa.rub/",
+      "simple_roman": "arub",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "an ósi árub-dígir-kidi-sum. = My foot gave way and let me fall."
+    },
+    {
+      "headword": "arum",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "arum"
+        }
+      ],
+      "english": [
+        "back"
+      ],
+      "cognates": [],
+      "arabic_translation": "ظهر",
+      "arabic_script": "ظهر",
+      "ipa": "/ˈa.rum/",
+      "simple_roman": "arum",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "arum turgi-ir. = The back is straight."
+    },
+    {
+      "headword": "árum",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "árum"
+        }
+      ],
+      "english": [
+        "chew the cud",
+        "gabble"
+      ],
+      "usage_examples": [
+        "er minnai ikkotēki ág-árum-jok-in why do you gabble so much?"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'arm",
+          "meaning": "gnaw, nibble, suck"
+        }
+      ],
+      "arabic_translation": "يجتر",
+      "arabic_script": "يجتر",
+      "ipa": "/ˈa.rum/",
+      "simple_roman": "arum",
+      "categories": [
+        "action",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "er minnai ikkotēki āg-árum-jok-in? = Why do you gabble so much?"
+    },
+    {
+      "headword": "arw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "arw"
+        },
+        {
+          "dialect": "M",
+          "form": "arr"
+        },
+        {
+          "dialect": "M",
+          "form": "ar"
+        }
+      ],
+      "english": [
+        "be sorrowful",
+        "mourn",
+        "weep"
+      ],
+      "variant_forms": [
+        "arw-ij (intensive)",
+        "awr-ij (intensive)"
+      ],
+      "cognates": [],
+      "arabic_translation": "يغتم",
+      "arabic_script": "يغتم",
+      "ipa": "/arw/",
+      "simple_roman": "arw",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "arw-ij-ir. = He is mourning intensely."
+    },
+    {
+      "headword": "as",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "as"
+        },
+        {
+          "dialect": "ON",
+          "form": "ac"
+        },
+        {
+          "dialect": "Mid",
+          "form": "asi"
+        }
+      ],
+      "english": [
+        "daughter",
+        "girl-child"
+      ],
+      "variant_forms": [
+        "as-tōd"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "anḥā",
+          "meaning": "daughter"
+        }
+      ],
+      "arabic_translation": "ابنة",
+      "arabic_script": "ابنة",
+      "ipa": "/as/",
+      "simple_roman": "as",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "as-tōd tō-r. = The baby girl is born."
+    },
+    {
+      "headword": "ās",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ās"
+        }
+      ],
+      "english": [
+        "measure"
+      ],
+      "variant_forms": [
+        "āse-dī (a measure)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "qīs",
+          "meaning": "measure"
+        },
+        {
+          "language": "Coptic",
+          "form": "ayy",
+          "meaning": "measure"
+        }
+      ],
+      "arabic_translation": "قاس",
+      "arabic_script": "قاس",
+      "ipa": "/aːs/",
+      "simple_roman": "aas",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ay gade-gi ās-ri. = I measure the land."
+    },
+    {
+      "headword": "asā",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "asā"
+        }
+      ],
+      "english": [
+        "now"
+      ],
+      "cognates": [],
+      "arabic_translation": "الآن",
+      "arabic_script": "الآن",
+      "ipa": "/aˈsaː/",
+      "simple_roman": "asaa",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "root": "isā",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "asā tā-r. = He is coming now."
+    },
+    {
+      "headword": "ásal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ásal"
+        }
+      ],
+      "english": [
+        "morning",
+        "tomorrow"
+      ],
+      "variant_forms": [
+        "ásal wēkāg (day after tomorrow)",
+        "ásal-wēka-jer (day after the day after tomorrow)"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "sāli",
+          "meaning": "morning"
+        }
+      ],
+      "arabic_translation": "الصباح",
+      "arabic_script": "الصباح",
+      "ipa": "/ˈa.sal/",
+      "simple_roman": "asal",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ásal wēkāg dōl-ir. = Tomorrow is a great day."
+    },
+    {
+      "headword": "asawir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "asawir"
+        }
+      ],
+      "english": [
+        "bracelet"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "uswār",
+          "meaning": "bracelet"
+        }
+      ],
+      "arabic_translation": "سوار",
+      "arabic_script": "سوار",
+      "ipa": "/aˈsa.wir/",
+      "simple_roman": "asawir",
+      "categories": [
+        "clothing",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "asawir kid-ir. = She wears a bracelet."
+    }
+  ],
+  "extraction_notes": "Extracted from page 14. Dialect symbols: K (Kenzi), M (Mahas), D (Dongolawi), KD (Kenzi-Dongola), Mid (Midob), Kdr (Kordofan), Dai (Dairawi), ON (Old Nubian). IPA provided is an approximation based on the romanization. Several Arabic loanwords noted (rassa, rawy, ra'ad, 'arm, qis, uswar)."
+}

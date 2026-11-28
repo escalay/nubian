@@ -1,0 +1,903 @@
+{
+  "page_number": 145,
+  "total_entries": 33,
+  "entries": [
+    {
+      "headword": "kómba-m˘bū-",
+      "headword_simple": "kombambuu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§ 3949ff."
+      ],
+      "english": [
+        "be in a state or condition of becoming (having become) stout",
+        "getting (having got) better"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bıkombámmunan˘",
+          "english": "they will not get well, etc."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kombanεd-ā́g-",
+      "headword_simple": "kombaned-aag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3966a"
+      ],
+      "english": [
+        "be in the condition of having become stout",
+        "having got better"
+      ],
+      "categories": [
+        "verbs",
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kombaníng-ır",
+      "headword_simple": "kombaning-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to become stout",
+        "get better"
+      ],
+      "verb_forms": {
+        "present": "áı˘kombaníngiddın˘"
+      },
+      "ipa": "kombaníŋir",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kómbog-ır",
+      "headword_simple": "kombog-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3701"
+      ],
+      "english": [
+        "cause or allow to be or become stout",
+        "render stout",
+        "strengthen",
+        "fatten"
+      ],
+      "verb_forms": {
+        "present": "áı˘kómbogiddı˘, εr˘kómbogırın˘ (-rīn˘, -rín˘)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ín˘dáwa˘kómbogırın˘",
+          "english": "this medicine makes one well."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kómε",
+      "headword_simple": "kome",
+      "pos": "n.",
+      "english": [
+        "beam with its ends engaged in ground and fastened to same buried cross-beams as ends of kág",
+        "vertical cog-wheel rotates between kómε and kág"
+      ],
+      "object_form": "-mεg",
+      "plural_form": "-mεnč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "árgadεn˘ tṓd˘ rotates between kómε and kág˘",
+          "english": "the vertical cog-wheel rotates between kómε and kág."
+        }
+      ],
+      "categories": [
+        "tools",
+        "technology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kómε",
+      "headword_simple": "kome",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1538"
+      ],
+      "english": [
+        "Komi (on map), an island opposite Gólid, ten miles above Hándag"
+      ],
+      "object_form": "kómεg˘, kómég˘",
+      "usage_examples": [
+        {
+          "nubian": "kómεnārt(ı)˘",
+          "english": "the island of Kómε."
+        }
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kómıs",
+      "headword_simple": "komis",
+      "pos": "v.t.",
+      "english": [
+        "efface",
+        "erase",
+        "rub out",
+        "wipe out"
+      ],
+      "verb_forms": {
+        "present": "áı˘kómısrı˘, εr˘kómısın˘ (sīn˘, -sín˘); perf. áı˘komískorı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "báččık˘komískoran˘",
+          "english": "they (have) erased the writing."
+        }
+      ],
+      "arabic_translation": "to erase",
+      "arabic_script": "مسح",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kómısar",
+      "headword_simple": "komisar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff."
+      ],
+      "english": [
+        "effacement"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kómısíd˘",
+          "english": "effacement."
+        }
+      ],
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kómıs-an",
+      "headword_simple": "komis-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to efface",
+        "let efface"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kómız-bū-",
+      "headword_simple": "komiz-buu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in an effaced (etc.) state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "báččı˘kómızbūn˘",
+          "english": "the writing is (has been) effaced."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "komısed-ā́g-",
+      "headword_simple": "komised-aag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877ff."
+      ],
+      "english": [
+        "be in the situation of having effaced"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kómıs-kattı-",
+      "headword_simple": "komis-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be effaced"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kóndó",
+      "headword_simple": "kondo",
+      "pos": "apocritic sentence-word",
+      "grammar_refs": [
+        "§ 1532",
+        "§ 1567",
+        "§ 1122",
+        "§ 4488"
+      ],
+      "english": [
+        "I don't know"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wél˘sέ? kóndó",
+          "english": "Where is the dog? I don't know."
+        },
+        {
+          "nubian": "esmám˘mέn˘tǎmenǐ? kóndó",
+          "english": "Why doesn't Osman come? I don't know."
+        },
+        {
+          "nubian": "álı˘kónd°˘egó˘",
+          "english": "Ali said he didn't know."
+        }
+      ],
+      "arabic_translation": "I don't know",
+      "arabic_script": "لا أدري",
+      "categories": [
+        "expressions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kónte˘",
+      "headword_simple": "konte",
+      "pos": "n.",
+      "english": [
+        "(rigid) basket"
+      ],
+      "object_form": "-tεg˘",
+      "plural_form": "-tεnč(ı)˘",
+      "etymology": "[< *kómte˘ < √kóm- *contain (§ 4549) + -t dem. (§ 4593) + -ε of n.v. concrete specialization (§ 2234β), so *that container § 2235]",
+      "arabic_translation": "basket",
+      "arabic_script": "سلة",
+      "categories": [
+        "objects",
+        "household"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kóñ˘",
+      "headword_simple": "kon",
+      "pos": "n.",
+      "english": [
+        "face",
+        "forehead",
+        "front"
+      ],
+      "etymology": "[cp. ON. коp id. GNT s.v.; RSN, § 200]",
+      "arabic_translation": "face / forehead",
+      "arabic_script": "وجه / جبهة",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 145
+    },
+    {
+      "headword": "kóñ",
+      "headword_simple": "koñ",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 652"
+      ],
+      "english": [
+        "face",
+        "front",
+        "head or nose (up-stream extremity) of island"
+      ],
+      "object_form": "kóñg(ı)˘, -gi˘",
+      "plural_form": "kóñı˘",
+      "usage_examples": [
+        {
+          "nubian": "X. éñ˘kóñır˘káššı˘dábūn",
+          "english": "there's a bit of something on your face."
+        },
+        {
+          "nubian": "Y. sáiré? where? X. éntıbíllo˘",
+          "english": "on your cheek."
+        },
+        {
+          "nubian": "sandúñ˘kóñır˘báǧbūn (-ñ˘k- < -gn˘k- § 652)",
+          "english": "it is written on the front of the box."
+        },
+        {
+          "nubian": "ártıñ˘kóñ",
+          "english": "head or nose (up-stream extremity) of island."
+        }
+      ],
+      "arabic_translation": "وجه، جبهة، واجهة",
+      "arabic_script": "وجه",
+      "categories": [
+        "anatomy",
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 145
+    },
+    {
+      "headword": "koñáll(ı)˘",
+      "headword_simple": "koñalli",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 129",
+        "§ 2381",
+        "§ 2194"
+      ],
+      "english": [
+        "mirror"
+      ],
+      "object_form": "-állıg˘",
+      "plural_form": "-állınč(ı)˘",
+      "etymology": "with -áll(ı)˘ cp. ON. ⲁⲗⲗ shine(?), appear(?), GNT s.v.; RSN, § 129; perhaps < *koñnállı˘ *I see (my) face (cp. § 2381); § 2194",
+      "arabic_translation": "مرآة",
+      "arabic_script": "مرآة",
+      "categories": [
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 145
+    },
+    {
+      "headword": "kóp",
+      "headword_simple": "kop",
+      "pos": "imperat.",
+      "english": [
+        "shut"
+      ],
+      "verb_forms": {
+        "imperative": "kóp"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 145
+    },
+    {
+      "headword": "kór˘",
+      "headword_simple": "kor",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696d",
+        "§ 4550",
+        "§ 4719",
+        "§ 4696c"
+      ],
+      "english": [
+        "wound"
+      ],
+      "object_form": "kórk(ı)˘, -ki˘",
+      "plural_form": "kórı˘",
+      "usage_examples": [
+        {
+          "nubian": "ténn˘óssı˘kórun",
+          "english": "his (her, its) foot (leg) is (feet, legs are) wounded (§ 4719)."
+        },
+        {
+          "nubian": "áñ˘kór˘ólgónun",
+          "english": "my wound is still (sc. unhealed)."
+        },
+        {
+          "nubian": "téñ˘kórkı˘tágır˘kúltı˘téddo˘támε-ninn˘íllár˘",
+          "english": "cover his (her, its) wound(s) in order that the flies (§ 4696 c) may not come on it (them)."
+        }
+      ],
+      "etymology": "§ 4550; cp. ON. ⲕⲟⲣ id. GNT s.v.",
+      "arabic_translation": "جرح",
+      "arabic_script": "جرح",
+      "categories": [
+        "medical",
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 145
+    },
+    {
+      "headword": "kōráb˘",
+      "headword_simple": "koraab",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696d"
+      ],
+      "english": [
+        "loud cry",
+        "shout"
+      ],
+      "object_form": "-ábk(ı)˘, -ápk(ı)˘, -ki˘",
+      "plural_form": "-ábı˘",
+      "usage_examples": [
+        {
+          "nubian": "kōrápkı˘ǧómran",
+          "english": "they utter a loud cry (loud cries)."
+        }
+      ],
+      "arabic_translation": "صيحة، صرخة",
+      "arabic_script": "صيحة",
+      "categories": [
+        "vocalizations"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 145
+    },
+    {
+      "headword": "kōrág˘",
+      "headword_simple": "koraag",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696d"
+      ],
+      "english": [
+        "loud cry",
+        "shout"
+      ],
+      "object_form": "-ágk(ı)˘, -ákk(ı)˘, -ki˘",
+      "plural_form": "-ágı˘",
+      "usage_examples": [
+        {
+          "nubian": "kōrákk˘áw¹ran and kōrákkı˘ǧómran",
+          "english": "they utter a loud cry (loud cries)."
+        }
+      ],
+      "etymology": "onom., < Sudan Ar. كوراك kōrāk id.",
+      "arabic_translation": "كوراك، صراخ بصوت عال",
+      "arabic_script": "كوراك / صياح",
+      "categories": [
+        "vocalizations"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 145
+    },
+    {
+      "headword": "kórbe˘",
+      "headword_simple": "korbe",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1532"
+      ],
+      "english": [
+        "Korba (on map), a village on the left bank of the Nile, west of Argo Island, near its northern end."
+      ],
+      "object_form": "kórbeg˘, kórbég˘",
+      "categories": [
+        "toponyms"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 145
+    },
+    {
+      "headword": "kórε˘",
+      "headword_simple": "kore",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2393",
+        "§ 6262-3",
+        "§ 662"
+      ],
+      "english": [
+        "festival",
+        "feast",
+        "now esp. Bairam"
+      ],
+      "object_form": "kóreg˘",
+      "plural_form": "korénč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "Greetings at Bairam (§§ 6262-3): X. kóreg˘áññal!",
+          "english": "live to see the feast! sc. again, often."
+        },
+        {
+          "nubian": "Y. áfjan˘kóreñgon˘árgon˘írgond˘árt˘ettágoñgıdden!",
+          "english": "may it please God to have brought both health and the feast to both us and you (pl.)."
+        },
+        {
+          "nubian": "áfjan˘kóreñgon˘tágoñgıdden!",
+          "english": "often abbreviated reply."
+        }
+      ],
+      "etymology": "< κόρη (feast of the) Virgin; cp. ON. ⲕⲟⲣⲉ, ⲕⲟⲣⲏ id. GNT s.v.; § 2393",
+      "arabic_translation": "عيد، مهرجان",
+      "arabic_script": "عيد",
+      "categories": [
+        "religion",
+        "events"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 145
+    },
+    {
+      "headword": "korén-d(ı)˘",
+      "headword_simple": "korendi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the festival",
+        "festive"
+      ],
+      "categories": [
+        "descriptors"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 145
+    },
+    {
+      "headword": "kórı˘",
+      "headword_simple": "kori",
+      "pos": "n.",
+      "english": [
+        "whip (large or small)"
+      ],
+      "etymology": "< √kór-",
+      "arabic_translation": "كرباج، سوط",
+      "arabic_script": "سوط",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 145
+    },
+    {
+      "headword": "kórıs˘",
+      "headword_simple": "koris",
+      "pos": "n.",
+      "english": [
+        "treadle of loom",
+        "cradle made of rope in which each jar (bés̄e˘) of the water-wheel (kólε˘) is attached to its rung (áglo˘)"
+      ],
+      "object_form": "korísk(ı)˘, -ki˘",
+      "plural_form": "kór(ı)sı˘",
+      "verb_forms": {
+        "present": "duháñ˘kóris˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "duháñ˘kóris˘",
+          "english": "treadle of loom, loom treadle(s)"
+        },
+        {
+          "nubian": "bés̄eñ˘kóris˘",
+          "english": "cradle of jar, jar cradle(s)"
+        }
+      ],
+      "arabic_translation": "دواسة النول",
+      "categories": [
+        "tools",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 145
+    },
+    {
+      "headword": "korkótt(ı)˘",
+      "headword_simple": "korkotti",
+      "pos": "n.",
+      "grammar_refs": [
+        "§713",
+        "§4550",
+        "§2151",
+        "§2324",
+        "§2330"
+      ],
+      "english": [
+        "cracked soil",
+        "dried mud"
+      ],
+      "object_form": "-tıg˘",
+      "etymology": "[< *korkórt(ı) (§713) < √kór- *break (§4550); the repeated syllable is descriptive (§2151); -t dem. (§2324); §2330]",
+      "arabic_translation": "تربة مشققة",
+      "categories": [
+        "nature",
+        "geology"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 145
+    },
+    {
+      "headword": "kormokól˘",
+      "headword_simple": "kormokol",
+      "pos": "n.",
+      "english": [
+        "Karmako (on map), a village on the left bank of the Nile just above Ed-Débbah"
+      ],
+      "object_form": "-kólg(ı)˘, -gi˘",
+      "usage_examples": [
+        {
+          "nubian": "kormokóllo˘",
+          "english": "at (to) K."
+        },
+        {
+          "nubian": "kormokóllo-n",
+          "english": "(s)he (it) is (they are) at K."
+        }
+      ],
+      "arabic_translation": "قرية كرمكول",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 145
+    },
+    {
+      "headword": "kórob˘",
+      "headword_simple": "korob",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c",
+        "§2355",
+        "§4744",
+        "§678"
+      ],
+      "english": [
+        "spider"
+      ],
+      "object_form": "koróbk(ı)˘, -ópk(ı)˘, -ki˘",
+      "plural_form": "kórobı˘",
+      "usage_examples": [
+        {
+          "nubian": "koróm˘kă˘ and koróm-kā˘",
+          "english": "spider's web(s), cobweb(s)"
+        },
+        {
+          "nubian": "koróm-ka˘dıgrín˘",
+          "english": "the cobwebs are numerous."
+        },
+        {
+          "nubian": "koróm-kă˘dúlun˘",
+          "english": "the spider's web is large; it's a large cobweb"
+        },
+        {
+          "nubian": "koróm-kăs˘sókke˘",
+          "english": "clear away the cobweb(s)"
+        }
+      ],
+      "arabic_translation": "عنكبوت",
+      "categories": [
+        "animals",
+        "insects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 145
+    },
+    {
+      "headword": "kórod˘",
+      "headword_simple": "korod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c",
+        "§1175",
+        "§4550",
+        "§2256-7",
+        "§2310a",
+        "§2462"
+      ],
+      "english": [
+        "small stone",
+        "pebble",
+        "gravel"
+      ],
+      "object_form": "koródk(ı)˘, -ótk(ı)˘, -ótt(ı)˘, -ki˘, -tı˘",
+      "plural_form": "kórodı˘",
+      "etymology": "[< *kórıd˘ (§1175) < √kór- *break up (§4550)+-ıd˘ *making, formation (§§2256-7), so *what is broken up §2310a]",
+      "arabic_translation": "حصاة",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 145
+    },
+    {
+      "headword": "kórou˘",
+      "headword_simple": "korou",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1015",
+        "§2200ff",
+        "§2256ff"
+      ],
+      "english": [
+        "rattle",
+        "clatter",
+        "make a rattling (etc.) noise"
+      ],
+      "verb_forms": {
+        "present": "aī˘koróurī˘, er˘kórowin˘",
+        "perfect": "aī˘koróukorī˘"
+      },
+      "compounds": [
+        {
+          "form": "kórowar˘",
+          "meaning": "rattling, etc."
+        },
+        {
+          "form": "korowíd˘",
+          "meaning": "rattling, etc."
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "S. dókkoŋ˘koróumen˘",
+          "english": "don't make a (that) rattling (etc.) noise."
+        }
+      ],
+      "etymology": "[onom., app. a pronunciation of kárâu, or kórowın˘ < kúrubın˘ §1015]",
+      "arabic_translation": "يقعقع",
+      "categories": [
+        "sounds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 145
+    },
+    {
+      "headword": "kóroû-bŭ-",
+      "headword_simple": "korou-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a rattling (etc.) state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tăga˘kóroûbūn˘",
+          "english": "the window is rattling."
+        }
+      ],
+      "categories": [
+        "sounds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 145
+    },
+    {
+      "headword": "korowíñg-ır",
+      "headword_simple": "korowing-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688",
+        "§4647"
+      ],
+      "english": [
+        "cause or allow to rattle, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tŭruk˘tăgak˘korowíñgırın˘",
+          "english": "the wind makes the window(s) rattle."
+        },
+        {
+          "nubian": "S. saháŋgı˘dókkoŋ˘korowíñgırmen˘",
+          "english": "don't make (let) the plates clatter."
+        }
+      ],
+      "categories": [
+        "sounds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 145
+    }
+  ]
+}

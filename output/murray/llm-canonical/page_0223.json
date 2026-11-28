@@ -1,0 +1,605 @@
+{
+  "book_page_number": 175,
+  "letter_section": "U",
+  "entries": [
+    {
+      "headword": "úgu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "úgu"
+        }
+      ],
+      "english": [
+        "night"
+      ],
+      "usage_examples": [
+        "ugú-gi, úgw-en by night",
+        "in ugú-gi to-night",
+        "úgu-n bagátti, torti mid-night"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "bagi",
+          "meaning": "grow dusk"
+        },
+        {
+          "language": "Dinka",
+          "form": "wakao",
+          "meaning": "night"
+        }
+      ],
+      "arabic_translation": "ليل",
+      "arabic_script": "ليل",
+      "ipa": "/ˈu.gu/",
+      "simple_roman": "ugu",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "úgu daw-ir. = The night is long."
+    },
+    {
+      "headword": "úgub",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "úgub"
+        },
+        {
+          "dialect": "DM",
+          "form": "abág"
+        }
+      ],
+      "english": [
+        "estate",
+        "property in land"
+      ],
+      "arabic_translation": "عقار",
+      "arabic_script": "عقار",
+      "ipa": "/ˈu.gub/",
+      "simple_roman": "ugub",
+      "categories": [
+        "place",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ugúd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ugúd"
+        },
+        {
+          "dialect": "KD",
+          "form": "ogot"
+        },
+        {
+          "dialect": "Dai",
+          "form": "oké"
+        }
+      ],
+      "english": [
+        "lubia",
+        "bean"
+      ],
+      "arabic_translation": "لوبيا",
+      "arabic_script": "لوبيا",
+      "ipa": "/uˈgud/",
+      "simple_roman": "ugud",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úgulan",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "úgulan"
+        }
+      ],
+      "english": [
+        "firewood"
+      ],
+      "arabic_translation": "حطب",
+      "arabic_script": "حطب",
+      "ipa": "/ˈu.gu.lan/",
+      "simple_roman": "ugulan",
+      "categories": [
+        "house",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "úgulan ā-gar-ir. = I am looking for firewood."
+    },
+    {
+      "headword": "úgur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "úgur"
+        },
+        {
+          "dialect": "DM",
+          "form": "úg"
+        },
+        {
+          "dialect": "ON",
+          "form": "OTK"
+        },
+        {
+          "dialect": "ON",
+          "form": "OTKOTp"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ogud"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "uglū"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "olü"
+        }
+      ],
+      "english": [
+        "day",
+        "24-hour period"
+      ],
+      "variant_forms": [
+        "úgr-ōs"
+      ],
+      "arabic_translation": "يوم",
+      "arabic_script": "يوم",
+      "ipa": "/ˈu.gur/",
+      "simple_roman": "ugur",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "üi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "üi"
+        },
+        {
+          "dialect": "M",
+          "form": "uñ"
+        }
+      ],
+      "english": [
+        "gush",
+        "spring"
+      ],
+      "usage_examples": [
+        "esi üi-ös-sum the water gushed forth"
+      ],
+      "arabic_translation": "تدفق",
+      "arabic_script": "تدفق",
+      "ipa": "/yː/",
+      "simple_roman": "ui",
+      "categories": [
+        "water",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "esi üi-os-sum. = The water gushed forth."
+    },
+    {
+      "headword": "uito",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "uito"
+        }
+      ],
+      "english": [
+        "guest"
+      ],
+      "arabic_translation": "ضيف",
+      "arabic_script": "ضيف",
+      "ipa": "/ˈu.i.to/",
+      "simple_roman": "uito",
+      "categories": [
+        "family",
+        "greeting"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ukki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ukki"
+        },
+        {
+          "dialect": "M",
+          "form": "úki"
+        }
+      ],
+      "english": [
+        "ear",
+        "leaf",
+        "hook at the top of a spindle"
+      ],
+      "variant_forms": [
+        "ukki-narra",
+        "úkki-r"
+      ],
+      "arabic_translation": "أذن",
+      "arabic_script": "أذن",
+      "ipa": "/ˈuk.ki/",
+      "simple_roman": "ukki",
+      "categories": [
+        "body",
+        "plant",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ul",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ul"
+        }
+      ],
+      "english": [
+        "eat"
+      ],
+      "arabic_translation": "أكل",
+      "arabic_script": "أكل",
+      "ipa": "/ul/",
+      "simple_roman": "ul",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "root": "kal",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ul"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ū(l)"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "uule"
+        }
+      ],
+      "english": [
+        "day",
+        "daylight"
+      ],
+      "usage_examples": [
+        "ul-ar midday"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "olo-n",
+          "meaning": "sun"
+        }
+      ],
+      "arabic_translation": "نهار",
+      "arabic_script": "نهار",
+      "ipa": "/ul/",
+      "simple_roman": "ul",
+      "categories": [
+        "time",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ul",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ul"
+        },
+        {
+          "dialect": "M",
+          "form": "urr"
+        }
+      ],
+      "english": [
+        "shine",
+        "glitter"
+      ],
+      "usage_examples": [
+        "ig uli-bül flaming fire",
+        "kadē ā-ul-il shining raiment"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "lil",
+          "meaning": "shine"
+        }
+      ],
+      "arabic_translation": "لمع",
+      "arabic_script": "لمع",
+      "ipa": "/ul/",
+      "simple_roman": "ul",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "ul"
+        }
+      ],
+      "english": [
+        "yesterday"
+      ],
+      "usage_examples": [
+        "ul-agúd-ir K. only the other day",
+        "u-dub M. for wil-dib yesterday evening"
+      ],
+      "arabic_translation": "أمس",
+      "arabic_script": "أمس",
+      "ipa": "/ul/",
+      "simple_roman": "ul",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "wil",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ül",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ül"
+        }
+      ],
+      "english": [
+        "thread",
+        "twine",
+        "fishing line"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wil",
+          "meaning": "twine"
+        }
+      ],
+      "arabic_translation": "خيط",
+      "arabic_script": "خيط",
+      "ipa": "/yl/",
+      "simple_roman": "uul",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ül-dü",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "ül-dü"
+        }
+      ],
+      "english": [
+        "breasts",
+        "udder"
+      ],
+      "usage_examples": [
+        "tē-n ül-dü udder"
+      ],
+      "arabic_translation": "ثدي",
+      "arabic_script": "ثدي",
+      "ipa": "/ˈyl.dy/",
+      "simple_roman": "uul-du",
+      "categories": [
+        "body",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ulli",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ulli"
+        }
+      ],
+      "english": [
+        "draw",
+        "fetch"
+      ],
+      "arabic_translation": "سحب",
+      "arabic_script": "سحب",
+      "ipa": "/ˈul.li/",
+      "simple_roman": "ulli",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úlug",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "úlug"
+        },
+        {
+          "dialect": "M",
+          "form": "ukki"
+        },
+        {
+          "dialect": "Dai",
+          "form": "uša"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ušu"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "ulsa"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ulgi"
+        },
+        {
+          "dialect": "ON",
+          "form": "OTKOTp"
+        }
+      ],
+      "english": [
+        "ear",
+        "leaf"
+      ],
+      "usage_examples": [
+        "úlgı-n tū ear-hole",
+        "úlgı-n būn lobe",
+        "úlgı-n dogo tip of the ear",
+        "úkk-ir hear",
+        "ukkir-kir recite; explain"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "'nh",
+          "meaning": "ear"
+        },
+        {
+          "language": "Hamitic",
+          "form": "okkua",
+          "meaning": "ear"
+        }
+      ],
+      "arabic_translation": "أذن",
+      "arabic_script": "أذن",
+      "ipa": "/ˈu.lug/",
+      "simple_roman": "ulug",
+      "categories": [
+        "body",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay úlug-li tenen-ir. = I have two ears."
+    },
+    {
+      "headword": "úlum",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "úlum"
+        },
+        {
+          "dialect": "K",
+          "form": "élum"
+        },
+        {
+          "dialect": "D",
+          "form": "élim"
+        }
+      ],
+      "english": [
+        "crocodile",
+        "water-wheel beams"
+      ],
+      "variant_forms": [
+        "ulmin-gútti",
+        "ulminjútti"
+      ],
+      "arabic_translation": "تمساح",
+      "arabic_script": "تمساح",
+      "ipa": "/ˈu.lum/",
+      "simple_roman": "ulum",
+      "categories": [
+        "animal",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "úlum kōn-ir. = There is a crocodile in the river."
+    }
+  ],
+  "extraction_notes": "Page 175 focuses on words starting with u-, specifically terms for night, time, body parts (ear, breast), and desert/river life (lubia, crocodile). Phonetic note: Murray uses dots over vowels (ü) likely for fronting, which I have noted in IPA as /y/."
+}

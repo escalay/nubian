@@ -1,0 +1,520 @@
+{
+  "page_number": 75,
+  "total_entries": 15,
+  "entries": [
+    {
+      "headword": "ē-",
+      "headword_simple": "e",
+      "english": [
+        "to say",
+        "to wish",
+        "to ask",
+        "to think",
+        "to call (name)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ékkı˘gābilērángı˘dóll˘ē",
+          "english": "(s)he says that (s)he wishes to meet you, lit. (s)he says to you 'I wish to meet'."
+        },
+        {
+          "nubian": "âı˘nórtı˘marıssoddéd˘dóll˘egórıñ",
+          "english": "I said I wanted just a little flour."
+        },
+        {
+          "nubian": "wéb˘bišınd˘egóñ",
+          "english": "he said he (she said she) would send one."
+        },
+        {
+          "nubian": "N. ogíččı˘bišínd˘ékorã",
+          "english": "they promised to send the man, lit. ....said 'we shall send'."
+        },
+        {
+          "nubian": "ár˘bitámunun˘eránñ",
+          "english": "they say 'we shall not come', i.e. they say they will not come."
+        },
+        {
+          "nubian": "míng˘âurı˘ē",
+          "english": "(s)he asks what (s)he is to do, lit. (s)he says 'what am I to do?'"
+        },
+        {
+          "nubian": "er˘míng˘āgáwıñ˘ē",
+          "english": "(s)he asks what you are doing."
+        },
+        {
+          "nubian": "ékkı˘santág˘gádak˘kállu˘ē",
+          "english": "(s)he asks you when we shall have lunch, lit. (s)he says to you 'when do we eat lunch?'"
+        },
+        {
+          "nubian": "šerīf˘ékk˘ét˘kómbomen˘egóñ",
+          "english": "the Sherīf asked whether you were well."
+        },
+        {
+          "nubian": "ıblískı˘dámunun˘égin, tér˘tánñ",
+          "english": "if you say of the devil that he doesn't exist, he comes."
+        },
+        {
+          "nubian": "ter˘éddo˘digrígırbārıkér˘en˘egóñ",
+          "english": "(s)he said 'thank you very much'."
+        },
+        {
+          "nubian": "âı˘wāran˘éri and âı˘wārang˘éri",
+          "english": "I say no."
+        },
+        {
+          "nubian": "ékkı˘níg˘eran?",
+          "english": "what is your name? lit. whom do they call you?"
+        }
+      ],
+      "arabic_translation": "يقال / يقول",
+      "arabic_script": "قال / نادى",
+      "ipa": "/eː/",
+      "categories": [
+        "Verbs",
+        "Speech"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 75
+    },
+    {
+      "headword": "-ε-",
+      "headword_simple": "e",
+      "pos": "suffix",
+      "grammar_refs": [
+        "§§ 4009ff."
+      ],
+      "english": [
+        "indicates the intention or attitude of the subject"
+      ],
+      "categories": [
+        "Grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 75
+    },
+    {
+      "headword": "-ε*g˘",
+      "headword_simple": "eg",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§ 4340",
+        "§§ 5452-5"
+      ],
+      "english": [
+        "intending"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúltigeb˘béran",
+          "english": "fly-killer."
+        },
+        {
+          "nubian": "tíncigeš˘šúgran",
+          "english": "switch for driving cattle."
+        }
+      ],
+      "arabic_translation": "بقصد / لـ",
+      "categories": [
+        "Grammar",
+        "Tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 75
+    },
+    {
+      "headword": "-ég˘",
+      "headword_simple": "eg",
+      "pos": "conj.",
+      "grammar_refs": [
+        "§ 5919",
+        "§§ 4333, 5920-3, 6219ff."
+      ],
+      "english": [
+        "saying",
+        "that",
+        "to the effect that",
+        "intending",
+        "in order that"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âı˘mírkoran, tókkon˘nógmen˘égiñ",
+          "english": "they forbade me to go, lit. they stopped me, saying 'don't go'."
+        },
+        {
+          "nubian": "dágin˘ékkı˘bitíddi; dámeŋkın˘dámunun˘éb˘ubıwēri",
+          "english": "Complete example of usage involving suffix forms."
+        }
+      ],
+      "arabic_translation": "أنّ / قائلاً",
+      "categories": [
+        "Conjunctions",
+        "Grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 75
+    },
+    {
+      "headword": "˘ε-dá-",
+      "headword_simple": "eda",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3846",
+        "6140",
+        "§1933a",
+        "§§3777, 5610",
+        "§5611"
+      ],
+      "english": [
+        "suppose",
+        "think",
+        "believe"
+      ],
+      "verb_forms": {
+        "present": "āī˘εdári˘, er˘εdán˘ (˘εdā˘, ˘εdá˘; ˘εdán˘, ˘εdá˘, ˘εdā˘ §1933a); fut. āī˘εbıdári˘ (§§3777, 5610); perf. āī˘εdágori˘ (N. -áko-, -áho-). imperat. ˘εda˘."
+      },
+      "usage_examples": [
+        {
+          "nubian": "ár˘bitāmunan˘εdáru˘",
+          "english": "we think they will not come"
+        },
+        {
+          "nubian": "ár˘tír˘bitāmunan˘εdáru˘",
+          "english": "we think they will not come"
+        },
+        {
+          "nubian": "ár˘tírgı˘bitāmunan˘εdáru˘",
+          "english": "we think they will not come"
+        },
+        {
+          "nubian": "āī˘wérun˘εdágori˘",
+          "english": "I thought that it was (some)one"
+        },
+        {
+          "nubian": "ar˘wérun˘εdágoru˘",
+          "english": "we thought that it was (some)one"
+        },
+        {
+          "nubian": "ín˘áīgı˘sándıgırkon: kågūn˘εdágori˘",
+          "english": "this (that) frightened me: I thought it was a snake"
+        },
+        {
+          "nubian": "kāúrtén˘εdáran, lákın˘kāúrtε˘dámunun˘",
+          "english": "they think it is a (the) bird, but there is no bird"
+        },
+        {
+          "nubian": "āī˘ambéskı˘kán-tu-wérro˘bún˘εdári˘",
+          "english": "I think my brother is inside some house (or other)"
+        },
+        {
+          "nubian": "āī˘ambéskı˘kán-tu-wérro˘búgon˘εdágori˘",
+          "english": "I thought my brother was inside some house"
+        },
+        {
+          "nubian": "tér˘íččı˘dán˘εdán˘",
+          "english": "(s)he (it) thinks there is some milk"
+        },
+        {
+          "nubian": "āī˘dán˘εbıdári˘",
+          "english": "I shall think that (s)he (it) is present (that there is some)"
+        },
+        {
+          "nubian": "āī˘bı-dán-εdári˘",
+          "english": "I shall think that (s)he (it) is present (that there is some)"
+        }
+      ],
+      "etymology": "[be present saying so to oneself]",
+      "arabic_translation": "يعتقد أو يظن",
+      "arabic_script": "ظن / اعتقد",
+      "categories": [
+        "mental activity",
+        "perception"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 75
+    },
+    {
+      "headword": "ég-ir",
+      "headword_simple": "egir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3710",
+        "§3687"
+      ],
+      "english": [
+        "ride",
+        "ride on"
+      ],
+      "verb_forms": {
+        "present": "āī˘egírri˘, er˘egírın˘ (-rí˘, -rí˘?); fut. āī˘begírri˘; perf. āī˘egírkori˘. subj. past āī˘egírsı˘ (-su˘). def. imperat. εg(ı)rét! (-rél §965); pl. εg(ı)rédwεl (-édwé!)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "hánug˘egírkori˘",
+          "english": "I rode the (a) donkey"
+        },
+        {
+          "nubian": "íng˘egré!",
+          "english": "ride this!"
+        }
+      ],
+      "etymology": "[lit. cause (horse, etc.) to act §3687]",
+      "arabic_translation": "يركب (دابة أو عربة)",
+      "arabic_script": "ركب",
+      "categories": [
+        "motion",
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 75
+    },
+    {
+      "headword": "έgirar",
+      "headword_simple": "egirar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "riding"
+      ],
+      "verb_forms": {
+        "participle": "(-rår˘)"
+      },
+      "usage_examples": [],
+      "arabic_translation": "ركوب",
+      "categories": [
+        "abstract noun"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 75
+    },
+    {
+      "headword": "egıríd",
+      "headword_simple": "egirid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "riding"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "ركوب",
+      "categories": [
+        "abstract noun"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 75
+    },
+    {
+      "headword": "égir-an",
+      "headword_simple": "egiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890, 3904"
+      ],
+      "english": [
+        "tell to ride (on)",
+        "let ride (on)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álı˘hánug˘égiran",
+          "english": "let Ali ride the donkey."
+        }
+      ],
+      "arabic_translation": "يركب / يجعل يركب",
+      "categories": [
+        "verbs",
+        "riding"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 75
+    },
+    {
+      "headword": "εg(ı)ren-nóg",
+      "headword_simple": "egren-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4169",
+        "§4176"
+      ],
+      "english": [
+        "go mounted on",
+        "ride off on"
+      ],
+      "verb_forms": {
+        "perfect": "aī˘εg(ı)rennókkori"
+      },
+      "arabic_translation": "يرحل راكباً",
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 75
+    },
+    {
+      "headword": "εg(ı)ret-tā́",
+      "headword_simple": "egret-taa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4169",
+        "§4176"
+      ],
+      "english": [
+        "come mounted on",
+        "ride up on"
+      ],
+      "verb_forms": {
+        "perfect": "aī˘εg(ı)rettágori"
+      },
+      "arabic_translation": "يأتي راكباً",
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 75
+    },
+    {
+      "headword": "εgír-kattı-",
+      "headword_simple": "egir-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be ridden"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íŋ˘káǵ˘εgírkáttımunun",
+          "english": "this horse is not (cannot be §5704) ridden."
+        }
+      ],
+      "arabic_translation": "يُركب",
+      "categories": [
+        "passive verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 75
+    },
+    {
+      "headword": "ε-wέ",
+      "headword_simple": "e-we",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3847, 6140"
+      ],
+      "english": [
+        "say",
+        "say to",
+        "tell",
+        "inform",
+        "bid",
+        "order"
+      ],
+      "verb_forms": {
+        "present": "aī˘εwérı; fut. aī˘b-εwérı and aī˘εbiwérı (§§3777, 5609); perf. aī˘εwégori (N. -éko-, -ého-). imperat. εwé!"
+      },
+      "arabic_translation": "قال / أخبر / أمر",
+      "categories": [
+        "communication",
+        "verbs of speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 75
+    },
+    {
+      "headword": "εwēr-ε-dól-",
+      "headword_simple": "ewere-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§§4016-17",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to say"
+      ],
+      "categories": [
+        "communication",
+        "future aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 75
+    },
+    {
+      "headword": "έ-",
+      "headword_simple": "e-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§1790-1",
+        "§§2803, 3500ff., 5509ff."
+      ],
+      "english": [
+        "be"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "aī˘ırǵén˘έri",
+          "english": "I am rich."
+        },
+        {
+          "nubian": "aī˘írǵěn˘έrın˘íllar",
+          "english": "because I am rich."
+        },
+        {
+          "nubian": "aī˘índu˘εgóri",
+          "english": "I was (have been) here."
+        },
+        {
+          "nubian": "ter˘índu˘εgón",
+          "english": "(s)he (it) was (has been) here."
+        }
+      ],
+      "etymology": "[*exhibit a tendency §213]",
+      "arabic_translation": "كان / يكون",
+      "categories": [
+        "verbs",
+        "essential verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 75
+    }
+  ]
+}

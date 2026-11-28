@@ -1,0 +1,722 @@
+{
+  "book_page_number": 60,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "gérgandissi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gérgandissi"
+        }
+      ],
+      "english": [
+        "skink"
+      ],
+      "variant_forms": [
+        "gégandissi"
+      ],
+      "arabic_translation": "saḥliyya",
+      "arabic_script": "سحلية",
+      "ipa": "/ˈɡɛr.ɡan.dis.si/",
+      "simple_roman": "gergandissi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gergúr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gergúr"
+        }
+      ],
+      "english": [
+        "cat-fish"
+      ],
+      "variant_forms": [
+        "kark'a",
+        "karkúr"
+      ],
+      "usage_examples": [
+        "Synodontis schall"
+      ],
+      "arabic_translation": "qarmūṭ",
+      "arabic_script": "قرموط",
+      "simple_roman": "gergur",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gesma",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gesma"
+        }
+      ],
+      "english": [
+        "nose ornament"
+      ],
+      "variant_forms": [
+        "kasama-t"
+      ],
+      "arabic_translation": "khizām",
+      "arabic_script": "خزام",
+      "simple_roman": "gesma",
+      "categories": [
+        "clothing",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "root": "kasama",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "geši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "geši"
+        }
+      ],
+      "english": [
+        "grass"
+      ],
+      "variant_forms": [
+        "geši-čī (plural)"
+      ],
+      "arabic_translation": "’ushb",
+      "arabic_script": "عشب",
+      "simple_roman": "geshi",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gēu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gēu"
+        }
+      ],
+      "english": [
+        "udder"
+      ],
+      "usage_examples": [
+        "tī-n gēu"
+      ],
+      "arabic_translation": "ḍar’",
+      "arabic_script": "ضرع",
+      "simple_roman": "geeu",
+      "categories": [
+        "animal",
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gēu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gēu"
+        }
+      ],
+      "english": [
+        "blood"
+      ],
+      "variant_forms": [
+        "gew-an (v.i. bleed)"
+      ],
+      "arabic_translation": "dam",
+      "arabic_script": "دم",
+      "ipa": "/ɡeːu/",
+      "simple_roman": "geeu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gēyat",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "gēyat"
+        },
+        {
+          "dialect": "DM",
+          "form": "gayad"
+        }
+      ],
+      "english": [
+        "straw mats"
+      ],
+      "arabic_translation": "ḥaṣā'ir al-qash",
+      "arabic_script": "حصائر القش",
+      "simple_roman": "geeyat",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-gi",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "-gi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-gi"
+        },
+        {
+          "dialect": "Mid",
+          "form": "-gi"
+        },
+        {
+          "dialect": "M",
+          "form": "-ga"
+        }
+      ],
+      "english": [
+        "objective case suffix"
+      ],
+      "arabic_translation": "alāmat al-maf'ūliyya",
+      "arabic_script": "علامة المفعولية",
+      "simple_roman": "gi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gī",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "gī"
+        }
+      ],
+      "english": [
+        "see"
+      ],
+      "arabic_translation": "yarā",
+      "arabic_script": "يرى",
+      "ipa": "/ɡiː/",
+      "simple_roman": "gii",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "gī",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gī"
+        }
+      ],
+      "english": [
+        "maternal uncle"
+      ],
+      "arabic_translation": "khāl",
+      "arabic_script": "خال",
+      "simple_roman": "gii",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gibāt",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gibāt"
+        }
+      ],
+      "english": [
+        "light rod of a shaduf"
+      ],
+      "variant_forms": [
+        "jibād"
+      ],
+      "arabic_translation": "qaḍīb al-shādūf",
+      "arabic_script": "قضيب الشادوف",
+      "simple_roman": "gibaat",
+      "categories": [
+        "agriculture",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gíbit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gíbit"
+        }
+      ],
+      "english": [
+        "platform of a water-wheel"
+      ],
+      "variant_forms": [
+        "jíbit"
+      ],
+      "arabic_translation": "minaṣṣat al-sāqiya",
+      "arabic_script": "منصة الساقية",
+      "simple_roman": "gibit",
+      "categories": [
+        "agriculture",
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-gid",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-gid"
+        }
+      ],
+      "english": [
+        "abstract noun suffix"
+      ],
+      "usage_examples": [
+        "dōro-gid (fatness)",
+        "jāg-kid (fear)"
+      ],
+      "arabic_translation": "lāḥiqat al-asmā' al-mujarrada",
+      "arabic_script": "لاحقة الأسماء المجردة",
+      "simple_roman": "gid",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gíd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gíd"
+        }
+      ],
+      "english": [
+        "make",
+        "do",
+        "causative action"
+      ],
+      "variant_forms": [
+        "gir",
+        "gíd-ir",
+        "gir-ir"
+      ],
+      "usage_examples": [
+        "maris-kídir (disable)",
+        "sōkos-sídir (lift up)"
+      ],
+      "arabic_translation": "yaf'al / yaj'al",
+      "arabic_script": "يفعل / يجعل",
+      "simple_roman": "gid",
+      "categories": [
+        "action",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gíd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gíd"
+        }
+      ],
+      "english": [
+        "grass"
+      ],
+      "variant_forms": [
+        "gídā (Sa.)",
+        "gédo (Som.)"
+      ],
+      "usage_examples": [
+        "gíd sówo (KD) hay",
+        "gíd sāma (M) hay"
+      ],
+      "arabic_translation": "’ushb",
+      "arabic_script": "عشب",
+      "simple_roman": "gid",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gídam",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gídam"
+        }
+      ],
+      "english": [
+        "antimony"
+      ],
+      "variant_forms": [
+        "nímně (KD)"
+      ],
+      "arabic_translation": "kuḥl",
+      "arabic_script": "كحل",
+      "simple_roman": "gidam",
+      "categories": [
+        "body",
+        "color"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gidd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gidd"
+        },
+        {
+          "dialect": "D",
+          "form": "igídd"
+        }
+      ],
+      "english": [
+        "forbid",
+        "hinder",
+        "constrain",
+        "oblige"
+      ],
+      "arabic_translation": "yamna' / yujbir",
+      "arabic_script": "يمنع / يجبر",
+      "simple_roman": "gidd",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gidd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gidd"
+        },
+        {
+          "dialect": "M",
+          "form": "gir"
+        }
+      ],
+      "english": [
+        "choke",
+        "be strangled"
+      ],
+      "variant_forms": [
+        "gid-bē (choke to death)",
+        "gid-in-kir (throttle)",
+        "gir-ín-kir (throttle)"
+      ],
+      "arabic_translation": "yakhtaniqu",
+      "arabic_script": "يختنق",
+      "simple_roman": "gidd",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "giddi-r",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "giddi-r"
+        }
+      ],
+      "english": [
+        "difficult"
+      ],
+      "variant_forms": [
+        "gitti-r"
+      ],
+      "arabic_translation": "sa’b",
+      "arabic_script": "صعب",
+      "simple_roman": "giddir",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gifirt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "gifirt"
+        }
+      ],
+      "english": [
+        "repeat",
+        "return"
+      ],
+      "usage_examples": [
+        "found in ON texts related to 'tumt'"
+      ],
+      "arabic_translation": "yukarrir / ya'ūdu",
+      "arabic_script": "يكرر / يعود",
+      "simple_roman": "gifirt",
+      "categories": [
+        "action",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "gigg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gigg"
+        }
+      ],
+      "english": [
+        "laugh"
+      ],
+      "variant_forms": [
+        "gik",
+        "jigg"
+      ],
+      "arabic_translation": "yaḍḥak",
+      "arabic_script": "يضحك",
+      "simple_roman": "gigg",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gígir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gígir"
+        }
+      ],
+      "english": [
+        "pillow"
+      ],
+      "variant_forms": [
+        "jígír"
+      ],
+      "arabic_translation": "wisāda",
+      "arabic_script": "وسادة",
+      "simple_roman": "gigir",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gij",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gij"
+        }
+      ],
+      "english": [
+        "deaf"
+      ],
+      "variant_forms": [
+        "nēj (DM)"
+      ],
+      "arabic_translation": "aṣamm",
+      "arabic_script": "أصم",
+      "simple_roman": "gij",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gíji-r",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gíji-r"
+        }
+      ],
+      "english": [
+        "hear",
+        "obey",
+        "feel",
+        "smell",
+        "perceive"
+      ],
+      "usage_examples": [
+        "aigi gíjir = obey me!",
+        "er öddi-būn-ga gíjir-in = do you feel ill?",
+        "gíjir-kir (D.) = explain"
+      ],
+      "arabic_translation": "yasma' / yuṭī'",
+      "arabic_script": "يسمع / يطيع",
+      "ipa": "/ˈɡi.dʒir/",
+      "simple_roman": "gijir",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gikid",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gikid"
+        }
+      ],
+      "english": [
+        "rub",
+        "grate"
+      ],
+      "variant_forms": [
+        "jígíd"
+      ],
+      "arabic_translation": "yaḥukk / yabshur",
+      "arabic_script": "يحك / يبشر",
+      "simple_roman": "gikid",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gil",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gil"
+        }
+      ],
+      "english": [
+        "go astray"
+      ],
+      "usage_examples": [
+        "gir-ki gil-össum = he lost his way",
+        "gir-ro werē-gi gil-össu = we missed each other on the road"
+      ],
+      "arabic_translation": "yaḍill",
+      "arabic_script": "يضل",
+      "simple_roman": "gil",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 60 of Murray (1923). Identified multiple homonymous entries for gēu (udder/blood) and gīd (do/grass) which were listed separately in the text. Enriched with Arabic translations and dialect notes."
+}

@@ -1,0 +1,637 @@
+{
+  "book_page_number": 162,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "teldem",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kargo",
+          "form": "teldem"
+        },
+        {
+          "dialect": "Gulf.",
+          "form": "tidam"
+        },
+        {
+          "dialect": "Kold.",
+          "form": "tedam"
+        },
+        {
+          "dialect": "Dai.",
+          "form": "turum"
+        }
+      ],
+      "english": [
+        "ostrich"
+      ],
+      "cognates": [],
+      "arabic_translation": "na'ama",
+      "arabic_script": "نعامة",
+      "ipa": "/ˈtɛldɛm/",
+      "simple_roman": "teldem",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "teldem kurnu-lo dogii. = The ostrich runs in the desert."
+    },
+    {
+      "headword": "téllěu",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "téllěu"
+        },
+        {
+          "dialect": "KD",
+          "form": "tellěw"
+        }
+      ],
+      "english": [
+        "melt in the heat"
+      ],
+      "variant_forms": [
+        "telleu-kir",
+        "tellěwe-kir"
+      ],
+      "cognates": [],
+      "arabic_translation": "yadhūbu",
+      "arabic_script": "يذوب",
+      "ipa": "/ˈtɛlːɛu/",
+      "simple_roman": "telleu",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kuri tellsure. = The butter is melting."
+    },
+    {
+      "headword": "telli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid.",
+          "form": "telli"
+        },
+        {
+          "dialect": "KD",
+          "form": "tir"
+        },
+        {
+          "dialect": "ON",
+          "form": "τιλλι"
+        }
+      ],
+      "english": [
+        "God"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tel",
+          "meaning": "God; sun"
+        }
+      ],
+      "arabic_translation": "Allah",
+      "arabic_script": "الله",
+      "ipa": "/ˈtɛlːi/",
+      "simple_roman": "telli",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "telli nogu en-ra. = God is the creator."
+    },
+    {
+      "headword": "těm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "těm"
+        }
+      ],
+      "english": [
+        "be torn",
+        "broken"
+      ],
+      "usage_examples": [
+        "těma-fī"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tem",
+          "meaning": "broken"
+        },
+        {
+          "language": "Central African",
+          "form": "timme",
+          "meaning": "cut off"
+        }
+      ],
+      "arabic_translation": "mumazzaq",
+      "arabic_script": "ممزق",
+      "ipa": "/tɛm/",
+      "simple_roman": "tem",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kadis těma-fī. = The cloth is torn."
+    },
+    {
+      "headword": "těmě(r)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "těmě(r)"
+        }
+      ],
+      "english": [
+        "neighbour"
+      ],
+      "cognates": [],
+      "arabic_translation": "jār",
+      "arabic_script": "جار",
+      "ipa": "/ˈtɛmɛ(r)/",
+      "simple_roman": "temer",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "temer-ka gessi-ra. = Respect the neighbour."
+    },
+    {
+      "headword": "temis",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "τεμις"
+        }
+      ],
+      "english": [
+        "oppress"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ţamas",
+          "meaning": "destroy"
+        }
+      ],
+      "arabic_translation": "yaẓlimu",
+      "arabic_script": "يظلم",
+      "simple_roman": "temis",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": true
+    },
+    {
+      "headword": "ten",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ten"
+        }
+      ],
+      "english": [
+        "if",
+        "when"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ten",
+          "meaning": "conditional particle"
+        }
+      ],
+      "arabic_translation": "idha",
+      "arabic_script": "إذا",
+      "ipa": "/tɛn/",
+      "simple_roman": "ten",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ten",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ten"
+        },
+        {
+          "dialect": "M",
+          "form": "tan"
+        }
+      ],
+      "english": [
+        "his",
+        "her",
+        "its"
+      ],
+      "cognates": [],
+      "arabic_translation": "lahu",
+      "arabic_script": "له",
+      "ipa": "/tɛn/",
+      "simple_roman": "ten",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "ta-r",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tena-n",
+      "pos": "advb",
+      "forms": [
+        {
+          "dialect": "Dai.",
+          "form": "tena-n"
+        }
+      ],
+      "english": [
+        "day after tomorrow"
+      ],
+      "cognates": [],
+      "arabic_translation": "ba'da ghad",
+      "arabic_script": "بعد غد",
+      "simple_roman": "tenan",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "root": "těnni",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tenan tadu-re. = I will come the day after tomorrow."
+    },
+    {
+      "headword": "tendi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tendi"
+        }
+      ],
+      "english": [
+        "young fish",
+        "fry"
+      ],
+      "cognates": [],
+      "arabic_translation": "samak saghir",
+      "arabic_script": "سمك صغير",
+      "ipa": "/ˈtɛndi/",
+      "simple_roman": "tendi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "tōd",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tenka",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tenka"
+        },
+        {
+          "dialect": "M",
+          "form": "tenok"
+        }
+      ],
+      "english": [
+        "quiver for arrows"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "songo",
+          "meaning": "quiver"
+        }
+      ],
+      "arabic_translation": "ja'ba",
+      "arabic_script": "جعبة",
+      "ipa": "/ˈtɛnka/",
+      "simple_roman": "tenka",
+      "categories": [
+        "military",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "těnni",
+      "pos": "advb",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "těnni"
+        },
+        {
+          "dialect": "D",
+          "form": "tennē"
+        },
+        {
+          "dialect": "K",
+          "form": "tene"
+        },
+        {
+          "dialect": "K",
+          "form": "tenne"
+        }
+      ],
+      "english": [
+        "again",
+        "for the second time"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "thāny",
+          "meaning": "second"
+        }
+      ],
+      "arabic_translation": "thaniya",
+      "arabic_script": "ثانية",
+      "simple_roman": "tenni",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "te-r",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "te-r"
+        },
+        {
+          "dialect": "M",
+          "form": "ta-r"
+        }
+      ],
+      "english": [
+        "he",
+        "she",
+        "it"
+      ],
+      "usage_examples": [
+        "ter-in agab-ir after that",
+        "teddo there",
+        "ter saay-en from that hour"
+      ],
+      "cognates": [],
+      "arabic_translation": "huwa",
+      "arabic_script": "هو",
+      "ipa": "/tɛr/",
+      "simple_roman": "ter",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "těr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "těr"
+        }
+      ],
+      "english": [
+        "load"
+      ],
+      "variant_forms": [
+        "tĕri-būl",
+        "šarti-ged těr"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tyeto",
+          "meaning": "to carry"
+        },
+        {
+          "language": "Central African",
+          "form": "tere",
+          "meaning": "carry"
+        }
+      ],
+      "arabic_translation": "yahmilu",
+      "arabic_script": "يحمل",
+      "ipa": "/tɛr/",
+      "simple_roman": "ter",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tēr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tēr"
+        }
+      ],
+      "english": [
+        "sow"
+      ],
+      "variant_forms": [
+        "tēr-ar",
+        "tērī"
+      ],
+      "cognates": [],
+      "arabic_translation": "yazra'u",
+      "arabic_script": "يزرع",
+      "ipa": "/tɛːr/",
+      "simple_roman": "teer",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "těrě",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "těrě"
+        },
+        {
+          "dialect": "ON",
+          "form": "τερε"
+        }
+      ],
+      "english": [
+        "key"
+      ],
+      "cognates": [],
+      "arabic_translation": "miftah",
+      "arabic_script": "مفتاح",
+      "ipa": "/ˈtɛrɛ/",
+      "simple_roman": "tere",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tĕrig",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tĕrig"
+        },
+        {
+          "dialect": "Dai.",
+          "form": "torgu"
+        }
+      ],
+      "english": [
+        "deaf"
+      ],
+      "variant_forms": [
+        "terg-id",
+        "tĕrig-kanē",
+        "tergīndi-būl"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "taraš",
+          "meaning": "deafness"
+        }
+      ],
+      "arabic_translation": "asamm",
+      "arabic_script": "أصم",
+      "ipa": "/ˈtɛrɪg/",
+      "simple_roman": "terig",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "terim",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "terim"
+        },
+        {
+          "dialect": "M",
+          "form": "tirim"
+        }
+      ],
+      "english": [
+        "fox"
+      ],
+      "cognates": [],
+      "arabic_translation": "tha'lab",
+      "arabic_script": "ثعلب",
+      "ipa": "/ˈtɛrɪm/",
+      "simple_roman": "terim",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "teriú",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "teriú"
+        },
+        {
+          "dialect": "D",
+          "form": "tiriú"
+        },
+        {
+          "dialect": "K",
+          "form": "tiriy"
+        }
+      ],
+      "english": [
+        "stretch one's joints",
+        "yawn"
+      ],
+      "variant_forms": [
+        "teriń-j-īd"
+      ],
+      "cognates": [],
+      "arabic_translation": "yatatha'abu",
+      "arabic_script": "يتثاءب",
+      "ipa": "/tɛrˈi.u/",
+      "simple_roman": "teriu",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 162. Added MSA translations, IPA, and simple romanization. Dialect codes mapped as instructed (e.g., K Argo to Kargo). Compound forms identified by dashes were placed in variant_forms."
+}

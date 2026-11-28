@@ -1,0 +1,1140 @@
+{
+  "page_number": 35,
+  "total_entries": 52,
+  "entries": [
+    {
+      "headword": "arág",
+      "headword_simple": "arag",
+      "pos": "n.",
+      "english": [
+        "definition missing (fragment continued from previous column)"
+      ],
+      "object_form": "-ébk(i)˘, -épk(i)˘, -ki˘",
+      "plural_form": "-ébi˘",
+      "categories": [
+        "general"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "arág˘",
+      "headword_simple": "arag",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b"
+      ],
+      "english": [
+        "mustard-tree",
+        "Salvadora persica"
+      ],
+      "object_form": "-ágk(i)˘, -ákk(i)˘, -ki˘",
+      "plural_form": "-ági˘",
+      "usage_examples": [
+        {
+          "nubian": "kág˘aráŋ˘túr˘bókkin˘",
+          "english": "the snake hides in the (bush of the) mustard-tree (...among the mustard-trees)."
+        }
+      ],
+      "etymology": "[أراك < أراك id.]",
+      "arabic_translation": "أراك",
+      "arabic_script": "أراك",
+      "categories": [
+        "nature",
+        "plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "ár-an-",
+      "headword_simple": "ar-an-",
+      "pos": "v.i.",
+      "english": [
+        "become white"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ár-an- become white s.v. áro˘",
+          "english": "become white (refer to entry áro)"
+        }
+      ],
+      "categories": [
+        "colors",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "árbaha˘",
+      "headword_simple": "arbaha",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§1264, 1389",
+        "§1532",
+        "§4750",
+        "§4810"
+      ],
+      "english": [
+        "Wednesday"
+      ],
+      "object_form": "árbahag˘, arbáhag˘",
+      "plural_form": "arbahánč(i)˘",
+      "compounds": [
+        {
+          "form": "árbaha˘jóm˘",
+          "meaning": "Wednesday"
+        },
+        {
+          "form": "árbahan˘jóm˘",
+          "meaning": "Wednesday"
+        },
+        {
+          "form": "árbaha˘nahár˘",
+          "meaning": "Wednesday"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árbaha˘nahárk(i)˘, -ki˘ and árbaha˘nahárro˘",
+          "english": "on Wednesday"
+        },
+        {
+          "nubian": "árbahartōn˘ and árbaha˘nahárrotōn˘",
+          "english": "since Wednesday"
+        },
+        {
+          "nubian": "árbaham˘móŋkon˘ and árbaham˘bókkon˘",
+          "english": "till Wednesday"
+        },
+        {
+          "nubian": "ásal˘árbahan˘",
+          "english": "tomorrow is Wednesday"
+        }
+      ],
+      "etymology": "[الأربعاء > id.]",
+      "arabic_translation": "الأربعاء",
+      "arabic_script": "الأربعاء",
+      "categories": [
+        "time",
+        "calendar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "arbahán-d(i)˘",
+      "headword_simple": "arbahand(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to Wednesday",
+        "Wednesday's"
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "arbaín˘",
+      "headword_simple": "arbain",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§956a",
+        "§1258"
+      ],
+      "english": [
+        "forty"
+      ],
+      "object_form": "-íŋ˘",
+      "etymology": "[أربعين > id.]",
+      "arabic_translation": "أربعين",
+      "arabic_script": "أربعين",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "arbaín-d(i)˘",
+      "headword_simple": "arbain-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff.",
+        "§2738"
+      ],
+      "english": [
+        "appertaining to 40",
+        "of 40",
+        "40's"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "arbaín-ínt(i)˘",
+      "headword_simple": "arbain-inti",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2742"
+      ],
+      "english": [
+        "fortieth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "arbaín-kıri",
+      "headword_simple": "arbain-kırı",
+      "pos": "num. adj.",
+      "grammar_refs": [
+        "§1701",
+        "§2736"
+      ],
+      "english": [
+        "about forty"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "arbātášar",
+      "headword_simple": "arbatashar",
+      "pos": "card. num.",
+      "english": [
+        "fourteen"
+      ],
+      "compounds": [
+        {
+          "form": "arbātášarn˘unátt(i)˘",
+          "meaning": "full moon"
+        }
+      ],
+      "etymology": "[أربعتشر < أربعتشار id. ; id. ابن أربعتشار]",
+      "arabic_translation": "أربعة عشر",
+      "arabic_script": "أربعة عشر",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "√árb(i)",
+      "headword_simple": "arb(i)",
+      "grammar_refs": [
+        "§4495"
+      ],
+      "english": [
+        "be compact"
+      ],
+      "categories": [
+        "general"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "árbı-bū-",
+      "headword_simple": "arbi-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3940"
+      ],
+      "english": [
+        "be in a folded state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kád˘árbıbūn˘",
+          "english": "the cloth is (has been) folded."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "árb-ır",
+      "headword_simple": "arb-ir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3674"
+      ],
+      "english": [
+        "fold"
+      ],
+      "verb_forms": {
+        "present": "ai˘arbíddi, er˘árbırin (-rín, -ríŋ); perf. ai˘arbírkori-."
+      },
+      "usage_examples": [
+        {
+          "nubian": "kádeg˘arbíddan˘",
+          "english": "they fold the cloth."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "árbırar",
+      "headword_simple": "arbirar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "folding"
+      ],
+      "categories": [
+        "general"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "árbıríd",
+      "headword_simple": "arbirid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "folding"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ténn˘arbırídırtóm˘mer˘",
+          "english": "cut it along the fold (lit. cut (it) from its folding)."
+        }
+      ],
+      "categories": [
+        "general"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "árbır-an",
+      "headword_simple": "arbir-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890, 3904"
+      ],
+      "english": [
+        "tell to fold",
+        "let fold"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "árbı-kattı-",
+      "headword_simple": "arbi-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4102"
+      ],
+      "english": [
+        "be folded"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "ardahál",
+      "headword_simple": "ardahal",
+      "pos": "n.",
+      "english": [
+        "petition",
+        "formal petition to Government"
+      ],
+      "object_form": "-álg(i)˘, -gi˘",
+      "plural_form": "-álı˘",
+      "etymology": "[عرضحال < عرض حال id.]",
+      "arabic_translation": "عرض حال",
+      "arabic_script": "عرضحال",
+      "categories": [
+        "legal",
+        "government"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 35
+    },
+    {
+      "headword": "ardahál˘",
+      "headword_simple": "ardahal",
+      "pos": "n.",
+      "english": [
+        "petition"
+      ],
+      "verb_forms": {
+        "present": "ardahálgi˘geddimégori"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ardahálgi˘geddimégori",
+          "english": "I (have) submitted a petition."
+        },
+        {
+          "nubian": "ardahálg˘ánn˘íllar˘báčkó",
+          "english": "he wrote (has written) the (a) petition for (on behalf of) me (us)."
+        },
+        {
+          "nubian": "ardahálg˘ádd˘undúkkó",
+          "english": "(s)he (has) put in a petition against me (us)."
+        }
+      ],
+      "etymology": "[Arabic عرضحال]",
+      "categories": [
+        "legal",
+        "writing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "ardahálgi˘báǧıl",
+      "headword_simple": "ardahalgibagil",
+      "pos": "n.",
+      "grammar_refs": [
+        "§5407"
+      ],
+      "english": [
+        "petition-writer"
+      ],
+      "categories": [
+        "occupations",
+        "legal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "árd(ı)˘",
+      "headword_simple": "ardi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2408"
+      ],
+      "english": [
+        "warp (in weaving)"
+      ],
+      "object_form": "-dıg˘",
+      "plural_form": "-dınč(ı)˘",
+      "etymology": "[applied to طول width, misapplied §2408 < عرض width]",
+      "categories": [
+        "weaving",
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "arduán˘, -áñ",
+      "headword_simple": "arduan",
+      "pos": "n.",
+      "english": [
+        "Arduan (island)",
+        "a large island in Máhas, near the head of the third cataract"
+      ],
+      "object_form": "-áñg(ı)˘, -gi˘",
+      "usage_examples": [
+        {
+          "nubian": "arduánn˘árt(ı)˘",
+          "english": "the island of Arduan."
+        },
+        {
+          "nubian": "arduándo˘",
+          "english": "on (to) Arduan."
+        },
+        {
+          "nubian": "arduándo˘ (§6007)",
+          "english": "(s)he (it) is (they are) on Arduan."
+        }
+      ],
+      "categories": [
+        "geography",
+        "toponyms"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "árε˘",
+      "headword_simple": "are",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2316"
+      ],
+      "english": [
+        "interior",
+        "inner part",
+        "inside"
+      ],
+      "object_form": "árεg˘",
+      "plural_form": "árεnč(ı)˘",
+      "verb_forms": {
+        "present": "árεr (s.v. -r˘) adv. in (to) the interior, inside, within, indoors."
+      },
+      "usage_examples": [
+        {
+          "nubian": "árεg˘áī˘nalkómunun- (§4623)",
+          "english": "I didn't see (haven't seen) the inside."
+        }
+      ],
+      "etymology": "[< á˘ heart + -r˘ in + -ε˘ of n. ess., so *what is in the heart §2316]",
+      "categories": [
+        "space"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "ārén-d(ı)˘",
+      "headword_simple": "arendi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to the interior",
+        "inner",
+        "interior"
+      ],
+      "object_form": "-dıg˘",
+      "plural_form": "-dınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "in the water-wheel (kólε˘) ārεn˘, ārénd(ı)˘",
+          "english": "towards the river, nearer to the river."
+        }
+      ],
+      "categories": [
+        "space"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "ár-an-",
+      "headword_simple": "aran",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910β"
+      ],
+      "english": [
+        "go to the interior"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "ārám-bŭ- (árambŭ-)",
+      "headword_simple": "arambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3950β"
+      ],
+      "english": [
+        "be in a state of motion towards the interior",
+        "be on one's way (going) in",
+        "be going in"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "āranεd-áǧ-",
+      "headword_simple": "araned-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966β"
+      ],
+      "english": [
+        "be in the situation of having gone to the interior"
+      ],
+      "categories": [
+        "motion",
+        "status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "árgadε˘",
+      "headword_simple": "argade",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§1048, 1175, 2246"
+      ],
+      "english": [
+        "cog-wheel"
+      ],
+      "object_form": "-dεg˘",
+      "plural_form": "-dεnč(ı)˘",
+      "verb_forms": {
+        "participle": "— horizontal cog-wheel, — vertical cog-wheel"
+      },
+      "usage_examples": [
+        {
+          "nubian": "árgadεŋ˘gédε˘",
+          "english": "horizontal cog-wheel turning counter-clockwise on vertical axle."
+        },
+        {
+          "nubian": "árgadεn˘tód˘",
+          "english": "vertical cog-wheel on the same axle."
+        }
+      ],
+      "etymology": "[< *árgεdε˘ (§§1048, 1175) < ár seize + gédε˘ circle, so *circle of seizure, that seizes, i.e. wheel that engages, gears §2246]",
+      "categories": [
+        "machinery",
+        "irrigation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "árgadεŋ˘gédεn˘túndınč(ı)˘",
+      "headword_simple": "argadenggedentundinci",
+      "pos": "n.",
+      "english": [
+        "spokes of horizontal cog-wheel"
+      ],
+      "categories": [
+        "machinery",
+        "parts"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "árgadεn˘tóŋ˘gédε˘",
+      "headword_simple": "argadentonggede",
+      "pos": "n.",
+      "grammar_refs": [
+        "§644"
+      ],
+      "english": [
+        "rim of vertical cog-wheel"
+      ],
+      "categories": [
+        "machinery",
+        "parts"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "árgadεn˘tón˘túndınč(ı)˘",
+      "headword_simple": "argadentontundinci",
+      "pos": "n.",
+      "grammar_refs": [
+        "§630"
+      ],
+      "english": [
+        "spokes of vertical cog-wheel"
+      ],
+      "categories": [
+        "machinery",
+        "parts"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 35
+    },
+    {
+      "headword": "árgı˘, -gi˘",
+      "headword_simple": "argi",
+      "pos": "n.",
+      "english": [
+        "Argi (on map)",
+        "name of an island two miles and of another (Old Argi) three miles below Débba."
+      ],
+      "verb_forms": {
+        "present": "árgıg˘, árgíg˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "place name",
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "árgı˘ǧedíd˘",
+      "headword_simple": "argigedid",
+      "pos": "n.",
+      "english": [
+        "New Argi"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "place name"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "árgı˘kúrus˘",
+      "headword_simple": "argikurus",
+      "pos": "n.",
+      "english": [
+        "Old Argi"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "place name"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "árgo˘",
+      "headword_simple": "argo",
+      "pos": "n.",
+      "english": [
+        "Argo (on map)",
+        "an island 18 miles long, beginning 8 miles north of El-Órdi."
+      ],
+      "verb_forms": {
+        "present": "-gog˘, -gogi˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "árgor˘áǧın˘ and árgor˘sákınun˘",
+          "english": "(s)he lives in Argo."
+        }
+      ],
+      "categories": [
+        "place name",
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "árgon˘kóñ",
+      "headword_simple": "argonkon",
+      "pos": "n.",
+      "english": [
+        "head (up-stream extremity, lit. face) of Argo",
+        "El Koin (on map), a village in the south-eastern end of Argo."
+      ],
+      "categories": [
+        "place name",
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "argon-sáb˘",
+      "headword_simple": "argonsab",
+      "pos": "n.",
+      "english": [
+        "Argosab (on map)",
+        "name of the northern end of Argo Island."
+      ],
+      "verb_forms": {
+        "present": "-sábk(ı)˘, -sápk(ı)˘, -kı˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "place name"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "argosénε",
+      "headword_simple": "argosene",
+      "pos": "n.",
+      "english": [
+        "Argo colossus"
+      ],
+      "categories": [
+        "history"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "árı˘",
+      "headword_simple": "ari",
+      "pos": "card. num.",
+      "english": [
+        "twenty"
+      ],
+      "verb_forms": {
+        "present": "árıg˘, -gi˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "jóm˘árım˘bádır˘bıtáran˘",
+          "english": "they will come after 20 days."
+        }
+      ],
+      "categories": [
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "arre-wér˘",
+      "headword_simple": "arrewert",
+      "pos": "card. num.",
+      "english": [
+        "twenty-one"
+      ],
+      "categories": [
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "arr-óww(ı)˘",
+      "headword_simple": "arrowwi",
+      "pos": "card. num.",
+      "english": [
+        "twenty-two"
+      ],
+      "categories": [
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "arre-tósk(ı)˘",
+      "headword_simple": "arretoski",
+      "pos": "card. num.",
+      "english": [
+        "twenty-three"
+      ],
+      "categories": [
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "árı-kırı˘",
+      "headword_simple": "arikiri",
+      "pos": "num. adj.",
+      "english": [
+        "about 20"
+      ],
+      "categories": [
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "arín-d(ı)˘",
+      "headword_simple": "arindi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to 20",
+        "of 20",
+        "20's"
+      ],
+      "categories": [
+        "number"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "arínt(ı)˘",
+      "headword_simple": "arinti",
+      "pos": "ord. num.",
+      "english": [
+        "twentieth"
+      ],
+      "categories": [
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "arıntínd(ı)˘",
+      "headword_simple": "arintindi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the twentieth"
+      ],
+      "categories": [
+        "number"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "arıŋgár˘",
+      "headword_simple": "aringar",
+      "pos": "n.",
+      "english": [
+        "the whole 20",
+        "all (the) 20"
+      ],
+      "verb_forms": {
+        "present": "-gárk(ı)˘"
+      },
+      "categories": [
+        "number"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "árıd˘",
+      "headword_simple": "arid",
+      "pos": "n.",
+      "english": [
+        "earth",
+        "soil",
+        "ground",
+        "land"
+      ],
+      "verb_forms": {
+        "present": "árıdk(ı)˘, -ítk(ı)˘, -ítt(ı)˘, -íkk(ı)˘, -kı˘, -tı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "árıdı˘",
+          "english": "(adv.) on (in, to) the ground"
+        },
+        {
+          "nubian": "árıdı˘",
+          "english": "(s)he (it) is (they are) on the ground, it is (they are) in the ground."
+        }
+      ],
+      "categories": [
+        "nature",
+        "land"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "árıd˘búr˘",
+      "headword_simple": "aridbur",
+      "pos": "n.",
+      "english": [
+        "fallow",
+        "land left uncultivated"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "árın˘haráǧ˘",
+      "headword_simple": "arinharag",
+      "pos": "n.",
+      "english": [
+        "land-tax"
+      ],
+      "categories": [
+        "finance",
+        "land"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "árıg˘",
+      "headword_simple": "arig",
+      "pos": "n.",
+      "english": [
+        "side"
+      ],
+      "verb_forms": {
+        "present": "árıgk(ı)˘, -íkk(ı)˘, -kı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "mán˘aríkkeb˘bún˘",
+          "english": "(s)he (it) lies on that (other) side."
+        },
+        {
+          "nubian": "ín˘aríkken˘nókkoran˘",
+          "english": "they went (have gone) in this direction."
+        }
+      ],
+      "categories": [
+        "direction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    },
+    {
+      "headword": "aríkk(ı)˘",
+      "headword_simple": "arikki",
+      "pos": "v.t.",
+      "english": [
+        "cast",
+        "throw aside",
+        "off",
+        "down",
+        "away",
+        "drop",
+        "let fall",
+        "throw"
+      ],
+      "verb_forms": {
+        "present": "âı˘aríkkırı˘, er˘aríkkın˘ (-kī˘, -kı˘); fut. âı˘baríkkırı˘; perf. âı˘aríkkıgori˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 35
+    }
+  ]
+}

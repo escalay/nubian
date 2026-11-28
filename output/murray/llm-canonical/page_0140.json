@@ -1,0 +1,709 @@
+{
+  "book_page_number": 92,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "karkare",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "karkare"
+        }
+      ],
+      "english": [
+        "net for fish"
+      ],
+      "cognates": [],
+      "arabic_translation": "شبكة صيد",
+      "arabic_script": "شبكة صيد",
+      "ipa": "/karˈka.re/",
+      "simple_roman": "karkare",
+      "categories": [
+        "tool",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "karkare-ki kōn-ir tān-ir. = He threw the fishing net in the river."
+    },
+    {
+      "headword": "karri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "karri"
+        }
+      ],
+      "english": [
+        "crow"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kuruk",
+          "meaning": "Masai"
+        },
+        {
+          "language": "Hamitic",
+          "form": "koruk",
+          "meaning": "Bari"
+        }
+      ],
+      "arabic_translation": "غراب",
+      "arabic_script": "غراب",
+      "ipa": "/ˈkar.ri/",
+      "simple_roman": "karri",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "karri kagu-n murti-la dō-ir. = The crow sits on the horse's back."
+    },
+    {
+      "headword": "kárri",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kárri"
+        },
+        {
+          "dialect": "M",
+          "form": "karr-ē"
+        },
+        {
+          "dialect": "Mid",
+          "form": "arr"
+        }
+      ],
+      "english": [
+        "female (of animals)"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "korori",
+          "meaning": "Buduma"
+        }
+      ],
+      "arabic_translation": "أنثى",
+      "arabic_script": "أنثى",
+      "ipa": "/ˈkar.ri/",
+      "simple_roman": "karri",
+      "categories": [
+        "animal",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ti karr-ē-ka ūk-ir. = I saw a female cow."
+    },
+    {
+      "headword": "kars",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "kars"
+        }
+      ],
+      "english": [
+        "pleasant",
+        "good"
+      ],
+      "usage_examples": [
+        "kars-ūl good day!"
+      ],
+      "cognates": [],
+      "arabic_translation": "لطيف",
+      "arabic_script": "لطيف",
+      "ipa": "/kars/",
+      "simple_roman": "kars",
+      "categories": [
+        "emotion",
+        "greeting"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "kars-ūl! = Good day!"
+    },
+    {
+      "headword": "kärsi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kärsi"
+        }
+      ],
+      "english": [
+        "strife",
+        "contention",
+        "agony"
+      ],
+      "variant_forms": [
+        "kärs-ar",
+        "kärsi-g (v.t. fight)",
+        "kärsi-ge (s. war)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kar",
+          "meaning": "quarrel (Kafa)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "karé-he",
+          "meaning": "grow angry (Kafa)"
+        }
+      ],
+      "arabic_translation": "نزاع",
+      "arabic_script": "نزاع",
+      "ipa": "/ˈkær.si/",
+      "simple_roman": "kärsi",
+      "categories": [
+        "emotion",
+        "military"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kärsi-ge agil-an. = The war has ended."
+    },
+    {
+      "headword": "kárü",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kárü"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kori"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "goro"
+        }
+      ],
+      "english": [
+        "shield"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "ḳrr",
+          "meaning": "shield"
+        }
+      ],
+      "arabic_translation": "درع",
+      "arabic_script": "درع",
+      "ipa": "/ˈka.ry/",
+      "simple_roman": "karu",
+      "categories": [
+        "tool",
+        "military"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai kárü-ka tān-ir. = I hold the shield."
+    },
+    {
+      "headword": "kárü",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kárü"
+        },
+        {
+          "dialect": "M",
+          "form": "kára-g"
+        },
+        {
+          "dialect": "K",
+          "form": "karw-īd"
+        }
+      ],
+      "english": [
+        "fumigate",
+        "burn incense"
+      ],
+      "variant_forms": [
+        "karw-īd (incense)"
+      ],
+      "cognates": [],
+      "arabic_translation": "تبخير",
+      "arabic_script": "بخر",
+      "ipa": "/ˈka.ry/",
+      "simple_roman": "karu",
+      "categories": [
+        "action",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nōg-ka kárü-kōn. = She fumigated the house."
+    },
+    {
+      "headword": "kárüm",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kárüm"
+        },
+        {
+          "dialect": "M",
+          "form": "kárim"
+        }
+      ],
+      "english": [
+        "fennel",
+        "fenugreek"
+      ],
+      "cognates": [],
+      "arabic_translation": "حلبة",
+      "arabic_script": "حلبة",
+      "ipa": "/ˈka.rym/",
+      "simple_roman": "karum",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kárüm-ka kal-ir. = He eats fenugreek."
+    },
+    {
+      "headword": "karumb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "karumb"
+        }
+      ],
+      "english": [
+        "locust-bean",
+        "carob-tree"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥarnūb",
+          "meaning": "carob"
+        }
+      ],
+      "arabic_translation": "خروب",
+      "arabic_script": "خروب",
+      "ipa": "/kaˈrumb/",
+      "simple_roman": "karumb",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "karumb gūm-ōn. = The carob is sweet."
+    },
+    {
+      "headword": "käs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "käs"
+        },
+        {
+          "dialect": "D",
+          "form": "gäs"
+        }
+      ],
+      "english": [
+        "draw out",
+        "draw water",
+        "work a shaduf"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "gutata",
+          "meaning": "Ge'ez"
+        },
+        {
+          "language": "Central African",
+          "form": "kase",
+          "meaning": "Kanuri"
+        }
+      ],
+      "arabic_translation": "سحب الماء",
+      "arabic_script": "استقى",
+      "ipa": "/kæs/",
+      "simple_roman": "kes",
+      "categories": [
+        "action",
+        "agriculture",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman-ka käs-ir. = He is drawing water."
+    },
+    {
+      "headword": "käs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "käs"
+        },
+        {
+          "dialect": "KD",
+          "form": "käss"
+        }
+      ],
+      "english": [
+        "wipe",
+        "wipe off",
+        "lick off",
+        "plaster",
+        "whitewash"
+      ],
+      "usage_examples": [
+        "tokkabē-gi käss K. make a threshing-floor with water, mud, and cow-dung."
+      ],
+      "cognates": [],
+      "arabic_translation": "مسح",
+      "arabic_script": "مسح",
+      "ipa": "/kæs/",
+      "simple_roman": "kes",
+      "categories": [
+        "action",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ūng-ka käs! = Wipe the face!"
+    },
+    {
+      "headword": "kas",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kas"
+        }
+      ],
+      "english": [
+        "be full of"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kaš",
+          "meaning": "be full of food"
+        }
+      ],
+      "arabic_translation": "شبع",
+      "arabic_script": "شبع",
+      "ipa": "/kas/",
+      "simple_roman": "kas",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kasi-bū. = To be full."
+    },
+    {
+      "headword": "käs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "käs"
+        },
+        {
+          "dialect": "KD",
+          "form": "kas"
+        },
+        {
+          "dialect": "KD",
+          "form": "kis"
+        }
+      ],
+      "english": [
+        "weave",
+        "spin",
+        "wind",
+        "wrap a turban"
+      ],
+      "variant_forms": [
+        "kas-ir (turban)",
+        "kas-kas-ō (straw hat)",
+        "kāsi (rope of rushes)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gäs",
+          "meaning": "Bedawi"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kiso",
+          "meaning": "Hausa 'twist'"
+        }
+      ],
+      "arabic_translation": "نسج",
+      "arabic_script": "نسج",
+      "ipa": "/kæs/",
+      "simple_roman": "kes",
+      "categories": [
+        "action",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "käs-ir-ka kis-ir. = He is winding the turban."
+    },
+    {
+      "headword": "kāsi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kāsi"
+        }
+      ],
+      "english": [
+        "fruit of Acacia nilotica"
+      ],
+      "cognates": [],
+      "arabic_translation": "ثمار السنط",
+      "arabic_script": "قرض",
+      "ipa": "/ˈkaː.si/",
+      "simple_roman": "kaasi",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kāsi gart-ir. = The acacia fruit is bitter."
+    },
+    {
+      "headword": "kāš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kāš"
+        },
+        {
+          "dialect": "D",
+          "form": "kāše"
+        }
+      ],
+      "english": [
+        "turn about",
+        "turn meat on fire",
+        "stir dough",
+        "search"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kaš",
+          "meaning": "roast meat"
+        }
+      ],
+      "arabic_translation": "بحث / قلب الطعام",
+      "arabic_script": "فتش",
+      "ipa": "/kaːʃ/",
+      "simple_roman": "kaash",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ti-ka kāš-ir. = He is searching for the cow."
+    },
+    {
+      "headword": "kaš-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kaš-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "kassīye"
+        }
+      ],
+      "english": [
+        "pod",
+        "husk",
+        "shell"
+      ],
+      "cognates": [],
+      "arabic_translation": "قشرة",
+      "arabic_script": "قشرة",
+      "ipa": "/kaˈʃe/",
+      "simple_roman": "kashe",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kaš-ē-ka fūd! = Strip the husk!"
+    },
+    {
+      "headword": "kaši-kir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kaši-kir"
+        },
+        {
+          "dialect": "M",
+          "form": "kači-kir"
+        }
+      ],
+      "english": [
+        "crackle (of the joints)"
+      ],
+      "cognates": [],
+      "arabic_translation": "فرقعة المفاصل",
+      "arabic_script": "فرقعة",
+      "ipa": "/kaʃiˈkir/",
+      "simple_roman": "kashikir",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "kad",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā-ka kaši-kir-an. = The joints crackled."
+    },
+    {
+      "headword": "kašir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kašir"
+        }
+      ],
+      "english": [
+        "baskets for packing beans"
+      ],
+      "cognates": [],
+      "arabic_translation": "سلة لتعبئة الفول",
+      "arabic_script": "سلة",
+      "ipa": "/kaˈʃir/",
+      "simple_roman": "kashir",
+      "categories": [
+        "tool",
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kašir-ka aman-ir tān-ōn. = He left the bean baskets in the Nile."
+    },
+    {
+      "headword": "kaš-k",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kaš-k"
+        },
+        {
+          "dialect": "D",
+          "form": "kač-č"
+        },
+        {
+          "dialect": "M",
+          "form": "kaš"
+        }
+      ],
+      "english": [
+        "play cards",
+        "play chess"
+      ],
+      "cognates": [],
+      "arabic_translation": "لعب الورق",
+      "arabic_script": "لعب",
+      "ipa": "/kaʃk/",
+      "simple_roman": "kashk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai kō-kan kaš-k-ir. = We are playing cards."
+    },
+    {
+      "headword": "kašrińg-ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kašrińg-ō"
+        }
+      ],
+      "english": [
+        "bean",
+        "vetch"
+      ],
+      "cognates": [],
+      "arabic_translation": "بيسية / بقلة",
+      "arabic_script": "بقلة",
+      "ipa": "/kaʃriŋˈɡoː/",
+      "simple_roman": "kashringo",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "root": "ašrańg-ō",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kašrińg-ō-ka jān-ir. = He is selling beans."
+    }
+  ],
+  "extraction_notes": "Extracted from page 92. Murray provides variations for terms like 'shield' across various Kordofan dialects. Noted connections between 'weaving/spinning' and 'turban' forms."
+}

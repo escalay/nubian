@@ -1,0 +1,710 @@
+{
+  "book_page_number": 166,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "tissi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tissi"
+        }
+      ],
+      "english": [
+        "afterbirth"
+      ],
+      "arabic_translation": "خلاص",
+      "arabic_script": "خلاص",
+      "ipa": "/ˈtis.si/",
+      "simple_roman": "tissi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tissi-li nēn-i? = Where is the afterbirth?"
+    },
+    {
+      "headword": "tišri",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tišri"
+        },
+        {
+          "dialect": "K",
+          "form": "tičri"
+        }
+      ],
+      "english": [
+        "upright",
+        "honest",
+        "straight",
+        "flat"
+      ],
+      "arabic_translation": "مستقيم",
+      "arabic_script": "مستقيم",
+      "ipa": "/ˈtiʃ.ri/",
+      "simple_roman": "tishri",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id-li tišri-n. = The man is honest."
+    },
+    {
+      "headword": "titim",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "titim"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "titum"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "tidime"
+        }
+      ],
+      "english": [
+        "pigeon"
+      ],
+      "arabic_translation": "حمامة",
+      "arabic_script": "حمامة",
+      "ipa": "/ˈti.tim/",
+      "simple_roman": "titim",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "titim-ga gi-ka. = See the pigeon."
+    },
+    {
+      "headword": "tīw",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tīw"
+        }
+      ],
+      "english": [
+        "bale out water"
+      ],
+      "usage_examples": [
+        "ai kùbir-tōn esi-gi bi-tīw-ri = I will bale out the boat."
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "aṭiwi",
+          "meaning": "small water-pot"
+        }
+      ],
+      "arabic_translation": "نزح الماء",
+      "arabic_script": "نزح الماء",
+      "ipa": "/tiːw/",
+      "simple_roman": "tiiw",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai kùbir-tōn esi-gi bi-tīw-ri. = I will bale out the water from the boat."
+    },
+    {
+      "headword": "tiwir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tiwir"
+        },
+        {
+          "dialect": "D",
+          "form": "díwir"
+        },
+        {
+          "dialect": "K",
+          "form": "tūr"
+        }
+      ],
+      "english": [
+        "evening"
+      ],
+      "arabic_translation": "مساء",
+      "arabic_script": "مساء",
+      "ipa": "/ˈti.wir/",
+      "simple_roman": "tiwir",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tiwir-ka tūl-le. = In the evening he enters."
+    },
+    {
+      "headword": "tíwri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tíwri"
+        }
+      ],
+      "english": [
+        "his friend"
+      ],
+      "arabic_translation": "صديقه",
+      "arabic_script": "صديقه",
+      "ipa": "/ˈtiw.ri/",
+      "simple_roman": "tiwri",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "wēr",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tíwri b-ī-re. = His friend is coming."
+    },
+    {
+      "headword": "tō",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tō"
+        },
+        {
+          "dialect": "M",
+          "form": "tau"
+        }
+      ],
+      "english": [
+        "sweep"
+      ],
+      "arabic_translation": "كنس",
+      "arabic_script": "يدلك/يكنس",
+      "ipa": "/toː/",
+      "simple_roman": "too",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nō-ga tō. = Sweep the house."
+    },
+    {
+      "headword": "toale",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "toale"
+        }
+      ],
+      "english": [
+        "stream"
+      ],
+      "arabic_translation": "جدول",
+      "arabic_script": "جدول",
+      "ipa": "/ˈto.a.le/",
+      "simple_roman": "toale",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "toale jaman-ra. = The stream is dry."
+    },
+    {
+      "headword": "tob",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tob"
+        },
+        {
+          "dialect": "M",
+          "form": "tōff"
+        }
+      ],
+      "english": [
+        "dip"
+      ],
+      "arabic_translation": "غمس",
+      "arabic_script": "غمس",
+      "ipa": "/tob/",
+      "simple_roman": "tob",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "tab",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "esi-r tob. = Dip in the water."
+    },
+    {
+      "headword": "tob",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tob"
+        },
+        {
+          "dialect": "D",
+          "form": "több"
+        },
+        {
+          "dialect": "M",
+          "form": "tōf"
+        }
+      ],
+      "english": [
+        "pat",
+        "fondle",
+        "whip"
+      ],
+      "variant_forms": [
+        "tob-ed-tir",
+        "tōffa-tir",
+        "tob-ai"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "tabtab",
+          "meaning": "pat"
+        }
+      ],
+      "arabic_translation": "ربت",
+      "arabic_script": "ربت",
+      "ipa": "/tob/",
+      "simple_roman": "tob",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "tōd-ga tōf. = Fondle the child."
+    },
+    {
+      "headword": "tob",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tob"
+        }
+      ],
+      "english": [
+        "world",
+        "weather"
+      ],
+      "arabic_translation": "عالم",
+      "arabic_script": "عالم / جو",
+      "ipa": "/tob/",
+      "simple_roman": "tob",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tob sōn. = The world is good."
+    },
+    {
+      "headword": "tob-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tob-ē"
+        }
+      ],
+      "english": [
+        "loaf of dura-bread"
+      ],
+      "arabic_translation": "رغيف",
+      "arabic_script": "رغيف ذرة",
+      "ipa": "/toˈbeː/",
+      "simple_roman": "tob-ee",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tob-ē-ga dēle. = Give me the loaf."
+    },
+    {
+      "headword": "tōb",
+      "pos": "v.i.",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tōb"
+        },
+        {
+          "dialect": "K",
+          "form": "tūb"
+        }
+      ],
+      "english": [
+        "repent"
+      ],
+      "arabic_translation": "تاب",
+      "arabic_script": "تاب",
+      "ipa": "/toːb/",
+      "simple_roman": "toob",
+      "categories": [
+        "religion",
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "tōb-rē. = He repented."
+    },
+    {
+      "headword": "több",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "több"
+        }
+      ],
+      "english": [
+        "build with mud"
+      ],
+      "arabic_translation": "بنى",
+      "arabic_script": "بنى بالطين",
+      "ipa": "/tœbb/",
+      "simple_roman": "tobb",
+      "categories": [
+        "action",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "root": "tūb",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nō-ga több-ir. = Building the house with mud."
+    },
+    {
+      "headword": "tobel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tobel"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tebel-dir"
+        }
+      ],
+      "english": [
+        "key",
+        "bolt",
+        "door"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ṭabala",
+          "meaning": "shut"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ṭabal",
+          "meaning": "shut"
+        }
+      ],
+      "arabic_translation": "مفتاح",
+      "arabic_script": "مفتاح / ترباس",
+      "ipa": "/ˈto.bel/",
+      "simple_roman": "tobel",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "tobel-ga dēn-i? = Where is the key?"
+    },
+    {
+      "headword": "tobl-é",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tobl-é"
+        }
+      ],
+      "english": [
+        "fruit of Adansonia digitata"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "tebal-di",
+          "meaning": "Adansonia digitata"
+        }
+      ],
+      "arabic_translation": "ثمرا التبلدي",
+      "arabic_script": "ثمار القرض / تبلدي",
+      "ipa": "/tobˈle/",
+      "simple_roman": "tobl-e",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tob-šínda",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tob-šínda"
+        },
+        {
+          "dialect": "K",
+          "form": "tō-šínga múmut"
+        },
+        {
+          "dialect": "D",
+          "form": "tōd-ágil"
+        }
+      ],
+      "english": [
+        "Mormyrus caschive (fish)",
+        "Gnathonemus cyprinoides (fish)"
+      ],
+      "arabic_translation": "سمكة نيلية",
+      "arabic_script": "سمك خشم البنات",
+      "ipa": "/tobˈʃin.da/",
+      "simple_roman": "tob-shinda",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tō(d)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tōd"
+        },
+        {
+          "dialect": "M",
+          "form": "tūní",
+          "plural": "plural"
+        },
+        {
+          "dialect": "KD",
+          "form": "tóni",
+          "plural": "plural"
+        },
+        {
+          "dialect": "ON",
+          "form": "tot"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tondo"
+        }
+      ],
+      "english": [
+        "child",
+        "boy",
+        "son",
+        "small",
+        "little"
+      ],
+      "variant_forms": [
+        "tōd-ágil",
+        "tōd-añ"
+      ],
+      "usage_examples": [
+        "kùb-tōd = little ship",
+        "esi-tōd = thin",
+        "kō-tōd = alone",
+        "tōd-n ēn = daughter-in-law"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ṭen-",
+          "meaning": "be small"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ten",
+          "meaning": "child"
+        }
+      ],
+      "arabic_translation": "ولد",
+      "arabic_script": "ولد / طفل / صغير",
+      "ipa": "/toːd/",
+      "simple_roman": "tood",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wel-tōd b-ī-re. = The little dog is coming."
+    },
+    {
+      "headword": "tōdi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tōdi"
+        }
+      ],
+      "english": [
+        "female diviner"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "ṭedo",
+          "meaning": "bewitch"
+        }
+      ],
+      "arabic_translation": "عرافة",
+      "arabic_script": "عرافة",
+      "ipa": "/ˈtoː.di/",
+      "simple_roman": "toodi",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "toek",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "toek"
+        }
+      ],
+      "english": [
+        "power",
+        "miracle"
+      ],
+      "arabic_translation": "معجزة",
+      "arabic_script": "قوة / معجزة",
+      "ipa": "/to.ek/",
+      "simple_roman": "toek",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "tōf",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tōf"
+        },
+        {
+          "dialect": "D",
+          "form": "több"
+        }
+      ],
+      "english": [
+        "beat",
+        "fondle"
+      ],
+      "arabic_translation": "ربت",
+      "arabic_script": "ضرب / ربت",
+      "ipa": "/toːf/",
+      "simple_roman": "toof",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tog",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tog"
+        }
+      ],
+      "english": [
+        "leave",
+        "let go",
+        "let loose"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tag",
+          "meaning": "depart (Somali)"
+        }
+      ],
+      "arabic_translation": "ترك",
+      "arabic_script": "ترك / أطلق",
+      "ipa": "/tog/",
+      "simple_roman": "tog",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tog-ga! = Let it go!"
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 166. Includes several specialized Dairawi (Dai.) and Midob (Mid.) terms. Noted the diminutive use of 'tōd' (child) in compounds. IPA provided is a phonetic approximation based on the Murray transcription rules."
+}

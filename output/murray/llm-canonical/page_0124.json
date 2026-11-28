@@ -1,0 +1,729 @@
+{
+  "book_page_number": 76,
+  "letter_section": "I",
+  "entries": [
+    {
+      "headword": "isā",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "isā"
+        }
+      ],
+      "english": [
+        "take"
+      ],
+      "variant_forms": [
+        "isa-we"
+      ],
+      "usage_examples": [
+        "isa-we take! (Only in imperative.)"
+      ],
+      "arabic_translation": "khudh",
+      "arabic_script": "خذ",
+      "ipa": "/iˈsaː/",
+      "simple_roman": "isaa",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "isā",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "isā"
+        }
+      ],
+      "english": [
+        "now",
+        "this moment"
+      ],
+      "variant_forms": [
+        "in saā"
+      ],
+      "simple_roman": "isaa",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "root": "saā",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "isai",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "isai"
+        },
+        {
+          "dialect": "M",
+          "form": "sai"
+        },
+        {
+          "dialect": "M",
+          "form": "sī"
+        },
+        {
+          "dialect": "M",
+          "form": "hī"
+        },
+        {
+          "dialect": "M",
+          "form": "zī"
+        },
+        {
+          "dialect": "ON",
+          "form": "exc"
+        }
+      ],
+      "english": [
+        "who",
+        "which"
+      ],
+      "variant_forms": [
+        "isai-koti",
+        "isai whence?"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "A. E. 'isy",
+          "meaning": "who/what?"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Ga. isa",
+          "meaning": "who/what?"
+        }
+      ],
+      "arabic_translation": "man",
+      "arabic_script": "من",
+      "ipa": "/iˈsaɪ/",
+      "simple_roman": "isai",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "isandi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "isandi"
+        }
+      ],
+      "english": [
+        "fear"
+      ],
+      "arabic_translation": "khawf",
+      "arabic_script": "خوف",
+      "ipa": "/iˈsandi/",
+      "simple_roman": "isandi",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "isb-e",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "isb-e"
+        }
+      ],
+      "english": [
+        "roll about",
+        "wallow"
+      ],
+      "ipa": "/ˈisbe/",
+      "simple_roman": "isbe",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "isbite",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "isbite"
+        }
+      ],
+      "english": [
+        "drinking-bowl",
+        "cup"
+      ],
+      "variant_forms": [
+        "dibite"
+      ],
+      "arabic_translation": "kuub",
+      "arabic_script": "كوب",
+      "ipa": "/isˈbite/",
+      "simple_roman": "isbite",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "isi-g",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "isi-g"
+        }
+      ],
+      "english": [
+        "ask"
+      ],
+      "usage_examples": [
+        "wíđē tekki isig-wēsan Luke xx. 28. Again they asked him, saying."
+      ],
+      "arabic_translation": "sa'ala",
+      "arabic_script": "سأل",
+      "ipa": "/iˈsig/",
+      "simple_roman": "isig",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wíđē tekki isig-wēsan. = Again they asked him."
+    },
+    {
+      "headword": "isintāti",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "isintāti"
+        }
+      ],
+      "english": [
+        "when"
+      ],
+      "arabic_translation": "mataa",
+      "arabic_script": "متى",
+      "ipa": "/isinˈtaːti/",
+      "simple_roman": "isintaati",
+      "categories": [
+        "time",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "isai-n tāg-ki",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "isiṅgi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "isiṅgi"
+        }
+      ],
+      "english": [
+        "cream",
+        "fresh butter"
+      ],
+      "variant_forms": [
+        "essiṅgi"
+      ],
+      "arabic_translation": "qashta",
+      "arabic_script": "قشطة",
+      "ipa": "/iˈsiŋgi/",
+      "simple_roman": "isingi",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iskid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "iskid"
+        },
+        {
+          "dialect": "M",
+          "form": "īskid"
+        },
+        {
+          "dialect": "K",
+          "form": "ésked"
+        },
+        {
+          "dialect": "ON",
+          "form": "CHYTI"
+        }
+      ],
+      "english": [
+        "earth",
+        "dust",
+        "sand"
+      ],
+      "variant_forms": [
+        "iskid-món"
+      ],
+      "arabic_translation": "turaab",
+      "arabic_script": "تراب",
+      "ipa": "/ˈiskid/",
+      "simple_roman": "iskid",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iskin",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "iskin"
+        }
+      ],
+      "english": [
+        "thus"
+      ],
+      "ipa": "/ˈiskin/",
+      "simple_roman": "iskin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iskīn-tē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "iskīn-tē"
+        },
+        {
+          "dialect": "K",
+          "form": "iskit-tē"
+        },
+        {
+          "dialect": "KM",
+          "form": "sikit"
+        },
+        {
+          "dialect": "KM",
+          "form": "sikit-te"
+        },
+        {
+          "dialect": "KD",
+          "form": "jikit"
+        },
+        {
+          "dialect": "KD",
+          "form": "jigid"
+        },
+        {
+          "dialect": "M",
+          "form": "jígir"
+        }
+      ],
+      "english": [
+        "rat",
+        "mouse"
+      ],
+      "variant_forms": [
+        "iskīn-tē nora",
+        "iskittē kúsu"
+      ],
+      "arabic_translation": "fa'r",
+      "arabic_script": "فأر",
+      "ipa": "/isˈkiːnteː/",
+      "simple_roman": "iskiintee",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "isk-ir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "isk-ir"
+        },
+        {
+          "dialect": "KD",
+          "form": "ūsk-ur"
+        }
+      ],
+      "english": [
+        "put",
+        "place"
+      ],
+      "arabic_translation": "wada'a",
+      "arabic_script": "وضع",
+      "ipa": "/ˈiskir/",
+      "simple_roman": "iskir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iskitti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "iskitti",
+          "plural": "iskitti-rī"
+        },
+        {
+          "dialect": "M",
+          "form": "ískid",
+          "plural": "íski-rī"
+        }
+      ],
+      "english": [
+        "guest"
+      ],
+      "arabic_translation": "dayf",
+      "arabic_script": "ضيف",
+      "ipa": "/isˈkitti/",
+      "simple_roman": "iskitti",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iskód-u",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "iskód-u"
+        },
+        {
+          "dialect": "D",
+          "form": "eskód-i"
+        },
+        {
+          "dialect": "M",
+          "form": "óskód-a"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ukuddi"
+        }
+      ],
+      "english": [
+        "nine"
+      ],
+      "variant_forms": [
+        "iskod-ínti",
+        "iskod-ítti"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. išşađig",
+          "meaning": "nine"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Som. sagál",
+          "meaning": "nine"
+        }
+      ],
+      "arabic_translation": "tis'a",
+      "arabic_script": "تسعة",
+      "ipa": "/isˈkodu/",
+      "simple_roman": "iskodu",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "isōn",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "isōn"
+        },
+        {
+          "dialect": "M",
+          "form": "isōni"
+        },
+        {
+          "dialect": "M",
+          "form": "issōn"
+        }
+      ],
+      "english": [
+        "when"
+      ],
+      "variant_forms": [
+        "isōn-tōn"
+      ],
+      "arabic_translation": "mataa",
+      "arabic_script": "متى",
+      "ipa": "/iˈsoːn/",
+      "simple_roman": "isoon",
+      "categories": [
+        "time",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iss-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "iss-ē"
+        }
+      ],
+      "english": [
+        "dough"
+      ],
+      "arabic_translation": "ajīn",
+      "arabic_script": "عجين",
+      "ipa": "/isˈseː/",
+      "simple_roman": "issee",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iss-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "iss-ē"
+        }
+      ],
+      "english": [
+        "feel",
+        "grope"
+      ],
+      "variant_forms": [
+        "iss-ē pulse"
+      ],
+      "usage_examples": [
+        "ai b-issē-ri júgutti-n ágar-ki I will feel for a place for the cautery."
+      ],
+      "simple_roman": "issee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "issi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "issi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "itu"
+        }
+      ],
+      "english": [
+        "louse"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. se",
+          "meaning": "louse"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Mas. ašei",
+          "meaning": "louse"
+        }
+      ],
+      "arabic_translation": "qamla",
+      "arabic_script": "قملة",
+      "ipa": "/ˈissi/",
+      "simple_roman": "issi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "issādta",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "issādta"
+        },
+        {
+          "dialect": "M",
+          "form": "issā-ga"
+        }
+      ],
+      "english": [
+        "now"
+      ],
+      "simple_roman": "issaadta",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "saāt-ga",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "issid-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "issid-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "issidē"
+        },
+        {
+          "dialect": "K",
+          "form": "ersid-ē"
+        }
+      ],
+      "english": [
+        "cold in the head"
+      ],
+      "ipa": "/isˈsideː/",
+      "simple_roman": "issidee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "issi-ṅa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "issi-ṅa"
+        },
+        {
+          "dialect": "DM",
+          "form": "esi-r"
+        }
+      ],
+      "english": [
+        "bottle"
+      ],
+      "arabic_translation": "zujaja",
+      "arabic_script": "زجاجة",
+      "ipa": "/isˈsiŋa/",
+      "simple_roman": "issinya",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "esi (water)",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "issi-tōd",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "issi-tōd"
+        },
+        {
+          "dialect": "K",
+          "form": "esē-tōd"
+        }
+      ],
+      "english": [
+        "thin",
+        "slender"
+      ],
+      "ipa": "/issiˈtoːd/",
+      "simple_roman": "issitood",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "esē",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 76. Noted common variants for 'rat' (iskintē) across dialects and the complex development of the number 'nine' (iskodu). Standardized phonetic romanization for simple_roman fields."
+}

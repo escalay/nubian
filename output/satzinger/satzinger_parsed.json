@@ -1,0 +1,5495 @@
+{
+  "metadata": {
+    "source": {
+      "short": "Satzinger",
+      "title": "Short Archaeological Wordlist in English, Sudani Arabic and Nobiin",
+      "author": "Helmut Satzinger",
+      "year": 2018,
+      "dialects": [
+        "FM"
+      ]
+    },
+    "total_entries": 241,
+    "entry_types": {
+      "greeting": 29,
+      "word": 179,
+      "phrase": 33
+    }
+  },
+  "entries": [
+    {
+      "id": "satzinger_8_0",
+      "entry_type": "greeting",
+      "headword": "General greeting formula, addressing one or several persons, on arrival or departure:",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "is-salām ʿalēkum ; “peace be on you”",
+          "notes": "same as Arabic"
+        }
+      ],
+      "english": [
+        "General greeting formula, addressing one or several persons, on arrival or departure:"
+      ],
+      "sudani_arabic": [
+        "is-salām ʿalēkum",
+        "“peace be on you”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "satzinger_8_1",
+      "entry_type": "greeting",
+      "headword": "response:",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "wi-ʿalēkum is-salām ; “and on you be peace”",
+          "notes": "same as Arabic"
+        }
+      ],
+      "english": [
+        "response:"
+      ],
+      "sudani_arabic": [
+        "wi-ʿalēkum is-salām",
+        "“and on you be peace”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "satzinger_8_2",
+      "entry_type": "greeting",
+      "headword": "Good morning",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "maska fiónàà",
+          "notes": "addressing one person"
+        }
+      ],
+      "english": [
+        "Good morning"
+      ],
+      "sudani_arabic": [
+        "ṣabāḥ il-khēr",
+        "“a morning in well-being”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "satzinger_8_3",
+      "entry_type": "greeting",
+      "headword": "response:",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "maska fiisshóò",
+          "notes": "addressing several persons"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "both: “did you sleep well?”"
+        }
+      ],
+      "english": [
+        "response:"
+      ],
+      "sudani_arabic": [
+        "ṣabāḥ in-nūr",
+        "“a morning in light”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "satzinger_8_4",
+      "entry_type": "greeting",
+      "headword": "Good evening",
+      "category": "greeting",
+      "english": [
+        "Good evening"
+      ],
+      "sudani_arabic": [
+        "masa il-khēr",
+        "“an evening in well-being”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "satzinger_8_5",
+      "entry_type": "greeting",
+      "headword": "response:",
+      "category": "greeting",
+      "english": [
+        "response:"
+      ],
+      "sudani_arabic": [
+        "masa il-nūr",
+        "“an evening in light”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "satzinger_8_6",
+      "entry_type": "greeting",
+      "headword": "Good night",
+      "category": "greeting",
+      "english": [
+        "Good night"
+      ],
+      "sudani_arabic": [
+        "tisbaḥ ʿala khēr (to male) /",
+        "tisbaḥi ... (to female) /",
+        "tisbaḥu ... (to several)",
+        "“wake up in well-being”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "satzinger_8_7",
+      "entry_type": "greeting",
+      "headword": "response:",
+      "category": "greeting",
+      "english": [
+        "response:"
+      ],
+      "sudani_arabic": [
+        "w-inta min ahl in-nūr (to male) /",
+        "w-inti ... (to female) /",
+        "w-intu ... (to several)",
+        "“and you may be one of those who are in light”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "satzinger_8_8",
+      "entry_type": "greeting",
+      "headword": "Good night",
+      "category": "greeting",
+      "english": [
+        "Good night"
+      ],
+      "sudani_arabic": [
+        "tisbaḥ ʿala n-nūr (to male) /",
+        "tisbaḥi ... (to female) /",
+        "tisbaḥu ... (to several)",
+        "“wake up in well-being”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "satzinger_8_9",
+      "entry_type": "greeting",
+      "headword": "response:",
+      "category": "greeting",
+      "english": [
+        "response:"
+      ],
+      "sudani_arabic": [
+        "w-inta min ahl il-khēr (to male) /",
+        "w-inti ... (to female) /",
+        "w-intu ... (to several)",
+        "“and you may be one of those who are well”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "satzinger_8_10",
+      "entry_type": "greeting",
+      "headword": "Good-bye ; (said to person leaving)",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "ir nóogàfi"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "“are you",
+          "notes": "really"
+        }
+      ],
+      "english": [
+        "Good-bye ; (said to person leaving)"
+      ],
+      "sudani_arabic": [
+        "maʿa s-salāma",
+        "“(go) with peace”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 8
+        }
+      ]
+    },
+    {
+      "id": "satzinger_9_0",
+      "entry_type": "greeting",
+      "headword": "response:",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "ay issáaka nóogàfil"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "“I’ll now go”"
+        }
+      ],
+      "english": [
+        "response:"
+      ],
+      "sudani_arabic": [
+        "allāh yisállimak (to male) /",
+        "yisállimik (to female) /",
+        "yisallímkum (to several)"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "satzinger_9_1",
+      "entry_type": "greeting",
+      "headword": "Allow me to go ; (said by person leaving)",
+      "category": "greeting",
+      "english": [
+        "Allow me to go ; (said by person leaving)"
+      ],
+      "sudani_arabic": [
+        "ʿan iznak (to male) /",
+        "ʿan iznik (to female) /",
+        "ʿan iznûkum (to several)"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "satzinger_9_2",
+      "entry_type": "word",
+      "headword": "Welcome",
+      "category": "greeting",
+      "english": [
+        "Welcome"
+      ],
+      "sudani_arabic": [
+        "ahlan wa-sahlan"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "satzinger_9_3",
+      "entry_type": "greeting",
+      "headword": "response:",
+      "category": "greeting",
+      "english": [
+        "response:"
+      ],
+      "sudani_arabic": [
+        "ahlan bîk (to male) /",
+        "... bîki (to female) /",
+        "... bîkum (to several),",
+        "“welcome to you”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "satzinger_9_4",
+      "entry_type": "greeting",
+      "headword": "It is good to have ; you with us (as visitor)",
+      "category": "greeting",
+      "english": [
+        "It is good to have ; you with us (as visitor)"
+      ],
+      "sudani_arabic": [
+        "anîst u-sharâft (to male) /",
+        "anîsti u-sharafîi (to female) /",
+        "anîstu u-sharâftu (to several)",
+        "“you brought amiability and honour”",
+        "anîstina (to male) /",
+        "anistîna (to female) /",
+        "anistûna (to several)",
+        "“you have brought us amiability ”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "satzinger_9_5",
+      "entry_type": "greeting",
+      "headword": "response:",
+      "category": "greeting",
+      "english": [
+        "response:"
+      ],
+      "sudani_arabic": [
+        "shukran “thanks”",
+        "Allāh yiʾánsak (to male) /",
+        "... yiʾánsik (to female) /",
+        "... yiʾanískum (to several)",
+        "“may God give you amiability ”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "satzinger_9_6",
+      "entry_type": "word",
+      "headword": "Congratulations!",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "agréeskatti"
+        }
+      ],
+      "english": [
+        "Congratulations!"
+      ],
+      "sudani_arabic": [
+        "mabrûk",
+        "“blessed (situation or sim.)”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "satzinger_9_7",
+      "entry_type": "greeting",
+      "headword": "response:",
+      "category": "greeting",
+      "english": [
+        "response:"
+      ],
+      "sudani_arabic": [
+        "Allāh yibārik fik (to male) /",
+        "Allāh yibārik fiki (to female) /",
+        "Allāh yibārik fikum (to several)",
+        "“may God bless you”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "satzinger_9_8",
+      "entry_type": "greeting",
+      "headword": "Best wishes (at all ; festive occasions, ; especially birthdays ; and anniversaries)",
+      "category": "greeting",
+      "english": [
+        "Best wishes (at all ; festive occasions, ; especially birthdays ; and anniversaries)"
+      ],
+      "sudani_arabic": [
+        "kulli-sana w-inta ṭayyib (to male) /",
+        "... w-inti ṭáyyiba (to female) /",
+        "... w-intu ṭayyibîn (to several)",
+        "“may you be fine every year (again)”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "satzinger_9_9",
+      "entry_type": "greeting",
+      "headword": "response:",
+      "category": "greeting",
+      "english": [
+        "response:"
+      ],
+      "sudani_arabic": [
+        "w-inta (to male) /",
+        "w-inti (to female) /",
+        "w-intu (to several) b-khēr",
+        "“and you too may you be fine”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 9
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_0",
+      "entry_type": "word",
+      "headword": "Please",
+      "category": "greeting",
+      "english": [
+        "Please"
+      ],
+      "sudani_arabic": [
+        "law samáht (to male) /",
+        "samáhti (to female) /",
+        "samáhtu (to several)",
+        "“if you please”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_1",
+      "entry_type": "word",
+      "headword": "Please",
+      "category": "greeting",
+      "english": [
+        "Please"
+      ],
+      "sudani_arabic": [
+        "min faḍlak (to male) /",
+        "min faḍlik (to female) /",
+        "min fádlukum (to several)",
+        "“from your favour!”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_2",
+      "entry_type": "greeting",
+      "headword": "Please, I implore you",
+      "category": "greeting",
+      "english": [
+        "Please, I implore you"
+      ],
+      "sudani_arabic": [
+        "wi-hyātak (to male) /",
+        "wi-hyātik (to female) /",
+        "wi-hyátkum (to several)",
+        "“by your life!”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_3",
+      "entry_type": "greeting",
+      "headword": "Please help yourself",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "attakó, attaká"
+        }
+      ],
+      "english": [
+        "Please help yourself"
+      ],
+      "sudani_arabic": [
+        "itfáḍḍal (to male), itfáḍḍali (to female), itfáḍḍalu (to several)"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_4",
+      "entry_type": "greeting",
+      "headword": "Thank you",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "órosee"
+        }
+      ],
+      "english": [
+        "Thank you"
+      ],
+      "sudani_arabic": [
+        "shukran"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_5",
+      "entry_type": "greeting",
+      "headword": "Many thanks",
+      "category": "greeting",
+      "english": [
+        "Many thanks"
+      ],
+      "sudani_arabic": [
+        "aləf shukur",
+        "“thousand thanks”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_6",
+      "entry_type": "greeting",
+      "headword": "response:",
+      "category": "greeting",
+      "english": [
+        "response:"
+      ],
+      "sudani_arabic": [
+        "ʿafwan (in Egypt also: il-ʿafu )"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_7",
+      "entry_type": "greeting",
+      "headword": "God willing ! ; (used whenever talking of the future)",
+      "category": "greeting",
+      "english": [
+        "God willing ! ; (used whenever talking of the future)"
+      ],
+      "sudani_arabic": [
+        "in shā ʿAllāh",
+        "“if God wishes (it)”"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_8",
+      "entry_type": "greeting",
+      "headword": "It does not matter",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "wéeka áaymu"
+        }
+      ],
+      "english": [
+        "It does not matter"
+      ],
+      "sudani_arabic": [
+        "ma-ʿalēsh",
+        "(also “forget it!,” or even “sorry!”)"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_9",
+      "entry_type": "word",
+      "headword": "I",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "ay"
+        }
+      ],
+      "english": [
+        "I"
+      ],
+      "sudani_arabic": [
+        "ana"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_10",
+      "entry_type": "greeting",
+      "headword": "you (male)",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "ir"
+        }
+      ],
+      "english": [
+        "you (male)"
+      ],
+      "sudani_arabic": [
+        "inta"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_11",
+      "entry_type": "greeting",
+      "headword": "you (female)",
+      "category": "greeting",
+      "english": [
+        "you (female)"
+      ],
+      "sudani_arabic": [
+        "inti"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_12",
+      "entry_type": "word",
+      "headword": "he",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "tar"
+        }
+      ],
+      "english": [
+        "he"
+      ],
+      "sudani_arabic": [
+        "huwa"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_13",
+      "entry_type": "word",
+      "headword": "she",
+      "category": "greeting",
+      "english": [
+        "she"
+      ],
+      "sudani_arabic": [
+        "hiya"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_14",
+      "entry_type": "word",
+      "headword": "we",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "uu"
+        }
+      ],
+      "english": [
+        "we"
+      ],
+      "sudani_arabic": [
+        "iḥna"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_15",
+      "entry_type": "greeting",
+      "headword": "you (plural)",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "úr"
+        }
+      ],
+      "english": [
+        "you (plural)"
+      ],
+      "sudani_arabic": [
+        "intu"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_10_16",
+      "entry_type": "word",
+      "headword": "they",
+      "category": "greeting",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "tér"
+        }
+      ],
+      "english": [
+        "they"
+      ],
+      "sudani_arabic": [
+        "huma"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 10
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_0",
+      "entry_type": "word",
+      "headword": "excavations",
+      "category": "archaeology",
+      "english": [
+        "excavations"
+      ],
+      "sudani_arabic": [
+        "ḥafriyāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_1",
+      "entry_type": "word",
+      "headword": "director",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "dawwī “great one”"
+        }
+      ],
+      "english": [
+        "director"
+      ],
+      "sudani_arabic": [
+        "mudīr , fem. mudīra"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_2",
+      "entry_type": "word",
+      "headword": "foreman",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "ur “head”"
+        }
+      ],
+      "english": [
+        "foreman"
+      ],
+      "sudani_arabic": [
+        "rayyis"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_3",
+      "entry_type": "word",
+      "headword": "worker",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "jelli",
+          "plural": "jellikú"
+        }
+      ],
+      "english": [
+        "worker"
+      ],
+      "sudani_arabic": [
+        "ʿāmil / ʿummāl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_4",
+      "entry_type": "word",
+      "headword": "guard",
+      "category": "archaeology",
+      "english": [
+        "guard"
+      ],
+      "sudani_arabic": [
+        "ghafīr / ghúfara",
+        "ḥāris / ḥarsīn"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_5",
+      "entry_type": "word",
+      "headword": "photographer",
+      "category": "archaeology",
+      "english": [
+        "photographer"
+      ],
+      "sudani_arabic": [
+        "muṣawwarāti / muṣawwaratīya",
+        "muṣawwir / muṣawwirīn"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_6",
+      "entry_type": "word",
+      "headword": "inspector",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "wáahingi",
+          "plural": "waahingiku"
+        }
+      ],
+      "english": [
+        "inspector"
+      ],
+      "sudani_arabic": [
+        "mufattish / mufattishīn ,",
+        "fem. mufattisha / mufattishāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_7",
+      "entry_type": "phrase",
+      "headword": "cemetery, necropolis",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "shiláng , shiráng “Tomb”"
+        }
+      ],
+      "english": [
+        "cemetery, necropolis"
+      ],
+      "sudani_arabic": [
+        "magābir",
+        "madāfin (plur. of magbara and",
+        "madfan , respectively, “tomb”)"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_8",
+      "entry_type": "phrase",
+      "headword": "mound (hill)",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "dukki",
+          "plural": "dukkigú"
+        }
+      ],
+      "english": [
+        "mound (hill)"
+      ],
+      "sudani_arabic": [
+        "tall / tilāl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_9",
+      "entry_type": "word",
+      "headword": "square",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "tusíuka"
+        }
+      ],
+      "english": [
+        "square"
+      ],
+      "sudani_arabic": [
+        "murabbaʿ / murabbaʿāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_10",
+      "entry_type": "word",
+      "headword": "layer",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "notes": "toron-kóji “upper layer”"
+        }
+      ],
+      "english": [
+        "layer"
+      ],
+      "sudani_arabic": [
+        "tabaga / tabagāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_11",
+      "entry_type": "word",
+      "headword": "corridor",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "búllu",
+          "plural": "bullunjii"
+        }
+      ],
+      "english": [
+        "corridor"
+      ],
+      "sudani_arabic": [
+        "mamárr / mamarrāt",
+        "baranda"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_12",
+      "entry_type": "word",
+      "headword": "antechamber",
+      "category": "archaeology",
+      "english": [
+        "antechamber"
+      ],
+      "sudani_arabic": [
+        "berenda"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_13",
+      "entry_type": "word",
+      "headword": "wall",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "daab",
+          "plural": "daabii “brick wall”"
+        }
+      ],
+      "english": [
+        "wall"
+      ],
+      "sudani_arabic": [
+        "ḥēṭ / ḥētān",
+        "sūr / aswār"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_14",
+      "entry_type": "word",
+      "headword": "floor",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "guddo"
+        }
+      ],
+      "english": [
+        "floor"
+      ],
+      "sudani_arabic": [
+        "arḍiyya / arḍiyyāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_15",
+      "entry_type": "word",
+      "headword": "brick",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "tuub",
+          "plural": "tuubii"
+        }
+      ],
+      "english": [
+        "brick"
+      ],
+      "sudani_arabic": [
+        "tūba / tūb"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_16",
+      "entry_type": "phrase",
+      "headword": "pottery sherd",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "káayee , káawee",
+          "plural": "kaayeenjii ,"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "kaaweenjii , kaaweegu"
+        }
+      ],
+      "english": [
+        "pottery sherd"
+      ],
+      "sudani_arabic": [
+        "fukhāra / fukhār"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_17",
+      "entry_type": "word",
+      "headword": "bone",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "gisir",
+          "plural": "gisirkíu"
+        }
+      ],
+      "english": [
+        "bone"
+      ],
+      "sudani_arabic": [
+        "ʿaḍma / ʿaḍm"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_18",
+      "entry_type": "word",
+      "headword": "papyrus",
+      "category": "archaeology",
+      "english": [
+        "papyrus"
+      ],
+      "sudani_arabic": [
+        "bardi"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_19",
+      "entry_type": "word",
+      "headword": "ostracón",
+      "category": "archaeology",
+      "english": [
+        "ostracón"
+      ],
+      "sudani_arabic": [
+        "fukhāra maktūba"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_20",
+      "entry_type": "word",
+      "headword": "inscription",
+      "category": "archaeology",
+      "english": [
+        "inscription"
+      ],
+      "sudani_arabic": [
+        "kitāba / kitābāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_21",
+      "entry_type": "word",
+      "headword": "relief",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kódafii"
+        }
+      ],
+      "english": [
+        "relief"
+      ],
+      "sudani_arabic": [
+        "nagsh"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_11_22",
+      "entry_type": "phrase",
+      "headword": "shaft (well)",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "mittár",
+          "plural": "mittarii"
+        }
+      ],
+      "english": [
+        "shaft (well)"
+      ],
+      "sudani_arabic": [
+        "bīr / abyār",
+        "ḥafīr"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 11
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_0",
+      "entry_type": "word",
+      "headword": "adze",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "alád",
+          "plural": "aladii “tool”"
+        }
+      ],
+      "english": [
+        "adze"
+      ],
+      "sudani_arabic": [
+        "gadūm / gawadīm"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_1",
+      "entry_type": "word",
+      "headword": "basin",
+      "category": "archaeology",
+      "english": [
+        "basin"
+      ],
+      "sudani_arabic": [
+        "tusht / ṭishūt",
+        "ghāira"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_2",
+      "entry_type": "word",
+      "headword": "basket",
+      "category": "archaeology",
+      "english": [
+        "basket"
+      ],
+      "sudani_arabic": [
+        "guffa / gufaḍ (in Egypt sanbīl )"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_3",
+      "entry_type": "phrase",
+      "headword": "basket (straw)",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "shibir",
+          "plural": "shibirii"
+        }
+      ],
+      "english": [
+        "basket (straw)"
+      ],
+      "sudani_arabic": [
+        "sabat / subāta"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_4",
+      "entry_type": "word",
+      "headword": "broom",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kossir",
+          "plural": "kossirii"
+        }
+      ],
+      "english": [
+        "broom"
+      ],
+      "sudani_arabic": [
+        "maknasa / makānis"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_5",
+      "entry_type": "word",
+      "headword": "brush",
+      "category": "archaeology",
+      "english": [
+        "brush"
+      ],
+      "sudani_arabic": [
+        "fursha / furash"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_6",
+      "entry_type": "word",
+      "headword": "bucket",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "sákki",
+          "notes": "in pottery"
+        }
+      ],
+      "english": [
+        "bucket"
+      ],
+      "sudani_arabic": [
+        "jardal / jarādil"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_7",
+      "entry_type": "word",
+      "headword": "cart",
+      "category": "archaeology",
+      "english": [
+        "cart"
+      ],
+      "sudani_arabic": [
+        "‘arabīya / ‘arabiyāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_8",
+      "entry_type": "word",
+      "headword": "cord",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "álli",
+          "plural": "allii"
+        }
+      ],
+      "english": [
+        "cord"
+      ],
+      "sudani_arabic": [
+        "ḥabel / ḥibāl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_9",
+      "entry_type": "word",
+      "headword": "hammer",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "barja-mindú"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "tingil"
+        }
+      ],
+      "english": [
+        "hammer"
+      ],
+      "sudani_arabic": [
+        "shakūsh / shawakīsh"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_10",
+      "entry_type": "word",
+      "headword": "hoe-axe",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "toorée, tóorii",
+          "plural": "tooreenji"
+        }
+      ],
+      "english": [
+        "hoe-axe"
+      ],
+      "sudani_arabic": [
+        "fās / fūs",
+        "turīya / ṭawāri"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_11",
+      "entry_type": "word",
+      "headword": "knife",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kándi",
+          "plural": "kandii"
+        }
+      ],
+      "english": [
+        "knife"
+      ],
+      "sudani_arabic": [
+        "sikkīna / sakakīn"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_12",
+      "entry_type": "word",
+      "headword": "scissors",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kisooriin",
+          "plural": "kisooriinii"
+        }
+      ],
+      "english": [
+        "scissors"
+      ],
+      "sudani_arabic": [
+        "magasṣ / magasṣāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_13",
+      "entry_type": "word",
+      "headword": "mat",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "nibd",
+          "plural": "nibdii"
+        }
+      ],
+      "english": [
+        "mat"
+      ],
+      "sudani_arabic": [
+        "ḥaşīra / ḥaşāyir"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_14",
+      "entry_type": "phrase",
+      "headword": "match box",
+      "category": "archaeology",
+      "english": [
+        "match box"
+      ],
+      "sudani_arabic": [
+        "‘ilbit kabrīt / ‘ilab kabrīt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_15",
+      "entry_type": "word",
+      "headword": "matches",
+      "category": "archaeology",
+      "english": [
+        "matches"
+      ],
+      "sudani_arabic": [
+        "kabrīt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_16",
+      "entry_type": "word",
+      "headword": "nail",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "koyyir"
+        }
+      ],
+      "english": [
+        "nail"
+      ],
+      "sudani_arabic": [
+        "musmār / masamīr"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_17",
+      "entry_type": "word",
+      "headword": "notebook",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "sóor",
+          "plural": "soorii"
+        }
+      ],
+      "english": [
+        "notebook"
+      ],
+      "sudani_arabic": [
+        "daftar / daqāṭir",
+        "kurāsa / kurasāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_18",
+      "entry_type": "word",
+      "headword": "paper",
+      "category": "archaeology",
+      "english": [
+        "paper"
+      ],
+      "sudani_arabic": [
+        "warag / awrāg"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_19",
+      "entry_type": "phrase",
+      "headword": "pencil, pen",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "súnti",
+          "notes": "also “fingernail”"
+        }
+      ],
+      "english": [
+        "pencil, pen"
+      ],
+      "sudani_arabic": [
+        "galam / aglām"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_20",
+      "entry_type": "word",
+      "headword": "pickaxe",
+      "category": "archaeology",
+      "english": [
+        "pickaxe"
+      ],
+      "sudani_arabic": [
+        "azma / azam"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_21",
+      "entry_type": "phrase",
+      "headword": "picket (pointed stake)",
+      "category": "archaeology",
+      "english": [
+        "picket (pointed stake)"
+      ],
+      "sudani_arabic": [
+        "khabūr / khawabīr"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_22",
+      "entry_type": "phrase",
+      "headword": "post (stake)",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "findée, findi",
+          "plural": "findigú"
+        }
+      ],
+      "english": [
+        "post (stake)"
+      ],
+      "sudani_arabic": [
+        "witid / awtād"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_23",
+      "entry_type": "word",
+      "headword": "ruler",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "miisir"
+        }
+      ],
+      "english": [
+        "ruler"
+      ],
+      "sudani_arabic": [
+        "maṣṭara / maṣāṭir"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_24",
+      "entry_type": "word",
+      "headword": "shovel",
+      "category": "archaeology",
+      "english": [
+        "shovel"
+      ],
+      "sudani_arabic": [
+        "jarūf / jawarīf"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_12_25",
+      "entry_type": "word",
+      "headword": "sieve",
+      "category": "archaeology",
+      "english": [
+        "sieve"
+      ],
+      "sudani_arabic": [
+        "ghurbāl / gharabīl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 12
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_0",
+      "entry_type": "word",
+      "headword": "string",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "jissi"
+        }
+      ],
+      "english": [
+        "string"
+      ],
+      "sudani_arabic": [
+        "khēt / khuyūt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_1",
+      "entry_type": "phrase",
+      "headword": "plumb line",
+      "category": "archaeology",
+      "english": [
+        "plumb line"
+      ],
+      "sudani_arabic": [
+        "mizān khēt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_2",
+      "entry_type": "word",
+      "headword": "tape",
+      "category": "archaeology",
+      "english": [
+        "tape"
+      ],
+      "sudani_arabic": [
+        "sharīṭ / sharāyīṭ"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_3",
+      "entry_type": "phrase",
+      "headword": "scotch tape",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "nyabikirée"
+        }
+      ],
+      "english": [
+        "scotch tape"
+      ],
+      "sudani_arabic": [
+        "lazzāg"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_4",
+      "entry_type": "phrase",
+      "headword": "tape measure",
+      "category": "archaeology",
+      "english": [
+        "tape measure"
+      ],
+      "sudani_arabic": [
+        "mitar / amtār",
+        "(from French mètre )"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_5",
+      "entry_type": "word",
+      "headword": "trowel",
+      "category": "archaeology",
+      "english": [
+        "trowel"
+      ],
+      "sudani_arabic": [
+        "mastarīn / mastarināt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_6",
+      "entry_type": "word",
+      "headword": "magazin",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "shooná",
+          "plural": "shoonanjii"
+        }
+      ],
+      "english": [
+        "magazin"
+      ],
+      "sudani_arabic": [
+        "maghzan / maghāzin"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_7",
+      "entry_type": "word",
+      "headword": "lock",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "shuru",
+          "plural": "shuru-jii"
+        },
+        {
+          "dialect": "FM",
+          "notes": "properly a bolt"
+        }
+      ],
+      "english": [
+        "lock"
+      ],
+      "sudani_arabic": [
+        "gifəl / agfāl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_8",
+      "entry_type": "word",
+      "headword": "key",
+      "category": "archaeology",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "tére",
+          "plural": "tereenjii"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "kúshar",
+          "plural": "kusharii"
+        }
+      ],
+      "english": [
+        "key"
+      ],
+      "sudani_arabic": [
+        "muftāh / mafatīh"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_9",
+      "entry_type": "phrase",
+      "headword": "register book",
+      "category": "archaeology",
+      "english": [
+        "register book"
+      ],
+      "sudani_arabic": [
+        "daftar it-tasjīl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_10",
+      "entry_type": "phrase",
+      "headword": "mud, clay",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "árki"
+        }
+      ],
+      "english": [
+        "mud, clay"
+      ],
+      "sudani_arabic": [
+        "ṭīn"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_11",
+      "entry_type": "word",
+      "headword": "limestone",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kid-nulu"
+        },
+        {
+          "dialect": "FM",
+          "notes": "“white stone”"
+        }
+      ],
+      "english": [
+        "limestone"
+      ],
+      "sudani_arabic": [
+        "jīr"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_12",
+      "entry_type": "word",
+      "headword": "sandstone",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "sóomee"
+        }
+      ],
+      "english": [
+        "sandstone"
+      ],
+      "sudani_arabic": [
+        "ramli"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_13",
+      "entry_type": "word",
+      "headword": "granite",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kid-ulum"
+        },
+        {
+          "dialect": "FM",
+          "notes": "“black stone”"
+        }
+      ],
+      "english": [
+        "granite"
+      ],
+      "sudani_arabic": [
+        "ḥagar ṣuwān",
+        "gəranīt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_14",
+      "entry_type": "word",
+      "headword": "mortar",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "notes": "traditional building is in clay!"
+        }
+      ],
+      "english": [
+        "mortar"
+      ],
+      "sudani_arabic": [
+        "mūna / muwan"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_15",
+      "entry_type": "word",
+      "headword": "plaster",
+      "category": "material",
+      "english": [
+        "plaster"
+      ],
+      "sudani_arabic": [
+        "jībəs"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_16",
+      "entry_type": "word",
+      "headword": "metal",
+      "category": "material",
+      "english": [
+        "metal"
+      ],
+      "sudani_arabic": [
+        "maʿdan"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_17",
+      "entry_type": "word",
+      "headword": "iron",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "tiríssi"
+        }
+      ],
+      "english": [
+        "iron"
+      ],
+      "sudani_arabic": [
+        "ḥadīd"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_18",
+      "entry_type": "word",
+      "headword": "plomb",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "mírtiin"
+        }
+      ],
+      "english": [
+        "plomb"
+      ],
+      "sudani_arabic": [
+        "rušāš"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_19",
+      "entry_type": "word",
+      "headword": "wood",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kóy",
+          "plural": "koyrii"
+        }
+      ],
+      "english": [
+        "wood"
+      ],
+      "sudani_arabic": [
+        "ḥashab / aḥshāb"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_20",
+      "entry_type": "word",
+      "headword": "brick",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "tuub",
+          "plural": "tuubii"
+        }
+      ],
+      "english": [
+        "brick"
+      ],
+      "sudani_arabic": [
+        "ṭūba / ṭūb"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_13_21",
+      "entry_type": "word",
+      "headword": "stone",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kid, kit",
+          "plural": "kittú"
+        }
+      ],
+      "english": [
+        "stone"
+      ],
+      "sudani_arabic": [
+        "ḥajar / ḥijāra",
+        "ahjār"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 13
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_0",
+      "entry_type": "word",
+      "headword": "pebble",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kadá",
+          "plural": "kadanjii"
+        }
+      ],
+      "english": [
+        "pebble"
+      ],
+      "sudani_arabic": [
+        "ḥaṣḥāṣ"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_1",
+      "entry_type": "word",
+      "headword": "sand",
+      "category": "material",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "siw"
+        }
+      ],
+      "english": [
+        "sand"
+      ],
+      "sudani_arabic": [
+        "ramla"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_2",
+      "entry_type": "phrase",
+      "headword": "tar, pitch",
+      "category": "material",
+      "english": [
+        "tar, pitch"
+      ],
+      "sudani_arabic": [
+        "zift"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_3",
+      "entry_type": "word",
+      "headword": "black",
+      "category": "colour",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "úrum"
+        }
+      ],
+      "english": [
+        "black"
+      ],
+      "sudani_arabic": [
+        "aswad , fem. sōda (in Egypt: iswid )"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_4",
+      "entry_type": "word",
+      "headword": "blue",
+      "category": "colour",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "déssi",
+          "notes": "also: green"
+        }
+      ],
+      "english": [
+        "blue"
+      ],
+      "sudani_arabic": [
+        "azrag , fem. zarga"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_5",
+      "entry_type": "word",
+      "headword": "brown",
+      "category": "colour",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "málli",
+          "notes": "also: gray?"
+        }
+      ],
+      "english": [
+        "brown"
+      ],
+      "sudani_arabic": [
+        "asmar , fem. samra",
+        "bunni"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_6",
+      "entry_type": "word",
+      "headword": "green",
+      "category": "colour",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "déssi",
+          "notes": "also: blue"
+        }
+      ],
+      "english": [
+        "green"
+      ],
+      "sudani_arabic": [
+        "aḥḍar , fem. ḥadra"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_7",
+      "entry_type": "word",
+      "headword": "gray",
+      "category": "colour",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "málli",
+          "notes": "also: brown?"
+        }
+      ],
+      "english": [
+        "gray"
+      ],
+      "sudani_arabic": [
+        "rumādi"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_8",
+      "entry_type": "word",
+      "headword": "red",
+      "category": "colour",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "géel"
+        }
+      ],
+      "english": [
+        "red"
+      ],
+      "sudani_arabic": [
+        "aḥmar , fem. ḥamra"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_9",
+      "entry_type": "word",
+      "headword": "white",
+      "category": "colour",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "nulu"
+        }
+      ],
+      "english": [
+        "white"
+      ],
+      "sudani_arabic": [
+        "abyaḍ , fem. bēḍa"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_10",
+      "entry_type": "word",
+      "headword": "yellow",
+      "category": "colour",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "barúm"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "gindár",
+          "notes": "properly “yolk”"
+        }
+      ],
+      "english": [
+        "yellow"
+      ],
+      "sudani_arabic": [
+        "asmar , fem. samra"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_11",
+      "entry_type": "word",
+      "headword": "house",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "nóg",
+          "plural": "noogii"
+        }
+      ],
+      "english": [
+        "house"
+      ],
+      "sudani_arabic": [
+        "bēt / biyūt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_12",
+      "entry_type": "word",
+      "headword": "building",
+      "category": "architecture",
+      "english": [
+        "building"
+      ],
+      "sudani_arabic": [
+        "mabna / mabāni"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_13",
+      "entry_type": "word",
+      "headword": "castle",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "duwaani",
+          "plural": "duwaanigú"
+        }
+      ],
+      "english": [
+        "castle"
+      ],
+      "sudani_arabic": [
+        "qaṣar / guṣur"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_14",
+      "entry_type": "word",
+      "headword": "temple",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "birbée"
+        }
+      ],
+      "english": [
+        "temple"
+      ],
+      "sudani_arabic": [
+        "maʿbid / maʿābid (Egypt: also birba )"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_15",
+      "entry_type": "word",
+      "headword": "basin",
+      "category": "architecture",
+      "english": [
+        "basin"
+      ],
+      "sudani_arabic": [
+        "ḥōd / aḥwād"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_16",
+      "entry_type": "word",
+      "headword": "court",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "sam",
+          "plural": "samgú"
+        }
+      ],
+      "english": [
+        "court"
+      ],
+      "sudani_arabic": [
+        "ḥōsh / aḥwāsh"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_17",
+      "entry_type": "word",
+      "headword": "fence",
+      "category": "architecture",
+      "english": [
+        "fence"
+      ],
+      "sudani_arabic": [
+        "sūr / aswār"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_18",
+      "entry_type": "word",
+      "headword": "entrance",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "= kobid",
+          "plural": "kobittú “door”"
+        }
+      ],
+      "english": [
+        "entrance"
+      ],
+      "sudani_arabic": [
+        "madḥal / madāḥil"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_19",
+      "entry_type": "word",
+      "headword": "exit",
+      "category": "architecture",
+      "english": [
+        "exit"
+      ],
+      "sudani_arabic": [
+        "makhraḥ / makharīj"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_20",
+      "entry_type": "word",
+      "headword": "column",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "ussu",
+          "plural": "ussunjii"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "sumbut",
+          "plural": "sumbutii"
+        }
+      ],
+      "english": [
+        "column"
+      ],
+      "sudani_arabic": [
+        "ʿamūd / ʿimdān"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_14_21",
+      "entry_type": "word",
+      "headword": "ruins",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "ubukaad"
+        }
+      ],
+      "english": [
+        "ruins"
+      ],
+      "sudani_arabic": [
+        "kharāb, kharāyib"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 14
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_0",
+      "entry_type": "word",
+      "headword": "height",
+      "category": "architecture",
+      "english": [
+        "height"
+      ],
+      "sudani_arabic": [
+        "irtifā c"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_1",
+      "entry_type": "word",
+      "headword": "diameter",
+      "category": "architecture",
+      "english": [
+        "diameter"
+      ],
+      "sudani_arabic": [
+        "quṭr / aqṭār"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_2",
+      "entry_type": "word",
+      "headword": "thickness",
+      "category": "architecture",
+      "english": [
+        "thickness"
+      ],
+      "sudani_arabic": [
+        "sumk / asmāk"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_3",
+      "entry_type": "phrase",
+      "headword": "breadth, width",
+      "category": "architecture",
+      "english": [
+        "breadth, width"
+      ],
+      "sudani_arabic": [
+        "ʿard / aʿrādi"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_4",
+      "entry_type": "word",
+      "headword": "length",
+      "category": "architecture",
+      "english": [
+        "length"
+      ],
+      "sudani_arabic": [
+        "ṭūl / aṭwāl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_5",
+      "entry_type": "word",
+      "headword": "surface",
+      "category": "architecture",
+      "english": [
+        "surface"
+      ],
+      "sudani_arabic": [
+        "masāḥa / misaḥāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_6",
+      "entry_type": "word",
+      "headword": "paving",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kikkafii"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "sooy",
+          "notes": "mud"
+        }
+      ],
+      "english": [
+        "paving"
+      ],
+      "sudani_arabic": [
+        "balāt / balatāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_7",
+      "entry_type": "phrase",
+      "headword": "stairway; ladder",
+      "category": "architecture",
+      "english": [
+        "stairway; ladder"
+      ],
+      "sudani_arabic": [
+        "sillim / salālim"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_8",
+      "entry_type": "word",
+      "headword": "foundation",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "sumbut"
+        }
+      ],
+      "english": [
+        "foundation"
+      ],
+      "sudani_arabic": [
+        "asās / asasāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_9",
+      "entry_type": "phrase",
+      "headword": "row, line",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kikka",
+          "plural": "kikkafijin"
+        }
+      ],
+      "english": [
+        "row, line"
+      ],
+      "sudani_arabic": [
+        "ṣaff / ṣufūf"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_10",
+      "entry_type": "word",
+      "headword": "vault",
+      "category": "architecture",
+      "english": [
+        "vault"
+      ],
+      "sudani_arabic": [
+        "gabw / gabwāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_11",
+      "entry_type": "word",
+      "headword": "scaffolding",
+      "category": "architecture",
+      "english": [
+        "scaffolding"
+      ],
+      "sudani_arabic": [
+        "sigāla / sigalāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_12",
+      "entry_type": "phrase",
+      "headword": "generating station",
+      "category": "architecture",
+      "english": [
+        "generating station"
+      ],
+      "sudani_arabic": [
+        "dīnamu",
+        "mākinet káhraba"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_13",
+      "entry_type": "word",
+      "headword": "crane",
+      "category": "architecture",
+      "english": [
+        "crane"
+      ],
+      "sudani_arabic": [
+        "winsh / awnāš"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_14",
+      "entry_type": "word",
+      "headword": "pump",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "baabúur"
+        }
+      ],
+      "english": [
+        "pump"
+      ],
+      "sudani_arabic": [
+        "turumba / āt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_15",
+      "entry_type": "word",
+      "headword": "trailer",
+      "category": "architecture",
+      "english": [
+        "trailer"
+      ],
+      "sudani_arabic": [
+        "magtūra / magātir"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_16",
+      "entry_type": "word",
+      "headword": "tractor",
+      "category": "architecture",
+      "english": [
+        "tractor"
+      ],
+      "sudani_arabic": [
+        "jarrād / jarradāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_17",
+      "entry_type": "word",
+      "headword": "bolt",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "debba",
+          "plural": "debbanjii"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "shúru",
+          "plural": "shurunjii"
+        }
+      ],
+      "english": [
+        "bolt"
+      ],
+      "sudani_arabic": [
+        "musmār shamūla"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_18",
+      "entry_type": "word",
+      "headword": "screw",
+      "category": "architecture",
+      "english": [
+        "screw"
+      ],
+      "sudani_arabic": [
+        "musmār qalawūz"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_19",
+      "entry_type": "word",
+      "headword": "concrete",
+      "category": "architecture",
+      "english": [
+        "concrete"
+      ],
+      "sudani_arabic": [
+        "kharasān"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_20",
+      "entry_type": "word",
+      "headword": "cement",
+      "category": "architecture",
+      "english": [
+        "cement"
+      ],
+      "sudani_arabic": [
+        "asmant"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_21",
+      "entry_type": "word",
+      "headword": "iron",
+      "category": "architecture",
+      "english": [
+        "iron"
+      ],
+      "sudani_arabic": [
+        "ḥadīd"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_22",
+      "entry_type": "word",
+      "headword": "steel",
+      "category": "architecture",
+      "english": [
+        "steel"
+      ],
+      "sudani_arabic": [
+        "ṣúlub"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_23",
+      "entry_type": "word",
+      "headword": "asfalt",
+      "category": "architecture",
+      "english": [
+        "asfalt"
+      ],
+      "sudani_arabic": [
+        "asfalt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_24",
+      "entry_type": "word",
+      "headword": "wrench",
+      "category": "architecture",
+      "english": [
+        "wrench"
+      ],
+      "sudani_arabic": [
+        "muftāḥ (= key) / mafatīḥ"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_25",
+      "entry_type": "phrase",
+      "headword": "grease, lubricant",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "nóoy"
+        }
+      ],
+      "english": [
+        "grease, lubricant"
+      ],
+      "sudani_arabic": [
+        "shahm / shuhūm"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_26",
+      "entry_type": "word",
+      "headword": "oil",
+      "category": "architecture",
+      "forms": [
+        {
+          "dialect": "FM",
+          "notes": "all kinds of fat and oil"
+        }
+      ],
+      "english": [
+        "oil"
+      ],
+      "sudani_arabic": [
+        "zēt / ziyūt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_15_27",
+      "entry_type": "phrase",
+      "headword": "pincers, pliers, tongs",
+      "category": "architecture",
+      "english": [
+        "pincers, pliers, tongs"
+      ],
+      "sudani_arabic": [
+        "binsa / binas"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 15
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_0",
+      "entry_type": "word",
+      "headword": "screw-driver",
+      "category": "architecture",
+      "english": [
+        "screw-driver"
+      ],
+      "sudani_arabic": [
+        "mafakk / mafakkāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_1",
+      "entry_type": "word",
+      "headword": "saw",
+      "category": "architecture",
+      "english": [
+        "saw"
+      ],
+      "sudani_arabic": [
+        "munshār / manashīr"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_2",
+      "entry_type": "word",
+      "headword": "camp",
+      "category": "camp",
+      "english": [
+        "camp"
+      ],
+      "sudani_arabic": [
+        "muʿaskar / muʿaskarāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_3",
+      "entry_type": "word",
+      "headword": "tent",
+      "category": "camp",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kerri",
+          "plural": "kerrigúu"
+        }
+      ],
+      "english": [
+        "tent"
+      ],
+      "sudani_arabic": [
+        "khēma / khiyam"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_4",
+      "entry_type": "word",
+      "headword": "workshop",
+      "category": "camp",
+      "english": [
+        "workshop"
+      ],
+      "sudani_arabic": [
+        "warsha / wirash"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_5",
+      "entry_type": "phrase",
+      "headword": "dining room",
+      "category": "camp",
+      "english": [
+        "dining room"
+      ],
+      "sudani_arabic": [
+        "hujrit iš-ṣufra"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_6",
+      "entry_type": "word",
+      "headword": "storeroom",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "shooná",
+          "plural": "shoonanjii"
+        }
+      ],
+      "english": [
+        "storeroom"
+      ],
+      "sudani_arabic": [
+        "makhzin / makhāzin"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_7",
+      "entry_type": "word",
+      "headword": "laboratory",
+      "category": "kitchen",
+      "english": [
+        "laboratory"
+      ],
+      "sudani_arabic": [
+        "maʿmil / maʿāmil"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_8",
+      "entry_type": "word",
+      "headword": "room",
+      "category": "kitchen",
+      "english": [
+        "room"
+      ],
+      "sudani_arabic": [
+        "ōḍa / uwaḍ"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_9",
+      "entry_type": "phrase",
+      "headword": "work room",
+      "category": "kitchen",
+      "english": [
+        "work room"
+      ],
+      "sudani_arabic": [
+        "oḍt ish-shughl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_10",
+      "entry_type": "word",
+      "headword": "bedroom",
+      "category": "kitchen",
+      "english": [
+        "bedroom"
+      ],
+      "sudani_arabic": [
+        "oḍt in-nōm / uwaḍ in-nōm"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_11",
+      "entry_type": "phrase",
+      "headword": "bathroom, douch",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "fisseddin kid, fissarin kid"
+        }
+      ],
+      "english": [
+        "bathroom, douch"
+      ],
+      "sudani_arabic": [
+        "ḥammām / ḥammamāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_12",
+      "entry_type": "word",
+      "headword": "blanket",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "huráam",
+          "plural": "huraamii"
+        }
+      ],
+      "english": [
+        "blanket"
+      ],
+      "sudani_arabic": [
+        "baṭṭānīya / baṭṭaṭīn"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_13",
+      "entry_type": "word",
+      "headword": "door",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kobid",
+          "plural": "kobittú"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "shaa",
+          "plural": "shaakú",
+          "notes": "gate"
+        }
+      ],
+      "english": [
+        "door"
+      ],
+      "sudani_arabic": [
+        "bāb / bibān"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_14",
+      "entry_type": "word",
+      "headword": "window",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "wassi",
+          "plural": "wassii"
+        }
+      ],
+      "english": [
+        "window"
+      ],
+      "sudani_arabic": [
+        "shibbāk / shababik"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_15",
+      "entry_type": "word",
+      "headword": "chair",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kursi"
+        }
+      ],
+      "english": [
+        "chair"
+      ],
+      "sudani_arabic": [
+        "kursi / karāsi"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_16",
+      "entry_type": "word",
+      "headword": "table",
+      "category": "kitchen",
+      "english": [
+        "table"
+      ],
+      "sudani_arabic": [
+        "ṭarabēza / ṭarabezāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_17",
+      "entry_type": "word",
+      "headword": "bed",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "angarée"
+        }
+      ],
+      "english": [
+        "bed"
+      ],
+      "sudani_arabic": [
+        "sirīr / sarāyir",
+        "angarēb / anagrēb"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_18",
+      "entry_type": "word",
+      "headword": "cook",
+      "category": "kitchen",
+      "english": [
+        "cook"
+      ],
+      "sudani_arabic": [
+        "ṭabbākh / ṭabbakhīn"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_19",
+      "entry_type": "word",
+      "headword": "washerman",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "shuuká"
+        }
+      ],
+      "english": [
+        "washerman"
+      ],
+      "sudani_arabic": [
+        "ghassāl / ghassalīn,",
+        "fem. ghassāla / ghassalāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_16_20",
+      "entry_type": "word",
+      "headword": "plate",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "sínngoojii"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "silaam",
+          "notes": "of copper"
+        }
+      ],
+      "english": [
+        "plate"
+      ],
+      "sudani_arabic": [
+        "saḥn / suḥūn"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 16
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_0",
+      "entry_type": "word",
+      "headword": "fork",
+      "category": "kitchen",
+      "english": [
+        "fork"
+      ],
+      "sudani_arabic": [
+        "shōka / shuwak"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_1",
+      "entry_type": "word",
+      "headword": "knife",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kantí"
+        }
+      ],
+      "english": [
+        "knife"
+      ],
+      "sudani_arabic": [
+        "sikkīna / sakakīn"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_2",
+      "entry_type": "word",
+      "headword": "spoon",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "notes": "kaashír : for stirring"
+        }
+      ],
+      "english": [
+        "spoon"
+      ],
+      "sudani_arabic": [
+        "ma'lagā / ma'ālig"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_3",
+      "entry_type": "word",
+      "headword": "glass",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "shobbi"
+        }
+      ],
+      "english": [
+        "glass"
+      ],
+      "sudani_arabic": [
+        "kubbāya / kabābi"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_4",
+      "entry_type": "phrase",
+      "headword": "cup (coffee)",
+      "category": "kitchen",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "benniur"
+        }
+      ],
+      "english": [
+        "cup (coffee)"
+      ],
+      "sudani_arabic": [
+        "finjāl / fanājil"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_5",
+      "entry_type": "word",
+      "headword": "tea-pot",
+      "category": "food",
+      "english": [
+        "tea-pot"
+      ],
+      "sudani_arabic": [
+        "barrād shāy / bararīd"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_6",
+      "entry_type": "word",
+      "headword": "breakfast",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kokkáad"
+        }
+      ],
+      "english": [
+        "breakfast"
+      ],
+      "sudani_arabic": [
+        "fiṭār (Egypt: fuṭūr ) / faṭāyir"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_7",
+      "entry_type": "word",
+      "headword": "egg",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kúmbuu",
+          "plural": "kumbuunjii"
+        }
+      ],
+      "english": [
+        "egg"
+      ],
+      "sudani_arabic": [
+        "bēda / bēḍ"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_8",
+      "entry_type": "word",
+      "headword": "butter",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "singii"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "silee",
+          "plural": "sileegíu",
+          "notes": "fat"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "furú",
+          "notes": "cream"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "nóoy",
+          "notes": "all kinds of fat and oil"
+        }
+      ],
+      "english": [
+        "butter"
+      ],
+      "sudani_arabic": [
+        "zibda"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_9",
+      "entry_type": "word",
+      "headword": "cheese",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "mishi"
+        }
+      ],
+      "english": [
+        "cheese"
+      ],
+      "sudani_arabic": [
+        "jibna"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_10",
+      "entry_type": "word",
+      "headword": "juice",
+      "category": "food",
+      "english": [
+        "juice"
+      ],
+      "sudani_arabic": [
+        "'aṣīr",
+        "sharbāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_11",
+      "entry_type": "word",
+      "headword": "beans",
+      "category": "food",
+      "english": [
+        "beans"
+      ],
+      "sudani_arabic": [
+        "fūl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_12",
+      "entry_type": "word",
+      "headword": "yoghurt",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "cf. su niyo \"sour milk\""
+        }
+      ],
+      "english": [
+        "yoghurt"
+      ],
+      "sudani_arabic": [
+        "zabādi"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_13",
+      "entry_type": "word",
+      "headword": "milk",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "su"
+        }
+      ],
+      "english": [
+        "milk"
+      ],
+      "sudani_arabic": [
+        "laban"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_14",
+      "entry_type": "word",
+      "headword": "coffee",
+      "category": "food",
+      "english": [
+        "coffee"
+      ],
+      "sudani_arabic": [
+        "jábana",
+        "(in Egypt: ahwa [Cairo], gahwa )"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_15",
+      "entry_type": "word",
+      "headword": "water",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "áman"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "éssi"
+        }
+      ],
+      "english": [
+        "water"
+      ],
+      "sudani_arabic": [
+        "moya"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_16",
+      "entry_type": "word",
+      "headword": "dinner",
+      "category": "food",
+      "english": [
+        "dinner"
+      ],
+      "sudani_arabic": [
+        "'asha"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_17",
+      "entry_type": "word",
+      "headword": "meat",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "arij"
+        }
+      ],
+      "english": [
+        "meat"
+      ],
+      "sudani_arabic": [
+        "lahma"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_18",
+      "entry_type": "word",
+      "headword": "chicken",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "dirbádi",
+          "plural": "dirbadíi"
+        }
+      ],
+      "english": [
+        "chicken"
+      ],
+      "sudani_arabic": [
+        "jidāda / jidād"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_17_19",
+      "entry_type": "word",
+      "headword": "rice",
+      "category": "food",
+      "english": [
+        "rice"
+      ],
+      "sudani_arabic": [
+        "ruzz"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 17
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_0",
+      "entry_type": "word",
+      "headword": "vegetables",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "itir-déssi"
+        }
+      ],
+      "english": [
+        "vegetables"
+      ],
+      "sudani_arabic": [
+        "khudār"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_1",
+      "entry_type": "word",
+      "headword": "pasta",
+      "category": "food",
+      "english": [
+        "pasta"
+      ],
+      "sudani_arabic": [
+        "makarōna"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_2",
+      "entry_type": "word",
+      "headword": "potatoes",
+      "category": "food",
+      "english": [
+        "potatoes"
+      ],
+      "sudani_arabic": [
+        "baṭāṭis"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_3",
+      "entry_type": "word",
+      "headword": "fish",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "angíssi"
+        }
+      ],
+      "english": [
+        "fish"
+      ],
+      "sudani_arabic": [
+        "samak / asmāk"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_4",
+      "entry_type": "word",
+      "headword": "oil",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "nóoy",
+          "notes": "all kinds of fat and oil"
+        }
+      ],
+      "english": [
+        "oil"
+      ],
+      "sudani_arabic": [
+        "zēt / ziyūt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_5",
+      "entry_type": "word",
+      "headword": "salt",
+      "category": "food",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "imliid, emiid"
+        }
+      ],
+      "english": [
+        "salt"
+      ],
+      "sudani_arabic": [
+        "malḥ"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_6",
+      "entry_type": "word",
+      "headword": "pepper",
+      "category": "food",
+      "english": [
+        "pepper"
+      ],
+      "sudani_arabic": [
+        "filfil"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_7",
+      "entry_type": "word",
+      "headword": "chili",
+      "category": "food",
+      "english": [
+        "chili"
+      ],
+      "sudani_arabic": [
+        "shaṭṭa"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_8",
+      "entry_type": "word",
+      "headword": "east",
+      "category": "direction",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "mátto"
+        }
+      ],
+      "english": [
+        "east"
+      ],
+      "sudani_arabic": [
+        "shareg"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_9",
+      "entry_type": "word",
+      "headword": "west",
+      "category": "direction",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "tíno"
+        }
+      ],
+      "english": [
+        "west"
+      ],
+      "sudani_arabic": [
+        "ghareb"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_10",
+      "entry_type": "word",
+      "headword": "north",
+      "category": "direction",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kálo"
+        }
+      ],
+      "english": [
+        "north"
+      ],
+      "sudani_arabic": [
+        "bahari"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_11",
+      "entry_type": "word",
+      "headword": "south",
+      "category": "direction",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "óro"
+        }
+      ],
+      "english": [
+        "south"
+      ],
+      "sudani_arabic": [
+        "gubli"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_12",
+      "entry_type": "word",
+      "headword": "mountain",
+      "category": "geography",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "mulée",
+          "plural": "muleenjii"
+        }
+      ],
+      "english": [
+        "mountain"
+      ],
+      "sudani_arabic": [
+        "jabal / jibāl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_13",
+      "entry_type": "phrase",
+      "headword": "hill (mound)",
+      "category": "geography",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "dukki",
+          "plural": "dukkigúu"
+        }
+      ],
+      "english": [
+        "hill (mound)"
+      ],
+      "sudani_arabic": [
+        "tall / tilāl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_14",
+      "entry_type": "word",
+      "headword": "canal",
+      "category": "geography",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "márti",
+          "plural": "martii"
+        }
+      ],
+      "english": [
+        "canal"
+      ],
+      "sudani_arabic": [
+        "tur s a / tura s"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_15",
+      "entry_type": "word",
+      "headword": "damm",
+      "category": "geography",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "fése"
+        }
+      ],
+      "english": [
+        "damm"
+      ],
+      "sudani_arabic": [
+        "sadd / sudūd"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_16",
+      "entry_type": "word",
+      "headword": "cavern",
+      "category": "geography",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "úffi",
+          "plural": "uffii"
+        }
+      ],
+      "english": [
+        "cavern"
+      ],
+      "sudani_arabic": [
+        "maghāra / magharāt, maghāyir",
+        "nafag / anfāg"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_17",
+      "entry_type": "word",
+      "headword": "field",
+      "category": "geography",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "baráudi",
+          "plural": "baraudigúu"
+        }
+      ],
+      "english": [
+        "field"
+      ],
+      "sudani_arabic": [
+        "ḥagil / ḥugūl",
+        "mazrā s a / mazāri s"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_18",
+      "entry_type": "word",
+      "headword": "desert",
+      "category": "geography",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "najji",
+          "plural": "najjii"
+        }
+      ],
+      "english": [
+        "desert"
+      ],
+      "sudani_arabic": [
+        "ṣaḥara / ṣaḥāri"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_19",
+      "entry_type": "word",
+      "headword": "valley",
+      "category": "geography",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "farkí",
+          "plural": "farkigúu"
+        }
+      ],
+      "english": [
+        "valley"
+      ],
+      "sudani_arabic": [
+        "wādi / widyān"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_20",
+      "entry_type": "word",
+      "headword": "oasis",
+      "category": "geography",
+      "english": [
+        "oasis"
+      ],
+      "sudani_arabic": [
+        "wāḥa / waḥāt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_21",
+      "entry_type": "phrase",
+      "headword": "river Nile",
+      "category": "geography",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "Niil"
+        }
+      ],
+      "english": [
+        "river Nile"
+      ],
+      "sudani_arabic": [
+        "in-Nīl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_18_22",
+      "entry_type": "word",
+      "headword": "island",
+      "category": "geography",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "áarti",
+          "plural": "aartigúu"
+        }
+      ],
+      "english": [
+        "island"
+      ],
+      "sudani_arabic": [
+        "jīzīra / juzur"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 18
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_0",
+      "entry_type": "phrase",
+      "headword": "on the left",
+      "category": "direction",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kóndon"
+        }
+      ],
+      "english": [
+        "on the left"
+      ],
+      "sudani_arabic": [
+        "bi sh-shimāl"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_1",
+      "entry_type": "word",
+      "headword": "Sunday",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kilagéé"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "ahadí"
+        }
+      ],
+      "english": [
+        "Sunday"
+      ],
+      "sudani_arabic": [
+        "(yōm) il-ḥadd"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_2",
+      "entry_type": "word",
+      "headword": "Monday",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "bush, fush"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "itnéen"
+        }
+      ],
+      "english": [
+        "Monday"
+      ],
+      "sudani_arabic": [
+        "(yōm) l-itnēn"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_3",
+      "entry_type": "word",
+      "headword": "Tuesday",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "nogún"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "fush-n ugu"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "taláata"
+        }
+      ],
+      "english": [
+        "Tuesday"
+      ],
+      "sudani_arabic": [
+        "(yōm) it-talāta"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_4",
+      "entry_type": "word",
+      "headword": "Wednesday",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "muso"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "fush-n ondi"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "arbáa"
+        }
+      ],
+      "english": [
+        "Wednesday"
+      ],
+      "sudani_arabic": [
+        "(yōm) l-arbaʿa (arbaḥa)"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_5",
+      "entry_type": "word",
+      "headword": "Thursday",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "mus",
+          "notes": "o"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "hamísi"
+        }
+      ],
+      "english": [
+        "Thursday"
+      ],
+      "sudani_arabic": [
+        "(yōm) il-khamīs"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_6",
+      "entry_type": "word",
+      "headword": "Friday",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "misée"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "júma"
+        }
+      ],
+      "english": [
+        "Friday"
+      ],
+      "sudani_arabic": [
+        "(yōm) ij-jumʿa"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_7",
+      "entry_type": "word",
+      "headword": "Saturday",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "saantée"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "sábtí"
+        }
+      ],
+      "english": [
+        "Saturday"
+      ],
+      "sudani_arabic": [
+        "(yōm) is-sabt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_8",
+      "entry_type": "phrase",
+      "headword": "What day is today?",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "eli minné?"
+        }
+      ],
+      "english": [
+        "What day is today?"
+      ],
+      "sudani_arabic": [
+        "aiy yōm shinū?"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_9",
+      "entry_type": "phrase",
+      "headword": "Today is Sunday",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "eli kilagéé"
+        }
+      ],
+      "english": [
+        "Today is Sunday"
+      ],
+      "sudani_arabic": [
+        "il-lēla l-ḥadd"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_10",
+      "entry_type": "phrase",
+      "headword": "When are you coming back?",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "ir fa hisóon wiidakií?"
+        }
+      ],
+      "english": [
+        "When are you coming back?"
+      ],
+      "sudani_arabic": [
+        "inta taji rāji c mitēn?",
+        "(Egypt: ḥa-tirja c imta? )"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_11",
+      "entry_type": "phrase",
+      "headword": "on Saturday",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "saantée li"
+        }
+      ],
+      "english": [
+        "on Saturday"
+      ],
+      "sudani_arabic": [
+        "yōm is-sabt"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_12",
+      "entry_type": "word",
+      "headword": "dawn",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "fajira"
+        },
+        {
+          "dialect": "FM",
+          "romanization": "shayeeg"
+        }
+      ],
+      "english": [
+        "dawn"
+      ],
+      "sudani_arabic": [
+        "fajur"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_13",
+      "entry_type": "word",
+      "headword": "morning",
+      "category": "time",
+      "english": [
+        "morning"
+      ],
+      "sudani_arabic": [
+        "sabāḥ"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_14",
+      "entry_type": "word",
+      "headword": "forenoon",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "kakkaaree"
+        }
+      ],
+      "english": [
+        "forenoon"
+      ],
+      "sudani_arabic": [
+        "gabl ed-duḥur"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_15",
+      "entry_type": "word",
+      "headword": "noon",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "eesi, eesitu"
+        }
+      ],
+      "english": [
+        "noon"
+      ],
+      "sudani_arabic": [
+        "duḥur"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_16",
+      "entry_type": "word",
+      "headword": "afternoon",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "nuwaad"
+        }
+      ],
+      "english": [
+        "afternoon"
+      ],
+      "sudani_arabic": [
+        "baʿd iq-duḥur"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    },
+    {
+      "id": "satzinger_19_17",
+      "entry_type": "phrase",
+      "headword": "evening, night",
+      "category": "time",
+      "forms": [
+        {
+          "dialect": "FM",
+          "romanization": "awa",
+          "plural": "awanjii"
+        }
+      ],
+      "english": [
+        "evening, night"
+      ],
+      "sudani_arabic": [
+        "lēl / layāli"
+      ],
+      "sources": [
+        {
+          "book": "satzinger",
+          "page": 19
+        }
+      ]
+    }
+  ]
+}

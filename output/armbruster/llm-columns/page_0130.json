@@ -1,0 +1,849 @@
+{
+  "page_number": 130,
+  "total_entries": 36,
+  "entries": [
+    {
+      "headword": "ssŏd˘",
+      "headword_simple": "ssod",
+      "pos": "n.",
+      "english": [
+        "your sister’s child"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ssŏd˘",
+          "english": "your sister’s child"
+        }
+      ],
+      "arabic_translation": "ابن أختك أو ابنتها",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "stɛlɛmɛ́",
+      "headword_simple": "steleme",
+      "pos": "v.t.",
+      "english": [
+        "take over",
+        "take charge of",
+        "receive"
+      ],
+      "verb_forms": {
+        "present": "aî˘ıstɛlɛmɛ́ri˘, er˘ıstɛlɛmɛ́n˘ (-mɛ̂n˘, -mɛ́n˘ )"
+      },
+      "categories": [
+        "actions",
+        "administrative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıstɛlɛmɛ́rar",
+      "headword_simple": "istelemerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2207",
+        "§§2256ff.",
+        "2260"
+      ],
+      "english": [
+        "taking over",
+        "reception"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngıg˘ıstɛlɛmɛ́goran˘",
+          "english": "they took (have taken) over the money."
+        }
+      ],
+      "arabic_translation": "استلام",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıstɛlɛmɛ́r-an",
+      "headword_simple": "istelemer-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to take over",
+        "let take over"
+      ],
+      "categories": [
+        "commands"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıstɛlɛmɛ̄rɛd-āg-",
+      "headword_simple": "istelemered-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having taken over"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngıg˘ıstɛlɛmɛ̄rɛdágran˘",
+          "english": "they have taken over the money."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıstɛlɛmɛ́-kattı-",
+      "headword_simple": "isteleme-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be taken over"
+      ],
+      "categories": [
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "šı́n",
+      "headword_simple": "shin",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1752",
+        "§952",
+        "§680"
+      ],
+      "english": [
+        "send"
+      ],
+      "verb_forms": {
+        "present": "aî˘ıšíndi˘, er˘ıšínín˘ (ıšínín˘, -nín˘, -nín˘ )"
+      },
+      "arabic_translation": "أرسل",
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıšı́nar",
+      "headword_simple": "ishinar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "sending",
+        "despatch"
+      ],
+      "arabic_translation": "إرسال",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıšı́n-an",
+      "headword_simple": "ishin-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to send",
+        "let send"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wɛ́g˘ıšínan˘",
+          "english": "let him (her) send one (someone)."
+        }
+      ],
+      "categories": [
+        "commands"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıšı́n-dɛ̌n",
+      "headword_simple": "ishin-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3996-7"
+      ],
+      "english": [
+        "send as a gift to (the speaker)",
+        "send to or for (the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "máŋg˘aîg˘ıšíndɛ̄n˘",
+          "english": "send me that (other) one (...that one over there)."
+        }
+      ],
+      "categories": [
+        "communication",
+        "gifting"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıšı́n-tır",
+      "headword_simple": "ishin-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3998-9"
+      ],
+      "english": [
+        "send as a gift to (other than the speaker)",
+        "send to or for (other than the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğawábkı˘samílg˘ıšıntíkkori˘",
+          "english": "I (have) sent the (a) letter to the sheikh."
+        }
+      ],
+      "categories": [
+        "communication",
+        "gifting"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıšınd-ɛg-āg-",
+      "headword_simple": "ishind-eg-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to send"
+      ],
+      "categories": [
+        "intentions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıšın-ɛ-dól-",
+      "headword_simple": "ishin-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to send"
+      ],
+      "categories": [
+        "intentions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıšın-ɛ-mā́-",
+      "headword_simple": "ishin-e-maa-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to send"
+      ],
+      "categories": [
+        "limitations"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıšınɛd-āg-",
+      "headword_simple": "ishined-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff.",
+        "§5083",
+        "§5456"
+      ],
+      "english": [
+        "be in the situation of having sent"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ıšınɛdágri˘",
+          "english": "I have sent him (her, it, them)."
+        },
+        {
+          "nubian": "aî˘tékk˘ıšınɛdágri˘",
+          "english": "I have sent him (her, it)."
+        },
+        {
+          "nubian": "aî˘tírg˘ıšınɛd(ır)āgıríddi˘",
+          "english": "(a) I have sent (each of them) them; (b) I have sent him (her, it, them) to (each of) them."
+        },
+        {
+          "nubian": "aîg˘sámıl˘ıšınɛdágın˘",
+          "english": "the sheikh has sent me."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 130
+    },
+    {
+      "headword": "ıšın˘ettá",
+      "headword_simple": "ısinetta",
+      "pos": "v.t.",
+      "english": [
+        "fetch by sending",
+        "send and fetch",
+        "send for"
+      ],
+      "verb_forms": {
+        "present": "ıšınéttari"
+      },
+      "usage_examples": [
+        {
+          "nubian": "hánug˘ıšınéttariá?",
+          "english": "shall I send for the (a) donkey?"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "ıšınεt˘tḗg",
+      "headword_simple": "ısinetteeg",
+      "pos": "v.t.",
+      "english": [
+        "wait after sending"
+      ],
+      "verb_forms": {
+        "present": "ıšınεggitḗg"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "ıšınos˘tḗg",
+      "headword_simple": "ısinosteeg",
+      "pos": "v.t.",
+      "english": [
+        "wait after sending"
+      ],
+      "verb_forms": {
+        "present": "ıšınos-tḗg"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "√ıšk˘",
+      "headword_simple": "ısk",
+      "pos": "v.i.",
+      "english": [
+        "sit"
+      ],
+      "verb_forms": {
+        "present": "ıškıri"
+      },
+      "categories": [
+        "posture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "íškarı˘",
+      "headword_simple": "ıskarı",
+      "pos": "n.pl.",
+      "english": [
+        "guests"
+      ],
+      "verb_forms": {
+        "present": "ıškı"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íškarı˘",
+          "english": "sittings sc. at a meal"
+        }
+      ],
+      "categories": [
+        "people",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "ıškarín˘d(ı)˘",
+      "headword_simple": "ıskarindi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the guests",
+        "guests'"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "ıškárt(ı)˘",
+      "headword_simple": "ıskarti",
+      "pos": "n.",
+      "english": [
+        "guest"
+      ],
+      "verb_forms": {
+        "present": "ıškart"
+      },
+      "categories": [
+        "people"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "ıškartín˘d(ı)˘",
+      "headword_simple": "ıskartindi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the guest",
+        "of the (a) guest",
+        "guest's"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "íttε",
+      "headword_simple": "itte",
+      "pos": "n.",
+      "english": [
+        "clothes-moth",
+        "tinea"
+      ],
+      "verb_forms": {
+        "present": "ıttε"
+      },
+      "categories": [
+        "animals",
+        "insects"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "íwıs",
+      "headword_simple": "ıwıs",
+      "pos": "v.t.",
+      "english": [
+        "wring",
+        "wring out",
+        "twist"
+      ],
+      "verb_forms": {
+        "present": "āî˘íwıs(ı)rı"
+      },
+      "usage_examples": [
+        {
+          "nubian": "káde˘tábbεbūlg˘íwıs˘",
+          "english": "wring out the wet cloth (garment)"
+        },
+        {
+          "nubian": "tér˘ānn˘íg˘íwiskó˘",
+          "english": "(s)he (it) (has) twisted my arm (hand)"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "íwısar",
+      "headword_simple": "ıwısar",
+      "pos": "n.",
+      "english": [
+        "wringing"
+      ],
+      "verb_forms": {
+        "present": "ıwısar"
+      },
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "íwıs-an",
+      "headword_simple": "ıwıs-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to wring",
+        "let wring"
+      ],
+      "verb_forms": {
+        "present": "ıwısan"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "íwız˘bū-",
+      "headword_simple": "ıwızbu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a wrung state or condition"
+      ],
+      "verb_forms": {
+        "present": "ıwızbu"
+      },
+      "usage_examples": [
+        {
+          "nubian": "hızā̄m˘íwızbūgon, gεndıgıroskori˘",
+          "english": "the girth (belt) was twisted, I have put it right"
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "ıwised-ā́g-",
+      "headword_simple": "ıwisedag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having wrung"
+      ],
+      "verb_forms": {
+        "present": "ıwisedaɡ"
+      },
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "íwıs-kattı-",
+      "headword_simple": "ıwıskattı",
+      "pos": "v.p.",
+      "english": [
+        "be wrung"
+      ],
+      "verb_forms": {
+        "present": "ıwıskatti"
+      },
+      "categories": [
+        "passive verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "ízn˘",
+      "headword_simple": "ızn",
+      "pos": "n.",
+      "english": [
+        "permission"
+      ],
+      "verb_forms": {
+        "present": "ızn"
+      },
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "jā˘...jā˘...",
+      "headword_simple": "ja...ja...",
+      "pos": "conj.",
+      "english": [
+        "either...or"
+      ],
+      "verb_forms": {
+        "present": "ja"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íngı˘jā˘sókke˘jā˘mugó; éŋ˘kḗfun˘",
+          "english": "either take this or leave it: it’s as you like"
+        },
+        {
+          "nubian": "káčč˘éttariá˘wálla˘hánugi?",
+          "english": "shall I bring the (a) horse or the (a) donkey?"
+        },
+        {
+          "nubian": "mắllε˘wḗrun, jā˘káččı˘jā˘hánugi˘",
+          "english": "it’s all the same, (bring) either the (a) horse or the (a) donkey"
+        }
+      ],
+      "categories": [
+        "conjunctions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "jálla!",
+      "headword_simple": "jalla",
+      "pos": "interj.",
+      "english": [
+        "come!",
+        "urging",
+        "inciting",
+        "encouraging"
+      ],
+      "verb_forms": {
+        "present": "jalla"
+      },
+      "usage_examples": [
+        {
+          "nubian": "jálla! sī́gak˘káččıru˘",
+          "english": "come, let’s play sī́ga"
+        }
+      ],
+      "categories": [
+        "interjections"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 130
+    },
+    {
+      "headword": "jemín˘",
+      "headword_simple": "jemin",
+      "pos": "n.",
+      "grammar_refs": [
+        "§956a"
+      ],
+      "english": [
+        "right hand",
+        "right"
+      ],
+      "object_form": "jemíng(ı)˘, -gi",
+      "usage_examples": [
+        {
+          "nubian": "gadíbkı˘gašḗm˘bádır˘én˘jemíngen˘nók˘ (-n˘n- < -d˘n- §624)",
+          "english": "after you cross the rails go to your right."
+        }
+      ],
+      "etymology": "[< يمين id.]",
+      "arabic_translation": "right hand/right",
+      "arabic_script": "يمين",
+      "categories": [
+        "body parts",
+        "direction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 130
+    },
+    {
+      "headword": "-jó?",
+      "headword_simple": "jo",
+      "pos": "particle",
+      "grammar_refs": [
+        "§§4271–2"
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. álit˘tāran˘ (-t˘t- < -g˘t- §707)",
+          "english": "tell Áli to come."
+        },
+        {
+          "nubian": "Y. índojó? (-dojó?)",
+          "english": "here?"
+        }
+      ],
+      "categories": [
+        "grammar",
+        "particle"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 130
+    },
+    {
+      "headword": "jóm˘",
+      "headword_simple": "jom",
+      "pos": "n.",
+      "english": [
+        "day"
+      ],
+      "object_form": "jómg(ı)˘, -gi",
+      "plural_form": "jómı˘",
+      "verb_forms": {
+        "present": "jómn˘v., jóm˘c. (genitive)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "mán˘jómgı˘tágomunan˘ (§4665)",
+          "english": "on that day they didn’t come."
+        },
+        {
+          "nubian": "jóm˘mḗm˘bádır˘bıtárı˘ (-m˘m- < -m˘w- §603, -m˘b- < -rn˘b- §595)",
+          "english": "I shall come on the next day but one (the day after tomorrow), lit. . . . after one day."
+        },
+        {
+          "nubian": "jóm˘mḗw-wakkı˘bıtárı˘ (-w-w- < -g-w- §719)",
+          "english": "I shall come on the next day but one (the day after tomorrow), lit. . . . omitting one day."
+        },
+        {
+          "nubian": "ásal˘ánn˘ór˘uskıkáttısın˘jómun˘ (-n˘j- < -nn˘j- §613)",
+          "english": "tomorrow is the King’s birthday, lit. . . . is the day of-that-our-king-was-born"
+        },
+        {
+          "nubian": "móšono˘jómgı˘tágoran˘",
+          "english": "they came on Friday."
+        },
+        {
+          "nubian": "sámtɛn˘jómgı˘nókkoran˘",
+          "english": "they went on Saturday."
+        },
+        {
+          "nubian": "ter˘búš˘jómırtōw˘wāndıgómunun˘ (-w˘w- < -n˘w- §720)",
+          "english": "(s)he (it) has not appeared since Monday."
+        }
+      ],
+      "etymology": "[< يوم id.]",
+      "arabic_translation": "day",
+      "arabic_script": "يوم",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 130
+    }
+  ]
+}

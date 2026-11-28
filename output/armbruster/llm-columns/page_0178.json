@@ -1,0 +1,628 @@
+{
+  "page_number": 178,
+  "total_entries": 15,
+  "entries": [
+    {
+      "headword": "oǧós˘tır",
+      "headword_simple": "oǧostır",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§714",
+        "§686",
+        "§§4180-4",
+        "3995 ff.",
+        "§4185",
+        "§5083"
+      ],
+      "english": [
+        "give (to other than the speaker) after conveying",
+        "take or bring to or for (other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "-óttır, -óssır, -ósgıtır, -ózgı-, -óggı-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "oǧostírkori˘ (oǧottír-, oǧossír-, -íkkori˘) and oǧosgıtírkori˘ (oǧoggıtír-, -íkkori˘)",
+          "english": "I took (have taken, brought) it (them) to him (her, it, them §5083)."
+        }
+      ],
+      "categories": [
+        "verbs of giving",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 178
+    },
+    {
+      "headword": "oǧostır˘tá",
+      "headword_simple": "oǧostırta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4195"
+      ],
+      "english": [
+        "come after conveying to (other than the speaker)",
+        "just carry to",
+        "go and take to (other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "-ottır-, -ossır-, -osgıtır-, -ozgı-, -oggı-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ing˘ahmétt˘oǧottírta˘",
+          "english": "just go and take this to Ahmad."
+        },
+        {
+          "nubian": "âı˘tékk˘oǧottır˘tágori˘",
+          "english": "I've been and taken it to him."
+        }
+      ],
+      "categories": [
+        "verbs of movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 178
+    },
+    {
+      "headword": "oǧos˘wıdɛ˘tá",
+      "headword_simple": "oǧoswıdɛta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§724",
+        "§4203",
+        "§4205",
+        "§5713",
+        "§5575"
+      ],
+      "english": [
+        "come back (after) conveying, etc.",
+        "come back after carrying away",
+        "return after taking",
+        "just go and bring"
+      ],
+      "verb_forms": {
+        "present": "-owwı-, -osgıwı-, -ozgı-, -oggı-, -wudɛ-",
+        "imperative": "oǧoswídɛta!, -owwí-, -osgıwí-, -ozgı-, -oggı-, -wıdɛ́ta!, -wudɛ́-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ar˘oǧoswudɛtáǵoru˘, ar˘oǧowwudɛtáǵoru˘, ar˘oǧosgıwudɛtáǵoru˘, ar˘oǧoggıwudɛtáǵoru˘, ar˘oǧosgıwudɛtáǵoru˘ and ar˘oǧoggıwudɛtáǵoru˘",
+          "english": "after carrying it (them, him, her) away we came (have come) back."
+        }
+      ],
+      "categories": [
+        "verbs of returning"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 178
+    },
+    {
+      "headword": "ṓı",
+      "headword_simple": "ooı",
+      "pos": "n.",
+      "english": [
+        "Hibiscus esculentus, Linn.",
+        "edible hibiscus"
+      ],
+      "object_form": "ṓıg˘",
+      "plural_form": "ṓınč(ı)˘",
+      "etymology": "[BSP, 63]",
+      "arabic_translation": "bāmiya",
+      "arabic_script": "بامية",
+      "categories": [
+        "Flora",
+        "Food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 178
+    },
+    {
+      "headword": "ókk(ı)˘",
+      "headword_simple": "okkı",
+      "pos": "n.",
+      "grammar_refs": [
+        "§570",
+        "§4576",
+        "§2325γ",
+        "§129"
+      ],
+      "english": [
+        "nail (clavus)"
+      ],
+      "object_form": "-kıg˘",
+      "plural_form": "-kınč(ı)˘",
+      "etymology": "[ < *ógt(ı)˘ (§570) < √óǵ- *get or be on (§4576)+-t dim. (§2325γ), so *the little thing that gets (put) on; RSN, §129]",
+      "categories": [
+        "Construction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 178
+    },
+    {
+      "headword": "ólgon˘",
+      "headword_simple": "olgon",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§1177",
+        "§603",
+        "§1967",
+        "§5805"
+      ],
+      "english": [
+        "yet",
+        "still",
+        "not yet"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ólgon˘ɛgéttınčín˘",
+          "english": "they are still near."
+        },
+        {
+          "nubian": "jóm˘mḗr˘ólgónun˘ (-m˘m- < -m˘w-)",
+          "english": "it is one day more (...day longer)."
+        },
+        {
+          "nubian": "jóm˘mḗr˘ólgon˘dán˘",
+          "english": "there is one day more."
+        },
+        {
+          "nubian": "ólgondé?",
+          "english": "is it still (going on)?"
+        },
+        {
+          "nubian": "wáran, halás-taran˘",
+          "english": "no, it's finished."
+        },
+        {
+          "nubian": "én˘zíkm˘ólgondé?",
+          "english": "have you still got your cold?"
+        }
+      ],
+      "etymology": "Amh. ሃናነው",
+      "arabic_translation": "lissa",
+      "arabic_script": "لِسَّع",
+      "categories": [
+        "Adverbs of time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 178
+    },
+    {
+      "headword": "ólgon˘",
+      "headword_simple": "olgon",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§6198"
+      ],
+      "english": [
+        "it is still",
+        "not yet",
+        "before",
+        "antequam",
+        "priusquam"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ólgónun, tókkom˘betémen˘",
+          "english": "don’t begin yet, lit. it’s still (sc. too soon), don’t begin."
+        },
+        {
+          "nubian": "ter˘ólgom˘belkómunũ˘",
+          "english": "(s)he (it) hasn’t gone (come) out yet."
+        },
+        {
+          "nubian": "bústa˘nókkoná?",
+          "english": "has the post gone?"
+        },
+        {
+          "nubian": "ášá˘hádırun˘",
+          "english": "dinner’s ready."
+        },
+        {
+          "nubian": "âı˘ólgon˘éri, tágır˘",
+          "english": "I’m not (ready) yet, cover it."
+        },
+        {
+          "nubian": "én˘táttı˘dūróskó˘",
+          "english": "your time on duty (in cultivation by water-wheel) is ended, lit....has reached (sc. its end)."
+        },
+        {
+          "nubian": "tátt˘ólgónun, dūrkómunun˘",
+          "english": "no, not yet, lit. the period is still (sc. unfinished, going on), it has not reached (sc. its end)."
+        },
+        {
+          "nubian": "gátır˘ólgon˘támenın˘kóttig˘índo˘tá˘",
+          "english": "come here before the train arrives."
+        },
+        {
+          "nubian": "ar˘ólgon˘síkkimendu˘kóttıs˘sókke˘goran˘",
+          "english": "they took it up (away) before we asked (them to)."
+        }
+      ],
+      "ipa": "/'olgon/",
+      "categories": [
+        "conjunction",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 178
+    },
+    {
+      "headword": "ólgon˘",
+      "headword_simple": "olgon",
+      "grammar_refs": [
+        "§5744",
+        "§662"
+      ],
+      "english": [
+        "before"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "er˘ólgon˘sókkemennon˘âig˘íddi˘",
+          "english": "ask me before you take it (them)."
+        }
+      ],
+      "ipa": "/'olgon/",
+      "categories": [
+        "conjunction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 178
+    },
+    {
+      "headword": "óllı(ı)˘",
+      "headword_simple": "olli",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4575",
+        "§2277",
+        "§2298",
+        "RSN §129"
+      ],
+      "english": [
+        "shadow",
+        "shade"
+      ],
+      "object_form": "-lıg˘",
+      "plural_form": "-liñč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘ǧówwın˘óllı˘dıgrín˘",
+          "english": "this (that) tree’s shade is much, i.e. it affords plenty of shade."
+        },
+        {
+          "nubian": "ténn˘óllı˘márisun˘",
+          "english": "its shade is little."
+        },
+        {
+          "nubian": "óllir˘búgoran˘",
+          "english": "they lay (have lain) in the shade."
+        },
+        {
+          "nubian": "tır˘óllir˘",
+          "english": "they are in the shade."
+        }
+      ],
+      "etymology": "[< *ó*dl(ı) < √ó*d cold (§4575) + -l determinative (§2277), §2298; RSN, §129]",
+      "arabic_translation": "ظل",
+      "ipa": "/'olːɪ/",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 178
+    },
+    {
+      "headword": "óllı-kıññ(ı)˘",
+      "headword_simple": "olli-kinni",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "shadeless"
+      ],
+      "ipa": "/'olːɪ kiɲːɪ/",
+      "categories": [
+        "nature",
+        "description"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 178
+    },
+    {
+      "headword": "ólos˘",
+      "headword_simple": "olos",
+      "pos": "n.",
+      "english": [
+        "rope attaching yoke to pole slanting from horizontal in water-wheel"
+      ],
+      "object_form": "olósk(ı)˘, -ki˘",
+      "plural_form": "ólosı˘",
+      "etymology": "[app. a pronunciation of álas˘ cable]",
+      "ipa": "/'olos/",
+      "categories": [
+        "agriculture",
+        "machinery"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 178
+    },
+    {
+      "headword": "ómda˘",
+      "headword_simple": "omda",
+      "pos": "n.",
+      "english": [
+        "notable of village or district"
+      ],
+      "object_form": "-dag˘",
+      "plural_form": "-danč(ı)˘",
+      "etymology": "[عُمْدَة id.]",
+      "arabic_translation": "عمدة",
+      "arabic_script": "عُمْدَة",
+      "ipa": "/'omda/",
+      "categories": [
+        "people",
+        "rank"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 178
+    },
+    {
+      "headword": "-on˘",
+      "headword_simple": "-on",
+      "pos": "postposition",
+      "grammar_refs": [
+        "§§4398-400",
+        "§§4895β",
+        "4896",
+        "4900"
+      ],
+      "english": [
+        "also",
+        "too",
+        "in addition",
+        "as well"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éssıgon˘dámunun˘",
+          "english": "water, too, is lacking."
+        },
+        {
+          "nubian": "súgir˘bíllégong˘undúddan˘",
+          "english": "they put (pres.) onions, too, into the cake."
+        },
+        {
+          "nubian": "ánn˘úrkon˘âig˘óddın˘",
+          "english": "my head, too, hurts me (I have a headache as well)."
+        }
+      ],
+      "ipa": "/on/",
+      "categories": [
+        "grammar",
+        "conjunction"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 178
+    },
+    {
+      "headword": "-on",
+      "headword_simple": "-on",
+      "pos": "part.",
+      "grammar_refs": [
+        "§4895β",
+        "§5845β iv",
+        "§6070ff.",
+        "§6076",
+        "§6077",
+        "§908f"
+      ],
+      "english": [
+        "too",
+        "also",
+        "and"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éndig˘on˘āddábın",
+          "english": "yours, too, is disappearing."
+        },
+        {
+          "nubian": "aîg˘on",
+          "english": "I too, I also."
+        },
+        {
+          "nubian": "ékk˘on",
+          "english": "you too, you also."
+        },
+        {
+          "nubian": "tékk˘on",
+          "english": "(s)he (it) too, (s)he (it) also."
+        },
+        {
+          "nubian": "árg˘on",
+          "english": "we too, we also."
+        },
+        {
+          "nubian": "írg˘on",
+          "english": "you (pl.) too, you (pl.) also."
+        },
+        {
+          "nubian": "tírg˘on",
+          "english": "they too, they also."
+        },
+        {
+          "nubian": "ámbes˘dúngıd˘dólın",
+          "english": "my brother wants (the) money."
+        },
+        {
+          "nubian": "ékk˘on˘dólná?",
+          "english": "do you also want it (some)?"
+        },
+        {
+          "nubian": "ékk˘on˘nók!",
+          "english": "you go too!"
+        },
+        {
+          "nubian": "írg˘on˘nógwé!",
+          "english": "you (pl.) go too!"
+        },
+        {
+          "nubian": "tékkow˘wḗrun",
+          "english": "(s)he (it), too, is the same (...is one)."
+        },
+        {
+          "nubian": "írg˘on˘ógǧırḗ?",
+          "english": "and you, are you men?"
+        },
+        {
+          "nubian": "íngom˘bḗn",
+          "english": "this (one), too, kills."
+        },
+        {
+          "nubian": "íngı˘sókke: ıngóngı",
+          "english": "take this (away): and that."
+        },
+        {
+          "nubian": "íččı˘toddégongı˘tír",
+          "english": "give him (her, it, them) a little milk also."
+        },
+        {
+          "nubian": "wḗgom˘márısun",
+          "english": "and one is little (i.e. insufficient)."
+        },
+        {
+          "nubian": "dımíngon˘dıgrín",
+          "english": "and ten is (too) much."
+        },
+        {
+          "nubian": "kág˘tāróskon",
+          "english": "the horse has come (back)."
+        },
+        {
+          "nubian": "wélgonó?",
+          "english": "the dog too?"
+        },
+        {
+          "nubian": "kám˘ugúgongı˘dábugō",
+          "english": "the camel was present during the night also."
+        },
+        {
+          "nubian": "ugúgongı˘tákoran",
+          "english": "they came at night too."
+        },
+        {
+          "nubian": "nígongı˘nálkoran",
+          "english": "they saw him (her, it, them) last year too."
+        },
+        {
+          "nubian": "hálagondo˘nálkattın",
+          "english": "it is seen in the desert also."
+        },
+        {
+          "nubian": "hálagondo",
+          "english": "it is in the desert also."
+        },
+        {
+          "nubian": "sıwítkonget˘támugın",
+          "english": "he fights with the sword as well."
+        },
+        {
+          "nubian": "sıwítkongé",
+          "english": "it is with the sword as well."
+        },
+        {
+          "nubian": "sıŋkádırgon˘ıŋkírı˘dán",
+          "english": "at Sinkát, too, there is some like this."
+        },
+        {
+          "nubian": "sıwítketkon˘támugın",
+          "english": "he fights with the sword also."
+        },
+        {
+          "nubian": "íŋgekkon˘kınném˘mér",
+          "english": "cut a little off here as well."
+        },
+        {
+          "nubian": "índo˘dáŋ˘kárgon˘dán",
+          "english": "there is some here and there is some in the house."
+        },
+        {
+          "nubian": "kárkon˘dán",
+          "english": "there is some in the house as well."
+        }
+      ],
+      "arabic_translation": "أيضاً، و",
+      "ipa": "/on/",
+      "categories": [
+        "grammar",
+        "conjunctions",
+        "particles"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 178
+    },
+    {
+      "headword": "-on...-on",
+      "headword_simple": "-on...-on",
+      "pos": "conj.",
+      "grammar_refs": [
+        "§4401",
+        "§4901-2",
+        "§4906"
+      ],
+      "english": [
+        "both...and"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ogíčkon˘ḗngon˘nióskoran",
+          "english": "both the man and the woman have drunk."
+        }
+      ],
+      "arabic_translation": "كلاهما... و",
+      "ipa": "/on...on/",
+      "categories": [
+        "grammar",
+        "conjunctions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 178
+    }
+  ]
+}

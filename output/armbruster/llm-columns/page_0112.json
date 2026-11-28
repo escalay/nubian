@@ -1,0 +1,1235 @@
+{
+  "page_number": 112,
+  "total_entries": 51,
+  "entries": [
+    {
+      "headword": "ğúdε-kattı-",
+      "headword_simple": "gude-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be dissolved",
+        "etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tarkíñ˘éssır˘ğúdεkattın",
+          "english": "fish-paste is dissolved in water."
+        }
+      ],
+      "categories": [
+        "physics",
+        "chemistry"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğúg",
+      "headword_simple": "gug",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 551",
+        "§ 5369a",
+        "§ 550",
+        "§ 719"
+      ],
+      "english": [
+        "catch fire",
+        "take fire",
+        "ignite",
+        "burn",
+        "flare up",
+        "have an outburst of anger"
+      ],
+      "verb_forms": {
+        "present": "âı˘ğúgrı, εr˘ğúgın (-gĩ, -gí); perf. âı˘ğúgkori (˘ğúkkori). imperat. ğúk!. subj. past âı˘ğúgsı (˘ğúksı, -su). part. pres. ğúgıl (that) that catches fire, etc.; past ğúgεl (that) that caught fire, etc."
+      },
+      "usage_examples": [
+        {
+          "nubian": "íg˘ğúgın",
+          "english": "the fire lights."
+        },
+        {
+          "nubian": "bér˘ğúgın",
+          "english": "the wood burns."
+        },
+        {
+          "nubian": "ím˘bér˘ğúgmunun",
+          "english": "this (that) wood does (will) not burn."
+        },
+        {
+          "nubian": "ğákuğ˘ğúkkon",
+          "english": "the stew (has) got burnt."
+        },
+        {
+          "nubian": "ter˘âígı˘báññı d˘míllı˘w˘wέngal˘ğúkkori",
+          "english": "when (s)he used evil language to me I flared up."
+        }
+      ],
+      "etymology": "[RSN, § 129; TOB, § 143, 306]",
+      "categories": [
+        "fire",
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğúgar",
+      "headword_simple": "gugar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff."
+      ],
+      "english": [
+        "catching fire",
+        "ignition"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğúgεd",
+      "headword_simple": "guged",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§ 2522",
+        "§ 2462"
+      ],
+      "english": [
+        "burnt"
+      ],
+      "object_form": "ğugέdk(ı), -έtk(ı), -έtt(ı), -kı, -tı",
+      "plural_form": "ğúgεdı",
+      "usage_examples": [
+        {
+          "nubian": "kúsu˘ğúgεdun",
+          "english": "the meat is burnt (is in a burnt state)."
+        },
+        {
+          "nubian": "kúsu˘ğúgέdmunun",
+          "english": "the meat is not burnt."
+        },
+        {
+          "nubian": "kúsu˘ğúgεd˘εgó",
+          "english": "the meat was burnt."
+        },
+        {
+          "nubian": "âı˘kúsu˘ğugέdkı˘bıkálmunun",
+          "english": "I shall not eat burnt meat."
+        }
+      ],
+      "categories": [
+        "quality"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğúgεd-an-",
+      "headword_simple": "guged-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3910α"
+      ],
+      "english": [
+        "become burnt",
+        "get burnt"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "process"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğugíd",
+      "headword_simple": "gugid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff.",
+        "§ 650",
+        "§ 612"
+      ],
+      "english": [
+        "catching fire",
+        "ignition",
+        "etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íñ˘ğugíd",
+          "english": "the ignition of (the) fire."
+        },
+        {
+          "nubian": "bérn˘ğugíd",
+          "english": "the burning of (the) wood."
+        },
+        {
+          "nubian": "ğákun˘ğugíd",
+          "english": "the burning of the (a) stew."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğúg-bū-",
+      "headword_simple": "gug-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 546",
+        "§ 3931α"
+      ],
+      "english": [
+        "be in a burnt state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bér˘ğúgbūn",
+          "english": "the wood is (has been) burnt."
+        },
+        {
+          "nubian": "ká˘ğúgbūn",
+          "english": "the house is (has been) burnt."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğúg-ur",
+      "headword_simple": "gug-ur",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3673"
+      ],
+      "english": [
+        "cause to burn",
+        "burn",
+        "set fire to"
+      ],
+      "verb_forms": {
+        "present": "âı˘ğugúrrı, εr˘ğugúrın (-rĩ, -rí); fut. âı˘bığugúrrı (buğ-); perf. âı˘ğugúrkori. imperat. ğúgur!, pl. ğugúrwε! (-úrwέ!)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "íg˘bérkı˘ğugúrın",
+          "english": "the fire burns the wood."
+        },
+        {
+          "nubian": "X. έr˘warákkı˘mín˘âukon? Y. ğugúrkori",
+          "english": "X. what did you do with the paper? Y. I (have) burnt it."
+        }
+      ],
+      "etymology": "[ < *ğúg-ır § 1189]",
+      "categories": [
+        "fire",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğúg(u)rar",
+      "headword_simple": "gug(u)rar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff., 2212"
+      ],
+      "english": [
+        "burning"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğúg(u)ríd",
+      "headword_simple": "gug(u)rid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff., 2265"
+      ],
+      "english": [
+        "burning"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğúgur-an",
+      "headword_simple": "gugur-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff., 3904"
+      ],
+      "english": [
+        "tell to burn",
+        "let burn"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "action",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğugur-bέ",
+      "headword_simple": "gugur-be",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3747ε"
+      ],
+      "english": [
+        "burn and kill",
+        "kill by burning",
+        "burn to death"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "violence"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 112
+    },
+    {
+      "headword": "ğúgur-bŭ-",
+      "headword_simple": "ğugur-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3937"
+      ],
+      "english": [
+        "be in a burnt state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bér˘ğúgurbūn",
+          "english": "the wood is (has been) burnt."
+        },
+        {
+          "nubian": "ká˘ğúgurbūn",
+          "english": "the house is (has been) burnt."
+        }
+      ],
+      "arabic_translation": "يكون محروقاً",
+      "categories": [
+        "state",
+        "fire"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğugurr-εg-ág-",
+      "headword_simple": "ğugurr-eg-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071 ff."
+      ],
+      "english": [
+        "be about to burn"
+      ],
+      "categories": [
+        "fire",
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğugur-ε-dól-",
+      "headword_simple": "ğugur-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4025"
+      ],
+      "english": [
+        "be about to burn"
+      ],
+      "categories": [
+        "fire",
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğugurr-ε-dól-",
+      "headword_simple": "ğugurr-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4033"
+      ],
+      "english": [
+        "be about to burn"
+      ],
+      "categories": [
+        "fire",
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğugurr-ε-ğú-bŭ-",
+      "headword_simple": "ğugurr-e-ğu-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to burn"
+      ],
+      "categories": [
+        "fire",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğugurr-ε-nóg-",
+      "headword_simple": "ğugurr-e-nog-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048 ff."
+      ],
+      "english": [
+        "go to burn"
+      ],
+      "categories": [
+        "fire",
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğugurr-ε-nóg-bŭ-",
+      "headword_simple": "ğugurr-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to burn"
+      ],
+      "categories": [
+        "fire",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğugurr-ε-tá",
+      "headword_simple": "ğugurr-e-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060 ff."
+      ],
+      "english": [
+        "come to burn"
+      ],
+      "categories": [
+        "fire",
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğugurεd-ág-",
+      "headword_simple": "ğugured-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877 ff."
+      ],
+      "english": [
+        "be in the situation of having burnt"
+      ],
+      "categories": [
+        "fire",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğuguríŋ-ır",
+      "headword_simple": "ğuguriŋ-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3691"
+      ],
+      "english": [
+        "cause or allow to burn"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "N. íkkı˘tókkon˘ğúgurıŋkırmen",
+          "english": "don't let the fire burn it."
+        }
+      ],
+      "categories": [
+        "fire",
+        "causative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğúgur-kattı-",
+      "headword_simple": "ğugur-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§1940",
+        "§4093"
+      ],
+      "english": [
+        "be burnt"
+      ],
+      "categories": [
+        "fire",
+        "passive"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğŭgrǐ",
+      "headword_simple": "ğugri",
+      "pos": "adj.",
+      "english": [
+        "hot"
+      ],
+      "object_form": "ğugríg˘, ğúgrig˘",
+      "plural_form": "ğugrínč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "éssı˘ğugríg˘εbbıdágori",
+          "english": "I (have) brought (the) hot water."
+        },
+        {
+          "nubian": "búškı˘ğúgr˘egón",
+          "english": "it (the weather) was hot on Monday."
+        },
+        {
+          "nubian": "éssı˘ğugrín",
+          "english": "the water is hot."
+        },
+        {
+          "nubian": "éssı˘ğugrímunun",
+          "english": "the water is not hot."
+        },
+        {
+          "nubian": "ğúgr˘én˘dóllı",
+          "english": "I like it hot."
+        }
+      ],
+      "etymology": "[§2564]",
+      "arabic_translation": "حار، ساخن",
+      "categories": [
+        "temperature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğŭgrígıd",
+      "headword_simple": "ğugrigid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2247-8",
+        "§2462"
+      ],
+      "english": [
+        "heat"
+      ],
+      "object_form": "ğŭgrıgídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘, -ki˘, -ti˘",
+      "arabic_translation": "حرارة",
+      "categories": [
+        "temperature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğŭgr-an-",
+      "headword_simple": "ğugr-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become hot",
+        "get hot"
+      ],
+      "categories": [
+        "temperature",
+        "process"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğúgram-bŭ-",
+      "headword_simple": "ğugram-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949 ff."
+      ],
+      "english": [
+        "be in a state or condition of becoming hot"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ášāl˘duhúrro˘ğugrambúgon",
+          "english": "at noon the weather had turned hot."
+        }
+      ],
+      "categories": [
+        "temperature",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğugríg-ır",
+      "headword_simple": "ğugrig-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3701"
+      ],
+      "english": [
+        "cause or allow to be hot",
+        "render hot",
+        "heat"
+      ],
+      "verb_forms": {
+        "present": "aî˘ğugrígıddı, εr˘ğugrígırı"
+      },
+      "categories": [
+        "temperature",
+        "causative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğuhúdĭ",
+      "headword_simple": "ğuhudi",
+      "pos": "n.",
+      "english": [
+        "Jew"
+      ],
+      "etymology": "[juhúdĭ]",
+      "arabic_translation": "يهودي",
+      "arabic_script": "يهودي",
+      "categories": [
+        "people",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğŭkk(ı)",
+      "headword_simple": "ğukki",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§2853"
+      ],
+      "english": [
+        "suck"
+      ],
+      "verb_forms": {
+        "present": "aî˘ğúkkıri",
+        "perfect": "aî˘ğúkkıgori",
+        "imperative": "ğúkkı!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bıtán˘tέnn˘ín˘sárbεg˘ğúkkın",
+          "english": "the child sucks its finger(s)."
+        }
+      ],
+      "etymology": "[imit.]",
+      "arabic_translation": "يمص",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğúkkar",
+      "headword_simple": "ğukkar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200 ff."
+      ],
+      "english": [
+        "sucking"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğŭkkíd",
+      "headword_simple": "ğukkid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256 ff."
+      ],
+      "english": [
+        "sucking"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğŭkk-an",
+      "headword_simple": "ğukk-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890 ff."
+      ],
+      "english": [
+        "tell to suck",
+        "let suck"
+      ],
+      "categories": [
+        "causative",
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğúkkı-bŭ-",
+      "headword_simple": "ğukki-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931 β"
+      ],
+      "english": [
+        "be in a sucked state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "értı˘ğúkkıbun",
+          "english": "the teat is (has been) sucked."
+        }
+      ],
+      "categories": [
+        "state",
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğúkkı-kattı",
+      "headword_simple": "ğukki-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be sucked"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "értı˘ğúkkıkattın",
+          "english": "the teat is sucked."
+        }
+      ],
+      "categories": [
+        "passive",
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 112
+    },
+    {
+      "headword": "ğúma˘",
+      "headword_simple": "guma",
+      "pos": "n.",
+      "english": [
+        "week"
+      ],
+      "object_form": "-mag˘",
+      "plural_form": "ğúmanč(ı)˘",
+      "verb_forms": {
+        "present": "",
+        "perfect": "",
+        "imperative": "",
+        "participle": ""
+      },
+      "usage_examples": [],
+      "arabic_translation": "أسبوع",
+      "arabic_script": "جمعة",
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğumán-d(ı)˘",
+      "headword_simple": "guman-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the (a) week",
+        "of the (a) week",
+        "weekly"
+      ],
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğūntṓd˘, ğūntod˘",
+      "headword_simple": "guuntood, guuntod",
+      "grammar_refs": [
+        "v. ğū˘"
+      ],
+      "english": [
+        "upper stone for grinding"
+      ],
+      "categories": [
+        "Tools",
+        "Domestic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "†ğurnál˘",
+      "headword_simple": "gurnal",
+      "pos": "n.",
+      "english": [
+        "newspaper"
+      ],
+      "object_form": "-nálg(ı)˘, -gı˘",
+      "plural_form": "-nálı˘",
+      "etymology": "[< Ar. جرنال id. < It. giornale or Fr. journal]",
+      "arabic_script": "جرنال",
+      "categories": [
+        "Media",
+        "Communication"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğúrr(ı)",
+      "headword_simple": "gurri",
+      "pos": "v.t.",
+      "english": [
+        "squeeze (to extract liquid)",
+        "squeeze out (liquid)",
+        "flow with strong current"
+      ],
+      "verb_forms": {
+        "present": "ai˘ğúrrirı˘, er˘ğúrrin˘ (-rı˘, -rí˘ )"
+      },
+      "usage_examples": [
+        {
+          "nubian": "lēmúngı˘ğúrri˘",
+          "english": "squeeze the lime(s)"
+        },
+        {
+          "nubian": "tíğ˘ğúrrigon˘",
+          "english": "he (has) milked the cow"
+        },
+        {
+          "nubian": "núgud˘íččığ˘ğúrrin˘",
+          "english": "the (male) slave draws the milk"
+        },
+        {
+          "nubian": "mán˘agárr˘úru˘ğúrrin˘",
+          "english": "at that point the river has a strong current"
+        }
+      ],
+      "etymology": "[possibly < Ar. جر imperf. stem of جرّ draw § 2844 a]",
+      "categories": [
+        "Actions",
+        "Agriculture",
+        "Nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğúrrar˘",
+      "headword_simple": "gurrar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200 ff."
+      ],
+      "english": [
+        "squeezing"
+      ],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğurríḍ˘",
+      "headword_simple": "gurrid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256 ff."
+      ],
+      "english": [
+        "squeezing"
+      ],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğúrr-an",
+      "headword_simple": "gurr-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff."
+      ],
+      "english": [
+        "tell to squeeze",
+        "let squeeze"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bértığ˘ğúrran˘",
+          "english": "let him milk the goat(s)"
+        }
+      ],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğúrri-bū-",
+      "headword_simple": "gurri-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931 β"
+      ],
+      "english": [
+        "be in a squeezed state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tí˘ğúrribūn˘",
+          "english": "the cow has been milked"
+        }
+      ],
+      "categories": [
+        "States"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğúrri-děn",
+      "headword_simple": "gurri-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3996-7"
+      ],
+      "english": [
+        "squeeze for (the speaker)",
+        "give (to the speaker) after squeezing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "lēmúngı˘ğúrriděn˘",
+          "english": "squeeze me a lime"
+        }
+      ],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğurred-ắg-",
+      "headword_simple": "gurred-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877 ff."
+      ],
+      "english": [
+        "be in the situation of having squeezed"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tíğ˘ğurredágri˘",
+          "english": "I have milked the cow"
+        }
+      ],
+      "categories": [
+        "States"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğurret-tắ",
+      "headword_simple": "gurret-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 5723",
+        "§ 4176",
+        "§ 5713"
+      ],
+      "english": [
+        "come after squeezing",
+        "go and squeeze"
+      ],
+      "verb_forms": {
+        "imperative": "ğúrrettá!, ğurréggitá!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bértığ˘ğúrrettá˘",
+          "english": "go and milk the goat(s)"
+        }
+      ],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğurr-ettấ",
+      "headword_simple": "gurr-etta",
+      "pos": "v.t.",
+      "english": [
+        "bring after squeezing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "iččığ˘ğúrrettá˘",
+          "english": "draw and bring the (some) milk"
+        },
+        {
+          "nubian": "ğurrettá-kàddır˘úndur˘",
+          "english": "after drawing and bringing it put it into the (a) jar"
+        }
+      ],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğúrri-kattı-",
+      "headword_simple": "gurri-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be squeezed"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tí˘ğúrrikattigon˘",
+          "english": "the cow was (has been) milked"
+        }
+      ],
+      "categories": [
+        "States"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğúrri-tı r",
+      "headword_simple": "gurri-ti r",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3998-9"
+      ],
+      "english": [
+        "give (to other than the speaker) after squeezing",
+        "squeeze for (other than the speaker)"
+      ],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 112
+    },
+    {
+      "headword": "ğúrtɛ˘",
+      "headword_simple": "gurte",
+      "pos": "n.",
+      "english": [
+        "pod of Acacia arabica"
+      ],
+      "etymology": "[Sudan Ar. قرظ ; with collective sg. (§ 469b b) [< ğúr- (Acacia gummifera AZN) + -t dim. + -ɛ˘ of n. ess. § 2335]]",
+      "arabic_script": "قرظ",
+      "categories": [
+        "Plants",
+        "Botany"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 112
+    }
+  ]
+}

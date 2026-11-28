@@ -4,11 +4,10 @@ __pycache__/
 .venv/
 *.egg-info/
 
-# Pipeline output (regenerable, large)
-output/*
-!output/corpus/
-!output/corpus/**
-pipeline/ocr_output/
+# Pipeline output: JSON and OCR HTML are tracked. Page images stay local:
+# they are scans of copyrighted books (~1.1 GB).
+output/**/*.png
+archive/prototype/ocr_output/
 
 # Environment
 local.env

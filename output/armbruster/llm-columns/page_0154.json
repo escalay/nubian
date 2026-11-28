@@ -1,0 +1,845 @@
+{
+  "page_number": 154,
+  "total_entries": 33,
+  "entries": [
+    {
+      "headword": "maltín-d(ı)˘",
+      "headword_simple": "maltindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "eastern",
+        "of the right bank"
+      ],
+      "ipa": "/malˈtindɪ/",
+      "categories": [
+        "geography",
+        "direction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "mált-an-",
+      "headword_simple": "maltan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3910 ff."
+      ],
+      "english": [
+        "go to the east",
+        "become (part of) the right bank"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ártı˘máltankó",
+          "english": "the island became (has become) part of the right bank"
+        }
+      ],
+      "ipa": "/ˈmaltan/",
+      "categories": [
+        "motion",
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "máltıgebb-él",
+      "headword_simple": "maltigebbel",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 4127"
+      ],
+      "english": [
+        "issue (sc. from river, boat) on the right bank"
+      ],
+      "verb_forms": {
+        "imperative": "máltıgebbél! and máltıgébbél!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "úrum˘múkkıgı˘máltıgébbél-ı",
+          "english": "crossing the river get out on the right bank"
+        }
+      ],
+      "ipa": "/ˈmaltɪɡɛbːɛl/",
+      "categories": [
+        "motion",
+        "river"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "máltıgebbél-an",
+      "headword_simple": "maltigebbelan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to issue on the right bank",
+        "let issue on the right bank"
+      ],
+      "ipa": "/ˈmaltɪɡɛbːɛlan/",
+      "categories": [
+        "communication",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "máltıgen-nóg",
+      "headword_simple": "maltigennog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 4127"
+      ],
+      "english": [
+        "go by the eastern route",
+        "by the right bank"
+      ],
+      "verb_forms": {
+        "imperative": "máltıgennók! and máltıgénnok!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "máltıgennókkoran˘ = máltıgen˘nókkoran˘",
+          "english": "they went (have gone) by the eastern route"
+        }
+      ],
+      "ipa": "/ˈmaltɪɡɛnːoɡ/",
+      "categories": [
+        "motion",
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "máltıgennóg-an",
+      "headword_simple": "maltigennogan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to go by the eastern route, etc.",
+        "let go by the eastern route, etc."
+      ],
+      "ipa": "/ˈmaltɪɡɛnːoɡan/",
+      "categories": [
+        "communication",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "máltıgır-nóg",
+      "headword_simple": "maltigirnog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 4139"
+      ],
+      "english": [
+        "go eastwards",
+        "go to the right bank"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "maltıkırnókkoran˘",
+          "english": "they went (have gone) eastwards (...to the right bank)"
+        }
+      ],
+      "ipa": "/ˈmaltɪɡɪrnoɡ/",
+      "categories": [
+        "motion",
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "máltıgırnóg-an",
+      "headword_simple": "maltigirnogan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to go eastwards",
+        "tell to go to the right bank",
+        "let go eastwards",
+        "let go to the right bank"
+      ],
+      "ipa": "/ˈmaltɪɡɪrnoɡan/",
+      "categories": [
+        "communication",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "mált(ı)˘",
+      "headword_simple": "malti",
+      "pos": "n.",
+      "english": [
+        "runnel",
+        "irrigation channel for water brought up by water-wheel (kole)"
+      ],
+      "object_form": "-tıgı˘",
+      "plural_form": "-tınč(ı)˘",
+      "compounds": [
+        {
+          "form": "máltın˘ónd(ı)˘",
+          "meaning": "main runnel"
+        }
+      ],
+      "etymology": "[§ 2329]",
+      "arabic_translation": "جَدْوَل ذَكَر",
+      "ipa": "/ˈmalti/",
+      "categories": [
+        "agriculture",
+        "irrigation"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "maltín-d(ı)˘",
+      "headword_simple": "maltindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the runnel"
+      ],
+      "ipa": "/malˈtindɪ/",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "mālúm˘",
+      "headword_simple": "maalum",
+      "pos": "adv.",
+      "english": [
+        "of course"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. sımgı˘góllıgó (s)he (it) swallowed poison. Y. dígoná? did (s)he (it) die? X. mālúm˘dígo",
+          "english": "of course (s)he (it) died"
+        }
+      ],
+      "etymology": "[معْلُوم < id.]",
+      "arabic_translation": "معلوم",
+      "arabic_script": "مَعْلُوم",
+      "ipa": "/maːˈlum/",
+      "categories": [
+        "particle",
+        "dialogue"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "málwa˘",
+      "headword_simple": "malwa",
+      "pos": "n.",
+      "english": [
+        "measure of capacity of 4 1/8 litres",
+        "1/8 kela"
+      ],
+      "object_form": "-wag˘",
+      "plural_form": "-wanč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "kéla˘wér˘málw˘ídıwun˘",
+          "english": "one kéla is eight málwa"
+        },
+        {
+          "nubian": "erdébır˘málwa˘tısaingórığ˘dábun˘",
+          "english": "there are 96 málwa in an ardébb"
+        }
+      ],
+      "etymology": "[مَلْوة < id.]",
+      "arabic_translation": "ملوة",
+      "arabic_script": "مَلْوة",
+      "ipa": "/ˈmalwa/",
+      "categories": [
+        "measurements"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 154
+    },
+    {
+      "headword": "māman˘",
+      "headword_simple": "maman",
+      "pos": "dem. pron.",
+      "grammar_refs": [
+        "§§956d",
+        "2644-5",
+        "§§5125-6"
+      ],
+      "english": [
+        "those (distant or absent)",
+        "yonder"
+      ],
+      "verb_forms": {
+        "present": "māmanin˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "māman˘tī˘",
+          "english": "yonder cattle"
+        },
+        {
+          "nubian": "māmāngu˘nígu˘té?",
+          "english": "who are those over there?"
+        }
+      ],
+      "categories": [
+        "pronoun",
+        "demonstrative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 154
+    },
+    {
+      "headword": "māmanín-d(i)˘",
+      "headword_simple": "mamanin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to those"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 154
+    },
+    {
+      "headword": "māmāngún-d(i)˘",
+      "headword_simple": "mamangun-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to those"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 154
+    },
+    {
+      "headword": "māmán-kırı˘",
+      "headword_simple": "maman-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2539-40"
+      ],
+      "english": [
+        "resembling those"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 154
+    },
+    {
+      "headword": "māmāngu-kırı˘",
+      "headword_simple": "mamangu-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2539-40"
+      ],
+      "english": [
+        "resembling those"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 154
+    },
+    {
+      "headword": "māmaníndı-kırı˘",
+      "headword_simple": "mamanindi-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2651"
+      ],
+      "english": [
+        "like that appertaining to those"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 154
+    },
+    {
+      "headword": "māmāngúndı-kırı˘",
+      "headword_simple": "mamangundi-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2651"
+      ],
+      "english": [
+        "like that appertaining to those"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 154
+    },
+    {
+      "headword": "māmanindíñcı-kırı˘",
+      "headword_simple": "mamanindinci-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2651"
+      ],
+      "english": [
+        "like those appertaining to those"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 154
+    },
+    {
+      "headword": "māmāngundíñcı-kırı˘",
+      "headword_simple": "mamangundinci-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2651"
+      ],
+      "english": [
+        "like those appertaining to those"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 154
+    },
+    {
+      "headword": "māmúr˘",
+      "headword_simple": "mamur",
+      "pos": "n.",
+      "english": [
+        "marmur",
+        "prefect",
+        "administrative officer",
+        "esp. one in charge of a district"
+      ],
+      "object_form": "-úrk(i)˘, -ki˘",
+      "plural_form": "-múrı˘",
+      "etymology": "[مَأْمُور praefectus (a rendering of Fr. préfet)]",
+      "arabic_translation": "مأمور",
+      "arabic_script": "مَأْمُور",
+      "categories": [
+        "administration"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 154
+    },
+    {
+      "headword": "mān˘",
+      "headword_simple": "man",
+      "pos": "dem. pron.",
+      "grammar_refs": [
+        "§§ 1721-2",
+        "§§ 956d",
+        "2642",
+        "2645"
+      ],
+      "english": [
+        "that (distant, absent)",
+        "yonder",
+        "that over there",
+        "that other"
+      ],
+      "verb_forms": {
+        "present": "mánin˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bābúr˘nogóskon, mán˘tén˘túllan˘",
+          "english": "the train (steamer) has gone, that (in the distance) is its smoke."
+        },
+        {
+          "nubian": "mám˘bápkɛb˘béllan˘",
+          "english": "they go (come) out by that (far, other) door."
+        }
+      ],
+      "categories": [
+        "pronoun",
+        "demonstrative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 154
+    },
+    {
+      "headword": "máw˘wél",
+      "headword_simple": "maw-wel",
+      "pos": "n.",
+      "english": [
+        "that dog"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/maːw.weːl/",
+      "categories": [
+        "demonstrative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 154
+    },
+    {
+      "headword": "mán˘zábıd",
+      "headword_simple": "man-zabid",
+      "grammar_refs": [
+        "§735"
+      ],
+      "english": [
+        "that officer"
+      ],
+      "etymology": "[Arabic ضابط]",
+      "arabic_translation": "ذلك الضابط",
+      "arabic_script": "ضابط",
+      "categories": [
+        "demonstrative",
+        "administrative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 154
+    },
+    {
+      "headword": "-man˘",
+      "headword_simple": "man",
+      "pos": "enclitic",
+      "grammar_refs": [
+        "§939"
+      ],
+      "english": [
+        "that's (s)he (it) over there"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tér-tarám-man˘",
+          "english": "that's (s)he (it) over there."
+        },
+        {
+          "nubian": "tér-tarám-mā, tén˘tírtıgonõ˘nógbūn˘",
+          "english": "that's (s)he over there, (s)he's walking with his (her) master."
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 154
+    },
+    {
+      "headword": "mán-do˘",
+      "headword_simple": "man-do",
+      "pos": "adv.",
+      "english": [
+        "on (in) that (yonder)",
+        "to that",
+        "over there",
+        "yonder (remoter than téddo˘)",
+        "thither (further than téddo˘)"
+      ],
+      "verb_forms": {
+        "present": "mándon˘ (mándō˘, mándó˘ §939)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ógğ˘mánd˘ágran˘",
+          "english": "the men squat (etc. s.v. áğ) over there."
+        },
+        {
+          "nubian": "ênč˘mándo˘nókkoran˘",
+          "english": "the women went (have gone) over there."
+        },
+        {
+          "nubian": "ter˘mándo˘",
+          "english": "(s)he (it) is over there."
+        },
+        {
+          "nubian": "tir˘mándončín˘",
+          "english": "they are over there."
+        },
+        {
+          "nubian": "X. tîr˘mándoré?",
+          "english": "are they there?"
+        },
+        {
+          "nubian": "Y. mándómunan˘",
+          "english": "they are not (there)."
+        },
+        {
+          "nubian": "mándomenın˘?",
+          "english": "isn't (s)he (it) over there?"
+        },
+        {
+          "nubian": "mándomendan?",
+          "english": "aren't they over there?"
+        }
+      ],
+      "arabic_translation": "هناك",
+      "ipa": "/man.do/",
+      "categories": [
+        "adverb",
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 154
+    },
+    {
+      "headword": "mandón-d(ı)˘",
+      "headword_simple": "mandon-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff.",
+        "2553"
+      ],
+      "english": [
+        "of yonder",
+        "of that place over there"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 154
+    },
+    {
+      "headword": "mán-do-tőn˘",
+      "headword_simple": "man-do-ton",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§§4453",
+        "6007",
+        "§§5858-60"
+      ],
+      "english": [
+        "from that (distant, other, absent)",
+        "from over there",
+        "from yonder",
+        "from that other place"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mándotőn˘ (-tőn˘, -tőn˘, -tőn˘ §939)",
+          "english": "(s)he (it) is (they are) from over there, etc."
+        }
+      ],
+      "categories": [
+        "adverb",
+        "location"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 154
+    },
+    {
+      "headword": "máng-ed˘",
+      "headword_simple": "mang-ed",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§469",
+        "§966",
+        "§§5858-60",
+        "§§4462",
+        "6007"
+      ],
+      "english": [
+        "by (with, at, to, from, etc.) that (distant, etc.)",
+        "by (etc.) that (etc.)",
+        "by that way",
+        "so"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mángεb˘bıdágorandε?",
+          "english": "did (have) they come (by) that way?"
+        },
+        {
+          "nubian": "έn˘dérıb˘mángέ˘",
+          "english": "your way is in that (other) direction."
+        },
+        {
+          "nubian": "sandúg˘kártōm˘mángεb˘bún˘",
+          "english": "the box is on the other side of the house."
+        },
+        {
+          "nubian": "maháttartōm˘mángεd˘dán˘",
+          "english": "there is some on that (far) side (on the other side) of the station."
+        },
+        {
+          "nubian": "márrotōm˘mángen˘nókkoran˘",
+          "english": "they went (have gone) beyond (to the other side of) the village."
+        }
+      ],
+      "categories": [
+        "adverb",
+        "location"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 154
+    },
+    {
+      "headword": "manín-d(ı)˘",
+      "headword_simple": "manin-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to that",
+        "of that"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 154
+    },
+    {
+      "headword": "mangún-d(ı)˘",
+      "headword_simple": "mangun-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to those",
+        "of those"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 154
+    },
+    {
+      "headword": "máŋk-ε",
+      "headword_simple": "maŋk-e",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§§4414",
+        "5940",
+        "5957"
+      ],
+      "english": [
+        "in that (other) manner",
+        "like that (other, distant, absent)",
+        "in that (etc.) position, posture or direction",
+        "so"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "máŋk˘áukattımunun; íŋké!",
+          "english": "it isn't (can't be) done like that; (showing) like this!"
+        }
+      ],
+      "etymology": "[*having a tendency to that (other, etc.) < máŋk- obj. (§4410) + -έ *have a tendency to §213]",
+      "categories": [
+        "adverb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 154
+    }
+  ]
+}

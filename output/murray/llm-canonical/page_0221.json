@@ -1,0 +1,439 @@
+{
+  "book_page_number": 173,
+  "letter_section": "T, U",
+  "entries": [
+    {
+      "headword": "ṭé",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ṭé"
+        }
+      ],
+      "english": [
+        "green"
+      ],
+      "cognates": [],
+      "arabic_translation": "أخضر",
+      "arabic_script": "أخضر",
+      "ipa": "/ˈtɛ/",
+      "simple_roman": "te",
+      "categories": [
+        "color",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "ṭehi",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ṭé ēn gōr-ir. = The green is in the field."
+    },
+    {
+      "headword": "ṭi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ṭi"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "tinja",
+          "plural": "tinja"
+        }
+      ],
+      "english": [
+        "die",
+        "corpse",
+        "bait",
+        "carrion"
+      ],
+      "usage_examples": [
+        "saendi tinga bait, carrion."
+      ],
+      "cognates": [],
+      "arabic_translation": "مات",
+      "arabic_script": "مات",
+      "ipa": "/ˈti/",
+      "simple_roman": "ti",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "tar ṭi-re. = He died."
+    },
+    {
+      "headword": "ṭi",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ṭi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ṭi-ndi"
+        }
+      ],
+      "english": [
+        "they"
+      ],
+      "cognates": [],
+      "arabic_translation": "هم",
+      "arabic_script": "هم",
+      "ipa": "/ˈti/",
+      "simple_roman": "ti",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ṭindi i-re. = They said."
+    },
+    {
+      "headword": "ṭō",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ṭō"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ṭō-ndi"
+        }
+      ],
+      "english": [
+        "he",
+        "she",
+        "the",
+        "demonstrative"
+      ],
+      "usage_examples": [
+        "ṭō kudṭur ika ti-uñ the priest gave (them) fire."
+      ],
+      "cognates": [],
+      "arabic_translation": "هو",
+      "arabic_script": "هو / هي",
+      "ipa": "/ˈtoː/",
+      "simple_roman": "to",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ṭō kudyur ika ti-uñ. = The priest gave (them) fire."
+    },
+    {
+      "headword": "ṭoka",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ṭoka"
+        }
+      ],
+      "english": [
+        "pig-trough"
+      ],
+      "cognates": [],
+      "arabic_translation": "معلف الخنازير",
+      "arabic_script": "معلف خنازير",
+      "ipa": "/ˈto.ka/",
+      "simple_roman": "toka",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ṭoka-la mir-ka. = Put it in the trough."
+    },
+    {
+      "headword": "ṭul",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ṭul"
+        }
+      ],
+      "english": [
+        "all"
+      ],
+      "cognates": [],
+      "arabic_translation": "كل",
+      "arabic_script": "كل",
+      "ipa": "/ˈtul/",
+      "simple_roman": "tul",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ṭul i-re. = Everyone said."
+    },
+    {
+      "headword": "ū",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ū"
+        },
+        {
+          "dialect": "M",
+          "form": "ūi"
+        }
+      ],
+      "english": [
+        "we"
+      ],
+      "cognates": [],
+      "arabic_translation": "نحن",
+      "arabic_script": "نحن",
+      "ipa": "/ˈuː/",
+      "simple_roman": "uu",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ūi i-ru. = We say."
+    },
+    {
+      "headword": "ūb",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "ūb"
+        },
+        {
+          "dialect": "K",
+          "form": "ob"
+        },
+        {
+          "dialect": "ON",
+          "form": "οσπ"
+        }
+      ],
+      "english": [
+        "bend oneself",
+        "bow",
+        "overhang",
+        "be upset",
+        "turn upside down"
+      ],
+      "variant_forms": [
+        "ūb-ir",
+        "ūb-kir",
+        "ūbe-kir",
+        "ūba-menj"
+      ],
+      "cognates": [],
+      "arabic_translation": "انحنى",
+      "arabic_script": "انحنى",
+      "ipa": "/ˈuːb/",
+      "simple_roman": "uub",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ūbe-kir-re. = It rolled over."
+    },
+    {
+      "headword": "ubūr-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ubūr-ti"
+        },
+        {
+          "dialect": "Dai",
+          "form": "obté"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "omtu"
+        }
+      ],
+      "english": [
+        "ash",
+        "cinder"
+      ],
+      "usage_examples": [
+        "ya dóbbo ubūr-ti K. O dirty rogue!"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "bur",
+          "meaning": "Shilluk word for ash"
+        }
+      ],
+      "arabic_translation": "رماد",
+      "arabic_script": "رماد",
+      "ipa": "/uˈbuːrti/",
+      "simple_roman": "ubuur-ti",
+      "categories": [
+        "nature",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ubūr-ti kōn gū. = The ash is in the hearth."
+    },
+    {
+      "headword": "'uči",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "'uči"
+        }
+      ],
+      "english": [
+        "child"
+      ],
+      "cognates": [],
+      "arabic_translation": "طفل",
+      "arabic_script": "طفل",
+      "ipa": "/ˈʔut͡ʃi/",
+      "simple_roman": "uchi",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "uči-ka kēn. = There is a child."
+    },
+    {
+      "headword": "ud",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ud"
+        },
+        {
+          "dialect": "ON",
+          "form": "οστωρπ"
+        }
+      ],
+      "english": [
+        "lay down",
+        "put",
+        "place",
+        "plant",
+        "lead",
+        "drive",
+        "teach",
+        "instruct"
+      ],
+      "variant_forms": [
+        "tuff-ūd",
+        "wirk-ūd",
+        "fog-ūd"
+      ],
+      "usage_examples": [
+        "káčča oré-g' údir-tir M. hobble the ass.",
+        "Gurān-ga ūd expound the Qurân."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "waḍa'",
+          "meaning": "lay down"
+        },
+        {
+          "language": "Hamitic",
+          "form": "wuda'",
+          "meaning": "Bedawi cognate"
+        }
+      ],
+      "arabic_translation": "وضع",
+      "arabic_script": "وضع",
+      "ipa": "/ˈud/",
+      "simple_roman": "ud",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gubē-l aman-ga ud. = Fill the pitcher with water."
+    },
+    {
+      "headword": "uddi",
+      "pos": "number",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "uddi"
+        }
+      ],
+      "english": [
+        "two"
+      ],
+      "cognates": [],
+      "arabic_translation": "اثنان",
+      "arabic_script": "اثنان",
+      "ipa": "/ˈud.di/",
+      "simple_roman": "uddi",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "root": "uw-di",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "uddi kōn. = There are two."
+    },
+    {
+      "headword": "uddi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "uddi"
+        },
+        {
+          "dialect": "Bir",
+          "form": "ūdia"
+        }
+      ],
+      "english": [
+        "black"
+      ],
+      "cognates": [],
+      "arabic_translation": "أسود",
+      "arabic_script": "أسود",
+      "ipa": "/ˈud.di/",
+      "simple_roman": "uddi",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "beginner",
+      "root": "ur-di",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kade uddi i-re. = The cloth is black."
+    }
+  ],
+  "extraction_notes": "Extracted entries from the T and U sections. Dialect codes verified against the book's standard (Dai. for Dairawi, Mid. for Midob, KDM for Kenzi-Dongolawi-Mahas). Provided IPA based on standard phonetic mappings for Sudanese languages."
+}

@@ -1,0 +1,787 @@
+{
+  "book_page_number": 153,
+  "letter_section": "S-Š",
+  "entries": [
+    {
+      "headword": "sūr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sūr"
+        }
+      ],
+      "english": [
+        "drip",
+        "leak"
+      ],
+      "variant_forms": [
+        "sūr-os (v.t. pour)"
+      ],
+      "cognates": [],
+      "arabic_translation": "yasrub",
+      "arabic_script": "يسرب",
+      "ipa": "/suːr/",
+      "simple_roman": "suur",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman sūr-i. = The water is leaking."
+    },
+    {
+      "headword": "sūr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sūr"
+        }
+      ],
+      "english": [
+        "ask"
+      ],
+      "cognates": [],
+      "arabic_translation": "yas'al",
+      "arabic_script": "يسأل",
+      "ipa": "/suːr/",
+      "simple_roman": "suur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay sūr-i. = I ask."
+    },
+    {
+      "headword": "surga-dē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "surga-dē"
+        }
+      ],
+      "english": [
+        "cogs in a water-wheel"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sārqa-t",
+          "meaning": "adjunct to the catch of a lock"
+        }
+      ],
+      "arabic_translation": "turuus al-saqiya",
+      "arabic_script": "تروس الساقية",
+      "ipa": "/ˈsur.ga.deː/",
+      "simple_roman": "surga-dee",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sūru",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sūru"
+        }
+      ],
+      "english": [
+        "platform",
+        "mastaba"
+      ],
+      "cognates": [],
+      "arabic_translation": "mastaba",
+      "arabic_script": "مصطبة",
+      "ipa": "/ˈsuː.ru/",
+      "simple_roman": "suuru",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sūruf",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "sūruf"
+        }
+      ],
+      "english": [
+        "caterpillar"
+      ],
+      "variant_forms": [
+        "sūruf-n essi (moth)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "surfa-t",
+          "meaning": "caterpillar"
+        }
+      ],
+      "arabic_translation": "yasruu'",
+      "arabic_script": "يسروع",
+      "ipa": "/ˈsuː.ruf/",
+      "simple_roman": "suuruf",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "surutti",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "surutti"
+        },
+        {
+          "dialect": "M",
+          "form": "suruttini"
+        },
+        {
+          "dialect": "M",
+          "form": "suruttim-āgir"
+        }
+      ],
+      "english": [
+        "hastily"
+      ],
+      "cognates": [],
+      "arabic_translation": "bi-sur'a",
+      "arabic_script": "بسرعة",
+      "ipa": "/suˈrut.ti/",
+      "simple_roman": "surutti",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sūs",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sūs"
+        }
+      ],
+      "english": [
+        "rotten",
+        "filthy"
+      ],
+      "usage_examples": [
+        "inna koyī-gi sūs-wed tēb-men-we = do not defile your faces!"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sūs",
+          "meaning": "be eaten by worms"
+        }
+      ],
+      "arabic_translation": "musawwas",
+      "arabic_script": "مسوس",
+      "ipa": "/suːs/",
+      "simple_roman": "suus",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sūtt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sūtt"
+        }
+      ],
+      "english": [
+        "blow the nose"
+      ],
+      "cognates": [],
+      "arabic_translation": "yatamakhat",
+      "arabic_script": "يتمخط",
+      "ipa": "/suːtt/",
+      "simple_roman": "suutt",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "sūnt",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sūtti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sūtti"
+        }
+      ],
+      "english": [
+        "nail"
+      ],
+      "cognates": [],
+      "arabic_translation": "mismar",
+      "arabic_script": "مسمار",
+      "ipa": "/ˈsuːt.ti/",
+      "simple_roman": "suutti",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "sūn-ti",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "suw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "suw"
+        }
+      ],
+      "english": [
+        "sweep out"
+      ],
+      "cognates": [],
+      "arabic_translation": "yaknus",
+      "arabic_script": "يكنس",
+      "ipa": "/suw/",
+      "simple_roman": "suw",
+      "categories": [
+        "house",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sūwwī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sūwwī"
+        }
+      ],
+      "english": [
+        "jackal"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "sāb",
+          "meaning": "jackal"
+        }
+      ],
+      "arabic_translation": "ibn āwā",
+      "arabic_script": "ابن آوى",
+      "ipa": "/ˈsuːw.wiː/",
+      "simple_roman": "suuwwii",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "šā"
+        }
+      ],
+      "english": [
+        "lance"
+      ],
+      "cognates": [],
+      "arabic_translation": "rumh",
+      "arabic_script": "رمح",
+      "ipa": "/ʃaː/",
+      "simple_roman": "sha",
+      "categories": [
+        "military",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šā"
+        },
+        {
+          "dialect": "ON",
+          "form": "uya"
+        }
+      ],
+      "english": [
+        "door",
+        "gate"
+      ],
+      "variant_forms": [
+        "šad-do",
+        "šā-do",
+        "šā-dogo",
+        "šā-r (outside)"
+      ],
+      "cognates": [],
+      "arabic_translation": "bab",
+      "arabic_script": "باب",
+      "ipa": "/ʃaː/",
+      "simple_roman": "sha",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šāba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šāba"
+        }
+      ],
+      "english": [
+        "branch"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šu'ba-t",
+          "meaning": "branch"
+        }
+      ],
+      "arabic_translation": "ghusn",
+      "arabic_script": "غصن",
+      "ipa": "/ˈʃaː.ba/",
+      "simple_roman": "shaba",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šabako",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šabako"
+        }
+      ],
+      "english": [
+        "spider"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šabaka-t",
+          "meaning": "net"
+        }
+      ],
+      "arabic_translation": "ankabut",
+      "arabic_script": "عنكبوت",
+      "ipa": "/ˈʃa.ba.ko/",
+      "simple_roman": "shabako",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šāddi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "šāddi"
+        }
+      ],
+      "english": [
+        "big round cakes of bread"
+      ],
+      "cognates": [],
+      "arabic_translation": "qurs khubz mafruud",
+      "arabic_script": "قرص خبز مفرود",
+      "ipa": "/ˈʃaːd.di/",
+      "simple_roman": "shaddi",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šāg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šāg"
+        },
+        {
+          "dialect": "KD",
+          "form": "šēg"
+        }
+      ],
+      "english": [
+        "stab",
+        "pierce",
+        "sting"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šaḳḳ",
+          "meaning": "split/pierce"
+        }
+      ],
+      "arabic_translation": "yat'an",
+      "arabic_script": "يطعن",
+      "ipa": "/ʃaːg/",
+      "simple_roman": "shag",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šāg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "šāg"
+        },
+        {
+          "dialect": "K",
+          "form": "šēg"
+        }
+      ],
+      "english": [
+        "sound"
+      ],
+      "cognates": [
+        {
+          "language": "Hausa",
+          "form": "šeka",
+          "meaning": "snort"
+        }
+      ],
+      "arabic_translation": "sawt",
+      "arabic_script": "صوت",
+      "ipa": "/ʃaːg/",
+      "simple_roman": "shag",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šāhat",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "šāhat"
+        }
+      ],
+      "english": [
+        "thin"
+      ],
+      "cognates": [],
+      "arabic_translation": "nahif",
+      "arabic_script": "نحيف",
+      "ipa": "/ˈʃaː.hat/",
+      "simple_roman": "shahat",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šakki",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "šakki"
+        }
+      ],
+      "english": [
+        "make butter"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šakwa-t",
+          "meaning": "skin for making butter"
+        }
+      ],
+      "arabic_translation": "yamkhad",
+      "arabic_script": "يمخض",
+      "ipa": "/ˈʃak.ki/",
+      "simple_roman": "shakki",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šal"
+        }
+      ],
+      "english": [
+        "house",
+        "place",
+        "town"
+      ],
+      "variant_forms": [
+        "šal-do"
+      ],
+      "cognates": [
+        {
+          "language": "Siwa",
+          "form": "šāl",
+          "meaning": "town"
+        }
+      ],
+      "arabic_translation": "bayt",
+      "arabic_script": "بيت",
+      "ipa": "/ʃal/",
+      "simple_roman": "shal",
+      "categories": [
+        "house",
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "šálambáluj",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šálambáluj"
+        }
+      ],
+      "english": [
+        "somersault"
+      ],
+      "cognates": [],
+      "arabic_translation": "shaqlaba",
+      "arabic_script": "شقلبة",
+      "ipa": "/ˈʃa.lam.ba.luʒ/",
+      "simple_roman": "shalambaluj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šaldy",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šaldy"
+        }
+      ],
+      "english": [
+        "flash",
+        "lighten"
+      ],
+      "variant_forms": [
+        "saldyo (lightning)"
+      ],
+      "usage_examples": [
+        "šaldy-un = it flashed"
+      ],
+      "cognates": [],
+      "arabic_translation": "baraq",
+      "arabic_script": "برق",
+      "ipa": "/ˈʃal.di/",
+      "simple_roman": "shaldy",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "šanas",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šanas"
+        },
+        {
+          "dialect": "K",
+          "form": "šanad"
+        }
+      ],
+      "english": [
+        "mischievous"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šanāṣ",
+          "meaning": "strong and swift"
+        }
+      ],
+      "arabic_translation": "mushakis",
+      "arabic_script": "مشاكس",
+      "ipa": "/ˈʃa.nas/",
+      "simple_roman": "shanas",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šăndi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šăndi"
+        },
+        {
+          "dialect": "M",
+          "form": "senta"
+        }
+      ],
+      "english": [
+        "ostrich"
+      ],
+      "cognates": [],
+      "arabic_translation": "na'ama",
+      "arabic_script": "نعامة",
+      "ipa": "/ˈʃan.di/",
+      "simple_roman": "shandi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šāṅg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šāṅg"
+        }
+      ],
+      "english": [
+        "curvet"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šanaḳ",
+          "meaning": "curb a horse or camel"
+        }
+      ],
+      "arabic_translation": "qafz al-faras",
+      "arabic_script": "قفز الفرس",
+      "ipa": "/ʃaːŋ/",
+      "simple_roman": "shang",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 153. Fixed OCR typos: 'šang' corrected to 'šāṅg' based on image; 'šálambáluj' was partially cut off in OCR. Note dialetical significance of Dairawi words for lightning and house."
+}

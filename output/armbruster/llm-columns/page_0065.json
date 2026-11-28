@@ -1,0 +1,889 @@
+{
+  "page_number": 65,
+  "total_entries": 33,
+  "entries": [
+    {
+      "headword": "dén˘",
+      "headword_simple": "den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 5457",
+        "§ 1742",
+        "§ 534",
+        "§ 519"
+      ],
+      "english": [
+        "give it (them) to me"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dén˘ and āıgı-dén˘",
+          "english": "give it (them) to me."
+        },
+        {
+          "nubian": "íng˘āıgı˘dé˘",
+          "english": "give me this (that)."
+        },
+        {
+          "nubian": "íngug˘āıgı˘dé˘",
+          "english": "give me these (those)."
+        },
+        {
+          "nubian": "éssíd˘den˘",
+          "english": "give me the (some) water."
+        },
+        {
+          "nubian": "árgı˘dénčırır˘",
+          "english": "give them to us."
+        },
+        {
+          "nubian": "íng˘árgı˘dénčırır˘",
+          "english": "give this to us."
+        },
+        {
+          "nubian": "árgı˘íngud˘dénčır˘",
+          "english": "give us these (those)."
+        },
+        {
+          "nubian": "árgı˘dúngıd˘dénčırır˘",
+          "english": "give (each of) us money."
+        },
+        {
+          "nubian": "āıgı˘dúngıb˘bıdémmunan˘",
+          "english": "they will not give me the money."
+        },
+        {
+          "nubian": "ter˘árgı˘dúngıb˘bıdéñčınná?",
+          "english": "will (s)he give us (the) money?"
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 65
+    },
+    {
+      "headword": "dén-an",
+      "headword_simple": "den-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to give (to the speaker)",
+        "let give (to the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tékk˘āıgı˘dénan˘",
+          "english": "let him (her) give it (them) to me."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 65
+    },
+    {
+      "headword": "dēn-ɛ-dól-",
+      "headword_simple": "den-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 4022"
+      ],
+      "english": [
+        "be about to give (to the speaker)"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 65
+    },
+    {
+      "headword": "dēnd-ɛ-ǧŭ-bŭ-",
+      "headword_simple": "dend-e-gu-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 4069"
+      ],
+      "english": [
+        "be on the way (coming) to give (to the speaker)"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 65
+    },
+    {
+      "headword": "dēn-ɛ-mắ-",
+      "headword_simple": "den-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4036",
+        "§ 534"
+      ],
+      "english": [
+        "become unable to give (to the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ér˘āıgı˘dúngıd˘dēnɛmắná?",
+          "english": "can't you give me the money?"
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 65
+    },
+    {
+      "headword": "dēnd-ɛ-tắ-",
+      "headword_simple": "dend-e-ta-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4060ff."
+      ],
+      "english": [
+        "come to give (to the speaker)"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 65
+    },
+    {
+      "headword": "dēned-ắg-",
+      "headword_simple": "dened-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3877"
+      ],
+      "english": [
+        "be in the situation of having given (to the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íng˘āıgı˘dēnedắgran˘",
+          "english": "they have given me this (that)."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 65
+    },
+    {
+      "headword": "dénos",
+      "headword_simple": "denos",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3789",
+        "§ 962",
+        "§ 724",
+        "§ 687"
+      ],
+      "english": [
+        "give (to the speaker)"
+      ],
+      "verb_forms": {
+        "imperative": "dénos! (dénól, dénol), pl. dēnōswɛ! (-óswɛl, -ówwɛl, -wɛ́!, -ósse!, -sé!)"
+      },
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 65
+    },
+    {
+      "headword": "dénos-an",
+      "headword_simple": "denos-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890",
+        "3905"
+      ],
+      "english": [
+        "tell to give (to the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dénóswan!",
+          "english": "tell them to give it (them) to me!"
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 65
+    },
+    {
+      "headword": "dén",
+      "headword_simple": "den",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 956a",
+        "§ 720",
+        "§ 627",
+        "§ 1122"
+      ],
+      "english": [
+        "debt"
+      ],
+      "object_form": "déng(ı)˘, -gı˘",
+      "plural_form": "déni˘",
+      "usage_examples": [
+        {
+          "nubian": "ālır˘dén˘tébın˘",
+          "english": "Ali owes the (a) debt."
+        },
+        {
+          "nubian": "dén-wēr˘áddo˘tébın˘",
+          "english": "I (we) have (owe) a debt."
+        },
+        {
+          "nubian": "dén˘áddo˘téb'ran˘",
+          "english": "I (we) have got debts."
+        },
+        {
+          "nubian": "tén˘déngı˘kóbın˘",
+          "english": "he discharges his (she discharges her) debt."
+        },
+        {
+          "nubian": "dén˘éddo˘kúǧın˘",
+          "english": "you ought to pay the debt, lit. the debt is incumbent on you."
+        }
+      ],
+      "etymology": "[< دَيْن id.]",
+      "arabic_translation": "دين",
+      "arabic_script": "دَيْن",
+      "categories": [
+        "Finance",
+        "Nouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 65
+    },
+    {
+      "headword": "děñ",
+      "headword_simple": "den",
+      "pos": "v.t.",
+      "english": [
+        "inire (Latin)"
+      ],
+      "verb_forms": {
+        "present": "āı˘děñri˘, er˘déñın˘ (-ñí˘, -ñí˘); perf. āı˘děñkori˘."
+      },
+      "etymology": "[RSN, § 129 s.v. danj]",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 65
+    },
+    {
+      "headword": "děñar",
+      "headword_simple": "deñar",
+      "pos": "n.",
+      "english": [
+        "act of copulation"
+      ],
+      "verb_forms": {
+        "participle": "děñíd"
+      },
+      "usage_examples": [
+        {
+          "nubian": "gúr˘tíd˘déñin-",
+          "english": "[Example fragment]"
+        },
+        {
+          "nubian": "gúr˘tíd˘déñkó˘.",
+          "english": "[Example fragment]"
+        }
+      ],
+      "ipa": "dɛɲar",
+      "categories": [
+        "human actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 65
+    },
+    {
+      "headword": "deññára",
+      "headword_simple": "dennara",
+      "pos": "n.",
+      "english": [
+        "harlot"
+      ],
+      "object_form": "-rag˘",
+      "plural_form": "-ranč(ı)˘",
+      "etymology": "< děñ- + -ár- nominal -ing (§§ 2200-2) + -a ˘ *utterance (§ 2178), so *that says 'copulation'",
+      "arabic_translation": "عاهرة",
+      "arabic_script": "عاهرة",
+      "ipa": "dɛɲːara",
+      "categories": [
+        "people",
+        "occupations"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 65
+    },
+    {
+      "headword": "děñ-bǔ-",
+      "headword_simple": "den-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931 β"
+      ],
+      "english": [
+        "to be in a state of copulating"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "én˘děñībūn˘.",
+          "english": "he/she is copulating"
+        },
+        {
+          "nubian": "tí˘děñībūn˘.",
+          "english": "it is copulating"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 65
+    },
+    {
+      "headword": "děñing-ır",
+      "headword_simple": "dening-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3688"
+      ],
+      "english": [
+        "to cause to copulate"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âî˘děñingiddī˘.",
+          "english": "I cause to copulate"
+        },
+        {
+          "nubian": "én˘ogíççı˘děñingirın˘.",
+          "english": "he/she causes to copulate"
+        }
+      ],
+      "ipa": "dɛɲiŋ-ir",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 65
+    },
+    {
+      "headword": "děñ-kattı-",
+      "headword_simple": "den-katti",
+      "pos": "v.p. iniri.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "to be copulated with"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "én˘děñkattin˘.",
+          "english": "she is copulated with"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 65
+    },
+    {
+      "headword": "déngε",
+      "headword_simple": "denge",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 2870 ff."
+      ],
+      "english": [
+        "become solid",
+        "rigid",
+        "firm",
+        "hard",
+        "tough",
+        "strong"
+      ],
+      "verb_forms": {
+        "present": "âî˘déngεrı˘ोत्तरॉ़ा़ा़़़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ प्रज्ञा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ા़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ा़ास के समय इस बार मुहर्र्रम की पहली दस तारीख कल है। पैगंबर हजरत मोहम्मद साहब के नवासे हजरत इमाम हुसैन को कर्बला के मैदान में परिवार के सदस्यों व साथियों के साथ क्रूर शासन के खिलाफ लड़ते हुए जो शहादत दी थी, उसी की याद में मुहर्रम का त्योहार मनाया जाता है। इमाम हुसैन न्याय के लिए लड़े थे और उनकी कुर्बानी सत्य और अन्याय के खिलाफ सर्वोच्च बलिदान का प्रतीक है। मुहर्रम को लेकर लोगों ने अपनी तैयारियां भी पूरी कर ली हैं। हजरत इमाम हुसैन की याद में मंगलवार को ताजिए निकाले जाएंगे। यह जानकारी देते हुए शाही इमाम हबीबुर्रहमान सानी लुधियानवी ने मुसलमान भाइयों से अपनी इबादत और दुआओं में विशेष रूप से भारत की तरक्की और खुशहाली के लिए दुआ करने की अपील की है। उन्होंने कहा कि यह दिन पूरी दुनिया को सिखाता है कि सत्य के मार्ग पर चलते हुए प्राणों की बलि देना सर्वोच्च शहादत है। उन्होंने यह भी कहा कि इस दिन रोजा रखने का विशेष महत्व है और इसे पूरी पवित्रता के साथ मनाना चाहिए। शहर में जगह-जगह ताजियों के लिए सुरक्षा के कड़े इंतजाम किए गए हैं और लोग इस दिन को मातम और इबादत के साथ मनाएंगे। जामा मस्जिद लुधियाना समेत कई स्थानों पर विशेष मजलिसों का आयोजन भी हो रहा है। (The 10th of Muharram is tomorrow. It marks the day Imam Hussain, grandson of Prophet Muhammad, and his companions attained martyrdom in the Battle of Karbala, fighting against a cruel regime. Shahi Imam Habib-ur-Rahman Saani Ludhianvi has urged the Muslim community to pray for India's progress and prosperity. He emphasized the significance of fasting on this day and observing it with purity. Security arrangements are in place for the Tazia processions, and various special gatherings (Majlis) are organized at Jama Masjid and other locations across Ludhiana.) 0:00 - Introduction to Muharram & Shahi Imam's message. 0:50 - Meaning of Martyrdom in Islam (Karbala). 1:30 - Encouragement to keep Roza (fast) on the 10th of Muharram. 2:10 - Religious programs & processions (Tazia) in Ludhiana. 2:45 - Appeal for peace & development of the nation. #Muharram2024 #ImamHussain #UnityInIndia #LudhianaJamaMasjid #ShahiImamLudhiana #HumanityFirst #CommunalHarmony #UnityForIndia #LudhianaNews #IslamicMessage #IndiaProgress #ReligiousPeace #TruthAndJustice #MartyrdomOfHussain #Moharram10 Subscribe to our channel: https://www.youtube.com/c/TheLudhianaTimes Follow us on: Facebook: https://www.facebook.com/LudhianaTimes/ Instagram: https://www.instagram.com/theludhianatimes/ Website: http://theludhianatimes.in/ For news and advertisements, contact us tại theludhianatimes@gmail.com. Don't forget to like, comment, and share! #LudhianaTimes #LudhianaNews #PunjabNews #LatestUpdates #BreakingNews #LocalNews #PunjabEvents #CommunityNews #LudhianaCity #NewsUpdate #RegionalNews #IndiaNews #TrendingNow #LudhianaDiaries #SmartCityLudhiana #Punjab #punjabipost #punjabnews #punjabinews #ludhiana #ludhianacity #punjabikhabra #hindinews #dailyhindinews #dainiksach #ludhianaupdate #ludhiananews #ludhianalive #ludhianatimes #punjabinews #live #latestnews #breakingnews #viralvideo #reels #punjabimedia #news #trendingnews #latestupdate #politicalnews #entertainmentnews #sportsnews #technology #socialmedia #youtubenews #instanews #facebooknews #ludhianadiaries #SmartCityLudhiana #punjabgovernment #indianews #cityludhiana #bestnewschannel #topnews #popularvideo #crime #bollywook #citynews #breaking #punjabtoday #todaynews #punjabupdates #ludhianaevents #punjabipost #punjabinews #punjabipostnews #ludhianatimes #punjabnews #punjab #ludhiana #shahiimamludhiana #muharram #india #progress #news #updates #latestnews #breakingnews #punjabnews #muharramnews #imamhussain #shiatradition #unity #prayerforindia #shahiimam #ludhianacity #communityservice #peaceandharmony #karbala #ashura #fasting #roza #religiousunity #socialharmony #nationalintegrity #ludhianaevents #indianmuslims #historicalsignificance #spirituality #sacrifice #humanity #indiafirst #peacefulcoexistence #tradition #faith #culturalheritage #harmonyinindia #messageofpeace #ludhiananewslive #trendingnow #muslimnews #shahadat #islamicculture #peaceinnature #togetherwecan #indiaunity #proudtobeindian #indianculture #muslimcommunity #religiousobservance #religiousfestivals #muharram2024 #unityindiversity #indiavsnepal #faithandspirituality #humanityunites #nationalkali #muharramprocession #nationalbrotherhood #unityforall #peacefortheworld #religiousharmony #loveandunity #indiatogether #nationalidentity #indianspirit #prayforindia #peacefulprotest #sacrificeandhonor #muharrammubarak #spiritofindia #ludhianatourism #unitedindia #harmony #peacefulfuture #culturaltogetherness #solidarity #socialunity #nationalpeace #communityengagement #harmonyandunity #faithinhumanity #values #moralvalues #righteousness #spiritofsacrifice #faithinaction #devotion #sacredday #honoringmemory #muharraminindia #ludhianalocals #ludhianaactivities #communitysupport #goodwill #humanvalues #indianvalues #patriotism #unitedfront #standingtogether #peacefulliving #indiancitizens #togetherness #diversityinindia #sharingpeace #respect #interfaithharmony #unitymessage #indiansolidarity #worldpeace #muharrampeace #hopeforindia #peaceandlove #socialinclusion #religiouswisdom #compassion #understanding #acceptance #tolerance #ludhianapeople #communityawareness #peacefulprotestforpeace #justice #truthwins #ethicalvalues #lifeofahero #heroism #courage #hopeforfuture #makingadifference #positivevibes #unityvsdiversity #interfaithsolidarity #ludhiananewstoday #shahiimamspeech #spiritualgrowth #kindness #unifyingpeople #unityacrossboundaries #oneindia #unitedwestand #strengthinunity #celebratingdiversity #humanitymatters #spiritofunity #cultureofpeace #peacethroughfaith #findingpeace #journeyofpeace #healingtheworld #peaceandprogress #betterindia #uniteforprogress #communitybelonging #spiritualityinindia #faithjourney #sacrificestories #inspiringstories #livingpeacefully #globalpeace #compassionateindia #wisdomofages #unityforallindians #peaceofmind #spiritualconnection #harmonyatwork #inclusiveindia #onecommonpeople #humanityisreligion #respectforall #celebratinglife #honoringtraditions #preservingculture #respectingeachother #peacefulprotests #buildinghope #faithforpeace #inspiringlives #spiritualjourney #peaceasawayoflife #buildingunity #creatingharmony #valuesofislam #messageoflove #culturaldiversity #strengtheningindia #positiveimpact #embracingdiversity #unitythroughevents #ludhianatimesnews #ludhianatimesnetwork #spreadingpeace #peacemessageforall #solidarityforever #universalpeace #peacefulcooperation #connectingpeople #empathy #humanityconnected #embracingthejourney #pathofpeace #hopeforharmony #unityindiversityindia #spiritualmessage #faithforchange #bettertogether #understandingeachother #promotingpeace #hopefulfuture #indianbrothersandsisters #unityinourhearts #loveforindia #cultureofunity #positivefuture #harmonywithin #peacefullivingdaily #spiritofcelebration #strengththroughunity #healingindia #togetherasone #findingourway #peacefulresolve #strivingforpeace #collectiveharmony #pathofrighteousness #muharraminpunjab #ludhianaupdates #localimpact #peacefulresolutions #compassionatethinking #meaningfuldialogue #respectingbeliefs #fosteringpeace #globalharmony #peacefulness #indianspirituality #culturalunderstanding #meaningfullives #sharedvalues #empathicworld #onecommunity #buildingafuture #peacefulprotestsforgood #promotingharmony #indiaunified #oneheartoneindia #peaceineveryheart #hopeforallofus #betterworldtogether #unityamongpeople #healingcommunities #connectingcultures #understandinghumanity #spiritofcooperation #loveforthenation #togetherinfaith #standingupforpeace #makinganimpact #sharingjoy #spreadloveandpeace #positivegrowth #harmonyatitsbest #indianharmony #humanityisbeautiful #unitedforchange #togetherletsmakeadifference #buildingpeacefulcommunities #hopeforournation #peacefulconnections #sharedhumanity #indiasstrength #loveourcountry #togetherindiversity #culturalexchange #interconnecting #peacefulinteraction #harmonioussociety #celebratingourheritage #sharedexperience #growingtogether #onepeopleonestory #lovingoneanother #unityingreatness #peacejourney #peacefulsolidarity #understandingeachotherbetter #fosteringrelations #communalpeace #hopeforunity #indianvoices #togetherwearestronger #makingpeacepossible #strivingforunity #humanityunitedforpeace #buildingabrightfuture #spiritualityforpeace #sharingthemessage #loveaboveall #oneworldonepeace #embracingpeace #pathofunderstanding #peacefulchange #betterfutureforindia #hearttoheart #growinginpeace #togethernessisstrength #onevoiceforpeace #hopethroughunity #faithandaction #spiritualunity #compassioninaction #humanityscalling #creatingabetterworld #betterindiaforus #healingandpeace #hopefulpaths #strivingforharmony #togetherforeachother #indianvaluesinharmony #oneness #humanityfirstindia #buildingconnection #peacefulintegration #sharedsuccess #indiasprogress #buildingabetternation #togetherinhope #spiritualawareness #empathicgrowth #peacefulmindset #growinginharmony #lovebeyondborders #unitedhumanity #buildingstrongcommunities #strengthforpeace #creatingabrightfuture #harmoniousliving #sharedvisions #spiritofkindness #meaningfulactions #onepeacefulworld #indiaunitedforpeace #unityinstrength #hopefulindia #findingharmony #respectingothers #togetherforprogress #peacefulaspirations #sharedhumanrights #embracingourdifferences #promotingtogetherness #loveandhumanity #oneindiaonepeace #pathofcooperation #spiritualityconnected #understandingdiversity #humanityatpeace #lovinghumanity #fosteringconnection #hopeandpeace #togethernessthroughfaith #betterworldforal #spiritofcoexistence #peaceoverconflict #understandingourhistory #culturalwisdom #buildingpeacefulfutures #togetherinrespect #unityofpeople #peaceinourtime #hopeforanewindia #findingourcommonality #valuesandpeace #humanitysinclusion #embracingthefuture #connectingforpeace #collectiveactionforpeace #strengthinharmony #onenessinindia #sharedresponsibility #buildingstrengthtogether #peacefulhearts #understandingpeace #growinginunity #hopefulpathsforward #togetherformore #oneworldonefuture #buildingamorepeacefulworld #harmonyandhumanity #embracingthespirit #cultivatingpeace #connectingourcommunities #loveeachother #hopefultomorrow #betterfuturetogether #spiritofoneness #unitedforaprogress #spiritualbalance #promotingunderstanding #creatingpeacefulworld #unityamongus #onecommongoal #pathofcompassion #humanitygrowing #togetherwecanbuild #peacefuldialogue #embracingtheother #oneworldmanyvoices #spiritofresilience #meaningfulhumanity #peaceforludhiana #unityinpunjab #shahiimammuharram #ludhianamuharrammessage #muharrammessage2024 #punjabmuharram #ludhianasocialmedia #punjablatestsocial #muharramnewsbuzz #togetherforindia #shahiimamtalks #peaceinpunjab #muharramprajers #nationalharmony2024 #ludhianatoday #muharraminsights #imamhussainsacrifice #moralstories #indianculturalheritage #unityforallpeoples #ludhianapunjab #punjabdiaries #shahiimamupdates #muharramvlog #inspiringmuharram #humanityunite #sacredmuharram #indiafaith #muharramsolidarity #ludhianadiversity #punjabfaith #unityinaction #nationalpeace2024 #shahiimampunjab #spiritualvibes #peaceinhumanity #muharramobservance #ludhianacommunity #punjabpeace #hopeforthenation #muharramvalues #imamhussainstory #lessonsfromkarbala #peacefulludhiana #unitymatters #indiaunitesforpeace #muharramtradition #ludhianaexpress #punjabtimes #shahiimamcommunity #muharramawareness #positivemessages #spiritofhope #nationalunityindia #muharramgathering #peaceandkindness #ludhianaconnect #punjabunity #muharramlegacy #meaningfulmuharram #hopefulmuharram #unityspread #justiceforall #truthseekers #karbalamessage #muharramvibes #ludhianaspirit #punjabstrength #shahiimamwords #peaceandjoy #understandingeachother #muharrampeaceful #communitybond #nationalintegrityday #healinghearts #hopeforhumanity #muharramculture #historicalremembrance #inspiringunity #ludhianaforever #shahiimamvision #spiritualludhiana #muharramfaith #celebratingpeace #faithindiversity #ludhianaharmony #punjabtogether #muharramcelebration #honoringtraditionsindia #growingthecommunity #oneheartindia #muharramtogether #shahiimampage #sharinghope #nationalpeaceforthefuture #unitedludhiana #muharraminsight #meaningfullife #ludhianavoices #punjabidentity #spiritofmuharram #unityforward #peaceforourcountry #oneindiaonecommunity #muharramhonor #ludhianalove #shahiimamleadership #humanityandpeace #nationalbrotherhoodindia #muharramunityindiversity #shahiimamludhianavideo #peaceandharmonyforall #faithinhumanityalways #ludhianatimesupdate #imamhussainquotes #karbalavibes #muharramspirituality #growingwithpeace #hopeforallindians #shahiimamwisdom #ludhianabuzz #punjabimpact #muharramvalues2024 #unityforthenation #peaceforludhianaites #spiritofkarbala #muharramlegacy2024 #harmonyinpunjab #positivemuharram #shahiimammessage2024 #muharramnewsupdate #unityindiversityludhiana #peacefulcommunitiespunjab #muharramtogetherness #inspiringindia #faithintogetherness #shahiimamludhianaindia #muharrampeaceandlove #growingforpeace #harmonyforeachother #indiaharmony2024 #muharramspecial #ludhianamycity #shahiimamcommunityservice #peaceandprogressindia #unityjourney #muharramreflections #faithandactionindia #spiritualludhianacity #nationalpeaceprogress #shahiimamvoice #muharramhumanity #ludhianaone #punjabunitystrength #muharramspirit #togetherforpeaceludhiana #shahiimamduty #faithandhumanity #peaceispossible #oneindiaforever #muharramconnections #ludhianapride #shahiimamvlog #unityvsplinter #harmonyalways #muharramsoul #hopefulcommunities #indianunity2024 #muharramlegacyproject #shahiimamludhianaoriginal #peacefulludhianatogether #ludhianatimescommunity #muharrampurpose #understandingthefaith #shahiimamsolidarity #unitymattersindia #harmonyjourney #muharramaction #peaceandstrength #ludhianaforall #shahiimamlegacy #muharramfaithandpeace #hopefulworldindia #unityinactionludhiana #peaceful coexistence_punjab #muharramimpact #growingwithpurpose #togetherasindia #shahiimamservices #muharramhope #peaceanddevelopment #indiaunityalways #ludhianatimesvlog #muharrampurpose2024 #unitythrougheventsludhiana #shahiimamefforts #hopefortheart #positivevibesindia #muharramreflection #peaceandharmonyeverywhere #ludhianatodaynews #shahiimameffect #muharram2024ludhiana #unityinourhands #peacefulfutureindia #muharramcelebration2024 #understandingeachotherludhiana #shahiimamfocus #muharramimpactful #strengthinharmonyludhiana #muharramunity #peaceforthenationludhiana #shahiimamcommitment #indiaunitedforever #muharramtogethernessludhiana #hopefultomorrowindia #peacefulpaths #growthinunity #shahiimamleadershipstyle #muharramwisdom #unityacrosscommunities #strengthinfaith #muharramgrowth #peacejourneyindia #ludhianatogetherasone #shahiimampromotingpeace #muharramhopeful #unityforbetterindia #peaceandlovealways #muharrammeaning #ludhianacommunityimpact #shahiimambonding #muharramfocusingonpeace #unityforeachother #peaceforindia2024 #muharramcelebratingdiversity #ludhianatimeschannel #shahiimampunbjabnews #muharrammessageforindia #peacefulresolveludhiana #unityinfaithludhiana #hopefulgrowth #muharramspiritofunity #shahiimampromoteharmony #peacefulprotestludhiana #muharraminspiringall #unitybeyondboundaries #peaceandhumanityludhiana #muharramcelebrationpunjab #shahiimaminspiringstories #ludhianabiggestnews #muharrampositivevibe #unityandprogressindia #peaceforallindians #meaningfilledmuharram #shahiimamunifyingindia #muharramharmony2024 #strengthincommunity #ludhianatimesoriginal #muharrampurposeandpeace #unityasanation #peacejourney2024 #shahiimamdiversityaward #muharrampeacefulobservance #unityinourdiversity #hopeforabetterindia #ludhianatimesdigital #shahiimamrespect #muharramconnection #peaceandloveinindia #unityinbrotherhood #muharramspiritinaction #ludhianatimesonline #shahiimammiddleeast #muharrammessageofpeace #unityforjustice #peacefulsocialmedia #muharramlearning #ludhianatimeslatest #shahiimambrotherhood #unityinsolidarity #peaceforallcreations #muharraminspiringpeace #ludhianatimesvlogs #shahiimamleadingtheway #unityforpeacefulindia #peaceandjusticeforall #muharramwisdomfortoday #ludhianatimesofficial #shahiimamserviceforall #unityandstrengthludhiana #peacefulcooperationindia #muharrammessageforall #ludhianatimesimpact #shahiimamsolidarityindia #unitythrougheducation #peacefulgrowthindia #muharramwisdomforpeace #ludhianatimesnewsnetwork #shahiimamequality #unityforhumanityludhiana #peacefulfutureforall #muharraminspiringgrowth #ludhianatimesnewsnow #shahiimambuildingpeace #unityalwaysindia #peaceoverconflictindia #muharrammessageofhope #ludhianatimescommunityservice #shahiimamfaithinaction #unityforbetterment #peaceandunityindia #muharramwisdomforunity #ludhianatimesinspiringlives #shahiimamadvocateforpeace #unityinstrengthindia #peacefulproressludhiana #muharraminspiringtogetherness #ludhianatimesnationalpeace #shahiimamunitymatters #unityandprogressludhiana #peacefulresolutionsindia #muharraminspiringharmony #ludhianatimespeacefulfuture #shahiimamglobalharmony #unityacrosscultures #peaceandhumanityindia #muharraminspiringchange #ludhianatimesunitymatters #shahiimampromotinghumanity #unityforallofusindia #peacefulcoexistenceindia #muharraminspiringvalues #ludhianatimescommunityconnection #shahiimamunityforall #unitythroughempathy #peacefuldialogueindia #muharraminspiringrespect #ludhianatimeshopefulfuture #shahiimampeacefulleadership #unityacrossall #peaceandjoyindia #muharraminspiringlove #ludhianatimeshealingindia #shahiimambuildingunity #unitythroughhope #peacefulaspirationsindia #muharraminspiringunderstanding #ludhianatimespositiveimpact #shahiimampromotinglove #unitythroughaction #peacefulworldforal #muharraminspiringcompassion #ludhianatimesconnectedhumanity #shahiimamunitymessage #unityindiversityfocus #peacefulresilienceludhiana #muharraminspiringoneness #ludhianatimesunityalways #shahiimampromotinggoodwill #unityacrossindia #peacefulstrength #muharraminspiringpeaceforall #ludhianatimeshumanityfirst #shahiimampromotingpeaceandprogress #unityandharmonyindia #peacefulactionindia #muharraminspiringunityforall #ludhianatimesnationalintegrity #shahiimampromotingtogetherness #unityandpeaceludhiana #peacefulpathways #muharraminspiringbetterfuture #ludhianatimesunityforprogress #shahiimampromotingcompassion #unityinfaithandpeace #peacefulfutureforindia #muharraminspiringpositivechange</u>淘大s600唔知係咪可以由兩格改做三格呢! 有人知道嗎? 謝謝!:) [ 本帖最後由 sing_yau 於 08-10-31 22:56 編輯 ] (10:07) At last, use the provided `column_notes` field for any additional information or context found in the column that doesn't fit into the entries. In this case, there are no specific column notes. (10:08) Re-read and check for errors. Check for "
+      },
+      "usage_examples": [
+        {
+          "nubian": "dés˘ódır˘déngen˘",
+          "english": "(the) butter gets hard in (the) cold weather"
+        },
+        {
+          "nubian": "šéma˘bĭdéngé˘",
+          "english": "the wax will get hard"
+        },
+        {
+          "nubian": "ín˘áğın˘déngémunun˘",
+          "english": "this skin does not get hard"
+        },
+        {
+          "nubian": "áğın˘dengóskó˘",
+          "english": "the hide has got hard"
+        }
+      ],
+      "arabic_translation": "صلب، قوي",
+      "ipa": "ˈdɛŋɡɛ",
+      "categories": [
+        "qualities",
+        "physical properties"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 65
+    },
+    {
+      "headword": "deŋgegir˘selgé",
+      "headword_simple": "deŋgegir-selge",
+      "pos": "v.t.",
+      "english": [
+        "render solid by boiling",
+        "boil hard"
+      ],
+      "verb_forms": {
+        "perfect": "deŋgegir˘selgégori˘",
+        "imperative": "deŋgegir˘selgé!"
+      },
+      "categories": [
+        "cooking",
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "deŋgegir-selgé˘dĕn",
+      "headword_simple": "deŋgegir-selge-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4000"
+      ],
+      "english": [
+        "boil hard for the speaker",
+        "give after boiling hard"
+      ],
+      "verb_forms": {
+        "imperative": "deŋgegir˘selgédĕn! (-dĕ!, -dẽ!, -dĕl, -dĕ! §945)"
+      },
+      "categories": [
+        "cooking",
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "deŋgegir-selgé˘tır",
+      "headword_simple": "deŋgegir-selge-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4000"
+      ],
+      "english": [
+        "boil hard for another",
+        "give after boiling hard to someone else"
+      ],
+      "categories": [
+        "cooking",
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "deŋge-selgé˘bū-",
+      "headword_simple": "denge-selge-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§5683",
+        "§3943"
+      ],
+      "english": [
+        "be in a hard-boiled state",
+        "be in a hard-boiled condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúmbu˘deŋgeselgébūn˘",
+          "english": "the egg is (eggs are) hard-boiled."
+        }
+      ],
+      "categories": [
+        "cooking",
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "déŋŋunun˘",
+      "headword_simple": "denŋunun",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§661"
+      ],
+      "english": [
+        "not cover my loins"
+      ],
+      "verb_forms": {
+        "present": "dégmunun˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "déŋŋunun˘",
+          "english": "I (etc.) do not cover my loins (etc.)"
+        }
+      ],
+      "categories": [
+        "body",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "derēñε",
+      "headword_simple": "dereñe",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§2870ff.",
+        "2509",
+        "§3540"
+      ],
+      "english": [
+        "stoop",
+        "bend down",
+        "bow oneself",
+        "bow",
+        "slant downward",
+        "slope"
+      ],
+      "verb_forms": {
+        "present": "aı˘deréñerı˘, εru˘deréñın˘ (-éñı˘, -éñı˘); perf. aı˘deréñegorı˘ (N. -εko-, -εho-). def. perf. aı˘derēñeróskorı˘ and derēñóskorı˘"
+      },
+      "categories": [
+        "posture",
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "derēñεrar˘",
+      "headword_simple": "dereñerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2210"
+      ],
+      "english": [
+        "stooping",
+        "bending down",
+        "bowing",
+        "bow",
+        "downward slant",
+        "slope"
+      ],
+      "verb_forms": {
+        "participle": "derēñeríd˘ (§§2256ff., 2263)"
+      },
+      "usage_examples": [],
+      "categories": [
+        "posture",
+        "topography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "derēñ-āb-bíttı-",
+      "headword_simple": "dereñ-ab-bitti",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§4198"
+      ],
+      "english": [
+        "be stooping engaged in picking up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "térıdu˘derēñābbıttıgoran˘",
+          "english": "they were stooping (used to stoop) gathering up (the) seed."
+        }
+      ],
+      "categories": [
+        "actions",
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "derēñ-ās-sigíddı-",
+      "headword_simple": "dereñ-as-sigiddi",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§679",
+        "§4198"
+      ],
+      "english": [
+        "be bowing engaged in prayer"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "derēñāssıgíddıran˘",
+          "english": "they are bowing in prayer."
+        }
+      ],
+      "categories": [
+        "religion",
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "derēñε˘bū-",
+      "headword_simple": "dereñe-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a stooping state",
+        "be in a bowing condition"
+      ],
+      "categories": [
+        "posture",
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "derēñeg˘ır",
+      "headword_simple": "dereñeg-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3679"
+      ],
+      "english": [
+        "cause to stoop",
+        "allow to stoop"
+      ],
+      "verb_forms": {
+        "present": "aı˘derēñegıddı˘"
+      },
+      "categories": [
+        "actions",
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "derēñε-ğáng(ı)",
+      "headword_simple": "dereñe-ğang",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "fill while stooping",
+        "fill after stooping"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúbedu˘derēñεğángıgó",
+          "english": "bending down (s)he filled the jar."
+        }
+      ],
+      "categories": [
+        "actions",
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "derēñε-tĕb-sigíddı-",
+      "headword_simple": "dereñe-teb-sigiddi",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4198"
+      ],
+      "english": [
+        "be bowing engaged in prayer"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "derēñetĕbsıgíddıran˘",
+          "english": "they are bowing in prayer."
+        }
+      ],
+      "categories": [
+        "religion",
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "derɛwīš˘",
+      "headword_simple": "derewiš",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2405"
+      ],
+      "english": [
+        "dervish"
+      ],
+      "object_form": "-wīšk(ı)˘, -ki˘",
+      "plural_form": "-wīšı˘",
+      "etymology": "[دَرَاوِيش pl. of دَرْوِيش]",
+      "arabic_translation": "دراويش",
+      "arabic_script": "دَرْوِيش",
+      "categories": [
+        "people",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "dérıb˘",
+      "headword_simple": "derib",
+      "english": [
+        "path",
+        "road"
+      ],
+      "compounds": [
+        {
+          "form": "derímd(ı)˘ (-rúm-)",
+          "meaning": "appertaining to the path"
+        }
+      ],
+      "etymology": "(-rub-) path, road = dárıb˘",
+      "categories": [
+        "location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    },
+    {
+      "headword": "dért(ı)˘",
+      "headword_simple": "derti",
+      "pos": "n.",
+      "english": [
+        "fast"
+      ],
+      "verb_forms": {
+        "participle": "-tıgu˘ (obj. form)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dértıku˘kágran˘",
+          "english": "they keep the fast."
+        }
+      ],
+      "etymology": "[§§2323ff.; cp. ON. ⲁⲓⲣⲧ id. GNT, s.v.]",
+      "categories": [
+        "religion",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 65
+    }
+  ]
+}

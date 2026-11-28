@@ -1,0 +1,583 @@
+{
+  "book_page_number": 161,
+  "letter_section": "t",
+  "entries": [
+    {
+      "headword": "tátti",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "tátti"
+        }
+      ],
+      "english": [
+        "tasteless",
+        "sour"
+      ],
+      "variant_forms": [
+        "tátt-ūr"
+      ],
+      "usage_examples": [
+        "sour (of water-melons)"
+      ],
+      "arabic_translation": "حامض",
+      "arabic_script": "حامض",
+      "simple_roman": "tatti",
+      "categories": [
+        "food",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tátt-ūr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "tátt-ūr"
+        }
+      ],
+      "english": [
+        "colocynth"
+      ],
+      "variant_forms": [
+        "danat-ti"
+      ],
+      "arabic_translation": "حنظل",
+      "arabic_script": "حنظل",
+      "simple_roman": "tatt-uur",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "root": "tátti",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tau",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tau"
+        },
+        {
+          "dialect": "M",
+          "form": "toi"
+        }
+      ],
+      "english": [
+        "sweep"
+      ],
+      "variant_forms": [
+        "tau-ar"
+      ],
+      "arabic_translation": "يكنس",
+      "arabic_script": "كنس",
+      "simple_roman": "tau",
+      "categories": [
+        "action",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tawa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tawa"
+        }
+      ],
+      "english": [
+        "saucepan"
+      ],
+      "variant_forms": [
+        "tawa"
+      ],
+      "arabic_translation": "طنجرة",
+      "arabic_script": "طنجرة",
+      "simple_roman": "tawa",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic / Hamitic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tawo",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tawo"
+        },
+        {
+          "dialect": "M",
+          "form": "tauwo"
+        },
+        {
+          "dialect": "KD",
+          "form": "togō"
+        },
+        {
+          "dialect": "ON",
+          "form": "ταυτο"
+        }
+      ],
+      "english": [
+        "beneath",
+        "below"
+      ],
+      "variant_forms": [
+        "tauw-ōs"
+      ],
+      "arabic_translation": "تحت",
+      "arabic_script": "تحت",
+      "simple_roman": "tawo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tawwēr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tawwēr"
+        }
+      ],
+      "english": [
+        "friend",
+        "partner"
+      ],
+      "variant_forms": [
+        "wēr"
+      ],
+      "arabic_translation": "صديق",
+      "arabic_script": "صديق",
+      "simple_roman": "tawweer",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "tan wēr",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tayū-b",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tayū-b"
+        },
+        {
+          "dialect": "M",
+          "form": "tayūg"
+        }
+      ],
+      "english": [
+        "spinal marrow"
+      ],
+      "arabic_translation": "نخاع شوكي",
+      "arabic_script": "نخاع شوكي",
+      "simple_roman": "tayuub",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-tē",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-tē"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-dē"
+        }
+      ],
+      "english": [
+        "nominal suffix"
+      ],
+      "usage_examples": [
+        "ewet-tē clitoris, kawwir-tē bird"
+      ],
+      "arabic_translation": "لاحقة",
+      "arabic_script": "لاحقة",
+      "simple_roman": "tee",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tē",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tē"
+        }
+      ],
+      "english": [
+        "blue",
+        "green"
+      ],
+      "arabic_translation": "أزرق",
+      "arabic_script": "أزرق / أخضر",
+      "simple_roman": "tee",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tē"
+        },
+        {
+          "dialect": "Dai",
+          "form": "télé"
+        }
+      ],
+      "english": [
+        "grave"
+      ],
+      "arabic_translation": "قبر",
+      "arabic_script": "قبر",
+      "simple_roman": "tee",
+      "categories": [
+        "religion",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tēb",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tēb"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tew"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tīw"
+        }
+      ],
+      "english": [
+        "be",
+        "exist",
+        "stay",
+        "stand",
+        "be on the point of doing"
+      ],
+      "usage_examples": [
+        "tēb stop!",
+        "ambāb tēg-in, ai-gōn tēb-ri Father sits, but I stand",
+        "kína-tōd-eddo aigi tóg-ired-tēb-kōn he nearly hit me"
+      ],
+      "arabic_translation": "وجد",
+      "arabic_script": "كان / وجد",
+      "simple_roman": "teeb",
+      "categories": [
+        "action",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ted",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "τεδ"
+        },
+        {
+          "dialect": "ON",
+          "form": "τεεδ"
+        }
+      ],
+      "english": [
+        "law"
+      ],
+      "arabic_translation": "قانون",
+      "arabic_script": "قانون",
+      "simple_roman": "ted",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "teddē",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "teddē"
+        }
+      ],
+      "english": [
+        "is he?"
+      ],
+      "arabic_translation": "هل هو",
+      "arabic_script": "هل هو؟",
+      "simple_roman": "teddee",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "ter-rē",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "teddo",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "teddo"
+        },
+        {
+          "dialect": "M",
+          "form": "tad-do"
+        }
+      ],
+      "english": [
+        "there"
+      ],
+      "variant_forms": [
+        "teddo-tōn"
+      ],
+      "arabic_translation": "هناك",
+      "arabic_script": "هناك",
+      "simple_roman": "teddo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "ter-lo",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tēg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tēg"
+        },
+        {
+          "dialect": "M",
+          "form": "tīg"
+        },
+        {
+          "dialect": "ON",
+          "form": "τικ"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tekk-er"
+        }
+      ],
+      "english": [
+        "sit",
+        "stay",
+        "live",
+        "exist",
+        "reside",
+        "begin"
+      ],
+      "usage_examples": [
+        "ard-ir tēg-os lie on the ground!",
+        "Dakka-r ūgres dengi, tóski-gi tēg-sum he stayed three days in Dakka",
+        "sárki-ged jōren-gōn tēg-ōssum she began to weep from fear"
+      ],
+      "arabic_translation": "جلس",
+      "arabic_script": "جلس / سكن",
+      "simple_roman": "teeg",
+      "categories": [
+        "action",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tei",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "τεει"
+        }
+      ],
+      "english": [
+        "hope"
+      ],
+      "arabic_translation": "أمل",
+      "arabic_script": "أمل",
+      "simple_roman": "tei",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "tēj-ū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "tēj-ū"
+        }
+      ],
+      "english": [
+        "brain"
+      ],
+      "arabic_translation": "دماغ",
+      "arabic_script": "دماغ",
+      "simple_roman": "teeju",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "tayū-b",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tekk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tekk"
+        }
+      ],
+      "english": [
+        "cheat",
+        "make a fool of"
+      ],
+      "variant_forms": [
+        "tekk-ir"
+      ],
+      "arabic_translation": "يغش",
+      "arabic_script": "غش / خدع",
+      "simple_roman": "tekk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tekk-ār",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "tekk-ār"
+        },
+        {
+          "dialect": "DM",
+          "form": "tákk-ār"
+        }
+      ],
+      "english": [
+        "narrow"
+      ],
+      "arabic_translation": "ضيق",
+      "arabic_script": "ضيق",
+      "simple_roman": "tekkaar",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "těl",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "těl"
+        }
+      ],
+      "english": [
+        "be hot"
+      ],
+      "variant_forms": [
+        "jūg-těl-bū"
+      ],
+      "usage_examples": [
+        "jūg-těl-bū be incensed with rage",
+        "tan jitta tēla-fin his body is hot, he has fever"
+      ],
+      "arabic_translation": "يسخن",
+      "arabic_script": "سخن",
+      "simple_roman": "tel",
+      "categories": [
+        "weather",
+        "nature",
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 161. Handled phonetic variants for 'tēb' (stand/be) and 'tēg' (sit/stay) and cross-referenced Old Nubian forms (ON). Categorized 'těl' under both weather (hot) and body (fever) based on the usage examples provided."
+}

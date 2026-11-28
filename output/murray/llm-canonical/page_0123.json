@@ -1,0 +1,771 @@
+{
+  "book_page_number": 75,
+  "letter_section": "I",
+  "entries": [
+    {
+      "headword": "-ir",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "-ir"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-er"
+        },
+        {
+          "dialect": "M",
+          "form": "-j"
+        }
+      ],
+      "english": [
+        "suffix denoting the verb has a plural object"
+      ],
+      "usage_examples": [
+        "tōg-ír-sum K. he hit them.",
+        "uee-kon-er-a Dai. has he spoken to them?"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "-l, -r",
+          "meaning": "suffix for plural purpose in Ga"
+        }
+      ],
+      "arabic_translation": "لاحقة الجمع للمفعول به",
+      "arabic_script": "لاحقة للاشارة الى مفعول به جمع",
+      "ipa": "/-ir/",
+      "simple_roman": "-ir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tōg-ír-sum. = He hit them."
+    },
+    {
+      "headword": "-īr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "-īr"
+        }
+      ],
+      "english": [
+        "count",
+        "think",
+        "suppose"
+      ],
+      "usage_examples": [
+        "tin newérti-čī-r īr-ōssan they supposed.",
+        "kamlī-gi arí-kir īr-ír-si I counted the camels as 20."
+      ],
+      "arabic_translation": "عد، فكر",
+      "arabic_script": "عدّ، ظنّ",
+      "ipa": "/-iːr/",
+      "simple_roman": "iir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tin newérti-čī-r īr-ōssan. = They supposed."
+    },
+    {
+      "headword": "irb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "irb"
+        }
+      ],
+      "english": [
+        "know"
+      ],
+      "variant_forms": [
+        "irb-ir"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'araf",
+          "meaning": "know"
+        }
+      ],
+      "arabic_translation": "عرف",
+      "arabic_script": "عرف",
+      "ipa": "/irb/",
+      "simple_roman": "irb",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ay tan-gi irb-ir-i. = I know him."
+    },
+    {
+      "headword": "irdyo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "irdyo"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "iršu"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "eršo"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ōsū"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "išū"
+        },
+        {
+          "dialect": "Mid",
+          "form": "essi"
+        }
+      ],
+      "english": [
+        "wind"
+      ],
+      "arabic_translation": "ريح",
+      "arabic_script": "ريح",
+      "ipa": "/ˈir.djo/",
+      "simple_roman": "irdyo",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "irdyo ā-gal-in. = The wind is blowing."
+    },
+    {
+      "headword": "irdyo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "irdyo"
+        }
+      ],
+      "english": [
+        "entrails",
+        "intestines"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "karse",
+          "meaning": "belly (Ge'ez)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "esse",
+          "meaning": "belly (Beja)"
+        }
+      ],
+      "arabic_translation": "أمعاء",
+      "arabic_script": "أحشاء",
+      "ipa": "/ˈir.djo/",
+      "simple_roman": "irdyo",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "iri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "iri"
+        },
+        {
+          "dialect": "KD",
+          "form": "irri"
+        }
+      ],
+      "english": [
+        "rope"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ereui",
+          "meaning": "rope (Kabyle)"
+        }
+      ],
+      "arabic_translation": "حبل",
+      "arabic_script": "حبل",
+      "ipa": "/ˈi.ri/",
+      "simple_roman": "iri",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "iri-ga tōg-i. = Tie the rope."
+    },
+    {
+      "headword": "iri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "iri"
+        }
+      ],
+      "english": [
+        "sea",
+        "lake"
+      ],
+      "variant_forms": [
+        "iri-n toka"
+      ],
+      "arabic_translation": "بحر",
+      "arabic_script": "بحر، بحيرة",
+      "ipa": "/ˈi.ri/",
+      "simple_roman": "iri",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "iri-n toka dōl-on. = The steamer is large."
+    },
+    {
+      "headword": "ir-īd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ir-īd"
+        },
+        {
+          "dialect": "D",
+          "form": "er-ti"
+        }
+      ],
+      "english": [
+        "dirt"
+      ],
+      "variant_forms": [
+        "irīda-kir"
+      ],
+      "arabic_translation": "قذارة",
+      "arabic_script": "وسخ",
+      "ipa": "/irˈiːd/",
+      "simple_roman": "iriid",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "er",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ir-īd ēn kō-re. = There is dirt here."
+    },
+    {
+      "headword": "irík-ka",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "irík-ka"
+        },
+        {
+          "dialect": "M",
+          "form": "irík-ki"
+        }
+      ],
+      "english": [
+        "ever",
+        "at any time"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "araḍ",
+          "meaning": "event, accident?"
+        }
+      ],
+      "arabic_translation": "أبداً",
+      "arabic_script": "أبدًا",
+      "ipa": "/iˈrik.ka/",
+      "simple_roman": "irikka",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "irík-ka bī-re. = Never."
+    },
+    {
+      "headword": "irimma",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "irimma"
+        }
+      ],
+      "english": [
+        "stink",
+        "bad smell"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "rimm",
+          "meaning": "decay"
+        }
+      ],
+      "arabic_translation": "رائحة كريهة",
+      "arabic_script": "نتانة",
+      "ipa": "/iˈrim.ma/",
+      "simple_roman": "irimma",
+      "categories": [
+        "emotion",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "irin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "irin"
+        }
+      ],
+      "english": [
+        "scorpion"
+      ],
+      "arabic_translation": "عقرب",
+      "arabic_script": "عقرب",
+      "ipa": "/ˈi.rin/",
+      "simple_roman": "irin",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "íris",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "MD",
+          "form": "íris"
+        },
+        {
+          "dialect": "K",
+          "form": "irsa"
+        }
+      ],
+      "english": [
+        "field-rat"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "'irsa",
+          "meaning": "weasel/rat"
+        }
+      ],
+      "arabic_translation": "عرسة",
+      "arabic_script": "عرسة",
+      "ipa": "/ˈi.ris/",
+      "simple_roman": "iris",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "íris",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "íris"
+        },
+        {
+          "dialect": "K",
+          "form": "irsa"
+        }
+      ],
+      "english": [
+        "odour",
+        "smell",
+        "puff of air"
+      ],
+      "arabic_translation": "رائحة",
+      "arabic_script": "رائحة",
+      "ipa": "/ˈi.ris/",
+      "simple_roman": "iris",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "irsa num ā-běl-in. = There is a sweet smell."
+    },
+    {
+      "headword": "irje",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "irje"
+        },
+        {
+          "dialect": "D",
+          "form": "orje"
+        },
+        {
+          "dialect": "M",
+          "form": "irj-ē"
+        }
+      ],
+      "english": [
+        "fennel"
+      ],
+      "arabic_translation": "شمار",
+      "arabic_script": "شمر",
+      "ipa": "/ˈir.dʒe/",
+      "simple_roman": "irje",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "irjē-n",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "irjē-n"
+        },
+        {
+          "dialect": "DM",
+          "form": "irčē-n"
+        }
+      ],
+      "english": [
+        "rich"
+      ],
+      "variant_forms": [
+        "irčēn-kanē"
+      ],
+      "arabic_translation": "غني",
+      "arabic_script": "غني",
+      "ipa": "/irˈdʒeːn/",
+      "simple_roman": "irjeen",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ir-j",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ir-j"
+        }
+      ],
+      "english": [
+        "give to drink"
+      ],
+      "variant_forms": [
+        "irj-ir"
+      ],
+      "arabic_translation": "سقى",
+      "arabic_script": "أسقى",
+      "ipa": "/ir.dʒ/",
+      "simple_roman": "ir-j",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "írki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "írki"
+        }
+      ],
+      "english": [
+        "land",
+        "town"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "irg-é",
+          "meaning": "land (Galla)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "irk-é",
+          "meaning": "place (Afar)"
+        }
+      ],
+      "arabic_translation": "أرض",
+      "arabic_script": "أرض، بلد",
+      "ipa": "/ˈir.ki/",
+      "simple_roman": "irki",
+      "categories": [
+        "place",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "írki dōl-on. = The town is large."
+    },
+    {
+      "headword": "irki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "irki"
+        },
+        {
+          "dialect": "M",
+          "form": "arki"
+        }
+      ],
+      "english": [
+        "clay"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "roķǔá",
+          "meaning": "clay (Khamir)"
+        }
+      ],
+      "arabic_translation": "صلصال",
+      "arabic_script": "طين",
+      "ipa": "/ˈir.ki/",
+      "simple_roman": "irki",
+      "categories": [
+        "nature",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "irkid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "irkid"
+        }
+      ],
+      "english": [
+        "flesh"
+      ],
+      "arabic_translation": "لحم",
+      "arabic_script": "لحم",
+      "ipa": "/ˈir.kid/",
+      "simple_roman": "irkid",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nīl-n irkid. = The gums."
+    },
+    {
+      "headword": "írń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "írń"
+        },
+        {
+          "dialect": "D",
+          "form": "éruń"
+        }
+      ],
+      "english": [
+        "wait",
+        "expect",
+        "watch",
+        "guard"
+      ],
+      "arabic_translation": "انتظر",
+      "arabic_script": "انتظر، حرس",
+      "ipa": "/ˈirɲ/",
+      "simple_roman": "irny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "irr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "irr"
+        },
+        {
+          "dialect": "M",
+          "form": "ir"
+        }
+      ],
+      "english": [
+        "bleat",
+        "roar"
+      ],
+      "arabic_translation": "ثغا",
+      "arabic_script": "ثغاء، زئير",
+      "ipa": "/irr/",
+      "simple_roman": "irr",
+      "categories": [
+        "action",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "irre",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "irre"
+        }
+      ],
+      "english": [
+        "urine"
+      ],
+      "arabic_translation": "بول",
+      "arabic_script": "بول",
+      "ipa": "/ˈir.re/",
+      "simple_roman": "irre",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "irrkil",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "irrkil"
+        }
+      ],
+      "english": [
+        "thousand"
+      ],
+      "arabic_translation": "ألف",
+      "arabic_script": "ألف",
+      "ipa": "/ˈir.rkil/",
+      "simple_roman": "irrkil",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "īrwa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "īrwa"
+        },
+        {
+          "dialect": "K",
+          "form": "ūrwa"
+        }
+      ],
+      "english": [
+        "dura-straw"
+      ],
+      "arabic_translation": "قش",
+      "arabic_script": "قش الذرة",
+      "ipa": "/ˈiːr.wa/",
+      "simple_roman": "iirwa",
+      "categories": [
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted semantic fields relating to daily life (rope, earth) and anatomy. Several Dairawi words noted as likely archaic/regional. Noted Arabic cognates for 'know' and 'smell'."
+}

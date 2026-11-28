@@ -1,0 +1,533 @@
+{
+  "book_page_number": 119,
+  "letter_section": "M",
+  "entries": [
+    {
+      "headword": "mási-l",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mási-l"
+        },
+        {
+          "dialect": "K",
+          "form": "másil-kaj"
+        },
+        {
+          "dialect": "D",
+          "form": "másil-n gor"
+        }
+      ],
+      "english": [
+        "sun",
+        "sunrise",
+        "large sort of ant",
+        "pie",
+        "pasty"
+      ],
+      "variant_forms": [
+        "másil-kaj",
+        "másil-n gor",
+        "másil-kal",
+        "másil-baj-é"
+      ],
+      "cognates": [],
+      "arabic_translation": "shams",
+      "arabic_script": "شمس",
+      "ipa": "/ˈmaː.sil/",
+      "simple_roman": "masil",
+      "categories": [
+        "nature",
+        "time",
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "root": "mási",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mási-l báj-e-on. = The sun rose."
+    },
+    {
+      "headword": "másmas",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "másmas"
+        }
+      ],
+      "english": [
+        "whisper"
+      ],
+      "arabic_translation": "hams",
+      "arabic_script": "همس",
+      "ipa": "/ˈmas.mas/",
+      "simple_roman": "masmas",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tār másmas-i. = He whispered."
+    },
+    {
+      "headword": "masmas",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "masmas"
+        }
+      ],
+      "english": [
+        "hide"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "mas",
+          "meaning": "be shut in"
+        }
+      ],
+      "arabic_translation": "ikhfa'",
+      "arabic_script": "إخفاء",
+      "ipa": "/mas.mas/",
+      "simple_roman": "masmas",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mässöd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "mässöd"
+        }
+      ],
+      "english": [
+        "amber",
+        "amber beads",
+        "coral beads"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "mašo",
+          "meaning": "medicine, charm"
+        }
+      ],
+      "arabic_translation": "kahraman",
+      "arabic_script": "كهرمان",
+      "ipa": "/ˈmæs.sød/",
+      "simple_roman": "massod",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "maša",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "maša"
+        },
+        {
+          "dialect": "ON",
+          "form": "maša"
+        },
+        {
+          "dialect": "Mid",
+          "form": "pässă-r"
+        }
+      ],
+      "english": [
+        "sun",
+        "large sort of ant"
+      ],
+      "usage_examples": [
+        "maša fál-ōs-on the sun rose.",
+        "tor-jor-on the sun sank.",
+        "maša-n murti large sort of ant."
+      ],
+      "arabic_translation": "shams",
+      "arabic_script": "شمس",
+      "ipa": "/ˈma.ʃa/",
+      "simple_roman": "masha",
+      "categories": [
+        "nature",
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "maša făl-ōs-on. = The sun rose."
+    },
+    {
+      "headword": "maše",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "maše"
+        },
+        {
+          "dialect": "ON",
+          "form": "maše"
+        }
+      ],
+      "english": [
+        "measure of wheat"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "maše",
+          "meaning": "balance"
+        }
+      ],
+      "arabic_translation": "kayyal",
+      "arabic_script": "كيال",
+      "ipa": "/ˈma.ʃe/",
+      "simple_roman": "mashe",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": true
+    },
+    {
+      "headword": "mátto",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mátto"
+        }
+      ],
+      "english": [
+        "east"
+      ],
+      "arabic_translation": "sharq",
+      "arabic_script": "شرق",
+      "ipa": "/ˈmat.to/",
+      "simple_roman": "matto",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "root": "malti",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mayīn",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mayīn"
+        }
+      ],
+      "english": [
+        "left"
+      ],
+      "arabic_translation": "yasar",
+      "arabic_script": "يسار",
+      "ipa": "/maˈjiːn/",
+      "simple_roman": "mayiin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-me",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "-me"
+        }
+      ],
+      "english": [
+        "why"
+      ],
+      "arabic_translation": "limadha",
+      "arabic_script": "لماذا",
+      "ipa": "/me/",
+      "simple_roman": "me",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "min",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mē"
+        },
+        {
+          "dialect": "KD",
+          "form": "bē"
+        }
+      ],
+      "english": [
+        "bleat"
+      ],
+      "arabic_translation": "thugha'",
+      "arabic_script": "ثغاء",
+      "ipa": "/meː/",
+      "simple_roman": "mee",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "méddi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "méddi"
+        }
+      ],
+      "english": [
+        "just",
+        "exactly",
+        "neatly",
+        "straight",
+        "right"
+      ],
+      "variant_forms": [
+        "meddī-r"
+      ],
+      "arabic_translation": "tamaman",
+      "arabic_script": "تماما",
+      "ipa": "/ˈmed.di/",
+      "simple_roman": "meddi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "medīt",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "medīt"
+        }
+      ],
+      "english": [
+        "mixture of flour, milk, and water"
+      ],
+      "usage_examples": [
+        "medīt náddi above, made with sour dough.",
+        "kárum medīt above, mixed with fenugreek."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "madīda-t",
+          "meaning": "a pap or gruel"
+        }
+      ],
+      "arabic_translation": "madida",
+      "arabic_script": "مديدة",
+      "ipa": "/meˈdiːt/",
+      "simple_roman": "mediit",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "méger",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "méger"
+        }
+      ],
+      "english": [
+        "groan",
+        "wail"
+      ],
+      "arabic_translation": "anin",
+      "arabic_script": "أنين",
+      "ipa": "/ˈme.ger/",
+      "simple_roman": "meger",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mékki",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mékki"
+        },
+        {
+          "dialect": "M",
+          "form": "mókki"
+        }
+      ],
+      "english": [
+        "dark",
+        "black"
+      ],
+      "usage_examples": [
+        "only in ed-mékki KD., or-mókki M. haematuria."
+      ],
+      "cognates": [
+        {
+          "language": "Hausa",
+          "form": "bakki",
+          "meaning": "black"
+        }
+      ],
+      "arabic_translation": "aswad",
+      "arabic_script": "أسود",
+      "ipa": "/ˈmek.ki/",
+      "simple_roman": "mekki",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "Mekki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "Mekki"
+        }
+      ],
+      "english": [
+        "common man's name"
+      ],
+      "arabic_translation": "Makki",
+      "arabic_script": "مكي",
+      "ipa": "/ˈmek.ki/",
+      "simple_roman": "Mekki",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mekki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mekki"
+        }
+      ],
+      "english": [
+        "desert"
+      ],
+      "cognates": [
+        {
+          "language": "Bedauye",
+          "form": "minga",
+          "meaning": "desert"
+        }
+      ],
+      "arabic_translation": "sahra'",
+      "arabic_script": "صحراء",
+      "ipa": "/ˈmek.ki/",
+      "simple_roman": "mekki",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "m-en",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "m-en"
+        },
+        {
+          "dialect": "ON",
+          "form": "m-en"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "mini"
+        }
+      ],
+      "english": [
+        "not to be",
+        "no more than",
+        "only"
+      ],
+      "usage_examples": [
+        "Suffixed to the verb, it forms the negative voice.",
+        "menin KD. no more than, only."
+      ],
+      "arabic_translation": "la yakun",
+      "arabic_script": "لا يكون",
+      "ipa": "/men/",
+      "simple_roman": "men",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "en",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries for the letter 'M' from page 119. Note the negative verb 'm-en' which utilizes the negative prefix 'm-' with the substantive verb 'en' (to be)."
+}

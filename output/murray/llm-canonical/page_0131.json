@@ -1,0 +1,671 @@
+{
+  "book_page_number": 83,
+  "letter_section": "J",
+  "entries": [
+    {
+      "headword": "jīgīd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jīgīd"
+        }
+      ],
+      "english": [
+        "rub",
+        "crush"
+      ],
+      "usage_examples": [
+        "jīgđ-ar destruction"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḍaġat",
+          "meaning": "press, squeeze"
+        }
+      ],
+      "arabic_translation": "دلك",
+      "arabic_script": "دلك",
+      "ipa": "/ˈdʒiː.ɡiːd/",
+      "simple_roman": "jiigiid",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ay jīgīd-ir. = I rub it."
+    },
+    {
+      "headword": "jīgīde",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jīgīde"
+        }
+      ],
+      "english": [
+        "be close",
+        "humid"
+      ],
+      "usage_examples": [
+        "jīgīde-bū be close, humid",
+        "in tūr-ki jīgīde-būm it is close to-night"
+      ],
+      "arabic_translation": "رطب",
+      "arabic_script": "رطب",
+      "ipa": "/ˈdʒiː.ɡiː.de/",
+      "simple_roman": "jiigiide",
+      "categories": [
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in tūr-ki jīgīde-būm. = It is close (humid) tonight."
+    },
+    {
+      "headword": "jīgīl-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "jīgīl-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "jīgīr-ti"
+        }
+      ],
+      "english": [
+        "kidneys"
+      ],
+      "arabic_translation": "كلى",
+      "arabic_script": "كلى",
+      "ipa": "/dʒiːˈɡiːl.ti/",
+      "simple_roman": "jiigiil-ti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jīgīl-ti-gu. = The kidneys."
+    },
+    {
+      "headword": "jīgīr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jīgīr"
+        },
+        {
+          "dialect": "KD",
+          "form": "jīgīd"
+        }
+      ],
+      "english": [
+        "wooden pillow"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dukur",
+          "meaning": "Bil."
+        },
+        {
+          "language": "Hamitic",
+          "form": "tiket",
+          "meaning": "Ba."
+        }
+      ],
+      "arabic_translation": "وسادة خشبية",
+      "arabic_script": "وسادة خشبية",
+      "ipa": "/ˈdʒiː.ɡiːr/",
+      "simple_roman": "jiigiir",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jīgīr-ki dēn. = Give me the wooden pillow."
+    },
+    {
+      "headword": "jīgīs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jīgīs"
+        }
+      ],
+      "english": [
+        "adjoin"
+      ],
+      "usage_examples": [
+        "aigi jīks-ed-āg-in he sat touching me",
+        "jīgīs-tain-bū march in close order"
+      ],
+      "arabic_translation": "يجاور",
+      "arabic_script": "يجاور",
+      "ipa": "/ˈdʒiː.ɡiːs/",
+      "simple_roman": "jiigiis",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aigi jīksi-tēgu. = Come and sit by me."
+    },
+    {
+      "headword": "jīgit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jīgit"
+        }
+      ],
+      "english": [
+        "Nile boil"
+      ],
+      "arabic_translation": "دمل النيل",
+      "arabic_script": "دمل",
+      "ipa": "/ˈdʒiː.ɡit/",
+      "simple_roman": "jiigit",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jīk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jīk"
+        },
+        {
+          "dialect": "K",
+          "form": "šīk"
+        }
+      ],
+      "english": [
+        "twitter"
+      ],
+      "arabic_translation": "يصيح",
+      "arabic_script": "زقزقة",
+      "ipa": "/dʒiːk/",
+      "simple_roman": "jiik",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jīlba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jīlba"
+        }
+      ],
+      "english": [
+        "ring",
+        "washer",
+        "foreskin"
+      ],
+      "variant_forms": [
+        "jīlba-gi mēr"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ḳilbat",
+          "meaning": "ring (Amh)"
+        },
+        {
+          "language": "Arabic",
+          "form": "ḡilba-t",
+          "meaning": "Egyptian Arabic"
+        },
+        {
+          "language": "Hamitic",
+          "form": "jilbad",
+          "meaning": "necklace (Somali)"
+        }
+      ],
+      "arabic_translation": "حلقة",
+      "arabic_script": "حلقة",
+      "ipa": "/ˈdʒiːl.ba/",
+      "simple_roman": "jiilba",
+      "categories": [
+        "tool",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Semitic",
+      "is_archaic": false,
+      "example_sentence": "jīlba-gi mēr. = To circumcise."
+    },
+    {
+      "headword": "jīll",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jīll"
+        },
+        {
+          "dialect": "ON",
+          "form": "δἰλ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "šin"
+        }
+      ],
+      "english": [
+        "think",
+        "think of",
+        "call to mind"
+      ],
+      "usage_examples": [
+        "jīll-átti mind, remembrance",
+        "jīlle-gid memory, memorial"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zinn",
+          "meaning": "thought"
+        }
+      ],
+      "arabic_translation": "يفكر",
+      "arabic_script": "يفكر",
+      "ipa": "/dʒiːll/",
+      "simple_roman": "jiill",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ekki jīll-ōs, āg-oi-ri. = Whenever I think of you, I weep."
+    },
+    {
+      "headword": "jīlūd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jīlūd"
+        }
+      ],
+      "english": [
+        "pustule",
+        "boil"
+      ],
+      "variant_forms": [
+        "aman-jīlūd"
+      ],
+      "arabic_translation": "بثرة",
+      "arabic_script": "بثور",
+      "ipa": "/ˈdʒiː.luːd/",
+      "simple_roman": "jiiluud",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jimmil",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "δἰεεεεεἰλ"
+        }
+      ],
+      "english": [
+        "entire",
+        "all"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "jímła",
+          "meaning": "total (Amh)"
+        },
+        {
+          "language": "Arabic",
+          "form": "ḡumla-t",
+          "meaning": "total, whole"
+        }
+      ],
+      "arabic_translation": "الكل",
+      "arabic_script": "جملة",
+      "ipa": "/ˈdʒim.mil/",
+      "simple_roman": "jimmil",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": true
+    },
+    {
+      "headword": "jīmū-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jīmū-d"
+        },
+        {
+          "dialect": "KM",
+          "form": "júmmut"
+        }
+      ],
+      "english": [
+        "saliva",
+        "spittle"
+      ],
+      "arabic_translation": "لعاب",
+      "arabic_script": "لعاب",
+      "ipa": "/dʒiːˈmuːd/",
+      "simple_roman": "jiimuu-d",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jíndi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jíndi"
+        },
+        {
+          "dialect": "K",
+          "form": "jíddi"
+        }
+      ],
+      "english": [
+        "spittle"
+      ],
+      "arabic_translation": "بصاق",
+      "arabic_script": "بصاق",
+      "ipa": "/ˈdʒin.di/",
+      "simple_roman": "jindi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "jimmil?",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jīni",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jīni"
+        }
+      ],
+      "english": [
+        "fornication"
+      ],
+      "variant_forms": [
+        "ēn-jīni"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "jina",
+          "meaning": "Bed. (from Ar. zina)"
+        }
+      ],
+      "arabic_translation": "زنا",
+      "arabic_script": "زنا",
+      "ipa": "/ˈdʒiː.ni/",
+      "simple_roman": "jiini",
+      "categories": [
+        "religion",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jīr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jīr"
+        }
+      ],
+      "english": [
+        "approach"
+      ],
+      "variant_forms": [
+        "jírri-kir"
+      ],
+      "arabic_translation": "يقترب",
+      "arabic_script": "اقترب",
+      "ipa": "/dʒiːr/",
+      "simple_roman": "jiir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jírri-kir. = Bring near."
+    },
+    {
+      "headword": "jīr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "jīr"
+        }
+      ],
+      "english": [
+        "vanquish",
+        "conquer"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḍīr",
+          "meaning": "injure, harm"
+        }
+      ],
+      "arabic_translation": "يقهر",
+      "arabic_script": "قهر",
+      "ipa": "/dʒiːr/",
+      "simple_roman": "jiir",
+      "categories": [
+        "action",
+        "military"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jirib",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jirib"
+        }
+      ],
+      "english": [
+        "knead mud like dough",
+        "rub face with mud"
+      ],
+      "usage_examples": [
+        "koi-gi sibē-ged jiríb-būm she has rubbed her face with mud (a sign of grief)"
+      ],
+      "arabic_translation": "يعجن الطين",
+      "arabic_script": "عجن",
+      "ipa": "/ˈdʒi.rib/",
+      "simple_roman": "jirib",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "koi-gi sibē-ged jiríb-būm. = She has rubbed her face with mud."
+    },
+    {
+      "headword": "jirjir-ítti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jirjir-ítti"
+        },
+        {
+          "dialect": "M",
+          "form": "čirčir-ítti"
+        }
+      ],
+      "english": [
+        "cricket",
+        "locust"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tirtir",
+          "meaning": "Nan."
+        }
+      ],
+      "arabic_translation": "صرصار",
+      "arabic_script": "صرصور",
+      "ipa": "/dʒir.dʒirˈit.ti/",
+      "simple_roman": "jirjir-itti",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jitti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jitti"
+        }
+      ],
+      "english": [
+        "shell-bracelet"
+      ],
+      "arabic_translation": "سوار صدفي",
+      "arabic_script": "سوار",
+      "ipa": "/ˈdʒit.ti/",
+      "simple_roman": "jitti",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jōb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jōb"
+        },
+        {
+          "dialect": "D",
+          "form": "jōbb"
+        }
+      ],
+      "english": [
+        "stand",
+        "endure",
+        "bear"
+      ],
+      "arabic_translation": "يتحمل",
+      "arabic_script": "تحمل",
+      "ipa": "/dʒoːb/",
+      "simple_roman": "joob",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "job-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "job-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "jūb-ē"
+        }
+      ],
+      "english": [
+        "sleeping place elevated on four posts"
+      ],
+      "arabic_translation": "سرير مرتفع",
+      "arabic_script": "سرير مرتفع",
+      "ipa": "/dʒoːˈbeː/",
+      "simple_roman": "job-ee",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted terms from Kenzi (K), Mahas (M), and Dongolawi (D) dialects. Included references to Old Nubian (O.N.) where available. Dialect forms were standardized using dialect codes. Some terms like 'jimmil' and 'jīni' show strong Arabic influence and were marked as loanwords."
+}

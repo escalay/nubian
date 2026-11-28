@@ -1,0 +1,555 @@
+{
+  "book_page_number": 116,
+  "letter_section": "M",
+  "entries": [
+    {
+      "headword": "m-",
+      "pos": "prefix",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "m-"
+        }
+      ],
+      "english": [
+        "negative prefix"
+      ],
+      "usage_examples": [
+        "m-esk be unable.",
+        "m-ār not to find.",
+        "m-on not to love.",
+        "m-en not to be.",
+        "m-aīn, m-ayin left."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "mā",
+          "meaning": "negative"
+        },
+        {
+          "language": "Coptic",
+          "form": "me",
+          "meaning": "negative"
+        },
+        {
+          "language": "Arabic",
+          "form": "ma",
+          "meaning": "not"
+        }
+      ],
+      "arabic_translation": "sabikat nafy",
+      "arabic_script": "سابقة نفي",
+      "ipa": "/m/",
+      "simple_roman": "m-",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "m-esk be unable. = to not be able."
+    },
+    {
+      "headword": "ma",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ma"
+        }
+      ],
+      "english": [
+        "is"
+      ],
+      "usage_examples": [
+        "often contracted to -m"
+      ],
+      "arabic_translation": "yakun",
+      "arabic_script": "يكون",
+      "ipa": "/ma/",
+      "simple_roman": "ma",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter-ma. = It is he."
+    },
+    {
+      "headword": "ma",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ma"
+        }
+      ],
+      "english": [
+        "why"
+      ],
+      "arabic_translation": "limadha",
+      "arabic_script": "لماذا",
+      "ipa": "/ma/",
+      "simple_roman": "ma",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "min",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ma i-gi? = Why you?"
+    },
+    {
+      "headword": "mā",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mā"
+        }
+      ],
+      "english": [
+        "be unable",
+        "weak",
+        "tired"
+      ],
+      "arabic_translation": "'ajiz",
+      "arabic_script": "عاجز",
+      "ipa": "/maː/",
+      "simple_roman": "maa",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "mār",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay mā-re. = I am tired."
+    },
+    {
+      "headword": "maas",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "maas"
+        }
+      ],
+      "english": [
+        "convulse"
+      ],
+      "variant_forms": [
+        "maas-ki ār"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ma'iş",
+          "meaning": "be distorted"
+        }
+      ],
+      "arabic_translation": "tashannuj",
+      "arabic_script": "تشنج",
+      "ipa": "/ma.as/",
+      "simple_roman": "maas",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "maas-ki ār. = To have a convulsion."
+    },
+    {
+      "headword": "mād",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mād"
+        }
+      ],
+      "english": [
+        "sharp"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "mūd",
+          "meaning": "pierce"
+        },
+        {
+          "language": "Hamitic",
+          "form": "muṭa",
+          "meaning": "pierce"
+        }
+      ],
+      "arabic_translation": "hadd",
+      "arabic_script": "حاد",
+      "ipa": "/maːd/",
+      "simple_roman": "maad",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā mād-re. = The knife is sharp."
+    },
+    {
+      "headword": "madl-ē",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "madl-ē"
+        },
+        {
+          "dialect": "KDM",
+          "form": "mall-ē"
+        }
+      ],
+      "english": [
+        "each",
+        "all"
+      ],
+      "arabic_translation": "kull",
+      "arabic_script": "كل",
+      "ipa": "/ˈmad.leː/",
+      "simple_roman": "madlee",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id-ī mall-ē. = All the men."
+    },
+    {
+      "headword": "māg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "māg"
+        }
+      ],
+      "english": [
+        "steal"
+      ],
+      "variant_forms": [
+        "mág-as",
+        "ā-māg-il"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "māḳ",
+          "meaning": "do wrong"
+        },
+        {
+          "language": "Nilotic",
+          "form": "mwok",
+          "meaning": "catch"
+        },
+        {
+          "language": "Central African",
+          "form": "mugi",
+          "meaning": "take"
+        }
+      ],
+      "arabic_translation": "saraqa",
+      "arabic_script": "سرق",
+      "ipa": "/maːɡ/",
+      "simple_roman": "maag",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ga-gi māg-i-m. = He is stealing clothes."
+    },
+    {
+      "headword": "magag",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "magag"
+        }
+      ],
+      "english": [
+        "lose flavour"
+      ],
+      "usage_examples": [
+        "magag-an lose flavour"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "maḳḳáḳa",
+          "meaning": "become tasteless/bad"
+        }
+      ],
+      "arabic_translation": "faqada al-nakhah",
+      "arabic_script": "فقد النكهة",
+      "ipa": "/ˈma.ɡaɡ/",
+      "simple_roman": "magag",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ti i magag-an-re. = This food has lost its flavor."
+    },
+    {
+      "headword": "magar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "magar"
+        },
+        {
+          "dialect": "K",
+          "form": "mogor"
+        }
+      ],
+      "english": [
+        "yellow clay",
+        "reddish clay"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "maḡar",
+          "meaning": "red earth"
+        }
+      ],
+      "arabic_translation": "maghrah",
+      "arabic_script": "مغرة",
+      "ipa": "/ˈma.ɡar/",
+      "simple_roman": "magar",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "magar-ga gurg-il. = Digging for red clay."
+    },
+    {
+      "headword": "magga",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "magga"
+        },
+        {
+          "dialect": "D",
+          "form": "baṅga"
+        }
+      ],
+      "english": [
+        "locust"
+      ],
+      "arabic_translation": "jarad",
+      "arabic_script": "جراد",
+      "ipa": "/ˈmaɡ.ɡa/",
+      "simple_roman": "magga",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "magga bu-re. = The locust is flying."
+    },
+    {
+      "headword": "mággar",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "mággar"
+        }
+      ],
+      "english": [
+        "unfruitful",
+        "childless"
+      ],
+      "arabic_translation": "'aqim",
+      "arabic_script": "عقيم",
+      "simple_roman": "maggar",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mā-gir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "mā-gir"
+        }
+      ],
+      "english": [
+        "disable",
+        "conquer"
+      ],
+      "arabic_translation": "qahara",
+      "arabic_script": "قهر",
+      "ipa": "/ˈmaː.ɡir/",
+      "simple_roman": "maagir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "mār",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter-ga mā-gir-re. = I conquered him."
+    },
+    {
+      "headword": "magis-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "magis-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "mañisse"
+        },
+        {
+          "dialect": "K",
+          "form": "margis-ē"
+        }
+      ],
+      "english": [
+        "grass"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "merkise",
+          "meaning": "Orygia decumbens"
+        }
+      ],
+      "arabic_translation": "nabat",
+      "arabic_script": "نبات",
+      "ipa": "/ˈma.ɡi.seː/",
+      "simple_roman": "magisee",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "magis-ē-ga dāg-i-m. = He is cutting grass."
+    },
+    {
+      "headword": "mahhas",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mahhas"
+        },
+        {
+          "dialect": "K",
+          "form": "manhas"
+        }
+      ],
+      "english": [
+        "ox-goad"
+      ],
+      "arabic_translation": "minkhas",
+      "arabic_script": "منخاس",
+      "simple_roman": "mahhas",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "m-aīn",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "m-aīn"
+        },
+        {
+          "dialect": "M",
+          "form": "m-ayin"
+        }
+      ],
+      "english": [
+        "left",
+        "left side"
+      ],
+      "variant_forms": [
+        "mayinne-ged",
+        "maīna",
+        "maīn-kōl"
+      ],
+      "arabic_translation": "yasar",
+      "arabic_script": "يسار",
+      "ipa": "/ˈma.iːn/",
+      "simple_roman": "main",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "beginner",
+      "root": "īyin",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay-yi m-aīn-ir. = On my left."
+    },
+    {
+      "headword": "main",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "main"
+        }
+      ],
+      "english": [
+        "do"
+      ],
+      "arabic_translation": "fa'ala",
+      "arabic_script": "فعل",
+      "ipa": "/main/",
+      "simple_roman": "main",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "main-ga main-ga! = Do it, do it!"
+    }
+  ],
+  "extraction_notes": "Extracted prefix 'm-' and its diverse verbal and adjectival forms. Cross-referenced 'madl-e' with 'mall-e'. Noted 'm-aīn' as a compound of the negative prefix and 'īyin' (right)."
+}

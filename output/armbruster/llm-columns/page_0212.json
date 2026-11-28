@@ -1,0 +1,1182 @@
+{
+  "page_number": 212,
+  "total_entries": 51,
+  "entries": [
+    {
+      "headword": "[téb-]",
+      "headword_simple": "teb",
+      "pos": "v.i.",
+      "english": [
+        "be left",
+        "remain",
+        "have",
+        "owe"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nehár˘dımındogórı˘nogóskó, dımın-dokólot˘tēbí⸗",
+          "english": "16 days have passed, 17 are left."
+        },
+        {
+          "nubian": "dén˘áddo˘tēbı⸗",
+          "english": "I (we) have got (owe) a debt."
+        },
+        {
+          "nubian": "dénı˘tíddo˘tēbıran",
+          "english": "they have got debts."
+        }
+      ],
+      "arabic_translation": "بقى / يملك / عليه دين",
+      "categories": [
+        "Verbs of state",
+        "Possession"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-an",
+      "headword_simple": "teban",
+      "pos": "v.t.",
+      "english": [
+        "tell to stand",
+        "let stand"
+      ],
+      "verb_forms": {
+        "present": "tēban"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ní˘mánd˘ánnógın?, tēban⸗",
+          "english": "who's that walking (going) over there?, tell him (her) to stop."
+        },
+        {
+          "nubian": "íng˘ettarélgı˘tēban⸗",
+          "english": "tell him (her) that brought this to wait."
+        },
+        {
+          "nubian": "âi˘tékkı˘tēbáŋkorı⸗",
+          "english": "I (have) told him (her) to wait."
+        }
+      ],
+      "arabic_translation": "أمره بالوقوف / دعه يقف",
+      "categories": [
+        "Commands",
+        "Verbs of movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-ár-",
+      "headword_simple": "tebar",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in seizing",
+        "continually seize",
+        "habitually seize"
+      ],
+      "verb_forms": {
+        "present": "tēbárın"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éssıt˘tēbárın⸗",
+          "english": "(s)he (it) (a) is engaged in getting water; (b) continually (habitually) gets water."
+        }
+      ],
+      "arabic_translation": "يواصل المسك / متمسك بـ",
+      "categories": [
+        "Durative aspect",
+        "Verbs of action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-áttı-",
+      "headword_simple": "tebatti",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in beating up liquid dough with the hand",
+        "continually beat up liquid dough"
+      ],
+      "verb_forms": {
+        "present": "tēbáttın"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éŋ˘kanísset˘tēbáttın⸗",
+          "english": "the woman is beating (habitually beats) up (the) dough."
+        }
+      ],
+      "arabic_translation": "يخفق العجين / يواصل خفق العجين",
+      "categories": [
+        "Cooking",
+        "Durative aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-awíddı-",
+      "headword_simple": "tebawiddi",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in spreading",
+        "continually spread",
+        "habitually spread"
+      ],
+      "verb_forms": {
+        "present": "tēbawíddırı"
+      },
+      "usage_examples": [
+        {
+          "nubian": "síg˘âi˘tēbawíddırı⸗",
+          "english": "I am laying down (always lay down) sand (sc. on the floor)."
+        }
+      ],
+      "arabic_translation": "يواصل بسط / يفرش باستمرار",
+      "categories": [
+        "Durative aspect",
+        "Manual labor"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-bṓd-",
+      "headword_simple": "tebbod",
+      "pos": "v.i.",
+      "english": [
+        "be engaged in running",
+        "continually run",
+        "habitually run"
+      ],
+      "verb_forms": {},
+      "arabic_translation": "يواصل الركض",
+      "categories": [
+        "Durative aspect",
+        "Verbs of movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-bṓg-",
+      "headword_simple": "tebbog",
+      "pos": "v.t. and i.",
+      "english": [
+        "be engaged in pouring",
+        "continually pour",
+        "habitually pour"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "áru˘tēbbṓgın⸗",
+          "english": "the rain is (keeps on) pouring."
+        }
+      ],
+      "arabic_translation": "يواصل الصب / ينهمر",
+      "categories": [
+        "Durative aspect",
+        "Verbs of action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-dáttı-",
+      "headword_simple": "tebdatti",
+      "pos": "v.i.",
+      "english": [
+        "be engaged in walking stumblingly",
+        "continually walk stumblingly",
+        "habitually walk stumblingly"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "báŋga˘tēbdáttın⸗",
+          "english": "the locust keeps on walking a few steps and stumbling."
+        }
+      ],
+      "arabic_translation": "يتعثر في السير / يتهادى",
+      "categories": [
+        "Durative aspect",
+        "Verbs of movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-dí-",
+      "headword_simple": "tebdi",
+      "pos": "v.i.",
+      "english": [
+        "be dying"
+      ],
+      "arabic_translation": "يحتضر",
+      "categories": [
+        "Verbs of state",
+        "Durative aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-εttá-",
+      "headword_simple": "tebetta",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in bringing",
+        "continually bring",
+        "habitually bring"
+      ],
+      "verb_forms": {
+        "present": "tēbéttāran"
+      },
+      "usage_examples": [
+        {
+          "nubian": "eskétkı˘tēbéttāran⸗",
+          "english": "they are bringing (continually bring) soil."
+        }
+      ],
+      "arabic_translation": "يواصل إحضار / يحضر باستمرار",
+      "categories": [
+        "Durative aspect",
+        "Verbs of action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-gúñčı-",
+      "headword_simple": "tebguñči",
+      "pos": "v.i. and t.",
+      "english": [
+        "be engaged in looking (at)",
+        "continually look (at)",
+        "habitually look (at)"
+      ],
+      "arabic_translation": "يواصل النظر / ينظر باستمرار",
+      "categories": [
+        "Durative aspect",
+        "Verbs of perception"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-ğág-",
+      "headword_simple": "tebğag",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in kneading",
+        "continually knead",
+        "habitually knead"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éŋ˘kanísset˘tēbğágın⸗",
+          "english": "the woman is kneading (habitually kneads) (the) dough."
+        }
+      ],
+      "arabic_translation": "يعجن العجين باستمرار",
+      "categories": [
+        "Durative aspect",
+        "Cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-ğáwwı-",
+      "headword_simple": "tebğawwi",
+      "pos": "v.i.",
+      "english": [
+        "be engaged in brawling",
+        "continually brawl",
+        "habitually brawl"
+      ],
+      "verb_forms": {
+        "present": "tēbğáwwı-"
+      },
+      "arabic_translation": "يشاكس / يتشاجر باستمرار",
+      "categories": [
+        "Durative aspect",
+        "Verbs of action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "tēbíŋg-ır",
+      "headword_simple": "tebiŋgir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause to stand",
+        "allow to stand"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "يوقف / يدع يقف",
+      "categories": [
+        "Causative verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 212
+    },
+    {
+      "headword": "(*tēbk-ir",
+      "headword_simple": "tebk-ir",
+      "english": [
+        "teb-kir RNW, s.v. Stellen, not heard"
+      ],
+      "categories": [
+        "cross-reference"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-íñır",
+      "headword_simple": "teb-iñır",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§3871"
+      ],
+      "english": [
+        "wait (for) by standing",
+        "etc."
+      ],
+      "verb_forms": {
+        "present": "-ıñír"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tér˘ráddıt˘tēbíñır˘",
+          "english": "stop and wait for his (her, its) answer."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-íñır-",
+      "headword_simple": "teb-iñır",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in waiting (for)",
+        "continually (habitually) wait (for)"
+      ],
+      "verb_forms": {
+        "present": "-ıñír-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-kál-",
+      "headword_simple": "teb-kal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in eating",
+        "continually (habitually) eat"
+      ],
+      "verb_forms": {
+        "present": "tēpkál-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-kás-",
+      "headword_simple": "teb-kas",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in drawing",
+        "continually (habitually) draw"
+      ],
+      "verb_forms": {
+        "present": "tēpkás-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "nógo˘tēpkásıŋ",
+          "english": "the female slave (a) is drawing water; (b) habitually draws water."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-mér-",
+      "headword_simple": "teb-mer",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in cutting",
+        "continually (habitually) cut"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-nēr-",
+      "headword_simple": "teb-ner",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3869"
+      ],
+      "english": [
+        "be about to sleep"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tēb-nēr-",
+          "english": "nērɛdól-."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-ní-",
+      "headword_simple": "teb-ni",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in drinking",
+        "continually (habitually) drink"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-nóg-",
+      "headword_simple": "teb-nog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in going",
+        "continually (habitually) go"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-ō-",
+      "headword_simple": "teb-o",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in singing",
+        "continually (habitually) sing"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-sɛrēgırmér-",
+      "headword_simple": "teb-seregırmer",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in cutting well",
+        "continually (habitually) cut well"
+      ],
+      "verb_forms": {
+        "present": "tēp-sɛ-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kánd˘ékkɛnɛ˘tēbsɛrēgırmérıŋ",
+          "english": "now the knife is cutting well; = kánd˘ékkɛnɛ˘sɛrēgırtēbmérıŋ (§5642)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-sıgıddı-",
+      "headword_simple": "teb-sıgıddı",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in praying",
+        "be engaged in saying one's prayers",
+        "continually (habitually) pray"
+      ],
+      "verb_forms": {
+        "present": "tēp-sı-"
+      },
+      "categories": [
+        "verbs",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-síkkı-",
+      "headword_simple": "teb-sıkki",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in asking",
+        "continually (habitually) ask"
+      ],
+      "verb_forms": {
+        "present": "tēp-sík-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-tóg-",
+      "headword_simple": "teb-tog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in heating",
+        "continually (habitually) heat"
+      ],
+      "verb_forms": {
+        "present": "tēp-tóg-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-tóg-",
+      "headword_simple": "teb-tog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in striking",
+        "continually (habitually) strike"
+      ],
+      "verb_forms": {
+        "present": "tēp-tóg-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-wáddı-",
+      "headword_simple": "teb-waddı",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in digging",
+        "continually (habitually) dig"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-wár-",
+      "headword_simple": "teb-war",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in jumping",
+        "continually (habitually) jump"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tēb-wárıǧ-",
+      "headword_simple": "teb-warıǧ",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3868–71"
+      ],
+      "english": [
+        "be engaged in jumping about",
+        "continually (habitually) jump about"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "báŋga˘tēbwárıǧıŋ",
+          "english": "the grasshopper keeps on jumping about."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tébbɛ!",
+      "headword_simple": "tebbɛ",
+      "english": [
+        "stand! (pl.)"
+      ],
+      "etymology": "[< tébwɛ ! stand! (pl.), etc., s.v. tēb.]",
+      "categories": [
+        "imperatives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tɛbɛ́",
+      "headword_simple": "tɛbɛ",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3620"
+      ],
+      "english": [
+        "seek",
+        "search for",
+        "look for"
+      ],
+      "verb_forms": {
+        "present": "āl˘tɛbérı",
+        "perfect": "āl˘tɛbēgori",
+        "imperative": "tɛbɛ́!, pl. tɛbɛ́wɛl (-bɛ́wɛl)"
+      },
+      "etymology": "[مصدره or stem of تبع follow + -ɛ́ §3620]",
+      "arabic_translation": "follow",
+      "arabic_script": "تبع",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє́rar",
+      "headword_simple": "teberar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2207"
+      ],
+      "english": [
+        "seeking"
+      ],
+      "verb_forms": {
+        "present": "tєbє́r-rår"
+      },
+      "usage_examples": [],
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄ríd",
+      "headword_simple": "teberid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff.",
+        "2260"
+      ],
+      "english": [
+        "seeking"
+      ],
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє́r-an",
+      "headword_simple": "teber-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to seek",
+        "let seek"
+      ],
+      "verb_forms": {
+        "present": "tєbє́wan (§3900) let them search"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄r-єg-ág-",
+      "headword_simple": "teber-eg-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071 ff."
+      ],
+      "english": [
+        "be about to seek"
+      ],
+      "verb_forms": {
+        "present": "tєbє̄rєdól-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄r-є-dól-",
+      "headword_simple": "teber-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§§4016-17",
+        "4022",
+        "4027"
+      ],
+      "english": [
+        "be about to seek"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄r-є-ǧú-bǔ-",
+      "headword_simple": "teber-e-gu-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to seek"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄r-є-mắ-",
+      "headword_simple": "teber-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4016-17",
+        "4036",
+        "4041"
+      ],
+      "english": [
+        "become unable to seek"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄r-є-nóg",
+      "headword_simple": "teber-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048 ff."
+      ],
+      "english": [
+        "go to seek",
+        "go in search of"
+      ],
+      "verb_forms": {
+        "present": "âi˘tєbє̄rєnógri, єr˘tєbє̄rєnógın (-gi˘, -nógí˘)"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄r-є-nóg-bǔ-",
+      "headword_simple": "teber-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to seek"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ar˘ugułłángi˘tєbє̄rєnóggūru˘",
+          "english": "we are on our way to look for fuel."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄r-є-tắ",
+      "headword_simple": "teber-e-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060 ff."
+      ],
+      "english": [
+        "come to seek"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє́-є́l",
+      "headword_simple": "tebe-el",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1113",
+        "§3747є'"
+      ],
+      "english": [
+        "find on (after) seeking"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sū́gır˘tєbє̄́lkori˘",
+          "english": "on looking for him (her, it, them) I found him (her, it, them) in the market."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє́-kattı-",
+      "headword_simple": "tebe-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be sought"
+      ],
+      "categories": [
+        "verbs",
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄-mısír",
+      "headword_simple": "tebe-misir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747є'",
+        "§3783"
+      ],
+      "english": [
+        "fail to find on (after) seeking",
+        "seek in vain"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sū́gır˘gonísset˘tєbє̄mısírkori˘",
+          "english": "I (have) looked for gum in the market and couldn't find it."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄-nál",
+      "headword_simple": "tebe-nal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747є'"
+      ],
+      "english": [
+        "see by seeking",
+        "ascertain by searching"
+      ],
+      "verb_forms": {
+        "present": "âi˘tєbє̄nálli˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "wélom˘bє́lkogın˘tєbє̄nállan˘",
+          "english": "they search to see whether the dog has gone out"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє́-nal",
+      "headword_simple": "tebe-nal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1964",
+        "§3783"
+      ],
+      "english": [
+        "see by seeking",
+        "seek so as to see",
+        "seek in order to see",
+        "look about for"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tékkı˘tєbє́nal˘",
+          "english": "look about for him (her, it)."
+        },
+        {
+          "nubian": "wélgı˘tєbє́nal˘",
+          "english": "look about for the dog."
+        },
+        {
+          "nubian": "tє́rōm˘bє́lkogın, tєbє́nal˘",
+          "english": "if (s)he (it) has gone (come) out, look about for him (her, it)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄-nóg",
+      "headword_simple": "tebe-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747є'"
+      ],
+      "english": [
+        "go seeking",
+        "go in search of"
+      ],
+      "verb_forms": {
+        "present": "âi˘tєbє̄nógri, єr˘tєbє̄nógın (-gi˘, -gí˘). imperative: tєbє̄nók! and tєbє̄nok! (§1871), pl. tєbє̄nógwє! (-wє́l, -nóggє! §547, -gє́!)."
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    },
+    {
+      "headword": "tєbє̄ros-є́l",
+      "headword_simple": "teberos-el",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4180-4",
+        "§§4185-7"
+      ],
+      "english": [
+        "find by (on, after) seeking"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 212
+    }
+  ]
+}

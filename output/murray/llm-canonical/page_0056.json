@@ -1,0 +1,602 @@
+{
+  "book_page_number": 8,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "äll",
+      "pos": "v.i.",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "äll"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲗⲗ"
+        }
+      ],
+      "english": [
+        "shine",
+        "reflect"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "ial",
+          "meaning": "shine"
+        }
+      ],
+      "arabic_translation": "yalma' / ya'kis al-daw'",
+      "arabic_script": "يلمع / يعكس الضوء",
+      "ipa": "/ˈal/",
+      "simple_roman": "all",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mäšā äll i-re. = The sun shines."
+    },
+    {
+      "headword": "állí",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "állí"
+        },
+        {
+          "dialect": "DM",
+          "form": "koń-állí"
+        },
+        {
+          "dialect": "K",
+          "form": "koi-állí"
+        },
+        {
+          "dialect": "M",
+          "form": "äl"
+        }
+      ],
+      "english": [
+        "mirror"
+      ],
+      "variant_forms": [
+        "állí-fíled"
+      ],
+      "arabic_translation": "mir'ah",
+      "arabic_script": "مرآة",
+      "ipa": "/ˈal.li/",
+      "simple_roman": "alli",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "äll",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "állí-lo kár-re. = I look into the mirror."
+    },
+    {
+      "headword": "allikulum",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "allikulum"
+        }
+      ],
+      "english": [
+        "camel"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "alǵum",
+          "meaning": "camel in Siwa"
+        },
+        {
+          "language": "Nilotic",
+          "form": "luguma",
+          "meaning": "camel in Bagirmi"
+        }
+      ],
+      "arabic_translation": "jamal",
+      "arabic_script": "جمل",
+      "ipa": "/al.li.ˈku.lum/",
+      "simple_roman": "allikulum",
+      "categories": [
+        "animal",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "allikulum jān-ir. = The camel is big."
+    },
+    {
+      "headword": "allordé",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "allordé"
+        }
+      ],
+      "english": [
+        "matron"
+      ],
+      "arabic_translation": "sayyidah rasīnah",
+      "arabic_script": "سيدة رصينة",
+      "ipa": "/al.lor.ˈde/",
+      "simple_roman": "allorde",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "alm",
+      "pos": "v.i.",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "alm"
+        }
+      ],
+      "english": [
+        "wither",
+        "dry up"
+      ],
+      "variant_forms": [
+        "almād",
+        "alúm-bū",
+        "alma-fí"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "álmat",
+          "meaning": "dry in Bilin"
+        },
+        {
+          "language": "Nilotic",
+          "form": "hálme",
+          "meaning": "dry grass in Barea"
+        }
+      ],
+      "arabic_translation": "yadhbal / yajaff",
+      "arabic_script": "يذبل / يجف",
+      "ipa": "/alm/",
+      "simple_roman": "alm",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tog-ga alm-i. = The plant withered."
+    },
+    {
+      "headword": "álmod",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "álmod"
+        }
+      ],
+      "english": [
+        "a measure of corn"
+      ],
+      "arabic_translation": "mikyāl hubūb",
+      "arabic_script": "مكيال حبوب",
+      "ipa": "/ˈal.mod/",
+      "simple_roman": "almod",
+      "categories": [
+        "agriculture",
+        "number"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ăloi-noi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ăloi-noi"
+        }
+      ],
+      "english": [
+        "green scum of the river"
+      ],
+      "arabic_translation": "ṭaḥālib al-nahr",
+      "arabic_script": "طحالب النهر",
+      "ipa": "/ˈa.loɪ.nɔɪ/",
+      "simple_roman": "aloi-noi",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "root": "ăloi",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "alomándo",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "alomándo"
+        }
+      ],
+      "english": [
+        "thither",
+        "to that place"
+      ],
+      "arabic_translation": "ilā hunāk",
+      "arabic_script": "إلى هناك",
+      "ipa": "/a.lo.ˈman.do/",
+      "simple_roman": "alomando",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "el + mándo",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "alomándo jū. = Go over there."
+    },
+    {
+      "headword": "alos",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "alos"
+        },
+        {
+          "dialect": "M",
+          "form": "allas"
+        }
+      ],
+      "english": [
+        "rope",
+        "cord"
+      ],
+      "arabic_translation": "ḥabl",
+      "arabic_script": "حبل",
+      "ipa": "/ˈa.lɔs/",
+      "simple_roman": "alos",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "alos-ga täw-é. = Pull the rope."
+    },
+    {
+      "headword": "ālu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "ālu"
+        },
+        {
+          "dialect": "Dai",
+          "form": "al-do"
+        }
+      ],
+      "english": [
+        "heart"
+      ],
+      "variant_forms": [
+        "ālu-n kwaju"
+      ],
+      "arabic_translation": "qalb",
+      "arabic_script": "قلب",
+      "ipa": "/ˈaː.lu/",
+      "simple_roman": "aalu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "āi",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ālu-n kwaju ēn-re. = There is a liver in the heart (sic)."
+    },
+    {
+      "headword": "ălud",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ălud"
+        },
+        {
+          "dialect": "K",
+          "form": "ălut"
+        }
+      ],
+      "english": [
+        "wild goose"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "alati",
+          "meaning": "Galla"
+        }
+      ],
+      "arabic_translation": "iwazzah barriyyah",
+      "arabic_script": "أوزة برية",
+      "ipa": "/ˈa.lud/",
+      "simple_roman": "alud",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "aman",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "aman"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲙⲁⲛ"
+        }
+      ],
+      "english": [
+        "water"
+      ],
+      "variant_forms": [
+        "aman-dákki",
+        "aman dawū(r)",
+        "aman éged",
+        "aman-ēn",
+        "aman-id",
+        "aman-jug",
+        "aman-kāri",
+        "aman-kōrki",
+        "aman-míd",
+        "aman-olli"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "aman",
+          "meaning": "water in Siwa/Kabyle"
+        },
+        {
+          "language": "Nilotic",
+          "form": "man/min",
+          "meaning": "water in Bagirmi"
+        }
+      ],
+      "arabic_translation": "mā'",
+      "arabic_script": "ماء",
+      "ipa": "/ˈa.man/",
+      "simple_roman": "aman",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman kōn-ir. = There is water in the river."
+    },
+    {
+      "headword": "āman-nássa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "āman-nássa"
+        }
+      ],
+      "english": [
+        "parrot"
+      ],
+      "arabic_translation": "babghā'",
+      "arabic_script": "ببغاء",
+      "ipa": "/aː.man.ˈnas.sa/",
+      "simple_roman": "aaman-nassa",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ambár-tē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "ambár-tē"
+        },
+        {
+          "dialect": "DM",
+          "form": "hambár-tē"
+        }
+      ],
+      "english": [
+        "a rush",
+        "a type of grass"
+      ],
+      "arabic_translation": "naw' min al-'ushb",
+      "arabic_script": "نوع من العشب / السمار",
+      "ipa": "/am.ˈbar.teː/",
+      "simple_roman": "ambar-tee",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ámbū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ámbū"
+        },
+        {
+          "dialect": "KD",
+          "form": "ámbĭ"
+        },
+        {
+          "dialect": "M",
+          "form": "hambū"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ab-té"
+        }
+      ],
+      "english": [
+        "dôm-palm"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "omā",
+          "meaning": "dôm-palm in Kunama"
+        }
+      ],
+      "arabic_translation": "dawm",
+      "arabic_script": "دوم",
+      "ipa": "/ˈam.buː/",
+      "simple_roman": "ambuu",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ambur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ambur"
+        },
+        {
+          "dialect": "M",
+          "form": "ammur"
+        }
+      ],
+      "english": [
+        "rain"
+      ],
+      "variant_forms": [
+        "amros"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ambur-ē",
+          "meaning": "mist in Saho/Afar"
+        }
+      ],
+      "arabic_translation": "maṭar",
+      "arabic_script": "مطر",
+      "ipa": "/ˈam.bur/",
+      "simple_roman": "ambur",
+      "categories": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ambur dán-ne. = It is raining."
+    },
+    {
+      "headword": "amel",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "amel"
+        }
+      ],
+      "english": [
+        "good",
+        "well"
+      ],
+      "variant_forms": [
+        "amel-kirigi"
+      ],
+      "arabic_translation": "jayyid / khayr",
+      "arabic_script": "جيد / خير",
+      "ipa": "/ˈa.mɛl/",
+      "simple_roman": "amel",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tār amel-lo. = He is good."
+    },
+    {
+      "headword": "amhareš",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "amhareš"
+        }
+      ],
+      "english": [
+        "arboreal lizard"
+      ],
+      "variant_forms": [
+        "umm harš"
+      ],
+      "usage_examples": [
+        "arboreal lizard about 18 in. long"
+      ],
+      "arabic_translation": "suḥliyyat al-ashjār",
+      "arabic_script": "سحلية الأشجار",
+      "simple_roman": "amharesh",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 8. The word 'aman' (water) includes extensive folklore descriptions regarding mermen and water spirits which were simplified into the variant_forms field. Arabic loanwords like 'amharesh' and measure words like 'almod' are categorized as advanced/archaic."
+}

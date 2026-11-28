@@ -1,0 +1,631 @@
+{
+  "book_page_number": 184,
+  "letter_section": "W",
+  "entries": [
+    {
+      "headword": "war",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "war"
+        },
+        {
+          "dialect": "Dai",
+          "form": "uar"
+        }
+      ],
+      "english": [
+        "love",
+        "desire"
+      ],
+      "usage_examples": [
+        "ño tondo ē on-al-ko uare (This Son I love with my heart.)"
+      ],
+      "arabic_translation": "hubb",
+      "arabic_script": "حب",
+      "ipa": "/war/",
+      "simple_roman": "war",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ño tondo ē on-al-ko uare. = This Son I love with my heart."
+    },
+    {
+      "headword": "wār",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wār"
+        },
+        {
+          "dialect": "D",
+          "form": "wān-d"
+        }
+      ],
+      "english": [
+        "reveal",
+        "make plain",
+        "put forth blossoms"
+      ],
+      "variant_forms": [
+        "war-kir",
+        "wār-kídir"
+      ],
+      "arabic_translation": "kashafa",
+      "arabic_script": "كشف",
+      "ipa": "/waːr/",
+      "simple_roman": "waar",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wara",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "wara"
+        },
+        {
+          "dialect": "Dai",
+          "form": "eri"
+        }
+      ],
+      "english": [
+        "no"
+      ],
+      "variant_forms": [
+        "wara-m",
+        "wara-n"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "uar",
+          "meaning": "no"
+        }
+      ],
+      "arabic_translation": "laa",
+      "arabic_script": "لا",
+      "ipa": "/ˈwa.ra/",
+      "simple_roman": "wara",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wara, ai tappe-min. = No, I do not want it."
+    },
+    {
+      "headword": "wari",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wari"
+        },
+        {
+          "dialect": "M",
+          "form": "wiri"
+        }
+      ],
+      "english": [
+        "remote",
+        "distant",
+        "apart"
+      ],
+      "variant_forms": [
+        "wari-an",
+        "wari-kir",
+        "wár-jagě",
+        "wara-jag-ē"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "bār",
+          "meaning": "long, far"
+        }
+      ],
+      "arabic_translation": "ba'id",
+      "arabic_script": "بعيد",
+      "ipa": "/ˈwa.ri/",
+      "simple_roman": "wari",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kade wari-an jere. = The clothes are moving away."
+    },
+    {
+      "headword": "warta",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "warta"
+        }
+      ],
+      "english": [
+        "thorn-hedge"
+      ],
+      "arabic_translation": "siyaj shawkii",
+      "arabic_script": "سياج شوكي",
+      "ipa": "/ˈwar.ta/",
+      "simple_roman": "warta",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wartāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wartāb"
+        },
+        {
+          "dialect": "M",
+          "form": "wattāb"
+        }
+      ],
+      "english": [
+        "incised wound"
+      ],
+      "arabic_translation": "jurh",
+      "arabic_script": "جرح",
+      "ipa": "/warˈtaːb/",
+      "simple_roman": "wartaab",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "warti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "warti"
+        }
+      ],
+      "english": [
+        "enemy",
+        "stranger"
+      ],
+      "arabic_translation": "adu",
+      "arabic_script": "عدو",
+      "ipa": "/ˈwar.ti/",
+      "simple_roman": "warti",
+      "categories": [
+        "emotion",
+        "military"
+      ],
+      "difficulty": "intermediate",
+      "root": "wari",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wāsū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wāsū"
+        },
+        {
+          "dialect": "M",
+          "form": "wāsū"
+        }
+      ],
+      "english": [
+        "large wooden implement for levelling furrows"
+      ],
+      "arabic_translation": "adat zira'iya",
+      "arabic_script": "أداة زراعية",
+      "ipa": "/waːˈsuː/",
+      "simple_roman": "waasuu",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wās",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wās"
+        }
+      ],
+      "english": [
+        "boil"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "was",
+          "meaning": "light, kindle"
+        }
+      ],
+      "arabic_translation": "yaghli",
+      "arabic_script": "يغلي",
+      "ipa": "/waːs/",
+      "simple_roman": "waas",
+      "categories": [
+        "food",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wasawas-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wasawas-ē"
+        }
+      ],
+      "english": [
+        "swim with a breast-stroke"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "wasi'",
+          "meaning": "spread out"
+        }
+      ],
+      "arabic_translation": "yasbah",
+      "arabic_script": "يسبح",
+      "ipa": "/wa.saˈwa.seː/",
+      "simple_roman": "wasawasee",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "waši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "waši"
+        }
+      ],
+      "english": [
+        "small niche"
+      ],
+      "arabic_translation": "mihrab",
+      "arabic_script": "محراب",
+      "ipa": "/ˈwa.ʃi/",
+      "simple_roman": "washi",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wašš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wašš"
+        },
+        {
+          "dialect": "ON",
+          "form": "nicc"
+        }
+      ],
+      "english": [
+        "rejoice"
+      ],
+      "arabic_translation": "yafrahu",
+      "arabic_script": "يفرح",
+      "ipa": "/waːʃ/",
+      "simple_roman": "wassh",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wašu",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "wašu"
+        }
+      ],
+      "english": [
+        "burn up"
+      ],
+      "arabic_translation": "yahriqu",
+      "arabic_script": "يحرق",
+      "ipa": "/ˈwa.ʃu/",
+      "simple_roman": "washu",
+      "categories": [
+        "action",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "wās",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "watti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "watti"
+        }
+      ],
+      "english": [
+        "a fish of the Synodontis species"
+      ],
+      "arabic_translation": "samaka",
+      "arabic_script": "سمكة",
+      "ipa": "/ˈwat.ti/",
+      "simple_roman": "watti",
+      "categories": [
+        "animal",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "watto",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ovatto"
+        }
+      ],
+      "english": [
+        "all"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wada",
+          "meaning": "all"
+        }
+      ],
+      "arabic_translation": "kull",
+      "arabic_script": "كل",
+      "ipa": "/ˈwat.to/",
+      "simple_roman": "watto",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "wau",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wau"
+        },
+        {
+          "dialect": "D",
+          "form": "bau"
+        },
+        {
+          "dialect": "M",
+          "form": "wai"
+        }
+      ],
+      "english": [
+        "row",
+        "paddle"
+      ],
+      "variant_forms": [
+        "wawe-dī"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "pum",
+          "meaning": "boat"
+        }
+      ],
+      "arabic_translation": "jadafa",
+      "arabic_script": "جدف",
+      "ipa": "/waʊ/",
+      "simple_roman": "wau",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tin-gōn málti-gōn-g ā-waw-in. = Rows about from east to west."
+    },
+    {
+      "headword": "wawir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wawir"
+        }
+      ],
+      "english": [
+        "swing"
+      ],
+      "arabic_translation": "urjuha",
+      "arabic_script": "أرجوحة",
+      "ipa": "/ˈwa.wir/",
+      "simple_roman": "wawir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "wir",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wāwīr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wāwīr"
+        }
+      ],
+      "english": [
+        "rope or pole for suspending clothes in a harim"
+      ],
+      "arabic_translation": "mishjab",
+      "arabic_script": "مشجب",
+      "ipa": "/waːˈwiːr/",
+      "simple_roman": "waawiir",
+      "categories": [
+        "house",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wāy",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "wāy"
+        }
+      ],
+      "english": [
+        "fly"
+      ],
+      "variant_forms": [
+        "wāya-girīd"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "wini",
+          "meaning": "fly"
+        },
+        {
+          "language": "Semitic",
+          "form": "fey",
+          "meaning": "fly"
+        }
+      ],
+      "arabic_translation": "yatiru",
+      "arabic_script": "يطير",
+      "ipa": "/waːj/",
+      "simple_roman": "waay",
+      "categories": [
+        "action",
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wāy-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wāy-ē"
+        }
+      ],
+      "english": [
+        "be on the look out for",
+        "watch over"
+      ],
+      "arabic_translation": "raqaba",
+      "arabic_script": "راقب",
+      "ipa": "/waːˈjeː/",
+      "simple_roman": "waayee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wē",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wē"
+        }
+      ],
+      "english": [
+        "one"
+      ],
+      "arabic_translation": "wahid",
+      "arabic_script": "واحد",
+      "ipa": "/weː/",
+      "simple_roman": "wee",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "root": "wēr",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted various forms for 'distant' (wari) and 'row' (wau). Noted that 'watto' is primarily an Old Nubian form for 'all'. 'War' in Dairawi is linked to 'wers' for love/desire."
+}

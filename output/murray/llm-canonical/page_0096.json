@@ -1,0 +1,653 @@
+{
+  "book_page_number": 48,
+  "letter_section": "E",
+  "entries": [
+    {
+      "headword": "eš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "eš"
+        }
+      ],
+      "english": [
+        "roast"
+      ],
+      "usage_examples": [
+        "cf. eiss"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "us",
+          "meaning": "roast (Bago)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ešiš",
+          "meaning": "hot (Bongo)"
+        }
+      ],
+      "arabic_translation": "yashwi",
+      "arabic_script": "يشوي",
+      "ipa": "/ɛʃ/",
+      "simple_roman": "esh",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "eiss",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Tigid-ka eš-ar. = Roast the meat."
+    },
+    {
+      "headword": "ēš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ēš"
+        }
+      ],
+      "english": [
+        "belch"
+      ],
+      "variant_forms": [
+        "ēš-atti",
+        "ēš-andi"
+      ],
+      "arabic_translation": "takarra'a",
+      "arabic_script": "تكرع",
+      "ipa": "/ˈeːʃ/",
+      "simple_roman": "eesh",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Burū ēš-i. = The girl belched."
+    },
+    {
+      "headword": "ešē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ešē"
+        },
+        {
+          "dialect": "KD",
+          "form": "ešei"
+        },
+        {
+          "dialect": "KD",
+          "form": "išē"
+        }
+      ],
+      "english": [
+        "village",
+        "place",
+        "country",
+        "weather"
+      ],
+      "usage_examples": [
+        "sulwī-n ešei (the village of weepers)"
+      ],
+      "arabic_translation": "qarya",
+      "arabic_script": "قرية",
+      "ipa": "/ɛˈʃeː/",
+      "simple_roman": "eshee",
+      "categories": [
+        "place",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ešei bi-serēy-an-in. = It will be fine weather."
+    },
+    {
+      "headword": "eter",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "eter"
+        }
+      ],
+      "english": [
+        "deed",
+        "act"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "athr",
+          "meaning": "trace, effect"
+        }
+      ],
+      "arabic_translation": "athar",
+      "arabic_script": "أثر",
+      "ipa": "/ˈɛtɛr/",
+      "simple_roman": "eter",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "In eter dōl-on. = This is a great deed."
+    },
+    {
+      "headword": "et-k",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "et-k"
+        },
+        {
+          "dialect": "K",
+          "form": "ekk"
+        }
+      ],
+      "english": [
+        "urinate"
+      ],
+      "arabic_translation": "tabawwal",
+      "arabic_script": "تبول",
+      "ipa": "/'ɛtk/",
+      "simple_roman": "et-k",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "ed",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ai et-k-ir. = I am urinating."
+    },
+    {
+      "headword": "ettār",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ettār"
+        }
+      ],
+      "english": [
+        "bring"
+      ],
+      "arabic_translation": "ahdara",
+      "arabic_script": "أحضر",
+      "ipa": "/ɛtˈtaːr/",
+      "simple_roman": "ettaar",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "er + tār",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Aman-ka ettār. = Bring the water."
+    },
+    {
+      "headword": "etti",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "etti"
+        }
+      ],
+      "english": [
+        "gall",
+        "bile"
+      ],
+      "arabic_translation": "marara",
+      "arabic_script": "مرارة",
+      "ipa": "/ˈɛtːi/",
+      "simple_roman": "etti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Etti-l in kadi-lo. = The gall is in this bird."
+    },
+    {
+      "headword": "eu",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "eu"
+        },
+        {
+          "dialect": "K",
+          "form": "ew"
+        }
+      ],
+      "english": [
+        "bring information",
+        "report news"
+      ],
+      "arabic_translation": "akhbara",
+      "arabic_script": "أخبر",
+      "ipa": "/ɛu/",
+      "simple_roman": "eu",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Tōd eu-tā-re. = The boy brought information."
+    },
+    {
+      "headword": "ēu",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ēu"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ebbi"
+        }
+      ],
+      "english": [
+        "tail",
+        "hem",
+        "edge"
+      ],
+      "variant_forms": [
+        "eurēj",
+        "eurēj-kōl",
+        "ēu-kōl"
+      ],
+      "usage_examples": [
+        "tenna kádena ēu (the hem of his garment)"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "yiep",
+          "meaning": "tail (Shilluk)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ib",
+          "meaning": "hair of tail (Bago)"
+        }
+      ],
+      "arabic_translation": "dhayl",
+      "arabic_script": "ذيل",
+      "ipa": "/ˈeːu/",
+      "simple_roman": "eeu",
+      "categories": [
+        "animal",
+        "body",
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ai misi-n ēu-ged ā-nal-im. = I see with the tail (corner) of my eye."
+    },
+    {
+      "headword": "ēu",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ēu"
+        }
+      ],
+      "english": [
+        "wash"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "eiō",
+          "meaning": "to wash"
+        }
+      ],
+      "arabic_translation": "ghasala",
+      "arabic_script": "غسل",
+      "ipa": "/ˈeːu/",
+      "simple_roman": "eeu",
+      "categories": [
+        "action",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Hamitic (Coptic)",
+      "is_archaic": false,
+      "example_sentence": "Ai ēu-ri. = I washed."
+    },
+    {
+      "headword": "eua",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "eia"
+        }
+      ],
+      "english": [
+        "bless",
+        "praise"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "i'w",
+          "meaning": "to praise"
+        }
+      ],
+      "arabic_translation": "baraka",
+      "arabic_script": "بارك",
+      "ipa": "/ˈɛua/",
+      "simple_roman": "eua",
+      "categories": [
+        "religion",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "Eia-u. = Praise ye."
+    },
+    {
+      "headword": "ēw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ēw"
+        },
+        {
+          "dialect": "KD",
+          "form": "éw-ir"
+        }
+      ],
+      "english": [
+        "sow",
+        "scatter seed",
+        "plant"
+      ],
+      "variant_forms": [
+        "ew-itti",
+        "ewir-ti"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "we",
+          "meaning": "to sow (Bari)"
+        }
+      ],
+      "arabic_translation": "badhara",
+      "arabic_script": "بذر",
+      "ipa": "/ˈeːw/",
+      "simple_roman": "eew",
+      "categories": [
+        "agriculture",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Kandil-ka ēw-ir. = Plant the seed."
+    },
+    {
+      "headword": "ēwō",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ēwō"
+        }
+      ],
+      "english": [
+        "speak"
+      ],
+      "arabic_translation": "tahaddatha",
+      "arabic_script": "تحدث",
+      "ipa": "/ˈeːwoː/",
+      "simple_roman": "eewoo",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "ē + wē",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ay-ka ēwō. = Speak to me."
+    },
+    {
+      "headword": "ewet-tē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ewet-tē"
+        },
+        {
+          "dialect": "M",
+          "form": "ebet-tē"
+        },
+        {
+          "dialect": "D",
+          "form": "kumate"
+        },
+        {
+          "dialect": "M",
+          "form": "kumat-ē"
+        }
+      ],
+      "english": [
+        "clitoris",
+        "thin red long date"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "aweltō",
+          "meaning": "Tigre cognate"
+        },
+        {
+          "language": "Hamitic",
+          "form": "awiltó",
+          "meaning": "Bilín cognate"
+        }
+      ],
+      "arabic_translation": "bazr",
+      "arabic_script": "بظر",
+      "ipa": "/ɛˈwɛttɛː/",
+      "simple_roman": "ewet-tee",
+      "categories": [
+        "body",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "Ewet-tē tār-in. = The date is ripe."
+    },
+    {
+      "headword": "éw-ir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "éw-ir"
+        }
+      ],
+      "english": [
+        "change",
+        "change money"
+      ],
+      "variant_forms": [
+        "ewír-ti"
+      ],
+      "arabic_translation": "sarrafa",
+      "arabic_script": "صرف",
+      "ipa": "/ˈɛwɪr/",
+      "simple_roman": "ew-ir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Girš-ka éw-ir. = Change the piastre."
+    },
+    {
+      "headword": "ewr-ē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ewr-ē"
+        }
+      ],
+      "english": [
+        "a kid"
+      ],
+      "arabic_translation": "jady",
+      "arabic_script": "جدي",
+      "ipa": "/ɛwˈrɛː/",
+      "simple_roman": "ewr-ee",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "In ewr-ē dōl-on. = This kid is big."
+    },
+    {
+      "headword": "ewri",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ewri"
+        }
+      ],
+      "english": [
+        "friend",
+        "partner"
+      ],
+      "arabic_translation": "sadiq",
+      "arabic_script": "صديق",
+      "ipa": "/ɛwˈri/",
+      "simple_roman": "ewri",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "en + wri",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ter ai-n ewri-lo. = He is my friend."
+    },
+    {
+      "headword": "ey",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ey"
+        }
+      ],
+      "english": [
+        "fill"
+      ],
+      "arabic_translation": "mala'a",
+      "arabic_script": "ملأ",
+      "ipa": "/ɛj/",
+      "simple_roman": "ey",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "eń",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Dūr-ka ey-ar. = Fill the pot."
+    },
+    {
+      "headword": "ēyo",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ēyo"
+        }
+      ],
+      "english": [
+        "yes"
+      ],
+      "arabic_translation": "na'am",
+      "arabic_script": "نعم",
+      "ipa": "/ˈeːjo/",
+      "simple_roman": "eeyo",
+      "categories": [
+        "greeting",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ēyo, ai tār-ri. = Yes, I came."
+    },
+    {
+      "headword": "ezen",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ezen"
+        }
+      ],
+      "english": [
+        "listen"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "azn",
+          "meaning": "permission/ear"
+        }
+      ],
+      "arabic_translation": "sama'a",
+      "arabic_script": "سمع",
+      "ipa": "/ˈɛzɛn/",
+      "simple_roman": "ezen",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Ezen-u! = Listen ye!"
+    }
+  ],
+  "extraction_notes": "Extracted various entries including core vocabulary for nature (ešei), body (ēš, etti, ēu), and agriculture (ēw). Note that 'eweti' refers both to an anatomical part and a type of red date. Arabic loanwords like 'eter' and 'ezen' are clearly identified."
+}

@@ -1,0 +1,416 @@
+{
+  "book_page_number": 109,
+  "letter_section": "k",
+  "entries": [
+    {
+      "headword": "kub",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kub"
+        }
+      ],
+      "english": [
+        "lard"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kibbo",
+          "meaning": "Hausa"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kabbo",
+          "meaning": "Kabyle"
+        }
+      ],
+      "arabic_translation": "شحم",
+      "arabic_script": "شحم",
+      "ipa": "/kub/",
+      "simple_roman": "kub",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kub-ka kalle. = Eat the lard."
+    },
+    {
+      "headword": "kub-ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kub-ō"
+        }
+      ],
+      "english": [
+        "water-jar"
+      ],
+      "arabic_translation": "جرة ماء",
+      "arabic_script": "جرة ماء",
+      "ipa": "/ˈkub.oː/",
+      "simple_roman": "kuboo",
+      "categories": [
+        "house",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kub-ō aman-kan tō-re. = The water-jar is full of water."
+    },
+    {
+      "headword": "kud",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kud"
+        }
+      ],
+      "english": [
+        "be transparent",
+        "be clear",
+        "be calm",
+        "be quiet"
+      ],
+      "variant_forms": [
+        "kude-gir",
+        "kud-ékkir",
+        "kude-r",
+        "kud-ar"
+      ],
+      "usage_examples": [
+        "esi kud-ar dūl wōki kude-sum : there fell a great calm, lit. the water calmed a great calm."
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "ḳđ",
+          "meaning": "sleep"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kudo",
+          "meaning": "be silent (Shilluk)"
+        }
+      ],
+      "arabic_translation": "هادئ",
+      "arabic_script": "هادئ",
+      "ipa": "/kud/",
+      "simple_roman": "kud",
+      "categories": [
+        "nature",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "esi kud-ar dūl wōki kude-sum. = There fell a great calm."
+    },
+    {
+      "headword": "kud",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kud"
+        }
+      ],
+      "english": [
+        "stop",
+        "cork up",
+        "patch up",
+        "insert"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ķid",
+          "meaning": "shut (Somali)"
+        }
+      ],
+      "arabic_translation": "سد",
+      "arabic_script": "سد",
+      "ipa": "/kud/",
+      "simple_roman": "kud",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kub-ō-ka kud. = Cork the jar."
+    },
+    {
+      "headword": "kuda",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kuda"
+        },
+        {
+          "dialect": "KD",
+          "form": "kud-ē"
+        }
+      ],
+      "english": [
+        "enclosure",
+        "zariba"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kódā",
+          "meaning": "Bilin"
+        }
+      ],
+      "arabic_translation": "زريبة",
+      "arabic_script": "زريبة",
+      "ipa": "/ˈku.da/",
+      "simple_roman": "kuda",
+      "categories": [
+        "agriculture",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tī-gū kuda-r bū-n. = The cows are in the zariba."
+    },
+    {
+      "headword": "kūda",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kūda"
+        },
+        {
+          "dialect": "K",
+          "form": "kūdi"
+        }
+      ],
+      "english": [
+        "second wife",
+        "co-wife"
+      ],
+      "variant_forms": [
+        "kūd-ī",
+        "kūd-aň",
+        "kunna-tōd"
+      ],
+      "arabic_translation": "ضرة",
+      "arabic_script": "ضرة",
+      "ipa": "/ˈkuː.da/",
+      "simple_roman": "kuuda",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tar ai-n kūda-na. = She is my co-wife."
+    },
+    {
+      "headword": "kudūd",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kudūd"
+        },
+        {
+          "dialect": "M",
+          "form": "kudūt-tōd"
+        },
+        {
+          "dialect": "K",
+          "form": "kúđum-bül"
+        }
+      ],
+      "english": [
+        "young",
+        "small",
+        "little",
+        "short"
+      ],
+      "usage_examples": [
+        "kudūd-in mōl : the ring finger",
+        "ter ōye kúđum-bül : he is short in the neck"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kudīk",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "صغير",
+      "arabic_script": "صغير",
+      "ipa": "/kuˈduːd/",
+      "simple_roman": "kuduud",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tōd kudūd-wē. = A small boy."
+    },
+    {
+      "headword": "kudyúr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kudyúr"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kujur"
+        }
+      ],
+      "english": [
+        "priest",
+        "priest-king"
+      ],
+      "arabic_translation": "كاهن",
+      "arabic_script": "كاهن",
+      "ipa": "/kudˈjur/",
+      "simple_roman": "kudyur",
+      "categories": [
+        "religion",
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "kudyúr nog-ir bū-n. = The priest stays in the house."
+    },
+    {
+      "headword": "kuf",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kuf"
+        }
+      ],
+      "english": [
+        "be shut",
+        "be closed",
+        "be concealed"
+      ],
+      "variant_forms": [
+        "kúffi-kir",
+        "kúffi"
+      ],
+      "arabic_translation": "مغلق",
+      "arabic_script": "مغلق",
+      "ipa": "/kuf/",
+      "simple_roman": "kuf",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kúffi-kir! = Close it!"
+    },
+    {
+      "headword": "kufūr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kufūr"
+        }
+      ],
+      "english": [
+        "socket of the axle"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kafar",
+          "meaning": "cover"
+        }
+      ],
+      "arabic_translation": "غطاء",
+      "arabic_script": "كفر",
+      "ipa": "/kuˈfuːr/",
+      "simple_roman": "kufuur",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kufūr-ka miši-r tī. = Put the socket on the axle."
+    },
+    {
+      "headword": "kúge-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kúge-d"
+        },
+        {
+          "dialect": "D",
+          "form": "kúgu-d"
+        }
+      ],
+      "english": [
+        "ankle"
+      ],
+      "arabic_translation": "كاحل",
+      "arabic_script": "كاحل",
+      "ipa": "/ˈku.ged/",
+      "simple_roman": "kuged",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "kuňi-d",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai-n kúge-d bā-du-m. = My ankle hurts."
+    },
+    {
+      "headword": "kugū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kugū"
+        }
+      ],
+      "english": [
+        "rain"
+      ],
+      "arabic_translation": "مطر",
+      "arabic_script": "مطر",
+      "ipa": "/kuˈguː/",
+      "simple_roman": "kuguu",
+      "categories": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kugū fū-n. = It is raining."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 109. Note the specific Dairawi/Kordofanian terms like kudyúr (priest) and kugū (rain) which differ significantly from riverine dialects. The word kūda (co-wife) notes a figurative meaning of 'those that can't get on together'."
+}

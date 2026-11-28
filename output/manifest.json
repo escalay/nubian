@@ -1,0 +1,82 @@
+{
+  "generated_at": "2026-11-28T08:55:34+00:00",
+  "sources": {
+    "sambaj": {
+      "short": "Sambaj",
+      "title": "The Nubian Dictionary",
+      "author": "Youssef Sambaj",
+      "dialects": [
+        "KD",
+        "FM"
+      ],
+      "entry_count": 1664,
+      "source_file": "output/sambaj/sambaj_dictionary_v2.json",
+      "exists": true
+    },
+    "satzinger": {
+      "short": "Satzinger",
+      "title": "Short Archaeological Wordlist in English, Sudani Arabic and Nobiin",
+      "author": "Helmut Satzinger",
+      "year": 2018,
+      "dialects": [
+        "FM"
+      ],
+      "entry_count": 241,
+      "source_file": "output/satzinger/satzinger_parsed.json",
+      "exists": true
+    },
+    "proverbs": {
+      "short": "Habbob",
+      "title": "Nubian Proverbs (Fadijja/Mahas)",
+      "author": "Maher Habbob",
+      "year": 2020,
+      "dialects": [
+        "FM"
+      ],
+      "entry_count": 500,
+      "source_file": "output/proverbs/proverbs_parsed.json",
+      "exists": true
+    },
+    "armbruster": {
+      "short": "Armbruster",
+      "title": "Dongolese Nubian: A Lexicon",
+      "author": "C.H. Armbruster",
+      "year": 1965,
+      "dialects": [
+        "D"
+      ],
+      "entry_count": 3436,
+      "source_file": "output/armbruster/parsed/armbruster_parsed.json",
+      "exists": true,
+      "column_image_count": 615,
+      "ocr_column_count": 256,
+      "parsed_page_count": 85,
+      "deterministic_page_count": 85,
+      "llm_continuation_entry_count": 4782,
+      "combined_entry_count": 8218
+    },
+    "murray": {
+      "short": "Murray",
+      "title": "An English-Nubian Comparative Dictionary",
+      "author": "G.W. Murray",
+      "year": 1923,
+      "dialects": [
+        "K",
+        "D",
+        "M",
+        "KD",
+        "KDM",
+        "Dai",
+        "Mid"
+      ],
+      "entry_count": 3517,
+      "page_count": 189,
+      "source_file": "output/murray/llm-canonical/murray_canonical.json",
+      "exists": true
+    }
+  },
+  "artifacts": {
+    "books_file_count": 11,
+    "output_file_count": 2371
+  }
+}

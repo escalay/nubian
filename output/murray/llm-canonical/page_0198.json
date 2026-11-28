@@ -1,0 +1,479 @@
+{
+  "book_page_number": 150,
+  "letter_section": "S",
+  "entries": [
+    {
+      "headword": "sōč",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sōč"
+        }
+      ],
+      "english": [
+        "pull out",
+        "draw a sword",
+        "escape",
+        "be saved",
+        "pass by",
+        "pass by without speaking"
+      ],
+      "variant_forms": [
+        "sōči-bel"
+      ],
+      "arabic_translation": "سحب، استل، نجا",
+      "arabic_script": "سحب / نجا",
+      "ipa": "/soːtʃ/",
+      "simple_roman": "sooch",
+      "categories": [
+        "action",
+        "military"
+      ],
+      "difficulty": "intermediate",
+      "root": "sok-j",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sōči-bel = To escape and be saved."
+    },
+    {
+      "headword": "sōd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sōd"
+        },
+        {
+          "dialect": "KD",
+          "form": "assōd"
+        },
+        {
+          "dialect": "KD",
+          "form": "issōd"
+        },
+        {
+          "dialect": "KD",
+          "form": "tissōd"
+        }
+      ],
+      "english": [
+        "heir",
+        "sister's son"
+      ],
+      "usage_examples": [
+        "assōd, issōd, tissōd: my, thy, his sister's son"
+      ],
+      "arabic_translation": "وريث، ابن الأخت",
+      "arabic_script": "وريث / ابن الأخت",
+      "ipa": "/soːd/",
+      "simple_roman": "sood",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "root": "sew-d",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "assōd wen-in. = My sister's son is coming."
+    },
+    {
+      "headword": "sōg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "sōg"
+        }
+      ],
+      "english": [
+        "companion",
+        "consort",
+        "spouse"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "zawūg",
+          "meaning": "spouse"
+        },
+        {
+          "language": "Arabic",
+          "form": "zūg",
+          "meaning": "husband"
+        }
+      ],
+      "arabic_translation": "زوج، رفيق، قرين",
+      "arabic_script": "زوج / رفيق",
+      "ipa": "/soːɡ/",
+      "simple_roman": "soog",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sōga",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sōga"
+        }
+      ],
+      "english": [
+        "harvest",
+        "produce of the fields"
+      ],
+      "arabic_translation": "حصاد",
+      "arabic_script": "حصاد",
+      "ipa": "/ˈsoː.ɡa/",
+      "simple_roman": "sooga",
+      "categories": [
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sōk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "sōk"
+        }
+      ],
+      "english": [
+        "lift",
+        "raise",
+        "take up",
+        "take on board"
+      ],
+      "variant_forms": [
+        "sōč",
+        "sōkos-sídir",
+        "sōka-kāg",
+        "sōked-dār"
+      ],
+      "usage_examples": [
+        "sōkos-sídir: lift up",
+        "sōka-kāg: bring",
+        "sōked-dār: remove oneself",
+        "sōk-ejjū KD., sōka-ker-kir M.: take away"
+      ],
+      "arabic_translation": "رفع، حمل",
+      "arabic_script": "رفع / حمل",
+      "ipa": "/soːk/",
+      "simple_roman": "sok",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jebel desén sōke-būl. = A very high hill."
+    },
+    {
+      "headword": "sol",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "sol"
+        }
+      ],
+      "english": [
+        "deceive"
+      ],
+      "arabic_translation": "خدع، غش",
+      "arabic_script": "خدع",
+      "ipa": "/sol/",
+      "simple_roman": "sol",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "sōl",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sōl"
+        },
+        {
+          "dialect": "KD",
+          "form": "sōll"
+        },
+        {
+          "dialect": "M",
+          "form": "ōll"
+        }
+      ],
+      "english": [
+        "hang out of",
+        "hang down",
+        "overhang",
+        "swing",
+        "alluvial terrace",
+        "descent",
+        "hang",
+        "crucify",
+        "to hold in suspense"
+      ],
+      "variant_forms": [
+        "sōll-ē",
+        "sōlá-de",
+        "ab-sōláde",
+        "sōll-ir"
+      ],
+      "usage_examples": [
+        "sōlá-de: steep alluvial terrace",
+        "sōll-ē: swing",
+        "bēr-ro sóli-gir: crucify"
+      ],
+      "arabic_translation": "تدلى، علق، صلب",
+      "arabic_script": "تدلى / علق",
+      "ipa": "/soːl/",
+      "simple_roman": "sool",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bēr-ro sōli-gir. = Crucify on the wood."
+    },
+    {
+      "headword": "sōm",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "sōm"
+        }
+      ],
+      "english": [
+        "graze",
+        "scrape past"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sem",
+          "meaning": "graze (Somali)"
+        }
+      ],
+      "arabic_translation": "خدش، مر بمحاذاة",
+      "arabic_script": "خدش",
+      "ipa": "/soːm/",
+      "simple_roman": "soom",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "somat",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "somat"
+        },
+        {
+          "dialect": "K",
+          "form": "sámad"
+        }
+      ],
+      "english": [
+        "bead",
+        "stone amulet"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "somād",
+          "meaning": "bead amulet"
+        }
+      ],
+      "arabic_translation": "تميمة، خرزة حجرية",
+      "arabic_script": "تميمة / خرزة",
+      "ipa": "/ˈso.mat/",
+      "simple_roman": "somat",
+      "categories": [
+        "religion",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "son",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "son"
+        }
+      ],
+      "english": [
+        "play"
+      ],
+      "arabic_translation": "لعب",
+      "arabic_script": "لعب",
+      "ipa": "/son/",
+      "simple_roman": "son",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "soṅg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "soṅg"
+        },
+        {
+          "dialect": "KDM",
+          "form": "šūk"
+        }
+      ],
+      "english": [
+        "wash",
+        "washing"
+      ],
+      "variant_forms": [
+        "soṅgi"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šuguḍ",
+          "meaning": "wash (Beja)"
+        }
+      ],
+      "arabic_translation": "غسل",
+      "arabic_script": "غسل",
+      "ipa": "/soŋ/",
+      "simple_roman": "song",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sōnē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sōnē"
+        },
+        {
+          "dialect": "M",
+          "form": "soini"
+        },
+        {
+          "dialect": "M",
+          "form": "somē"
+        }
+      ],
+      "english": [
+        "white sandstone",
+        "lintel stone"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "soi-t",
+          "meaning": "stone (Masai)"
+        }
+      ],
+      "arabic_translation": "حجر رملي أبيض للعتبات",
+      "arabic_script": "حجر رملي أبيض",
+      "ipa": "/ˈsoː.neː/",
+      "simple_roman": "soonee",
+      "categories": [
+        "nature",
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sōr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sōr"
+        }
+      ],
+      "english": [
+        "writing",
+        "book",
+        "the Koran"
+      ],
+      "arabic_translation": "كتابة، كتاب، القرآن",
+      "arabic_script": "كتابة / كتاب",
+      "ipa": "/soːr/",
+      "simple_roman": "soor",
+      "categories": [
+        "grammar",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sorin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sorin"
+        }
+      ],
+      "english": [
+        "corn",
+        "ear of corn"
+      ],
+      "arabic_translation": "ذرة، سنبلة ذرة",
+      "arabic_script": "ذرة / سنبلة",
+      "ipa": "/ˈso.rin/",
+      "simple_roman": "sorin",
+      "categories": [
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted terms from sōč to sorin on page 150. Several entries deal with religious or biblical contexts (e.g. sōl used in crucifixion and Luke's gospel references). Dialect codes K, M, D, and ON (Old Nubian) were identified. 'S.' in Murray's POS is interpreted as 'noun' (substantive)."
+}

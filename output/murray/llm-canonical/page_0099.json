@@ -1,0 +1,778 @@
+{
+  "book_page_number": 51,
+  "letter_section": "F",
+  "entries": [
+    {
+      "headword": "fasiya",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fasiya"
+        }
+      ],
+      "english": [
+        "water-wagtail"
+      ],
+      "variant_forms": [
+        "absēya"
+      ],
+      "arabic_translation": "ذعرة (طائر)",
+      "arabic_script": "ذعرة",
+      "ipa": "/faˈsij.ja/",
+      "simple_roman": "fasiya",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fássir",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fássir"
+        },
+        {
+          "dialect": "KD",
+          "form": "bássari"
+        }
+      ],
+      "english": [
+        "fresh",
+        "tasteless"
+      ],
+      "arabic_translation": "عذب",
+      "arabic_script": "عذب",
+      "ipa": "/ˈfas.sir/",
+      "simple_roman": "fassir",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "faš",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "faš"
+        }
+      ],
+      "english": [
+        "chicken-louse"
+      ],
+      "variant_forms": [
+        "fisfās"
+      ],
+      "arabic_translation": "برغوث الدجاج",
+      "arabic_script": "برغوث الدجاج",
+      "ipa": "/faʃ/",
+      "simple_roman": "fash",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "faš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "faš"
+        },
+        {
+          "dialect": "K",
+          "form": "faš-e"
+        }
+      ],
+      "english": [
+        "opened",
+        "stretched out",
+        "rolled out",
+        "transverse bars of the pot-carrying wheel of the waterwheel"
+      ],
+      "variant_forms": [
+        "faš-e"
+      ],
+      "arabic_translation": "مفتوح",
+      "arabic_script": "مفتوح",
+      "ipa": "/faʃ/",
+      "simple_roman": "fash",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fašěnō",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "fašěnō"
+        }
+      ],
+      "english": [
+        "south"
+      ],
+      "arabic_translation": "جنوب",
+      "arabic_script": "جنوب",
+      "ipa": "/faˈʃe.noː/",
+      "simple_roman": "fashenoo",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "advanced",
+      "root": "faš",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "fau",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "πασ"
+        },
+        {
+          "dialect": "ON",
+          "form": "πασυ"
+        }
+      ],
+      "english": [
+        "rule",
+        "authority"
+      ],
+      "arabic_translation": "سلطة",
+      "arabic_script": "سلطة",
+      "ipa": "/fau/",
+      "simple_roman": "fau",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "faw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "faw"
+        },
+        {
+          "dialect": "M",
+          "form": "fay"
+        },
+        {
+          "dialect": "M",
+          "form": "fē"
+        },
+        {
+          "dialect": "KD",
+          "form": "bē"
+        }
+      ],
+      "english": [
+        "kill",
+        "slay"
+      ],
+      "variant_forms": [
+        "faw-ir",
+        "faw-ir-īd",
+        "ušin-fay"
+      ],
+      "arabic_translation": "قتل",
+      "arabic_script": "قتل",
+      "ipa": "/faw/",
+      "simple_roman": "faw",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "faya",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "faya"
+        },
+        {
+          "dialect": "M",
+          "form": "feya"
+        },
+        {
+          "dialect": "M",
+          "form": "fa"
+        }
+      ],
+      "english": [
+        "futural prefix"
+      ],
+      "usage_examples": [
+        "Faya-dī-ča 'those about to die'"
+      ],
+      "simple_roman": "faya",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fē"
+        }
+      ],
+      "english": [
+        "die"
+      ],
+      "arabic_translation": "يحتضر / يموت",
+      "arabic_script": "مات",
+      "ipa": "/feː/",
+      "simple_roman": "fee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "faw",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fē"
+        },
+        {
+          "dialect": "M",
+          "form": "fai"
+        }
+      ],
+      "english": [
+        "meat"
+      ],
+      "arabic_translation": "لحم",
+      "arabic_script": "لحم",
+      "ipa": "/feː/",
+      "simple_roman": "fee",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fēd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fēd"
+        },
+        {
+          "dialect": "K",
+          "form": "fēs"
+        }
+      ],
+      "english": [
+        "pick"
+      ],
+      "variant_forms": [
+        "fēs"
+      ],
+      "usage_examples": [
+        "ai košmar-ka fa-fēdi-ri I will pick cotton."
+      ],
+      "arabic_translation": "يقطف",
+      "arabic_script": "قطف",
+      "ipa": "/feːd/",
+      "simple_roman": "feed",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fedd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fedd"
+        },
+        {
+          "dialect": "M",
+          "form": "fen-d"
+        }
+      ],
+      "english": [
+        "beg",
+        "ask"
+      ],
+      "variant_forms": [
+        "feddińg",
+        "feddińg-ārē",
+        "feddińgin-kir"
+      ],
+      "arabic_translation": "شحذ / تسول",
+      "arabic_script": "تسول",
+      "ipa": "/fedd/",
+      "simple_roman": "fedd",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fedeg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fedeg"
+        }
+      ],
+      "english": [
+        "come unstitched"
+      ],
+      "usage_examples": [
+        "fedeg-bū come unstitched"
+      ],
+      "arabic_translation": "انفك الخياطة",
+      "arabic_script": "انفك",
+      "ipa": "/ˈfe.deg/",
+      "simple_roman": "fedeg",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fōi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fōi"
+        },
+        {
+          "dialect": "D",
+          "form": "bē-r"
+        }
+      ],
+      "english": [
+        "rise",
+        "grow"
+      ],
+      "arabic_translation": "بزغ / نما",
+      "arabic_script": "بزغ / نما",
+      "ipa": "/foːi/",
+      "simple_roman": "fooi",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fōi",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fōi"
+        }
+      ],
+      "english": [
+        "loosen",
+        "untie"
+      ],
+      "variant_forms": [
+        "bēu"
+      ],
+      "arabic_translation": "فك",
+      "arabic_script": "فك",
+      "ipa": "/foːi/",
+      "simple_roman": "fooi",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fōl-atti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "fōl-atti"
+        }
+      ],
+      "english": [
+        "adulterer"
+      ],
+      "variant_forms": [
+        "fōlatti-kanē"
+      ],
+      "arabic_translation": "زانٍ",
+      "arabic_script": "زانٍ",
+      "ipa": "/ˈfoːl.at.ti/",
+      "simple_roman": "fool-atti",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "feli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "feli"
+        },
+        {
+          "dialect": "M",
+          "form": "fil-ē"
+        }
+      ],
+      "english": [
+        "onion"
+      ],
+      "arabic_translation": "بصل",
+      "arabic_script": "بصل",
+      "ipa": "/ˈfe.li/",
+      "simple_roman": "feli",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fēn-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fēn-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "fétti"
+        },
+        {
+          "dialect": "ON",
+          "form": "πεντι"
+        }
+      ],
+      "english": [
+        "date",
+        "date-palm"
+      ],
+      "arabic_translation": "بلح / نخلة",
+      "arabic_script": "بلح",
+      "ipa": "/ˈfeːn.ti/",
+      "simple_roman": "feenti",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "feń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "feń"
+        },
+        {
+          "dialect": "KD",
+          "form": "fań"
+        }
+      ],
+      "english": [
+        "be hungry"
+      ],
+      "arabic_translation": "يجوع",
+      "arabic_script": "جاع",
+      "ipa": "/feɲ/",
+      "simple_roman": "feny",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ferrāj",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ferrāj"
+        }
+      ],
+      "english": [
+        "wooden axle of a mill"
+      ],
+      "usage_examples": [
+        "jū-n ferrāj"
+      ],
+      "arabic_translation": "محور خشبي للطاحونة",
+      "arabic_script": "حمور",
+      "ipa": "/ferˈraːdʒ/",
+      "simple_roman": "ferraj",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "ferri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ferri"
+        },
+        {
+          "dialect": "D",
+          "form": "bérri"
+        }
+      ],
+      "english": [
+        "a fish",
+        "Tilapia nilotica"
+      ],
+      "arabic_translation": "سمك البلطي النيلي",
+      "arabic_script": "بلطي",
+      "ipa": "/ˈfer.ri/",
+      "simple_roman": "ferri",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fer-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "fer-ti"
+        }
+      ],
+      "english": [
+        "entrails",
+        "intestines"
+      ],
+      "arabic_translation": "أمعاء / فضلات",
+      "arabic_script": "أمعاء",
+      "ipa": "/ˈfer.ti/",
+      "simple_roman": "ferti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fes",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "πεc"
+        }
+      ],
+      "english": [
+        "say"
+      ],
+      "arabic_translation": "يقول",
+      "arabic_script": "قال",
+      "ipa": "/fes/",
+      "simple_roman": "fes",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "fēs",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fēs"
+        },
+        {
+          "dialect": "DM",
+          "form": "bēs"
+        },
+        {
+          "dialect": "M",
+          "form": "fēd"
+        },
+        {
+          "dialect": "M",
+          "form": "fēt"
+        }
+      ],
+      "english": [
+        "unravel",
+        "comb"
+      ],
+      "variant_forms": [
+        "fes-ir"
+      ],
+      "arabic_translation": "يسرح / يمشط",
+      "arabic_script": "مشط",
+      "ipa": "/feːs/",
+      "simple_roman": "fees",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fešš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "πεψψ"
+        }
+      ],
+      "english": [
+        "judge"
+      ],
+      "arabic_translation": "يحكم / قاضي",
+      "arabic_script": "حكم",
+      "ipa": "/feʃʃ/",
+      "simple_roman": "feshsh",
+      "categories": [
+        "action",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "fett-el",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fett-el"
+        }
+      ],
+      "english": [
+        "saucer-shaped"
+      ],
+      "ipa": "/ˈfet.tel/",
+      "simple_roman": "fettel",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fétti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fétti"
+        },
+        {
+          "dialect": "K",
+          "form": "fēn-ti"
+        },
+        {
+          "dialect": "D",
+          "form": "bēn-ti"
+        }
+      ],
+      "english": [
+        "date",
+        "date-palm"
+      ],
+      "arabic_translation": "تمر",
+      "arabic_script": "بلح",
+      "ipa": "/ˈfet.ti/",
+      "simple_roman": "fetti",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 51 continues the 'f' section, which often features forms that correspond to 'b' in Dongolawi/Kenzi (e.g., feti vs benti). Special attention paid to the Old Nubian (ON) examples preserved in Coptic-derived script."
+}

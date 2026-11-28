@@ -1,0 +1,866 @@
+{
+  "page_number": 125,
+  "total_entries": 33,
+  "entries": [
+    {
+      "headword": "í(n)-",
+      "headword_simple": "i(n)",
+      "pos": "adj.",
+      "english": [
+        "this",
+        "these"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "íw˘wél",
+          "english": "this (your, pl.) dog"
+        },
+        {
+          "nubian": "íw˘wέlɩ",
+          "english": "these (your, pl.) dogs"
+        },
+        {
+          "nubian": "ín˘zábɩd˘",
+          "english": "this (your, pl.) officer"
+        },
+        {
+          "nubian": "íz˘zábɩd˘",
+          "english": "this (your, pl.) officer"
+        }
+      ],
+      "arabic_translation": "هذا",
+      "arabic_script": "هذا",
+      "ipa": "i(n)",
+      "categories": [
+        "demonstrative",
+        "determiner"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 125
+    },
+    {
+      "headword": "ín-do˘",
+      "headword_simple": "in-do",
+      "pos": "adv.",
+      "english": [
+        "on this",
+        "in this",
+        "to this",
+        "here",
+        "there (near)",
+        "hither"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "índ˘ágĭn˘",
+          "english": "(s)he (it) sits (lives, etc.) here"
+        },
+        {
+          "nubian": "έkkεn˘índ˘εgó˘",
+          "english": "(s)he (it) was here (just) now"
+        },
+        {
+          "nubian": "índo˘tá˘",
+          "english": "come here"
+        },
+        {
+          "nubian": "índ˘έtta˘",
+          "english": "bring him (her, it, them) here"
+        },
+        {
+          "nubian": "tεr˘índon˘",
+          "english": "(s)he (it) is here"
+        },
+        {
+          "nubian": "kám˘índón˘",
+          "english": "the camel is here"
+        },
+        {
+          "nubian": "aî˘índó!",
+          "english": "here I am!"
+        },
+        {
+          "nubian": "índo˘aî!",
+          "english": "I'm here!"
+        },
+        {
+          "nubian": "tέr˘índorέ?",
+          "english": "is (s)he (it) here?"
+        },
+        {
+          "nubian": "índómunun˘",
+          "english": "(s)he (it) isn't here"
+        },
+        {
+          "nubian": "kál˘índorέ?",
+          "english": "is the food here?"
+        }
+      ],
+      "arabic_translation": "هنا",
+      "arabic_script": "هنا",
+      "ipa": "/in.doː/",
+      "categories": [
+        "adverb",
+        "locative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 125
+    },
+    {
+      "headword": "indón-d(1)˘",
+      "headword_simple": "indon-d",
+      "pos": "adj.",
+      "english": [
+        "appertaining to here",
+        "of this place"
+      ],
+      "verb_forms": {},
+      "arabic_translation": "من هذا المكان",
+      "arabic_script": "محلي",
+      "ipa": "/in.don.d/",
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 125
+    },
+    {
+      "headword": "ín-do-tŏn˘",
+      "headword_simple": "in-do-ton",
+      "pos": "adv.",
+      "english": [
+        "from this",
+        "from here",
+        "hence"
+      ],
+      "verb_forms": {},
+      "arabic_translation": "من هنا",
+      "arabic_script": "من هنا",
+      "ipa": "/in.do.ton/",
+      "categories": [
+        "adverb",
+        "preposition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 125
+    },
+    {
+      "headword": "íng-εd˘",
+      "headword_simple": "ing-ed",
+      "pos": "adv.",
+      "english": [
+        "by this",
+        "with this",
+        "at this",
+        "in this way",
+        "thus",
+        "so"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "sεrēgɩrúskur, íngέ!",
+          "english": "put it properly, like that!"
+        },
+        {
+          "nubian": "íngέmmunun, tέkkέ!",
+          "english": "not like that, like that! (showing)"
+        },
+        {
+          "nubian": "án˘dárub˘íngέ˘",
+          "english": "my (our) road is in this direction"
+        },
+        {
+          "nubian": "kóle˘mám˘márrotŏn˘íngέ˘",
+          "english": "the water-wheel (irrigable estate) is on this side of that village"
+        }
+      ],
+      "arabic_translation": "بهذا الشكل، هكذا",
+      "arabic_script": "هكذا",
+      "ipa": "/in.gɛd/",
+      "categories": [
+        "adverb",
+        "instrumental"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 125
+    },
+    {
+      "headword": "nín-d(1)˘",
+      "headword_simple": "nin-d",
+      "pos": "adj.",
+      "english": [
+        "appertaining to this",
+        "of this"
+      ],
+      "verb_forms": {},
+      "arabic_translation": "خاص بهذا",
+      "arabic_script": "خاص بهذا",
+      "ipa": "/nin.d/",
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 125
+    },
+    {
+      "headword": "ngún-d(1)˘",
+      "headword_simple": "ngun-d",
+      "pos": "adj.",
+      "english": [
+        "appertaining to these",
+        "of these"
+      ],
+      "verb_forms": {},
+      "arabic_translation": "عائد لهذه الأشياء",
+      "arabic_script": "خاص بهؤلاء",
+      "ipa": "/ŋun.d/",
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 125
+    },
+    {
+      "headword": "íŋk-ε˘",
+      "headword_simple": "inke",
+      "pos": "adv.",
+      "english": [
+        "in this manner",
+        "like this",
+        "in this position",
+        "so",
+        "thus"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "tεr˘íŋkε˘wεgó˘",
+          "english": "(s)he said so"
+        },
+        {
+          "nubian": "íŋg˘íŋk˘uskúrkori˘",
+          "english": "I (have) put this like this"
+        },
+        {
+          "nubian": "íŋkε˘bán˘",
+          "english": "let him (her, it) be so"
+        }
+      ],
+      "arabic_translation": "بهذه الطريقة، هكذا",
+      "arabic_script": "بذلك المنوال",
+      "ipa": "/iŋ.kɛ/",
+      "categories": [
+        "adverb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 125
+    },
+    {
+      "headword": "íŋke˘",
+      "headword_simple": "inke",
+      "english": [
+        "in this way",
+        "in this direction",
+        "like this",
+        "like that"
+      ],
+      "verb_forms": {
+        "present": "íŋke"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íŋk˘âukattigō",
+          "english": "it was (has been) done in this (that) way."
+        },
+        {
+          "nubian": "íŋke˘kannén˘íŋk˘óŋgon",
+          "english": "in this direction is north and in that is south."
+        },
+        {
+          "nubian": "ter˘íŋkémunun",
+          "english": "it's not so ((s)he's not like that)."
+        },
+        {
+          "nubian": "íŋkémunan",
+          "english": "they're not like that (...in that position, etc.)."
+        }
+      ],
+      "arabic_translation": "هكذا، بهذا الشكل",
+      "categories": [
+        "adverbs",
+        "demonstratives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "íŋk-eg˘, -gi˘",
+      "headword_simple": "ink-eg",
+      "grammar_refs": [
+        "§§4412-13",
+        "5983"
+      ],
+      "english": [
+        "like that",
+        "this way"
+      ],
+      "object_form": "-gi˘",
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘íŋk˘âumewwé",
+          "english": "don't (pl.) behave like that."
+        },
+        {
+          "nubian": "íŋket˘tókkon˘âumewwé",
+          "english": "don't (pl.) behave like that."
+        },
+        {
+          "nubian": "íŋkek˘kinnégi!",
+          "english": "come (move it, etc.) a little this way! (in this direction!)."
+        },
+        {
+          "nubian": "X. serēgiraū, íŋké",
+          "english": "do it properly, like this."
+        },
+        {
+          "nubian": "X. ıŋkémmunun, tékkēl",
+          "english": "not like that, like that! (showing)."
+        }
+      ],
+      "arabic_translation": "بهذه الطريقة",
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "íŋkene˘",
+      "headword_simple": "inkene",
+      "pos": "adv.",
+      "english": [
+        "now",
+        "just now"
+      ],
+      "verb_forms": {
+        "present": "ékkɛnɛ"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íŋkene˘",
+          "english": "now, just now (of the present or immediate past or future)."
+        }
+      ],
+      "arabic_translation": "الآن، للتو",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "íŋkeneɡ˘",
+      "headword_simple": "inkeneg",
+      "pos": "adv.",
+      "english": [
+        "now",
+        "just now"
+      ],
+      "verb_forms": {
+        "present": "íŋkeneɡ"
+      },
+      "usage_examples": [],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "íŋ-kırı˘",
+      "headword_simple": "in-kiri",
+      "pos": "adj.",
+      "english": [
+        "resembling this",
+        "like this",
+        "of this kind"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "ıŋgu-kırı˘",
+      "headword_simple": "ingukiri",
+      "pos": "adj.",
+      "english": [
+        "resembling these",
+        "like these"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "ıníndı-kırı˘",
+      "headword_simple": "inindi-kiri",
+      "pos": "adj.",
+      "english": [
+        "like that appertaining to this",
+        "like this one's"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "ıŋgúndı-kırı˘",
+      "headword_simple": "ingundi-kiri",
+      "pos": "adj.",
+      "english": [
+        "like that appertaining to these"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "ınındínčı-kırı˘",
+      "headword_simple": "inindinci-kiri",
+      "pos": "adj.",
+      "english": [
+        "like those appertaining to this"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "ıŋgundínčı-kırı˘",
+      "headword_simple": "ingundinci-kiri",
+      "pos": "adj.",
+      "english": [
+        "like those appertaining to these"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "ıŋ-kótt(ı)˘",
+      "headword_simple": "in-kotti",
+      "pos": "dem. pron.",
+      "english": [
+        "as much as this",
+        "so much",
+        "so many"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ıŋkóttıɡ˘étta",
+          "english": "bring as much as this."
+        }
+      ],
+      "categories": [
+        "quantity",
+        "demonstratives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "ıŋkótt-ēr˘",
+      "headword_simple": "inkott-er",
+      "pos": "indef. dem. pron.",
+      "english": [
+        "about as much as this",
+        "about so much"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ıŋkóttēɡ˘étta",
+          "english": "bring (about) as much as this."
+        },
+        {
+          "nubian": "ter˘mén˘ıŋkóttēɡ˘ettáɡō?",
+          "english": "why did (s)he bring so much?"
+        },
+        {
+          "nubian": "ıŋkóttērré?",
+          "english": "is it so much?"
+        },
+        {
+          "nubian": "ter˘ıŋkóttērun",
+          "english": "it's as much as this."
+        }
+      ],
+      "categories": [
+        "quantity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "índ˘",
+      "headword_simple": "ind",
+      "grammar_refs": [
+        "§1122"
+      ],
+      "english": [
+        "here"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "índa˘",
+      "headword_simple": "inda",
+      "english": [
+        "your home"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ındán!",
+          "english": "go home!"
+        }
+      ],
+      "arabic_translation": "منزلك",
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 125
+    },
+    {
+      "headword": "indándi",
+      "headword_simple": "indandi",
+      "pos": "phrase",
+      "english": [
+        "I go to your home and"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "indáwwe! go (pl.) home! s.v. dá˘ home.",
+          "english": "go home! (plural)"
+        }
+      ],
+      "arabic_translation": "أنا ذاهب إلى منزله",
+      "arabic_script": "أنا ذاهب إلى منزلك و",
+      "categories": [
+        "grammar",
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 125
+    },
+    {
+      "headword": "índ(1)˘",
+      "headword_simple": "ind",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2302"
+      ],
+      "english": [
+        "my mother"
+      ],
+      "object_form": "índig˘, -digi˘",
+      "usage_examples": [
+        {
+          "nubian": "tínness˘índí (§939)",
+          "english": "his (her) sister is my mother."
+        },
+        {
+          "nubian": "índinarton˘néukori˘",
+          "english": "I (have) inherited it from my mother."
+        }
+      ],
+      "etymology": "[RSN, §129]",
+      "arabic_translation": "أمي",
+      "arabic_script": "أمي",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 125
+    },
+    {
+      "headword": "índikeɡid˘",
+      "headword_simple": "indikegid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462"
+      ],
+      "english": [
+        "my mother's sister",
+        "my maternal aunt"
+      ],
+      "object_form": "índikeɡidk(1)˘, -ítk(1)˘, -ítt(1)˘, -ki˘, -ti˘",
+      "plural_form": "índikeɡidı",
+      "arabic_translation": "خالتي",
+      "arabic_script": "خالتي",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 125
+    },
+    {
+      "headword": "índikeɡim˘búru˘",
+      "headword_simple": "indikegimburu",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1532",
+        "§4812"
+      ],
+      "english": [
+        "my mother's sister's daughter"
+      ],
+      "arabic_translation": "ابنة خالتي",
+      "arabic_script": "بنت خالتي",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 125
+    },
+    {
+      "headword": "índikeɡin˘tǒd˘",
+      "headword_simple": "indikegintod",
+      "pos": "n.",
+      "english": [
+        "my mother's sister's son"
+      ],
+      "arabic_translation": "ابن خالتي",
+      "arabic_script": "ابن خالتي",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 125
+    },
+    {
+      "headword": "indín-d(1)˘",
+      "headword_simple": "indin-d",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2545 ff."
+      ],
+      "english": [
+        "appertaining to my mother",
+        "my mother's"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúnɡ˘indínd(1)˘",
+          "english": "my mother's money."
+        }
+      ],
+      "arabic_translation": "حق والدتي",
+      "arabic_script": "خاص بأمي",
+      "categories": [
+        "grammar",
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 125
+    },
+    {
+      "headword": "índ(1)˘",
+      "headword_simple": "ind",
+      "pos": "v.t.",
+      "english": [
+        "lift",
+        "take up",
+        "pick up",
+        "take away",
+        "remove"
+      ],
+      "verb_forms": {
+        "present": "âı˘índiri˘, er˘índin˘ (-dǐn˘, -díñ˘ )向 future: âı˘bíndiri˘； perf. âı˘índigorı˘ (N. -ıko-, -ıho-).； imperat. índi!, pl. índiwe! (-wél).； subj. past âı˘índisı˘ (-su˘)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "tér˘dúlɡ˘índiɡó, âı˘kıññarıs˘sandúɡır˘undúkkori˘",
+          "english": "he took away the big one(s) and I (have) put the small ones into the box."
+        }
+      ],
+      "etymology": "[< √in- rise (§4533)+-d caus., so cause to rise §2865; RSN, §129]",
+      "arabic_translation": "شال / رفع",
+      "arabic_script": "رفع / أخذ",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 125
+    },
+    {
+      "headword": "índar",
+      "headword_simple": "indar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2200ff.",
+        "§2256ff."
+      ],
+      "english": [
+        "lifting"
+      ],
+      "arabic_translation": "عملية الرفع",
+      "arabic_script": "الرفع",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 125
+    },
+    {
+      "headword": "índı-bǔ-",
+      "headword_simple": "indi-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931 β"
+      ],
+      "english": [
+        "be in a lifted state or condition"
+      ],
+      "arabic_translation": "مرفوع",
+      "arabic_script": "في حالة مرفوعة",
+      "categories": [
+        "actions",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 125
+    },
+    {
+      "headword": "indır-ε-nóɡ-bǔ-",
+      "headword_simple": "indir-e-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to lift"
+      ],
+      "arabic_translation": "ماشي يرفع",
+      "arabic_script": "في الطريق ليقوم بالرفع",
+      "categories": [
+        "actions",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 125
+    },
+    {
+      "headword": "indεb-bítt(1)",
+      "headword_simple": "indeb-bitt",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4169 ff.",
+        "§4176-8"
+      ],
+      "english": [
+        "pick up after lifting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ím˘málleš˘šıbírk˘indεbbíttiri˘",
+          "english": "I (shall, will) [cut off]"
+        }
+      ],
+      "arabic_translation": "التقط بعد الرفع",
+      "arabic_script": "التقط بعد الرفع",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 125
+    }
+  ]
+}

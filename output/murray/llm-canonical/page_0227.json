@@ -1,0 +1,672 @@
+{
+  "book_page_number": 179,
+  "letter_section": "urād—uru",
+  "entries": [
+    {
+      "headword": "urād",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "urād"
+        }
+      ],
+      "english": [
+        "small",
+        "short"
+      ],
+      "variant_forms": [
+        "ur-tina"
+      ],
+      "arabic_translation": "ṣaghīr / qaṣīr",
+      "arabic_script": "صغير / قصير",
+      "ipa": "/uˈraːd/",
+      "simple_roman": "uraad",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úrag",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "úrag"
+        }
+      ],
+      "english": [
+        "beginning"
+      ],
+      "usage_examples": [
+        "uragi, urági-l before",
+        "urág-íddo at the beginning"
+      ],
+      "arabic_translation": "bidāya",
+      "arabic_script": "بداية",
+      "ipa": "/ˈu.rag/",
+      "simple_roman": "urag",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urb",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "urb"
+        }
+      ],
+      "english": [
+        "be broken into",
+        "pierced",
+        "hole",
+        "opening"
+      ],
+      "variant_forms": [
+        "urb-an become broken into",
+        "urb-ur, urb-ir v.t. bore, pierce",
+        "urb-ur, urb-ir s. hole, opening"
+      ],
+      "arabic_translation": "thaqaba / kharaqa",
+      "arabic_script": "ثقب / خرق",
+      "ipa": "/urb/",
+      "simple_roman": "urb",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urči",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "urči"
+        }
+      ],
+      "english": [
+        "water"
+      ],
+      "arabic_translation": "mā'",
+      "arabic_script": "ماء",
+      "ipa": "/ˈur.tʃi/",
+      "simple_roman": "urchi",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "root": "aman",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ur-di",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ur-di"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kur-du"
+        }
+      ],
+      "english": [
+        "sorghum",
+        "dura"
+      ],
+      "arabic_translation": "dhurra",
+      "arabic_script": "ذرة",
+      "ipa": "/ˈur.di/",
+      "simple_roman": "urdi",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urdi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "urdi"
+        }
+      ],
+      "english": [
+        "goods",
+        "property"
+      ],
+      "arabic_translation": "mumtalakāt",
+      "arabic_script": "ممتلكات",
+      "ipa": "/ˈur.di/",
+      "simple_roman": "urdi",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "root": "urte",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "uré",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "uré"
+        }
+      ],
+      "english": [
+        "dumb"
+      ],
+      "arabic_translation": "'abkam",
+      "arabic_script": "أبكم",
+      "ipa": "/uˈre/",
+      "simple_roman": "ure",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urgab",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "urgab"
+        }
+      ],
+      "english": [
+        "women's girdle"
+      ],
+      "arabic_translation": "ḥizām",
+      "arabic_script": "حزام",
+      "ipa": "/ˈur.gab/",
+      "simple_roman": "urgab",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ūri",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ūri"
+        }
+      ],
+      "english": [
+        "devil"
+      ],
+      "arabic_translation": "shayṭān",
+      "arabic_script": "شيطان",
+      "ipa": "/ˈuː.ri/",
+      "simple_roman": "uuri",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urj",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "urj"
+        },
+        {
+          "dialect": "K",
+          "form": "úruj"
+        }
+      ],
+      "english": [
+        "Acacia gummifera"
+      ],
+      "arabic_translation": "sanṭ",
+      "arabic_script": "سنط",
+      "ipa": "/urj/",
+      "simple_roman": "urj",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "urj"
+        }
+      ],
+      "english": [
+        "naked"
+      ],
+      "variant_forms": [
+        "urja-fī naked"
+      ],
+      "arabic_translation": "ārin",
+      "arabic_script": "عارٍ",
+      "ipa": "/urj/",
+      "simple_roman": "urj",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "urm"
+        }
+      ],
+      "english": [
+        "fight"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "rem",
+          "meaning": "slay"
+        },
+        {
+          "language": "Bari",
+          "form": "rem-bu",
+          "meaning": "slay"
+        }
+      ],
+      "arabic_translation": "qātala",
+      "arabic_script": "قاتل",
+      "ipa": "/urm/",
+      "simple_roman": "urm",
+      "categories": [
+        "action",
+        "military"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urmi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "urmi"
+        }
+      ],
+      "english": [
+        "cheek"
+      ],
+      "arabic_translation": "khadd",
+      "arabic_script": "خد",
+      "ipa": "/ˈur.mi/",
+      "simple_roman": "urmi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urmū-d",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "urmū-d"
+        }
+      ],
+      "english": [
+        "blackness",
+        "soot",
+        "woe"
+      ],
+      "usage_examples": [
+        "urmūd end-um woe unto thee!"
+      ],
+      "arabic_translation": "sawād / sukhām",
+      "arabic_script": "سواد / سخام",
+      "ipa": "/urˈmuːd/",
+      "simple_roman": "urmuud",
+      "categories": [
+        "color",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "uru-m",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urnoi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "urnoi"
+        }
+      ],
+      "english": [
+        "struts supporting the platform of a water-wheel"
+      ],
+      "arabic_translation": "di'āmāt as-sāqiya",
+      "arabic_script": "دعامات الساقية",
+      "ipa": "/ˈur.noi/",
+      "simple_roman": "urnoi",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urňul",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "urňul"
+        }
+      ],
+      "english": [
+        "autumn"
+      ],
+      "arabic_translation": "kharīf",
+      "arabic_script": "خريف",
+      "ipa": "/ˈur.nyul/",
+      "simple_roman": "urnyul",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "urr"
+        },
+        {
+          "dialect": "KD",
+          "form": "ul"
+        }
+      ],
+      "english": [
+        "shine",
+        "blaze"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Af. ur",
+          "meaning": "set on fire"
+        },
+        {
+          "language": "Bari",
+          "form": "yur",
+          "meaning": "set on fire"
+        }
+      ],
+      "arabic_translation": "saṭa'a / tawahhaja",
+      "arabic_script": "سطع / توهج",
+      "ipa": "/urr/",
+      "simple_roman": "urr",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úrre",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "úrre"
+        },
+        {
+          "dialect": "M",
+          "form": "orr-ē"
+        }
+      ],
+      "english": [
+        "pod",
+        "pea"
+      ],
+      "arabic_translation": "qarn / bisilla",
+      "arabic_script": "قرن / بسلة",
+      "ipa": "/ˈur.re/",
+      "simple_roman": "urre",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urse",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "urse"
+        },
+        {
+          "dialect": "M",
+          "form": "ursi"
+        }
+      ],
+      "english": [
+        "root"
+      ],
+      "arabic_translation": "jidhr",
+      "arabic_script": "جذر",
+      "ipa": "/ˈur.se/",
+      "simple_roman": "urse",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "ūsur",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úrte",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "úrte"
+        },
+        {
+          "dialect": "M",
+          "form": "úrti"
+        }
+      ],
+      "english": [
+        "thing",
+        "affair",
+        "goods",
+        "property"
+      ],
+      "usage_examples": [
+        "úrti wēi mulē-l nad-on M. some fell by the wayside",
+        "tal-log úrti dīyi dār-in nogo M. for he had great possessions",
+        "an úrti-n urt-é wēr K. one of my possessions"
+      ],
+      "arabic_translation": "shay'",
+      "arabic_script": "شيء",
+      "ipa": "/ˈur.te/",
+      "simple_roman": "urte",
+      "categories": [
+        "grammar",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úrti",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "úrti"
+        }
+      ],
+      "english": [
+        "sheep",
+        "cattle"
+      ],
+      "arabic_translation": "māshiya",
+      "arabic_script": "ماشية",
+      "ipa": "/ˈur.ti/",
+      "simple_roman": "urti",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urti",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "urti"
+        }
+      ],
+      "english": [
+        "kettle"
+      ],
+      "arabic_translation": "ghallāya",
+      "arabic_script": "غلاية",
+      "ipa": "/ˈur.ti/",
+      "simple_roman": "urti",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ur-tina",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ur-tina"
+        },
+        {
+          "dialect": "K",
+          "form": "ur-túnna"
+        },
+        {
+          "dialect": "K",
+          "form": "ur-tóna"
+        }
+      ],
+      "english": [
+        "small",
+        "short",
+        "short of stature"
+      ],
+      "variant_forms": [
+        "urtin-an D., urtun-an K. grow short, diminish",
+        "urtina-kir v.t. diminish, lessen"
+      ],
+      "arabic_translation": "ṣaghīr / qaṣīr al-qāma",
+      "arabic_script": "صغير / قصير القامة",
+      "ipa": "/urˈti.na/",
+      "simple_roman": "urtina",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "uru",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "uru"
+        }
+      ],
+      "english": [
+        "chin"
+      ],
+      "arabic_translation": "dhakn",
+      "arabic_script": "ذقن",
+      "ipa": "/ˈu.ru/",
+      "simple_roman": "uru",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted tokens from page 179 including several Midob and Dairawi dialect words. 'urñul' represents the autumn season in Midob. The entries for 'urte' and 'urti' contain several distinct meanings (property vs cattle vs kettle) across dialects."
+}

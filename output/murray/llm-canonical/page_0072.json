@@ -1,0 +1,680 @@
+{
+  "book_page_number": 24,
+  "letter_section": "B",
+  "entries": [
+    {
+      "headword": "bĕr-tōd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "bĕr-tōd"
+        }
+      ],
+      "english": [
+        "cloves",
+        "spice"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "barbare",
+          "meaning": "pepper"
+        },
+        {
+          "language": "Hamitic",
+          "form": "barbarē",
+          "meaning": "pepper"
+        }
+      ],
+      "arabic_translation": "qaranful",
+      "arabic_script": "قرنفل",
+      "ipa": "/bɛrˈtoːd/",
+      "simple_roman": "bertod",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Amharic/Ge'ez",
+      "is_archaic": false,
+      "example_sentence": "bĕr-tōd ti-kin-ir. = There are cloves in the tea."
+    },
+    {
+      "headword": "bes",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bes"
+        }
+      ],
+      "english": [
+        "brother"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "bīsā",
+          "meaning": "companion/brother (Barea)"
+        }
+      ],
+      "arabic_translation": "akh",
+      "arabic_script": "أخ",
+      "ipa": "/bes/",
+      "simple_roman": "bes",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai-n bes kōn-ir. = My brother is at the river."
+    },
+    {
+      "headword": "bēs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "bēs"
+        },
+        {
+          "dialect": "KM",
+          "form": "fēs"
+        }
+      ],
+      "english": [
+        "comb"
+      ],
+      "variant_forms": [
+        "bēs-ir (s. comb)"
+      ],
+      "arabic_translation": "mashata",
+      "arabic_script": "مشط",
+      "ipa": "/beːs/",
+      "simple_roman": "bees",
+      "categories": [
+        "action",
+        "human"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai dill-i bēs-ir. = I comb the hair."
+    },
+    {
+      "headword": "bēs-ir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bēs-ir"
+        },
+        {
+          "dialect": "D",
+          "form": "bēš-ē"
+        }
+      ],
+      "english": [
+        "horse-dung"
+      ],
+      "arabic_translation": "rawth al-khayl",
+      "arabic_script": "روث الخيل",
+      "ipa": "/ˈbeːs.ir/",
+      "simple_roman": "beesir",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "beš-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "beš-ē"
+        }
+      ],
+      "english": [
+        "bee-hive"
+      ],
+      "arabic_translation": "khaliyyat nahl",
+      "arabic_script": "خلية نحل",
+      "ipa": "/beˈʃeː/",
+      "simple_roman": "beshe",
+      "categories": [
+        "animal",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "beši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "beši"
+        },
+        {
+          "dialect": "M",
+          "form": "feš-ē"
+        }
+      ],
+      "english": [
+        "pots of a waterwheel"
+      ],
+      "arabic_translation": "qawadis al-saqiya",
+      "arabic_script": "قواديس الساقية",
+      "ipa": "/ˈbe.ʃi/",
+      "simple_roman": "beshi",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "b-eštin",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "b-eštin"
+        }
+      ],
+      "english": [
+        "handle shamefully",
+        "abuse"
+      ],
+      "usage_examples": [
+        "Luke xx. 11, will handle shamefully."
+      ],
+      "arabic_translation": "yashtumu",
+      "arabic_script": "يشتم",
+      "simple_roman": "beshtin",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "šatam",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": true
+    },
+    {
+      "headword": "bet-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bet-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "betēi"
+        }
+      ],
+      "english": [
+        "catch"
+      ],
+      "arabic_translation": "yumsiku",
+      "arabic_script": "يمسك",
+      "ipa": "/beˈteː/",
+      "simple_roman": "betee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bētti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bētti"
+        },
+        {
+          "dialect": "D",
+          "form": "bēn-ti"
+        }
+      ],
+      "english": [
+        "date",
+        "date-palm"
+      ],
+      "variant_forms": [
+        "bētti-n arō (core)",
+        "b.-n assi-cī (leaves round stem)",
+        "b.-n awīrte (fronds)",
+        "b.-n bulās (prickles)",
+        "b.-n ērti (twigs)",
+        "b.-n galūb (marrow)",
+        "b.-n gūl (core)",
+        "b.-n ōndi (male palm)",
+        "b.n. ūssi (young palm)"
+      ],
+      "arabic_translation": "balah / nakhla",
+      "arabic_script": "بلح / نخلة",
+      "ipa": "/ˈbeːt.ti/",
+      "simple_roman": "beetti",
+      "categories": [
+        "food",
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bēu",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bēu"
+        },
+        {
+          "dialect": "M",
+          "form": "fēi"
+        }
+      ],
+      "english": [
+        "loosen",
+        "unwind",
+        "pull off a turban",
+        "straighten hair"
+      ],
+      "arabic_translation": "yafukku",
+      "arabic_script": "يفك",
+      "ipa": "/ˈbeːu/",
+      "simple_roman": "beeu",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bi-",
+      "pos": "prefix",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bi-"
+        },
+        {
+          "dialect": "D",
+          "form": "bu-"
+        },
+        {
+          "dialect": "M",
+          "form": "fa-"
+        },
+        {
+          "dialect": "M",
+          "form": "faya-"
+        }
+      ],
+      "english": [
+        "will",
+        "shall",
+        "futural prefix"
+      ],
+      "arabic_translation": "sa- (future)",
+      "arabic_script": "سـ",
+      "simple_roman": "bi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai bi-tóg-ri. = I shall break."
+    },
+    {
+      "headword": "bičč",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bičč"
+        },
+        {
+          "dialect": "M",
+          "form": "fikk"
+        },
+        {
+          "dialect": "ON",
+          "form": "NIHR"
+        }
+      ],
+      "english": [
+        "watch",
+        "remain awake"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "pač",
+          "meaning": "watch (Dinka)"
+        }
+      ],
+      "arabic_translation": "yasharu",
+      "arabic_script": "يسهر",
+      "ipa": "/bit͡ʃː/",
+      "simple_roman": "bichch",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bīgid",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bīgid"
+        },
+        {
+          "dialect": "M",
+          "form": "bīgd"
+        },
+        {
+          "dialect": "KDM",
+          "form": "bīgid"
+        }
+      ],
+      "english": [
+        "snare",
+        "noose",
+        "trap"
+      ],
+      "arabic_translation": "fakh",
+      "arabic_script": "فخ",
+      "ipa": "/ˈbiː.ɡid/",
+      "simple_roman": "biigid",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bij",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bij"
+        }
+      ],
+      "english": [
+        "deaf"
+      ],
+      "variant_forms": [
+        "bij-būl"
+      ],
+      "arabic_translation": "atrash",
+      "arabic_script": "أطرش",
+      "ipa": "/bidʒ/",
+      "simple_roman": "bij",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bil",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "bil"
+        }
+      ],
+      "english": [
+        "once"
+      ],
+      "arabic_translation": "marratan wahida",
+      "arabic_script": "مرة واحدة",
+      "ipa": "/bil/",
+      "simple_roman": "bil",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "bilań",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bilań"
+        }
+      ],
+      "english": [
+        "worn-out clothes",
+        "rags"
+      ],
+      "arabic_translation": "malabis qadima",
+      "arabic_script": "ملابس قديمة",
+      "ipa": "/biˈlaɲ/",
+      "simple_roman": "bilany",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bil-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bil-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "fil-ē"
+        }
+      ],
+      "english": [
+        "onion"
+      ],
+      "arabic_translation": "basal",
+      "arabic_script": "بصل",
+      "ipa": "/biˈleː/",
+      "simple_roman": "bilee",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bil-ko",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "bil-ko"
+        }
+      ],
+      "english": [
+        "witness"
+      ],
+      "arabic_translation": "shahid",
+      "arabic_script": "شاهد",
+      "ipa": "/ˈbil.ko/",
+      "simple_roman": "bilko",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "binā-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "binā-ti"
+        }
+      ],
+      "english": [
+        "coif",
+        "kerchief"
+      ],
+      "arabic_translation": "mandil",
+      "arabic_script": "منديل",
+      "ipa": "/biˈnaː.ti/",
+      "simple_roman": "binaati",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bi-ndī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "bi-ndī"
+        }
+      ],
+      "english": [
+        "canine teeth"
+      ],
+      "arabic_translation": "anyab",
+      "arabic_script": "أنياب",
+      "ipa": "/biˈndiː/",
+      "simple_roman": "bindii",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bīn-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bīn-ē"
+        }
+      ],
+      "english": [
+        "be visible"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "baīn",
+          "meaning": "become clear"
+        }
+      ],
+      "arabic_translation": "yabina",
+      "arabic_script": "يبين",
+      "ipa": "/biːˈneː/",
+      "simple_roman": "biinee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "bir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "bir"
+        }
+      ],
+      "english": [
+        "bracelet"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bíl-ā",
+          "meaning": "bracelet ('Af.)"
+        }
+      ],
+      "arabic_translation": "siwar",
+      "arabic_script": "سوار",
+      "ipa": "/bir/",
+      "simple_roman": "bir",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bir"
+        }
+      ],
+      "english": [
+        "clear away",
+        "remove earth"
+      ],
+      "arabic_translation": "yuzilu",
+      "arabic_script": "يزيل",
+      "ipa": "/bir/",
+      "simple_roman": "bir",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 24. Several words like 'bētti' (date-palm) contain many compound references which were extracted as variant_forms. Dialect codes M (Mahas), K (Kenzi), D (Dongolawi) were mapped accordingly."
+}

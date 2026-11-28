@@ -1,0 +1,939 @@
+{
+  "page_number": 152,
+  "total_entries": 38,
+  "entries": [
+    {
+      "headword": "luzùmkıññıgır-ābbód-",
+      "headword_simple": "luzumkinnigir-abbod",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§5635"
+      ],
+      "english": [
+        "be engaged in running unnecessarily"
+      ],
+      "verb_forms": {
+        "present": "luzùmkıññıgırābbódın"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ér˘luzùmkıññıgıābbódıñ",
+          "english": "you are (keep on) running unnecessarily."
+        }
+      ],
+      "arabic_translation": "يركض عبثاً",
+      "arabic_script": "لزوم",
+      "ipa": "/lu.zʊm.kɪɲ.ɲɪ.gɪr.aːb.boːd/",
+      "categories": [
+        "actions",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 152
+    },
+    {
+      "headword": "luzùmkıññıgır-āgúkkı-",
+      "headword_simple": "luzumkinnigir-agukki",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§5635",
+        "§720"
+      ],
+      "english": [
+        "be engaged in barking unnecessarily"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wélı˘luzùmkıññıgırāgúkkıran",
+          "english": "the dogs are barking (constantly bark) unnecessarily."
+        },
+        {
+          "nubian": "éw˘wél˘luzùmkıññıgırāgúkkó",
+          "english": "your dog was barking (constantly barked) unnecessarily."
+        }
+      ],
+      "arabic_translation": "ينبح عبثاً",
+      "ipa": "/lu.zʊm.kɪɲ.ɲɪ.gɪr.aː.gʊk.kɪ/",
+      "categories": [
+        "actions",
+        "animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 152
+    },
+    {
+      "headword": "luzùmkıññıgır-āǧǧángı-",
+      "headword_simple": "luzumkinnigir-aggangi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§5635"
+      ],
+      "english": [
+        "be engaged in filling unnecessarily"
+      ],
+      "arabic_translation": "يملأ عبثاً",
+      "ipa": "/lu.zʊm.kɪɲ.ɲɪ.gɪr.aːɟ.ɟan.gɪ/",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 152
+    },
+    {
+      "headword": "luzùmkıññıgır-āwwíg-",
+      "headword_simple": "luzumkinnigir-awwig",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§5635"
+      ],
+      "english": [
+        "be engaged in crying unnecessarily"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bitán˘luzùmkıññıgırāwwígın",
+          "english": "the child is (keeps on) howling needlessly (for no reason)."
+        }
+      ],
+      "arabic_translation": "يولول أو يبكي عبثاً",
+      "ipa": "/lu.zʊm.kɪɲ.ɲɪ.gɪr.aːw.wiːg/",
+      "categories": [
+        "actions",
+        "emotions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 152
+    },
+    {
+      "headword": "-má, -mā́",
+      "headword_simple": "ma, maa",
+      "pos": "suffix",
+      "english": [
+        "that (yonder)"
+      ],
+      "arabic_translation": "ذاك",
+      "ipa": "/maː/",
+      "categories": [
+        "demonstratives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 152
+    },
+    {
+      "headword": "má-",
+      "headword_simple": "ma",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§§3533",
+        "§3558",
+        "§3827",
+        "§337",
+        "§942",
+        "§§2961-3"
+      ],
+      "english": [
+        "get tired",
+        "grow weary",
+        "get bored",
+        "get afflicted by ennui",
+        "get tired out",
+        "get exhausted",
+        "become unable to",
+        "fail to"
+      ],
+      "verb_forms": {
+        "present": "aî˘márı, er˘mán (mán, mā́, má) [pres. ind.] / aî˘bı˘márı [fut.]/ mál [part. pres.] / márel [part. past.] / aî˘mārōskorı [def. perf.] / aî˘másı [subj. past.] / aî˘mágorı [perf.]"
+      },
+      "compounds": [
+        {
+          "form": "-ε-má-",
+          "meaning": "become unable to",
+          "grammar_ref": "§§4035ff."
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "aî˘nógrándo˘mágorı",
+          "english": "I was too tired to go; I failed to go, I couldn't go, lit. I at (-do) going (nógrán-) was tired, etc."
+        },
+        {
+          "nubian": "tārángı˘mágorı, tārándo˘mágorı and tāremágorı",
+          "english": "I couldn't (became (have become) unable to, can't) come."
+        },
+        {
+          "nubian": "ar˘tārángı˘mágoru, ar˘tārándo˘mágoru and ar˘tāremágoru",
+          "english": "we couldn't (can't) come."
+        },
+        {
+          "nubian": "hán˘íng˘εǧǧūrangı˘mán, hán˘íng˘εǧǧūrándo˘mán and hán˘íng˘εǧǧεmán",
+          "english": "the (a) donkey (becomes unable to, i.e.) cannot carry this."
+        },
+        {
+          "nubian": "ín˘hánu˘kógorun, lákın˘íng˘εǧǧūrángı˘mán",
+          "english": "this (that) donkey is strong, but it cannot carry this (that)."
+        },
+        {
+          "nubian": "ín˘hán˘aîg˘εǧǧūrándo˘mán",
+          "english": "this (that) donkey is unable to carry me."
+        }
+      ],
+      "etymology": "[<m- negative (§4561)+ā́ heart, so *not (sc. have) the heart §2847; Note: Reinisch (RN, § 279 and s.v. méu) no doubt heard and wrote mā́n, máñ, that subsequently he (or his printer) misread meum, méun]",
+      "arabic_translation": "يتعب",
+      "ipa": "/maː/",
+      "categories": [
+        "physical states",
+        "mental states"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 152
+    },
+    {
+      "headword": "mā́rar (~rār˘; §§ 2200ff., 2207) and mā́rīd (§§ 2256ff., 2260)",
+      "headword_simple": "marar",
+      "pos": "n.",
+      "english": [
+        "weariness",
+        "exhaustion",
+        "inability"
+      ],
+      "verb_forms": {
+        "present": "mā́rar"
+      },
+      "categories": [
+        "state",
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "mā́-bū- (§ 3931α)",
+      "headword_simple": "ma-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a tired state or condition"
+      ],
+      "verb_forms": {
+        "participle": "mā́būl˘ (one) that is in a tired (etc.) state, tired, etc."
+      },
+      "categories": [
+        "verbs",
+        "state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "mār-εg-ā́g- (§§ 4071ff.)",
+      "headword_simple": "mar-eg-ag",
+      "pos": "v.i.",
+      "english": [
+        "be about to get tired"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mār-εg-ā́g- v.i. = māredól-",
+          "english": "be about to get tired"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "mār-ε-dól- (-r°d- § 1178; §§ 4016-17, 4022, 4027)",
+      "headword_simple": "mar-e-dol",
+      "pos": "v.i.",
+      "english": [
+        "be about to get tired"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "māredóllan˘",
+          "english": "they are nearly exhausted."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "mā́g-ır (S. and N. § 3686)",
+      "headword_simple": "mag-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to get tired",
+        "tire",
+        "weary",
+        "bore",
+        "annoy",
+        "vex",
+        "tease",
+        "tire out",
+        "exhaust"
+      ],
+      "verb_forms": {
+        "present": "âi˘mā́giddi˘"
+      },
+      "categories": [
+        "verbs",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "māgıred-ā́g- (§§ 3877ff., 3885)",
+      "headword_simple": "magired-ag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of causing or allowing (or having caused or allowed) to be tired"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "jṓm˘dıgríg˘ā́gı˘māgıredākkó˘",
+          "english": "(s)he (it) was (has been) annoying us for many days."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "maad(d)íjε˘",
+      "headword_simple": "maaddije",
+      "english": [
+        "ferry",
+        "ferry-boat"
+      ],
+      "etymology": "= mādíjε˘",
+      "categories": [
+        "transportation"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "mabsū́d (-út˘ § 1399)",
+      "headword_simple": "mabsud",
+      "pos": "adj.",
+      "english": [
+        "pleased",
+        "content",
+        "happy"
+      ],
+      "object_form": "-údk(ı)˘, -útk(ı)˘, -útt(ı)˘ § 2462, -ki˘, -ti˘",
+      "plural_form": "-údɩ˘, -útɩ˘",
+      "usage_examples": [
+        {
+          "nubian": "ter˘mabsū́dun˘ (-útun˘ § 1399)",
+          "english": "(s)he (it) is pleased."
+        },
+        {
+          "nubian": "âi˘tíddotōm˘mabsū́d˘éri˘",
+          "english": "I am pleased with them."
+        }
+      ],
+      "etymology": "[ < مبسوط id.]",
+      "arabic_translation": "مبسوط",
+      "arabic_script": "مبسوط",
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "mabsū́d-an- (§ 3910α)",
+      "headword_simple": "mabsud-an",
+      "pos": "v.i.",
+      "english": [
+        "become pleased"
+      ],
+      "categories": [
+        "verbs",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "mabsū́t-an- (§ 1399)",
+      "headword_simple": "mabsut-an",
+      "pos": "v.i.",
+      "english": [
+        "become pleased"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mabsū́t-an- (§ 1399) v.i. = mabsū́dan-.",
+          "english": "become pleased"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "mādíjε˘ (māddí-, maadí-, maaddí-)",
+      "headword_simple": "madije",
+      "pos": "n.",
+      "english": [
+        "ferry",
+        "ferry-boat"
+      ],
+      "object_form": "-jεg˘",
+      "plural_form": "-jεnč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "mādíjε˘ísāıget˘tébın?",
+          "english": "where does the ferry-boat wait? (where is the ferry-boat stationed?)"
+        }
+      ],
+      "etymology": "[ < معدّيّة id.]",
+      "arabic_translation": "معدّية",
+      "arabic_script": "معدّيّة",
+      "categories": [
+        "transportation",
+        "nautical"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "mā́g",
+      "headword_simple": "mag",
+      "pos": "v.t.",
+      "english": [
+        "take wrongfully",
+        "steal",
+        "rob"
+      ],
+      "verb_forms": {
+        "present": "âi˘mā́g(ı)ri˘, εr˘mā́gın˘ (-gĩ˘, -gí˘); perf. âi˘mā́gkori˘ (˘mā́kkori˘). def. perf. âi˘mā́gédkori˘ (-étk-) and âi˘mā́góskori˘. subj. past âi˘mā́gsı˘ (˘mā́ksı˘, -su˘). part. pres. mā́gıl˘ (one) that steals,past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; . def. perf. âi˘mā́gédkori˘ (-étk-) and âi˘mā́góskori˘. subj. past âi˘mā́gsı˘ (˘mā́ksı˘, -su˘). part. pres. mā́gıl˘ (one) that steals,past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; (one) that stole, etc., robber, thief, robbing, stealing; (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; . def. perf. âi˘mā́gédkori˘ (-étk-) and âi˘mā́góskori˘. subj. past âi˘mā́gsı˘ (˘mā́ksı˘, -su˘). part. pres. mā́gıl˘ (one) that steals, past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; . def. perf. âi˘mā́gédkori˘ (-étk-) and âi˘mā́góskori˘. subj. past âi˘mā́gsı˘ (˘mā́ksı˘, -su˘). part. pres. mā́gıl˘ (one) that steals; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; . def. perf. âi˘mā́gédkori˘ (-étk-) and âi˘mā́góskori˘. subj. past âi˘mā́gsı˘ (˘mā́ksı˘, -su˘). part. pres. mā́gıl˘ (one) that steals, past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; etc., robber, thief, robbing, stealing; past mā́gel˘ (one) that stole, etc., robber, thief, robbing, stealing; all verb forms are consolidated here based on entry text: imperat. māk! subj. past âi˘mā́gsı˘."
+      },
+      "categories": [
+        "verbs",
+        "crime"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 152
+    },
+    {
+      "headword": "māgar˘",
+      "headword_simple": "magar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2200ff."
+      ],
+      "english": [
+        "theft",
+        "robbery"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "áıg˘mákkorān˘",
+          "english": "they (have) robbed me."
+        },
+        {
+          "nubian": "ánnartōn˘án˘dúngım˘māgkōran˘",
+          "english": "they stole (have stolen) my money from me (...our money from us)."
+        },
+        {
+          "nubian": "áıg˘án˘dúngım˘māgkōran˘",
+          "english": "they (have) robbed me of my money."
+        }
+      ],
+      "categories": [
+        "Abstract Nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māgíd˘",
+      "headword_simple": "magid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2256ff."
+      ],
+      "english": [
+        "theft",
+        "robbery"
+      ],
+      "categories": [
+        "Abstract Nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māgas˘",
+      "headword_simple": "magas",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2060"
+      ],
+      "english": [
+        "thief",
+        "robber"
+      ],
+      "object_form": "magásk(ı)˘, -ki˘",
+      "plural_form": "māgasɩ˘",
+      "verb_forms": {
+        "present": "magásk(ı)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "māgas˘ (māgás˘ §2060)",
+          "english": "thief, robber"
+        }
+      ],
+      "etymology": "[\"§2220\"]",
+      "categories": [
+        "Crime"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māg-kátt(ı)˘",
+      "headword_simple": "mag-katti",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2534-5"
+      ],
+      "english": [
+        "given to stealing",
+        "thievish"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tınč(ı)˘",
+      "categories": [
+        "Personality Traits"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māg-an",
+      "headword_simple": "mag-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff."
+      ],
+      "english": [
+        "tell to steal",
+        "let steal"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māg-bŭ-",
+      "headword_simple": "mag-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§3931β"
+      ],
+      "english": [
+        "be in a stolen state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngı˘māgbūn˘",
+          "english": "the money is (has been) stolen."
+        },
+        {
+          "nubian": "āı˘mággurı˘",
+          "english": "I have been robbed."
+        }
+      ],
+      "categories": [
+        "Stative Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māg(ı)r-εg-āg-",
+      "headword_simple": "mag(i)r-eg-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4071ff."
+      ],
+      "english": [
+        "tell to steal",
+        "let steal"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "māg(ı)r-εg-āg- = māgεdól-.",
+          "english": "tell to steal, let steal"
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māg-ε-dól-",
+      "headword_simple": "mag-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to steal"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "māg(ı)r-ε-dól-",
+          "english": "be about to steal"
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māg(ı)r-ε-ğŭ-bŭ-",
+      "headword_simple": "mag(i)r-e-ğu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to steal"
+      ],
+      "categories": [
+        "Stative Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māg-ε-mắ-",
+      "headword_simple": "mag-e-ma",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to steal"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "māg(ı)r-ε-mắ-",
+          "english": "become unable to steal"
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māg(ı)r-ε-nóg",
+      "headword_simple": "mag(i)r-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4048ff."
+      ],
+      "english": [
+        "go to steal"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māg(ı)r-ε-nóg-bŭ-",
+      "headword_simple": "mag(i)r-e-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to steal"
+      ],
+      "categories": [
+        "Stative Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māg(ı)r-ε-tắ",
+      "headword_simple": "mag(i)r-e-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4060ff."
+      ],
+      "english": [
+        "come to steal"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māgεd-āg-",
+      "headword_simple": "maged-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877ff."
+      ],
+      "english": [
+        "be in the situation of having stolen"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngı˘dıgrím˘māgεdágran˘",
+          "english": "they have stolen much money."
+        },
+        {
+          "nubian": "áıg˘dıgrím˘māgεdágran˘",
+          "english": "they have robbed me (of) a great deal."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māgεb-bṓd",
+      "headword_simple": "mageb-bod",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§518",
+        "§4169ff.",
+        "§4176-8"
+      ],
+      "english": [
+        "run (away) after stealing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngım˘māgεbbótkó˘",
+          "english": "after stealing the money (s)he ran away."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māgεd-dáb",
+      "headword_simple": "maged-dab",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4169ff.",
+        "§4176-8"
+      ],
+      "english": [
+        "disappear after stealing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngım˘māgεddápkoran˘",
+          "english": "after stealing the money they disappeared."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māg-kattı-",
+      "headword_simple": "mag-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be stolen"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngı˘māgkattıgon˘",
+          "english": "the money was (has been) stolen."
+        },
+        {
+          "nubian": "āı˘māgkattıgorı˘",
+          "english": "I was (have been) robbed."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māgkattar˘",
+      "headword_simple": "magkattar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2200ff.",
+        "2213"
+      ],
+      "english": [
+        "being stolen"
+      ],
+      "categories": [
+        "Abstract Nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māgkattīd˘",
+      "headword_simple": "magkattid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2256ff.",
+        "2266"
+      ],
+      "english": [
+        "being stolen"
+      ],
+      "categories": [
+        "Abstract Nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    },
+    {
+      "headword": "māgos-nóg",
+      "headword_simple": "magos-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§629",
+        "§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "go (away) after stealing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngım˘māgonnogóskoran˘",
+          "english": "they have stolen the money and gone."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 152
+    }
+  ]
+}

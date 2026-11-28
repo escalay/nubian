@@ -1,0 +1,490 @@
+{
+  "book_page_number": 29,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "bütüi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "bütüi"
+        },
+        {
+          "dialect": "K",
+          "form": "bütüu"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲡⲓⲁⲧ"
+        }
+      ],
+      "english": [
+        "friend",
+        "partner",
+        "contemporary",
+        "fellow countryman"
+      ],
+      "variant_forms": [
+        "bütüi-čī"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "baḏīʿ",
+          "meaning": "companion"
+        }
+      ],
+      "arabic_translation": "ṣadīq",
+      "arabic_script": "صديق",
+      "ipa": "/byˈtyi/",
+      "simple_roman": "bütüi",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "bütüi-čī ēn ā-g dū-n. = The boys are friends from birth."
+    },
+    {
+      "headword": "büttü",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "büttü"
+        },
+        {
+          "dialect": "M",
+          "form": "füttü"
+        }
+      ],
+      "english": [
+        "millet"
+      ],
+      "variant_forms": [
+        "buttab"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "biltu",
+          "meaning": "millet in Beja"
+        }
+      ],
+      "arabic_translation": "dukhun",
+      "arabic_script": "دخن",
+      "ipa": "/ˈbyt.ty/",
+      "simple_roman": "büttü",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "büttü-y-ā dūl-u. = The millet is large."
+    },
+    {
+      "headword": "bütul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bütul"
+        }
+      ],
+      "english": [
+        "goat"
+      ],
+      "usage_examples": [
+        "gel bütul gazelle"
+      ],
+      "arabic_translation": "ma'iz",
+      "arabic_script": "ماعز",
+      "ipa": "/byˈtul/",
+      "simple_roman": "bütul",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gel bütul bug-ir. = A gazelle is running."
+    },
+    {
+      "headword": "butur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "butur"
+        }
+      ],
+      "english": [
+        "cat"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "batu",
+          "meaning": "cat in Bagirmi"
+        },
+        {
+          "language": "Hamitic",
+          "form": "budari",
+          "meaning": "evil-smelling cat in Hausa"
+        }
+      ],
+      "arabic_translation": "qiṭṭ",
+      "arabic_script": "قط",
+      "ipa": "/buˈtur/",
+      "simple_roman": "butur",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "butur kōn-ir dā. = The cat is in the river."
+    },
+    {
+      "headword": "da",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "da"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲉ"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tor"
+        }
+      ],
+      "english": [
+        "and"
+      ],
+      "usage_examples": [
+        "dīmin da wēr-u eleven",
+        "dīmin d'ōw-u twelve"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "d (Tam.)",
+          "meaning": "and"
+        },
+        {
+          "language": "Hamitic",
+          "form": "da (Haus.)",
+          "meaning": "and"
+        }
+      ],
+      "arabic_translation": "wa",
+      "arabic_script": "و",
+      "ipa": "/da/",
+      "simple_roman": "da",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dīmin da wēr-u. = eleven."
+    },
+    {
+      "headword": "dā",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dā"
+        },
+        {
+          "dialect": "Mid",
+          "form": "dā"
+        }
+      ],
+      "english": [
+        "land",
+        "country"
+      ],
+      "variant_forms": [
+        "ar-n dā"
+      ],
+      "usage_examples": [
+        "ar-n dā heaven"
+      ],
+      "arabic_translation": "balad",
+      "arabic_script": "بلد",
+      "simple_roman": "daa",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "root": "dār",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dā",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "dā"
+        }
+      ],
+      "english": [
+        "be",
+        "exist"
+      ],
+      "arabic_translation": "yakūn",
+      "arabic_script": "يكون",
+      "ipa": "/daː/",
+      "simple_roman": "daa",
+      "categories": [
+        "grammar",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "dār",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dā-y-ā? = Does it exist?"
+    },
+    {
+      "headword": "dab",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "dab"
+        }
+      ],
+      "english": [
+        "iron girdle for cooking"
+      ],
+      "arabic_translation": "ṣāj al-ḥadīd lil-ṭabkh",
+      "arabic_script": "صاج الحديد للطبخ",
+      "ipa": "/dab/",
+      "simple_roman": "dab",
+      "categories": [
+        "tool",
+        "house",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dāb",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dāb"
+        },
+        {
+          "dialect": "M",
+          "form": "dāf"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲁⲙⲓ"
+        }
+      ],
+      "english": [
+        "disappear",
+        "perish"
+      ],
+      "variant_forms": [
+        "dāb-bū",
+        "dāb-ir",
+        "dāb-ir-ōs"
+      ],
+      "usage_examples": [
+        "miči dāb-os-kōn the famine is over",
+        "wičir annai-tōn dāb-ōssin I have lost a stick"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dāf (Som.)",
+          "meaning": "pass, go away"
+        }
+      ],
+      "arabic_translation": "ikhtafā",
+      "arabic_script": "اختفى",
+      "ipa": "/daːb/",
+      "simple_roman": "daab",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "miči dāb-os-kōn. = The famine is over."
+    },
+    {
+      "headword": "dāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "dāb"
+        },
+        {
+          "dialect": "M",
+          "form": "dābu"
+        }
+      ],
+      "english": [
+        "building made of bricks",
+        "brick wall",
+        "room",
+        "brick",
+        "tile"
+      ],
+      "arabic_translation": "ṭūba",
+      "arabic_script": "طوبة",
+      "ipa": "/daːb/",
+      "simple_roman": "daab",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dābal",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dābal"
+        },
+        {
+          "dialect": "K",
+          "form": "dāwil"
+        },
+        {
+          "dialect": "D",
+          "form": "tāwil"
+        }
+      ],
+      "english": [
+        "roll up",
+        "roll away",
+        "fold"
+      ],
+      "arabic_translation": "laffa",
+      "arabic_script": "لف",
+      "ipa": "/ˈdaː.bal/",
+      "simple_roman": "daabal",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dābal wud-r-on. = He rolled away."
+    },
+    {
+      "headword": "dābir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "dābir"
+        }
+      ],
+      "english": [
+        "wound"
+      ],
+      "arabic_translation": "jurḥ",
+      "arabic_script": "جرح",
+      "ipa": "/ˈdaː.bir/",
+      "simple_roman": "daabir",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "dabīya",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dabīya"
+        }
+      ],
+      "english": [
+        "bead ornament of a room"
+      ],
+      "arabic_translation": "zīnat kharaz",
+      "arabic_script": "زينة خرز",
+      "ipa": "/daˈbiː.ja/",
+      "simple_roman": "dabiiya",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dābs",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dābs"
+        },
+        {
+          "dialect": "M",
+          "form": "dāfs"
+        }
+      ],
+      "english": [
+        "Nile carp"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian Arabic",
+          "form": "dabis",
+          "meaning": "carp"
+        },
+        {
+          "language": "Coptic",
+          "form": "tebt",
+          "meaning": "fish"
+        }
+      ],
+      "arabic_translation": "samak al-dabsi",
+      "arabic_script": "سمك الدبسي",
+      "ipa": "/daːbs/",
+      "simple_roman": "daabs",
+      "categories": [
+        "animal",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 29. Included Old Nubian forms where specified. Noted the presence of Kordofan and Dairawi dialects as per the source. Mapped 'ü' to /y/ and 'ā' to /aː/ in IPA."
+}

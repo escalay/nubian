@@ -1,0 +1,670 @@
+{
+  "book_page_number": 44,
+  "letter_section": "e",
+  "entries": [
+    {
+      "headword": "ekk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ekk"
+        },
+        {
+          "dialect": "KD",
+          "form": "ed-k"
+        },
+        {
+          "dialect": "M",
+          "form": "er-k"
+        },
+        {
+          "dialect": "Dai",
+          "form": "orkō"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "okū"
+        }
+      ],
+      "english": [
+        "urinate"
+      ],
+      "usage_examples": [
+        "okū Kdr. urine"
+      ],
+      "arabic_translation": "yatabawwal",
+      "arabic_script": "يتبول",
+      "ipa": "/ˈekk/",
+      "simple_roman": "ekk",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ekk-ir. = I urinate."
+    },
+    {
+      "headword": "ékkene",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ékkene"
+        },
+        {
+          "dialect": "D",
+          "form": "ékkene-gi"
+        }
+      ],
+      "english": [
+        "now",
+        "at present"
+      ],
+      "arabic_translation": "al-ān",
+      "arabic_script": "الآن",
+      "ipa": "/ˈɛkkɛnɛ/",
+      "simple_roman": "ekkene",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "root": "el + kene",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ékkene kir. = Come now."
+    },
+    {
+      "headword": "ekkir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ekkir"
+        },
+        {
+          "dialect": "ON",
+          "form": "ekki"
+        }
+      ],
+      "english": [
+        "bring",
+        "lead"
+      ],
+      "arabic_translation": "jalaba / ahdar",
+      "arabic_script": "جلب / أحضر",
+      "ipa": "/ˈekkir/",
+      "simple_roman": "ekkir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "ed + kir",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ekkir-i! = Bring (it)!"
+    },
+    {
+      "headword": "el",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "el"
+        },
+        {
+          "dialect": "Dai",
+          "form": "el"
+        },
+        {
+          "dialect": "ON",
+          "form": "eλ"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ol"
+        }
+      ],
+      "english": [
+        "find",
+        "get",
+        "reach",
+        "discover",
+        "meet",
+        "obtain"
+      ],
+      "usage_examples": [
+        "dúgu-gi kašir-gi el-kōmunum K. he did not find the money he was looking for."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "hel",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "wajada / hasala 'ala",
+      "arabic_script": "وجد / حصل على",
+      "ipa": "/ˈɛl/",
+      "simple_roman": "el",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "el-re! = I found (it)!"
+    },
+    {
+      "headword": "el",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "el"
+        }
+      ],
+      "english": [
+        "show"
+      ],
+      "arabic_translation": "adhara / arshada",
+      "arabic_script": "أظهر / أرشد",
+      "ipa": "/ˈɛl/",
+      "simple_roman": "el",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "eli-te-ri. = I showed (it)."
+    },
+    {
+      "headword": "el",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "el"
+        },
+        {
+          "dialect": "ON",
+          "form": "eλ"
+        }
+      ],
+      "english": [
+        "this"
+      ],
+      "variant_forms": [
+        "el-óngu",
+        "él-eken",
+        "éleg'",
+        "eligeli",
+        "el-gōn",
+        "ol-gōn",
+        "ōli",
+        "élli"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ol",
+          "meaning": "Masai"
+        }
+      ],
+      "arabic_translation": "hadha",
+      "arabic_script": "هذا",
+      "ipa": "/ˈɛl/",
+      "simple_roman": "el",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "el-óngu. = To-day."
+    },
+    {
+      "headword": "ēl",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ēl"
+        }
+      ],
+      "english": [
+        "kindle"
+      ],
+      "usage_examples": [
+        "jerīd-nan koči wē-ked īg-ki ēlu light a fire with a bit of palm-branch!"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "elu",
+          "meaning": "Beja: burn"
+        }
+      ],
+      "arabic_translation": "ash'ala",
+      "arabic_script": "أشعل",
+      "ipa": "/ˈeːl/",
+      "simple_roman": "eel",
+      "categories": [
+        "house",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "īg-ki ēlu! = Light a fire!"
+    },
+    {
+      "headword": "elāfu",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "elāfu"
+        }
+      ],
+      "english": [
+        "pardon"
+      ],
+      "arabic_translation": "afwan",
+      "arabic_script": "عفواً",
+      "ipa": "/eˈlaːfu/",
+      "simple_roman": "elaafu",
+      "categories": [
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "elāfu kit-te-re. = I ask pardon."
+    },
+    {
+      "headword": "elau",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "elau"
+        },
+        {
+          "dialect": "K",
+          "form": "elow"
+        }
+      ],
+      "english": [
+        "be agitated"
+      ],
+      "usage_examples": [
+        "isbite-gi elow-bogiru rinse out the cup! lit. shake and pour out!"
+      ],
+      "arabic_translation": "tamlamala",
+      "arabic_script": "تململ / تحرك",
+      "ipa": "/eˈlaʊ/",
+      "simple_roman": "elau",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "isbite-gi elow-bogiru. = Rinse out the cup!"
+    },
+    {
+      "headword": "ělē",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ělē"
+        },
+        {
+          "dialect": "KDM",
+          "form": "ēllē"
+        }
+      ],
+      "english": [
+        "hullo"
+      ],
+      "arabic_translation": "ya / ahlan",
+      "arabic_script": "يا / أهلا",
+      "ipa": "/ɛˈleː/",
+      "simple_roman": "ele",
+      "categories": [
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ēllē tōd! = Hullo boy!"
+    },
+    {
+      "headword": "eli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "eli"
+        }
+      ],
+      "english": [
+        "ribs"
+      ],
+      "arabic_translation": "dulu'",
+      "arabic_script": "ضلوع",
+      "ipa": "/ˈɛli/",
+      "simple_roman": "eli",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ēli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ēli"
+        }
+      ],
+      "english": [
+        "cry"
+      ],
+      "arabic_translation": "sarkha",
+      "arabic_script": "صرخة",
+      "ipa": "/ˈeːli/",
+      "simple_roman": "eeli",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "el-gōn",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "el-gōn"
+        },
+        {
+          "dialect": "KDM",
+          "form": "ol-gōn"
+        }
+      ],
+      "english": [
+        "still",
+        "yet"
+      ],
+      "arabic_translation": "ma zaal",
+      "arabic_script": "ما زال",
+      "ipa": "/ɛlˈɡoːn/",
+      "simple_roman": "el-goon",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "el + gōn",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "éllum",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "éllum"
+        },
+        {
+          "dialect": "M",
+          "form": "úlum"
+        }
+      ],
+      "english": [
+        "crocodile"
+      ],
+      "variant_forms": [
+        "éllum-nogo"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "alema",
+          "meaning": "Tigré"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ílmā",
+          "meaning": "Saho"
+        },
+        {
+          "language": "Hamitic",
+          "form": "léma",
+          "meaning": "Beja"
+        }
+      ],
+      "arabic_translation": "timsah",
+      "arabic_script": "تمساح",
+      "ipa": "/ˈɛllum/",
+      "simple_roman": "ellum",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "éllum aman-ir kōn-ir. = The crocodile is in the water."
+    },
+    {
+      "headword": "émer",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "émer"
+        },
+        {
+          "dialect": "M",
+          "form": "émer-j"
+        }
+      ],
+      "english": [
+        "scoff at",
+        "mock",
+        "insult"
+      ],
+      "variant_forms": [
+        "emér-kid"
+      ],
+      "arabic_translation": "yaskhara / yashtum",
+      "arabic_script": "يسخر / يشتم",
+      "ipa": "/ˈɛmɛr/",
+      "simple_roman": "emer",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ter-gi emér-kid! = Insult him!"
+    },
+    {
+      "headword": "emiddē",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "emiddē"
+        }
+      ],
+      "english": [
+        "to-day"
+      ],
+      "arabic_translation": "al-yawm",
+      "arabic_script": "اليوم",
+      "ipa": "/ɛˈmɪddeː/",
+      "simple_roman": "emiddee",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "en",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "en"
+        },
+        {
+          "dialect": "KD",
+          "form": "an"
+        }
+      ],
+      "english": [
+        "say"
+      ],
+      "arabic_translation": "yaqul",
+      "arabic_script": "يقول",
+      "ipa": "/ˈɛn/",
+      "simple_roman": "en",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "an-re. = I said."
+    },
+    {
+      "headword": "en",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "en"
+        }
+      ],
+      "english": [
+        "thine"
+      ],
+      "variant_forms": [
+        "endi"
+      ],
+      "arabic_translation": "laka",
+      "arabic_script": "لك",
+      "ipa": "/ˈɛn/",
+      "simple_roman": "en",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "e-r",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "en",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "en"
+        },
+        {
+          "dialect": "ON",
+          "form": "enet"
+        }
+      ],
+      "english": [
+        "take with oneself",
+        "pick up",
+        "carry"
+      ],
+      "variant_forms": [
+        "en-ed"
+      ],
+      "arabic_translation": "ya'khudh / yahmil",
+      "arabic_script": "يأخذ / يحمل",
+      "ipa": "/ˈɛn/",
+      "simple_roman": "en",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "en",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "en"
+        },
+        {
+          "dialect": "Mid",
+          "form": "en"
+        },
+        {
+          "dialect": "ON",
+          "form": "en"
+        },
+        {
+          "dialect": "ON",
+          "form": "esi"
+        }
+      ],
+      "english": [
+        "be"
+      ],
+      "variant_forms": [
+        "m-en"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "an",
+          "meaning": "Beja"
+        },
+        {
+          "language": "Nilotic",
+          "form": "na",
+          "meaning": "Kunama"
+        }
+      ],
+      "arabic_translation": "yakun",
+      "arabic_script": "يكون",
+      "ipa": "/ˈɛn/",
+      "simple_roman": "en",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted multiple distinct entries for the headword 'en' and 'el' based on Murray's separate listings for different parts of speech, dialects, and semantics. The term 'él-eken' (now) is analyzed as a compound of 'el' (this) and 'kene' (time). 'éllum' (crocodile) shows clear phonological shifts between Kenzi-Dongolawi and Mahas (u/e variation)."
+}

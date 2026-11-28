@@ -23,4 +23,5 @@ last_verified: 2026-11-28 f69a18b
    a record's language is unclear, hold the record with a reason rather than export a guess. Passing a
    schema doesn't catch a wrong guess. (source: `dmlex/README.md`)
 7. **API keys come from the environment only.** No fallback keys in code. (source: `dc4826b`)
-8. **Only `output/corpus/` is tracked.** Other output stays local and git-ignored. (source: `.gitignore`, `e5c8112`)
+8. **Never commit book PDFs or page images.** `books/*.pdf` and `output/**/*.png` are scans of
+   copyrighted books and stay local. Extraction JSON and OCR HTML are tracked. (source: `.gitignore`)

@@ -1,0 +1,542 @@
+{
+  "book_page_number": 91,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "-kan-ē",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-kan-ē"
+        },
+        {
+          "dialect": "ON",
+          "form": "-kane"
+        }
+      ],
+      "english": [
+        "suffix forming abstract nouns"
+      ],
+      "variant_forms": [
+        "affi-kanē",
+        "wēr-kanē"
+      ],
+      "cognates": [],
+      "arabic_translation": "لاحقة لتكوين الأسماء المجردة",
+      "arabic_script": "لاحقة لتكوين الأسماء المجردة",
+      "ipa": "/ka.neː/",
+      "simple_roman": "-kanee",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "kun",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "affi-kanē = youth."
+    },
+    {
+      "headword": "kānissē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kānissē"
+        }
+      ],
+      "english": [
+        "dough"
+      ],
+      "cognates": [],
+      "arabic_translation": "عجينة",
+      "arabic_script": "عجينة",
+      "ipa": "/ˈkaː.nis.seː/",
+      "simple_roman": "kaanissee",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "kal-n issē",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kānissē-ga ēsir. = Knead the dough."
+    },
+    {
+      "headword": "-kánti",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-kánti"
+        },
+        {
+          "dialect": "KDM",
+          "form": "kátti"
+        }
+      ],
+      "english": [
+        "suffix denoting agent or possessor"
+      ],
+      "cognates": [],
+      "arabic_translation": "لاحقة تدل على الفاعل أو المالك",
+      "arabic_script": "لاحقة اسم الفاعل",
+      "ipa": "/ˈkan.ti/",
+      "simple_roman": "-kanti",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "kun",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bowe-kátti = swimmer."
+    },
+    {
+      "headword": "kańar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kańar"
+        }
+      ],
+      "english": [
+        "necklace used at weddings"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ka'nare",
+          "meaning": "red glass beads"
+        }
+      ],
+      "arabic_translation": "قلادة أعراس",
+      "arabic_script": "قلادة",
+      "ipa": "/ˈka.ɲar/",
+      "simple_roman": "kanyar",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kańar-ga tōr. = Put on the wedding necklace."
+    },
+    {
+      "headword": "kańw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kańw"
+        },
+        {
+          "dialect": "M",
+          "form": "kań"
+        },
+        {
+          "dialect": "M",
+          "form": "kaiw"
+        }
+      ],
+      "english": [
+        "grind",
+        "crush",
+        "scatter as dust"
+      ],
+      "variant_forms": [
+        "kańi-t",
+        "kańido",
+        "kańuw-būl"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "koy",
+          "meaning": "to grind"
+        }
+      ],
+      "arabic_translation": "طحن",
+      "arabic_script": "طحن",
+      "ipa": "/ˈka.ɲu/",
+      "simple_roman": "kanyw",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kań-ga kańw. = Grind the grain."
+    },
+    {
+      "headword": "kar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kar"
+        }
+      ],
+      "english": [
+        "shell"
+      ],
+      "variant_forms": [
+        "karār"
+      ],
+      "arabic_translation": "صدفة",
+      "arabic_script": "صدفة",
+      "simple_roman": "kar",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kār",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "kār"
+        }
+      ],
+      "english": [
+        "tree"
+      ],
+      "arabic_translation": "شجرة",
+      "arabic_script": "شجرة",
+      "ipa": "/kaːr/",
+      "simple_roman": "kaar",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "karaš",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "karaš"
+        }
+      ],
+      "english": [
+        "marrow",
+        "gristle"
+      ],
+      "variant_forms": [
+        "kúsu karaš",
+        "karaš-ē"
+      ],
+      "arabic_translation": "نخاع",
+      "arabic_script": "نخاع",
+      "ipa": "/ˈka.raʃ/",
+      "simple_roman": "karash",
+      "categories": [
+        "body",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kāray",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kāray"
+        }
+      ],
+      "english": [
+        "trim with a knife or adze",
+        "prune"
+      ],
+      "usage_examples": [
+        "šāba-gi kārayu prune off the branches!"
+      ],
+      "arabic_translation": "قلم أو شذب",
+      "arabic_script": "قلم",
+      "ipa": "/ˈkaː.raj/",
+      "simple_roman": "kaaray",
+      "categories": [
+        "action",
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "karb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "karb"
+        }
+      ],
+      "english": [
+        "rake over sand",
+        "rummage for"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "karb",
+          "meaning": "plough"
+        }
+      ],
+      "arabic_translation": "جرف أو حرث",
+      "arabic_script": "جرف",
+      "ipa": "/karb/",
+      "simple_roman": "karb",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "root": "kálē",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "karē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "karē"
+        }
+      ],
+      "english": [
+        "gift for a bride"
+      ],
+      "arabic_translation": "هدية العروس",
+      "arabic_script": "هدية العروس",
+      "ipa": "/ka.reː/",
+      "simple_roman": "karee",
+      "categories": [
+        "family",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "root": "kálē",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kārē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kārē"
+        }
+      ],
+      "english": [
+        "fish"
+      ],
+      "variant_forms": [
+        "kāre-kal",
+        "kāre-nóro",
+        "karessi",
+        "kāre-misi"
+      ],
+      "arabic_translation": "سمكة",
+      "arabic_script": "سمكة",
+      "ipa": "/ˈkaː.reː/",
+      "simple_roman": "kaaree",
+      "categories": [
+        "animal",
+        "water",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kārē-ga kōn-ir šanū. = Catch the fish in the river."
+    },
+    {
+      "headword": "kárij",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kárij"
+        },
+        {
+          "dialect": "M",
+          "form": "karj"
+        }
+      ],
+      "english": [
+        "be ripe",
+        "be cooked",
+        "be tanned",
+        "recover health"
+      ],
+      "variant_forms": [
+        "kárj-el",
+        "karj-ir",
+        "karji-kir",
+        "kárij-kídir",
+        "kárij-būl"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "karidya",
+          "meaning": "pregnant woman"
+        }
+      ],
+      "arabic_translation": "نضج أو استوى",
+      "arabic_script": "نضج",
+      "ipa": "/ˈka.rid͡ʒ/",
+      "simple_roman": "karij",
+      "categories": [
+        "action",
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kárij",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kárij"
+        },
+        {
+          "dialect": "D",
+          "form": "kórej"
+        },
+        {
+          "dialect": "M",
+          "form": "káráj"
+        },
+        {
+          "dialect": "M",
+          "form": "kórej"
+        }
+      ],
+      "english": [
+        "large dish made from palm-leaves",
+        "bowl"
+      ],
+      "arabic_translation": "وعاء كبير مصنوع من سعف النخيل",
+      "arabic_script": "وعاء سعف",
+      "ipa": "/ˈka.rid͡ʒ/",
+      "simple_roman": "karij",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kar-indi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kar-indi"
+        }
+      ],
+      "english": [
+        "rake for corn"
+      ],
+      "arabic_translation": "مجرفة لسحب الذرة تحت الثيران",
+      "arabic_script": "مجرفة",
+      "ipa": "/kar.in.di/",
+      "simple_roman": "kar-indi",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "root": "kar",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kar-j",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kar-j"
+        }
+      ],
+      "english": [
+        "testify",
+        "bear witness"
+      ],
+      "arabic_translation": "شهد",
+      "arabic_script": "شهد",
+      "ipa": "/kard͡ʒ/",
+      "simple_roman": "kar-j",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kárkaram",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kárkaram"
+        },
+        {
+          "dialect": "K",
+          "form": "karkamān"
+        }
+      ],
+      "english": [
+        "camel dung",
+        "sheep dung"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kurkure",
+          "meaning": "droppings of sheep"
+        }
+      ],
+      "arabic_translation": "روث الإبل أو الغنم",
+      "arabic_script": "روث",
+      "ipa": "/ˈkar.ka.ram/",
+      "simple_roman": "karkaram",
+      "categories": [
+        "animal",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted suffix -kan-ē/kánti and primary noun roots from page 91. Noted that kār (tree) is specifically Midob. Distinguished two forms of kárij: one a verb (ripe) and one a noun (bowl)."
+}

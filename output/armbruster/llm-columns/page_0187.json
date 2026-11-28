@@ -1,0 +1,804 @@
+{
+  "page_number": 187,
+  "total_entries": 29,
+  "entries": [
+    {
+      "headword": "sá˘",
+      "headword_simple": "sa",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4665",
+        "§678"
+      ],
+      "english": [
+        "hour",
+        "time"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sá˘ídıwı˘kémsırertonı́dıwı˘tőrtım˘bőkkon˘tépkó",
+          "english": "(s)he (it) waited from 8.15 to 8.30."
+        },
+        {
+          "nubian": "sá˘tósk˘ílla˘tílidun",
+          "english": "it's 2.40"
+        },
+        {
+          "nubian": "sá˘kémsı˘ílla˘rúbuñ",
+          "english": "it's 3.45"
+        },
+        {
+          "nubian": "sá˘ıskódır˘rúbu˘náğısuñ",
+          "english": "it's 8.45."
+        },
+        {
+          "nubian": "sá˘díımınd˘ílla˘rúbur˘táğoran",
+          "english": "they came at 9.45."
+        },
+        {
+          "nubian": "sá˘wérro˘dúhurm˘bádır",
+          "english": "at 1 p.m."
+        },
+        {
+          "nubian": "sá˘ıskódır˘ugúğ(ı)˘",
+          "english": "at 9 p.m."
+        },
+        {
+          "nubian": "sá˘feğírro",
+          "english": "at 8 a.m. (e.g. sá˘íd(ı)wır˘feğírro)"
+        },
+        {
+          "nubian": "sá˘mukóttéré?",
+          "english": "what's the time?"
+        },
+        {
+          "nubian": "ídıwı˘tőrtıñ",
+          "english": "it's half-past eight."
+        }
+      ],
+      "arabic_translation": "ساعة",
+      "arabic_script": "ساعة",
+      "ipa": "saː",
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 187
+    },
+    {
+      "headword": "duhűrro",
+      "headword_simple": "duhurro",
+      "pos": "adv.",
+      "english": [
+        "at noon"
+      ],
+      "etymology": "[Arabic ظهر]",
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 187
+    },
+    {
+      "headword": "sá˘geddımén˘",
+      "headword_simple": "sa geddimen",
+      "pos": "phrase",
+      "english": [
+        "the watch (clock) gains"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "geddıméñ",
+          "english": "it (has) gained."
+        },
+        {
+          "nubian": "géndıgı",
+          "english": "put it right, i.e. (a) set it correctly; (b) mend it; (c) clean it."
+        },
+        {
+          "nubian": "geddımêbūmunun",
+          "english": "it is not fast."
+        }
+      ],
+      "categories": [
+        "Time",
+        "Clock"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 187
+    },
+    {
+      "headword": "ahherébūn˘",
+      "headword_simple": "ahherebun",
+      "pos": "v.stat.",
+      "english": [
+        "it is slow (of a clock)"
+      ],
+      "categories": [
+        "Time",
+        "Clock"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 187
+    },
+    {
+      "headword": "ğángı˘",
+      "headword_simple": "gangi",
+      "pos": "v.t.",
+      "english": [
+        "wind it up"
+      ],
+      "verb_forms": {
+        "imperative": "ğángı˘"
+      },
+      "categories": [
+        "Clock"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 187
+    },
+    {
+      "headword": "nóg-",
+      "headword_simple": "nog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§5369b",
+        "§546"
+      ],
+      "english": [
+        "to go",
+        "to work (of a mechanism)",
+        "to walk"
+      ],
+      "verb_forms": {
+        "present": "nógıñ / nógbūn˘ (nóggūñ)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "nógmen? (nógmenın?)",
+          "english": "doesn't (won't) it go?"
+        },
+        {
+          "nubian": "nógná?",
+          "english": "does it go?"
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 187
+    },
+    {
+      "headword": "sáb˘",
+      "headword_simple": "sab",
+      "pos": "n.",
+      "english": [
+        "cat",
+        "small rectangular block, with depression in its top, let into centre of platform (téwre˘) on which vertical axle (míšš(l)˘) stands; the bottom of the vertical axle (míssin˘ úsud˘) pivots on the sáb˘"
+      ],
+      "object_form": "sábk(l)˘, sápk(l)˘, -ki˘",
+      "plural_form": "sábi˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "قط",
+      "ipa": "/sab/",
+      "categories": [
+        "animals",
+        "machinery"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 187
+    },
+    {
+      "headword": "sām-tṓd˘",
+      "headword_simple": "saam-tood",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2366"
+      ],
+      "english": [
+        "kitten"
+      ],
+      "object_form": "-tṓdk(l)˘, -tótk(l)˘, -tókk(l)˘, -tótt(l)˘ (§2462), -ki˘, -ti˘",
+      "plural_form": "sām-toni˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "sáb˘ékkenε˘sámonik˘kómunun˘",
+          "english": "the cat has no kittens now"
+        }
+      ],
+      "arabic_translation": "هر",
+      "ipa": "/saːm.toːd/",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 187
+    },
+    {
+      "headword": "sám-d(l)˘",
+      "headword_simple": "saam-dl",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to the cat",
+        "feline"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "قطي",
+      "ipa": "/saːm.dl/",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 187
+    },
+    {
+      "headword": "sabaín˘",
+      "headword_simple": "sabaiin",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§956a"
+      ],
+      "english": [
+        "seventy"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[id. سبعين <]",
+      "arabic_translation": "سبعون",
+      "arabic_script": "سبعين",
+      "ipa": "/saba.iːn/",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 187
+    },
+    {
+      "headword": "sabaín-d(l)˘",
+      "headword_simple": "sabaiin-dl",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff.",
+        "2738"
+      ],
+      "english": [
+        "appertaining to 70",
+        "of 70",
+        "70's"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "سبعيني",
+      "ipa": "/saba.iːn.dl/",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 187
+    },
+    {
+      "headword": "sabaín-ínt(l)˘",
+      "headword_simple": "sabaiin-iintl",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2742"
+      ],
+      "english": [
+        "seventieth"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "السبعون",
+      "ipa": "/saba.iːn.iːntl/",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 187
+    },
+    {
+      "headword": "sabaín-kíri˘",
+      "headword_simple": "sabaiin-kiri",
+      "pos": "num. adj.",
+      "grammar_refs": [
+        "§1701",
+        "2736"
+      ],
+      "english": [
+        "about seventy"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "حوالي سبعين",
+      "ipa": "/saba.iːn.ki.ri/",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 187
+    },
+    {
+      "headword": "sabbăríje˘",
+      "headword_simple": "sabbarije",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b"
+      ],
+      "english": [
+        "one of the sorts of date growing in Dongola"
+      ],
+      "object_form": "-jeg˘",
+      "plural_form": "-jenč(l)˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[صبّارية < id.]",
+      "arabic_translation": "نوع من البلح",
+      "arabic_script": "صبارية",
+      "ipa": "/sab.ba.ri.je/",
+      "categories": [
+        "plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 187
+    },
+    {
+      "headword": "sábha˘",
+      "headword_simple": "sabha",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696a"
+      ],
+      "english": [
+        "side"
+      ],
+      "object_form": "-hag˘",
+      "plural_form": "-hanč(l)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "án˘sábh˘áig˘óddin˘",
+          "english": "I have a pain in my side(s), lit. my side hurts me."
+        },
+        {
+          "nubian": "kán˘sábha˘gúššībūn˘",
+          "english": "the side of the house is broken (...sides...are...)"
+        }
+      ],
+      "etymology": "[صفحة < id.]",
+      "arabic_translation": "جنب",
+      "arabic_script": "صفحة",
+      "ipa": "/sab.ha/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 187
+    },
+    {
+      "headword": "sáblo˘",
+      "headword_simple": "sablo",
+      "pos": "n.",
+      "english": [
+        "larger trough into which the jars (béšenč(l)˘) of a water-wheel (kóle˘) discharge",
+        "the water flows from the sáblo˘ (through the urṓwwa˘, q.v.) to the smaller trough (ğaráttare˘)"
+      ],
+      "object_form": "-log˘",
+      "plural_form": "-lonč(l)˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[obj. sáblog˘ < Sudan Ar. سَبْلُوقَة sablṓga id., and السبلُوقةّ ssabalṓga the Trough, name of (sixth) cataract between Shendi and Khartoum (NSS, I, pp. 15, 16) called by Europeans Shabluka (šablúkå)]",
+      "arabic_translation": "حوض الساقية الكبير / سبلوقة",
+      "arabic_script": "سَبْلُوقَة",
+      "ipa": "/sablo/",
+      "categories": [
+        "machinery",
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 187
+    },
+    {
+      "headword": "sabré˘",
+      "headword_simple": "sabre",
+      "pos": "v.i., v.t.",
+      "english": [
+        "have patience",
+        "wait patiently",
+        "wait",
+        "have patience with",
+        "endure"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "صبر",
+      "ipa": "/sab.re/",
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 187
+    },
+    {
+      "headword": "sabré-",
+      "headword_simple": "sabre",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3615",
+        "§ 678"
+      ],
+      "english": [
+        "bear",
+        "stand",
+        "put up with",
+        "tolerate"
+      ],
+      "verb_forms": {
+        "present": "aī˘sabréri; (N. -έko-, -έho-). ind. pres. aī˘sabréri; perf. aī˘sabrégori"
+      },
+      "etymology": "[< صبر patience + -ε § 3615]",
+      "arabic_translation": "صبر / تحمّل",
+      "arabic_script": "صبر",
+      "categories": [
+        "Verbs",
+        "Common verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 187
+    },
+    {
+      "headword": "sabré̆rar",
+      "headword_simple": "sabrerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "2207"
+      ],
+      "english": [
+        "patience",
+        "waiting",
+        "endurance"
+      ],
+      "plural_form": "sabré̆ríd",
+      "usage_examples": [
+        {
+          "nubian": "kinnés˘sabré, ter˘āhhasibé",
+          "english": "wait a little, (s)he's counting."
+        },
+        {
+          "nubian": "ím˘málles˘sabrégoran",
+          "english": "they (have) endured all this."
+        },
+        {
+          "nubian": "aī˘bisabrémunun",
+          "english": "I shall not put up with it."
+        }
+      ],
+      "categories": [
+        "Abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 187
+    },
+    {
+      "headword": "sabré̆-an",
+      "headword_simple": "sabre-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to have patience",
+        "let have patience"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íng˘ettarélgi˘sabré̆rā",
+          "english": "let him that brought this wait."
+        }
+      ],
+      "categories": [
+        "Commands"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 187
+    },
+    {
+      "headword": "sabré̆-ε-mά-",
+      "headword_simple": "sabre-e-ma-",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§§ 4016-17",
+        "4036",
+        "4041",
+        "§ 678"
+      ],
+      "english": [
+        "become unable to have patience"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "aī˘tím˘báññid˘digrís˘sabré̆remágori",
+          "english": "I couldn't endure their excessive talk."
+        }
+      ],
+      "categories": [
+        "Emotions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 187
+    },
+    {
+      "headword": "sābún",
+      "headword_simple": "saabuun",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 956a",
+        "§ 2701",
+        "§ 680"
+      ],
+      "english": [
+        "soap"
+      ],
+      "object_form": "sābúng(i)˘, -gi˘",
+      "usage_examples": [
+        {
+          "nubian": "sābúw-wēk˘al˘ffsırtōs˘sókkekori",
+          "english": "I took (have taken) a (piece of) soap from the pantry."
+        }
+      ],
+      "etymology": "[< صابون < σάπων, saponem]",
+      "arabic_translation": "صابون",
+      "arabic_script": "صابون",
+      "categories": [
+        "Household Items"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 187
+    },
+    {
+      "headword": "sάda",
+      "headword_simple": "sada",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§ 534"
+      ],
+      "english": [
+        "pure",
+        "plain",
+        "neat",
+        "without admixture (esp. of coffee and tea)"
+      ],
+      "object_form": "-dag˘",
+      "plural_form": "-danč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘súkkark˘undúrmen: gάhwa˘sάdad˘dέn",
+          "english": "don't put sugar in: give me coffee alone."
+        }
+      ],
+      "etymology": "[< ساده id.]",
+      "arabic_translation": "سادة",
+      "arabic_script": "ساده",
+      "categories": [
+        "Food and Drink",
+        "Descriptive"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 187
+    },
+    {
+      "headword": "saddigέ",
+      "headword_simple": "saddige",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3635"
+      ],
+      "english": [
+        "believe",
+        "believe in",
+        "trust"
+      ],
+      "verb_forms": {
+        "present": "aī˘saddigéri, er˘saddigén; perf. aī˘saddigégori (N. -έko-, -έho-). imperat. saddigé!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "habárkı˘saddigéran",
+          "english": "they believe the news."
+        },
+        {
+          "nubian": "ogíčkı˘saddigémunan",
+          "english": "they don't believe (in) the man."
+        }
+      ],
+      "etymology": "[< imperat. or imperf. stem of صدق id. +-ε § 3635]",
+      "arabic_translation": "يصدق / يؤمن",
+      "arabic_script": "صدق",
+      "categories": [
+        "Religion",
+        "Social Relations"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 187
+    },
+    {
+      "headword": "saddigēr-ε-mά-",
+      "headword_simple": "saddigeer-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4016-17",
+        "4036",
+        "4041"
+      ],
+      "english": [
+        "become unable to believe"
+      ],
+      "categories": [
+        "Abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 187
+    },
+    {
+      "headword": "sādé",
+      "headword_simple": "saade",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3649"
+      ],
+      "english": [
+        "help"
+      ],
+      "verb_forms": {
+        "present": "aī˘sādéri, er˘sādén (-dέn, -dέn, -dέn); perf. aī˘sādégori (N. -έko-, -έho-). imperat. sādél!, pl. sādéwε! (-έwέ!)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "áīg˘sādémunan",
+          "english": "they don't help me."
+        }
+      ],
+      "etymology": "[< sād- < a stem of ساعد id. + -ε § 3649]",
+      "arabic_translation": "يساعد",
+      "arabic_script": "ساعد",
+      "categories": [
+        "Social Relations"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 187
+    },
+    {
+      "headword": "sādér-an",
+      "headword_simple": "saader-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3899",
+        "§ 678"
+      ],
+      "english": [
+        "tell to help",
+        "let help"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álit˘tékkı˘sādérā (-t˘t- < -g˘t-)",
+          "english": "let عali help him (her, it)."
+        },
+        {
+          "nubian": "álıs˘sādéwan (-s˘s- < -g˘s-)",
+          "english": "tell them to help عali."
+        }
+      ],
+      "categories": [
+        "Commands",
+        "Social Relations"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 187
+    },
+    {
+      "headword": "sādēr-ε-mά-",
+      "headword_simple": "saadeer-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4016-17",
+        "4036",
+        "4041"
+      ],
+      "english": [
+        "become unable to help"
+      ],
+      "categories": [
+        "Abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 187
+    },
+    {
+      "headword": "sάfar",
+      "headword_simple": "safar",
+      "pos": "n.",
+      "english": [
+        "journey",
+        "travelling"
+      ],
+      "object_form": "safárk(i)˘, -ki˘",
+      "plural_form": "sáfarı˘",
+      "etymology": "[< سفر id.]",
+      "arabic_translation": "سفر",
+      "arabic_script": "سفر",
+      "categories": [
+        "Travel"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 187
+    }
+  ]
+}

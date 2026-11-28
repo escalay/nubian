@@ -1,0 +1,674 @@
+{
+  "book_page_number": 130,
+  "letter_section": "N",
+  "entries": [
+    {
+      "headword": "nēr",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "nēr"
+        }
+      ],
+      "english": [
+        "smooth",
+        "level"
+      ],
+      "arabic_translation": "na'im",
+      "arabic_script": "ناعم",
+      "ipa": "/nɛːr/",
+      "simple_roman": "neer",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nérrē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nérrē"
+        },
+        {
+          "dialect": "D",
+          "form": "dare"
+        }
+      ],
+      "english": [
+        "shells used in fortune-telling"
+      ],
+      "variant_forms": [
+        "dare"
+      ],
+      "usage_examples": [
+        "nérrē mugu throw the shells!"
+      ],
+      "arabic_translation": "wada'",
+      "arabic_script": "ودع",
+      "ipa": "/ˈnɛr.rɛ/",
+      "simple_roman": "nerre",
+      "categories": [
+        "tool",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nerissi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nerissi"
+        }
+      ],
+      "english": [
+        "yesterday's bread"
+      ],
+      "arabic_translation": "khubz ba’it",
+      "arabic_script": "خبز بائت",
+      "ipa": "/nɛ.ˈriːs.si/",
+      "simple_roman": "nerissi",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nēr-kir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nēr-kir"
+        },
+        {
+          "dialect": "D",
+          "form": "nal-kídir"
+        }
+      ],
+      "english": [
+        "to show",
+        "to cause to see"
+      ],
+      "variant_forms": [
+        "nal-kídir"
+      ],
+      "arabic_translation": "'araa",
+      "arabic_script": "أرى",
+      "ipa": "/ˈnɛːr.kir/",
+      "simple_roman": "neer-kir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "nāl",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nérum",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nérum"
+        }
+      ],
+      "english": [
+        "vegetable marrow"
+      ],
+      "arabic_translation": "kusa",
+      "arabic_script": "كوسة",
+      "ipa": "/ˈnɛ.rum/",
+      "simple_roman": "nerum",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "néser",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "néser"
+        },
+        {
+          "dialect": "DM",
+          "form": "nísar"
+        }
+      ],
+      "english": [
+        "dream"
+      ],
+      "arabic_translation": "hulm",
+      "arabic_script": "حلم",
+      "ipa": "/ˈnɛ.sɛr/",
+      "simple_roman": "neser",
+      "categories": [
+        "nature",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "neši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "neši"
+        },
+        {
+          "dialect": "KDM",
+          "form": "niši"
+        }
+      ],
+      "english": [
+        "horn"
+      ],
+      "arabic_translation": "qarn",
+      "arabic_script": "قرن",
+      "ipa": "/ˈnɛ.ʃi/",
+      "simple_roman": "neshi",
+      "categories": [
+        "animal",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nēw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nēw"
+        },
+        {
+          "dialect": "M",
+          "form": "nēu"
+        },
+        {
+          "dialect": "M",
+          "form": "sēw"
+        }
+      ],
+      "english": [
+        "to breathe"
+      ],
+      "variant_forms": [
+        "newerti",
+        "newnewē-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "nfy"
+        },
+        {
+          "language": "Coptic",
+          "form": "ⲛⲓⲥⲓ"
+        },
+        {
+          "language": "Somali",
+          "form": "neif",
+          "meaning": "breath"
+        }
+      ],
+      "arabic_translation": "tanaffasa",
+      "arabic_script": "تنفس",
+      "ipa": "/nɛːw/",
+      "simple_roman": "neew",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nēw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nēw"
+        },
+        {
+          "dialect": "M",
+          "form": "sew"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲥⲉⲣ"
+        }
+      ],
+      "english": [
+        "to inherit"
+      ],
+      "variant_forms": [
+        "neussi"
+      ],
+      "arabic_translation": "waritha",
+      "arabic_script": "ورث",
+      "ipa": "/nɛːw/",
+      "simple_roman": "neew",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ni",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-ni"
+        }
+      ],
+      "english": [
+        "possessive suffix"
+      ],
+      "arabic_translation": "مضاف إليه",
+      "simple_roman": "ni",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nī",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nī"
+        }
+      ],
+      "english": [
+        "who?",
+        "which?"
+      ],
+      "arabic_translation": "man",
+      "arabic_script": "من؟",
+      "ipa": "/niː/",
+      "simple_roman": "nii",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nī"
+        }
+      ],
+      "english": [
+        "last year"
+      ],
+      "arabic_translation": "al-'am al-madi",
+      "arabic_script": "العام الماضي",
+      "ipa": "/niː/",
+      "simple_roman": "nii",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nī",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nī"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲡⲓ"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ti"
+        }
+      ],
+      "english": [
+        "to drink"
+      ],
+      "variant_forms": [
+        "nīn",
+        "nī-ātti",
+        "nī-bū"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "nō",
+          "meaning": "Kunama"
+        },
+        {
+          "language": "Nilotic",
+          "form": "li",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "shariba",
+      "arabic_script": "شرب",
+      "ipa": "/niː/",
+      "simple_roman": "nii",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay aman-da nīr. = I drink water."
+    },
+    {
+      "headword": "nib",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nib"
+        }
+      ],
+      "english": [
+        "to bake",
+        "to roast"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "nby",
+          "meaning": "goldsmith"
+        }
+      ],
+      "arabic_translation": "khabaza",
+      "arabic_script": "خبز",
+      "ipa": "/nib/",
+      "simple_roman": "nib",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nič",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nič"
+        },
+        {
+          "dialect": "KDM",
+          "form": "nij"
+        }
+      ],
+      "english": [
+        "to sew"
+      ],
+      "variant_forms": [
+        "nij-átti",
+        "ničí"
+      ],
+      "arabic_translation": "khata",
+      "arabic_script": "خاط",
+      "ipa": "/nit͡ʃ/",
+      "simple_roman": "nich",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "niča",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "niča"
+        }
+      ],
+      "english": [
+        "how many?"
+      ],
+      "arabic_translation": "kam",
+      "arabic_script": "كم؟",
+      "ipa": "/ˈni.t͡ʃa/",
+      "simple_roman": "nicha",
+      "categories": [
+        "grammar",
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "niči",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "niči"
+        },
+        {
+          "dialect": "Mid",
+          "form": "teči-ri"
+        }
+      ],
+      "english": [
+        "cloud"
+      ],
+      "variant_forms": [
+        "nič-an"
+      ],
+      "arabic_translation": "sahaba",
+      "arabic_script": "سحابة",
+      "ipa": "/ˈni.t͡ʃi/",
+      "simple_roman": "nichi",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "niči-re",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "niči-re"
+        }
+      ],
+      "english": [
+        "before (of place)"
+      ],
+      "arabic_translation": "amama",
+      "arabic_script": "أمام",
+      "ipa": "/ˈni.t͡ʃi.rɛ/",
+      "simple_roman": "nichire",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nīd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nīd"
+        },
+        {
+          "dialect": "D",
+          "form": "nil"
+        },
+        {
+          "dialect": "K",
+          "form": "něl"
+        }
+      ],
+      "english": [
+        "tooth"
+      ],
+      "variant_forms": [
+        "jawi-n nīd",
+        "koń-in nīd"
+      ],
+      "arabic_translation": "sinn",
+      "arabic_script": "سن",
+      "ipa": "/niːd/",
+      "simple_roman": "niid",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nidmē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nidmē"
+        },
+        {
+          "dialect": "D",
+          "form": "nímnē"
+        },
+        {
+          "dialect": "M",
+          "form": "gídam"
+        },
+        {
+          "dialect": "Dai",
+          "form": "didime"
+        }
+      ],
+      "english": [
+        "antimony"
+      ],
+      "arabic_translation": "kuhl",
+      "arabic_script": "كحل",
+      "ipa": "/ˈnid.mɛː/",
+      "simple_roman": "nidmee",
+      "categories": [
+        "tool",
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nij",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nij"
+        }
+      ],
+      "english": [
+        "to burst",
+        "to break into pieces"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "nadd"
+        }
+      ],
+      "arabic_translation": "infajara",
+      "arabic_script": "انفجر",
+      "ipa": "/nid͡ʒ/",
+      "simple_roman": "nij",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "nij",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "nij"
+        }
+      ],
+      "english": [
+        "palm-leaf",
+        "frond"
+      ],
+      "arabic_translation": "sa’afat an-nakhil",
+      "arabic_script": "سعفة النخيل",
+      "ipa": "/nid͡ʒ/",
+      "simple_roman": "nij",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 130 of Murray's dictionary. Added modern Arabic translations and simplified romanization. Noted the causative relationship between 'nēr-kir' and 'nāl' (see). Dialect variants such as Old Nubian and Midob were cross-referenced where available."
+}

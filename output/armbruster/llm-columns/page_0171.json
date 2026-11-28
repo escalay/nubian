@@ -1,0 +1,968 @@
+{
+  "page_number": 171,
+  "total_entries": 42,
+  "entries": [
+    {
+      "headword": "√nímin- — nódd(i)",
+      "headword_simple": "nimin - noddi",
+      "english": [
+        "sew"
+      ],
+      "object_form": "-čig˘",
+      "plural_form": "-čınč(i)˘",
+      "verb_forms": {
+        "present": "nímin- (níğ-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "innówwığ˘ášāı˘níččın˘",
+          "english": "today it is cloudy"
+        }
+      ],
+      "categories": [
+        "Verbs",
+        "Sewing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níččín-d(i)˘",
+      "headword_simple": "niccindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2545 ff.",
+        "§2301α"
+      ],
+      "english": [
+        "appertaining to sewing",
+        "pin (of wood or metal)",
+        "skewer",
+        "awl"
+      ],
+      "object_form": "-dig˘",
+      "plural_form": "-dinč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "ğéllı˘níččínd(i)˘",
+          "english": "sewing work"
+        }
+      ],
+      "categories": [
+        "Tools",
+        "Sewing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níğ-an",
+      "headword_simple": "nigan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to sew",
+        "let sew"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níğ-bū-",
+      "headword_simple": "nigbu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§552",
+        "§3931β"
+      ],
+      "english": [
+        "be in a sewn state or condition"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níğ-děn",
+      "headword_simple": "nigden",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3996-7"
+      ],
+      "english": [
+        "give (to the speaker) after sewing",
+        "sew for (the speaker)"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níğ(ı)r-eg-ág",
+      "headword_simple": "nigregag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071 ff."
+      ],
+      "english": [
+        "sew"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níğ-ε-dól-",
+      "headword_simple": "nigedol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to sew"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níğ-ε-má-",
+      "headword_simple": "nigema",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to sew"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níğed-ág-",
+      "headword_simple": "nigedag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having sewn"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níğíng-ır",
+      "headword_simple": "niginger",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to sew"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níğ-kattı-",
+      "headword_simple": "nigkatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be sewn"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níğ-tır",
+      "headword_simple": "nigtir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3998-9"
+      ],
+      "english": [
+        "give (to other than the speaker) after sewing",
+        "sew for (other than the speaker)"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "√nímin-",
+      "headword_simple": "nimin",
+      "english": [
+        "vibrate with slight rapid motion",
+        "quiver"
+      ],
+      "etymology": "[imit.]",
+      "categories": [
+        "Verbs",
+        "Action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "nımínt(i)˘",
+      "headword_simple": "niminti",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§710",
+        "§2900"
+      ],
+      "english": [
+        "move the eyelids",
+        "blink"
+      ],
+      "verb_forms": {
+        "present": "āı˘nımíntırı˘ (-íttı-); perf. āı˘nımíntigori˘ (-íttı-, N. -ıko-, -ıho-). imperat. nımínti! (-íttı!)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tém˘míssı˘nımíttı˘",
+          "english": "his (her, its) eye blinks (eyes blink §4696a)."
+        }
+      ],
+      "categories": [
+        "Action",
+        "Body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "nımíntıng-ır",
+      "headword_simple": "nimintinger",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to blink"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "nımíntε˘",
+      "headword_simple": "niminte",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c"
+      ],
+      "english": [
+        "a small blood-sucking fly (Simulium griseicolle)",
+        "the Simulia"
+      ],
+      "object_form": "-tεg˘",
+      "plural_form": "-tεnč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "nımíntε˘dúngular˘šīter˘dıgrí˘hállı˘sun˘",
+          "english": "S. g. occurs in Dongola in winter in very great numbers."
+        },
+        {
+          "nubian": "nımíntε˘tékkı˘nımíntíngırın˘",
+          "english": "the Simulia make him (her, it) blink."
+        }
+      ],
+      "etymology": "[or *blinking < nımínt + -ε of n. act. §2234б].",
+      "categories": [
+        "Nature",
+        "Insects"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "nímnε",
+      "headword_simple": "nimne",
+      "pos": "n.",
+      "english": [
+        "antimony (used for blacking eyelids)"
+      ],
+      "object_form": "-eg˘",
+      "etymology": "[< *nímıne˘ < √nímin- + -ε of n. act., or. *quivering §2234б].",
+      "categories": [
+        "Cosmetics",
+        "Materials"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "nímır˘",
+      "headword_simple": "nimir",
+      "pos": "n.",
+      "english": [
+        "leopard"
+      ],
+      "object_form": "nımírk(ı)˘, -kı˘",
+      "plural_form": "ním(ı)rı˘",
+      "etymology": "[< Ar. نَمِر id. §1359].",
+      "arabic_translation": "namir",
+      "arabic_script": "نَمِر",
+      "categories": [
+        "Animals",
+        "Mammals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "níp!",
+      "headword_simple": "nip",
+      "pos": "imperat.",
+      "english": [
+        "roast"
+      ],
+      "verb_forms": {
+        "imperative": "níp! (of níb)"
+      },
+      "categories": [
+        "Cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "nísıd˘",
+      "headword_simple": "nisid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2256"
+      ],
+      "english": [
+        "year before last"
+      ],
+      "etymology": "[< *nísıd˘ (cp. §1125) < ní˘ last year + ıs˘? where? + -ıd˘ *making (§2256), so *making last year where?, i.e. displacement of last year].",
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 171
+    },
+    {
+      "headword": "nısídk(ı)˘",
+      "headword_simple": "nisidki",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§2462",
+        "§4665"
+      ],
+      "english": [
+        "the year before last"
+      ],
+      "object_form": "nısídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘, -ki˘, -ti˘",
+      "usage_examples": [
+        {
+          "nubian": "nısídir˘tōn˘índ˘ágran˘",
+          "english": "they have been (lived) here since the year before last."
+        },
+        {
+          "nubian": "nısíitkı˘nókkoran˘",
+          "english": "they went the year before last."
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 171
+    },
+    {
+      "headword": "nısídn˘d(ı)˘",
+      "headword_simple": "nisidndi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "of the year before last"
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 171
+    },
+    {
+      "headword": "níšš(ı)˘",
+      "headword_simple": "nissi",
+      "pos": "n.",
+      "english": [
+        "horn"
+      ],
+      "object_form": "-šıg˘",
+      "plural_form": "-šınč(ı)˘",
+      "verb_forms": {
+        "present": "-ġ˘uġ˘- < -d˘uġ˘- (§550)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "níššıgĕḡ˘ǧóm",
+          "english": "to butt"
+        }
+      ],
+      "categories": [
+        "anatomy",
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 171
+    },
+    {
+      "headword": "nızéza",
+      "headword_simple": "nizeza",
+      "pos": "n.",
+      "english": [
+        "Nizeiza (on map), a village on the right bank of the Nile about 24 miles above Ed-Debbah"
+      ],
+      "object_form": "-zag˘",
+      "etymology": "[نزيزة dim. of نز water oozing from the ground]",
+      "arabic_translation": "نزيزة",
+      "arabic_script": "نزيزة",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 171
+    },
+    {
+      "headword": "nób˘",
+      "headword_simple": "nob",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§79, 81",
+        "§2053"
+      ],
+      "english": [
+        "Nubian",
+        "native of Nubia",
+        "member of the Nubian tribes north of Dongola, esp. Mahasi-speaking Nubian, native of Nubia between Dongola and Dar-El-Kunuz"
+      ],
+      "object_form": "nóbk(ı)˘, nópk(ı)˘, -ki˘",
+      "plural_form": "nóbı˘",
+      "usage_examples": [
+        {
+          "nubian": "nóm˘ká˘sé?",
+          "english": "where is the Nubian's (Mahasi's) house?"
+        },
+        {
+          "nubian": "nóbım˘báññıt˘tónǧılun˘",
+          "english": "the (Mahasi) Nubians' language is beautiful."
+        }
+      ],
+      "etymology": "[§2053; cp. Νοῦβαι, Νουβαῖοι, Νουβάδαι (RN, p. vii); Sudan Ar. نوبة nōba Nubians; τα-Νουβατια, Νουβατια, Νουβαδια; τα Ναπατα, αι Ναπαται, Napata (RN ib.); see MAS, i, pp. 12 ff.; cp. núba˘ Nubian (language)]",
+      "arabic_translation": "نوبة",
+      "arabic_script": "نوبة",
+      "categories": [
+        "people",
+        "ethnicity"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 171
+    },
+    {
+      "headword": "nóm˘d(ı)˘",
+      "headword_simple": "nomdi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the (a) Nubian"
+      ],
+      "categories": [
+        "ethnicity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 171
+    },
+    {
+      "headword": "nobín˘d(ı)˘",
+      "headword_simple": "nobindi",
+      "pos": "adj./n.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the Nubians",
+        "Nubian, esp. of Mahas",
+        "the language of the Nubians, esp. the Mahasi dialect (massınčínd(ı)˘)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nobíndıg˘uññúmmunun˘",
+          "english": "(s)he doesn't know (understand) Nubian (etc.)."
+        },
+        {
+          "nubian": "nobíndıb˘báññıran˘",
+          "english": "they speak (Mahasi) Nubian."
+        },
+        {
+          "nubian": "nobíndıgĕb˘báññıran˘",
+          "english": "they speak (Mahasi) Nubian."
+        }
+      ],
+      "categories": [
+        "language",
+        "ethnicity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 171
+    },
+    {
+      "headword": "nób",
+      "headword_simple": "nob",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§2053, 2781",
+        "RSN, §129"
+      ],
+      "english": [
+        "stew",
+        "cook",
+        "beat up (stew)"
+      ],
+      "verb_forms": {
+        "present": "ā˘nóbrı˘; -nópk- (obj. form?) / áı˘nóbrı˘(?) (ind. pres.) [Note: text varies slightly in rendering ā˘nóbrı˘ vs. ind. pres.] [Check grammar for full forms: ind. pres. āı˘nóbrı˘; perf. āı˘nóbkorı˘.] [part. pres. nóbıl˘; past nóbel˘; def. imperat. nóbos!, nobós!, nobó!]"
+      },
+      "usage_examples": [
+        {
+          "nubian": "én˘ǧakútkı˘nóbın˘",
+          "english": "the woman cooks the stew."
+        },
+        {
+          "nubian": "marragáttı˘nópkorı˘",
+          "english": "I (have) made the (some) broth."
+        },
+        {
+          "nubian": "ǧakúttı˘nobóskorı˘",
+          "english": "I have cooked the stew."
+        }
+      ],
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 171
+    },
+    {
+      "headword": "nóbd(ı)˘",
+      "headword_simple": "nobdi",
+      "pos": "n.",
+      "english": [
+        "cooking-stick",
+        "twirling-stick",
+        "stick about one foot long with cross-piece of about three inches near one end",
+        "instrument inserted in stew (ǧákud˘) and twirled between palms to stir contents"
+      ],
+      "object_form": "-dı-g˘",
+      "plural_form": "-ı-nč(ı)˘",
+      "verb_forms": {
+        "participle": "ǧákud˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "household",
+        "kitchenware"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nobódd(ı)˘",
+      "headword_simple": "noboddi",
+      "pos": "n.",
+      "english": [
+        "cooking-stick",
+        "twirling-stick"
+      ],
+      "object_form": "-dı-g˘",
+      "plural_form": "-ı-nč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "household",
+        "kitchenware"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nóbar",
+      "headword_simple": "nobar",
+      "pos": "n.",
+      "english": [
+        "stewing"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nobíd",
+      "headword_simple": "nobid",
+      "pos": "n.",
+      "english": [
+        "stewing"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nób-an",
+      "headword_simple": "nob-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to stew",
+        "let stew"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nobɛd-ág-",
+      "headword_simple": "nobed-ag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having stewed"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ɛ́n˘ǧakúttı˘nobɛdágın",
+          "english": "the woman has cooked the stew."
+        }
+      ],
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nób-kattı-",
+      "headword_simple": "nob-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be stewed"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ǧákud˘nobkattóskó",
+          "english": "the stew has been cooked."
+        }
+      ],
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nob-tó",
+      "headword_simple": "nob-to",
+      "pos": "v.i.",
+      "english": [
+        "enter into a liquid and become saturated and dissipated",
+        "enter and melt",
+        "melt in",
+        "melt",
+        "enter (as if) stewing"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "áǧw˘ıččır˘nobtón",
+          "english": "the soft dates melt in the milk."
+        },
+        {
+          "nubian": "áǧwaǧ˘ǧúrumın˘ıččır˘nobtónn˘íllår",
+          "english": "(s)he kneads (a mass of) soft dates that they may melt in the milk."
+        },
+        {
+          "nubian": "áǧwaǧ˘ǧogórran˘ıččır˘noptóŋ-karam",
+          "english": "they squeeze the soft dates that they may melt in the milk."
+        }
+      ],
+      "categories": [
+        "cooking",
+        "physics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nõbáštı˘",
+      "headword_simple": "nobasti",
+      "pos": "n.",
+      "english": [
+        "person on duty"
+      ],
+      "object_form": "-tı-g˘",
+      "plural_form": "-tı-nč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "innówwıg˘âî˘nobášt˘érı",
+          "english": "today I am on duty."
+        }
+      ],
+      "categories": [
+        "occupation"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nõbátšı˘",
+      "headword_simple": "nobatsi",
+      "pos": "n.",
+      "english": [
+        "person on duty",
+        "employee (of any kind) on duty"
+      ],
+      "object_form": "-šı-g˘",
+      "plural_form": "nõbatšínč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< Arabic نوبَتْجي id.]",
+      "arabic_translation": "on-duty employee",
+      "arabic_script": "نوبَتْجي",
+      "categories": [
+        "occupation"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nõbátšıkanɛ",
+      "headword_simple": "nobatsikane",
+      "pos": "n.",
+      "english": [
+        "being on duty",
+        "time for being on duty",
+        "turn on duty"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "innówwın˘nobátšıkanɛ˘sâlehndí",
+          "english": "today the turn on duty is Şālih's."
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nóbrɛ˘",
+      "headword_simple": "nobre",
+      "pos": "n.",
+      "english": [
+        "gold"
+      ],
+      "object_form": "nóbreg˘, nóbrég˘, nobrég˘",
+      "verb_forms": {},
+      "compounds": [
+        {
+          "form": "nóbrɛn˘ákaš",
+          "meaning": "gold ear-ring"
+        },
+        {
+          "form": "nobrén˘tábıd",
+          "meaning": "goldsmith"
+        },
+        {
+          "form": "nobrén-da˘",
+          "meaning": "Home of Gold, name of a village near Sór"
+        }
+      ],
+      "usage_examples": [],
+      "etymology": "[with nób- cp. Eg. nb, Copt. NOYB (RSN, §129 s.v. nábi), ON. ⲛⲟⲩⲃ gold GNT, p. 69 (6); -r- intensive (§4586), -ε of n. ess. (§2234β)]",
+      "categories": [
+        "mineral"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nobrén-d(ı)˘",
+      "headword_simple": "nobrendi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to gold",
+        "of gold",
+        "golden"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "mineral"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    },
+    {
+      "headword": "nódd(ı)˘",
+      "headword_simple": "noddi",
+      "pos": "v.t.",
+      "english": [
+        "cut",
+        "cut up",
+        "cut into pieces",
+        "cut off",
+        "cut down"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< *nórd(ı) (RNW s.v.); nór- cogn. with nór grind §2868]",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 171
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "book_page_number": 182,
+  "letter_section": "W",
+  "entries": [
+    {
+      "headword": "üw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "üw"
+        }
+      ],
+      "english": [
+        "thread",
+        "string"
+      ],
+      "variant_forms": [
+        "ürw"
+      ],
+      "usage_examples": [
+        "for ürw thread, string"
+      ],
+      "cognates": [],
+      "arabic_translation": "خيط",
+      "arabic_script": "خيط",
+      "ipa": "/yːw/",
+      "simple_roman": "uw",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "ürw",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay üw-ki jannī-re. = I am spinning thread."
+    },
+    {
+      "headword": "üw-o",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "üw-o"
+        },
+        {
+          "dialect": "M",
+          "form": "üwwō"
+        },
+        {
+          "dialect": "D",
+          "form": "ōwi"
+        },
+        {
+          "dialect": "K",
+          "form": "ōwu"
+        }
+      ],
+      "english": [
+        "two"
+      ],
+      "variant_forms": [
+        "üwítti",
+        "üwínti",
+        "üwwō-ni",
+        "üwwōngār",
+        "üw-g'os"
+      ],
+      "cognates": [],
+      "arabic_translation": "اثنان",
+      "arabic_script": "اثنان",
+      "ipa": "/ˈyː.wo/",
+      "simple_roman": "uwo",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "root": "ōw",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id-ī üwwō tā-re. = Two men are coming."
+    },
+    {
+      "headword": "üz-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "üz-ē"
+        }
+      ],
+      "english": [
+        "want",
+        "desire"
+      ],
+      "usage_examples": [
+        "üzē-mēni(m) I don't want"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "āwiz",
+          "meaning": "wanting"
+        }
+      ],
+      "arabic_translation": "أراد",
+      "arabic_script": "يريد",
+      "ipa": "/yːˈzeː/",
+      "simple_roman": "uzee",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ter üzē-mēn-im. = I don't want it."
+    },
+    {
+      "headword": "wácc",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wácc"
+        }
+      ],
+      "english": [
+        "burst",
+        "break forth",
+        "bubble out"
+      ],
+      "variant_forms": [
+        "waččir",
+        "wačč-ir"
+      ],
+      "cognates": [],
+      "arabic_translation": "انفجر",
+      "arabic_script": "انفجر",
+      "ipa": "/ˈwatʃː/",
+      "simple_roman": "wachch",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "wal",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman wácc-i-re. = The water is bubbling out."
+    },
+    {
+      "headword": "wadai",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wadai"
+        }
+      ],
+      "english": [
+        "shake",
+        "tremble"
+      ],
+      "variant_forms": [
+        "wadai-kir"
+      ],
+      "cognates": [],
+      "arabic_translation": "ارتجف",
+      "arabic_script": "ارتجف",
+      "ipa": "/waˈdaɪ/",
+      "simple_roman": "wadai",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kássi-go wadai-i-re. = Every part of him is trembling."
+    },
+    {
+      "headword": "wad-d",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wad-d"
+        },
+        {
+          "dialect": "M",
+          "form": "wan-d"
+        }
+      ],
+      "english": [
+        "dig out",
+        "excavate"
+      ],
+      "variant_forms": [
+        "wadd-il"
+      ],
+      "cognates": [],
+      "arabic_translation": "حفر",
+      "arabic_script": "حفر",
+      "ipa": "/wadː/",
+      "simple_roman": "wadd",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter kisse-gi wadd-i-re. = He is digging the pit."
+    },
+    {
+      "headword": "wādē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "wādē"
+        }
+      ],
+      "english": [
+        "small green pumpkins"
+      ],
+      "cognates": [],
+      "arabic_translation": "يقطين صغير",
+      "arabic_script": "قرع صغير",
+      "ipa": "/ˈwaː.deː/",
+      "simple_roman": "waadee",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wādē-gi kā-re. = I am eating green pumpkins."
+    },
+    {
+      "headword": "wadi",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wadi"
+        }
+      ],
+      "english": [
+        "incise for bleeding",
+        "scarify"
+      ],
+      "variant_forms": [
+        "wadi-r",
+        "wadi-t",
+        "waddāb",
+        "wattāb",
+        "wartāb"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "wathy",
+          "meaning": "sprain/incision"
+        }
+      ],
+      "arabic_translation": "شرّط للحجامة",
+      "arabic_script": "شرط",
+      "ipa": "/ˈwa.di/",
+      "simple_roman": "wadi",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "hakīm-gi wadi-t-ki gō-re. = The doctor is making an incision."
+    },
+    {
+      "headword": "wāi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wāi"
+        }
+      ],
+      "english": [
+        "time",
+        "past time",
+        "tradition"
+      ],
+      "usage_examples": [
+        "wāi-gi-nan jeni-gi K. in days of yore.",
+        "wāi-in ogjī-n ig-id D. tradition."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wayel",
+          "meaning": "old, grown up"
+        }
+      ],
+      "arabic_translation": "زمن",
+      "arabic_script": "زمن",
+      "ipa": "/waːɪ/",
+      "simple_roman": "waai",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wāi-gi-nan jeni-gi. = In days of yore."
+    },
+    {
+      "headword": "wāi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "wāi"
+        },
+        {
+          "dialect": "DM",
+          "form": "wāy"
+        }
+      ],
+      "english": [
+        "fly",
+        "row"
+      ],
+      "usage_examples": [
+        "Also in M. = wau row."
+      ],
+      "cognates": [],
+      "arabic_translation": "طيران",
+      "arabic_script": "طار",
+      "ipa": "/waːɪ/",
+      "simple_roman": "waai",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kawurt-i wāi-i-re. = The bird is flying."
+    },
+    {
+      "headword": "waiā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "waiā"
+        },
+        {
+          "dialect": "ON",
+          "form": "οδεια"
+        }
+      ],
+      "english": [
+        "woe",
+        "sorrow"
+      ],
+      "variant_forms": [
+        "wai-ko"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "wai",
+          "meaning": "woe"
+        },
+        {
+          "language": "Hamitic",
+          "form": "way",
+          "meaning": "woe"
+        }
+      ],
+      "arabic_translation": "ويل",
+      "arabic_script": "ويل",
+      "ipa": "/waˈjaː/",
+      "simple_roman": "waiaa",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "waiā ter-ka! = Woe to him!"
+    },
+    {
+      "headword": "wain-da",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dill",
+          "form": "wain-da"
+        },
+        {
+          "dialect": "Dai",
+          "form": "oin-do"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "oin-dū"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "we-da"
+        }
+      ],
+      "english": [
+        "earth",
+        "sand"
+      ],
+      "cognates": [],
+      "arabic_translation": "تربة",
+      "arabic_script": "تراب",
+      "ipa": "/ˈwaɪn.da/",
+      "simple_roman": "wain-da",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wain-da bū-re. = The earth is dry."
+    },
+    {
+      "headword": "waiyi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "waiyi"
+        },
+        {
+          "dialect": "K",
+          "form": "waiye-bū"
+        }
+      ],
+      "english": [
+        "be well",
+        "healthy",
+        "please don't"
+      ],
+      "usage_examples": [
+        "waiye K. a polite negative = Please don't!",
+        "waiye-tār-gi please don't come!",
+        "waiye-jōme-gi please don't strike!"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "faiy-",
+          "meaning": "be well"
+        },
+        {
+          "language": "Nilotic",
+          "form": "m-weiy",
+          "meaning": "well"
+        }
+      ],
+      "arabic_translation": "سليم",
+      "arabic_script": "بخير",
+      "ipa": "/ˈwaɪ.ji/",
+      "simple_roman": "waiyi",
+      "categories": [
+        "greeting",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "waiye-būru-ā? = Are ye well?"
+    },
+    {
+      "headword": "waj-íj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "waj-íj"
+        }
+      ],
+      "english": [
+        "gabble",
+        "chatter"
+      ],
+      "variant_forms": [
+        "waj-wij-é"
+      ],
+      "cognates": [],
+      "arabic_translation": "ثرثر",
+      "arabic_script": "ثرثرة",
+      "ipa": "/waˈdʒidʒ/",
+      "simple_roman": "waj-ij",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter-go waj-íj-e-re. = They are chattering all at once."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 182, covering the end of section 'U' and the beginning of 'W'. Dialect variants for numbers (two) and regional forms for 'earth' were consolidated within the respective entries. The polite negative usage of 'waiye' in Kenzi is noted as an idiomatic extension."
+}

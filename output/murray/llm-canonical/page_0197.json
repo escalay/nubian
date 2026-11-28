@@ -1,0 +1,935 @@
+{
+  "book_page_number": 149,
+  "letter_section": "s",
+  "entries": [
+    {
+      "headword": "sill",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sill"
+        },
+        {
+          "dialect": "D",
+          "form": "sill"
+        },
+        {
+          "dialect": "M",
+          "form": "sill"
+        }
+      ],
+      "english": [
+        "wrap up",
+        "swaddle",
+        "bind corn"
+      ],
+      "variant_forms": [
+        "silli",
+        "sill-atti",
+        "silla-tē"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "sil-i",
+          "meaning": "be twisted"
+        }
+      ],
+      "arabic_translation": "لف",
+      "arabic_script": "لف",
+      "ipa": "/sil/",
+      "simple_roman": "sill",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay gā-ka sill-ī-re. = I wrap the cloth."
+    },
+    {
+      "headword": "sill-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sill-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "sīlle"
+        }
+      ],
+      "english": [
+        "fat",
+        "lard"
+      ],
+      "arabic_translation": "شحم",
+      "arabic_script": "شحم",
+      "ipa": "/ˈsilːeː/",
+      "simple_roman": "sille",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sillē tī-n-ga. = Give (me) some fat."
+    },
+    {
+      "headword": "silli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "silli"
+        }
+      ],
+      "english": [
+        "fine thin cakes of bread"
+      ],
+      "arabic_translation": "خبز رقيق",
+      "arabic_script": "خبز رقيق",
+      "ipa": "/ˈsilːi/",
+      "simple_roman": "silli",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "silō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "silō"
+        },
+        {
+          "dialect": "M",
+          "form": "sili"
+        },
+        {
+          "dialect": "M",
+          "form": "silo"
+        }
+      ],
+      "english": [
+        "rib"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ḏiló",
+          "meaning": "rib (Saho)"
+        }
+      ],
+      "arabic_translation": "ضلع",
+      "arabic_script": "ضلع",
+      "ipa": "/ˈsi.loː/",
+      "simple_roman": "silo",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sīm",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "siw"
+        },
+        {
+          "dialect": "M",
+          "form": "sīm"
+        }
+      ],
+      "english": [
+        "cress"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "siw",
+          "meaning": "hay, grass (Coptic)"
+        }
+      ],
+      "arabic_translation": "رشاد",
+      "arabic_script": "رشاد",
+      "ipa": "/siːm/",
+      "simple_roman": "siim",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "simárk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "simárk"
+        },
+        {
+          "dialect": "M",
+          "form": "simárk"
+        }
+      ],
+      "english": [
+        "be in haste",
+        "be angry"
+      ],
+      "variant_forms": [
+        "zimark"
+      ],
+      "arabic_translation": "غضب",
+      "arabic_script": "غضب",
+      "ipa": "/siˈmark/",
+      "simple_roman": "simark",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "simát-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "simát-ti"
+        }
+      ],
+      "english": [
+        "sweat"
+      ],
+      "variant_forms": [
+        "simátt-añ (v.i. sweat)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sumāh",
+          "meaning": "sweat"
+        }
+      ],
+      "arabic_translation": "عرق",
+      "arabic_script": "عرق",
+      "ipa": "/siˈmatːi/",
+      "simple_roman": "simat-ti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "simō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "simō"
+        }
+      ],
+      "english": [
+        "heaven",
+        "sky"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "samā",
+          "meaning": "sky"
+        }
+      ],
+      "arabic_translation": "سماء",
+      "arabic_script": "سماء",
+      "ipa": "/ˈsi.moː/",
+      "simple_roman": "simo",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sīne-kir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "sīne-kir"
+        }
+      ],
+      "english": [
+        "anger",
+        "irritate"
+      ],
+      "arabic_translation": "أغضب",
+      "arabic_script": "أغضب",
+      "ipa": "/ˈsiːne.kir/",
+      "simple_roman": "siine-kir",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "kir",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "síngir",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "síngir"
+        }
+      ],
+      "english": [
+        "handsome",
+        "beautiful"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "sigila, šigila",
+          "meaning": "handsome (Kunama)"
+        }
+      ],
+      "arabic_translation": "جميل",
+      "arabic_script": "جميل",
+      "ipa": "/ˈsiŋ.ɡir/",
+      "simple_roman": "singir",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "siña",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "siña"
+        }
+      ],
+      "english": [
+        "a small fish"
+      ],
+      "arabic_translation": "سمكة صغيرة",
+      "arabic_script": "سمكة صغيرة",
+      "ipa": "/ˈsi.ɲa/",
+      "simple_roman": "sinya",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "siñē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "siñē"
+        },
+        {
+          "dialect": "K",
+          "form": "sīja"
+        },
+        {
+          "dialect": "K",
+          "form": "sīje"
+        }
+      ],
+      "english": [
+        "game resembling checkers"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sīğa-t",
+          "meaning": "game"
+        }
+      ],
+      "arabic_translation": "سيجة",
+      "arabic_script": "سيجة",
+      "ipa": "/siˈɲeː/",
+      "simple_roman": "sinye",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sīr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sīr"
+        },
+        {
+          "dialect": "M",
+          "form": "sīr"
+        },
+        {
+          "dialect": "K",
+          "form": "sirri"
+        },
+        {
+          "dialect": "D",
+          "form": "šīr"
+        }
+      ],
+      "english": [
+        "hair"
+      ],
+      "arabic_translation": "شعر",
+      "arabic_script": "شعر",
+      "ipa": "/siːr/",
+      "simple_roman": "siir",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sīr-n ólli-r. = A goat-hair net for pots."
+    },
+    {
+      "headword": "sīr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sīr"
+        },
+        {
+          "dialect": "M",
+          "form": "sīr"
+        }
+      ],
+      "english": [
+        "wrap a rag round the teats of an ewe to wean the lambs"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zār (ṣarr)",
+          "meaning": "to bind"
+        }
+      ],
+      "arabic_translation": "صر الضرع",
+      "arabic_script": "صر الضرع",
+      "ipa": "/siːr/",
+      "simple_roman": "siir",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sīr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sīr"
+        },
+        {
+          "dialect": "K",
+          "form": "sil"
+        }
+      ],
+      "english": [
+        "leak"
+      ],
+      "arabic_translation": "تسرب",
+      "arabic_script": "تسرب",
+      "ipa": "/siːr/",
+      "simple_roman": "siir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sīr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sīr"
+        }
+      ],
+      "english": [
+        "stalk of fruit"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sir",
+          "meaning": "stalk (Beja)"
+        }
+      ],
+      "arabic_translation": "ساق الثمرة",
+      "arabic_script": "ساق الثمرة",
+      "ipa": "/siːr/",
+      "simple_roman": "siir",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sir-č",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sir-č"
+        },
+        {
+          "dialect": "M",
+          "form": "sir-č"
+        }
+      ],
+      "english": [
+        "slip",
+        "slide"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šar'",
+          "meaning": "throw to the ground"
+        }
+      ],
+      "arabic_translation": "انزلق",
+      "arabic_script": "انزلق",
+      "ipa": "/sirtʃ/",
+      "simple_roman": "sir-ch",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sirgi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "sirgi"
+        }
+      ],
+      "english": [
+        "chief"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sarki",
+          "meaning": "chief (Hausa)"
+        }
+      ],
+      "arabic_translation": "عمدة",
+      "arabic_script": "عمدة",
+      "ipa": "/ˈsir.ɡi/",
+      "simple_roman": "sirgi",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sīri",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "sīri"
+        },
+        {
+          "dialect": "Dai",
+          "form": "šīri"
+        }
+      ],
+      "english": [
+        "earth-coloured",
+        "dirty"
+      ],
+      "arabic_translation": "وسخ",
+      "arabic_script": "وسخ",
+      "ipa": "/ˈsiː.ri/",
+      "simple_roman": "siiri",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bol šīri Dai. = A dirty beast (hyena)."
+    },
+    {
+      "headword": "sirin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sirin"
+        }
+      ],
+      "english": [
+        "small sweet-scented plant"
+      ],
+      "arabic_translation": "نبات عطري",
+      "arabic_script": "نبات عطري",
+      "ipa": "/ˈsi.rin/",
+      "simple_roman": "sirin",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sirtihan",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sirtihan"
+        }
+      ],
+      "english": [
+        "women's silken garment"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "zardihān",
+          "meaning": "silk garment (Egyptian Arabic)"
+        }
+      ],
+      "arabic_translation": "ثوب حريري",
+      "arabic_script": "ثوب حريري",
+      "ipa": "/sir.tiˈhan/",
+      "simple_roman": "sirtihan",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sīu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sīu"
+        },
+        {
+          "dialect": "D",
+          "form": "sīu"
+        },
+        {
+          "dialect": "M",
+          "form": "sīw"
+        },
+        {
+          "dialect": "Dai",
+          "form": "sūd"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "swidū"
+        }
+      ],
+      "english": [
+        "sand"
+      ],
+      "variant_forms": [
+        "sīwsīw (gritty date)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sf-t",
+          "meaning": "sand (Ancient Egyptian)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "šo",
+          "meaning": "sand (Coptic)"
+        }
+      ],
+      "arabic_translation": "رمل",
+      "arabic_script": "رمل",
+      "ipa": "/siːu/",
+      "simple_roman": "siu",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "siūsiū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "siūsiū"
+        }
+      ],
+      "english": [
+        "chicken"
+      ],
+      "arabic_translation": "دجاجة",
+      "arabic_script": "دجاجة",
+      "ipa": "/ˈsiːu.siːu/",
+      "simple_roman": "siusiu",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sīw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sīw"
+        },
+        {
+          "dialect": "D",
+          "form": "sīu"
+        },
+        {
+          "dialect": "K",
+          "form": "sīb"
+        }
+      ],
+      "english": [
+        "be benumbed"
+      ],
+      "arabic_translation": "خدر",
+      "arabic_script": "خدر",
+      "ipa": "/siːw/",
+      "simple_roman": "siiw",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "síwīd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "síwīd"
+        },
+        {
+          "dialect": "D",
+          "form": "síwīd"
+        },
+        {
+          "dialect": "Dai",
+          "form": "sibit"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "sibet"
+        }
+      ],
+      "english": [
+        "sword"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sf-t",
+          "meaning": "sword (Ancient Egyptian)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "sēfe",
+          "meaning": "sword (Coptic)"
+        }
+      ],
+      "arabic_translation": "سيف",
+      "arabic_script": "سيف",
+      "ipa": "/ˈsi.wiːd/",
+      "simple_roman": "siwid",
+      "categories": [
+        "tool",
+        "military"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "síwir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "síwir"
+        },
+        {
+          "dialect": "M",
+          "form": "síwir"
+        }
+      ],
+      "english": [
+        "kite",
+        "eagle"
+      ],
+      "arabic_translation": "حدأة",
+      "arabic_script": "حدأة",
+      "ipa": "/ˈsi.wir/",
+      "simple_roman": "siwir",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sob-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sob-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "sabē"
+        },
+        {
+          "dialect": "D",
+          "form": "sabē"
+        },
+        {
+          "dialect": "ON",
+          "form": "sapal-an"
+        }
+      ],
+      "english": [
+        "wall"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sbt-y",
+          "meaning": "wall (Ancient Egyptian)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "sobt",
+          "meaning": "wall (Coptic)"
+        }
+      ],
+      "arabic_translation": "حائط",
+      "arabic_script": "حائط",
+      "ipa": "/ˈso.beː/",
+      "simple_roman": "sobe",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sōbo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sōbo"
+        }
+      ],
+      "english": [
+        "yellow dates",
+        "unripe dates"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "asuwu",
+          "meaning": "yellow dates (Beja)"
+        }
+      ],
+      "arabic_translation": "بلح",
+      "arabic_script": "بلح",
+      "ipa": "/ˈsoː.bo/",
+      "simple_roman": "sobo",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted terms from the page covering 'sill' to 'sōbo'. Specialized agricultural and avian terms were categorized based on context. IPA was provided for headwords with vowel length markings."
+}

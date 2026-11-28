@@ -1,0 +1,377 @@
+{
+  "book_page_number": 4,
+  "letter_section": "A",
+  "page_header": "ā-di—agāb",
+  "entries": [
+    {
+      "headword": "ā-di",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "romanization": "ā-di"
+        }
+      ],
+      "english": [
+        "we"
+      ],
+      "usage_examples": [
+        "only used of Midobis"
+      ]
+    },
+    {
+      "headword": "adi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "adi"
+        },
+        {
+          "dialect": "K",
+          "romanization": "edi"
+        },
+        {
+          "dialect": "D",
+          "romanization": "ēdi"
+        }
+      ],
+      "english": [
+        "hyena"
+      ],
+      "variant_forms": [
+        "ādi"
+      ]
+    },
+    {
+      "headword": "ádi",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "ádi"
+        }
+      ],
+      "english": [
+        "see!",
+        "behold!"
+      ],
+      "usage_examples": [
+        "ai ádi nógsi See! I am gone."
+      ]
+    },
+    {
+      "headword": "adin",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KM",
+          "romanization": "adin"
+        }
+      ],
+      "english": [
+        "this",
+        "these"
+      ],
+      "variant_forms": [
+        "adīni"
+      ]
+    },
+    {
+      "headword": "adir",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "adir"
+        }
+      ],
+      "english": [
+        "winter"
+      ]
+    },
+    {
+      "headword": "adl",
+      "pos": "v.i.",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "adl"
+        }
+      ],
+      "english": [
+        "stoop"
+      ]
+    },
+    {
+      "headword": "adla",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "adla"
+        }
+      ],
+      "english": [
+        "ditch",
+        "canal"
+      ]
+    },
+    {
+      "headword": "adw",
+      "pos": "v.i.",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "adw"
+        }
+      ],
+      "english": [
+        "fear",
+        "be hostile"
+      ],
+      "variant_forms": [
+        "adw-ir threaten",
+        "adúwi enemy"
+      ]
+    },
+    {
+      "headword": "af",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "af"
+        },
+        {
+          "dialect": "KD",
+          "romanization": "ab"
+        }
+      ],
+      "english": [
+        "throw",
+        "rock a child in one's arms"
+      ]
+    },
+    {
+      "headword": "af",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "af"
+        },
+        {
+          "dialect": "KD",
+          "romanization": "āb"
+        },
+        {
+          "dialect": "KD",
+          "romanization": "hab"
+        }
+      ],
+      "english": [
+        "catch",
+        "skim cold liquids"
+      ]
+    },
+    {
+      "headword": "afas-ē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "afas-ē"
+        }
+      ],
+      "english": [
+        "rope that binds the pots to the water-wheel"
+      ]
+    },
+    {
+      "headword": "affa",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "O.N.",
+          "romanization": "ⲁⲛⲛⲁ"
+        },
+        {
+          "dialect": "O.N.",
+          "romanization": "ⲁⲃⲃⲁ"
+        }
+      ],
+      "english": [
+        "for"
+      ]
+    },
+    {
+      "headword": "affāki",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "affāki"
+        }
+      ],
+      "english": [
+        "date-buds"
+      ]
+    },
+    {
+      "headword": "áffi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "áffi"
+        }
+      ],
+      "english": [
+        "child",
+        "boy"
+      ],
+      "variant_forms": [
+        "áffi-tōd child, boy",
+        "áffi-an be a child, grow childish",
+        "áffi-kanē childhood"
+      ]
+    },
+    {
+      "headword": "afoggi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "O.N.",
+          "romanization": "ⲁⲡⲟⲣⲣⲓ̄"
+        },
+        {
+          "dialect": "O.N.",
+          "romanization": "ⲁⲃⲟⲣⲣⲓ̄"
+        }
+      ],
+      "english": [
+        "sailor"
+      ]
+    },
+    {
+      "headword": "afti",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "afti"
+        }
+      ],
+      "english": [
+        "near"
+      ]
+    },
+    {
+      "headword": "ag",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "ag"
+        }
+      ],
+      "english": [
+        "paternal uncle"
+      ],
+      "usage_examples": [
+        "ambann-ag paternal uncle"
+      ]
+    },
+    {
+      "headword": "āg",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "āg"
+        },
+        {
+          "dialect": "M",
+          "romanization": "āk"
+        }
+      ],
+      "english": [
+        "mouth"
+      ]
+    },
+    {
+      "headword": "āg",
+      "pos": "v.i.",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "āg"
+        },
+        {
+          "dialect": "O.N.",
+          "romanization": "ἄκ"
+        },
+        {
+          "dialect": "O.N.",
+          "romanization": "ἄρ"
+        },
+        {
+          "dialect": "Dai",
+          "romanization": "āku"
+        }
+      ],
+      "english": [
+        "be",
+        "exist",
+        "continue",
+        "live",
+        "sit"
+      ],
+      "usage_examples": [
+        "ai āgsi kirin, bu-tēgri D. where I was, I will stay.",
+        "Prefixed to the verbal stem, it denotes habit, wont (generally contracted to ā)—mándo ged ā-tūbsi."
+      ]
+    },
+    {
+      "headword": "agāb",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "agāb"
+        }
+      ],
+      "english": [
+        "patch",
+        "remnant"
+      ]
+    },
+    {
+      "headword": "agāb",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "agāb"
+        },
+        {
+          "dialect": "M",
+          "romanization": "abāg"
+        }
+      ],
+      "english": [
+        "end"
+      ],
+      "variant_forms": [
+        "agāb-an return, turn back"
+      ],
+      "usage_examples": [
+        "ósi-n agāb heel",
+        "kūb-in agāb stem",
+        "élédru-n agāb-ir after ye have found him."
+      ]
+    }
+  ],
+  "extraction_notes": "Extracted from page 4. Comparative cognates were matched against headwords based on column alignment. O.N. forms extracted using original script when legible."
+}

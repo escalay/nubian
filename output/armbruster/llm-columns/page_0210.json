@@ -1,0 +1,954 @@
+{
+  "page_number": 210,
+  "total_entries": 32,
+  "entries": [
+    {
+      "headword": "Takrúri",
+      "headword_simple": "Takruri",
+      "pos": "n.",
+      "english": [
+        "black person from the west or south-west"
+      ],
+      "object_form": "-rıg˘",
+      "plural_form": "-rınč(ı)˘",
+      "verb_forms": {
+        "present": "âi˘talabérı˘; perf. âi˘talabégori˘ (N. -éko-, -ého-)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "Darfur (MAS, I, p. 82); then generally (b) black person from the west or south-west",
+          "english": "Darfur (MAS, I, p. 82); then generally (b) black person from the west or south-west"
+        }
+      ],
+      "etymology": "[ < تكروري id.]",
+      "categories": [
+        "demonyms",
+        "ethnicity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 210
+    },
+    {
+      "headword": "talabé",
+      "headword_simple": "talabe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3621"
+      ],
+      "english": [
+        "demand",
+        "ask for"
+      ],
+      "verb_forms": {
+        "present": "âi˘talabérı˘ (N. -éko-, -ého-). tȧlȧbế"
+      },
+      "compounds": [
+        {
+          "form": "talabérar˘",
+          "meaning": "demanding, etc.",
+          "grammar_ref": "§§ 2200ff., 2207"
+        },
+        {
+          "form": "talabĕríd˘",
+          "meaning": "demanding, etc.",
+          "grammar_ref": "§§ 2256ff., 2260"
+        },
+        {
+          "form": "talabér-an",
+          "meaning": "tell to demand, etc., let demand, etc.",
+          "grammar_ref": "§§ 3890ff., 3899"
+        },
+        {
+          "form": "talabēr-eg-âg-",
+          "meaning": "be in the situation of having demanded",
+          "grammar_ref": "§§ 4071ff."
+        },
+        {
+          "form": "talabēr-ɛ-dól-",
+          "meaning": "be about to demand, etc.",
+          "grammar_ref": "§§ 4016-17, 4022, 4027"
+        },
+        {
+          "form": "talabēr-ɛ-mắ-",
+          "meaning": "become unable to demand, etc.",
+          "grammar_ref": "§§ 4016-17, 4036, 4041"
+        },
+        {
+          "form": "talabēred-âg-",
+          "meaning": "be in the situation of having demanded, etc.",
+          "grammar_ref": "§§ 3877ff."
+        },
+        {
+          "form": "talab-ế-kattı-",
+          "meaning": "be demanded, etc.",
+          "grammar_ref": "§ 4093"
+        }
+      ],
+      "etymology": "[ < طَلَبَ n. demand + -ế § 3621]",
+      "arabic_translation": "طلب",
+      "arabic_script": "طَلَبَ",
+      "ipa": "/talaˈbe/",
+      "categories": [
+        "communication",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 210
+    },
+    {
+      "headword": "talatín˘",
+      "headword_simple": "talatín",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§ 956a",
+        "§ 1306"
+      ],
+      "english": [
+        "thirty"
+      ],
+      "object_form": "-íng(ı)˘, -gi˘",
+      "compounds": [
+        {
+          "form": "talatín-d(ı)˘",
+          "meaning": "appertaining to 30, of 30, 30's.",
+          "grammar_ref": "§§ 2545ff., 2738"
+        },
+        {
+          "form": "talatín-ínt(ı)˘",
+          "meaning": "thirtieth.",
+          "grammar_ref": "§ 2742"
+        },
+        {
+          "form": "talatín-kırī˘",
+          "meaning": "about thirty.",
+          "grammar_ref": "§ 1701; § 2736"
+        }
+      ],
+      "etymology": "[ < ثَلَاثِينَ id. § 1306]",
+      "arabic_translation": "ثلاثون",
+      "arabic_script": "ثَلَاثِينَ",
+      "ipa": "/talaˈtiːn/",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 210
+    },
+    {
+      "headword": "tálīñ",
+      "headword_simple": "taliiñ",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§ 4437",
+        "§ 362"
+      ],
+      "english": [
+        "with quick steps",
+        "stepping rapidly",
+        "quickly"
+      ],
+      "compounds": [
+        {
+          "form": "talıñ-nóg",
+          "meaning": "walk with quick steps, walk fast.",
+          "grammar_ref": "§ 4127"
+        },
+        {
+          "form": "tálıñ-tálıñ",
+          "meaning": "with very quick steps, stepping very rapidly.",
+          "grammar_ref": "§ 4438b"
+        },
+        {
+          "form": "talıñ-talıñ-nóg",
+          "meaning": "walk with very quick steps, walk very fast.",
+          "grammar_ref": "§ 4127"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tálīñ!",
+          "english": "(walk) quickly!"
+        },
+        {
+          "nubian": "tálīñ-tálīñ! interj.",
+          "english": "(walk) very quickly!"
+        },
+        {
+          "nubian": "tálīñ-tálīñ˘nógın˘",
+          "english": "(s)he (it) walks with very quick steps."
+        },
+        {
+          "nubian": "talıñtalıñnógın˘",
+          "english": "(s)he (it) walks very fast."
+        }
+      ],
+      "etymology": "[? cp. Amh. ቶሎ quickly; cp. SNK, § 362]",
+      "ipa": "/ˈtaːliːɲ/",
+      "categories": [
+        "movement",
+        "speed"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 210
+    },
+    {
+      "headword": "tamám˘",
+      "headword_simple": "tamam",
+      "pos": "n.",
+      "english": [
+        "completion",
+        "complete",
+        "correct",
+        "accurate",
+        "right"
+      ],
+      "object_form": "tamámg(ı)˘, -gi˘; -ámg(ı)˘, -gi˘",
+      "plural_form": "tamámı˘",
+      "compounds": [
+        {
+          "form": "tamám-an-",
+          "meaning": "become complete, etc.",
+          "grammar_ref": "§ 3910α"
+        },
+        {
+          "form": "tamāman-tắ-",
+          "meaning": "come out complete, etc., turn out correct, etc., work out correctly, work out right.",
+          "grammar_ref": "§ 4151"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘tamámré?",
+          "english": "is this right?"
+        },
+        {
+          "nubian": "X. éndı˘tamámıré?",
+          "english": "is yours all right?"
+        },
+        {
+          "nubian": "Y. tamámun˘",
+          "english": "yes"
+        },
+        {
+          "nubian": "íngu˘tảmámıré?",
+          "english": "are these correct?"
+        },
+        {
+          "nubian": "hısáb˘tảmámáŋkó˘",
+          "english": "the calculation (account) came (has come) right."
+        },
+        {
+          "nubian": "hısáb˘tamāmantắgó˘",
+          "english": "the calculation (has) worked out correct."
+        }
+      ],
+      "etymology": "[ < تَمَام id.]",
+      "arabic_translation": "تمام",
+      "arabic_script": "تَمَام",
+      "ipa": "/taˈmaːm/",
+      "categories": [
+        "quality",
+        "state"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 210
+    },
+    {
+      "headword": "tamāmg˘ır",
+      "headword_simple": "tamamgir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3702",
+        "§ 707"
+      ],
+      "english": [
+        "cause or allow to be complete",
+        "render complete",
+        "complete",
+        "correct"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tóskıt˘tamāmgır, tókkon˘nagsέngır˘mεn˘",
+          "english": "make (put, etc.) exactly three, don't let there be less."
+        }
+      ],
+      "arabic_translation": "يتمم",
+      "arabic_script": "تمام",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tamanín˘",
+      "headword_simple": "tamanin",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§ 956a",
+        "§ 1306"
+      ],
+      "english": [
+        "eighty"
+      ],
+      "object_form": "-íng(ı)˘, -gi˘",
+      "etymology": "[id. § 1306. Arabic ثمانين]",
+      "arabic_translation": "ثمانون",
+      "arabic_script": "ثمانين",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tamanín-d(ı)˘",
+      "headword_simple": "tamanin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§ 2545",
+        "§ 2738"
+      ],
+      "english": [
+        "appertaining to 80",
+        "of 80",
+        "80's"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tamanín-ínt(ı)˘",
+      "headword_simple": "tamanin-inti",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§ 2742"
+      ],
+      "english": [
+        "eightieth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tamanín-kıri",
+      "headword_simple": "tamanin-kiri",
+      "pos": "num. adj.",
+      "grammar_refs": [
+        "§ 1701",
+        "§ 2736"
+      ],
+      "english": [
+        "about eighty"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tambanárt(ı)˘, -ti˘",
+      "headword_simple": "tambanarti",
+      "pos": "n.",
+      "english": [
+        "Tambanarti (on map)",
+        "an island about ten miles above Ed-Débbah"
+      ],
+      "object_form": "-tı˘",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "támug",
+      "headword_simple": "tamug",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 129",
+        "§ 4905"
+      ],
+      "english": [
+        "fight",
+        "contend",
+        "quarrel"
+      ],
+      "verb_forms": {
+        "present": "âı˘támug(ı)ri˘",
+        "perfect": "âı˘tamúgkori˘",
+        "imperative": "támuk!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ar˘tírgonon˘támugru˘",
+          "english": "we fight against them (we quarrel with them)."
+        },
+        {
+          "nubian": "bundúkkon˘sıwítkonget˘támugran˘",
+          "english": "they fight with gun and sword."
+        }
+      ],
+      "etymology": "[RSN, § 129]",
+      "arabic_translation": "يقاتل",
+      "categories": [
+        "conflict"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "támugar˘",
+      "headword_simple": "tamugar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2200"
+      ],
+      "english": [
+        "fighting"
+      ],
+      "categories": [
+        "conflict"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tamugíd˘",
+      "headword_simple": "tamugid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2256"
+      ],
+      "english": [
+        "fighting"
+      ],
+      "categories": [
+        "conflict"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "támugıd",
+      "headword_simple": "tamugid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2268",
+        "§ 2462"
+      ],
+      "english": [
+        "fight",
+        "battle",
+        "war",
+        "quarrel"
+      ],
+      "object_form": "tamugídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘",
+      "plural_form": "támugıdı˘",
+      "arabic_translation": "معركة، حرب",
+      "categories": [
+        "conflict"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "támug-an",
+      "headword_simple": "tamug-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3890"
+      ],
+      "english": [
+        "tell to fight",
+        "let fight"
+      ],
+      "categories": [
+        "conflict"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tamug(ı)r-εg-ā́g-",
+      "headword_simple": "tamugr-eg-aag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 4071"
+      ],
+      "english": [
+        "be about to fight"
+      ],
+      "categories": [
+        "conflict"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tamug-ε-dól-",
+      "headword_simple": "tamug-e-dol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 4022",
+        "§ 4027"
+      ],
+      "english": [
+        "be about to fight"
+      ],
+      "categories": [
+        "conflict"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tamug-ε-mắ-",
+      "headword_simple": "tamug-e-ma",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 4036",
+        "§ 4041"
+      ],
+      "english": [
+        "become unable to fight"
+      ],
+      "categories": [
+        "conflict"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tamugíng-ır",
+      "headword_simple": "tamuging-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3688"
+      ],
+      "english": [
+        "cause or allow to fight"
+      ],
+      "verb_forms": {
+        "present": "âı˘tamugıngíddı˘"
+      },
+      "categories": [
+        "conflict"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tánčε",
+      "headword_simple": "tance",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 2870"
+      ],
+      "english": [
+        "taste"
+      ],
+      "verb_forms": {
+        "present": "âı˘tánčεrı˘",
+        "perfect": "âı˘tánčεgori˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "εr˘marákkı˘tánčεgoná?",
+          "english": "did you taste (have you tasted) the broth?"
+        }
+      ],
+      "arabic_translation": "يتذوق",
+      "categories": [
+        "perception"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tánčεrar˘",
+      "headword_simple": "tancerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2200",
+        "§ 2211"
+      ],
+      "english": [
+        "tasting"
+      ],
+      "categories": [
+        "perception"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tánčεr-an",
+      "headword_simple": "tancer-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3890",
+        "§ 3899"
+      ],
+      "english": [
+        "tell to taste",
+        "let taste"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álıg˘úŋgı˘tánčεrã˘",
+          "english": "let ʿáli taste this."
+        }
+      ],
+      "categories": [
+        "perception"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 210
+    },
+    {
+      "headword": "tančεd-ág-",
+      "headword_simple": "tanced-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877 ff."
+      ],
+      "english": [
+        "be in the situation of having tasted"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "marákki˘tančεdágri",
+          "english": "I have tasted the broth."
+        }
+      ],
+      "categories": [
+        "perception"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 210
+    },
+    {
+      "headword": "tánčε-kattı-",
+      "headword_simple": "tance-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be tasted"
+      ],
+      "verb_forms": {
+        "present": "tánčε-kattı-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "perception"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 210
+    },
+    {
+      "headword": "-tànnan",
+      "headword_simple": "-tannan",
+      "pos": "deictic sign of predication",
+      "grammar_refs": [
+        "§ 939",
+        "§§ 4232-5",
+        "5785-91"
+      ],
+      "english": [
+        "it is"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "έn-tànnan",
+          "english": "it's the woman."
+        },
+        {
+          "nubian": "έnči-tànnan",
+          "english": "it's (they're) the women."
+        },
+        {
+          "nubian": "aî-tànnan",
+          "english": "it's I."
+        },
+        {
+          "nubian": "ér-tànnan",
+          "english": "it's you."
+        },
+        {
+          "nubian": "tér-tànnan",
+          "english": "it's (s)he (it)."
+        },
+        {
+          "nubian": "ár-tànnan",
+          "english": "it's we."
+        },
+        {
+          "nubian": "ír-tànnan",
+          "english": "it's you (pl.)."
+        },
+        {
+          "nubian": "tír-tànnan",
+          "english": "it's they."
+        },
+        {
+          "nubian": "tín˘tōd-tànnan",
+          "english": "it's their child."
+        },
+        {
+          "nubian": "ín˘tín˘tōd-tànnan",
+          "english": "this is their child (= ín˘tín˘tódun)."
+        },
+        {
+          "nubian": "ámbεs˘áskar-tànnan",
+          "english": "it's my brother the soldier."
+        },
+        {
+          "nubian": "X. mámu˘minéllé? what's that (yonder)? Y. zábin˘ğazmánči-tànnan",
+          "english": "it's the officer's boots."
+        },
+        {
+          "nubian": "dértı˘halás-tànnan and dértı˘xalás-sànnan (§ 686)",
+          "english": "the fast is over."
+        }
+      ],
+      "etymology": "[< *-tàr-n-an (§ 628) < *-tàr-an-an < -tàr- it (=tér, M. tár, ON. tap) + -an is says (§ 211) repeated like -εn-ε, -un-un]",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 210
+    },
+    {
+      "headword": "tángas",
+      "headword_simple": "tangas",
+      "pos": "n.",
+      "english": [
+        "Tangussi (on map), a large island four miles above Old Dongola"
+      ],
+      "object_form": "tangásk(ı), -ki",
+      "compounds": [
+        {
+          "form": "tangasnárt(ı)˘",
+          "meaning": "the island of Tángas"
+        }
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 210
+    },
+    {
+      "headword": "tắr",
+      "headword_simple": "tar",
+      "pos": "v.",
+      "english": [
+        "come"
+      ],
+      "verb_forms": {
+        "imperative": "tắr"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 210
+    },
+    {
+      "headword": "tarabéza",
+      "headword_simple": "tarabeza",
+      "pos": "n.",
+      "english": [
+        "table"
+      ],
+      "object_form": "-zag",
+      "plural_form": "tarabēzánč(ı), -zán-, -zén-, -či",
+      "etymology": "[ترابيزة < τράπεζα id.]",
+      "arabic_translation": "طاولة",
+      "arabic_script": "ترابيزة",
+      "ipa": "/tarabeːza/",
+      "categories": [
+        "furniture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 210
+    },
+    {
+      "headword": "táraf",
+      "headword_simple": "taraf",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 586"
+      ],
+      "english": [
+        "edge",
+        "border"
+      ],
+      "object_form": "taráfk(ı), -ki",
+      "plural_form": "tárafı",
+      "usage_examples": [
+        {
+          "nubian": "kúm˘táraf",
+          "english": "edge (top of side) of boat."
+        }
+      ],
+      "etymology": "[طرف id.]",
+      "arabic_translation": "طرف، حافة",
+      "arabic_script": "طرف",
+      "categories": [
+        "common"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 210
+    },
+    {
+      "headword": "táraga",
+      "headword_simple": "taraga",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 586"
+      ],
+      "english": [
+        "page",
+        "leaf (of book)"
+      ],
+      "object_form": "táragag",
+      "plural_form": "taragánč(ı)",
+      "compounds": [
+        {
+          "form": "kitắm˘táraga",
+          "meaning": "leaf of book"
+        }
+      ],
+      "etymology": "[طرقة one of series of successive things or of things overlying one another]",
+      "arabic_translation": "صفحة",
+      "arabic_script": "طرقة",
+      "categories": [
+        "literacy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 210
+    },
+    {
+      "headword": "-taran",
+      "headword_simple": "-taran",
+      "pos": "deictic sign of predication",
+      "grammar_refs": [
+        "§ 939",
+        "§§ 4232-5",
+        "5785-91"
+      ],
+      "english": [
+        "it is"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "έn-taran",
+          "english": "it's the woman."
+        },
+        {
+          "nubian": "έnči-taran",
+          "english": "it's the women."
+        },
+        {
+          "nubian": "aî-taran",
+          "english": "it's I."
+        },
+        {
+          "nubian": "tér-taran",
+          "english": "it's (s)he (it)."
+        },
+        {
+          "nubian": "aî˘ér-taran˘andágori",
+          "english": "I thought it was you."
+        },
+        {
+          "nubian": "tín˘tōd-taran",
+          "english": "it's their child."
+        }
+      ],
+      "etymology": "[(-tànnan) < -tar- it (=tεr, M. tar, ON. tap) + -an is < says (§ 211)]",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 210
+    }
+  ]
+}

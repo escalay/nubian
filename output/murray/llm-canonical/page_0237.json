@@ -1,0 +1,482 @@
+{
+  "book_page_number": 189,
+  "letter_section": "Z",
+  "entries": [
+    {
+      "headword": "zād",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "zād"
+        }
+      ],
+      "english": [
+        "food"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zād",
+          "meaning": "provisions"
+        }
+      ],
+      "arabic_translation": "طعام",
+      "arabic_script": "زاد / طعام",
+      "ipa": "/zaːd/",
+      "simple_roman": "zaad",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "zād-gi tīb-ir. = Bring the food."
+    },
+    {
+      "headword": "zai",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "zai"
+        }
+      ],
+      "english": [
+        "who",
+        "which"
+      ],
+      "variant_forms": [
+        "sai",
+        "isai"
+      ],
+      "arabic_translation": "من",
+      "arabic_script": "من / أي",
+      "ipa": "/zai/",
+      "simple_roman": "zai",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "zai ter-ē? = Who is he?"
+    },
+    {
+      "headword": "zara",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "zara"
+        }
+      ],
+      "english": [
+        "seeds",
+        "shoots of corn",
+        "herbs"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zarʿ",
+          "meaning": "sow"
+        }
+      ],
+      "arabic_translation": "بذور",
+      "arabic_script": "بذور / زرع",
+      "ipa": "/ˈza.ra/",
+      "simple_roman": "zara",
+      "categories": [
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "zara tūs-ir. = Plant the seeds."
+    },
+    {
+      "headword": "zētūn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "zētūn"
+        }
+      ],
+      "english": [
+        "olive"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zītūn",
+          "meaning": "olive"
+        }
+      ],
+      "arabic_translation": "زيتون",
+      "arabic_script": "زيتون",
+      "ipa": "/zeːˈtuːn/",
+      "simple_roman": "zeetuun",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "zētūn-i tí-r. = Open the olives."
+    },
+    {
+      "headword": "zī",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "zī"
+        }
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "variant_forms": [
+        "ziddo",
+        "zīllogo"
+      ],
+      "arabic_translation": "هل",
+      "arabic_script": "أداة استفهام",
+      "ipa": "/ziː/",
+      "simple_roman": "zii",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ziddo wē-r? = Where is one?"
+    },
+    {
+      "headword": "zimark",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "zimark"
+        },
+        {
+          "dialect": "KDM",
+          "form": "zumark"
+        },
+        {
+          "dialect": "KDM",
+          "form": "simark"
+        }
+      ],
+      "english": [
+        "be angry",
+        "be grieved"
+      ],
+      "variant_forms": [
+        "zimarkandi",
+        "zimárki-būl",
+        "zimárka-fī"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zamak",
+          "meaning": "anger"
+        },
+        {
+          "language": "Arabic",
+          "form": "zamğar",
+          "meaning": "be violent"
+        }
+      ],
+      "arabic_translation": "غضب",
+      "arabic_script": "يغضب / يحزن",
+      "ipa": "/ziˈmark/",
+      "simple_roman": "zimark",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "er zimark-ī? = Why are you angry?"
+    },
+    {
+      "headword": "zinni",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "zinni"
+        }
+      ],
+      "english": [
+        "bee"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zinn",
+          "meaning": "humming"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Som. šinni",
+          "meaning": "bee"
+        }
+      ],
+      "arabic_translation": "نحلة",
+      "arabic_script": "نحلة",
+      "ipa": "/ˈzin.ni/",
+      "simple_roman": "zinni",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "zinni gúm-ir. = The bee is buzzing."
+    },
+    {
+      "headword": "zōl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "zōl"
+        }
+      ],
+      "english": [
+        "man",
+        "individual"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zūl",
+          "meaning": "individual (Sudanese)"
+        }
+      ],
+      "arabic_translation": "شخص",
+      "arabic_script": "رجل / شخص",
+      "ipa": "/zoːl/",
+      "simple_roman": "zool",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "zōl wēr ā-ir. = One man is here."
+    },
+    {
+      "headword": "zūd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "zūd"
+        }
+      ],
+      "english": [
+        "go away",
+        "slip",
+        "fall from the hand"
+      ],
+      "usage_examples": [
+        "winji zūd-os-on = the star fell"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zūd",
+          "meaning": "drive away"
+        }
+      ],
+      "arabic_translation": "ذهب",
+      "arabic_script": "يذهب / يسقط / ينزلق",
+      "ipa": "/zuːd/",
+      "simple_roman": "zuud",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "winji zūd-os-on. = The star fell."
+    },
+    {
+      "headword": "zūd",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "zūd"
+        },
+        {
+          "dialect": "KDM",
+          "form": "sūd"
+        }
+      ],
+      "english": [
+        "alone",
+        "solely"
+      ],
+      "usage_examples": [
+        "mań zūl-logo = with the naked eye",
+        "ai simátti-log zūd-ań-j-ir = I am wet through with sweat"
+      ],
+      "arabic_translation": "وحيد",
+      "arabic_script": "وحيد / فقط",
+      "ipa": "/zuːd/",
+      "simple_roman": "zuud",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai zūd-ań-j-ir. = I am alone (given up to it)."
+    },
+    {
+      "headword": "zūd",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "zūd"
+        },
+        {
+          "dialect": "KDM",
+          "form": "sūd"
+        }
+      ],
+      "english": [
+        "empty"
+      ],
+      "variant_forms": [
+        "zūd-an",
+        "zūdi-kir"
+      ],
+      "arabic_translation": "فارغ",
+      "arabic_script": "فارغ",
+      "ipa": "/zuːd/",
+      "simple_roman": "zuud",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "āsi zūd-an. = The cup is empty."
+    },
+    {
+      "headword": "zuńg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "zuńg"
+        }
+      ],
+      "english": [
+        "squeeze"
+      ],
+      "variant_forms": [
+        "zuńgi-dār"
+      ],
+      "usage_examples": [
+        "er mē dūli-čī-n sellē-r zuńgi-dābūn = why have you thrust yourself in among the elders?",
+        "šeg-gi tū-r zuńgi-dābūn = he penetrated into the recesses of the cave"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zanaq",
+          "meaning": "squeeze, straiten"
+        }
+      ],
+      "arabic_translation": "عصر",
+      "arabic_script": "عصر / حشر",
+      "ipa": "/zuŋg/",
+      "simple_roman": "zunyɡ",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "šeg-gi tū-r zuńgi-dābūn. = He penetrated into the recesses of the cave."
+    },
+    {
+      "headword": "zurus",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "zurus"
+        }
+      ],
+      "english": [
+        "nose-ring"
+      ],
+      "arabic_translation": "حلقة الأنف",
+      "arabic_script": "زمام الأنف",
+      "ipa": "/ˈzu.rus/",
+      "simple_roman": "zurus",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "zurus wēr kōn-ir. = He has a nose-ring."
+    },
+    {
+      "headword": "zut",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "zut"
+        }
+      ],
+      "english": [
+        "whistle"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zaţţ",
+          "meaning": "buzz"
+        }
+      ],
+      "arabic_translation": "صفر",
+      "arabic_script": "صفر",
+      "ipa": "/zut/",
+      "simple_roman": "zut",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ai zut-ir. = I whistle."
+    }
+  ],
+  "extraction_notes": "Extracted entries from the 'Z' section. Note that Murray provides three distinct entries for 'zūd' based on part of speech (verb, adverb, adjective) which have been preserved. The headword 'zuńg' contains the character 'ń' which is represented in simple_roman as 'ny' following standard instructions for the tilde/n variants in this dictionary."
+}

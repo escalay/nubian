@@ -1,0 +1,666 @@
+{
+  "book_page_number": 108,
+  "letter_section": "k",
+  "entries": [
+    {
+      "headword": "koš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "koš"
+        }
+      ],
+      "english": [
+        "plant"
+      ],
+      "variant_forms": [
+        "kōjj",
+        "kōk"
+      ],
+      "arabic_translation": "yazra'",
+      "arabic_script": "يزرع",
+      "ipa": "/kɔʃ/",
+      "simple_roman": "kosh",
+      "categories": [
+        "agriculture",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "koš-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "koš-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "kuš-ē"
+        }
+      ],
+      "english": [
+        "safflower"
+      ],
+      "variant_forms": [
+        "kuš-ē"
+      ],
+      "arabic_translation": "qurtum",
+      "arabic_script": "قرطم",
+      "ipa": "/ˈkɔʃ.eː/",
+      "simple_roman": "koshee",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "koškir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "koškir"
+        }
+      ],
+      "english": [
+        "big needle"
+      ],
+      "arabic_translation": "ibra kabira",
+      "arabic_script": "إبرة كبيرة",
+      "ipa": "/ˈkɔʃ.kiɾ/",
+      "simple_roman": "koshkir",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "kōk-j-ir",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "košmar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "košmar"
+        }
+      ],
+      "english": [
+        "cotton"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian Arabic",
+          "form": "hešmar",
+          "meaning": "woollen shawl (Cashmere)"
+        }
+      ],
+      "arabic_translation": "qutn",
+      "arabic_script": "قطن",
+      "ipa": "/ˈkɔʃ.maɾ/",
+      "simple_roman": "koshmar",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "košob",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "košob"
+        }
+      ],
+      "english": [
+        "smash",
+        "shatter"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "gwašaba",
+          "meaning": "smash"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gwašab",
+          "meaning": "smash"
+        }
+      ],
+      "arabic_translation": "yuhattim",
+      "arabic_script": "يُحطم",
+      "ipa": "/ˈkɔʃ.ɔb/",
+      "simple_roman": "koshob",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kot",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kot"
+        }
+      ],
+      "english": [
+        "as much as"
+      ],
+      "variant_forms": [
+        "mikkoti-rō",
+        "isai-koti-rō"
+      ],
+      "usage_examples": [
+        "an ūrti en ūrti kott-im",
+        "in kā isai-koti-rō (How big is this house?)"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "kd",
+          "meaning": "likeness"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kōt",
+          "meaning": "quantity"
+        }
+      ],
+      "arabic_translation": "bi-qadr",
+      "arabic_script": "بِقدْر",
+      "ipa": "/kɔt/",
+      "simple_roman": "kot",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "an ūrti en ūrti kott-im. = My property is equal to your property."
+    },
+    {
+      "headword": "kōta",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kōta"
+        }
+      ],
+      "english": [
+        "elephant's trunk"
+      ],
+      "arabic_translation": "khurtum al-fil",
+      "arabic_script": "خرطوم الفيل",
+      "ipa": "/ˈkoː.ta/",
+      "simple_roman": "koota",
+      "categories": [
+        "animal",
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kottra",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kottra"
+        }
+      ],
+      "english": [
+        "seat"
+      ],
+      "arabic_translation": "maq'ad",
+      "arabic_script": "مقعد",
+      "ipa": "/ˈkɔt.ɾa/",
+      "simple_roman": "kottra",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kō-tōd",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kō-tōd"
+        }
+      ],
+      "english": [
+        "alone"
+      ],
+      "variant_forms": [
+        "kō-tuú-añ"
+      ],
+      "arabic_translation": "wahid",
+      "arabic_script": "وحيد",
+      "ipa": "/ˈkoː.toːd/",
+      "simple_roman": "koo-tood",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "kō",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kow",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kow"
+        },
+        {
+          "dialect": "M",
+          "form": "kau"
+        },
+        {
+          "dialect": "M",
+          "form": "kauwe"
+        }
+      ],
+      "english": [
+        "appear"
+      ],
+      "usage_examples": [
+        "úgros kow-en-gad when it was day"
+      ],
+      "arabic_translation": "zahara",
+      "arabic_script": "ظهر",
+      "ipa": "/kɔw/",
+      "simple_roman": "kow",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "koyal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "koyal"
+        },
+        {
+          "dialect": "K",
+          "form": "kōal"
+        }
+      ],
+      "english": [
+        "beginning",
+        "commencement"
+      ],
+      "variant_forms": [
+        "koyal-di"
+      ],
+      "usage_examples": [
+        "koyal-di-r on the first (day)"
+      ],
+      "arabic_translation": "bidaya",
+      "arabic_script": "بداية",
+      "ipa": "/ˈkɔ.jal/",
+      "simple_roman": "koyal",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "koyi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "koyi"
+        }
+      ],
+      "english": [
+        "wood",
+        "tree"
+      ],
+      "variant_forms": [
+        "koyi-r"
+      ],
+      "arabic_translation": "khashab",
+      "arabic_script": "خشب",
+      "ipa": "/ˈkɔ.ji/",
+      "simple_roman": "koyi",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "koyid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "koyid"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kuai"
+        }
+      ],
+      "english": [
+        "Christ's thorn jujube"
+      ],
+      "arabic_translation": "nabq",
+      "arabic_script": "نبق",
+      "ipa": "/ˈkɔ.jid/",
+      "simple_roman": "koyid",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "koyil",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "koyil"
+        }
+      ],
+      "english": [
+        "limp"
+      ],
+      "variant_forms": [
+        "koyyel"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ankual",
+          "meaning": "limping"
+        }
+      ],
+      "arabic_translation": "araja",
+      "arabic_script": "عرج",
+      "ipa": "/ˈkɔ.jil/",
+      "simple_roman": "koyil",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kū",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kū"
+        }
+      ],
+      "english": [
+        "pull out",
+        "draw a sword"
+      ],
+      "arabic_translation": "istalla",
+      "arabic_script": "استل",
+      "ipa": "/kuː/",
+      "simple_roman": "kuu",
+      "categories": [
+        "action",
+        "military"
+      ],
+      "difficulty": "intermediate",
+      "root": "kul",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuadya",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kuadya"
+        }
+      ],
+      "english": [
+        "hen"
+      ],
+      "arabic_translation": "dajaja",
+      "arabic_script": "دجاجة",
+      "ipa": "/ˈkwa.dja/",
+      "simple_roman": "kuadya",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kuadye",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kuadye"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kwaj-ū"
+        }
+      ],
+      "english": [
+        "meat"
+      ],
+      "arabic_translation": "lahm",
+      "arabic_script": "لحم",
+      "ipa": "/ˈkwa.dje/",
+      "simple_roman": "kuadye",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kuala",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kuala"
+        }
+      ],
+      "english": [
+        "quickly"
+      ],
+      "arabic_translation": "bi-sur'a",
+      "arabic_script": "بسرعة",
+      "ipa": "/ˈkwa.la/",
+      "simple_roman": "kuala",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kualel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kualel"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kwal-ū"
+        },
+        {
+          "dialect": "Dilling",
+          "form": "kwollul"
+        }
+      ],
+      "english": [
+        "night"
+      ],
+      "arabic_translation": "layl",
+      "arabic_script": "ليل",
+      "ipa": "/ˈkwa.lɛl/",
+      "simple_roman": "kualel",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kūarañ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kūarañ"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "guarañ"
+        }
+      ],
+      "english": [
+        "lance"
+      ],
+      "variant_forms": [
+        "gwaran",
+        "korañ"
+      ],
+      "arabic_translation": "rumh",
+      "arabic_script": "رمح",
+      "ipa": "/ˈkuː.a.ɾaɲ/",
+      "simple_roman": "kuarany",
+      "categories": [
+        "military",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kuar-té",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kuar-té"
+        }
+      ],
+      "english": [
+        "shoe"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "waro",
+          "meaning": "shoe"
+        }
+      ],
+      "arabic_translation": "hida'",
+      "arabic_script": "حذاء",
+      "ipa": "/kwaɾˈte/",
+      "simple_roman": "kuar-te",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kūb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kūb",
+          "plural": "kubl-ī"
+        }
+      ],
+      "english": [
+        "ship"
+      ],
+      "variant_forms": [
+        "kūb-n ērn-dě",
+        "kūb-n kǎde",
+        "kūb-in tū",
+        "kūb-in iri",
+        "kūb-in jēmbi",
+        "kūb-tōd"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kbn-t",
+          "meaning": "ship"
+        }
+      ],
+      "arabic_translation": "safina",
+      "arabic_script": "سفينة",
+      "ipa": "/kuːb/",
+      "simple_roman": "kuub",
+      "categories": [
+        "water",
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kūb-tōd aman-ir āg-en. = The boat is on the water."
+    }
+  ],
+  "extraction_notes": "Extracted multiple entries from Dairawi and Kordofanian dialects which Murray marks as related to Nilotic and Hamitic sources. The word 'kot' (as much as) shows a significant link to Ancient Egyptian 'kd'."
+}

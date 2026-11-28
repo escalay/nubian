@@ -1,0 +1,1008 @@
+{
+  "page_number": 71,
+  "total_entries": 48,
+  "entries": [
+    {
+      "headword": "dól-",
+      "headword_simple": "dol-",
+      "pos": "v.t. / v. aux.",
+      "english": [
+        "to like",
+        "to want",
+        "be about to",
+        "be on the point of",
+        "be just going to"
+      ],
+      "verb_forms": {
+        "present": "-dól- (at the end of a complex in -ε-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kúmbud˘dólná?",
+          "english": "do you (does s(he) (it)) like (want) eggs?"
+        },
+        {
+          "nubian": "désen˘dóllan˘",
+          "english": "they like him (her, it) very much."
+        },
+        {
+          "nubian": "šâig˘gúgr˘én˘dólli˘",
+          "english": "I like tea hot."
+        },
+        {
+          "nubian": "íngud˘dolíddi",
+          "english": "I like (want) these."
+        },
+        {
+          "nubian": "íngud˘doliríddi",
+          "english": "I like (want) these."
+        },
+        {
+          "nubian": "ín˘néfis˘ówwid˘dólin˘sókkerann˘íll-er˘",
+          "english": "this (one) requires two persons to lift it (him)."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dólar",
+      "headword_simple": "dolar",
+      "pos": "n.",
+      "english": [
+        "desire",
+        "wish",
+        "wanting",
+        "liking",
+        "love",
+        "affection"
+      ],
+      "verb_forms": {
+        "present": "-lår"
+      },
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dolíd",
+      "headword_simple": "dolid",
+      "pos": "n.",
+      "english": [
+        "desire",
+        "wish",
+        "wanting",
+        "liking",
+        "love",
+        "affection"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dolidk-ır-dól",
+      "headword_simple": "dolidk-ir-dol",
+      "pos": "v.t.",
+      "english": [
+        "desire intensely"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íngı˘dolidkırdóllan˘",
+          "english": "they desire (etc.) this (one) very much indeed."
+        }
+      ],
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dólt(ı)˘",
+      "headword_simple": "dolti",
+      "pos": "n.",
+      "english": [
+        "desire",
+        "wish",
+        "wanting",
+        "liking",
+        "love",
+        "affection"
+      ],
+      "verb_forms": {
+        "present": "dólar"
+      },
+      "usage_examples": [],
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dól-bū-",
+      "headword_simple": "dol-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a desired state or condition"
+      ],
+      "usage_examples": [],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dolɛd-âg-",
+      "headword_simple": "doled-ag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having desired"
+      ],
+      "usage_examples": [],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dolíng-ır",
+      "headword_simple": "doling-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause to desire",
+        "allow to desire"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tér˘âig˘íngı˘dolíngirın˘",
+          "english": "(s)he (it) makes me want (etc.) this."
+        }
+      ],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dōláb˘",
+      "headword_simple": "dolab",
+      "pos": "n.",
+      "english": [
+        "water-wheel",
+        "wheel to raise water for irrigation",
+        "cupboard"
+      ],
+      "object_form": "-ábk(ı)˘, -ápk(ı)˘, -kı˘",
+      "plural_form": "-ábı˘",
+      "usage_examples": [],
+      "etymology": "[ < دولاب id. ]",
+      "arabic_translation": "دولاب",
+      "arabic_script": "دولاب",
+      "categories": [
+        "agriculture",
+        "furniture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dōlám-d(ı)˘",
+      "headword_simple": "dolam-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the water-wheel"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dóll(ı)˘",
+      "headword_simple": "dolli",
+      "pos": "adj.",
+      "english": [
+        "deep"
+      ],
+      "verb_forms": {
+        "present": "-lıg˘ (obj.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éssı˘dóllın˘",
+          "english": "the water is deep."
+        }
+      ],
+      "categories": [
+        "measurement"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dóllıgıd",
+      "headword_simple": "dolligid",
+      "pos": "n.",
+      "english": [
+        "depth"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tén˘dóllıgıd˘mıŋkóttērré?",
+          "english": "what is its depth?"
+        },
+        {
+          "nubian": "tén˘dollıgíttı˘nál˘",
+          "english": "see what its depth is."
+        }
+      ],
+      "categories": [
+        "measurement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dóll-an-",
+      "headword_simple": "doll-an-",
+      "pos": "v.i.",
+      "english": [
+        "become deep",
+        "deepen"
+      ],
+      "usage_examples": [],
+      "categories": [],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dóllam-bū-",
+      "headword_simple": "dollam-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a deepening or deepened state or condition"
+      ],
+      "usage_examples": [],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dóllanɛd-âg-",
+      "headword_simple": "dollaned-ag-",
+      "pos": "v.i.",
+      "english": [
+        "be in the condition of having become deep"
+      ],
+      "usage_examples": [],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dóllıg-ır",
+      "headword_simple": "dollig-ir",
+      "pos": "v.t. caus. / v.t.",
+      "english": [
+        "cause or allow to become deep",
+        "make deep",
+        "deepen"
+      ],
+      "usage_examples": [],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dóllıgır-kúñur",
+      "headword_simple": "dolligir-kunur",
+      "pos": "v.t.",
+      "english": [
+        "bury deep"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ar˘dollıgırkuñúrkorn˘",
+          "english": "we (have) buried him (her, it, them) deep."
+        },
+        {
+          "nubian": "ar˘bıdollıgırkuñúrru˘",
+          "english": "we shall bury him (her, it, them) deep."
+        }
+      ],
+      "categories": [
+        "funereal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dōñ",
+      "headword_simple": "don",
+      "pos": "v.t.",
+      "english": [
+        "rear",
+        "bring up"
+      ],
+      "verb_forms": {
+        "present": "āî˘dóñ(ı)rı˘, εr˘dóñın˘ (-ñĩ˘, -ñí˘ ) राजकीय-don-ri, er-don-in (-ni, -ni); perf. āî˘dóñkorı˘. "
+      },
+      "usage_examples": [],
+      "categories": [
+        "upbringing",
+        "children",
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dóñar",
+      "headword_simple": "donar",
+      "pos": "n.",
+      "english": [
+        "rearing",
+        "bringing up"
+      ],
+      "verb_forms": {
+        "present": "-ñår˘, -ñer˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "upbringing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dōñíd",
+      "headword_simple": "donid",
+      "pos": "n.",
+      "english": [
+        "rearing",
+        "bringing up"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "upbringing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dōñɛd",
+      "headword_simple": "doned",
+      "pos": "n.",
+      "english": [
+        "rearing",
+        "bringing up",
+        "child or animal reared",
+        "nursling"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "upbringing",
+        "children",
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 71
+    },
+    {
+      "headword": "dōñéd-",
+      "headword_simple": "doñed",
+      "english": [
+        "bring up",
+        "rear"
+      ],
+      "object_form": "dōñédk(ı)˘, -étk(ı)˘, -étt(ı)˘",
+      "plural_form": "dóñedı",
+      "verb_forms": {
+        "present": "dōñédn˘u., -en˘c."
+      },
+      "usage_examples": [
+        {
+          "nubian": "ím˘búr˘án˘dōñédun˘",
+          "english": "I (we) brought this girl up."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 71
+    },
+    {
+      "headword": "dóñır",
+      "headword_simple": "doñir",
+      "english": [
+        "ram"
+      ],
+      "object_form": "dóñírk(ı)˘, -ki˘",
+      "plural_form": "dóñırı",
+      "verb_forms": {
+        "present": "dōñír § 1154"
+      },
+      "usage_examples": [],
+      "ipa": "doːɲir",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 71
+    },
+    {
+      "headword": "dõñ-kattı-",
+      "headword_simple": "doñ-katti",
+      "pos": "v.p.",
+      "english": [
+        "be reared"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ér˘sáír˘dõñkattıgõ?",
+          "english": "where were you brought up?"
+        },
+        {
+          "nubian": "árgor˘dõñkattıkori˘",
+          "english": "I was brought up in Argo."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 71
+    },
+    {
+      "headword": "dór",
+      "headword_simple": "dor",
+      "pos": "n.",
+      "english": [
+        "turn",
+        "successive occasion"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "án˘dórré?",
+          "english": "is it my turn?"
+        },
+        {
+          "nubian": "éndín˘",
+          "english": "yes, lit. it is yours."
+        },
+        {
+          "nubian": "álı˘mén˘tāgogo?",
+          "english": "why had ʿāli come? (§ 939)"
+        },
+        {
+          "nubian": "dór˘ténd˘egó",
+          "english": "it was his turn, lit. the turn was his"
+        }
+      ],
+      "etymology": "[< Eg. Ar. دور id.]",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 71
+    },
+    {
+      "headword": "dór",
+      "headword_simple": "dor",
+      "pos": "n.",
+      "english": [
+        "week"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dór˘wér˘jóm˘kólodun˘",
+          "english": "one week is seven days."
+        },
+        {
+          "nubian": "dórro˘jóm˘kólod˘dábun˘",
+          "english": "there are seven days in the week."
+        },
+        {
+          "nubian": "šahárro˘dór˘kémıs˘dábun˘",
+          "english": "there are four weeks in the month."
+        },
+        {
+          "nubian": "hamís˘táln˘dórkı˘bitáran˘",
+          "english": "they will come on Thursday week (يجوا دور الخميس الجاي)"
+        }
+      ],
+      "etymology": "[< Sudan Ar. دور id.]",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 71
+    },
+    {
+      "headword": "dóš",
+      "headword_simple": "doš",
+      "pos": "v.t.",
+      "english": [
+        "provide with a fixed or permanent cover",
+        "cover",
+        "cover over",
+        "cover up",
+        "plaster the roof of"
+      ],
+      "verb_forms": {
+        "present": "âı˘dóš(ı)rı˘/âı˘dóškori˘"
+      },
+      "categories": [
+        "construction",
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 71
+    },
+    {
+      "headword": "dóšar",
+      "headword_simple": "došar",
+      "pos": "n.",
+      "english": [
+        "covering"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dérıb˘dóšín˘kóččıgeg˘gašébūn˘",
+          "english": "the path crosses over on (lit. by means of the top of) the covering."
+        }
+      ],
+      "categories": [
+        "general"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 71
+    },
+    {
+      "headword": "dóš-an",
+      "headword_simple": "doš-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to cover",
+        "let cover"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 71
+    },
+    {
+      "headword": "dóž-bū-",
+      "headword_simple": "doz-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a covered state",
+        "be in a covered condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "túrbe˘kúluged˘dóžbūn˘",
+          "english": "the grave is covered with stones."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 71
+    },
+    {
+      "headword": "dōš(ḷ)r-eg-ā́g-",
+      "headword_simple": "dōšregāg",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of covering"
+      ],
+      "verb_forms": {
+        "present": "dōš(ḷ)r-eg-ā́g-"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dōš-ɛ-dól-",
+      "headword_simple": "dōšedol",
+      "pos": "v.t.",
+      "english": [
+        "be about to cover"
+      ],
+      "verb_forms": {
+        "present": "dōš-ɛ-dól-"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dōš-ɛ-mā́-",
+      "headword_simple": "dōšemā",
+      "pos": "v.t.",
+      "english": [
+        "become unable to cover"
+      ],
+      "verb_forms": {
+        "present": "dōš-ɛ-mā́-"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dōšed-ā́g-",
+      "headword_simple": "dōšedāg",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having covered"
+      ],
+      "verb_forms": {
+        "present": "dōšed-ā́g-"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dōšíng-ır",
+      "headword_simple": "dōšingır",
+      "pos": "v.t.",
+      "english": [
+        "cause or allow to cover"
+      ],
+      "verb_forms": {
+        "present": "dōšíng-ır"
+      },
+      "usage_examples": [],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dōš-kattı-",
+      "headword_simple": "dōškattı",
+      "pos": "v.p.",
+      "english": [
+        "be covered"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "málti˘béntın˘úmbuged˘dóškattın",
+          "english": "the runnel is covered over with palm-trunks"
+        },
+        {
+          "nubian": "moís˘úmbuged˘dóškattın",
+          "english": "the cattle-track is covered over with (i.e. is made of) palm-trunks"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "-do-tŏn",
+      "headword_simple": "doton",
+      "pos": "postp.",
+      "english": [
+        "from",
+        "of"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dów(w)a",
+      "headword_simple": "dowwa",
+      "english": [
+        "medicine"
+      ],
+      "arabic_translation": "دواء",
+      "arabic_script": "دواء",
+      "categories": [
+        "medicine"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dowwır-έ",
+      "headword_simple": "dowwıre",
+      "pos": "v.t.",
+      "english": [
+        "cause to revolve",
+        "turn round",
+        "stir"
+      ],
+      "verb_forms": {
+        "present": "aī˘dowwırέrnı̣- (N. -éko-, -ého-). ind. pres. aī˘dowwırέrnı̣; perf. aī˘dowwırέgonı̣ (N. -éko-, -ého-). imperat. dowwıré!"
+      },
+      "etymology": "[< imperat. or imperf. stem of دَوَّرَ id. + -έ § 3639]",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dowwırέrar",
+      "headword_simple": "dowwirerar",
+      "pos": "n.",
+      "english": [
+        "turning round"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dowwırέr-an",
+      "headword_simple": "dowwireran",
+      "pos": "v.t.",
+      "english": [
+        "tell to turn round",
+        "let turn round"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dowwırē-kattı-",
+      "headword_simple": "dowwirekattı",
+      "pos": "v.p.",
+      "english": [
+        "be turned round"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dubára",
+      "headword_simple": "dubara",
+      "pos": "n.",
+      "english": [
+        "string"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< دُبَارَة id.]",
+      "categories": [
+        "objects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dúffa",
+      "headword_simple": "duffa",
+      "pos": "n.",
+      "english": [
+        "rudder",
+        "upper part of batten (in weaving)"
+      ],
+      "etymology": "[< دَفَّة id. § 1336]",
+      "categories": [
+        "objects",
+        "technology"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dúg",
+      "headword_simple": "dug",
+      "pos": "v.i.",
+      "english": [
+        "become clouded",
+        "become overcast",
+        "become misty"
+      ],
+      "verb_forms": {
+        "present": "ter˘dúgīn (-gīn, ˘dúgín); perf. ter˘dúgkon (˘dúkkon, -kōn, -kó)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "séma˘dúgīn",
+          "english": "the sky gets cloudy"
+        }
+      ],
+      "categories": [
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dúgar",
+      "headword_simple": "dugar",
+      "pos": "n.",
+      "english": [
+        "becoming clouded",
+        "cloudiness",
+        "mistiness"
+      ],
+      "categories": [
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dúg-bŭ-",
+      "headword_simple": "dugbu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a clouded (etc.) state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "séma˘dúgbūn",
+          "english": "the sky is cloudy (overcast)"
+        },
+        {
+          "nubian": "ášāī˘dúggūn",
+          "english": "it (the weather) is misty"
+        }
+      ],
+      "categories": [
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    },
+    {
+      "headword": "dug-ɛ-dól-",
+      "headword_simple": "dugedol",
+      "pos": "v.i.",
+      "english": [
+        "be about to become clouded"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "séma˘dugɛdólın",
+          "english": "the sky is about to get overcast"
+        }
+      ],
+      "categories": [
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 71
+    }
+  ]
+}

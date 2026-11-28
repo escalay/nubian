@@ -1,0 +1,410 @@
+{
+  "book_page_number": 126,
+  "letter_section": "N",
+  "entries": [
+    {
+      "headword": "mušano",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mušano"
+        }
+      ],
+      "english": [
+        "Friday"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "maksáńño",
+          "meaning": "Amharic for Friday"
+        }
+      ],
+      "arabic_translation": "الجمعة",
+      "arabic_script": "الجمعة",
+      "ipa": "/muˈʃano/",
+      "simple_roman": "mushano",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Amharic",
+      "is_archaic": false,
+      "example_sentence": "mušano-llo ay maskīd-ir jui-r. = On Friday I go to the mosque."
+    },
+    {
+      "headword": "mutt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mutt"
+        }
+      ],
+      "english": [
+        "cut beard",
+        "cut hair"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "malata",
+          "meaning": "to pluck"
+        },
+        {
+          "language": "Arabic",
+          "form": "malat",
+          "meaning": "smooth, hairless"
+        }
+      ],
+      "arabic_translation": "قص الشعر",
+      "arabic_script": "قص الشعر",
+      "ipa": "/mutt/",
+      "simple_roman": "mutt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter-ga mutt-i! = Cut his hair!"
+    },
+    {
+      "headword": "mútu",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mútu"
+        }
+      ],
+      "english": [
+        "blunt"
+      ],
+      "variant_forms": [
+        "mút-an"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gwutu",
+          "meaning": "blunt"
+        }
+      ],
+      "arabic_translation": "كليل",
+      "arabic_script": "كليل",
+      "ipa": "/ˈmutu/",
+      "simple_roman": "mutu",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā-n-ísi mút-un-e. = The knife has become blunt."
+    },
+    {
+      "headword": "muttug",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "muttug"
+        }
+      ],
+      "english": [
+        "tie a knot"
+      ],
+      "arabic_translation": "عقد",
+      "arabic_script": "عقد",
+      "ipa": "/ˈmuttuɡ/",
+      "simple_roman": "muttug",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "murtu",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "murtu muttug-i. = Tie a knot."
+    },
+    {
+      "headword": "-n",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-n"
+        },
+        {
+          "dialect": "KDM",
+          "form": "-in"
+        },
+        {
+          "dialect": "ON",
+          "form": "-u"
+        },
+        {
+          "dialect": "Mid",
+          "form": "-na"
+        }
+      ],
+      "english": [
+        "of (genitive particle)"
+      ],
+      "variant_forms": [
+        "-na",
+        "-nan",
+        "-nani",
+        "-nanan"
+      ],
+      "arabic_translation": "حرف إضافة",
+      "arabic_script": "حرف إضافة",
+      "ipa": "/n/",
+      "simple_roman": "n",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ur-n dĺlti. = The head's hair."
+    },
+    {
+      "headword": "-na",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-na"
+        }
+      ],
+      "english": [
+        "in",
+        "to"
+      ],
+      "arabic_translation": "في",
+      "arabic_script": "في",
+      "ipa": "/na/",
+      "simple_roman": "na",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman-na. = In the water."
+    },
+    {
+      "headword": "nā",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nā"
+        },
+        {
+          "dialect": "M",
+          "form": "nāi"
+        },
+        {
+          "dialect": "KD",
+          "form": "nī"
+        },
+        {
+          "dialect": "Dai",
+          "form": "nā"
+        }
+      ],
+      "english": [
+        "why?",
+        "which?",
+        "what?"
+      ],
+      "variant_forms": [
+        "nā-ndi",
+        "nai-n-ań"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "nā",
+          "meaning": "who/what"
+        },
+        {
+          "language": "Nilotic",
+          "form": "nā",
+          "meaning": "what"
+        }
+      ],
+      "arabic_translation": "ماذا",
+      "arabic_script": "لماذا / أي / ماذا",
+      "ipa": "/naː/",
+      "simple_roman": "naa",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nā-ndi? = Why?"
+    },
+    {
+      "headword": "naandore",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "naandore"
+        }
+      ],
+      "english": [
+        "there"
+      ],
+      "arabic_translation": "هناك",
+      "arabic_script": "هناك",
+      "ipa": "/naːnˈdore/",
+      "simple_roman": "naandore",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter naandore i-m. = He is there."
+    },
+    {
+      "headword": "nab",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nab"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲛⲁⲃ"
+        }
+      ],
+      "english": [
+        "gold"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "nb",
+          "meaning": "gold"
+        },
+        {
+          "language": "Coptic",
+          "form": "ⲛⲟϥ",
+          "meaning": "gold"
+        }
+      ],
+      "arabic_translation": "ذهب",
+      "arabic_script": "ذهب",
+      "ipa": "/nab/",
+      "simple_roman": "nab",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ⲛⲁⲃ ⲇⲟⲗⲗⲉ ⲟⲩⲟ. = Gold is a precious thing."
+    },
+    {
+      "headword": "nāb",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nāb"
+        }
+      ],
+      "english": [
+        "blunt"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "nabw",
+          "meaning": "rebound and become blunt"
+        }
+      ],
+      "arabic_translation": "منثلم",
+      "arabic_script": "منثلم",
+      "ipa": "/naːb/",
+      "simple_roman": "naab",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "nāba(d)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nāba(d)"
+        }
+      ],
+      "english": [
+        "locust"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "anebaṭa",
+          "meaning": "locust"
+        }
+      ],
+      "arabic_translation": "جراد",
+      "arabic_script": "جراد",
+      "ipa": "/ˈnaːba/",
+      "simple_roman": "naaba",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nāba kōr-gu-ga kal-i-re. = The locusts eat the fields."
+    },
+    {
+      "headword": "naba-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "naba-r"
+        },
+        {
+          "dialect": "M",
+          "form": "nibare"
+        }
+      ],
+      "english": [
+        "spindle-whorl",
+        "spherical stone"
+      ],
+      "arabic_translation": "ثقل المغزل",
+      "arabic_script": "ثقل المغزل",
+      "ipa": "/ˈnabar/",
+      "simple_roman": "nabar",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 126. Note the overlap in meaning between 'mutu' (Kenzi) and 'naab' (Mahas/Arabic loan) for 'blunt'. The entry for '-n' shows the strong historical connection between genitive markers and demonstrative pronouns in Nubian."
+}

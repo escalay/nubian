@@ -1,0 +1,735 @@
+{
+  "page_number": 184,
+  "total_entries": 19,
+  "entries": [
+    {
+      "headword": "-r (-do, -lo, -ro)",
+      "headword_simple": "r",
+      "pos": "suffix",
+      "grammar_refs": [
+        "§4288",
+        "§4350"
+      ],
+      "english": [
+        "also takes the interrogative particle -ó?",
+        "in (locative suffix)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tér˘káré?",
+          "english": "is (s)he (it) in the house?"
+        },
+        {
+          "nubian": "kál˘kár˘",
+          "english": "the food is in the house."
+        },
+        {
+          "nubian": "kál˘káré?",
+          "english": "is the food in the house?"
+        },
+        {
+          "nubian": "kál˘káró?",
+          "english": "is the food in the house?"
+        },
+        {
+          "nubian": "tér˘sıɡíndoré?",
+          "english": "is (s)he in prison?"
+        },
+        {
+          "nubian": "tér˘sıɡíndojó? (-doló?)",
+          "english": "is (s)he in prison?"
+        },
+        {
+          "nubian": "sáp˘kármunun˘",
+          "english": "the cat is not in the house."
+        },
+        {
+          "nubian": "sábı˘kármunan˘",
+          "english": "the cats are not in the house."
+        },
+        {
+          "nubian": "sáp˘kármɛn?",
+          "english": "isn't the cat in the house?"
+        },
+        {
+          "nubian": "sábı˘kármɛndan?",
+          "english": "aren't the cats in the house?"
+        },
+        {
+          "nubian": "dukkándómunan˘",
+          "english": "they are not in the shop."
+        },
+        {
+          "nubian": "dukkándomɛn?",
+          "english": "isn't (s)he (it) in the shop?"
+        },
+        {
+          "nubian": "dukkándomɛnı?",
+          "english": "isn't (s)he (it) in the shop?"
+        },
+        {
+          "nubian": "sıɡíndomɛndan?",
+          "english": "aren't they in prison?"
+        }
+      ],
+      "arabic_translation": "في",
+      "categories": [
+        "Grammar",
+        "Suffixes",
+        "Locative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 184
+    },
+    {
+      "headword": "-do˘",
+      "headword_simple": "do",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§4288",
+        "§4350",
+        "§2943",
+        "§2953",
+        "§4293"
+      ],
+      "english": [
+        "in the place that",
+        "where",
+        "at the time that",
+        "when"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ér˘áɡínd˘ák˘",
+          "english": "stay where you are (sitting), lit. sit where you sit."
+        },
+        {
+          "nubian": "ír˘áɡrúdd˘áɡwe˘",
+          "english": "stay (pl.) where you are (sitting)."
+        },
+        {
+          "nubian": "ér˘tébínd˘tép˘",
+          "english": "stay where you are (standing), lit. stand where you stand."
+        },
+        {
+          "nubian": "ír˘tébrúdd˘tébwe˘",
+          "english": "stay (pl.) where you are (standing)."
+        },
+        {
+          "nubian": "ter˘áɡsínd˘ákkó˘",
+          "english": "(s)he (has) stayed where (s)he was (sitting)."
+        },
+        {
+          "nubian": "ter˘téɡsínd˘tékkó˘",
+          "english": "(s)he (has) remained where (s)he was (sitting)."
+        },
+        {
+          "nubian": "ter˘tébsínd˘tépkó˘",
+          "english": "(s)he (has) stayed where (s)he was (standing)."
+        },
+        {
+          "nubian": "ár˘áɡsúdd˘tékkoru˘",
+          "english": "we (have) stayed where we were (sitting)."
+        },
+        {
+          "nubian": "ar˘tébsúdd˘tépkoru˘",
+          "english": "we (have) stayed where we were (standing)."
+        },
+        {
+          "nubian": "tɪr˘áɡsánd˘ákkoran˘",
+          "english": "they (have) stayed where they were (sitting)."
+        },
+        {
+          "nubian": "tɪr˘tébsánd˘tépkoran˘",
+          "english": "they (have) stayed where they were (standing)."
+        },
+        {
+          "nubian": "tér˘áɡsínd˘áɡan˘",
+          "english": "let him (her) stay where (s)he was (sitting)."
+        },
+        {
+          "nubian": "ter˘téɡsínd˘téɡan˘",
+          "english": "let him (her) remain where (s)he was (sitting)."
+        },
+        {
+          "nubian": "ter˘tébsínd˘téban˘",
+          "english": "let him (her) stay where (s)he was (standing)."
+        },
+        {
+          "nubian": "íŋı˘ter˘búndo˘bán˘",
+          "english": "leave this (that) where it is, lit. tell this to lie in (the place where) it lies."
+        },
+        {
+          "nubian": "ter˘búsíndo˘bán˘",
+          "english": "leave it where it was."
+        },
+        {
+          "nubian": "âi˘táríddo˘",
+          "english": "when I come."
+        },
+        {
+          "nubian": "ɛr˘tándo˘",
+          "english": "when you come."
+        },
+        {
+          "nubian": "ter˘tándo˘",
+          "english": "when (s)he (it) comes."
+        },
+        {
+          "nubian": "ar˘tárúddo˘",
+          "english": "when we come."
+        },
+        {
+          "nubian": "ɪr˘tárúddo˘",
+          "english": "when you (pl.) come."
+        },
+        {
+          "nubian": "tɪr˘tárándo˘",
+          "english": "when they come."
+        }
+      ],
+      "etymology": "original -ndo˘ usually > -ddo˘ (§535), original -nndo˘ always > -ndo˘ (§620)",
+      "arabic_translation": "حيثما، عندما",
+      "categories": [
+        "Grammar",
+        "Postpositions",
+        "Conjunctions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 184
+    },
+    {
+      "headword": "ráha˘",
+      "headword_simple": "raha",
+      "pos": "n.",
+      "english": [
+        "rest",
+        "ease"
+      ],
+      "object_form": "-hag˘",
+      "etymology": "[راحة id.]",
+      "arabic_translation": "راحة",
+      "arabic_script": "راحة",
+      "categories": [
+        "Abstract nouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 184
+    },
+    {
+      "headword": "rahâiɛ˘",
+      "headword_simple": "rahaie",
+      "pos": "n.",
+      "english": [
+        "mill turned by hand",
+        "hand-mill",
+        "millstone"
+      ],
+      "object_form": "-ɛg˘",
+      "plural_form": "-ɛnč(1)˘",
+      "verb_forms": {
+        "present": "(-âiα˘, -âiα˘)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "rahâiɛ˘ǧúgon˘ǧūntókkon˘kó",
+          "english": "the mill has a nether and an upper stone."
+        },
+        {
+          "nubian": "nógo˘rahâiɛg˘ǧógin",
+          "english": "the female slave turns the mill."
+        },
+        {
+          "nubian": "nóg˘íller˘rahâiɛgen˘nórin",
+          "english": "the female slave grinds the wheat in (-ɛd˘ with) the hand-mill."
+        }
+      ],
+      "etymology": "[Sudan Ar. رحاية ; id. > رحاية millstone]",
+      "arabic_translation": "رحاية",
+      "arabic_script": "رحاية",
+      "categories": [
+        "Tools",
+        "Household"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 184
+    },
+    {
+      "headword": "ráhaū˘",
+      "headword_simple": "rahau",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d",
+        "§1357"
+      ],
+      "english": [
+        "crane",
+        "stork"
+      ],
+      "object_form": "-háūg˘",
+      "plural_form": "ráhawī˘ (raháwī˘)",
+      "etymology": "[رهو id. §1357]",
+      "arabic_translation": "رهو",
+      "arabic_script": "رهو",
+      "categories": [
+        "Animals",
+        "Birds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 184
+    },
+    {
+      "headword": "rahís˘",
+      "headword_simple": "rahis",
+      "pos": "adj.",
+      "english": [
+        "cheap"
+      ],
+      "object_form": "-fsk(1)˘, -ki˘",
+      "plural_form": "-ísi˘",
+      "etymology": "[رخيص id.]",
+      "arabic_translation": "رخيص",
+      "arabic_script": "رخيص",
+      "categories": [
+        "Economy",
+        "Adjectives"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 184
+    },
+    {
+      "headword": "rahís-an-",
+      "headword_simple": "rahis-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become cheap",
+        "cheapen"
+      ],
+      "categories": [
+        "Verbs",
+        "Economy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 184
+    },
+    {
+      "headword": "rahísam-bū-",
+      "headword_simple": "rahisam-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in a cheapening or cheapened state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "márɛ˘rahísambūn",
+          "english": "millet is getting (has got) cheap."
+        }
+      ],
+      "categories": [
+        "Economy",
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 184
+    },
+    {
+      "headword": "ráhma˘",
+      "headword_simple": "rahma",
+      "pos": "n.",
+      "english": [
+        "mercy",
+        "pity"
+      ],
+      "object_form": "-mag˘",
+      "etymology": "[رحمة id.]",
+      "arabic_translation": "رحمة",
+      "arabic_script": "رحمة",
+      "categories": [
+        "Abstract nouns",
+        "Religious"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 184
+    },
+    {
+      "headword": "rahmé",
+      "headword_simple": "rahme",
+      "pos": "v.i.",
+      "english": [
+        "have mercy",
+        "have pity"
+      ],
+      "verb_forms": {
+        "present": "aī˘rahméri-r ; ind. pres. aī˘rahméri ; perf. aī˘rahmégori (N. -éko-, -ého-)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "áddo˘rahmé",
+          "english": "have mercy on me (us)."
+        },
+        {
+          "nubian": "gádi˘kóbbūllo˘rahmégó, tén˘ǧízaš˘šórogirkó",
+          "english": "the judge (has) had mercy on the prisoner, and has reduced his punishment."
+        }
+      ],
+      "etymology": "[رحم id. (or رحمة mercy §1393) + -é §3615]",
+      "arabic_translation": "يرحم",
+      "arabic_script": "رحم",
+      "categories": [
+        "Verbs",
+        "Religious"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 184
+    },
+    {
+      "headword": "ramadán˘",
+      "headword_simple": "ramadan",
+      "pos": "n.",
+      "english": [
+        "Ramaḍān",
+        "month of fasting"
+      ],
+      "object_form": "-áng(1)˘, -gi˘",
+      "usage_examples": [
+        {
+          "nubian": "ramadándo",
+          "english": "in Ramaḍān."
+        },
+        {
+          "nubian": "ramadán˘kágran",
+          "english": "they keep Ramaḍān."
+        }
+      ],
+      "etymology": "[رمضان id.]",
+      "arabic_translation": "رمضان",
+      "arabic_script": "رمضان",
+      "categories": [
+        "Time",
+        "Religious"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 184
+    },
+    {
+      "headword": "rasás",
+      "headword_simple": "rasas",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696 d",
+        "§ 1393"
+      ],
+      "english": [
+        "lead (metal)",
+        "bullet",
+        "cartridge"
+      ],
+      "object_form": "-ásk(ı)˘, -ki⸗",
+      "plural_form": "-ásı.˘",
+      "etymology": "[< رصاص id.; < رصاصة id. § 1393]",
+      "arabic_translation": "رصاص",
+      "arabic_script": "رصاص",
+      "categories": [
+        "materials",
+        "weaponry"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 184
+    },
+    {
+      "headword": "rátul˘",
+      "headword_simple": "ratul",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696 d",
+        "§ 1363"
+      ],
+      "english": [
+        "pound (weight)"
+      ],
+      "object_form": "ratúlg(ı)˘, -gi⸗",
+      "plural_form": "rátulı.",
+      "etymology": "[< رطل id. § 1363]",
+      "arabic_translation": "رطل",
+      "arabic_script": "رطل",
+      "categories": [
+        "measurement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 184
+    },
+    {
+      "headword": "ráddé",
+      "headword_simple": "radde",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3623"
+      ],
+      "english": [
+        "answer"
+      ],
+      "verb_forms": {
+        "present": "aı˘ráddérı.",
+        "perfect": "aı˘ráddégorı. (N. -éko-, -ého-)",
+        "imperative": "ráddɛ!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "mínɛ˘ráddérã?",
+          "english": "what (lit. how do they) reply?"
+        }
+      ],
+      "etymology": "[رد n. answer + -έ § 3623]",
+      "arabic_translation": "رد",
+      "arabic_script": "ردّ",
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 184
+    },
+    {
+      "headword": "rádd(ı)˘",
+      "headword_simple": "raddi",
+      "pos": "n.",
+      "english": [
+        "answer"
+      ],
+      "object_form": "-dıgı˘",
+      "plural_form": "-dınč(ı)˘",
+      "etymology": "[< رد id.]",
+      "arabic_translation": "رد",
+      "arabic_script": "ردّ",
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 184
+    },
+    {
+      "headword": "ráf",
+      "headword_simple": "raf",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1370"
+      ],
+      "english": [
+        "shelf"
+      ],
+      "object_form": "ráfk(ı)˘, -ki⸗",
+      "plural_form": "ráfi.",
+      "etymology": "[< رف id. § 1370]",
+      "arabic_translation": "رف",
+      "arabic_script": "رف",
+      "categories": [
+        "furniture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 184
+    },
+    {
+      "headword": "ráff(ı)˘",
+      "headword_simple": "raffi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1369"
+      ],
+      "english": [
+        "shelf"
+      ],
+      "object_form": "ráffigı˘",
+      "plural_form": "ráffinč(ı)˘",
+      "etymology": "[< رف id. § 1369]",
+      "arabic_translation": "رف",
+      "arabic_script": "رف",
+      "categories": [
+        "furniture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 184
+    },
+    {
+      "headword": "-rɛ˘...?",
+      "headword_simple": "re",
+      "pos": "particle",
+      "grammar_refs": [
+        "§§ 879 ff.",
+        "§ 4275"
+      ],
+      "english": [
+        "interrogative particle redundantly suffixed to interrogative pronouns"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nírɛ˘tágon?",
+          "english": "who came (has come)? = ní˘tágon?"
+        },
+        {
+          "nubian": "nírɛ˘bunógın?",
+          "english": "who will go? = ní˘bunógın?"
+        },
+        {
+          "nubian": "mıŋkóttırɛ˘dán?, mukóttırɛ˘dán?",
+          "english": "how much is there? (how many are there?)"
+        },
+        {
+          "nubian": "mıŋkóttέ(r)rɛ˘dán? and mukottέ(r)rɛ˘dán?",
+          "english": "how much is there? (how many are there?)"
+        }
+      ],
+      "etymology": "(-*dɛ˘...?)",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 184
+    },
+    {
+      "headword": "-ré?",
+      "headword_simple": "re",
+      "pos": "particle",
+      "grammar_refs": [
+        "§§ 879 ff.",
+        "§§ 4236 ff.",
+        "5792 ff.",
+        "RSN, § 50"
+      ],
+      "english": [
+        "am?",
+        "are?",
+        "is?",
+        "are (plural)?"
+      ],
+      "compounds": [
+        {
+          "form": "-l-ré? > -llé?",
+          "meaning": "affixed to final consonant -l"
+        },
+        {
+          "form": "-n-ré? > -ndé?",
+          "meaning": "affixed to final consonant -n"
+        },
+        {
+          "form": "-ré?",
+          "meaning": "ends the sentence"
+        },
+        {
+          "form": "ní˘mándoré?",
+          "meaning": "redundantly after interrogative pronouns"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘nóbreré?",
+          "english": "is this gold?"
+        },
+        {
+          "nubian": "ter˘índorέ? and índorέ?",
+          "english": "is (s)he (it) here?"
+        },
+        {
+          "nubian": "ɛr˘térıgré?",
+          "english": "are you deaf?"
+        },
+        {
+          "nubian": "ódıré?",
+          "english": "is it (sc. the weather) cold?"
+        },
+        {
+          "nubian": "ín˘éndırέ?",
+          "english": "is this yours?"
+        },
+        {
+          "nubian": "ím˘mınéllέ?, tumbágıre?",
+          "english": "what's this?, tobacco?"
+        },
+        {
+          "nubian": "εsmán˘nogóskó",
+          "english": "Othman has gone."
+        },
+        {
+          "nubian": "Y. hánuged¹ré?",
+          "english": "by (on the) donkey?"
+        },
+        {
+          "nubian": "Z. hánugedó?",
+          "english": "by (on the) donkey?"
+        },
+        {
+          "nubian": "ter˘oróféllέ?",
+          "english": "is (s)he (it) cold?"
+        },
+        {
+          "nubian": "ɛr˘nogíllέ?",
+          "english": "are you going (one that goes)?"
+        },
+        {
+          "nubian": "ín˘tínn˘ugúllandé?",
+          "english": "is this their fuel?"
+        },
+        {
+          "nubian": "ín˘šerífanārtōndé?",
+          "english": "is this (one) from the Sherifa?"
+        },
+        {
+          "nubian": "dukkándo˘mínın˘ğínsırέ˘dál?",
+          "english": "what kind is there (existing) in the shop?"
+        },
+        {
+          "nubian": "ní˘mándó? and ní˘mándoré?",
+          "english": "who is over there?"
+        }
+      ],
+      "etymology": "(-*dé? §§ 879 ff.; §§ 4236 ff., 5792 ff.) [RSN, § 50]",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 184
+    }
+  ]
+}

@@ -1,0 +1,547 @@
+{
+  "book_page_number": 118,
+  "letter_section": "M",
+  "entries": [
+    {
+      "headword": "mār",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mār"
+        },
+        {
+          "dialect": "KDM",
+          "form": "mā"
+        },
+        {
+          "dialect": "D",
+          "form": "mā-bū"
+        }
+      ],
+      "english": [
+        "be unable",
+        "weak",
+        "tired"
+      ],
+      "variant_forms": [
+        "mā-bū",
+        "mā-gir"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "mār",
+          "meaning": "ill"
+        }
+      ],
+      "arabic_translation": "‘ājiz / mut‘ab",
+      "arabic_script": "عاجز / متعب",
+      "ipa": "/maːr/",
+      "simple_roman": "maar",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay mār-ir. = I am tired."
+    },
+    {
+      "headword": "māre",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "māre"
+        },
+        {
+          "dialect": "M",
+          "form": "mārē"
+        }
+      ],
+      "english": [
+        "bell"
+      ],
+      "arabic_translation": "jaras",
+      "arabic_script": "جرس",
+      "ipa": "/ˈmaː.rɛ/",
+      "simple_roman": "maare",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "māre dulla-re. = The bell is big."
+    },
+    {
+      "headword": "marō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "marō"
+        },
+        {
+          "dialect": "KD",
+          "form": "mare"
+        },
+        {
+          "dialect": "D",
+          "form": "male"
+        },
+        {
+          "dialect": "ON",
+          "form": "nappe"
+        },
+        {
+          "dialect": "Dai",
+          "form": "belé"
+        }
+      ],
+      "english": [
+        "sesame",
+        "dura",
+        "Sorghum vulgare"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "pr-t"
+        },
+        {
+          "language": "Hamitic",
+          "form": "me'are"
+        },
+        {
+          "language": "Nilotic",
+          "form": "bel"
+        },
+        {
+          "language": "Central African",
+          "form": "móro"
+        }
+      ],
+      "arabic_translation": "dhurah / simsim",
+      "arabic_script": "ذرة / سمسم",
+      "ipa": "/maˈroː/",
+      "simple_roman": "maroo",
+      "categories": [
+        "food",
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "marō kā-w. = Eat the dura."
+    },
+    {
+      "headword": "máres",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "máres"
+        },
+        {
+          "dialect": "KD",
+          "form": "máris"
+        }
+      ],
+      "english": [
+        "feeble",
+        "weak",
+        "small"
+      ],
+      "variant_forms": [
+        "máres-sōd",
+        "márs-os",
+        "máris-bū",
+        "máris-kídir",
+        "mársi-gid"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "mares",
+          "meaning": "pregnant"
+        }
+      ],
+      "arabic_translation": "ḍa‘īf / ṣaghīr",
+      "arabic_script": "ضعيف / صغير",
+      "ipa": "/ˈma.rɛs/",
+      "simple_roman": "mares",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter máres-re. = He is weak."
+    },
+    {
+      "headword": "marja",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "marja"
+        },
+        {
+          "dialect": "K",
+          "form": "múrsi"
+        }
+      ],
+      "english": [
+        "lie",
+        "fraud"
+      ],
+      "variant_forms": [
+        "marj-ar",
+        "marja-gátti"
+      ],
+      "arabic_translation": "kidhb / khidā‘",
+      "arabic_script": "كذب / خداع",
+      "simple_roman": "marja",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "marja",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mark",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mark"
+        },
+        {
+          "dialect": "Bir",
+          "form": "marg"
+        }
+      ],
+      "english": [
+        "rob",
+        "steal"
+      ],
+      "variant_forms": [
+        "marka-kir",
+        "mark-átti"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "márraka",
+          "meaning": "make prisoner"
+        },
+        {
+          "language": "Hamitic",
+          "form": "mork"
+        }
+      ],
+      "arabic_translation": "saraqa",
+      "arabic_script": "سرق",
+      "ipa": "/mark/",
+      "simple_roman": "mark",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter gū-ga mark-ir. = He stole the gold."
+    },
+    {
+      "headword": "marmak",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "marmak"
+        },
+        {
+          "dialect": "M",
+          "form": "marmeg"
+        },
+        {
+          "dialect": "M",
+          "form": "mormok"
+        }
+      ],
+      "english": [
+        "wallow",
+        "roll"
+      ],
+      "arabic_translation": "tamarragha / tadahraja",
+      "arabic_script": "تمرغ / تدحرج",
+      "simple_roman": "marmak",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mārō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "mārō"
+        }
+      ],
+      "english": [
+        "earth from ancient sites used as manure"
+      ],
+      "arabic_translation": "samād",
+      "arabic_script": "سماد",
+      "simple_roman": "maaroo",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "már-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "már-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "mál-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "mél-ti"
+        }
+      ],
+      "english": [
+        "canal",
+        "pond",
+        "pool"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "marámar",
+          "meaning": "irrigation ditch"
+        },
+        {
+          "language": "Hamitic",
+          "form": "mar",
+          "meaning": "canal"
+        }
+      ],
+      "arabic_translation": "qanāh / birkah",
+      "arabic_script": "قناة / بركة",
+      "ipa": "/ˈmar.ti/",
+      "simple_roman": "mar-ti",
+      "categories": [
+        "water",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "marw",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "marw"
+        },
+        {
+          "dialect": "K",
+          "form": "mīr-bū"
+        }
+      ],
+      "english": [
+        "be deficient",
+        "incomplete"
+      ],
+      "variant_forms": [
+        "marwa-fī"
+      ],
+      "arabic_translation": "nāqiṣ",
+      "arabic_script": "ناقص",
+      "simple_roman": "marw",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "mīr",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mas",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "mas"
+        }
+      ],
+      "english": [
+        "good",
+        "fine"
+      ],
+      "variant_forms": [
+        "mas-kir",
+        "māsa-kir",
+        "mas-añ",
+        "mas-k-ág",
+        "mas-kanō"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "mass",
+          "meaning": "good luck"
+        },
+        {
+          "language": "Nilotic",
+          "form": "mayd"
+        }
+      ],
+      "arabic_translation": "jayyid / tayyib",
+      "arabic_script": "جيد / طيب",
+      "ipa": "/mas/",
+      "simple_roman": "mas",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id mas-re. = The man is good."
+    },
+    {
+      "headword": "mas",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mas"
+        }
+      ],
+      "english": [
+        "without"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "pusa",
+          "meaning": "not to obtain"
+        }
+      ],
+      "arabic_translation": "bidūn",
+      "arabic_script": "بدون",
+      "simple_roman": "mas",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mas",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mas"
+        }
+      ],
+      "english": [
+        "whisper"
+      ],
+      "variant_forms": [
+        "masmas"
+      ],
+      "arabic_translation": "hams",
+      "arabic_script": "همس",
+      "simple_roman": "mas",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "masādi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "masādi"
+        },
+        {
+          "dialect": "D",
+          "form": "masā-t"
+        }
+      ],
+      "english": [
+        "buttermilk"
+      ],
+      "usage_examples": [
+        "iči masādi = buttermilk"
+      ],
+      "arabic_translation": "khuḍāḍ / laban rā'ib",
+      "arabic_script": "خضاض / لبن رائب",
+      "simple_roman": "masaadi",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "māsi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "māsi"
+        }
+      ],
+      "english": [
+        "lubia",
+        "Dolichos lablab"
+      ],
+      "arabic_translation": "lūbiyā",
+      "arabic_script": "لوبيا",
+      "simple_roman": "maasi",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted multiple distinct entries for 'mas' based on different POS and meanings. 'marō' covers both dura and sesame. Loanword status based on provided Arabic cognates."
+}

@@ -1,0 +1,540 @@
+{
+  "book_page_number": 111,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kul-du",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kargo",
+          "form": "kul-du"
+        },
+        {
+          "dialect": "Dai",
+          "form": "šal-do"
+        }
+      ],
+      "english": [
+        "town"
+      ],
+      "cognates": [],
+      "arabic_translation": "مدينة",
+      "arabic_script": "مدينة",
+      "ipa": "/ˈkul.du/",
+      "simple_roman": "kuldu",
+      "categories": [
+        "place",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kul-du n-ir. = It is a town."
+    },
+    {
+      "headword": "kulkerti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "kulkerti"
+        }
+      ],
+      "english": [
+        "first finger"
+      ],
+      "cognates": [],
+      "arabic_translation": "سبابة",
+      "arabic_script": "سبابة",
+      "ipa": "/kulˈker.ti/",
+      "simple_roman": "kulkerti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuloh",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "kuloh"
+        }
+      ],
+      "english": [
+        "salt"
+      ],
+      "cognates": [],
+      "arabic_translation": "ملح",
+      "arabic_script": "ملح",
+      "ipa": "/kuˈloh/",
+      "simple_roman": "kuloh",
+      "categories": [
+        "food",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kuloh-ga tir. = Give me the salt."
+    },
+    {
+      "headword": "kullo-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kullo-r"
+        }
+      ],
+      "english": [
+        "southern",
+        "day"
+      ],
+      "cognates": [],
+      "arabic_translation": "جنوبي",
+      "arabic_script": "جنوبي",
+      "ipa": "/ˈkul.lor/",
+      "simple_roman": "kullor",
+      "categories": [
+        "nature",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kul-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kul-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "kútti"
+        }
+      ],
+      "english": [
+        "fly",
+        "butterfly"
+      ],
+      "variant_forms": [
+        "asel-in kul-ti — bee"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kil",
+          "meaning": "fly (verb)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kal-ian",
+          "meaning": "fly"
+        }
+      ],
+      "arabic_translation": "ذبابة / فراشة",
+      "arabic_script": "ذبابة",
+      "ipa": "/ˈkul.ti/",
+      "simple_roman": "kulti",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "kul",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kulti tō-ir. = The fly is here."
+    },
+    {
+      "headword": "kúlu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kúlu"
+        },
+        {
+          "dialect": "ON",
+          "form": "κολ"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kul-dū"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ku-dú"
+        },
+        {
+          "dialect": "Bir",
+          "form": "kūr"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ulli"
+        }
+      ],
+      "english": [
+        "mountain",
+        "stone",
+        "rock",
+        "hill",
+        "millstone"
+      ],
+      "variant_forms": [
+        "tumba-n kúlu — tobacco-pipe",
+        "kúlu-n ur — bowl of a pipe",
+        "kúlu-n úlut — coal",
+        "kúlu-n darbád — partridge",
+        "kúlu-gań — fish"
+      ],
+      "usage_examples": [
+        "kúlu-g' inj K. — cast lots with stones",
+        "kúlu ten dogō-r digrō-sin D. — the lot falls on him"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kūr",
+          "meaning": "mountain"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kur",
+          "meaning": "mountain"
+        }
+      ],
+      "arabic_translation": "جبل / حجر",
+      "arabic_script": "جبل",
+      "ipa": "/ˈku.lu/",
+      "simple_roman": "kulu",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kúlu ká-ir. = The mountain is big."
+    },
+    {
+      "headword": "kur-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kur-ti"
+        },
+        {
+          "dialect": "KD",
+          "form": "kor-ti"
+        }
+      ],
+      "english": [
+        "pebble"
+      ],
+      "arabic_translation": "حصاة",
+      "arabic_script": "حصاة",
+      "ipa": "/ˈkur.ti/",
+      "simple_roman": "kurti",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kúlul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kúluł"
+        },
+        {
+          "dialect": "M",
+          "form": "kúl"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kúl-ü"
+        }
+      ],
+      "english": [
+        "loins",
+        "waists",
+        "hip"
+      ],
+      "variant_forms": [
+        "kúluł-n aríči — beads of a girdle"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kelli",
+          "meaning": "loins"
+        }
+      ],
+      "arabic_translation": "خاصرة",
+      "arabic_script": "خاصرة",
+      "ipa": "/ˈku.lul/",
+      "simple_roman": "kulul",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kúlu-m",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kúlu-m"
+        }
+      ],
+      "english": [
+        "fat",
+        "strong",
+        "thick"
+      ],
+      "usage_examples": [
+        "id kúlm-añoſon — the man grew fat"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gol",
+          "meaning": "be strong"
+        },
+        {
+          "language": "Central African",
+          "form": "kul",
+          "meaning": "strong"
+        }
+      ],
+      "arabic_translation": "سمين / قوي",
+      "arabic_script": "سمين",
+      "ipa": "/ˈku.lum/",
+      "simple_roman": "kulum",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kum",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kum"
+        }
+      ],
+      "english": [
+        "back",
+        "hump"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kwom",
+          "meaning": "back"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gübbō",
+          "meaning": "back"
+        }
+      ],
+      "arabic_translation": "ظهر / حدبة",
+      "arabic_script": "ظهر",
+      "ipa": "/kum/",
+      "simple_roman": "kum",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kumáte",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kumáte"
+        },
+        {
+          "dialect": "M",
+          "form": "kumat-ē"
+        }
+      ],
+      "english": [
+        "clitoris",
+        "datestone"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "mwat",
+          "meaning": "circumcise"
+        }
+      ],
+      "arabic_translation": "بظر / نواة البلح",
+      "arabic_script": "بظر",
+      "ipa": "/kuˈmaː.te/",
+      "simple_roman": "kumate",
+      "categories": [
+        "body",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "root": "umat",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kumba-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kumba-ē"
+        }
+      ],
+      "english": [
+        "swim with an overhead stroke"
+      ],
+      "arabic_translation": "سبح",
+      "arabic_script": "يسبح",
+      "ipa": "/kumˈbaː.eː/",
+      "simple_roman": "kumbaee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kúmbu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kúmbu"
+        },
+        {
+          "dialect": "ON",
+          "form": "κολαονο"
+        }
+      ],
+      "english": [
+        "egg",
+        "testicle"
+      ],
+      "variant_forms": [
+        "sorod-in kúmbu — testicle",
+        "kúmbulüda — bald as an egg"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kabo",
+          "meaning": "egg"
+        },
+        {
+          "language": "Central African",
+          "form": "ngubbel",
+          "meaning": "egg"
+        }
+      ],
+      "arabic_translation": "بيضة",
+      "arabic_script": "بيضة",
+      "ipa": "/ˈkum.bu/",
+      "simple_roman": "kumbu",
+      "categories": [
+        "food",
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kúmbu-ga kal-ir. = I eat an egg."
+    },
+    {
+      "headword": "kümm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kümm"
+        }
+      ],
+      "english": [
+        "tell stories",
+        "narrate"
+      ],
+      "variant_forms": [
+        "kúmma — story"
+      ],
+      "arabic_translation": "روى / قص حكايات",
+      "arabic_script": "روى",
+      "ipa": "/kym/",
+      "simple_roman": "kumm",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kümm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kümm"
+        },
+        {
+          "dialect": "K",
+          "form": "küm"
+        }
+      ],
+      "english": [
+        "touch",
+        "press gently",
+        "knead"
+      ],
+      "variant_forms": [
+        "kúmmi-takk — be surprised"
+      ],
+      "arabic_translation": "لمس / عجن",
+      "arabic_script": "لمس",
+      "ipa": "/kym/",
+      "simple_roman": "kumm",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 111. Grouped kur-ti as its own entry since it has a distinct meaning. Noted variants like fish names and pipe parts under 'kúlu'. Standardized dialect codes like Mid for Midob and Bir for Birked."
+}

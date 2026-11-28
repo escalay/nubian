@@ -1,0 +1,250 @@
+{
+  "book_page_number": 9,
+  "letter_section": "amir—an-",
+  "entries": [
+    {
+      "headword": "amir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "amir"
+        }
+      ],
+      "english": [
+        "lips"
+      ],
+      "usage_examples": [
+        "kíssi-n amir female genitalia."
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "anfar",
+          "meaning": "Ge'ez/Ti form"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kánfar",
+          "meaning": "Bilin"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kánpar",
+          "meaning": "Qu."
+        },
+        {
+          "language": "Central African",
+          "form": "ábirri",
+          "meaning": "Zaghawa"
+        }
+      ],
+      "arabic_translation": "شَفَة",
+      "arabic_script": "شَفَة",
+      "ipa": "/aˈmiɾ/",
+      "simple_roman": "amir",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kíssi-n amir = female genitalia."
+    },
+    {
+      "headword": "ámis",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ámis"
+        }
+      ],
+      "english": [
+        "claim",
+        "debt"
+      ],
+      "usage_examples": [
+        "amizen-kori I claim, I owe."
+      ],
+      "arabic_translation": "دَيْن",
+      "arabic_script": "دَيْن",
+      "ipa": "/ˈa.mis/",
+      "simple_roman": "amis",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "amizen-kori = I claim / I owe."
+    },
+    {
+      "headword": "ammir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ammir"
+        }
+      ],
+      "english": [
+        "break off",
+        "tear off"
+      ],
+      "arabic_translation": "فَصْل",
+      "arabic_script": "فَصْل",
+      "ipa": "/amˈmiɾ/",
+      "simple_roman": "ammir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "amros",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "amros"
+        }
+      ],
+      "english": [
+        "rainbow"
+      ],
+      "variant_forms": [
+        "ambur"
+      ],
+      "arabic_translation": "قَوْس قُزَح",
+      "arabic_script": "قَوْس قُزَح",
+      "ipa": "/amˈros/",
+      "simple_roman": "amros",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "amsi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "amsi"
+        },
+        {
+          "dialect": "KM",
+          "form": "hamsī"
+        }
+      ],
+      "english": [
+        "a species of lizard"
+      ],
+      "variant_forms": [
+        "hamsi"
+      ],
+      "arabic_translation": "سِحْلِيَّة",
+      "arabic_script": "سِحْلِيَّة",
+      "ipa": "/ˈam.si/",
+      "simple_roman": "amsi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "an",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "an"
+        },
+        {
+          "dialect": "M",
+          "form": "añ"
+        }
+      ],
+      "english": [
+        "go",
+        "become"
+      ],
+      "variant_forms": [
+        "añ",
+        "an-we"
+      ],
+      "usage_examples": [
+        "Suwan an go to Aswan.",
+        "dul-an grow old.",
+        "an-bû lose oneself.",
+        "an-u allow me! or let it be!",
+        "aigi nog an-we let me go!"
+      ],
+      "arabic_translation": "يَذْهَب / يُصْبِح",
+      "arabic_script": "يَذْهَب / يُصْبِح",
+      "ipa": "/an/",
+      "simple_roman": "an",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Suwan an. = Go to Aswan."
+    },
+    {
+      "headword": "an-",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "an-"
+        },
+        {
+          "dialect": "Dai",
+          "form": "on-"
+        }
+      ],
+      "english": [
+        "my",
+        "mine"
+      ],
+      "variant_forms": [
+        "ambáb (my father)",
+        "ambes (my brother)",
+        "ámburu (my daughter)",
+        "anagó (my mother-in-law)",
+        "ánási (my grandson)",
+        "ánau (my grandmother)",
+        "anēn (my mother)",
+        "anessi (my sister)",
+        "ánga (my son)",
+        "angi (my maternal uncle)",
+        "ánnu (my grandfather)",
+        "awwēr (my friend)"
+      ],
+      "arabic_translation": "لِي / مِلْكِي",
+      "arabic_script": "لِي",
+      "ipa": "/an/",
+      "simple_roman": "an",
+      "categories": [
+        "grammar",
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "ai",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "An-ēn ketti. = My mother is here."
+    }
+  ],
+  "extraction_notes": "Extracted entries for amir, amis, ammir, amros, amsi, and the dual entries for 'an' (verb) and 'an-' (possessive prefix). The possessive prefix entry lists extensive kin-term variants which have been condensed into the variant_forms section for clarity."
+}

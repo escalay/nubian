@@ -1,0 +1,680 @@
+{
+  "book_page_number": 56,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "galgal",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "galgal"
+        },
+        {
+          "dialect": "M",
+          "form": "gogel-"
+        }
+      ],
+      "english": [
+        "breathe like a fish",
+        "croak like a frog"
+      ],
+      "variant_forms": [
+        "galgad-āy",
+        "gölgöd-āy",
+        "gergad-āy",
+        "gogel-atti",
+        "gogl-atti",
+        "galgan-di",
+        "géglandissi",
+        "gégandissi"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gulgul",
+          "meaning": "lizard"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ogwal",
+          "meaning": "frog"
+        }
+      ],
+      "arabic_translation": "يتنفس كالسمك / ينق كالضفدع",
+      "arabic_script": "يتنفس كالسمك",
+      "ipa": "/ˈɡal.ɡal/",
+      "simple_roman": "galgal",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Galgad-āy aman-ir naggī-re. = The frog is jumping in the water."
+    },
+    {
+      "headword": "gáling",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gáling"
+        }
+      ],
+      "english": [
+        "tonsil"
+      ],
+      "variant_forms": [
+        "gös-in gáling"
+      ],
+      "arabic_translation": "لوزة",
+      "arabic_script": "لوزة",
+      "ipa": "/ˈɡa.liŋ/",
+      "simple_roman": "galing",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Gáling-il dē-re. = The tonsil is swollen."
+    },
+    {
+      "headword": "gállo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gállo"
+        }
+      ],
+      "english": [
+        "green unripe dates"
+      ],
+      "variant_forms": [
+        "gállo-kal",
+        "gállo-kab"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gallow",
+          "meaning": "bustard"
+        }
+      ],
+      "arabic_translation": "بلح غير ناضج",
+      "arabic_script": "بلح أخضر",
+      "ipa": "/ˈɡal.lo/",
+      "simple_roman": "gallo",
+      "categories": [
+        "food",
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Gállo-ka kab-i. = Eat the green dates."
+    },
+    {
+      "headword": "galō(g)",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "galō(g)"
+        }
+      ],
+      "english": [
+        "water-jar",
+        "pitcher"
+      ],
+      "variant_forms": [
+        "gulla"
+      ],
+      "usage_examples": [
+        "s. gulla"
+      ],
+      "arabic_translation": "قلة / جرة ماء",
+      "arabic_script": "قلة",
+      "simple_roman": "galo(g)",
+      "categories": [
+        "tool",
+        "water",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gāl-ū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "gāl-ū"
+        }
+      ],
+      "english": [
+        "island"
+      ],
+      "arabic_translation": "جزيرة",
+      "arabic_script": "جزيرة",
+      "ipa": "/ˈɡaː.luː/",
+      "simple_roman": "gaalu",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "Gāl-ū tōr-ir dō-re. = The island is in the middle of the river."
+    },
+    {
+      "headword": "galūb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "galūb"
+        }
+      ],
+      "english": [
+        "brick"
+      ],
+      "arabic_translation": "طوبة",
+      "arabic_script": "طوب",
+      "simple_roman": "galuub",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gamām",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gamām"
+        }
+      ],
+      "english": [
+        "tops",
+        "summits"
+      ],
+      "variant_forms": [
+        "gamām gamām"
+      ],
+      "usage_examples": [
+        "gamām gamām ā-bīnē-n 'the tops are visible now and then'"
+      ],
+      "arabic_translation": "قمم",
+      "arabic_script": "قمم",
+      "simple_roman": "gamam",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gámbū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gámbū"
+        },
+        {
+          "dialect": "KD",
+          "form": "jambu"
+        },
+        {
+          "dialect": "D",
+          "form": "gámbu-d"
+        },
+        {
+          "dialect": "M",
+          "form": "gámma"
+        }
+      ],
+      "english": [
+        "axe"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "genbí",
+          "meaning": "axe"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gumbī",
+          "meaning": "axe"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gúmbō",
+          "meaning": "club"
+        }
+      ],
+      "arabic_translation": "فأس",
+      "arabic_script": "فأس",
+      "ipa": "/ˈɡam.buː/",
+      "simple_roman": "gambu",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Gámbū-ka ay-ir tē-re. = I have an axe."
+    },
+    {
+      "headword": "gam-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gam-ē"
+        }
+      ],
+      "english": [
+        "a tree used for knife-handles"
+      ],
+      "arabic_translation": "نوع من الشجر",
+      "arabic_script": "شجر لمقابض السكاكين",
+      "simple_roman": "gamee",
+      "categories": [
+        "plant",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gámare",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gámare"
+        },
+        {
+          "dialect": "D",
+          "form": "gamre"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kamre"
+        }
+      ],
+      "english": [
+        "Acacia species",
+        "fruit of acacia",
+        "stick of acacia wood"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gamaro",
+          "meaning": "Acacia sanguinea"
+        }
+      ],
+      "arabic_translation": "نوع من السنط",
+      "arabic_script": "سنط",
+      "ipa": "/ˈɡa.ma.re/",
+      "simple_roman": "gamare",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gamrē-būl",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gamrē-būl"
+        }
+      ],
+      "english": [
+        "moribund"
+      ],
+      "arabic_translation": "محتضر",
+      "arabic_script": "محتضر",
+      "simple_roman": "gamree-buul",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "gamre",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gandar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gandar"
+        },
+        {
+          "dialect": "K",
+          "form": "gandal"
+        },
+        {
+          "dialect": "M",
+          "form": "gindar"
+        }
+      ],
+      "english": [
+        "yolk of egg"
+      ],
+      "arabic_translation": "صفار البيض",
+      "arabic_script": "صفار البيض",
+      "ipa": "/ˈɡan.dar/",
+      "simple_roman": "gandar",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Kumbu-n gandar-ka kab-i. = Eat the egg yolk."
+    },
+    {
+      "headword": "gand-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "gand-ē"
+        }
+      ],
+      "english": [
+        "Acacia nilotica",
+        "Acacia tortilis"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "šntṭ",
+          "meaning": "Acacia"
+        },
+        {
+          "language": "Coptic",
+          "form": "šant",
+          "meaning": "Acacia"
+        },
+        {
+          "language": "Arabic",
+          "form": "šant",
+          "meaning": "Acacia"
+        }
+      ],
+      "arabic_translation": "سنط",
+      "arabic_script": "قرض / سنت",
+      "simple_roman": "gandee",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "gand-ir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gand-ir"
+        }
+      ],
+      "english": [
+        "caress",
+        "fondle"
+      ],
+      "arabic_translation": "يداعب / يلمس بلطف",
+      "arabic_script": "يداعب",
+      "ipa": "/ɡanˈdir/",
+      "simple_roman": "gandir",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "gand",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gandir-ē",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gandir-ē"
+        }
+      ],
+      "english": [
+        "do a thing well"
+      ],
+      "variant_forms": [
+        "gandir-kir"
+      ],
+      "usage_examples": [
+        "gandirē-rgi ābain-sum he spoke well"
+      ],
+      "arabic_translation": "يتقن / يحسن الصنع",
+      "arabic_script": "يتقن",
+      "simple_roman": "gandiree",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gaṅg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "gaṅg"
+        }
+      ],
+      "english": [
+        "wave",
+        "flourish"
+      ],
+      "arabic_translation": "يرفرف / يلوح",
+      "arabic_script": "يلوح",
+      "ipa": "/ɡaŋ/",
+      "simple_roman": "gang",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gaṅgari",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gaṅgari"
+        }
+      ],
+      "english": [
+        "ear of corn"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gangar",
+          "meaning": "ear of corn"
+        }
+      ],
+      "arabic_translation": "سُنبلة ذرة",
+      "arabic_script": "سُنبلة",
+      "ipa": "/ˈɡaŋ.ɡa.ri/",
+      "simple_roman": "gangari",
+      "categories": [
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gaṇ",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gaṇ"
+        },
+        {
+          "dialect": "K",
+          "form": "gay"
+        }
+      ],
+      "english": [
+        "shave",
+        "cut beard",
+        "cut hair"
+      ],
+      "variant_forms": [
+        "gaṇ-ir",
+        "gaṇ-ir-il"
+      ],
+      "arabic_translation": "يَحلق",
+      "arabic_script": "يحلق",
+      "ipa": "/ɡaɳ/",
+      "simple_roman": "gan",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ay-ka gaṇ-i. = Shave me."
+    },
+    {
+      "headword": "gāñ",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gāñ"
+        },
+        {
+          "dialect": "K",
+          "form": "gāi"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kaṇ"
+        }
+      ],
+      "english": [
+        "lick",
+        "taste"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gayu",
+          "meaning": "look for"
+        }
+      ],
+      "arabic_translation": "يلحس / يتذوق",
+      "arabic_script": "يلحس",
+      "ipa": "/ɡaːɲ/",
+      "simple_roman": "gaany",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gāñ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gāñ"
+        },
+        {
+          "dialect": "K",
+          "form": "gāi"
+        }
+      ],
+      "english": [
+        "yawn"
+      ],
+      "variant_forms": [
+        "gāñ-j"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gā'",
+          "meaning": "yawn"
+        }
+      ],
+      "arabic_translation": "يتثاءب",
+      "arabic_script": "يتثاءب",
+      "ipa": "/ɡaːɲ/",
+      "simple_roman": "gaany",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted various agricultural, body, and tool-related terms. 'gáling' meaning tonsil is a specific anatomical term. 'gaṇ' and 'gāñ' (lick) are high-frequency verbs. Note the Arabic loanwords like 'gamām' (qimam) and 'galūb' (blocks/bricks)."
+}

@@ -1,0 +1,680 @@
+{
+  "book_page_number": 6,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "āhar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "āhar"
+        },
+        {
+          "dialect": "KD",
+          "form": "ahar"
+        }
+      ],
+      "english": [
+        "end"
+      ],
+      "variant_forms": [
+        "ahár-ro",
+        "āhar-ra",
+        "āhar-añ",
+        "ahár-di",
+        "ahár-n kēl",
+        "āhar-in kēl"
+      ],
+      "usage_examples": [
+        "ahár-ro (KD.), āhar-ra (M.) after",
+        "āhar-añ (M.) come to an end",
+        "ahár-di (K.) hind-leg",
+        "ahár-n kēl (D.), āhar-in kēl (M.) the last"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ahr",
+          "meaning": "back/end"
+        }
+      ],
+      "arabic_translation": "nihaya",
+      "arabic_script": "نهاية",
+      "ipa": "/ˈaː.har/",
+      "simple_roman": "aahar",
+      "categories": [
+        "grammar",
+        "time",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "āhar-ra íre. = Come after."
+    },
+    {
+      "headword": "ahoṅg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ahoṅg"
+        }
+      ],
+      "english": [
+        "bray",
+        "whinny"
+      ],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "nahiyaq",
+      "arabic_script": "نهيق",
+      "ipa": "/aˈhoŋɡ/",
+      "simple_roman": "ahong",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "koro ahoṅg-i. = The donkey brays."
+    },
+    {
+      "headword": "ai",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ai"
+        },
+        {
+          "dialect": "ON",
+          "form": "ayi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "yā-ndi"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "yō-ndi"
+        },
+        {
+          "dialect": "Mid",
+          "form": "oi"
+        }
+      ],
+      "english": [
+        "I"
+      ],
+      "usage_examples": [
+        "aiga-kō (KM.) 'me having', my husband"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "y",
+          "meaning": "I/me"
+        },
+        {
+          "language": "Semitic",
+          "form": "y",
+          "meaning": "I/me (suffix)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ya",
+          "meaning": "I"
+        },
+        {
+          "language": "Central African",
+          "form": "ai",
+          "meaning": "I"
+        }
+      ],
+      "arabic_translation": "ana",
+      "arabic_script": "أنا",
+      "ipa": "/ai/",
+      "simple_roman": "ai",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai Nile kōn-ir íre. = I am coming to the Nile."
+    },
+    {
+      "headword": "āi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "āi"
+        },
+        {
+          "dialect": "KD",
+          "form": "ā"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲓ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "al"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "āl-ū"
+        }
+      ],
+      "english": [
+        "heart",
+        "soul",
+        "mind"
+      ],
+      "variant_forms": [
+        "āi-fenti",
+        "āi-dawū-kanō",
+        "āi-jagādar-kō"
+      ],
+      "usage_examples": [
+        "āi-fenti heart",
+        "āi-dawū-kanō pride",
+        "āi-jagādar-kō soft-hearted"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ūl",
+          "meaning": "heart"
+        },
+        {
+          "language": "Semitic",
+          "form": "alol",
+          "meaning": "belly, mind"
+        },
+        {
+          "language": "Central African",
+          "form": "urr",
+          "meaning": "heart"
+        }
+      ],
+      "arabic_translation": "qalb",
+      "arabic_script": "قلب",
+      "ipa": "/aːi/",
+      "simple_roman": "aai",
+      "categories": [
+        "body",
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "āi ay-in kōn-ir. = The heart is in the body."
+    },
+    {
+      "headword": "aī",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "aī"
+        },
+        {
+          "dialect": "K",
+          "form": "aīn"
+        },
+        {
+          "dialect": "M",
+          "form": "ań"
+        }
+      ],
+      "english": [
+        "live",
+        "grow"
+      ],
+      "variant_forms": [
+        "aī-bu",
+        "aī-l-ī",
+        "aī-kir"
+      ],
+      "usage_examples": [
+        "aī-bu be alive",
+        "aī-l-ī the living",
+        "aī-kir v.t. bring to life"
+      ],
+      "cognates": [],
+      "arabic_translation": "ya'ish",
+      "arabic_script": "يعيش",
+      "ipa": "/aˈiː/",
+      "simple_roman": "aii",
+      "categories": [
+        "action",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "ań",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aī-bu. = Stay alive."
+    },
+    {
+      "headword": "-ai",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "-ai"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-ei"
+        }
+      ],
+      "english": [
+        "on",
+        "in"
+      ],
+      "usage_examples": [
+        "kakar-ei on a stone"
+      ],
+      "cognates": [],
+      "arabic_translation": "fi / 'ala",
+      "arabic_script": "في / على",
+      "ipa": "/ai/",
+      "simple_roman": "ai",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kakar-ei. = On a stone."
+    },
+    {
+      "headword": "aiči-n",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "aiči-n"
+        }
+      ],
+      "english": [
+        "at once"
+      ],
+      "cognates": [],
+      "arabic_translation": "fawran",
+      "arabic_script": "فوراً",
+      "ipa": "/aiˈtʃin/",
+      "simple_roman": "aichin",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aiči-n íre! = Come at once!"
+    },
+    {
+      "headword": "aid-é",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "aid-é"
+        }
+      ],
+      "english": [
+        "leaf"
+      ],
+      "cognates": [],
+      "arabic_translation": "waraqat shajar",
+      "arabic_script": "ورقة شجر",
+      "ipa": "/aiˈde/",
+      "simple_roman": "aide",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aid-é gáll-ir. = A leaf is red."
+    },
+    {
+      "headword": "aiō",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "aiō"
+        }
+      ],
+      "english": [
+        "a certain person"
+      ],
+      "cognates": [],
+      "arabic_translation": "shakhs ma",
+      "arabic_script": "شخص ما",
+      "ipa": "/aiˈoː/",
+      "simple_roman": "aioo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "aińya",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "aińya"
+        },
+        {
+          "dialect": "Dai",
+          "form": "endyi-ri"
+        }
+      ],
+      "english": [
+        "many"
+      ],
+      "cognates": [],
+      "arabic_translation": "kathir",
+      "arabic_script": "كثير",
+      "ipa": "/aiˈɲa/",
+      "simple_roman": "ainya",
+      "categories": [
+        "number",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "endyi-ri",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "air",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "air"
+        },
+        {
+          "dialect": "K",
+          "form": "oir"
+        },
+        {
+          "dialect": "K",
+          "form": "iyir"
+        },
+        {
+          "dialect": "D",
+          "form": "uńur"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲉⲓⲁⲣ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "yer"
+        }
+      ],
+      "english": [
+        "know",
+        "understand"
+      ],
+      "cognates": [],
+      "arabic_translation": "ya'rif",
+      "arabic_script": "يعرف",
+      "ipa": "/air/",
+      "simple_roman": "air",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai yer-re. = I know."
+    },
+    {
+      "headword": "aīr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "aīr"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲉⲓⲣ"
+        }
+      ],
+      "english": [
+        "insult",
+        "reproach"
+      ],
+      "variant_forms": [
+        "aīr-ad",
+        "aīr-takk",
+        "aīr-kir"
+      ],
+      "usage_examples": [
+        "aīr-ad (K.) shame",
+        "aīr-takk (K.) be offended",
+        "aīr-kir (K.) mock"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'ayar",
+          "meaning": "disgrace/insult"
+        }
+      ],
+      "arabic_translation": "yu'ayir",
+      "arabic_script": "يعاير",
+      "ipa": "/aˈiːr/",
+      "simple_roman": "aiir",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "aiti",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "aiti"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "aetū"
+        }
+      ],
+      "english": [
+        "cheeks and temples"
+      ],
+      "cognates": [],
+      "arabic_translation": "khudud",
+      "arabic_script": "خدود",
+      "ipa": "/aiˈti/",
+      "simple_roman": "aiti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "āj",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "āj"
+        },
+        {
+          "dialect": "M",
+          "form": "aij"
+        }
+      ],
+      "english": [
+        "ivory bracelet",
+        "ring"
+      ],
+      "variant_forms": [
+        "ī-nan āj",
+        "ósi-n āj"
+      ],
+      "usage_examples": [
+        "ī-nan āj bracelet",
+        "ósi-n āj anklet"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'āg",
+          "meaning": "ivory"
+        }
+      ],
+      "arabic_translation": "siwar 'aj",
+      "arabic_script": "سوار عاج",
+      "ipa": "/aːdʒ/",
+      "simple_roman": "aj",
+      "categories": [
+        "clothing",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "ăja",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ăja"
+        }
+      ],
+      "english": [
+        "paternal uncle"
+      ],
+      "cognates": [],
+      "arabic_translation": "amm",
+      "arabic_script": "عم",
+      "ipa": "/ˈadʒa/",
+      "simple_roman": "aja",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "root": "aja-r",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "aja-r",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "aja-r"
+        },
+        {
+          "dialect": "M",
+          "form": "ēčča-r"
+        }
+      ],
+      "english": [
+        "father-in-law"
+      ],
+      "cognates": [],
+      "arabic_translation": "hamu",
+      "arabic_script": "حمو",
+      "ipa": "/ˈa.dʒar/",
+      "simple_roman": "ajar",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "ēčča-r",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ajau",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ajau"
+        },
+        {
+          "dialect": "KDM",
+          "form": "ajawi"
+        },
+        {
+          "dialect": "KDM",
+          "form": "ajuwi"
+        }
+      ],
+      "english": [
+        "sweet"
+      ],
+      "variant_forms": [
+        "ajáw-wōd",
+        "ajuwi"
+      ],
+      "usage_examples": [
+        "ajáw-wōd very sweet",
+        "ajuwi sweet sort of date"
+      ],
+      "cognates": [],
+      "arabic_translation": "hulw",
+      "arabic_script": "حلو",
+      "ipa": "/aˈdʒau/",
+      "simple_roman": "ajau",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kū-gi ajau. = The sugar is sweet."
+    }
+  ],
+  "extraction_notes": "Extracted pages contain key grammatical pronouns and psychological terms (heart/soul) as well as common adjectives like 'sweet'. Note the heavy overlap of Old Nubian (O.N.) forms in the 'know' and 'heart' entries."
+}

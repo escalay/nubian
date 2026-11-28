@@ -1,0 +1,720 @@
+{
+  "book_page_number": 154,
+  "letter_section": "š",
+  "entries": [
+    {
+      "headword": "šar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šar"
+        }
+      ],
+      "english": [
+        "thing",
+        "affair"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šero",
+          "meaning": "work"
+        }
+      ],
+      "arabic_translation": "شيء",
+      "arabic_script": "شيء",
+      "ipa": "/ʃar/",
+      "simple_roman": "shar",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "šar mulla-n būm. = The thing is bad."
+    },
+    {
+      "headword": "šar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šar"
+        }
+      ],
+      "english": [
+        "amulet",
+        "writing"
+      ],
+      "arabic_translation": "تميمة",
+      "arabic_script": "تميمة",
+      "ipa": "/ʃar/",
+      "simple_roman": "shar",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "šār",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "šār"
+        },
+        {
+          "dialect": "M",
+          "form": "šár-ti"
+        },
+        {
+          "dialect": "ON",
+          "form": "ܫܐ"
+        }
+      ],
+      "english": [
+        "lance",
+        "spear"
+      ],
+      "variant_forms": [
+        "ša-n do"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ṣor",
+          "meaning": "lance"
+        }
+      ],
+      "arabic_translation": "رمح",
+      "arabic_script": "رمح",
+      "ipa": "/ʃaːr/",
+      "simple_roman": "shaar",
+      "categories": [
+        "military",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "šār we-re tōr-re. = Carry one lance."
+    },
+    {
+      "headword": "šár-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "šár-ē"
+        },
+        {
+          "dialect": "Dai",
+          "form": "sāre"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "sare-nū"
+        }
+      ],
+      "english": [
+        "evening",
+        "dusk"
+      ],
+      "usage_examples": [
+        "šár-an grow dark",
+        "gu šárēy-an-in-gad when it grows dark"
+      ],
+      "arabic_translation": "مساء",
+      "arabic_script": "مساء",
+      "ipa": "/ˈʃar.eː/",
+      "simple_roman": "sharee",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gu šárēy-an-in-gad. = When it grows dark."
+    },
+    {
+      "headword": "šari",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šari"
+        },
+        {
+          "dialect": "M",
+          "form": "šarri"
+        }
+      ],
+      "english": [
+        "disease",
+        "evil"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šarr",
+          "meaning": "evil"
+        },
+        {
+          "language": "Hamitic",
+          "form": "šar",
+          "meaning": "bad"
+        }
+      ],
+      "arabic_translation": "مرض / شر",
+      "arabic_script": "شر",
+      "ipa": "/ˈʃa.ri/",
+      "simple_roman": "shari",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šar-k",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "šar-k"
+        }
+      ],
+      "english": [
+        "unbroken",
+        "hale",
+        "hearty"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šer",
+          "meaning": "health"
+        }
+      ],
+      "arabic_translation": "سليم",
+      "arabic_script": "سليم",
+      "ipa": "/ʃark/",
+      "simple_roman": "shark",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šark",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šark"
+        }
+      ],
+      "english": [
+        "be afraid"
+      ],
+      "arabic_translation": "يخاف",
+      "arabic_script": "يخاف",
+      "ipa": "/ʃark/",
+      "simple_roman": "shark",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "šār-ō",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šār-ō"
+        }
+      ],
+      "english": [
+        "sparse"
+      ],
+      "usage_examples": [
+        "in kašriṅgō šār-an-būm this vetch grows sparsely"
+      ],
+      "arabic_translation": "قليل / متفرق",
+      "arabic_script": "مبعثر",
+      "ipa": "/ˈʃaːr.oː/",
+      "simple_roman": "shaaroo",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "root": "šari",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in kašriṅgō šār-an-būm. = This vetch grows sparsely."
+    },
+    {
+      "headword": "šaršar",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "šaršar"
+        }
+      ],
+      "english": [
+        "saw-like",
+        "notched"
+      ],
+      "arabic_translation": "مسنن",
+      "arabic_script": "مشرشر",
+      "ipa": "/ʃarˈʃar/",
+      "simple_roman": "sharshar",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šár-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "šár-ti"
+        },
+        {
+          "dialect": "Dai",
+          "form": "šir-to"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "šitū"
+        },
+        {
+          "dialect": "Birḳed",
+          "form": "sir-ti"
+        }
+      ],
+      "english": [
+        "iron",
+        "gold",
+        "metal"
+      ],
+      "variant_forms": [
+        "šarti gēl"
+      ],
+      "arabic_translation": "حديد",
+      "arabic_script": "حديد",
+      "ipa": "/ˈʃar.ti/",
+      "simple_roman": "sharti",
+      "categories": [
+        "nature",
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "root": "šar",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šauárti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šauárti"
+        }
+      ],
+      "english": [
+        "soul",
+        "spirit"
+      ],
+      "arabic_translation": "روح",
+      "arabic_script": "روح",
+      "ipa": "/ʃauˈar.ti/",
+      "simple_roman": "shauarti",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šaur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šaur"
+        }
+      ],
+      "english": [
+        "basket"
+      ],
+      "arabic_translation": "سلة",
+      "arabic_script": "سلة",
+      "ipa": "/ʃaur/",
+      "simple_roman": "shaur",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šaušau",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šaušau"
+        }
+      ],
+      "english": [
+        "woman's head ornament of coins"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šušat",
+          "meaning": "tuft of hair"
+        }
+      ],
+      "arabic_translation": "زينة رأس المرأة",
+      "arabic_script": "خصلة",
+      "ipa": "/ʃauˈʃau/",
+      "simple_roman": "shaushau",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šauwra",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šauwra"
+        }
+      ],
+      "english": [
+        "sort of date"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šaur",
+          "meaning": "honey"
+        }
+      ],
+      "arabic_translation": "نوع من التمر",
+      "arabic_script": "بلح",
+      "ipa": "/ˈʃau.wra/",
+      "simple_roman": "shauwra",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šéban",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šéban"
+        }
+      ],
+      "english": [
+        "shirt"
+      ],
+      "usage_examples": [
+        "šéban áuwi shirt"
+      ],
+      "arabic_translation": "قميص",
+      "arabic_script": "قميص",
+      "ipa": "/ˈʃe.ban/",
+      "simple_roman": "sheban",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šéban áuwi-n būm. = The shirt is white."
+    },
+    {
+      "headword": "šēb-e",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "šēb-e"
+        }
+      ],
+      "english": [
+        "iron spits"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šif",
+          "meaning": "prickles"
+        }
+      ],
+      "arabic_translation": "قضبان الشواء",
+      "arabic_script": "أسياخ الشواء",
+      "ipa": "/ˈʃeːb.e/",
+      "simple_roman": "sheebe",
+      "categories": [
+        "tool",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šébir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "šébir"
+        }
+      ],
+      "english": [
+        "big open basket"
+      ],
+      "variant_forms": [
+        "šíbir"
+      ],
+      "arabic_translation": "سلة كبيرة",
+      "arabic_script": "سلة كبيرة",
+      "ipa": "/ˈʃe.bir/",
+      "simple_roman": "shebir",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šebkē-bū",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šebkē-bū"
+        }
+      ],
+      "english": [
+        "be caught in a trap",
+        "be involved"
+      ],
+      "variant_forms": [
+        "šewkē-bū"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šabaka-t",
+          "meaning": "net"
+        }
+      ],
+      "arabic_translation": "يقع في فخ",
+      "arabic_script": "شبكة / تشابك",
+      "ipa": "/ʃebˈkeː.buː/",
+      "simple_roman": "shebkeebuu",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šedāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šedāb"
+        }
+      ],
+      "english": [
+        "rue",
+        "plant"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sadāb",
+          "meaning": "rue"
+        }
+      ],
+      "arabic_translation": "نبات السذاب",
+      "arabic_script": "سذاب",
+      "ipa": "/ʃeˈdaːb/",
+      "simple_roman": "shedaab",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šeddedi",
+      "pos": "number",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "šeddedi"
+        }
+      ],
+      "english": [
+        "twenty"
+      ],
+      "arabic_translation": "عشرون",
+      "arabic_script": "عشرون",
+      "ipa": "/ˈʃed.de.di/",
+      "simple_roman": "sheddedi",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šēg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "šēg"
+        }
+      ],
+      "english": [
+        "stab",
+        "pierce",
+        "sting"
+      ],
+      "usage_examples": [
+        "misi-čī ted-dir šēg-būsan their eyes kept piercing him",
+        "šēg-j pierce right through"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šaḳḳ",
+          "meaning": "split"
+        }
+      ],
+      "arabic_translation": "يطعن / يثقب",
+      "arabic_script": "يطعن",
+      "ipa": "/ʃeːɡ/",
+      "simple_roman": "sheeg",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "misi-čī ted-dir šēg-būsan. = Their eyes kept piercing him."
+    },
+    {
+      "headword": "šēg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šēg"
+        }
+      ],
+      "english": [
+        "sound",
+        "resound"
+      ],
+      "arabic_translation": "يدوي / يرن",
+      "arabic_script": "صوت",
+      "ipa": "/ʃeːɡ/",
+      "simple_roman": "sheeg",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šegeda",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šegeda"
+        },
+        {
+          "dialect": "Munz",
+          "form": "šekr-é"
+        }
+      ],
+      "english": [
+        "tamarind"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šaǧara-t",
+          "meaning": "tree"
+        }
+      ],
+      "arabic_translation": "تمر هندي",
+      "arabic_script": "تمر هندي",
+      "ipa": "/ˈʃe.ge.da/",
+      "simple_roman": "shegeda",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 154 of Murray (1923). IPA is estimated based on Murray's orthography where accents indicate stress or vowel length. Arabic script provided corresponds to the English definition. Loanword status assigned based on Murray's explicit comparisons to Arabic."
+}

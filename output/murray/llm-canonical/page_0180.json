@@ -1,0 +1,427 @@
+{
+  "book_page_number": 132,
+  "letter_section": "N",
+  "entries": [
+    {
+      "headword": "nōg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nōg"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲛⲟⲅ"
+        }
+      ],
+      "english": [
+        "house"
+      ],
+      "usage_examples": [
+        "nōga-goñil: builder",
+        "nōg-in uddū: people of the house",
+        "nōg-iddo: homewards",
+        "uddū-n nōg: reception room",
+        "kórāb-in nōg: cobweb"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "nün",
+          "meaning": "Agm. dialect"
+        },
+        {
+          "language": "Hamitic",
+          "form": "naṇ",
+          "meaning": "Quara dialect"
+        },
+        {
+          "language": "Hamitic",
+          "form": "nak",
+          "meaning": "tent (Bari)"
+        }
+      ],
+      "arabic_translation": "bayt",
+      "arabic_script": "بَيْت",
+      "ipa": "/noːɡ/",
+      "simple_roman": "noog",
+      "categories": [
+        "house",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay nōg-ir āg-ī. = I am in the house."
+    },
+    {
+      "headword": "nógo(r)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nógor"
+        }
+      ],
+      "english": [
+        "negress",
+        "slave"
+      ],
+      "variant_forms": [
+        "nógo-tōd"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "nūgud",
+          "meaning": "slave"
+        }
+      ],
+      "arabic_translation": "'abda",
+      "arabic_script": "عَبْدَة",
+      "ipa": "/ˈnɔɡɔr/",
+      "simple_roman": "nogor",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nógo-tōd ten-ī. = The slave-girl is here."
+    },
+    {
+      "headword": "nógodo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nógodo"
+        }
+      ],
+      "english": [
+        "bridegroom",
+        "bride"
+      ],
+      "variant_forms": [
+        "tōd-nógodo",
+        "burū-nógodo"
+      ],
+      "arabic_translation": "'arīs",
+      "arabic_script": "عَرِيس",
+      "ipa": "/ˈnɔɡɔdo/",
+      "simple_roman": "nogodo",
+      "categories": [
+        "family",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nógodo-n nōg-ir kalla-faki. = The bridegroom has entered the house."
+    },
+    {
+      "headword": "nōi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nōi"
+        },
+        {
+          "dialect": "M",
+          "form": "nōwi"
+        }
+      ],
+      "english": [
+        "anoint",
+        "besmear oneself",
+        "stale butter",
+        "lard"
+      ],
+      "variant_forms": [
+        "gur-n nōi"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "nehague",
+          "meaning": "Tigre"
+        },
+        {
+          "language": "Coptic",
+          "form": "nef",
+          "meaning": "butter"
+        }
+      ],
+      "arabic_translation": "yadhun",
+      "arabic_script": "يَدْهُن",
+      "ipa": "/noːi/",
+      "simple_roman": "nooi",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay nōwi-r. = I anoint myself."
+    },
+    {
+      "headword": "nokij",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nokij"
+        }
+      ],
+      "english": [
+        "retch"
+      ],
+      "variant_forms": [
+        "nokid-j"
+      ],
+      "simple_roman": "nokij",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "nokid-j",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "noll",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "noll"
+        }
+      ],
+      "english": [
+        "be ready to wither",
+        "be silent",
+        "be depressed with illness"
+      ],
+      "arabic_translation": "yadhbul",
+      "arabic_script": "يَذْبُل",
+      "ipa": "/nɔll/",
+      "simple_roman": "noll",
+      "categories": [
+        "agriculture",
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nolli-bū. = To be in a withered state."
+    },
+    {
+      "headword": "nondor",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "nondor"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ondarē"
+        }
+      ],
+      "english": [
+        "when?"
+      ],
+      "variant_forms": [
+        "ondarē"
+      ],
+      "simple_roman": "nondor",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "noṅg-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "noṅg-ē"
+        }
+      ],
+      "english": [
+        "chameleon"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "engángil-ō",
+          "meaning": "Kafa"
+        },
+        {
+          "language": "Nilotic",
+          "form": "uñoño",
+          "meaning": "Dyur"
+        }
+      ],
+      "arabic_translation": "hirba'",
+      "arabic_script": "حِرْبَاء",
+      "ipa": "/ˈnoŋɡeː/",
+      "simple_roman": "nonge",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "noni",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "noni"
+        }
+      ],
+      "english": [
+        "melons"
+      ],
+      "arabic_translation": "battikh",
+      "arabic_script": "بِطِّيخ",
+      "ipa": "/ˈnoni/",
+      "simple_roman": "noni",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "nonto",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "nonto"
+        }
+      ],
+      "english": [
+        "month"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "unát-ti",
+          "meaning": "month/moon"
+        }
+      ],
+      "arabic_translation": "shahr",
+      "arabic_script": "شَهْر",
+      "ipa": "/ˈnonto/",
+      "simple_roman": "nonto",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "nor",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nor"
+        }
+      ],
+      "english": [
+        "master",
+        "owner",
+        "God"
+      ],
+      "usage_examples": [
+        "šō-n nor: master of writing (scholar)",
+        "nor monsin-n kawárṭi: heron (bird disliked by God)"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "ñóṛā",
+          "meaning": "Kunama dialect"
+        },
+        {
+          "language": "African",
+          "form": "nere",
+          "meaning": "heaven (Barea)"
+        }
+      ],
+      "arabic_translation": "rabb / allah",
+      "arabic_script": "رَبّ / اَللّٰه",
+      "ipa": "/nɔr/",
+      "simple_roman": "nor",
+      "categories": [
+        "religion",
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nor ten tād-er. = God is with him."
+    },
+    {
+      "headword": "nor-d",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nor-d"
+        },
+        {
+          "dialect": "KD",
+          "form": "nōdd"
+        }
+      ],
+      "english": [
+        "cut",
+        "cut off"
+      ],
+      "variant_forms": [
+        "nōdd"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ñer",
+          "meaning": "to cut (Bari)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ñol",
+          "meaning": "Dinka"
+        }
+      ],
+      "arabic_translation": "yaqta'",
+      "arabic_script": "يَقْطَع",
+      "ipa": "/nɔrd/",
+      "simple_roman": "nord",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 132. Note on 'noṅg-ē': used 'ng' representation for the velar nasal 'ṅ'. 'nor-d' is an intensive form of a root likely meaning 'to cut'. Dialect abbreviations: Gulf. (Gulfan), Mid. (Midob), Dai. (Dairawi)."
+}

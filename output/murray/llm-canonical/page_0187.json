@@ -1,0 +1,623 @@
+{
+  "book_page_number": 139,
+  "letter_section": "O",
+  "entries": [
+    {
+      "headword": "or",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "or"
+        }
+      ],
+      "english": [
+        "head"
+      ],
+      "variant_forms": [
+        "or-kedi"
+      ],
+      "arabic_translation": "ra's",
+      "arabic_script": "رأس",
+      "ipa": "/or/",
+      "simple_roman": "or",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "ur",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "or",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "or"
+        }
+      ],
+      "english": [
+        "cry of animals"
+      ],
+      "usage_examples": [
+        "HAM. Som. orr."
+      ],
+      "arabic_translation": "surakh al-hayawanat",
+      "arabic_script": "صراخ الحيوانات",
+      "ipa": "/or/",
+      "simple_roman": "or",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "or",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "or"
+        }
+      ],
+      "english": [
+        "tear",
+        "burst"
+      ],
+      "variant_forms": [
+        "or-kir",
+        "or-íd"
+      ],
+      "arabic_translation": "yumazziq",
+      "arabic_script": "يمزق",
+      "ipa": "/or/",
+      "simple_roman": "or",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "or",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "or"
+        },
+        {
+          "dialect": "KD",
+          "form": "ot"
+        }
+      ],
+      "english": [
+        "cold"
+      ],
+      "variant_forms": [
+        "ór-im",
+        "urmi",
+        "orr-k",
+        "orki",
+        "orkad"
+      ],
+      "arabic_translation": "bard",
+      "arabic_script": "برد",
+      "ipa": "/or/",
+      "simple_roman": "or",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ōr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ōr"
+        },
+        {
+          "dialect": "Birked",
+          "form": "kūr"
+        }
+      ],
+      "english": [
+        "mountain"
+      ],
+      "usage_examples": [
+        "NIL. Mas. or uncultivated spot."
+      ],
+      "arabic_translation": "jabal",
+      "arabic_script": "جبل",
+      "ipa": "/ˈoːr/",
+      "simple_roman": "oor",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "óráń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "óráń"
+        }
+      ],
+      "english": [
+        "smallpox"
+      ],
+      "arabic_translation": "judari",
+      "arabic_script": "جدري",
+      "ipa": "/ˈoː.rɑːɲ/",
+      "simple_roman": "oraany",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "orbidi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "orbidi"
+        }
+      ],
+      "english": [
+        "arm"
+      ],
+      "variant_forms": [
+        "urpī-n deka"
+      ],
+      "arabic_translation": "dhiraa'",
+      "arabic_script": "ذراع",
+      "ipa": "/or.ˈbi.di/",
+      "simple_roman": "orbidi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "horbid",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ore",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ore"
+        },
+        {
+          "dialect": "M",
+          "form": "orē"
+        }
+      ],
+      "english": [
+        "fetters",
+        "hobble for animals"
+      ],
+      "arabic_translation": "quyuud",
+      "arabic_script": "قيود",
+      "ipa": "/ˈo.re/",
+      "simple_roman": "ore",
+      "categories": [
+        "tool",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oren",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "oren"
+        }
+      ],
+      "english": [
+        "ebony tree"
+      ],
+      "arabic_translation": "shajar al-abnuus",
+      "arabic_script": "شجر الأبنوس",
+      "ipa": "/ˈo.ren/",
+      "simple_roman": "oren",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "orfa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "orfa"
+        }
+      ],
+      "english": [
+        "sacramental wine"
+      ],
+      "arabic_translation": "khamr al-qurban",
+      "arabic_script": "خمر القربان",
+      "ipa": "/ˈor.fa/",
+      "simple_roman": "orfa",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "orgadē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "orgadē"
+        }
+      ],
+      "english": [
+        "falsehood"
+      ],
+      "arabic_translation": "kadhib",
+      "arabic_script": "كذب",
+      "ipa": "/or.ˈga.deː/",
+      "simple_roman": "orgadee",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "horga-de",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "órg-id",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "órg-id"
+        }
+      ],
+      "english": [
+        "hunger"
+      ],
+      "arabic_translation": "juu'",
+      "arabic_script": "جوع",
+      "ipa": "/ˈor.gid/",
+      "simple_roman": "org-id",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "root": "orig",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "órgid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "órgid"
+        }
+      ],
+      "english": [
+        "sole of the foot"
+      ],
+      "arabic_translation": "baatin al-qadam",
+      "arabic_script": "باطن القدم",
+      "ipa": "/ˈor.gid/",
+      "simple_roman": "orgid",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "orgo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "orgo"
+        }
+      ],
+      "english": [
+        "day",
+        "morning"
+      ],
+      "arabic_translation": "yawm",
+      "arabic_script": "يوم",
+      "ipa": "/ˈor.go/",
+      "simple_roman": "orgo",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "órgon",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "órgon"
+        },
+        {
+          "dialect": "D",
+          "form": "ólgon"
+        }
+      ],
+      "english": [
+        "still",
+        "yet"
+      ],
+      "arabic_translation": "hatta al-aan",
+      "arabic_script": "حتى الآن",
+      "ipa": "/ˈor.gon/",
+      "simple_roman": "orgon",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oriē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "oriē"
+        }
+      ],
+      "english": [
+        "light"
+      ],
+      "arabic_translation": "daw'",
+      "arabic_script": "ضوء",
+      "ipa": "/o.ˈri.eː/",
+      "simple_roman": "oriee",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ōrig",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ōrig"
+        }
+      ],
+      "english": [
+        "hunger",
+        "starve"
+      ],
+      "variant_forms": [
+        "órg-id",
+        "esi-n órgid",
+        "ōrg-il"
+      ],
+      "arabic_translation": "yajuu'",
+      "arabic_script": "يجوع",
+      "ipa": "/ˈoː.rig/",
+      "simple_roman": "oorig",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "óris",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "óris"
+        }
+      ],
+      "english": [
+        "praise",
+        "thank"
+      ],
+      "usage_examples": [
+        "opace, opece O.N. praise, thank."
+      ],
+      "arabic_translation": "yashkur",
+      "arabic_script": "يشكر",
+      "ipa": "/ˈo.ris/",
+      "simple_roman": "oris",
+      "categories": [
+        "religion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ŏr-k",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ŏr-k"
+        }
+      ],
+      "english": [
+        "be cold"
+      ],
+      "variant_forms": [
+        "órki",
+        "ŏrk-ad",
+        "or-kir"
+      ],
+      "arabic_translation": "yash'ur bi-l-bard",
+      "arabic_script": "يشعر بالبرد",
+      "ipa": "/ˈor.k/",
+      "simple_roman": "or-k",
+      "categories": [
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "root": "or",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "or-mókki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "or-mókki"
+        }
+      ],
+      "english": [
+        "haematuria"
+      ],
+      "arabic_translation": "bayla damawiyya",
+      "arabic_script": "بيلة دموية",
+      "ipa": "/or.ˈmok.ki/",
+      "simple_roman": "or-mokki",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "orn-do",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "orn-do"
+        }
+      ],
+      "english": [
+        "star"
+      ],
+      "arabic_translation": "najm",
+      "arabic_script": "نجم",
+      "ipa": "/ˈorn.do/",
+      "simple_roman": "orn-do",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "őro",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "őro"
+        }
+      ],
+      "english": [
+        "the south"
+      ],
+      "variant_forms": [
+        "orre-kin",
+        "urre"
+      ],
+      "arabic_translation": "al-janub",
+      "arabic_script": "الجنوب",
+      "ipa": "/ˈo.ro/",
+      "simple_roman": "oro",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ór-od",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ór-od"
+        }
+      ],
+      "english": [
+        "illness",
+        "cold illness"
+      ],
+      "usage_examples": [
+        "órot-iltōn wei recover from illness."
+      ],
+      "arabic_translation": "marad",
+      "arabic_script": "مرض",
+      "ipa": "/ˈo.rod/",
+      "simple_roman": "or-od",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "or",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted several entries for 'or' which cover distinct semantic fields (head, animal cry, tear/burst, cold). Noted archaic forms in Old Nubian such as 'orfa' for sacramental wine."
+}

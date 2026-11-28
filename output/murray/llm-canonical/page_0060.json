@@ -1,0 +1,576 @@
+{
+  "book_page_number": 12,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "arabkódro",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "arabkódro"
+        }
+      ],
+      "english": [
+        "white eagle"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "abi-n",
+          "meaning": "eagle"
+        }
+      ],
+      "arabic_translation": "uqab abyad",
+      "arabic_script": "عقاب أبيض",
+      "ipa": "/a.rabˈkɔd.rɔ/",
+      "simple_roman": "arabkodro",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "arabkódro sem-ir ooson. = The white eagle flies in the sky."
+    },
+    {
+      "headword": "aradēb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "aradēb"
+        },
+        {
+          "dialect": "M",
+          "form": "aradēp-palag"
+        },
+        {
+          "dialect": "D",
+          "form": "aradēp-palagil"
+        }
+      ],
+      "english": [
+        "tamarind",
+        "carob-tree"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "aradēb",
+          "meaning": "tamarind"
+        },
+        {
+          "language": "Hamitic",
+          "form": "aradē",
+          "meaning": "tamarind"
+        }
+      ],
+      "arabic_translation": "tamr hindi",
+      "arabic_script": "تمر هندي",
+      "ipa": "/a.raˈdeːb/",
+      "simple_roman": "aradeeb",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "aradēp-palag sēn-ir ādu. = The tamarind tree grows in the sun."
+    },
+    {
+      "headword": "árag",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "árag"
+        }
+      ],
+      "english": [
+        "revolve",
+        "dance"
+      ],
+      "variant_forms": [
+        "árag-īd",
+        "árag-ad",
+        "id áragi",
+        "buru áragi"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wareg",
+          "meaning": "turn"
+        }
+      ],
+      "arabic_translation": "raqasa",
+      "arabic_script": "رقص",
+      "ipa": "/ˈa.rag/",
+      "simple_roman": "arag",
+      "categories": [
+        "action",
+        "music"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id áragi áragi-r. = The dancer is dancing."
+    },
+    {
+      "headword": "arāha",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "arāha"
+        }
+      ],
+      "english": [
+        "rest",
+        "ease"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "rāha-t",
+          "meaning": "rest"
+        }
+      ],
+      "arabic_translation": "rāha",
+      "arabic_script": "راحة",
+      "ipa": "/a.raː.ha/",
+      "simple_roman": "araaha",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "arāha tōru-m-rē. = I seek rest."
+    },
+    {
+      "headword": "arahau",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "arahau"
+        }
+      ],
+      "english": [
+        "crane"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "rahw",
+          "meaning": "crane"
+        }
+      ],
+      "arabic_translation": "kurki",
+      "arabic_script": "كركي",
+      "ipa": "/a.ra.haʊ/",
+      "simple_roman": "arahau",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "arahau āman-rō būl-un. = The crane is by the water."
+    },
+    {
+      "headword": "arai",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "arai"
+        }
+      ],
+      "english": [
+        "small leaping fish"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "aray",
+          "meaning": "fish"
+        }
+      ],
+      "arabic_translation": "samaka saghira",
+      "arabic_script": "سمكة صغيرة",
+      "ipa": "/a.raɪ/",
+      "simple_roman": "arai",
+      "categories": [
+        "animal",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "arai āman-la dōsu-n. = The small fish leaps from the water."
+    },
+    {
+      "headword": "arašād",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "arašād"
+        },
+        {
+          "dialect": "K",
+          "form": "aresād"
+        }
+      ],
+      "english": [
+        "mustard",
+        "cress"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "rašād",
+          "meaning": "cress"
+        }
+      ],
+      "arabic_translation": "rashad",
+      "arabic_script": "رشاد",
+      "ipa": "/a.ra.ˈʃaːd/",
+      "simple_roman": "arashaad",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "arašād tī-ir kōn-un. = The cress is in the field."
+    },
+    {
+      "headword": "ăratil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ăratil"
+        }
+      ],
+      "english": [
+        "pound (weight)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "raṭl",
+          "meaning": "pound"
+        }
+      ],
+      "arabic_translation": "ratl",
+      "arabic_script": "رطل",
+      "ipa": "/a.ra.ˈtɪl/",
+      "simple_roman": "aratil",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "eddi ăratil weko-ir nōm-un. = Put one pound of dates here."
+    },
+    {
+      "headword": "arau",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "arau"
+        }
+      ],
+      "english": [
+        "tile",
+        "brick"
+      ],
+      "arabic_translation": "qirmid",
+      "arabic_script": "قرميد",
+      "ipa": "/a.raʊ/",
+      "simple_roman": "arau",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "arau-ka kā-la nō-ir. = Put the brick on the house."
+    },
+    {
+      "headword": "arbude",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "arbude"
+        },
+        {
+          "dialect": "M",
+          "form": "arbud-ē"
+        }
+      ],
+      "english": [
+        "barren salty ground"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "rabd",
+          "meaning": "thin mud"
+        }
+      ],
+      "arabic_translation": "sabkha",
+      "arabic_script": "سبخة",
+      "ipa": "/ar.ˈbu.dɛ/",
+      "simple_roman": "arbude",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "arbude-r măn-un. = Nothing grows in the salty ground."
+    },
+    {
+      "headword": "árdā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "árdā"
+        }
+      ],
+      "english": [
+        "termite",
+        "white ant",
+        "moth"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḳurda-t",
+          "meaning": "tick/scale insect"
+        }
+      ],
+      "arabic_translation": "naml abyad",
+      "arabic_script": "نمل أبيض",
+      "ipa": "/ˈar.daː/",
+      "simple_roman": "arda",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "árdā tug-ka kāl-un. = The termites are eating the wood."
+    },
+    {
+      "headword": "āre",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "āre"
+        },
+        {
+          "dialect": "KD",
+          "form": "āri"
+        },
+        {
+          "dialect": "M",
+          "form": "áwwō"
+        },
+        {
+          "dialect": "ON",
+          "form": "hr"
+        },
+        {
+          "dialect": "Mid",
+          "form": "arrē"
+        }
+      ],
+      "english": [
+        "interior",
+        "inside"
+      ],
+      "variant_forms": [
+        "ārē-r",
+        "ári-r"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "atwa",
+          "meaning": "interior"
+        }
+      ],
+      "arabic_translation": "dakhil",
+      "arabic_script": "داخل",
+      "ipa": "/ˈaː.rɛ/",
+      "simple_roman": "aare",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā-n āri-r a-ir. = I am inside the house."
+    },
+    {
+      "headword": "ar-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ar-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "árr-ē"
+        }
+      ],
+      "english": [
+        "waterfall",
+        "cataract of the Nile"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "aror",
+          "meaning": "watering-place"
+        },
+        {
+          "language": "Hamitic",
+          "form": "are",
+          "meaning": "water"
+        }
+      ],
+      "arabic_translation": "shallal",
+      "arabic_script": "شلال",
+      "ipa": "/arˈeː/",
+      "simple_roman": "aree",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "árr-ē dūr-un. = The waterfall is loud."
+    },
+    {
+      "headword": "ārede",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ārede"
+        }
+      ],
+      "english": [
+        "lean on"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'āraḍ",
+          "meaning": "to oppose/lean"
+        }
+      ],
+      "arabic_translation": "astand",
+      "arabic_script": "استند",
+      "ipa": "/aː.ˈrɛ.dɛ/",
+      "simple_roman": "aarede",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ārede-kā dī-rē. = I lean on the stick."
+    },
+    {
+      "headword": "árga-dē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "árga-dē"
+        }
+      ],
+      "english": [
+        "wheel of waterwheel"
+      ],
+      "variant_forms": [
+        "árga-dē dūl",
+        "árga-dē kinā"
+      ],
+      "arabic_translation": "ajalat al-saqiya",
+      "arabic_script": "عجلة الساقية",
+      "ipa": "/ˈar.ga.deː/",
+      "simple_roman": "argadee",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "root": "árag",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "árga-dē dūl āman dō-un. = The large wheel brings up the water."
+    },
+    {
+      "headword": "arham",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "arham"
+        }
+      ],
+      "english": [
+        "pity"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "raham",
+          "meaning": "pity"
+        }
+      ],
+      "arabic_translation": "rahma",
+      "arabic_script": "رحمة",
+      "ipa": "/ar.ˈham/",
+      "simple_roman": "arham",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "arham ti-rē. = Give me pity."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 12. Most bird and plant names are loanwords from Arabic. Dialect codes (K, M, D, ON) were preserved in the forms array. Simple romanization follows the rules provided (ā -> aa, ē -> ee)."
+}

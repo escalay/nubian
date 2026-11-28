@@ -1,0 +1,902 @@
+{
+  "page_number": 59,
+  "total_entries": 37,
+  "entries": [
+    {
+      "headword": "búma˘",
+      "headword_simple": "buma",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d"
+      ],
+      "english": [
+        "owl"
+      ],
+      "object_form": "-mag˘",
+      "plural_form": "-manč(ı)˘",
+      "etymology": "[< Arabic بومة id.]",
+      "arabic_translation": "بومة",
+      "arabic_script": "بومة",
+      "categories": [
+        "nature",
+        "birds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "bún˘",
+      "headword_simple": "bun",
+      "pos": "n.",
+      "grammar_refs": [
+        "§956d"
+      ],
+      "english": [
+        "bottom",
+        "underside",
+        "under-surface"
+      ],
+      "object_form": "búng(ı)˘, -gi⌢",
+      "plural_form": "búni˘",
+      "usage_examples": [
+        {
+          "nubian": "sandún˘búndo˘báğğūn⌢",
+          "english": "it is written on the bottom of the box."
+        },
+        {
+          "nubian": "búndotōm˘bélkon",
+          "english": "it came (has come) out from the bottom."
+        }
+      ],
+      "categories": [
+        "spatial"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "bún-d(ı)˘",
+      "headword_simple": "bundi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2545ff."
+      ],
+      "english": [
+        "appertaining to the bottom, etc."
+      ],
+      "categories": [
+        "spatial"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "bún˘",
+      "headword_simple": "bun",
+      "pos": "n.",
+      "grammar_refs": [
+        "§956a",
+        "§1370"
+      ],
+      "english": [
+        "coffee (bean and drink)"
+      ],
+      "object_form": "búng(ı)˘, -gi⌢",
+      "usage_examples": [
+        {
+          "nubian": "búm˘marıssōddéd˘dólli",
+          "english": "I want a very little coffee."
+        }
+      ],
+      "arabic_translation": "بن",
+      "categories": [
+        "food and drink"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "bún-d(ı)˘",
+      "headword_simple": "bundi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to coffee"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. fıŋ-ğáŋgı˘ğétta",
+          "english": "go and fetch a cup."
+        },
+        {
+          "nubian": "Y. búndıgá?",
+          "english": "a coffee-cup?"
+        }
+      ],
+      "categories": [
+        "food and drink"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "búndug˘",
+      "headword_simple": "bundug",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1522"
+      ],
+      "english": [
+        "gun",
+        "rifle"
+      ],
+      "object_form": "bundúgk(ı)˘, -dúkk(ı)˘; búndu-, -ki⌢",
+      "plural_form": "búndugi˘",
+      "usage_examples": [
+        {
+          "nubian": "bundúkkeğ˘ğóm",
+          "english": "fire at, shoot, lit. hit with the gun."
+        },
+        {
+          "nubian": "bundúkkeğ˘ğómkori, súdkori",
+          "english": "I fired and missed."
+        },
+        {
+          "nubian": "bundúkkeğ˘ğómkori, ğómkō",
+          "english": "I fired and it (sc. the bullet) hit."
+        },
+        {
+          "nubian": "εlúmgı˘bundúkkeğ˘ğómkō",
+          "english": "he (has) shot the crocodile."
+        }
+      ],
+      "etymology": "[< Arabic بندق gun]",
+      "arabic_translation": "بندقية",
+      "arabic_script": "بندق",
+      "categories": [
+        "tools",
+        "weaponry"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "bundukk-εğ-ğóm",
+      "headword_simple": "bundukkeğğom",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4167"
+      ],
+      "english": [
+        "fire at",
+        "shoot"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "εlúmgı˘bundukkεğğómkō",
+          "english": "he (has) shot the crocodile."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "búnn(ı)",
+      "headword_simple": "bunni",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1370"
+      ],
+      "english": [
+        "coffee (bean and drink)"
+      ],
+      "object_form": "-nıg˘",
+      "etymology": "[< Arabic بُنّ Amharic bunn id.]",
+      "arabic_translation": "بن",
+      "arabic_script": "بُنّ",
+      "categories": [
+        "food and drink"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "bunnárt(ı)˘",
+      "headword_simple": "bunnarti",
+      "pos": "n.",
+      "english": [
+        "an island to the west of the northern end of Argo Island",
+        "popular name of Bullınártı˘"
+      ],
+      "object_form": "-tıg˘",
+      "categories": [
+        "geography",
+        "places"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "búr˘",
+      "headword_simple": "bur",
+      "pos": "n.",
+      "english": [
+        "fallow",
+        "land left uncultivated"
+      ],
+      "object_form": "búrk(ı)˘",
+      "plural_form": "búri˘",
+      "usage_examples": [
+        {
+          "nubian": "ténn˘árıdı˘málle˘búrun",
+          "english": "all his (her, its) land is uncultivated."
+        },
+        {
+          "nubian": "árıd˘búr˘mándo˘dıgrí⌢dán⌢",
+          "english": "over there there is much uncultivated land."
+        }
+      ],
+      "etymology": "[< Sudan Arabic بُور id. = بور; (appar. not < Bedjawi būr earth, land)]",
+      "arabic_translation": "بور",
+      "arabic_script": "بور",
+      "categories": [
+        "agriculture",
+        "landscapes"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "búr-an-",
+      "headword_simple": "buran",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become uncultivated",
+        "go out of cultivation"
+      ],
+      "categories": [
+        "agriculture",
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "búram-bū-",
+      "headword_simple": "burambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be advanced in the process of going out of cultivation",
+        "be getting quite uncultivated"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "būranεd-āğ-",
+      "headword_simple": "buraned-aag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in the condition of having become uncultivated"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árıd˘būranεdāğın⌢",
+          "english": "the land has gone out of cultivation."
+        }
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "búrdanın⌢",
+      "headword_simple": "burdanın",
+      "english": [
+        "(s)he (it) will go to El-Órdi."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "búrdanın⌢",
+          "english": "s.v. úrdı˘"
+        }
+      ],
+      "categories": [
+        "grammar_forms"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 59
+    },
+    {
+      "headword": "búrgɛ˘",
+      "headword_simple": "burge",
+      "pos": "n.",
+      "english": [
+        "Bergeig (on map), a village on the right bank of the Nile at the northern end of Argo Island"
+      ],
+      "object_form": "búrgɛg˘, búrgɛ́g˘",
+      "verb_forms": {
+        "present": "búrgɛg˘, búrgɛ́g˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "burnɛ́ta˘",
+      "headword_simple": "burneta",
+      "pos": "n.",
+      "english": [
+        "hat",
+        "helmet"
+      ],
+      "object_form": "-tag˘",
+      "plural_form": "-tanč(ı)˘",
+      "etymology": "[< Eg. Ar. برنيطة id.]",
+      "arabic_translation": "برنيطة",
+      "arabic_script": "برنيطة",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "bursūdā́n˘",
+      "headword_simple": "bursudan",
+      "pos": "n.",
+      "english": [
+        "Port Sudan"
+      ],
+      "object_form": "-dáŋ(ı)˘, -gi˘",
+      "etymology": "[? bur- on analogy of بور in بور سعيد > Fr. Port Saïd]",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "búru˘",
+      "headword_simple": "buru",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 1663-6",
+        "2374 a",
+        "§ 1665",
+        "§ 4830"
+      ],
+      "english": [
+        "girl",
+        "daughter"
+      ],
+      "object_form": "búrug˘",
+      "plural_form": "búrui˘, búrwı˘",
+      "usage_examples": [
+        {
+          "nubian": "ám-buru˘",
+          "english": "my (our) daughter"
+        },
+        {
+          "nubian": "ém-buru˘",
+          "english": "your daughter"
+        },
+        {
+          "nubian": "tém-buru˘",
+          "english": "his (her) daughter"
+        },
+        {
+          "nubian": "ím-buru˘",
+          "english": "your (pl.) daughter"
+        },
+        {
+          "nubian": "tím˘buru˘",
+          "english": "their daughter"
+        },
+        {
+          "nubian": "tínnessım˘búru˘",
+          "english": "his (her) sister's daughter"
+        }
+      ],
+      "etymology": "[§ 2337; RSN, § 129]",
+      "categories": [
+        "family",
+        "people"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "burún-d(ı)˘",
+      "headword_simple": "burun-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to a girl",
+        "girl's",
+        "daughter's"
+      ],
+      "categories": [
+        "adjectival"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "búr-tod˘",
+      "headword_simple": "bur-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2369 d",
+        "§ 2462",
+        "§§ 778-88"
+      ],
+      "english": [
+        "female child up to about four or five years of age"
+      ],
+      "object_form": "búrtõdk(ı)˘, -tõtk(ı)˘, -tõkk(ı)˘, -tõtt(ı)˘, -tṓdk(ı)˘, etc.; -ki˘, -ti˘",
+      "plural_form": "búrtonı˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘tím˘búrtṓdũ˘",
+          "english": "this is their little girl"
+        },
+        {
+          "nubian": "ín˘ám˘burtṓdun˘",
+          "english": "this is my (our) little girl"
+        },
+        {
+          "nubian": "ín˘ámburum˘búrtodun˘",
+          "english": "this is my (our) daughter's little girl"
+        }
+      ],
+      "categories": [
+        "age",
+        "people"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "burúm-buru˘",
+      "headword_simple": "burum-buru",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1532"
+      ],
+      "english": [
+        "daughter's daughter",
+        "grand-daughter"
+      ],
+      "object_form": "burumbúrug˘",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "burun-tṓd˘",
+      "headword_simple": "burun-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2366"
+      ],
+      "english": [
+        "daughter's son",
+        "grandson"
+      ],
+      "object_form": "-tṓdk(ı)˘, -tṓtk(ı)˘, etc.",
+      "plural_form": "burúntonı˘",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "burúkk(ı)˘",
+      "headword_simple": "burukki",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696 d"
+      ],
+      "english": [
+        "jerboa",
+        "Dipus ægyptius"
+      ],
+      "object_form": "-kıg˘",
+      "plural_form": "-kınč(ı)˘",
+      "etymology": "[§ 2293; RSN, § 129]",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "bústa˘",
+      "headword_simple": "busta",
+      "pos": "n.",
+      "english": [
+        "post",
+        "postal service",
+        "post-office"
+      ],
+      "object_form": "-tag˘",
+      "usage_examples": [
+        {
+          "nubian": "bústan˘íllar˘ǧawábık˘kóná?",
+          "english": "have you any letters for the post?"
+        }
+      ],
+      "etymology": "[< Eg. Ar. بوسطة id. < It. posta]",
+      "arabic_translation": "بوسطة",
+      "arabic_script": "بوسطة",
+      "categories": [
+        "communication",
+        "infrastructure"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "búsug˘",
+      "headword_simple": "busug",
+      "pos": "n.",
+      "english": [
+        "leathern sack"
+      ],
+      "object_form": "busúgk(ı)˘, -úkk(ı)˘, -ki˘",
+      "plural_form": "búsugı˘",
+      "etymology": "[RSN, § 129]",
+      "categories": [
+        "tools",
+        "containers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "búš˘",
+      "headword_simple": "bus",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 861-4"
+      ],
+      "english": [
+        "Monday",
+        "week"
+      ],
+      "object_form": "búšk(ı)˘, -ki˘",
+      "plural_form": "búšı˘",
+      "compounds": [
+        {
+          "form": "búš˘jóm˘",
+          "meaning": "Monday",
+          "grammar_ref": "§ 4813"
+        }
+      ],
+      "etymology": "[cp. ON ποτϣ id., ZNA, p. 194 (?) week, GCD, p. 11]",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 59
+    },
+    {
+      "headword": "búš˘nahár",
+      "headword_simple": "bushnahar",
+      "grammar_refs": [
+        "§4813"
+      ],
+      "english": [
+        "Monday"
+      ],
+      "verb_forms": {
+        "present": "nȧh- / nɛh-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ásal˘búšun˘",
+          "english": "tomorrow is Monday"
+        }
+      ],
+      "arabic_translation": "الإثنين",
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 59
+    },
+    {
+      "headword": "búšn-d(ı)˘",
+      "headword_simple": "bushn-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to Monday",
+        "Monday's"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 59
+    },
+    {
+      "headword": "būšn-ŏ́ñ˘",
+      "headword_simple": "bushn-on",
+      "pos": "n.",
+      "english": [
+        "Tuesday"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "bušñŏ́n˘nahárro˘",
+          "english": "on Tuesday"
+        },
+        {
+          "nubian": "ásal˘bušñŏ́ñun˘",
+          "english": "tomorrow is Tuesday"
+        }
+      ],
+      "arabic_translation": "الثلاثاء",
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 59
+    },
+    {
+      "headword": "būšñŏ́ñ-d(ı)˘",
+      "headword_simple": "bushnon-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to Tuesday",
+        "Tuesday's"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 59
+    },
+    {
+      "headword": "bután˘",
+      "headword_simple": "butan",
+      "english": [
+        "child",
+        "etc."
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "طفل",
+      "categories": [
+        "People"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 59
+    },
+    {
+      "headword": "búttɛ",
+      "headword_simple": "butte",
+      "pos": "n.",
+      "english": [
+        "aftermath",
+        "what grows after a plant has been cut down"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "márɛm˘búttɛ",
+          "english": "fresh shoots that grow after millet has been cut"
+        }
+      ],
+      "categories": [
+        "Agriculture",
+        "Nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 59
+    },
+    {
+      "headword": "bútt(ı)˘",
+      "headword_simple": "butti",
+      "pos": "n.",
+      "english": [
+        "person of the same age",
+        "contemporary"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ter˘ám˘búttín˘án˘tíwrímunun˘ám˘beléndímunun˘",
+          "english": "he is my equal in age (but) not my friend (and) not of my country"
+        }
+      ],
+      "categories": [
+        "Relationship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 59
+    },
+    {
+      "headword": "búttul˘",
+      "headword_simple": "buttul",
+      "pos": "n.",
+      "english": [
+        "he-goat",
+        "buck"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "gě́n˘búttul˘",
+          "english": "buck"
+        }
+      ],
+      "arabic_translation": "تيس",
+      "categories": [
+        "Animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 59
+    },
+    {
+      "headword": "b(w)án!",
+      "headword_simple": "ban",
+      "english": [
+        "let him (her, it) lie!",
+        "etc."
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "Expressions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 59
+    },
+    {
+      "headword": "čúppp...!",
+      "headword_simple": "chuppp",
+      "pos": "interj.",
+      "english": [
+        "damn!",
+        "curse!"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "áigı˘čúppp˘egṓ",
+          "english": "(s)he (has) cursed at me."
+        }
+      ],
+      "categories": [
+        "Exclamations"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 59
+    },
+    {
+      "headword": "čubbé",
+      "headword_simple": "chubbe",
+      "pos": "v.t. and i.",
+      "english": [
+        "curse (at)",
+        "swear (at)"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "شتم / لعن",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 59
+    }
+  ]
+}

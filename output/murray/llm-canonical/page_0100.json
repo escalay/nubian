@@ -1,0 +1,689 @@
+{
+  "book_page_number": 52,
+  "letter_section": "f",
+  "entries": [
+    {
+      "headword": "fi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fi"
+        }
+      ],
+      "english": [
+        "sleep"
+      ],
+      "usage_examples": [
+        "šulum fi-ṣṣ-on the crocodile went to sleep.",
+        "fiya-tir permit sexual intercourse."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bi'",
+          "meaning": "Bedawi"
+        },
+        {
+          "language": "Central African",
+          "form": "bī",
+          "meaning": "Maba"
+        }
+      ],
+      "arabic_translation": "nām",
+      "arabic_script": "نام",
+      "ipa": "/fi/",
+      "simple_roman": "fi",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šulum fi-ṣṣ-on. = The crocodile went to sleep."
+    },
+    {
+      "headword": "fi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fi"
+        },
+        {
+          "dialect": "KD",
+          "form": "bū"
+        },
+        {
+          "dialect": "ON",
+          "form": "m"
+        }
+      ],
+      "english": [
+        "be",
+        "lie",
+        "stay"
+      ],
+      "usage_examples": [
+        "ai nōg-idḍo fi-r I am at home.",
+        "dirbād kumbu-n koči-l fīn the hen is laying.",
+        "nōg tanni-n tū-la fi-ṣṣ-on he stayed inside his house.",
+        "fiya-ner lie and sleep.",
+        "fiya-jōr remain at a distance."
+      ],
+      "arabic_translation": "yakūn",
+      "arabic_script": "يكون",
+      "ipa": "/fi/",
+      "simple_roman": "fi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai nōg-idḍo fi-r. = I am at home."
+    },
+    {
+      "headword": "fič",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fič"
+        }
+      ],
+      "english": [
+        "bruise",
+        "crush"
+      ],
+      "variant_forms": [
+        "fač"
+      ],
+      "arabic_translation": "yashaqu",
+      "arabic_script": "يسحق",
+      "ipa": "/fitʃ/",
+      "simple_roman": "fich",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kūlu an i-gi fič-ōšsum. = The stone crushed my hand."
+    },
+    {
+      "headword": "fiči",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fiči"
+        }
+      ],
+      "english": [
+        "bat's dung",
+        "manure"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "filinki",
+          "meaning": "Bedawi"
+        }
+      ],
+      "arabic_translation": "samād",
+      "arabic_script": "سماد",
+      "ipa": "/ˈfi.tʃi/",
+      "simple_roman": "fichi",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fiči-r",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fiči-r"
+        },
+        {
+          "dialect": "KD",
+          "form": "bojō"
+        }
+      ],
+      "english": [
+        "broad",
+        "wide"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "faḍā",
+          "meaning": "open plain"
+        }
+      ],
+      "arabic_translation": "wāsiʿ",
+      "arabic_script": "واسع",
+      "ipa": "/ˈfi.tʃir/",
+      "simple_roman": "fichir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fikit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "fikit"
+        }
+      ],
+      "english": [
+        "light"
+      ],
+      "usage_examples": [
+        "only in HIRIT O.N. light (lux)."
+      ],
+      "arabic_translation": "ḍawʾ",
+      "arabic_script": "ضوء",
+      "ipa": "/ˈfi.kit/",
+      "simple_roman": "fikit",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "fikk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fikk"
+        },
+        {
+          "dialect": "KD",
+          "form": "bičč"
+        },
+        {
+          "dialect": "ON",
+          "form": "HIRR"
+        }
+      ],
+      "english": [
+        "awaken"
+      ],
+      "arabic_translation": "yastayqiẓ",
+      "arabic_script": "يستيقظ",
+      "ipa": "/fikk/",
+      "simple_roman": "fikk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fikk-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fikk-ē"
+        }
+      ],
+      "english": [
+        "old clothes",
+        "rags"
+      ],
+      "variant_forms": [
+        "fek-ē"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "bakk",
+          "meaning": "tear to pieces"
+        }
+      ],
+      "arabic_translation": "khiraq",
+      "arabic_script": "خرق",
+      "ipa": "/ˈfik.keː/",
+      "simple_roman": "fikkee",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "file",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "file"
+        }
+      ],
+      "english": [
+        "year"
+      ],
+      "arabic_translation": "sana",
+      "arabic_script": "سنة",
+      "ipa": "/ˈfi.le/",
+      "simple_roman": "file",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fil-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fil-ē"
+        },
+        {
+          "dialect": "KD",
+          "form": "bil-ē"
+        }
+      ],
+      "english": [
+        "onion"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "filau",
+          "meaning": "Siwa"
+        }
+      ],
+      "arabic_translation": "baṣal",
+      "arabic_script": "بصل",
+      "ipa": "/fiˈleː/",
+      "simple_roman": "filee",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fili",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fili"
+        },
+        {
+          "dialect": "KD",
+          "form": "bērī"
+        }
+      ],
+      "english": [
+        "side",
+        "flank",
+        "corner",
+        "angle",
+        "crooked",
+        "curved"
+      ],
+      "usage_examples": [
+        "fili-n gīsīr rib.",
+        "adj. crooked, curved."
+      ],
+      "arabic_translation": "jānib",
+      "arabic_script": "جانب",
+      "ipa": "/ˈfi.li/",
+      "simple_roman": "fili",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fili",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fili"
+        }
+      ],
+      "english": [
+        "defect",
+        "gap",
+        "defective",
+        "sparse",
+        "barbarous"
+      ],
+      "variant_forms": [
+        "filifili",
+        "filiji-gōi"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "filsi",
+          "meaning": "chipped (Bedawi)"
+        }
+      ],
+      "arabic_translation": "ʿayb",
+      "arabic_script": "عيب",
+      "ipa": "/ˈfi.li/",
+      "simple_roman": "fili",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "flit",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "flit"
+        },
+        {
+          "dialect": "M",
+          "form": "filād"
+        },
+        {
+          "dialect": "D",
+          "form": "filed"
+        }
+      ],
+      "english": [
+        "lighten",
+        "lightning"
+      ],
+      "variant_forms": [
+        "filinfilḍ-ē",
+        "aui-n filād"
+      ],
+      "usage_examples": [
+        "alli-filled M. lightning."
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "bílličč",
+          "meaning": "Amharic"
+        }
+      ],
+      "arabic_translation": "barq",
+      "arabic_script": "برق",
+      "ipa": "/flit/",
+      "simple_roman": "flit",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fin-d",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fin-d"
+        },
+        {
+          "dialect": "D",
+          "form": "ban-d"
+        }
+      ],
+      "english": [
+        "dig",
+        "pick out",
+        "extract"
+      ],
+      "usage_examples": [
+        "neli-ga fin-d pick the teeth."
+      ],
+      "arabic_translation": "yaḥfiru",
+      "arabic_script": "يحفر",
+      "ipa": "/find/",
+      "simple_roman": "find",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "find-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "find-ē"
+        }
+      ],
+      "english": [
+        "peg",
+        "wooden peg"
+      ],
+      "arabic_translation": "watad",
+      "arabic_script": "وتد",
+      "ipa": "/finˈdeː/",
+      "simple_roman": "findee",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fin'gor",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "fin'gor"
+        }
+      ],
+      "english": [
+        "Sunday"
+      ],
+      "arabic_translation": "al-ʾaḥad",
+      "arabic_script": "الأحد",
+      "ipa": "/ˈfin.ɡor/",
+      "simple_roman": "fingor",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "finnān",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "finnān"
+        }
+      ],
+      "english": [
+        "quail"
+      ],
+      "arabic_translation": "summān",
+      "arabic_script": "سمان",
+      "ipa": "/finˈnaːn/",
+      "simple_roman": "finnaan",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fīr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fīr"
+        }
+      ],
+      "english": [
+        "lead astray"
+      ],
+      "arabic_translation": "ʾaḍalla",
+      "arabic_script": "أضل",
+      "ipa": "/fiːr/",
+      "simple_roman": "fiir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fir"
+        }
+      ],
+      "english": [
+        "be safe"
+      ],
+      "arabic_translation": "salima",
+      "arabic_script": "سلم",
+      "ipa": "/fir/",
+      "simple_roman": "fir",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "firg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "firg"
+        },
+        {
+          "dialect": "K",
+          "form": "bírig"
+        }
+      ],
+      "english": [
+        "wish",
+        "desire",
+        "love affair"
+      ],
+      "usage_examples": [
+        "firig s. love affair."
+      ],
+      "arabic_translation": "raghba",
+      "arabic_script": "رغبة",
+      "ipa": "/firɡ/",
+      "simple_roman": "firg",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "firgil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "firgil"
+        }
+      ],
+      "english": [
+        "a fish"
+      ],
+      "arabic_translation": "samaka",
+      "arabic_script": "سمكة",
+      "ipa": "/ˈfir.ɡil/",
+      "simple_roman": "firgil",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "firka",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "firka"
+        }
+      ],
+      "english": [
+        "women's silken outer garment"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "birka-t",
+          "meaning": "striped stuff"
+        }
+      ],
+      "arabic_translation": "firka",
+      "arabic_script": "فركة",
+      "ipa": "/ˈfir.ka/",
+      "simple_roman": "firka",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Entries extracted from page 52. Dialect markings (M, KD, K, ON, Dai, Kdr) were carefully mapped. Comparisons to Bedawi, Arabic, and Amharic provided context for loanwords and cognates."
+}

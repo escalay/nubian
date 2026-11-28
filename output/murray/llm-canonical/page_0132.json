@@ -1,0 +1,496 @@
+{
+  "book_page_number": 84,
+  "letter_section": "J",
+  "entries": [
+    {
+      "headword": "jóbog",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jóbog"
+        }
+      ],
+      "english": [
+        "rub with the hands",
+        "rub corn",
+        "rub the hands together"
+      ],
+      "variant_forms": [
+        "ílle-gi jóbog",
+        "íči-gi jóbog"
+      ],
+      "usage_examples": [
+        "ílle-gi jóbog rub corn",
+        "íči-gi jóbog rub the hands together"
+      ],
+      "arabic_translation": "farak",
+      "arabic_script": "فرك",
+      "ipa": "/ˈdʒo.boɡ/",
+      "simple_roman": "jobog",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jóborī-n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "jóborī-n"
+        },
+        {
+          "dialect": "M",
+          "form": "díborī-n"
+        }
+      ],
+      "english": [
+        "water-melon"
+      ],
+      "variant_forms": [
+        "díborī-n"
+      ],
+      "simple_roman": "joboriin",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "root": "jor",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jǫd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jǫd"
+        },
+        {
+          "dialect": "D",
+          "form": "jed"
+        },
+        {
+          "dialect": "M",
+          "form": "jor"
+        }
+      ],
+      "english": [
+        "swear",
+        "promise on oath"
+      ],
+      "variant_forms": [
+        "jod-ti"
+      ],
+      "arabic_translation": "halaf",
+      "arabic_script": "حلف",
+      "ipa": "/dʒɔd/",
+      "simple_roman": "jod",
+      "categories": [
+        "action",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jog",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jog"
+        },
+        {
+          "dialect": "KM",
+          "form": "jok"
+        },
+        {
+          "dialect": "M",
+          "form": "joge"
+        }
+      ],
+      "english": [
+        "grind",
+        "bite off",
+        "chew",
+        "mill",
+        "nether millstone"
+      ],
+      "variant_forms": [
+        "joge"
+      ],
+      "arabic_translation": "tahanan",
+      "arabic_script": "طحن",
+      "ipa": "/dʒoɡ/",
+      "simple_roman": "jog",
+      "categories": [
+        "action",
+        "food",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jógi-n",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jógi-n"
+        },
+        {
+          "dialect": "KD",
+          "form": "dógi-n"
+        },
+        {
+          "dialect": "KD",
+          "form": "tógi-n"
+        },
+        {
+          "dialect": "KD",
+          "form": "doyi-n"
+        },
+        {
+          "dialect": "M",
+          "form": "doñi-n"
+        }
+      ],
+      "english": [
+        "hip",
+        "thigh"
+      ],
+      "arabic_translation": "wark",
+      "arabic_script": "ورك",
+      "ipa": "/ˈdʒo.ɡin/",
+      "simple_roman": "jogiin",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jógod",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "jógod"
+        }
+      ],
+      "english": [
+        "crush in the hands"
+      ],
+      "usage_examples": [
+        "ai jógod-kali-ri K. I break bread and eat.",
+        "jógoda-kabir M. I break bread and eat."
+      ],
+      "arabic_translation": "sahaka",
+      "arabic_script": "سحق",
+      "ipa": "/ˈdʒo.ɡod/",
+      "simple_roman": "jogod",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jog-ös",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jog-ös"
+        }
+      ],
+      "english": [
+        "mesh for cleaning cotton"
+      ],
+      "arabic_translation": "shabaka li-tanzeef al-qutn",
+      "arabic_script": "شبكة لتنظيف القطن",
+      "ipa": "/dʒo.ɡos/",
+      "simple_roman": "jog-os",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jok",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jok"
+        },
+        {
+          "dialect": "M",
+          "form": "jog"
+        }
+      ],
+      "english": [
+        "suck",
+        "desire to drink",
+        "to thirst",
+        "thirsty"
+      ],
+      "usage_examples": [
+        "aman-ga jok to thirst",
+        "jok-ir thirsty"
+      ],
+      "arabic_translation": "atash",
+      "arabic_script": "عطش",
+      "ipa": "/dʒok/",
+      "simple_roman": "jok",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jokk-ād",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jokk-ād"
+        },
+        {
+          "dialect": "K",
+          "form": "dyokk-ād"
+        }
+      ],
+      "english": [
+        "matter from sore eyes"
+      ],
+      "arabic_translation": "amas",
+      "arabic_script": "عمص",
+      "ipa": "/dʒok.ˈkaːd/",
+      "simple_roman": "jokkaad",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jol",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jol"
+        },
+        {
+          "dialect": "M",
+          "form": "dyol"
+        }
+      ],
+      "english": [
+        "eat away",
+        "erode",
+        "wear out",
+        "ravine",
+        "worn-out place in a rope"
+      ],
+      "variant_forms": [
+        "jol-ād",
+        "jola-fī"
+      ],
+      "arabic_translation": "taakala",
+      "arabic_script": "تآكل",
+      "ipa": "/dʒol/",
+      "simple_roman": "jol",
+      "categories": [
+        "action",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jōlam",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "jōlam"
+        }
+      ],
+      "english": [
+        "purely",
+        "simply"
+      ],
+      "arabic_translation": "bi-basata",
+      "arabic_script": "ببساطة",
+      "ipa": "/ˈdʒoː.lam/",
+      "simple_roman": "joolam",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "jöm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "jöm"
+        }
+      ],
+      "english": [
+        "strike",
+        "beat",
+        "play on musical instruments",
+        "whistle",
+        "knock at the door",
+        "shot",
+        "consulted",
+        "slay",
+        "smash",
+        "blow",
+        "crazy",
+        "epileptic"
+      ],
+      "variant_forms": [
+        "jöm-bē",
+        "jöm-tomb",
+        "jóm-id",
+        "jöm-būl"
+      ],
+      "usage_examples": [
+        "ágil-ged jöm whistle; answer without listening, shout down.",
+        "bāb-ki jöm knock at the door.",
+        "jěleg-gi jöm-sum he shot the jackal.",
+        "ittiwrī-godón ur-ki jöm-össan they laid their heads together, consulted.",
+        "unátti-ged jöm-būl epileptic."
+      ],
+      "arabic_translation": "darab",
+      "arabic_script": "ضرب",
+      "ipa": "/dʒøm/",
+      "simple_roman": "jom",
+      "categories": [
+        "action",
+        "music",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jóndo",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "jóndo"
+        }
+      ],
+      "english": [
+        "paste",
+        "flour put on women's heads",
+        "sort of clay"
+      ],
+      "usage_examples": [
+        "ur-in jóndo M. flour put on women's heads.",
+        "sibē-jóndo K. a sort of clay."
+      ],
+      "arabic_translation": "ajeena",
+      "arabic_script": "عجينة",
+      "ipa": "/ˈdʒon.do/",
+      "simple_roman": "jondo",
+      "categories": [
+        "house",
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jóndo",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jóndo"
+        }
+      ],
+      "english": [
+        "ladies' fingers",
+        "okra"
+      ],
+      "arabic_translation": "bamiya",
+      "arabic_script": "بامية",
+      "ipa": "/ˈdʒon.do/",
+      "simple_roman": "jondo",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jor",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jor"
+        },
+        {
+          "dialect": "K",
+          "form": "jǫd"
+        },
+        {
+          "dialect": "D",
+          "form": "jed"
+        }
+      ],
+      "english": [
+        "swear",
+        "take an oath"
+      ],
+      "arabic_translation": "aqsama",
+      "arabic_script": "أقسم",
+      "ipa": "/dʒor/",
+      "simple_roman": "jor",
+      "categories": [
+        "action",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 84 covers most of the initial entries for the letter J, including complex polysemous verbs like 'jöm' (to strike/beat) which is used in many idiomatic contexts. I have separated the two entries for 'jóndo' (paste vs okra) as they are semantic distinct categories. Phonetic variations across dialects (K, M, D) are significant here, specifically the j/d alternation (jóborīn/díborīn) and the j/t alternation (jógin/tógin)."
+}

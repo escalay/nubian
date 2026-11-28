@@ -1,0 +1,848 @@
+{
+  "page_number": 189,
+  "total_entries": 34,
+  "entries": [
+    {
+      "headword": "sámg-ır",
+      "headword_simple": "samgir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to become intoxicated",
+        "intoxicate",
+        "make drunk"
+      ],
+      "verb_forms": {
+        "present": "â˘sámgiddi˘"
+      },
+      "categories": [
+        "verbs",
+        "intoxication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 189
+    },
+    {
+      "headword": "sáma˘",
+      "headword_simple": "sama",
+      "pos": "n.",
+      "english": [
+        "beard",
+        "whisker(s)",
+        "chin"
+      ],
+      "verb_forms": {
+        "present": "sámag˘āggāññın˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tén˘sámag˘āggāññın˘",
+          "english": "he is shaving (habitually shaves) his beard."
+        }
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 189
+    },
+    {
+      "headword": "sámεd˘",
+      "headword_simple": "samed",
+      "pos": "n.",
+      "english": [
+        "director of cultivation of irrigable estate"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éssı-n˘sámed˘",
+          "english": "overseer directing irrigation, lit. overseer of the water."
+        }
+      ],
+      "etymology": "[< صمد id.]",
+      "arabic_translation": "صمد",
+      "arabic_script": "صمد",
+      "categories": [
+        "agriculture",
+        "professions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 189
+    },
+    {
+      "headword": "samén-d(ı)˘",
+      "headword_simple": "samendi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the director of cultivation"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 189
+    },
+    {
+      "headword": "sámıl˘",
+      "headword_simple": "samil",
+      "pos": "n.",
+      "english": [
+        "chief of village or district",
+        "sheikh"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "samíllo˘bıkāğğımunan˘",
+          "english": "they will not give evidence against the sheikh."
+        }
+      ],
+      "etymology": "[ (شيخ) §2277; cogn. sáma˘ beard]",
+      "arabic_translation": "شيخ",
+      "arabic_script": "شيخ",
+      "categories": [
+        "leadership",
+        "government"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 189
+    },
+    {
+      "headword": "samíln-d(ı)˘",
+      "headword_simple": "samildi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the sheikh"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 189
+    },
+    {
+      "headword": "sámtε˘",
+      "headword_simple": "samte",
+      "pos": "n.",
+      "english": [
+        "Saturday"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sámtε˘nahárrro˘",
+          "english": "on Saturday."
+        },
+        {
+          "nubian": "sámtε˘nahárrotōn˘",
+          "english": "since Saturday."
+        },
+        {
+          "nubian": "sámtεm˘bókkon˘",
+          "english": "till Saturday."
+        },
+        {
+          "nubian": "ınnówwı˘sámtεn˘",
+          "english": "today is Saturday."
+        },
+        {
+          "nubian": "sámtεn˘nálkorí˘",
+          "english": "I saw him (her, it, them) on Saturday."
+        },
+        {
+          "nubian": "sámtεb˘bınógri˘",
+          "english": "I shall go on Saturday."
+        }
+      ],
+      "etymology": "[< السبت ssábt id. + -ε of n. ess. §2236]",
+      "arabic_translation": "السبت",
+      "arabic_script": "السبت",
+      "categories": [
+        "time",
+        "calendar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 189
+    },
+    {
+      "headword": "samtén-d(ı)˘",
+      "headword_simple": "samtendi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to Saturday",
+        "Saturday's"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 189
+    },
+    {
+      "headword": "sāmús˘",
+      "headword_simple": "saamus",
+      "pos": "n.",
+      "english": [
+        "the largest Nile fish",
+        "Lates niloticus"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "animals",
+        "fish"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 189
+    },
+    {
+      "headword": "sán-",
+      "headword_simple": "san",
+      "english": [
+        "go where?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "s.v. sέ?",
+          "english": "refer to entry for sέ?"
+        }
+      ],
+      "categories": [
+        "interrogatives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 189
+    },
+    {
+      "headword": "sándal˘",
+      "headword_simple": "sandal",
+      "pos": "n.",
+      "english": [
+        "barge"
+      ],
+      "etymology": "[صندل id. σάνδαλος]",
+      "arabic_translation": "صندل",
+      "arabic_script": "صندل",
+      "categories": [
+        "transportation",
+        "nautical"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 189
+    },
+    {
+      "headword": "sánd(1)",
+      "headword_simple": "sand",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§5546",
+        "§2862"
+      ],
+      "english": [
+        "be afraid",
+        "be afraid of",
+        "fear"
+      ],
+      "verb_forms": {
+        "present": "âı˘sándırı˘ (N. -ıko-, -ıho-). ind. pres. âı˘sándırı˘; perf. âı˘sándıɡori˘ (N. -ıko-, -ıho-). imperat. sándi! part. pres. sándıl˘ (ıs-, us-) (one) that is afraid, etc., frightened person or animal, obj. sandílg(1)˘, -ɡi˘; past sándel˘ (ıs-, us-) (one) that was afraid, etc., frightened person, etc., obj. sandélɡ(1)˘, -ɡi˘."
+      },
+      "arabic_translation": "yakhaf",
+      "arabic_script": "خاف",
+      "categories": [
+        "emotion",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 189
+    },
+    {
+      "headword": "sandâı",
+      "headword_simple": "sandai",
+      "pos": "n.",
+      "english": [
+        "coward"
+      ],
+      "verb_forms": {
+        "present": "âı˘sándırı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "sandâıɡı˘dólmunan˘",
+          "english": "they don't like (want) a coward."
+        }
+      ],
+      "arabic_translation": "jaban",
+      "arabic_script": "جبان",
+      "categories": [
+        "personality",
+        "human"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 189
+    },
+    {
+      "headword": "sandâı",
+      "headword_simple": "sandai",
+      "pos": "n.",
+      "english": [
+        "coward"
+      ],
+      "verb_forms": {
+        "present": "âı˘sándırı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "sandâıɡı˘dólmunan˘",
+          "english": "they don't like (want) a coward."
+        }
+      ],
+      "arabic_translation": "jaban",
+      "arabic_script": "جبان",
+      "categories": [
+        "personality"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 189
+    },
+    {
+      "headword": "sándar (ıs-, us-; -dår; §§2200ff.) and sandíd (ıs-, us-; §§2256ff.)",
+      "headword_simple": "sandar and sandid",
+      "pos": "n.",
+      "english": [
+        "being afraid",
+        "fear"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éssìrtōn˘sándıran˘, éssìrtōs˘sándıran˘ (-s˘s- < -n˘s- §680) and éssìs˘sándıran˘ (-s˘s- < -ɡ˘s- §678)",
+          "english": "they are afraid of (the) water."
+        },
+        {
+          "nubian": "âı˘wéllōtōs˘sándırı˘",
+          "english": "I'm afraid of the dog(s §4647)."
+        },
+        {
+          "nubian": "ter˘álōdīs˘sándın˘",
+          "english": "(s)he (it) is afraid of the geese."
+        },
+        {
+          "nubian": "mágası˘bıtáranɡεs˘sándıri˘ (-s˘s- < -d˘s- §677) and âı˘sándırı˘mágası˘bıtáranɡέ",
+          "english": "I'm afraid of thieves' coming, lit....because thieves will come (§6203)."
+        },
+        {
+          "nubian": "âı˘mágasì˘tárann˘íllar˘sándırı˘ and âı˘sándırı˘mágasì˘tárann˘íller˘",
+          "english": "I'm afraid of thieves' coming (§6210)."
+        },
+        {
+          "nubian": "âı˘sándırı˘ıškártınčı˘támendann˘íllar˘",
+          "english": "I'm afraid that the guests may not come."
+        },
+        {
+          "nubian": "âı˘sándırı˘dúnɡı˘támenınn˘íllar˘",
+          "english": "I'm afraid the money may not come."
+        },
+        {
+          "nubian": "sándırı˘bugúššın˘éɡı˘ (§§5341, 6229)",
+          "english": "I'm afraid it will get broken."
+        },
+        {
+          "nubian": "âı˘sándırı˘bābúr˘ahherέmenınn˘íllar˘",
+          "english": "I'm afraid the steamer (train) will be late, lit....that the steamer (train) may not be late."
+        }
+      ],
+      "arabic_translation": "khawf",
+      "arabic_script": "خوف",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 189
+    },
+    {
+      "headword": "sandíd-an-sánd(1)",
+      "headword_simple": "sandid-an-sand",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§4161"
+      ],
+      "english": [
+        "be greatly afraid (of)",
+        "fear exceedingly"
+      ],
+      "arabic_translation": "yakhaf bi-shidda",
+      "arabic_script": "يخاف بشدة",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 189
+    },
+    {
+      "headword": "sándı-bū-",
+      "headword_simple": "sandi-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931 a"
+      ],
+      "english": [
+        "be in a state of fear",
+        "be afraid"
+      ],
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 189
+    },
+    {
+      "headword": "sándıɡ-ır",
+      "headword_simple": "sandig-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3682"
+      ],
+      "english": [
+        "cause or allow to be afraid",
+        "frighten",
+        "alarm"
+      ],
+      "verb_forms": {
+        "present": "âı˘sándıɡıddi˘, εr˘sándıɡırı˘ (-rĩ˘, -rí˘)."
+      },
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 189
+    },
+    {
+      "headword": "sándıɡır-an",
+      "headword_simple": "sandigir-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3904"
+      ],
+      "english": [
+        "tell to frighten",
+        "let frighten"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álıw˘wélɡı˘sándıɡıran˘ (-w˘w- < -ɡ˘w- §719)",
+          "english": "let Ali frighten the dog (away)."
+        }
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 189
+    },
+    {
+      "headword": "sándı-síg",
+      "headword_simple": "sandi-sig",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "be struck with fear and terror"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ar˘sandısíkkoru˘",
+          "english": "we were struck with fear and terror."
+        }
+      ],
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 189
+    },
+    {
+      "headword": "sandos-bókk(1)",
+      "headword_simple": "sandos-bokk",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§521",
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "hide",
+        "hide in fear (of)"
+      ],
+      "verb_forms": {
+        "present": "sandos-bókk(1) (-obbók- §521; §§4180-4; -osɡıbók-, -ozɡı-, -oɡɡı- §4185)"
+      },
+      "categories": [
+        "behavior"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 189
+    },
+    {
+      "headword": "sándi?",
+      "headword_simple": "sandi",
+      "pos": "v.",
+      "grammar_refs": [
+        "s.v. sé?"
+      ],
+      "english": [
+        "where shall I go?"
+      ],
+      "categories": [
+        "interrogative",
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "sandúg˘",
+      "headword_simple": "sandug",
+      "pos": "n.",
+      "english": [
+        "box",
+        "chest",
+        "case"
+      ],
+      "object_form": "-úgk(i)˘, -úkk(i)˘, -ki˘",
+      "plural_form": "-úgı˘",
+      "verb_forms": {
+        "present": "sandúgn˘í˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "wél˘magáski˘sandobbókkigó",
+          "english": "the dog hid in fear of the thief."
+        }
+      ],
+      "arabic_translation": "صندوق",
+      "arabic_script": "صندوق",
+      "categories": [
+        "containers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "sandúgn˘í˘ handle(s)",
+      "headword_simple": "sandugni",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 469 6 a"
+      ],
+      "english": [
+        "handle(s) of box"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sandún˘gúful˘",
+          "english": "the lock of the box."
+        },
+        {
+          "nubian": "sandún˘kúšar˘",
+          "english": "the key of the box."
+        }
+      ],
+      "categories": [
+        "containers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "santád˘...?",
+      "headword_simple": "santad",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§ 967",
+        "§ 469"
+      ],
+      "english": [
+        "when?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bābúr˘santákkı˘bimbέlın˘",
+          "english": "when will the steamer (train) start?"
+        }
+      ],
+      "categories": [
+        "interrogative",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "sángi?",
+      "headword_simple": "sangi",
+      "pos": "v.",
+      "grammar_refs": [
+        "§ 5588"
+      ],
+      "english": [
+        "go where?"
+      ],
+      "categories": [
+        "interrogative",
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "sárbε",
+      "headword_simple": "sarbe",
+      "pos": "n.",
+      "english": [
+        "digit"
+      ],
+      "object_form": "-bεg˘",
+      "plural_form": "-bεnč(i)˘",
+      "verb_forms": {
+        "present": "in˘sárbε (ís˘sárbε § 680) digit(s) of the hand(s), finger(s)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "ánn-ín˘sárbε",
+          "english": "my finger(s)."
+        }
+      ],
+      "etymology": "[cp. Eg. dbε (etc. EÆGl s.v.), ON. CAPΠH finger ZNG, § 56; ZUSA, p. 164¹; RNW s.v., RSN, § 129; § 2389]",
+      "categories": [
+        "body parts",
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "sárı˘",
+      "headword_simple": "sari",
+      "pos": "n.",
+      "english": [
+        "mast"
+      ],
+      "object_form": "-rígı˘, -rεg˘",
+      "plural_form": "-rínč(i)˘, -rεnč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "ênde˘ (b)",
+          "english": "mast"
+        }
+      ],
+      "arabic_translation": "صاري",
+      "arabic_script": "صاري",
+      "categories": [
+        "nautical"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "sarráf˘",
+      "headword_simple": "sarraf",
+      "pos": "n.",
+      "english": [
+        "cashier"
+      ],
+      "object_form": "-áfk(i)˘, -ki˘",
+      "plural_form": "-áfı˘",
+      "arabic_translation": "صرّاف",
+      "arabic_script": "صرّاف",
+      "categories": [
+        "occupations",
+        "trade"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "sẫu, sấw, sấū",
+      "headword_simple": "sau, saw, sauu",
+      "pos": "v.i.",
+      "english": [
+        "mingle",
+        "intermingle",
+        "mix",
+        "associate"
+      ],
+      "verb_forms": {
+        "present": "âı˘sấuri˘, εr˘sấwın˘ (-wĩ˘, -wí˘); perf. âı˘sấukori˘."
+      },
+      "usage_examples": [
+        {
+          "nubian": "dáwag˘essírro˘šúlugran˘sấwınn˘ıllár˘",
+          "english": "they shake the medicine in the (a) bottle in order that it may mix."
+        },
+        {
+          "nubian": "âı˘ấrtın˘írıgonon˘sấukómunun˘",
+          "english": "I did not associate with the people of the island."
+        },
+        {
+          "nubian": "έgedı˘bεrtínčıgonon˘sawóskoran˘",
+          "english": "the sheep and the goats have mingled."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "sấwar",
+      "headword_simple": "sawar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "§§ 2256ff."
+      ],
+      "english": [
+        "mingling",
+        "mixture"
+      ],
+      "categories": [
+        "general"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "sấw-an",
+      "headword_simple": "saw-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to mingle",
+        "let mingle"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "sẫu-bū-",
+      "headword_simple": "sau-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931 α"
+      ],
+      "english": [
+        "be in a mingled state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bέrtınč˘έgédıgonon˘sẫubūran˘",
+          "english": "the goats and sheep are mixed up."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 189
+    },
+    {
+      "headword": "sấw-ır",
+      "headword_simple": "saw-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3671"
+      ],
+      "english": [
+        "cause or allow to mingle",
+        "mingle",
+        "mix"
+      ],
+      "verb_forms": {
+        "present": "âı˘sawíddi˘ (-wírri˘), εr˘sấwırın˘ (-wᵘr-, sấu(ı)r-, sấuᵘr-, -rĩ˘, -rí˘); perf. âı˘sawírkori˘."
+      },
+      "usage_examples": [
+        {
+          "nubian": "íččıgom˘búŋgoŋgı˘sắwır",
+          "english": "mix the milk and the coffee."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 189
+    }
+  ]
+}

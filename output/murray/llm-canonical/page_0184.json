@@ -1,0 +1,667 @@
+{
+  "book_page_number": 136,
+  "letter_section": "O",
+  "entries": [
+    {
+      "headword": "óddi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "óddi"
+        }
+      ],
+      "english": [
+        "milkpail"
+      ],
+      "cognates": [],
+      "arabic_translation": "إناء حلب",
+      "arabic_script": "إناء حلب",
+      "ipa": "/ˈod.di/",
+      "simple_roman": "oddi",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "óddi-r áman-ka tē-ne. = Put the water in the milkpail."
+    },
+    {
+      "headword": "oddo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "oddo"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "op"
+        },
+        {
+          "dialect": "Mid",
+          "form": "uddi"
+        }
+      ],
+      "english": [
+        "rain"
+      ],
+      "usage_examples": [
+        "tañ uddi : time of spring showers"
+      ],
+      "cognates": [],
+      "arabic_translation": "مطر",
+      "arabic_script": "مطر",
+      "ipa": "/ˈod.do/",
+      "simple_roman": "oddo",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tañ uddi ā-re. = The spring showers are coming."
+    },
+    {
+      "headword": "oddör",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "oddör"
+        },
+        {
+          "dialect": "K",
+          "form": "id dör"
+        }
+      ],
+      "english": [
+        "perhaps"
+      ],
+      "cognates": [],
+      "arabic_translation": "ربما",
+      "arabic_script": "ربما",
+      "ipa": "/ˈod.dør/",
+      "simple_roman": "oddor",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "dör",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter oddör á-re. = Perhaps he will come."
+    },
+    {
+      "headword": "odyar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "odyar"
+        }
+      ],
+      "english": [
+        "warrior"
+      ],
+      "variant_forms": [
+        "ödy-ur"
+      ],
+      "cognates": [],
+      "arabic_translation": "محارب",
+      "arabic_script": "محارب",
+      "ipa": "/ˈod.jar/",
+      "simple_roman": "odyar",
+      "categories": [
+        "military"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "odyar ödy-ur bā-re. = The warrior is in the battle."
+    },
+    {
+      "headword": "og",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "og"
+        }
+      ],
+      "english": [
+        "call",
+        "cry"
+      ],
+      "variant_forms": [
+        "og-ir"
+      ],
+      "cognates": [],
+      "arabic_translation": "نداء",
+      "arabic_script": "ينادي",
+      "ipa": "/oɡ/",
+      "simple_roman": "og",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tarka og-ir-re. = I am calling him."
+    },
+    {
+      "headword": "og",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "og"
+        },
+        {
+          "dialect": "Dai",
+          "form": "og"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ö"
+        },
+        {
+          "dialect": "K",
+          "form": "ógir"
+        }
+      ],
+      "english": [
+        "breast",
+        "bosom",
+        "lap"
+      ],
+      "usage_examples": [
+        "tinēn-n ógir-ro : in his mother's bosom",
+        "káde-n ógir : lap"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ok / okü",
+          "meaning": "breast (Khamir)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "nug",
+          "meaning": "suck (Somali)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "goo",
+          "meaning": "breast (Maasai)"
+        }
+      ],
+      "arabic_translation": "صدر",
+      "arabic_script": "صدر",
+      "ipa": "/oɡ/",
+      "simple_roman": "og",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tinēn-n ógir-ro tē-re. = It is in his mother's bosom."
+    },
+    {
+      "headword": "ógij",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ógij"
+        },
+        {
+          "dialect": "KD",
+          "form": "ógoj"
+        },
+        {
+          "dialect": "KD",
+          "form": "ókid"
+        },
+        {
+          "dialect": "M",
+          "form": "ógjeri",
+          "plural": "ógjeri"
+        },
+        {
+          "dialect": "ON",
+          "form": "ουιδ"
+        }
+      ],
+      "english": [
+        "man",
+        "husband"
+      ],
+      "variant_forms": [
+        "ógič-čöd",
+        "ógij-an",
+        "ógj-añ"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "aki",
+          "meaning": "Agaw"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ugíd",
+          "meaning": "Siwa"
+        }
+      ],
+      "arabic_translation": "رجل",
+      "arabic_script": "رجل",
+      "ipa": "/ˈo.ɡid͡ʒ/",
+      "simple_roman": "ogij",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in ógij ay-n ógij-wa. = This man is my husband."
+    },
+    {
+      "headword": "ōgo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "ōgo"
+        },
+        {
+          "dialect": "Dai",
+          "form": "oger"
+        },
+        {
+          "dialect": "Mid",
+          "form": "uggur"
+        }
+      ],
+      "english": [
+        "blood"
+      ],
+      "cognates": [],
+      "arabic_translation": "دم",
+      "arabic_script": "دم",
+      "ipa": "/ˈoː.ɡo/",
+      "simple_roman": "oogo",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ōgo dū-re. = The blood is flowing."
+    },
+    {
+      "headword": "ógöd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ógöd"
+        }
+      ],
+      "english": [
+        "sheep"
+      ],
+      "cognates": [],
+      "arabic_translation": "خروف",
+      "arabic_script": "خروف",
+      "ipa": "/ˈo.ɡød/",
+      "simple_roman": "ogod",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "éged",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ógöd-ka di-ri. = I saw a sheep."
+    },
+    {
+      "headword": "ógol",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ógol"
+        }
+      ],
+      "english": [
+        "beginning"
+      ],
+      "usage_examples": [
+        "ogól-lo : before",
+        "ógol-n kël : first"
+      ],
+      "cognates": [],
+      "arabic_translation": "بداية",
+      "arabic_script": "بداية",
+      "ipa": "/ˈo.ɡol/",
+      "simple_roman": "ogol",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ogól-lo ter bā-re. = He came before."
+    },
+    {
+      "headword": "ogó(r)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ogó(r)"
+        },
+        {
+          "dialect": "M",
+          "form": "agó(r)"
+        }
+      ],
+      "english": [
+        "mother-in-law"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ógho",
+          "meaning": "grandmother, old woman (Maasai)"
+        }
+      ],
+      "arabic_translation": "حماة",
+      "arabic_script": "حماة",
+      "ipa": "/oˈɡor/",
+      "simple_roman": "ogor",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ogór ay-ka tē-re. = My mother-in-law is here."
+    },
+    {
+      "headword": "ogū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ogū"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ōgū"
+        }
+      ],
+      "english": [
+        "night",
+        "morning"
+      ],
+      "cognates": [],
+      "arabic_translation": "ليل / صباح",
+      "arabic_script": "ليل / صباح",
+      "ipa": "/oˈɡuː/",
+      "simple_roman": "oguu",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ogū dēl-le. = The night is long."
+    },
+    {
+      "headword": "ogud",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ogud"
+        }
+      ],
+      "english": [
+        "today"
+      ],
+      "cognates": [],
+      "arabic_translation": "اليوم",
+      "arabic_script": "اليوم",
+      "ipa": "/oˈɡud/",
+      "simple_roman": "ogud",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "úgur",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ogud ter bā-re. = Today he comes."
+    },
+    {
+      "headword": "oi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "oi"
+        },
+        {
+          "dialect": "M",
+          "form": "oñ"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "woñ"
+        }
+      ],
+      "english": [
+        "cry",
+        "weep"
+      ],
+      "usage_examples": [
+        "ekki jill-ös, ág-oi-ri : I think of you and weep"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "oi",
+          "meaning": "Somali"
+        },
+        {
+          "language": "Nilotic",
+          "form": "un / wun",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "بكاء",
+      "arabic_script": "يبكي",
+      "ipa": "/oi/",
+      "simple_roman": "oi",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ekki jill-ös, ág-oi-ri. = I think of you and weep."
+    },
+    {
+      "headword": "õi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "õi"
+        },
+        {
+          "dialect": "KD",
+          "form": "ósi"
+        }
+      ],
+      "english": [
+        "leg",
+        "foot"
+      ],
+      "variant_forms": [
+        "õi-n budürti",
+        "õi-n kúrti",
+        "õi-n fókkĩ",
+        "õi-n sük",
+        "õi-n sarbẽ"
+      ],
+      "cognates": [],
+      "arabic_translation": "رجل",
+      "arabic_script": "رجل / قدم",
+      "ipa": "/õi/",
+      "simple_roman": "oi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "õi-n sarbẽ : The toe of the foot."
+    },
+    {
+      "headword": "oïdu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kargo",
+          "form": "oïdu"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "õdü"
+        }
+      ],
+      "english": [
+        "salt"
+      ],
+      "cognates": [],
+      "arabic_translation": "ملح",
+      "arabic_script": "ملح",
+      "ipa": "/o.ˈi.du/",
+      "simple_roman": "oidu",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "oïdu ká-re. = There is salt."
+    },
+    {
+      "headword": "oiẽ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "oiẽ"
+        },
+        {
+          "dialect": "M",
+          "form": "óyyẽ"
+        },
+        {
+          "dialect": "M",
+          "form": "woy-ẽ"
+        },
+        {
+          "dialect": "K",
+          "form": "oi"
+        }
+      ],
+      "english": [
+        "ladies fingers",
+        "okra"
+      ],
+      "cognates": [],
+      "arabic_translation": "بامية",
+      "arabic_script": "بامية",
+      "ipa": "/o.ˈi.ẽ/",
+      "simple_roman": "oiee",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "oiẽ-ka kō-ri. = I have okra."
+    },
+    {
+      "headword": "oijũ",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "oijũ"
+        }
+      ],
+      "english": [
+        "bring",
+        "carry"
+      ],
+      "cognates": [],
+      "arabic_translation": "أحضر",
+      "arabic_script": "إحضار / حمل",
+      "ipa": "/oi.ˈd͡ʒũ/",
+      "simple_roman": "oiju",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "ed",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tarka oijũ. = Bring him."
+    },
+    {
+      "headword": "oir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "oir"
+        },
+        {
+          "dialect": "KM",
+          "form": "air"
+        }
+      ],
+      "english": [
+        "know"
+      ],
+      "variant_forms": [
+        "oir-bũ"
+      ],
+      "cognates": [],
+      "arabic_translation": "عرف",
+      "arabic_script": "يعرف",
+      "ipa": "/oir/",
+      "simple_roman": "oir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tarka oir-bũ. = I have knowledge of him."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 136. Note that 'og' has two distinct entries (one for call/cry in Mahas, and one for breast/bosom in KDM). Dialect forms for 'leg' (oi/osi) and 'okra' (oiee) were cross-referenced with internal variants provided."
+}

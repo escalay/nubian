@@ -1,0 +1,664 @@
+{
+  "book_page_number": 5,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "agad",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "agad"
+        }
+      ],
+      "english": [
+        "imperative suffix",
+        "let"
+      ],
+      "variant_forms": [
+        "gijr agad",
+        "nugd-an agad"
+      ],
+      "usage_examples": [
+        "gijr agad: let him hear!",
+        "nugd-an agad: let him serve!"
+      ],
+      "arabic_translation": "لاحقة فعل الأمر",
+      "arabic_script": "ليكن / لاحقة الأمر",
+      "ipa": "/ˈa.ɡad/",
+      "simple_roman": "agad",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ágag-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ágag-ē"
+        }
+      ],
+      "english": [
+        "stutter",
+        "stuttering"
+      ],
+      "variant_forms": [
+        "ágag"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "hagag",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "تأتأة",
+      "arabic_script": "تأتأة",
+      "ipa": "/ˈa.ɡa.ɡeː/",
+      "simple_roman": "agagee",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "aga-ṅ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "aga-ṅ"
+        }
+      ],
+      "english": [
+        "father"
+      ],
+      "variant_forms": [
+        "agaṅdoan",
+        "agandoando"
+      ],
+      "arabic_translation": "أب",
+      "arabic_script": "أب",
+      "ipa": "/a.ɡa.ɲ/",
+      "simple_roman": "agany",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aga-ṅ tōd dé-n. = The father has a son."
+    },
+    {
+      "headword": "ágar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ágar"
+        }
+      ],
+      "english": [
+        "place",
+        "spot"
+      ],
+      "variant_forms": [
+        "ágar-kir",
+        "ágara-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "agar",
+          "meaning": "Amharic"
+        },
+        {
+          "language": "Semitic",
+          "form": "hagr",
+          "meaning": "Ge'ez"
+        }
+      ],
+      "arabic_translation": "مكان",
+      "arabic_script": "مكان",
+      "ipa": "/ˈa.ɡar/",
+      "simple_roman": "agar",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Ethiosemitic",
+      "is_archaic": false,
+      "example_sentence": "ágar tēr-ir é-n. = The place is there."
+    },
+    {
+      "headword": "aga-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "aga-ti"
+        }
+      ],
+      "english": [
+        "bead necklace"
+      ],
+      "variant_forms": [
+        "agig-ti"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "‘akīk",
+          "meaning": "agate"
+        }
+      ],
+      "arabic_translation": "عقد خرز",
+      "arabic_script": "خرز",
+      "ipa": "/a.ɡa.ti/",
+      "simple_roman": "agati",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "áge",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "áge"
+        },
+        {
+          "dialect": "M",
+          "form": "hagō"
+        }
+      ],
+      "english": [
+        "stalk",
+        "straw"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ARE, ORE",
+          "meaning": "Coptic"
+        },
+        {
+          "language": "Hamitic",
+          "form": "agga",
+          "meaning": "Bedawi"
+        },
+        {
+          "language": "Semitic",
+          "form": "age",
+          "meaning": "Tigre"
+        }
+      ],
+      "arabic_translation": "قش",
+      "arabic_script": "قش",
+      "ipa": "/ˈa.ɡe/",
+      "simple_roman": "age",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ágil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ágil"
+        },
+        {
+          "dialect": "M",
+          "form": "ák"
+        },
+        {
+          "dialect": "M",
+          "form": "ág"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲅ"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ogl-ū"
+        },
+        {
+          "dialect": "Mid",
+          "form": "āl"
+        }
+      ],
+      "english": [
+        "mouth",
+        "opening",
+        "door",
+        "palate"
+      ],
+      "variant_forms": [
+        "ágil-nan tū",
+        "ogl-sūlū",
+        "ogl-do"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "aulo",
+          "meaning": "Barea"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ug",
+          "meaning": "Tabi"
+        }
+      ],
+      "arabic_translation": "فم",
+      "arabic_script": "فم",
+      "ipa": "/ˈa.ɡil/",
+      "simple_roman": "agil",
+      "categories": [
+        "body",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ágil-nan tū dār-u. = The palate is inside the mouth."
+    },
+    {
+      "headword": "agind-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "agind-ē"
+        },
+        {
+          "dialect": "KD",
+          "form": "añgal-ō"
+        }
+      ],
+      "english": [
+        "lupine",
+        "date"
+      ],
+      "variant_forms": [
+        "agindē-n fénti"
+      ],
+      "arabic_translation": "ترمس",
+      "arabic_script": "ترمس",
+      "ipa": "/a.ɡin.deː/",
+      "simple_roman": "agindee",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ágis",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ágis"
+        },
+        {
+          "dialect": "M",
+          "form": "añis"
+        }
+      ],
+      "english": [
+        "waken",
+        "sharpen",
+        "pull good corn to pieces"
+      ],
+      "variant_forms": [
+        "ágis-bū",
+        "ágse-dī",
+        "agis-sir"
+      ],
+      "usage_examples": [
+        "ēr minnai kál-gi ágissi-kálin K. Why do you eat your food piecemeal?"
+      ],
+      "arabic_translation": "إيقاظ أو شحذ",
+      "arabic_script": "شحذ / أيقظ",
+      "ipa": "/ˈa.ɡis/",
+      "simple_roman": "agis",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "agišši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "agišši"
+        }
+      ],
+      "english": [
+        "first milk given by an animal"
+      ],
+      "arabic_translation": "حليب اللبأ",
+      "arabic_script": "لبأ",
+      "ipa": "/a.ɡiʃ.ʃi/",
+      "simple_roman": "agishshi",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "aglaṅ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "aglaṅ"
+        }
+      ],
+      "english": [
+        "eel"
+      ],
+      "variant_forms": [
+        "añgalaṅ"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ankalīsa",
+          "meaning": "from Greek egghelys"
+        }
+      ],
+      "arabic_translation": "أنقليس",
+      "arabic_script": "أنقليس",
+      "ipa": "/a.ɡlaɲ/",
+      "simple_roman": "aglany",
+      "categories": [
+        "animal",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic/Greek",
+      "is_archaic": false
+    },
+    {
+      "headword": "aglō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "aglō"
+        }
+      ],
+      "english": [
+        "bars between the pots"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian Arabic",
+          "form": "‘agalūḳ",
+          "meaning": "part of water-wheel"
+        }
+      ],
+      "arabic_translation": "فواصل قواديس الساقية",
+      "arabic_script": "ترس الساقية",
+      "ipa": "/a.ɡloː/",
+      "simple_roman": "agloo",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "agmaj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "agmaj"
+        },
+        {
+          "dialect": "D",
+          "form": "armaj"
+        }
+      ],
+      "english": [
+        "stammer"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "maġmaġ",
+          "meaning": "to chew speech"
+        }
+      ],
+      "arabic_translation": "تمتم",
+      "arabic_script": "تمتم",
+      "ipa": "/aɡ.madʒ/",
+      "simple_roman": "agmaj",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "agó(r)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "agó(r)"
+        },
+        {
+          "dialect": "K",
+          "form": "ogó"
+        }
+      ],
+      "english": [
+        "father-in-law",
+        "mother-in-law"
+      ],
+      "arabic_translation": "حمو / حماة",
+      "arabic_script": "حمو",
+      "ipa": "/a.ˈɡo/",
+      "simple_roman": "ago",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "āgōr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "āgōr"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲩⲟⲣ"
+        }
+      ],
+      "english": [
+        "forget"
+      ],
+      "variant_forms": [
+        "agōra-fī"
+      ],
+      "arabic_translation": "نسي",
+      "arabic_script": "نسي",
+      "ipa": "/ˈaː.ɡoːr/",
+      "simple_roman": "aagoor",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay āgōr-re. = I forget."
+    },
+    {
+      "headword": "ā-gos-tōd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ā-gos-tōd"
+        }
+      ],
+      "english": [
+        "beggar"
+      ],
+      "variant_forms": [
+        "gos-kātti"
+      ],
+      "arabic_translation": "شحاد",
+      "arabic_script": "شحاد",
+      "ipa": "/aː.ɡos.toːd/",
+      "simple_roman": "aa-gos-tood",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "gos",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "agres",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "agres"
+        },
+        {
+          "dialect": "K",
+          "form": "akres"
+        }
+      ],
+      "english": [
+        "bad luck",
+        "unlucky"
+      ],
+      "variant_forms": [
+        "agres-kātti"
+      ],
+      "arabic_translation": "سوء الحظ",
+      "arabic_script": "نحس / حظ سيء",
+      "ipa": "/a.ɡres/",
+      "simple_roman": "agres",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "agrūb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "agrūb"
+        }
+      ],
+      "english": [
+        "calf of the leg"
+      ],
+      "variant_forms": [
+        "ōi-n agrūb"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "‘urḳūb",
+          "meaning": "Achilles tendon"
+        }
+      ],
+      "arabic_translation": "ربلة الساق",
+      "arabic_script": "ربلة الساق / عرقوب",
+      "ipa": "/a.ɡruːb/",
+      "simple_roman": "agruub",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "agūde",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "agūde"
+        }
+      ],
+      "english": [
+        "only",
+        "alone"
+      ],
+      "variant_forms": [
+        "agūde-gir"
+      ],
+      "arabic_translation": "فقط / بمفرده",
+      "arabic_script": "فقط / وحيدا",
+      "ipa": "/a.ɡuː.de/",
+      "simple_roman": "aguude",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 5 entries extracted with focus on phonetic patterns in Murray's orthography (e.g., n with a dot for ny/ñ sound, and lines for long vowels). Cross-referenced with comparative data for loanword identification."
+}

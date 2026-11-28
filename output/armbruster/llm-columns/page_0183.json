@@ -1,0 +1,624 @@
+{
+  "page_number": 183,
+  "total_entries": 13,
+  "entries": [
+    {
+      "headword": "ps! (psss!)",
+      "headword_simple": "ps",
+      "pos": "interj.",
+      "english": [
+        "to call a cat puss!"
+      ],
+      "verb_forms": {
+        "imperative": "psss!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "psss!",
+          "english": "puss!"
+        }
+      ],
+      "categories": [
+        "Exclamations",
+        "Animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 183
+    },
+    {
+      "headword": "-r˘ (-ir˘, -ro˘, -do˘, -lo˘)",
+      "headword_simple": "r",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§§4291ff.",
+        "§§5858-60",
+        "§484β",
+        "§6288",
+        "§908f"
+      ],
+      "english": [
+        "on",
+        "in",
+        "at",
+        "among",
+        "onto",
+        "into",
+        "to",
+        "in order to obtain",
+        "for",
+        "to the detriment of",
+        "against"
+      ],
+      "compounds": [
+        {
+          "form": "níddo˘",
+          "meaning": "on (etc.) whom?"
+        },
+        {
+          "form": "wérro˘",
+          "meaning": "on (etc.) one"
+        },
+        {
+          "form": "wéddo˘",
+          "meaning": "on (etc.) one"
+        },
+        {
+          "form": "áddo˘",
+          "meaning": "on (etc.) me"
+        },
+        {
+          "form": "éddo˘",
+          "meaning": "on (etc.) you"
+        },
+        {
+          "form": "téddo˘",
+          "meaning": "on (etc.) him (her, it)"
+        },
+        {
+          "form": "áddo˘",
+          "meaning": "on (etc.) us"
+        },
+        {
+          "form": "íddo˘",
+          "meaning": "on (etc.) you (pl.)"
+        },
+        {
+          "form": "tíddo˘",
+          "meaning": "on (etc.) them"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bábır˘",
+          "english": "(a) at the door; (b) at the doors."
+        },
+        {
+          "nubian": "girbádir˘",
+          "english": "(a) in the water-skin; (b) in the water-skins."
+        },
+        {
+          "nubian": "ǧérıfır˘",
+          "english": "(a) on the foreshore; (b) on the foreshores."
+        },
+        {
+          "nubian": "súgır˘",
+          "english": "(a) in the market; (b) in the markets."
+        },
+        {
+          "nubian": "káǧır˘",
+          "english": "(a) on the horse; (b) on the horses."
+        },
+        {
+          "nubian": "ínım˘bádırkon˘",
+          "english": "after this"
+        },
+        {
+          "nubian": "ínım˘bádırgon˘",
+          "english": "and after this, also after this"
+        },
+        {
+          "nubian": "kitáb˘tarabézar˘bún",
+          "english": "the book is (lies) on the table."
+        },
+        {
+          "nubian": "kál˘súfrar˘bū̂",
+          "english": "the food is on the table."
+        },
+        {
+          "nubian": "dárıbır˘élkori",
+          "english": "I found him (her, it, them) on the road."
+        },
+        {
+          "nubian": "bún˘súgır˘dán",
+          "english": "there is coffee in the market."
+        },
+        {
+          "nubian": "en˘súgır˘ágin",
+          "english": "the woman sits in the market."
+        },
+        {
+          "nubian": "en˘súgır",
+          "english": "the woman is in the market."
+        },
+        {
+          "nubian": "tén˘kár˘ágin",
+          "english": "(s)he is (lives in his house) house."
+        },
+        {
+          "nubian": "tér˘kár",
+          "english": "(s)he (it) is in the house."
+        },
+        {
+          "nubian": "tír˘kár",
+          "english": "they are in the house."
+        },
+        {
+          "nubian": "teššášar˘nálkoran",
+          "english": "they saw him (her, it, them) at the pedlars' place."
+        },
+        {
+          "nubian": "dúngular˘ágran",
+          "english": "they live at Old Dongola (they live in Dongola)."
+        }
+      ],
+      "etymology": "[cp. M. -la˘, -l˘ ON. -λο, -λω, -ρο, -πο id., -σω, -σο upon (etc. GNT s.v.), ل, ל, Eth. ل etc. §4292; cp. RSN, §100a, TOB, §99a, p. 158]",
+      "arabic_translation": "على",
+      "arabic_script": "عَلَى",
+      "ipa": "/-r/",
+      "categories": [
+        "Grammar",
+        "Prepositions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 183
+    },
+    {
+      "headword": "masúrr˘ágran",
+      "headword_simple": "masurragran",
+      "grammar_refs": [
+        "§1122"
+      ],
+      "english": [
+        "they live in Egypt (Cairo)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ásuro˘tágoran",
+          "english": "they came in the (late) afternoon."
+        },
+        {
+          "nubian": "búšir˘nókkoran",
+          "english": "they went on Monday."
+        },
+        {
+          "nubian": "búš˘nāhárro˘nókkoran",
+          "english": "they went on Monday."
+        }
+      ],
+      "arabic_translation": "يعيشون في مصر (القاهرة)",
+      "arabic_script": "مصر",
+      "categories": [
+        "locative",
+        "travel",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 183
+    },
+    {
+      "headword": "āî˘masíllo˘bitḗbmunun",
+      "headword_simple": "aimasillobitebmunun",
+      "grammar_refs": [
+        "§4622"
+      ],
+      "english": [
+        "I shall not remain in the sun"
+      ],
+      "verb_forms": {
+        "present": "bitḗbmunun"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tır˘sahándo",
+          "english": "they are on the plate."
+        },
+        {
+          "nubian": "tır˘furúndo",
+          "english": "they are in the oven."
+        }
+      ],
+      "arabic_translation": "لن أبقى في الشمس",
+      "categories": [
+        "grammar",
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 183
+    },
+    {
+      "headword": "tḗr˘báññıdır˘fálan",
+      "headword_simple": "terbannidirfalan",
+      "english": [
+        "(s)he is clever at speaking",
+        "a good talker"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ténn˘úǧr˘ugrésır˘gírıš˘goríč-taran",
+          "english": "his (her) pay is six piastres a day."
+        },
+        {
+          "nubian": "šahárro˘gín˘ówwıg˘āddeféran",
+          "english": "they are paying two pounds a month."
+        }
+      ],
+      "arabic_translation": "هو فصيح أو ماهر في الكلام",
+      "categories": [
+        "personality",
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 183
+    },
+    {
+      "headword": "tắran",
+      "headword_simple": "taran",
+      "pos": "inf.",
+      "grammar_refs": [
+        "§2961"
+      ],
+      "english": [
+        "unable at coming",
+        "could not come"
+      ],
+      "verb_forms": {
+        "present": "tắ",
+        "imperative": "tắwεl"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ar˘tárándo˘mágoru",
+          "english": "we were too tired to come; we couldn't come."
+        },
+        {
+          "nubian": "íddo-wēr˘tắwεl",
+          "english": "one of you come (here)!"
+        }
+      ],
+      "arabic_translation": "غير قادر على المجيء",
+      "categories": [
+        "motion",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 183
+    },
+    {
+      "headword": "éssıg˘ıfígır˘uskúrkori",
+      "headword_simple": "essigifigiruskurkori",
+      "english": [
+        "I (have) set the water on the fire"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "súgır˘nókkó",
+          "english": "(s)he went (has gone) to the market."
+        },
+        {
+          "nubian": "tḗŋ˘kár˘tōróskó",
+          "english": "(s)he has entered his (her) house."
+        },
+        {
+          "nubian": "dúngular˘nogóskoran",
+          "english": "they have gone to (Old) Dongola."
+        },
+        {
+          "nubian": "masúrro˘nókkoran",
+          "english": "they went (have gone) to Egypt (Cairo)."
+        },
+        {
+          "nubian": "ter˘suwándo˘bıǧṹ",
+          "english": "(s)he (it) will go to Aswan."
+        }
+      ],
+      "arabic_translation": "وضعتُ الماء على النار",
+      "categories": [
+        "domestic",
+        "home"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 183
+    },
+    {
+      "headword": "ídıw˘ówwır˘dımındogoríččé",
+      "headword_simple": "idiwowwirdimindogoricce",
+      "grammar_refs": [
+        "§§5317-18"
+      ],
+      "english": [
+        "expressing the multiplier",
+        "eight times two equals sixteen"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "díǧ˘górıǧır˘talatíngé",
+          "english": "5 x 6 = 30."
+        },
+        {
+          "nubian": "górıǧ˘ídıwır˘arbaínídıwgé",
+          "english": "6 x 8 = 48."
+        },
+        {
+          "nubian": "tóskı˘dımíndo˘talatíngé",
+          "english": "3 x 10 = 30."
+        }
+      ],
+      "arabic_translation": "ثمانية في اثنين يساوي ستة عشر",
+      "categories": [
+        "math",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 183
+    },
+    {
+      "headword": "áddo˘káǧǧıran",
+      "headword_simple": "addokaggiran",
+      "english": [
+        "giving evidence against someone"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "áddo˘káǧǧıran",
+          "english": "they give evidence against me (or us)."
+        },
+        {
+          "nubian": "N. āîdo˘káǧǧıran",
+          "english": "they give evidence against me."
+        },
+        {
+          "nubian": "éddo˘káǧǧıran",
+          "english": "they give evidence against you."
+        },
+        {
+          "nubian": "tḗddo˘káǧǧıran",
+          "english": "they give evidence against him (her)."
+        },
+        {
+          "nubian": "íddo˘káǧǧıran",
+          "english": "they give evidence against you (pl.)."
+        },
+        {
+          "nubian": "tíddo˘káǧǧıran",
+          "english": "they give evidence against them."
+        },
+        {
+          "nubian": "samíllo˘káǧǧıran",
+          "english": "they give evidence against the sheikh."
+        },
+        {
+          "nubian": "āî˘éddo˘bıkáǧǧıri",
+          "english": "I shall give evidence against you."
+        }
+      ],
+      "arabic_translation": "يشهد ضدي",
+      "categories": [
+        "legal",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 183
+    },
+    {
+      "headword": "dén",
+      "headword_simple": "den",
+      "pos": "n.",
+      "english": [
+        "debt"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dén˘áddo˘tébin",
+          "english": "I (we) owe the (a) debt (lit. the (a) debt stands against me (us))."
+        },
+        {
+          "nubian": "dén˘téddo˘tébná?",
+          "english": "do you owe the (a) debt?"
+        },
+        {
+          "nubian": "dén˘téddo˘téb'ran",
+          "english": "(s)he has debts."
+        },
+        {
+          "nubian": "dén˘téddo˘kúġin",
+          "english": "(s)he ought to pay the debt (lit. the debt is incumbent on him (her))."
+        },
+        {
+          "nubian": "er˘áddo˘gínɛ˘wέk˘kón",
+          "english": "I (we) owe you one pound."
+        },
+        {
+          "nubian": "ter˘áddo˘gínɛ˘wέk˘kón",
+          "english": "I (we) owe him (her) one pound."
+        },
+        {
+          "nubian": "ir˘áddo˘gínɛ˘wέk˘kóru",
+          "english": "I (we) owe you (pl.) one pound."
+        },
+        {
+          "nubian": "tir˘áddo˘gínɛ˘wέk˘kóran",
+          "english": "I (we) owe them one pound."
+        },
+        {
+          "nubian": "âi˘έddo˘gínɛ˘wέk˘kóri",
+          "english": "you owe me one pound."
+        },
+        {
+          "nubian": "âi˘téddo˘gínɛ˘wέk˘kóri",
+          "english": "(s)he owes me one pound."
+        },
+        {
+          "nubian": "âi˘íddo˘gínɛ˘wέk˘kóri",
+          "english": "you (pl.) owe me one pound."
+        },
+        {
+          "nubian": "âi˘tíddo˘gínɛ˘wέk˘kóri",
+          "english": "they owe me one pound."
+        },
+        {
+          "nubian": "ter˘έddo˘mıŋkóttɛk˘kó?",
+          "english": "how much do you owe him (her)?"
+        },
+        {
+          "nubian": "er˘téddo˘mukóttɛk˘kó?",
+          "english": "how much does (s)he owe you?"
+        },
+        {
+          "nubian": "tir˘έddo˘mıŋgı˘kóran?",
+          "english": "what do you owe them?"
+        },
+        {
+          "nubian": "er˘tíddo˘mıŋgı˘kó?",
+          "english": "what do they owe you?"
+        }
+      ],
+      "arabic_translation": "دين",
+      "arabic_script": "دين",
+      "ipa": "/deːn/",
+      "categories": [
+        "finance",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 183
+    },
+    {
+      "headword": "-r",
+      "headword_simple": "-r",
+      "pos": "suffix",
+      "grammar_refs": [
+        "§§5858-60"
+      ],
+      "english": [
+        "positive sign of predication (often implied)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sáp˘kár",
+          "english": "the cat is in the house."
+        },
+        {
+          "nubian": "sábı˘kár",
+          "english": "the cats are in the house."
+        },
+        {
+          "nubian": "X. máhádda˘sáiré? Y. áŋġárer",
+          "english": "X. where is the cushion? Y. (it's) on the bedstead."
+        },
+        {
+          "nubian": "tír˘kánčır",
+          "english": "and they are in the houses."
+        },
+        {
+          "nubian": "tír˘kánčín",
+          "english": "they are in the houses."
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 183
+    },
+    {
+      "headword": "-do, -lo, -ro",
+      "headword_simple": "-do, -lo, -ro",
+      "pos": "suffix",
+      "grammar_refs": [
+        "§§5858-60"
+      ],
+      "english": [
+        "signs of predication"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mágas˘síġindón (-índon, -índõ, -indó, -índo)",
+          "english": "the thief is in prison."
+        },
+        {
+          "nubian": "fāġírrón (-rón, -ró, -ro)",
+          "english": "it is at dawn."
+        },
+        {
+          "nubian": "ogóllón (-lón, -ló) and ogóllon",
+          "english": "(s)he (it) is ahead."
+        },
+        {
+          "nubian": "ásurrón (-rón, -ró, asúr-)",
+          "english": "it is in the (late) afternoon."
+        },
+        {
+          "nubian": "X. wél˘sέ? Y. dukkándon˘en",
+          "english": "X. where is the dog? Y. (s)he says it is in the shop."
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 183
+    },
+    {
+      "headword": "-ré?",
+      "headword_simple": "-re?",
+      "pos": "suffix",
+      "grammar_refs": [
+        "§1007"
+      ],
+      "english": [
+        "interrogative sign of predication"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gátir˘máháttaré?",
+          "english": "is the train at the station?"
+        },
+        {
+          "nubian": "gátir˘máháttar",
+          "english": "the train is at the station."
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 183
+    }
+  ]
+}

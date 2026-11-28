@@ -1,0 +1,639 @@
+{
+  "book_page_number": 33,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "deg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "deg"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲉⲣⲕⲓ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "dukuli"
+        }
+      ],
+      "english": [
+        "cover",
+        "hide",
+        "saddle (a horse)",
+        "obscure",
+        "overflow"
+      ],
+      "variant_forms": [
+        "degi-tir",
+        "dega-tir",
+        "dégi-r"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dek",
+          "meaning": "roof"
+        },
+        {
+          "language": "Arabic",
+          "form": "tukul",
+          "meaning": "straw hut"
+        },
+        {
+          "language": "Hamitic",
+          "form": "daku",
+          "meaning": "pass over"
+        }
+      ],
+      "arabic_translation": "غطى",
+      "arabic_script": "غطى",
+      "ipa": "/dɛɡ/",
+      "simple_roman": "deg",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kade-r degi-tir. = He saddles the horse."
+    },
+    {
+      "headword": "dĕg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dĕg"
+        }
+      ],
+      "english": [
+        "move",
+        "change place"
+      ],
+      "usage_examples": [
+        "dĕg-ar = change of residence"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "dego",
+          "meaning": "move"
+        }
+      ],
+      "arabic_translation": "انتقل",
+      "arabic_script": "انتقل",
+      "ipa": "/dɛɡ/",
+      "simple_roman": "deg",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai kā-rtōn bi-dégi-ri. = I will leave (move from) the house."
+    },
+    {
+      "headword": "deger",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲁⲉⲩⲉⲣ"
+        }
+      ],
+      "english": [
+        "servant",
+        "supporter"
+      ],
+      "arabic_translation": "خادم",
+      "arabic_script": "خادم",
+      "ipa": "/ˈdɛ.ɡɛr/",
+      "simple_roman": "deger",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "degn",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "degn"
+        }
+      ],
+      "english": [
+        "resemble"
+      ],
+      "usage_examples": [
+        "degn-an = resemble"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zakn",
+          "meaning": "recognize"
+        }
+      ],
+      "arabic_translation": "يشبه",
+      "arabic_script": "يشبه",
+      "ipa": "/dɛɡn/",
+      "simple_roman": "degn",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dēi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dēi"
+        },
+        {
+          "dialect": "KDM",
+          "form": "dēu"
+        }
+      ],
+      "english": [
+        "iron griddle used for cooking"
+      ],
+      "arabic_translation": "صاج",
+      "arabic_script": "صاج",
+      "ipa": "/deːi/",
+      "simple_roman": "deei",
+      "categories": [
+        "tool",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "delew",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "delew"
+        }
+      ],
+      "english": [
+        "melt",
+        "dissolve"
+      ],
+      "variant_forms": [
+        "tellēw"
+      ],
+      "arabic_translation": "ذاب",
+      "arabic_script": "ذاب",
+      "ipa": "/ˈdɛ.lɛw/",
+      "simple_roman": "delew",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "delew",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "delew"
+        }
+      ],
+      "english": [
+        "skin to make butter in"
+      ],
+      "arabic_translation": "وعاء جلدي لصنع الزبدة",
+      "arabic_script": "صوع",
+      "ipa": "/ˈdɛ.lɛw/",
+      "simple_roman": "delew",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "deli",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "deli"
+        }
+      ],
+      "english": [
+        "steep",
+        "precipitous"
+      ],
+      "arabic_translation": "منحدر",
+      "arabic_script": "منحدر",
+      "ipa": "/ˈdɛ.li/",
+      "simple_roman": "deli",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "del-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "del-ti"
+        }
+      ],
+      "english": [
+        "oven"
+      ],
+      "arabic_translation": "فرن",
+      "arabic_script": "فرن",
+      "ipa": "/ˈdɛl.ti/",
+      "simple_roman": "delti",
+      "categories": [
+        "house",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dēn",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "dēn"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ten"
+        },
+        {
+          "dialect": "Bir",
+          "form": "tēni"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲉⲩ"
+        }
+      ],
+      "english": [
+        "give to me"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tin",
+          "meaning": "give"
+        },
+        {
+          "language": "Central African",
+          "form": "tin",
+          "meaning": "give"
+        }
+      ],
+      "arabic_translation": "أعطني",
+      "arabic_script": "أعطني",
+      "ipa": "/deːn/",
+      "simple_roman": "deen",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dēn-č. = Give to us."
+    },
+    {
+      "headword": "deṅ",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "deṅ"
+        },
+        {
+          "dialect": "D",
+          "form": "deṅ"
+        },
+        {
+          "dialect": "M",
+          "form": "dań"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "tūń"
+        }
+      ],
+      "english": [
+        "embrace",
+        "sleep with",
+        "have intercourse with"
+      ],
+      "variant_forms": [
+        "diń-āra",
+        "dańdań"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "diṅga",
+          "meaning": "embrace"
+        }
+      ],
+      "arabic_translation": "عانق",
+      "arabic_script": "عانق",
+      "ipa": "/dɛŋ/",
+      "simple_roman": "deny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "deṅi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "deṅi"
+        }
+      ],
+      "english": [
+        "bale",
+        "packet",
+        "package"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "túnkui",
+          "meaning": "package"
+        }
+      ],
+      "arabic_translation": "رزمة",
+      "arabic_script": "رزمة",
+      "ipa": "/ˈdɛ.ŋi/",
+      "simple_roman": "denyi",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-der",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "-der"
+        }
+      ],
+      "english": [
+        "when",
+        "where"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "tr",
+          "meaning": "time"
+        }
+      ],
+      "arabic_translation": "عندما / حيث",
+      "arabic_script": "متى / أين",
+      "ipa": "/dɛr/",
+      "simple_roman": "der",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "affi-tōd būsīn-der. = Where the young child was."
+    },
+    {
+      "headword": "derēń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "derēń"
+        },
+        {
+          "dialect": "D",
+          "form": "dērēń"
+        },
+        {
+          "dialect": "KM",
+          "form": "derēj"
+        }
+      ],
+      "english": [
+        "bow",
+        "kneel in prayer",
+        "beg on ones knees"
+      ],
+      "variant_forms": [
+        "derēń-kir",
+        "derēj-īd"
+      ],
+      "arabic_translation": "ركع",
+      "arabic_script": "سجد",
+      "ipa": "/dɛˈreːɲ/",
+      "simple_roman": "dereeny",
+      "categories": [
+        "religion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "derri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "derri"
+        }
+      ],
+      "english": [
+        "turtle"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "nyer",
+          "meaning": "turtle"
+        },
+        {
+          "language": "Central African",
+          "form": "nir",
+          "meaning": "turtle"
+        }
+      ],
+      "arabic_translation": "سلحفاة",
+      "arabic_script": "سلحفاة",
+      "ipa": "/ˈdɛr.ri/",
+      "simple_roman": "derri",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dĕr-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dĕr-ti"
+        }
+      ],
+      "english": [
+        "fast",
+        "fast of the month Ramadan"
+      ],
+      "arabic_translation": "صوم",
+      "arabic_script": "صوم",
+      "ipa": "/ˈdɛr.ti/",
+      "simple_roman": "derti",
+      "categories": [
+        "religion",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dērti",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dērti"
+        }
+      ],
+      "english": [
+        "dirty"
+      ],
+      "arabic_translation": "قذر",
+      "arabic_script": "قذر",
+      "ipa": "/ˈdeːr.ti/",
+      "simple_roman": "deerti",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "des",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "des"
+        },
+        {
+          "dialect": "Kold",
+          "form": "tes"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tith"
+        }
+      ],
+      "english": [
+        "fat",
+        "butter"
+      ],
+      "arabic_translation": "دهن / زبدة",
+      "arabic_script": "دهن",
+      "ipa": "/dɛs/",
+      "simple_roman": "des",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "des",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "des"
+        }
+      ],
+      "english": [
+        "very"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṭis",
+          "meaning": "be numerous"
+        },
+        {
+          "language": "Egyptian",
+          "form": "ṭēs",
+          "meaning": "very"
+        }
+      ],
+      "arabic_translation": "جداً",
+      "arabic_script": "جداً",
+      "ipa": "/dɛs/",
+      "simple_roman": "des",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "jebel desén soke-būl. = A very high hill."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 33. Noted several phonetic variants for 'enbrace/sleep with' (deṅ) across dialects including Kordofan and Dairawi. Several entries appear to be related to Arabic roots but have been standard parts of Nubian since Old Nubian times."
+}

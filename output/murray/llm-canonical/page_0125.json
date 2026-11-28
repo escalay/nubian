@@ -1,0 +1,809 @@
+{
+  "book_page_number": 77,
+  "letter_section": "I",
+  "entries": [
+    {
+      "headword": "isso",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "isso"
+        }
+      ],
+      "english": [
+        "let us see"
+      ],
+      "usage_examples": [
+        "isso nallun let us see!"
+      ],
+      "cognates": [],
+      "arabic_translation": "da'na nara",
+      "arabic_script": "دعنا نرى",
+      "ipa": "/ˈis.so/",
+      "simple_roman": "isso",
+      "categories": [
+        "action",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Isso nallun. = Let us see."
+    },
+    {
+      "headword": "issōd",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "issōd"
+        }
+      ],
+      "english": [
+        "thy sister's son",
+        "nephew"
+      ],
+      "usage_examples": [
+        "in sōd thy sister's son"
+      ],
+      "cognates": [],
+      "arabic_translation": "ibn ukhtika",
+      "arabic_script": "ابن أختك",
+      "ipa": "/is.ˈsoːd/",
+      "simple_roman": "issood",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "sōd",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Issōd tāno. = Thy sister's son is coming."
+    },
+    {
+      "headword": "istāg",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "istāg"
+        },
+        {
+          "dialect": "K",
+          "form": "istā"
+        }
+      ],
+      "english": [
+        "when",
+        "since when"
+      ],
+      "variant_forms": [
+        "istām-bōkon"
+      ],
+      "cognates": [],
+      "arabic_translation": "mata",
+      "arabic_script": "متى",
+      "ipa": "/is.ˈtaːg/",
+      "simple_roman": "istaag",
+      "categories": [
+        "time",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Istā tāg-re? = When did you come?"
+    },
+    {
+      "headword": "išá",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "išá"
+        }
+      ],
+      "english": [
+        "go"
+      ],
+      "cognates": [],
+      "arabic_translation": "idh'hab",
+      "arabic_script": "اذهب",
+      "ipa": "/i.ˈʃa/",
+      "simple_roman": "isha",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "šu",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "Išá! = Go!"
+    },
+    {
+      "headword": "išē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "išē"
+        },
+        {
+          "dialect": "K",
+          "form": "ešē"
+        }
+      ],
+      "english": [
+        "place",
+        "land",
+        "house",
+        "ground",
+        "village"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ašewa",
+          "meaning": "ground"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ša",
+          "meaning": "garden"
+        }
+      ],
+      "arabic_translation": "makan",
+      "arabic_script": "مكان",
+      "ipa": "/i.ˈʃeː/",
+      "simple_roman": "ishee",
+      "categories": [
+        "house",
+        "place",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Išē-do jū-re. = I went to the village."
+    },
+    {
+      "headword": "iši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "iši"
+        }
+      ],
+      "english": [
+        "tuft of hair left when head is shaved"
+      ],
+      "cognates": [],
+      "arabic_translation": "shusha",
+      "arabic_script": "شوشة",
+      "ipa": "/ˈi.ʃi/",
+      "simple_roman": "ishi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Iši tilla-n kōn-ir. = The tuft is on his head."
+    },
+    {
+      "headword": "iši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "iši"
+        },
+        {
+          "dialect": "K",
+          "form": "uši"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ei-di"
+        }
+      ],
+      "english": [
+        "nest"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "‘ish",
+          "meaning": "nest"
+        }
+      ],
+      "arabic_translation": "ush",
+      "arabic_script": "عش",
+      "ipa": "/ˈi.ʃi/",
+      "simple_roman": "ishi",
+      "categories": [
+        "animal",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Iši gā-n kōn-ir. = The nest is in the tree."
+    },
+    {
+      "headword": "išin",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "išin"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ošōl"
+        }
+      ],
+      "english": [
+        "send"
+      ],
+      "variant_forms": [
+        "išin-tir",
+        "išn-ar",
+        "išn-el"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "čon",
+          "meaning": "send"
+        }
+      ],
+      "arabic_translation": "arsala",
+      "arabic_script": "أرسل",
+      "ipa": "/ˈi.ʃin/",
+      "simple_roman": "ishin",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ai išn-el-ga išin-re. = I sent the messenger."
+    },
+    {
+      "headword": "iška-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "iška-r"
+        },
+        {
+          "dialect": "KD",
+          "form": "išká-rti"
+        },
+        {
+          "dialect": "M",
+          "form": "iskit-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "iškit-ti"
+        }
+      ],
+      "english": [
+        "guest"
+      ],
+      "variant_forms": [
+        "iškar-ī-n kā",
+        "iškárti-kanē"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "čaka",
+          "meaning": "give a feast"
+        }
+      ],
+      "arabic_translation": "dayf",
+      "arabic_script": "ضيف",
+      "ipa": "/ˈiʃ.kar/",
+      "simple_roman": "ishkar",
+      "categories": [
+        "family",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Iškar tā-re. = The guest has arrived."
+    },
+    {
+      "headword": "iškar-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "iškar-ti"
+        }
+      ],
+      "english": [
+        "tambourine"
+      ],
+      "cognates": [],
+      "arabic_translation": "duff",
+      "arabic_script": "دف",
+      "ipa": "/iʃ.ˈkar.ti/",
+      "simple_roman": "ishkarti",
+      "categories": [
+        "music",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Iškarti-ga tōš-ir. = He beats the tambourine."
+    },
+    {
+      "headword": "išmin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "išmin"
+        },
+        {
+          "dialect": "K",
+          "form": "ašman"
+        }
+      ],
+      "english": [
+        "palm-fibre",
+        "bast"
+      ],
+      "cognates": [],
+      "arabic_translation": "lif al-nakhil",
+      "arabic_script": "ليف النخيل",
+      "ipa": "/ˈiʃ.min/",
+      "simple_roman": "ishmin",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "root": "ašman",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Išmin-ga kāny-ir. = He is spinning palm-fibre."
+    },
+    {
+      "headword": "išna",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "išna"
+        }
+      ],
+      "english": [
+        "awl"
+      ],
+      "cognates": [],
+      "arabic_translation": "mikhraz",
+      "arabic_script": "مخرز",
+      "ipa": "/ˈiʃ.na/",
+      "simple_roman": "ishna",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Išna sō-ir. = He uses the awl."
+    },
+    {
+      "headword": "itta",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "itta"
+        }
+      ],
+      "english": [
+        "moth"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "‘atta-t",
+          "meaning": "moth"
+        }
+      ],
+      "arabic_translation": "utha",
+      "arabic_script": "عثة",
+      "ipa": "/ˈit.ta/",
+      "simple_roman": "itta",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Itta tūg-ga gū-os-ir. = The moth eats the clothes."
+    },
+    {
+      "headword": "-ittel",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "-ittel"
+        }
+      ],
+      "english": [
+        "adjective suffix",
+        "ish"
+      ],
+      "usage_examples": [
+        "des-íttel greenish",
+        "iń-íttel sweetish"
+      ],
+      "cognates": [],
+      "arabic_translation": "lahiqa",
+      "arabic_script": "لاحقة",
+      "ipa": "/ˈit.tel/",
+      "simple_roman": "ittel",
+      "categories": [
+        "grammar",
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Des-ittel man-ir. = It is greenish."
+    },
+    {
+      "headword": "-itti",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "-itti"
+        },
+        {
+          "dialect": "D",
+          "form": "-inti"
+        }
+      ],
+      "english": [
+        "suffix for ordinal numbers",
+        "fractional suffix"
+      ],
+      "usage_examples": [
+        "kemsítti fourth",
+        "kolodítti seventh",
+        "kolodítti a seventh"
+      ],
+      "cognates": [],
+      "arabic_translation": "lahiqat al-a'dad al-tartibiya",
+      "arabic_script": "لاحقة الأعداد الترتيبية",
+      "ipa": "/ˈit.ti/",
+      "simple_roman": "itti",
+      "categories": [
+        "grammar",
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Kemsítti man-ir. = It is the fourth."
+    },
+    {
+      "headword": "ittil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "ittil"
+        },
+        {
+          "dialect": "D",
+          "form": "ittir"
+        }
+      ],
+      "english": [
+        "tamarisk"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "athl",
+          "meaning": "tamarisk"
+        }
+      ],
+      "arabic_translation": "athl",
+      "arabic_script": "أثل",
+      "ipa": "/ˈit.til/",
+      "simple_roman": "ittil",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Ittil gā lō-ir. = The tamarisk tree is tall."
+    },
+    {
+      "headword": "ittille",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ittille"
+        },
+        {
+          "dialect": "M",
+          "form": "in-tall-ē"
+        }
+      ],
+      "english": [
+        "needle"
+      ],
+      "cognates": [],
+      "arabic_translation": "ibra",
+      "arabic_script": "إبرة",
+      "ipa": "/it.ˈtil.le/",
+      "simple_roman": "ittille",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "in-tall-ē",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ittille-ga tī-re. = Give me the needle."
+    },
+    {
+      "headword": "ittir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ittir"
+        },
+        {
+          "dialect": "M",
+          "form": "iddir"
+        }
+      ],
+      "english": [
+        "vegetables"
+      ],
+      "cognates": [],
+      "arabic_translation": "khadrawat",
+      "arabic_script": "خضروات",
+      "ipa": "/ˈit.tir/",
+      "simple_roman": "ittir",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "root": "iddir",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ittir-ga kām-re. = I ate vegetables."
+    },
+    {
+      "headword": "ittiwrī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ittiwrī"
+        }
+      ],
+      "english": [
+        "friends",
+        "partners"
+      ],
+      "usage_examples": [
+        "ittiwrī-godón ā-fač-isān they trod on one another"
+      ],
+      "cognates": [],
+      "arabic_translation": "asdiqa'",
+      "arabic_script": "أصدقاء",
+      "ipa": "/it.ti.ˈwriː/",
+      "simple_roman": "ittiowrii",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "wēr",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ittiwrī-godón ā-fač-isān. = They trod on one another."
+    },
+    {
+      "headword": "iu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "iu"
+        }
+      ],
+      "english": [
+        "brazier"
+      ],
+      "cognates": [],
+      "arabic_translation": "manqal",
+      "arabic_script": "منقل",
+      "ipa": "/ˈi.u/",
+      "simple_roman": "iu",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Iu-ga tō-k-ir. = He lights the brazier."
+    },
+    {
+      "headword": "íu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "íu"
+        },
+        {
+          "dialect": "M",
+          "form": "iw"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ui"
+        },
+        {
+          "dialect": "Mid",
+          "form": "u-di"
+        }
+      ],
+      "english": [
+        "corn",
+        "meal",
+        "fruit"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "hyw",
+          "meaning": ""
+        },
+        {
+          "language": "Coptic",
+          "form": "ⲓⲱⲣ",
+          "meaning": ""
+        }
+      ],
+      "arabic_translation": "dhura",
+      "arabic_script": "ذرة",
+      "ipa": "/ˈi.u/",
+      "simple_roman": "iu",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Íu-ga kō-re. = I have corn."
+    },
+    {
+      "headword": "iw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "iw"
+        },
+        {
+          "dialect": "K",
+          "form": "if"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲓⲱ"
+        }
+      ],
+      "english": [
+        "pasture",
+        "feed"
+      ],
+      "variant_forms": [
+        "iw-ir"
+      ],
+      "cognates": [],
+      "arabic_translation": "yar'a",
+      "arabic_script": "يرعى",
+      "ipa": "/iw/",
+      "simple_roman": "iw",
+      "categories": [
+        "agriculture",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ti-gu iw-ir. = The cows are pasturing."
+    },
+    {
+      "headword": "īw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "īw"
+        }
+      ],
+      "english": [
+        "forget"
+      ],
+      "variant_forms": [
+        "īw-īd"
+      ],
+      "cognates": [],
+      "arabic_translation": "nasiya",
+      "arabic_script": "نسي",
+      "ipa": "/ˈiːw/",
+      "simple_roman": "iiw",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ai īw-re. = I forgot."
+    },
+    {
+      "headword": "iwri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "iwri"
+        },
+        {
+          "dialect": "K",
+          "form": "iwir"
+        }
+      ],
+      "english": [
+        "thy friend",
+        "comrade"
+      ],
+      "cognates": [],
+      "arabic_translation": "sadiquka",
+      "arabic_script": "صديقك",
+      "ipa": "/ˈiw.ri/",
+      "simple_roman": "iwri",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "wēr",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Iwri tā-re. = Thy friend has come."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 77 covering the sections from 'isso' to 'iwri'. This page includes several grammatical suffixes (-ittel, -itti) and compound kinship terms (issōd, iwri)."
+}

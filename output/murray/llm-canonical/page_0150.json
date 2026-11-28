@@ -1,0 +1,524 @@
+{
+  "book_page_number": 102,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kobkobě",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kobkobě"
+        },
+        {
+          "dialect": "M",
+          "form": "kobkob-ē"
+        }
+      ],
+      "english": [
+        "weed",
+        "chickpeas"
+      ],
+      "arabic_translation": "حمص",
+      "arabic_script": "حمص",
+      "ipa": "/kob.ko.be/",
+      "simple_roman": "kobkobe",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kobkob-ē in-ir. = These are chickpeas."
+    },
+    {
+      "headword": "kobóba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kobóba"
+        },
+        {
+          "dialect": "M",
+          "form": "kobōd"
+        }
+      ],
+      "english": [
+        "basket with lid"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "kebbāba",
+          "meaning": "basket"
+        }
+      ],
+      "arabic_translation": "سلة بغطاء",
+      "arabic_script": "سلة بغطاء",
+      "ipa": "/ko.ˈbo.ba/",
+      "simple_roman": "koboba",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kobóba-ka tīg-ir. = Bring the lidded basket."
+    },
+    {
+      "headword": "koboš",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "koboš"
+        },
+        {
+          "dialect": "M",
+          "form": "kogoš"
+        }
+      ],
+      "english": [
+        "small white shells"
+      ],
+      "arabic_translation": "صدف",
+      "arabic_script": "صدف",
+      "ipa": "/ko.boʃ/",
+      "simple_roman": "kobosh",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay koboš-ka kōn-ir. = I have small white shells."
+    },
+    {
+      "headword": "kobra",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kobra"
+        }
+      ],
+      "english": [
+        "buffalo"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kobbi",
+          "meaning": "buffalo (Bongo)"
+        }
+      ],
+      "arabic_translation": "جاموس",
+      "arabic_script": "جاموس",
+      "ipa": "/kob.ra/",
+      "simple_roman": "kobra",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kobra aman-ir tē-r. = The buffalo is in the water."
+    },
+    {
+      "headword": "koči",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "koči"
+        }
+      ],
+      "english": [
+        "top",
+        "summit",
+        "end",
+        "extremity",
+        "head",
+        "unit",
+        "one of anything"
+      ],
+      "variant_forms": [
+        "koči-kōl (with a head)"
+      ],
+      "usage_examples": [
+        "ágil-nan koči (upper lip)",
+        "koči wēr-rotōn koči ōwitti-r jū-n bōkon (from one end of heaven to the other)",
+        "tī-gū-ltōn koči túska (three head of cattle)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kiwe",
+          "meaning": "head (Bari)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kue",
+          "meaning": "head (Masai)"
+        },
+        {
+          "language": "Central African",
+          "form": "kēji",
+          "meaning": "head (Maba)"
+        }
+      ],
+      "arabic_translation": "رأس",
+      "arabic_script": "رأس",
+      "ipa": "/ˈko.tʃi/",
+      "simple_roman": "kochi",
+      "categories": [
+        "body",
+        "number",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ágil-nan koči. = The upper lip."
+    },
+    {
+      "headword": "kod",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kod"
+        }
+      ],
+      "english": [
+        "sweat",
+        "evaporate",
+        "stew"
+      ],
+      "usage_examples": [
+        "sulē-n esi kod-ōssum (the water in the pot has evaporated)"
+      ],
+      "arabic_translation": "يعرق",
+      "arabic_script": "يعرق",
+      "ipa": "/kod/",
+      "simple_roman": "kod",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "er minnai másil-ir kod-in? = Why are you stewing in the sun?"
+    },
+    {
+      "headword": "kōd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kōd"
+        },
+        {
+          "dialect": "D",
+          "form": "gōd"
+        }
+      ],
+      "english": [
+        "hew",
+        "cut"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "guöt",
+          "meaning": "cut (Dinka)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kaut",
+          "meaning": "cut (Auelimmiden)"
+        }
+      ],
+      "arabic_translation": "يقطع",
+      "arabic_script": "يقطع",
+      "ipa": "/koːd/",
+      "simple_roman": "kood",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay gā-ka kōd-ir. = I cut the wood."
+    },
+    {
+      "headword": "kōd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kōd"
+        },
+        {
+          "dialect": "D",
+          "form": "kod"
+        }
+      ],
+      "english": [
+        "scrape",
+        "scratch",
+        "rub",
+        "dig",
+        "well of a water-wheel"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kod",
+          "meaning": "scrape (Dinka)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "godo",
+          "meaning": "dig (Shilluk)"
+        }
+      ],
+      "arabic_translation": "يحك",
+      "arabic_script": "يحك",
+      "ipa": "/koːd/",
+      "simple_roman": "kood",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "an ósi-gi kōdu! = Scratch my leg!"
+    },
+    {
+      "headword": "kōda-ń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kōda-ń"
+        }
+      ],
+      "english": [
+        "cousin"
+      ],
+      "arabic_translation": "ابن عم",
+      "arabic_script": "ابن عم",
+      "ipa": "/koːdaɲ/",
+      "simple_roman": "kooda-ny",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "kōda-ń te-r. = This is my cousin."
+    },
+    {
+      "headword": "koddē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "koddē"
+        }
+      ],
+      "english": [
+        "bean",
+        "vetch"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kodo",
+          "meaning": "seed (Shilluk)"
+        }
+      ],
+      "arabic_translation": "فول",
+      "arabic_script": "فول",
+      "ipa": "/kod.deː/",
+      "simple_roman": "koddee",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "já kud koddē-kirīd. = Pease pudding (bean stew)."
+    },
+    {
+      "headword": "kod-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kod-ē"
+        }
+      ],
+      "english": [
+        "track of cattle round a water-wheel"
+      ],
+      "arabic_translation": "مسار الثور",
+      "arabic_script": "مسار الثور",
+      "ipa": "/kod.eː/",
+      "simple_roman": "kod-ee",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tī gūl-ir kod-ē-ka jūu-n. = The cow goes on the track."
+    },
+    {
+      "headword": "kodele",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kodele"
+        }
+      ],
+      "english": [
+        "backside",
+        "buttocks"
+      ],
+      "arabic_translation": "مؤخرة",
+      "arabic_script": "مؤخرة",
+      "ipa": "/ko.de.le/",
+      "simple_roman": "kodele",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kodulū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kodulū"
+        }
+      ],
+      "english": [
+        "throat"
+      ],
+      "arabic_translation": "حلق",
+      "arabic_script": "حلق",
+      "ipa": "/ko.du.luː/",
+      "simple_roman": "koduluu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "jālē-n kodulū. = The throat (literally: back of the tongue)."
+    },
+    {
+      "headword": "kof",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kof"
+        },
+        {
+          "dialect": "KD",
+          "form": "kob"
+        }
+      ],
+      "english": [
+        "cost",
+        "be worth",
+        "honor"
+      ],
+      "arabic_translation": "ثمن",
+      "arabic_script": "ثمن",
+      "ipa": "/kof/",
+      "simple_roman": "kof",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wēka kofomun. = Is not without honor."
+    },
+    {
+      "headword": "kōf",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kōf"
+        },
+        {
+          "dialect": "KD",
+          "form": "kōb"
+        }
+      ],
+      "english": [
+        "shut",
+        "close"
+      ],
+      "variant_forms": [
+        "kōfa-dē (cork, stopper)"
+      ],
+      "arabic_translation": "أغلق",
+      "arabic_script": "أغلق",
+      "ipa": "/koːf/",
+      "simple_roman": "koof",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sōrin tanga kōfir-kir-ed-on. = He held (closed) his nose."
+    },
+    {
+      "headword": "kofar-é",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kofar-é"
+        },
+        {
+          "dialect": "M",
+          "form": "kofar-ē"
+        }
+      ],
+      "english": [
+        "henna"
+      ],
+      "arabic_translation": "حنة",
+      "arabic_script": "حنة",
+      "ipa": "/ko.fa.re/",
+      "simple_roman": "kofar-e",
+      "categories": [
+        "plant",
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kofar-ē ēn kōn-ir. = There is henna."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 102. Note that 'kōd' appears twice as separate entries representing different semantic roots (to cut vs to scrape/dig). Dialect variations between K (Kenzi), M (Mahas), and D (Dongola) were mapped to standard codes."
+}

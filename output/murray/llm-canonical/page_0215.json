@@ -1,0 +1,489 @@
+{
+  "book_page_number": 167,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "tōg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tōg"
+        },
+        {
+          "dialect": "Dai",
+          "form": "đug"
+        }
+      ],
+      "english": [
+        "strike",
+        "beat",
+        "hit",
+        "break",
+        "be broken"
+      ],
+      "variant_forms": [
+        "tōg-bū",
+        "tōg-id",
+        "tog-āy",
+        "digir-tōg",
+        "tōg-ij-būl"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "taka",
+          "meaning": "knock stones together"
+        },
+        {
+          "language": "Hamitic",
+          "form": "tak",
+          "meaning": "strike"
+        },
+        {
+          "language": "Nilotic",
+          "form": "tok",
+          "meaning": "strike"
+        }
+      ],
+      "arabic_translation": "daraba / kasara",
+      "arabic_script": "ضرب / كسر",
+      "ipa": "/ˈtoːɡ/",
+      "simple_roman": "toog",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tōg-bū KD. = be broken in two."
+    },
+    {
+      "headword": "tōgin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tōgin"
+        }
+      ],
+      "english": [
+        "thigh"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "jōgin",
+          "meaning": "thigh"
+        }
+      ],
+      "arabic_translation": "fakhdh",
+      "arabic_script": "فخذ",
+      "ipa": "/ˈtoː.ɡin/",
+      "simple_roman": "toogin",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ōsi-n tōgin = the bone of the thigh."
+    },
+    {
+      "headword": "tōgnu-t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tōgnu-t"
+        },
+        {
+          "dialect": "K",
+          "form": "tōgma-t"
+        }
+      ],
+      "english": [
+        "ridge of mud to keep water in field when it is flooded"
+      ],
+      "variant_forms": [
+        "tōgma-t"
+      ],
+      "usage_examples": [
+        "tōgna-t ridge of mud to keep water in field (ba) when it is flooded."
+      ],
+      "arabic_translation": "matna",
+      "arabic_script": "متنة",
+      "simple_roman": "toognut",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "root": "tōg",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tōgo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tōgo"
+        }
+      ],
+      "english": [
+        "platform",
+        "mastaba"
+      ],
+      "variant_forms": [],
+      "arabic_translation": "mastaba",
+      "arabic_script": "مصطبة",
+      "simple_roman": "toogo",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "togō",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "togō"
+        },
+        {
+          "dialect": "M",
+          "form": "tawo"
+        },
+        {
+          "dialect": "ON",
+          "form": "TAVO"
+        }
+      ],
+      "english": [
+        "lower part",
+        "below"
+      ],
+      "variant_forms": [
+        "togō-gi",
+        "togō-r",
+        "tog-an-bū"
+      ],
+      "usage_examples": [
+        "togō-gi, togō-r KD. postpos. below.",
+        "šundi-n togō dimple below chin.",
+        "abir-togō, bat-togō armpit."
+      ],
+      "arabic_translation": "asfal / taht",
+      "arabic_script": "أسفل / تحت",
+      "simple_roman": "togoo",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "root": "taguo-",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tōi",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tōi"
+        },
+        {
+          "dialect": "M",
+          "form": "tō"
+        },
+        {
+          "dialect": "M",
+          "form": "tau"
+        }
+      ],
+      "english": [
+        "sweep",
+        "brush"
+      ],
+      "variant_forms": [
+        "toy-ir"
+      ],
+      "arabic_translation": "kanasa",
+      "arabic_script": "كنس",
+      "ipa": "/ˈtoːi/",
+      "simple_roman": "tooi",
+      "categories": [
+        "action",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "toy-ir = sweep it well."
+    },
+    {
+      "headword": "tok",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "tok"
+        },
+        {
+          "dialect": "ON",
+          "form": "TOK"
+        },
+        {
+          "dialect": "ON",
+          "form": "TORR"
+        }
+      ],
+      "english": [
+        "bake",
+        "roast",
+        "heat"
+      ],
+      "variant_forms": [
+        "toka-fī",
+        "toki-būl"
+      ],
+      "arabic_translation": "khabaza / shawā",
+      "arabic_script": "خبز / شوى",
+      "ipa": "/tok/",
+      "simple_roman": "tok",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "toki-būl D. = baked, roasted."
+    },
+    {
+      "headword": "tok",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tok"
+        }
+      ],
+      "english": [
+        "pull out",
+        "pull strongly"
+      ],
+      "arabic_translation": "sahaba / khala'a",
+      "arabic_script": "سحب / خلع",
+      "ipa": "/tok/",
+      "simple_roman": "tok",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tokkof-ē (tok-luf-ē) = pull out and throw away."
+    },
+    {
+      "headword": "tōkinnaue",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ТОКИННАУЕ"
+        }
+      ],
+      "english": [
+        "place"
+      ],
+      "arabic_translation": "makān",
+      "arabic_script": "مكان",
+      "simple_roman": "tookinnaue",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "tokkab-ē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tokkab-ē"
+        }
+      ],
+      "english": [
+        "space levelled for a threshing-floor"
+      ],
+      "usage_examples": [
+        "tokkabē-n jerīd stick for thrashing dura."
+      ],
+      "arabic_translation": "jurn al-kabth",
+      "arabic_script": "جرن الكبس",
+      "simple_roman": "tokkabee",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tokkon",
+      "pos": "particle",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tokkon"
+        }
+      ],
+      "english": [
+        "particle used before a negative imperative"
+      ],
+      "arabic_translation": "iyyāka an",
+      "arabic_script": "إياك أن (في النهي)",
+      "ipa": "/ˈtok.kon/",
+      "simple_roman": "tokkon",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tokkon baña-men D. = do not speak!"
+    },
+    {
+      "headword": "tokū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "tokū"
+        }
+      ],
+      "english": [
+        "side"
+      ],
+      "arabic_translation": "jānib",
+      "arabic_script": "جانب",
+      "simple_roman": "tokuu",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tōll",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tōll"
+        },
+        {
+          "dialect": "K",
+          "form": "tōl"
+        },
+        {
+          "dialect": "M",
+          "form": "tol"
+        }
+      ],
+      "english": [
+        "drag",
+        "pull",
+        "draw",
+        "pull out",
+        "win a race easily"
+      ],
+      "variant_forms": [
+        "tolī-bēl",
+        "tol-úndur"
+      ],
+      "arabic_translation": "jarra / sahaba",
+      "arabic_script": "جر / سحب",
+      "ipa": "/ˈtoːlː/",
+      "simple_roman": "tooll",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tōlok",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tōlok"
+        }
+      ],
+      "english": [
+        "dewlap"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "dālga",
+          "meaning": "dewlap"
+        }
+      ],
+      "arabic_translation": "laghad",
+      "arabic_script": "لغد",
+      "ipa": "/ˈtoː.lok/",
+      "simple_roman": "toolok",
+      "categories": [
+        "animal",
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tolumn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tolumn"
+        }
+      ],
+      "english": [
+        "lips"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "talna",
+          "meaning": "lips"
+        }
+      ],
+      "arabic_translation": "shifāh",
+      "arabic_script": "شفاه",
+      "ipa": "/ˈto.lumn/",
+      "simple_roman": "tolumn",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 167. Includes both verbal and nominal forms of 'tok' and 'tog' roots. Identified ON references for archaic terms."
+}

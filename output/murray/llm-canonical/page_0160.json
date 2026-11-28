@@ -1,0 +1,703 @@
+{
+  "book_page_number": 112,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kumm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kumm"
+        }
+      ],
+      "english": [
+        "occupy",
+        "busy oneself with"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "shaghal",
+      "arabic_script": "شغل",
+      "ipa": "/kumm/",
+      "simple_roman": "kumm",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kumma",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kumma"
+        }
+      ],
+      "english": [
+        "projecting umbilicus",
+        "navel"
+      ],
+      "variant_forms": [
+        "kumma nosō"
+      ],
+      "usage_examples": [
+        "kumma nosō projecting umbilicus"
+      ],
+      "arabic_translation": "surra",
+      "arabic_script": "سرة",
+      "ipa": "/ˈkum.ma/",
+      "simple_roman": "kumma",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kumo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kumo"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "kumu"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "kume"
+        }
+      ],
+      "english": [
+        "mouse"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "fa'r",
+      "arabic_script": "فأر",
+      "ipa": "/ˈku.mo/",
+      "simple_roman": "kumo",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kumósi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kumósi"
+        }
+      ],
+      "english": [
+        "blossom"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "bur'um",
+      "arabic_script": "برعم",
+      "ipa": "/ku.ˈmoː.si/",
+      "simple_roman": "kumosi",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kun",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kun"
+        },
+        {
+          "dialect": "KD",
+          "form": "kō"
+        },
+        {
+          "dialect": "ON",
+          "form": "κοων"
+        },
+        {
+          "dialect": "ON",
+          "form": "κον"
+        },
+        {
+          "dialect": "ON",
+          "form": "κορ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kual"
+        }
+      ],
+      "english": [
+        "have",
+        "possess"
+      ],
+      "variant_forms": [
+        "kō",
+        "kō-l",
+        "kan-ē",
+        "kátti",
+        "átti"
+      ],
+      "usage_examples": [
+        "ai tóga-kunn-ir = I have struck"
+      ],
+      "arabic_translation": "malaka",
+      "arabic_script": "ملك",
+      "ipa": "/kun/",
+      "simple_roman": "kun",
+      "categories": [
+        "grammar",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kund",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kund"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kōūd"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kud-do"
+        }
+      ],
+      "english": [
+        "foot"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "qadam",
+      "arabic_script": "قدم",
+      "ipa": "/kund/",
+      "simple_roman": "kund",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kundi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kundi"
+        }
+      ],
+      "english": [
+        "bent",
+        "curved"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "munhanin",
+      "arabic_script": "منحن",
+      "ipa": "/ˈkun.di/",
+      "simple_roman": "kundi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "kor",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kungi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kungi"
+        },
+        {
+          "dialect": "KD",
+          "form": "kāg"
+        },
+        {
+          "dialect": "KD",
+          "form": "kāk"
+        }
+      ],
+      "english": [
+        "snake"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "thu'ban",
+      "arabic_script": "ثعبان",
+      "ipa": "/ˈkun.ɡi/",
+      "simple_roman": "kungi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kúni",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kúni"
+        }
+      ],
+      "english": [
+        "cote",
+        "bird house",
+        "nesting box"
+      ],
+      "variant_forms": [
+        "minē-čī-n kúni",
+        "darbād-í-kúni"
+      ],
+      "usage_examples": [
+        "mīnē-čī-n kúni dove-cote",
+        "darbād-í-kúni hen-house"
+      ],
+      "arabic_translation": "khumm",
+      "arabic_script": "خم",
+      "ipa": "/ˈku.ni/",
+      "simple_roman": "kuni",
+      "categories": [
+        "house",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuñgāha",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kuñgāha"
+        }
+      ],
+      "english": [
+        "haughty",
+        "arrogant"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "mutakabbir",
+      "arabic_script": "متكبر",
+      "ipa": "/kuɲ.ˈɡaː.ha/",
+      "simple_roman": "kunygaha",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuñ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kuñ"
+        },
+        {
+          "dialect": "K",
+          "form": "kuy"
+        }
+      ],
+      "english": [
+        "be buried in",
+        "be plunged in"
+      ],
+      "variant_forms": [
+        "kuñ-ir"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "inghamasa",
+      "arabic_script": "انغمس",
+      "ipa": "/kuɲ/",
+      "simple_roman": "kuny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuñad",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kuñad"
+        }
+      ],
+      "english": [
+        "pike",
+        "lance"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "rumh",
+      "arabic_script": "رمح",
+      "ipa": "/ˈku.ɲad/",
+      "simple_roman": "kunyad",
+      "categories": [
+        "military",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuñ-uñi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kold",
+          "form": "kuñ-uñi"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "kun-anan"
+        }
+      ],
+      "english": [
+        "dung-burier",
+        "hedgehog"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "qunfudh",
+      "arabic_script": "قنفذ",
+      "ipa": "/kuɲ.ˈu.ɲi/",
+      "simple_roman": "kuny-unyi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "kuñ",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kur",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kur"
+        }
+      ],
+      "english": [
+        "enumerate",
+        "count"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "adda",
+      "arabic_script": "عدّ",
+      "ipa": "/kur/",
+      "simple_roman": "kur",
+      "categories": [
+        "number",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kur"
+        }
+      ],
+      "english": [
+        "waist",
+        "hips"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "khasr",
+      "arabic_script": "خصر",
+      "ipa": "/kur/",
+      "simple_roman": "kur",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "kul",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kūr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kūr"
+        }
+      ],
+      "english": [
+        "a black sort of fish"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "naw' min al-samak",
+      "arabic_script": "نوع من السمك",
+      "ipa": "/kuːr/",
+      "simple_roman": "kuur",
+      "categories": [
+        "animal",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kūr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kūr"
+        },
+        {
+          "dialect": "M",
+          "form": "kúl"
+        },
+        {
+          "dialect": "ON",
+          "form": "κογλλ"
+        }
+      ],
+      "english": [
+        "learn"
+      ],
+      "variant_forms": [
+        "kūr-bū",
+        "kūr-kir",
+        "kurkir-īd",
+        "kurkir-ar"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "ta'allama",
+      "arabic_script": "تعلم",
+      "ipa": "/kuːr/",
+      "simple_roman": "kuur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kur-du",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kur-du"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ur-di"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ur-ti"
+        }
+      ],
+      "english": [
+        "dura",
+        "sorghum"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "dhurra",
+      "arabic_script": "ذرة",
+      "ipa": "/ˈkur.du/",
+      "simple_roman": "kur-du",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kure",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kure"
+        }
+      ],
+      "english": [
+        "summer"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "sayf",
+      "arabic_script": "صيف",
+      "ipa": "/ˈku.re/",
+      "simple_roman": "kure",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kure",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kure"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kurū"
+        }
+      ],
+      "english": [
+        "river",
+        "large stream"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "nahr",
+      "arabic_script": "نهر",
+      "ipa": "/ˈku.re/",
+      "simple_roman": "kure",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kǔré",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kǔré"
+        },
+        {
+          "dialect": "M",
+          "form": "kur-ē"
+        }
+      ],
+      "english": [
+        "pressed dates"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ajwa",
+      "arabic_script": "عجوة",
+      "ipa": "/ku.ˈre/",
+      "simple_roman": "kure",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuré",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kuré"
+        }
+      ],
+      "english": [
+        "hair"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "sha'r",
+      "arabic_script": "شعر",
+      "ipa": "/ku.ˈre/",
+      "simple_roman": "kure",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 112. Old Nubian greek-script entries have been transcribed as text where possible. Comparative cognates from the right column were cross-referenced for is_loanword flags, though most words on this page appear to be indigenous Nubian or general African/Hamitic roots."
+}

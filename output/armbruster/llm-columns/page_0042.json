@@ -1,0 +1,949 @@
+{
+  "page_number": 42,
+  "total_entries": 41,
+  "entries": [
+    {
+      "headword": "āw-wéd-",
+      "headword_simple": "aw-wed-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 719",
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in spinning",
+        "continually (habitually) spin"
+      ],
+      "categories": [
+        "actions",
+        "habits"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wéleg-",
+      "headword_simple": "aw-weleg-",
+      "english": [
+        "see āwwálag-"
+      ],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wellé-",
+      "headword_simple": "aw-welle-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 719",
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in kindling",
+        "continually (habitually) kindle"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wérsɪ-",
+      "headword_simple": "aw-wersi-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 719",
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be (engaged in) wanting",
+        "continually (habitually) want"
+      ],
+      "categories": [
+        "desires"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wíd-",
+      "headword_simple": "aw-wid-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 719",
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in wandering",
+        "continually (habitually) wander"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wíg-",
+      "headword_simple": "aw-wig-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 719",
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in crying",
+        "continually (habitually) cry"
+      ],
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wídɛ-",
+      "headword_simple": "aw-wide-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 719",
+        "§ 3838"
+      ],
+      "english": [
+        "be (in process of) turning",
+        "continually (habitually) turn"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wídɛgɪr-",
+      "headword_simple": "aw-widegir-",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in causing or allowing to turn",
+        "continually (habitually) cause or allow to turn"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wɪdɛnóg-",
+      "headword_simple": "aw-widenog-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3839"
+      ],
+      "english": [
+        "be (in process of) going back",
+        "continually (habitually) go back"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wɪdɛtā-",
+      "headword_simple": "aw-widetaa-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3839"
+      ],
+      "english": [
+        "be (in process of) coming back",
+        "continually (habitually) come back"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wíllɪ-",
+      "headword_simple": "aw-willi-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 719",
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in demolishing",
+        "continually demolish"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kág˘āwwíllɪran",
+          "english": "they are taking down the house."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "awwɪré",
+      "headword_simple": "awwire",
+      "pos": "v.t.",
+      "english": [
+        "wound",
+        "lacerate",
+        "injure"
+      ],
+      "verb_forms": {
+        "present": "âɪ˘awwɪrɛ́rɪɃ (ind. pres.)"
+      },
+      "etymology": "[< imperat. or imperf. stem of Eg. and Sudan Ar. عوّر id. + -ɛ́ § 3639]",
+      "arabic_translation": "to wound/injure",
+      "arabic_script": "عوّر",
+      "categories": [
+        "injury"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "awwɪrɛ̃ríd",
+      "headword_simple": "awwirerid",
+      "pos": "n.",
+      "english": [
+        "wounding",
+        "laceration"
+      ],
+      "verb_forms": {
+        "participle": "awwɪrɛ́rar-"
+      },
+      "categories": [
+        "injury"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "awwɪrɛ́r-an",
+      "headword_simple": "awwirer-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890",
+        "3899"
+      ],
+      "english": [
+        "tell to wound",
+        "let wound"
+      ],
+      "categories": [
+        "commands"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "awwɪré-bū-",
+      "headword_simple": "awwire-buu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931 β"
+      ],
+      "english": [
+        "be in a wounded state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ógɪǧ˘awwᵘrē̃būmununɃ",
+          "english": "the man is unwounded."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "awwɪrɛ̄r-ɛg-ā́g-",
+      "headword_simple": "awwirer-eg-aag-",
+      "pos": "v.t.",
+      "english": [
+        "see awwɪrɛ̄redól-"
+      ],
+      "usage_examples": [],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "awwɪrɛ̄r-ɛ-dól-",
+      "headword_simple": "awwirer-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 4022"
+      ],
+      "english": [
+        "be about to wound"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "awwɪré-kattɪ-",
+      "headword_simple": "awwire-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be wounded"
+      ],
+      "categories": [
+        "passive states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wᵘdé-",
+      "headword_simple": "aw-wude-",
+      "english": [
+        "be turning"
+      ],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "awwᵘgé",
+      "headword_simple": "awwuge",
+      "pos": "v.t.",
+      "english": [
+        "hurt",
+        "injure"
+      ],
+      "verb_forms": {
+        "present": "âɪ˘awwᵘgɛ́rɪɃ (ind. pres.)"
+      },
+      "etymology": "[< imperat. or imperf. stem of Sudan Ar. عوّق id. + -ɛ́ § 3639]",
+      "arabic_translation": "to hurt",
+      "arabic_script": "عوّق",
+      "categories": [
+        "injury"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 42
+    },
+    {
+      "headword": "awwᵘgé-kattı-",
+      "headword_simple": "awwuge-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be hurt",
+        "injured"
+      ],
+      "verb_forms": {
+        "participle": "-éha-"
+      },
+      "categories": [
+        "health",
+        "condition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "āw-wúkkı-",
+      "headword_simple": "aw-wukki",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§719",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in barking",
+        "continually bark",
+        "habitually bark"
+      ],
+      "categories": [
+        "animal behavior"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "ā́zεb˘",
+      "headword_simple": "azeb",
+      "pos": "n.",
+      "english": [
+        "widow",
+        "husbandless woman"
+      ],
+      "object_form": "ā́zεbk(ı)˘, -έpk(ı)˘, -kı˘",
+      "plural_form": "ā́zεbı˘",
+      "usage_examples": [
+        {
+          "nubian": "ambáb˘dígon, índı˘āzebun˘",
+          "english": "my father is dead, my mother is a widow."
+        }
+      ],
+      "etymology": "[< عازبة husbandless woman (§1393) or عَزَب id. (§1351)]",
+      "arabic_translation": "أرملة",
+      "arabic_script": "عازبة",
+      "categories": [
+        "family",
+        "social status",
+        "people"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "ā́zεba˘",
+      "headword_simple": "azeba",
+      "pos": "n.",
+      "english": [
+        "widow",
+        "husbandless woman"
+      ],
+      "object_form": "-bag˘, -gi˘",
+      "plural_form": "-banč(ı)˘",
+      "etymology": "[< عازبة husbandless woman]",
+      "arabic_script": "عازبة",
+      "categories": [
+        "family",
+        "people"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "ā́zεb-an-",
+      "headword_simple": "azeb-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3910ff."
+      ],
+      "english": [
+        "become a widow"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āzεbanóskó˘",
+          "english": "she has become a widow."
+        }
+      ],
+      "categories": [
+        "condition",
+        "social status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "ā́zεban-ā́g-",
+      "headword_simple": "azeban-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3926"
+      ],
+      "english": [
+        "live in widowhood"
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "āz-zālé-",
+      "headword_simple": "az-zale",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§734",
+        "§3838"
+      ],
+      "english": [
+        "be getting angry",
+        "continually get angry",
+        "habitually get angry"
+      ],
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "āz-zīdé-",
+      "headword_simple": "az-zide",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§734",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in increasing",
+        "continually increase",
+        "habitually increase"
+      ],
+      "categories": [
+        "quantity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "b-",
+      "headword_simple": "b",
+      "pos": "pref.",
+      "grammar_refs": [
+        "§2968"
+      ],
+      "english": [
+        "before a vowel"
+      ],
+      "categories": [
+        "grammar",
+        "prefix"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "bā́!",
+      "headword_simple": "ba",
+      "pos": "v.i.",
+      "english": [
+        "let him (her, it) lie"
+      ],
+      "verb_forms": {
+        "imperative": "bā́!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "bā́˘",
+      "headword_simple": "ba",
+      "pos": "n.",
+      "english": [
+        "plot of irrigable ground with edges raised to hold water"
+      ],
+      "object_form": "bā́g˘",
+      "plural_form": "bānč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "bā́˘ǧáŋgıbūn˘",
+          "english": "the plot is (plots are) full (sc. of water)."
+        },
+        {
+          "nubian": "bā́˘mállε˘ǧáŋgıbūn˘",
+          "english": "all the plots are full."
+        },
+        {
+          "nubian": "bā́˘súdun˘",
+          "english": "the plot is (plots are) empty."
+        },
+        {
+          "nubian": "ím˘bā́˘sówwέdun˘",
+          "english": "this plot is dry."
+        },
+        {
+          "nubian": "X. én˘túbro˘sέ?",
+          "english": "where’s your hoe?"
+        },
+        {
+          "nubian": "Y. bā́r˘",
+          "english": "in the plot(s)."
+        }
+      ],
+      "etymology": "[cp. Bar. ba field RMB, s.v.]",
+      "categories": [
+        "agriculture",
+        "land"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "bān-d(ı)˘",
+      "headword_simple": "ban-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to a plot"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "-báb˘",
+      "headword_simple": "bab",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2375",
+        "§2629"
+      ],
+      "english": [
+        "father"
+      ],
+      "object_form": "-bábk(ı)˘, -bápk(ı)˘, -kı˘",
+      "plural_form": "-bábı˘",
+      "verb_forms": {
+        "present": "-bābn˘u˘, -bām˘c"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ımbā́p˘kóbbūn˘",
+          "english": "your father is shut up (in prison)."
+        }
+      ],
+      "etymology": "[cp. ON. пап id. GNT, s.v.; RSN, §§ 129, 200]",
+      "arabic_translation": "أب",
+      "categories": [
+        "family",
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 42
+    },
+    {
+      "headword": "-báb-",
+      "headword_simple": "-bab-",
+      "grammar_refs": [
+        "§5196",
+        "§5118",
+        "§625"
+      ],
+      "english": [
+        "father"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "εsmán˘antĭmbábun.",
+          "english": "Othman is our father."
+        },
+        {
+          "nubian": "εsmán˘ár˘mállεn˘tĭmbábun.",
+          "english": "Othman is the father of us all."
+        },
+        {
+          "nubian": "ambáb narton˘kán˘néukori.",
+          "english": "I (have) inherited the house from my father."
+        }
+      ],
+      "arabic_translation": "أب",
+      "categories": [
+        "Kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 42
+    },
+    {
+      "headword": "-bám-d(ı)˘",
+      "headword_simple": "bam-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the (a) father",
+        "(the) father's"
+      ],
+      "verb_forms": {
+        "present": "§2545ff."
+      },
+      "usage_examples": [
+        {
+          "nubian": "dúng˘ambámd(ı)˘",
+          "english": "my father's money."
+        }
+      ],
+      "categories": [
+        "Kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 42
+    },
+    {
+      "headword": "-bábna˘",
+      "headword_simple": "babna",
+      "pos": "n.",
+      "english": [
+        "paternal uncle",
+        "father's brother"
+      ],
+      "verb_forms": {
+        "present": "-bánna˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tĭmbábna˘",
+          "english": "his (her) father's brother."
+        }
+      ],
+      "arabic_translation": "عم",
+      "categories": [
+        "Kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 42
+    },
+    {
+      "headword": "-bán-εss(ı)˘",
+      "headword_simple": "ban-essi",
+      "pos": "n.",
+      "english": [
+        "paternal aunt",
+        "father's sister"
+      ],
+      "verb_forms": {
+        "present": "§2378"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ambánεss(ı)˘",
+          "english": "my father's sister."
+        },
+        {
+          "nubian": "ĭmbánεss(ı)˘",
+          "english": "your father's sister."
+        },
+        {
+          "nubian": "tĭmbánεss(ı)˘",
+          "english": "his (her) father's sister."
+        },
+        {
+          "nubian": "antĭmbánεss(ı)˘",
+          "english": "our father's sister."
+        },
+        {
+          "nubian": "intĭmbánεss(ı)˘",
+          "english": "your (pl.) father's sister."
+        },
+        {
+          "nubian": "tĭntĭmbánεss(ı)˘",
+          "english": "their father's sister."
+        }
+      ],
+      "arabic_translation": "عمة",
+      "categories": [
+        "Kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 42
+    },
+    {
+      "headword": "-bānessĭm-buru˘",
+      "headword_simple": "banessim-buru",
+      "pos": "n.",
+      "english": [
+        "father's sister's daughter",
+        "cousin"
+      ],
+      "verb_forms": {
+        "present": "(-bānessĭmbúru˘ §1532)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ambānessĭmburu˘",
+          "english": "my father's sister's daughter."
+        }
+      ],
+      "categories": [
+        "Kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 42
+    },
+    {
+      "headword": "-bānessĭn-tőd˘",
+      "headword_simple": "banessin-tod",
+      "pos": "n.",
+      "english": [
+        "father's sister's son",
+        "cousin"
+      ],
+      "verb_forms": {
+        "present": "§4812"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ambānessĭntőd˘",
+          "english": "my father's sister's son."
+        },
+        {
+          "nubian": "ĭmbānessĭntőd˘",
+          "english": "your father's sister's son."
+        }
+      ],
+      "categories": [
+        "Kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 42
+    },
+    {
+      "headword": "-bánna˘",
+      "headword_simple": "banna",
+      "pos": "n.",
+      "english": [
+        "paternal uncle",
+        "father's brother"
+      ],
+      "verb_forms": {
+        "present": "§2378, §2300"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ambánna˘",
+          "english": "my father's brother."
+        },
+        {
+          "nubian": "tĭmbánna˘",
+          "english": "his (her) father's brother."
+        },
+        {
+          "nubian": "tĭntĭmbánna˘",
+          "english": "their father's brother."
+        }
+      ],
+      "arabic_translation": "عم",
+      "categories": [
+        "Kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 42
+    },
+    {
+      "headword": "-bānnám-buru˘",
+      "headword_simple": "bannam-buru",
+      "pos": "n.",
+      "english": [
+        "father's brother's daughter",
+        "cousin"
+      ],
+      "verb_forms": {
+        "present": "(-bānnámbúru˘ §1532)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "-bānnam˘búru˘",
+          "english": "father's brother's daughter, cousin."
+        }
+      ],
+      "categories": [
+        "Kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 42
+    }
+  ]
+}

@@ -1,0 +1,716 @@
+{
+  "book_page_number": 107,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kōrm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kōrm"
+        },
+        {
+          "dialect": "D",
+          "form": "korm"
+        }
+      ],
+      "english": [
+        "chew"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "harim",
+          "meaning": "cut in small pieces"
+        }
+      ],
+      "arabic_translation": "يمضغ",
+      "arabic_script": "مضغ",
+      "ipa": "/ˈkɔːrm/",
+      "simple_roman": "koorm",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ay kōrm-ar-i. = I am chewing."
+    },
+    {
+      "headword": "koro",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "koro"
+        }
+      ],
+      "english": [
+        "young man",
+        "male child"
+      ],
+      "variant_forms": [
+        "kor-to",
+        "kor-tondu"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kor",
+          "meaning": "Dinka"
+        }
+      ],
+      "arabic_translation": "شاب",
+      "arabic_script": "شاب",
+      "ipa": "/ˈkɔ.rɔ/",
+      "simple_roman": "koro",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "koro-tondu tag-i. = The male child came."
+    },
+    {
+      "headword": "koror",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "koror"
+        }
+      ],
+      "english": [
+        "pebbles"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ḳurūroḥ",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "حصى",
+      "arabic_script": "حصى",
+      "ipa": "/ˈkɔ.rɔr/",
+      "simple_roman": "koror",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "koror kōn-ir. = There are pebbles in the river."
+    },
+    {
+      "headword": "kōros",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kōros"
+        }
+      ],
+      "english": [
+        "servant",
+        "herdsman"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥaras",
+          "meaning": "guards"
+        }
+      ],
+      "arabic_translation": "خادم",
+      "arabic_script": "خادم",
+      "ipa": "/ˈkɔː.rɔs/",
+      "simple_roman": "kooros",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kōros tí-i. = The servant went."
+    },
+    {
+      "headword": "koroš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "koroš"
+        }
+      ],
+      "english": [
+        "pop"
+      ],
+      "variant_forms": [
+        "koróša"
+      ],
+      "arabic_translation": "فرقعة",
+      "arabic_script": "فرقعة",
+      "ipa": "/ˈkɔ.rɔʃ/",
+      "simple_roman": "korosh",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "koróša gēl-i. = A species of date is red."
+    },
+    {
+      "headword": "koroy-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "koroy-ē"
+        }
+      ],
+      "english": [
+        "bend"
+      ],
+      "variant_forms": [
+        "koroyē-būl"
+      ],
+      "arabic_translation": "ثني",
+      "arabic_script": "ثني",
+      "ipa": "/kɔ.rɔˈjɛː/",
+      "simple_roman": "koroyee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "koroy-ē-būl crooked. = Bent or crooked."
+    },
+    {
+      "headword": "korr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "korr"
+        },
+        {
+          "dialect": "M",
+          "form": "kor"
+        }
+      ],
+      "english": [
+        "snore"
+      ],
+      "usage_examples": [
+        "in tōd nērōs-kin, ā-korr-in K. when this boy sleeps, he snores."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gor",
+          "meaning": "Barea, Masana"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ḳuri",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "شخير",
+      "arabic_script": "شخير",
+      "ipa": "/kɔrː/",
+      "simple_roman": "korr",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in tōd nērōs-kin, ā-korr-in. = When this boy sleeps, he snores."
+    },
+    {
+      "headword": "kórse",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kórse"
+        },
+        {
+          "dialect": "M",
+          "form": "kóssi"
+        }
+      ],
+      "english": [
+        "palm-leaf"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥurṣ",
+          "meaning": "leafless palm-branch"
+        }
+      ],
+      "arabic_translation": "سعف النخيل",
+      "arabic_script": "خوص النخل",
+      "ipa": "/ˈkɔr.sɛ/",
+      "simple_roman": "korse",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kórse tūr-ir. = The palm-leaf is in the basket."
+    },
+    {
+      "headword": "korsi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "korsi"
+        }
+      ],
+      "english": [
+        "nose-ring"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥurs",
+          "meaning": "ear-ring"
+        }
+      ],
+      "arabic_translation": "خزام",
+      "arabic_script": "حلقة الأنف",
+      "ipa": "/ˈkɔr.si/",
+      "simple_roman": "korsi",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "korsi malli. = The nose-ring is beautiful."
+    },
+    {
+      "headword": "kórsī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kórsī"
+        },
+        {
+          "dialect": "D",
+          "form": "kóris"
+        }
+      ],
+      "english": [
+        "shoe"
+      ],
+      "arabic_translation": "حذاء",
+      "arabic_script": "حذاء",
+      "ipa": "/ˈkɔr.siː/",
+      "simple_roman": "koorsii",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay-n kórsī gēl-i. = My shoe is red."
+    },
+    {
+      "headword": "kór-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kór-ti"
+        }
+      ],
+      "english": [
+        "pebble",
+        "piece of grit",
+        "precious stone"
+      ],
+      "arabic_translation": "حصاة",
+      "arabic_script": "حصاة",
+      "ipa": "/ˈkɔr.ti/",
+      "simple_roman": "kor-ti",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay kór-ti gōr-i. = I found a precious stone."
+    },
+    {
+      "headword": "kor-to",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kor-to"
+        }
+      ],
+      "english": [
+        "rich"
+      ],
+      "arabic_translation": "غني",
+      "arabic_script": "غني",
+      "ipa": "/ˈkɔr.tɔ/",
+      "simple_roman": "kor-to",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kor-to",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kor-to"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kōr-tō"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "kor-te"
+        },
+        {
+          "dialect": "Birkeḍ",
+          "form": "kor-ti"
+        }
+      ],
+      "english": [
+        "man"
+      ],
+      "arabic_translation": "رجل",
+      "arabic_script": "رجل",
+      "ipa": "/ˈkɔr.tɔ/",
+      "simple_roman": "kor-to",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kor-to tag-i. = The man came."
+    },
+    {
+      "headword": "koru",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "koru"
+        }
+      ],
+      "english": [
+        "eagle"
+      ],
+      "variant_forms": [
+        "kolu"
+      ],
+      "arabic_translation": "نسر",
+      "arabic_script": "نسر",
+      "ipa": "/ˈkɔ.ru/",
+      "simple_roman": "koru",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kórū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kórū"
+        },
+        {
+          "dialect": "KD",
+          "form": "kori"
+        }
+      ],
+      "english": [
+        "whip"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kau",
+          "meaning": "Barea (for karw?)"
+        }
+      ],
+      "arabic_translation": "سوط",
+      "arabic_script": "سوط",
+      "ipa": "/ˈkɔ.ruː/",
+      "simple_roman": "kooruu",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kórū-ka tí-i. = Give the whip."
+    },
+    {
+      "headword": "kos",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kos"
+        },
+        {
+          "dialect": "D",
+          "form": "kōss"
+        }
+      ],
+      "english": [
+        "sweep",
+        "brush"
+      ],
+      "variant_forms": [
+        "kos-ir"
+      ],
+      "arabic_translation": "يكنس",
+      "arabic_script": "كنس",
+      "ipa": "/kɔs/",
+      "simple_roman": "kos",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay nōg kos-i. = I sweep the house."
+    },
+    {
+      "headword": "kōs",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kōs"
+        },
+        {
+          "dialect": "Dai",
+          "form": "koš-é"
+        },
+        {
+          "dialect": "Mid",
+          "form": "kosi"
+        }
+      ],
+      "english": [
+        "bowl",
+        "deep large wooden dish"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "akoši",
+          "meaning": "Hausa"
+        },
+        {
+          "language": "Latin",
+          "form": "kós",
+          "meaning": "dish"
+        }
+      ],
+      "arabic_translation": "وعاء",
+      "arabic_script": "وعاء",
+      "ipa": "/kɔːs/",
+      "simple_roman": "koos",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōs taba-ir. = The bowl is on the table."
+    },
+    {
+      "headword": "kōs",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kōs"
+        }
+      ],
+      "english": [
+        "bone"
+      ],
+      "usage_examples": [
+        "ōi-n kōs shin-bone.",
+        "ur-in kōs skull."
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "ḳs",
+          "meaning": "Ancient Egyptian"
+        },
+        {
+          "language": "Coptic",
+          "form": "ⲕⲁⲥ",
+          "meaning": "bone"
+        }
+      ],
+      "arabic_translation": "عظم",
+      "arabic_script": "عظم",
+      "ipa": "/kɔːs/",
+      "simple_roman": "koos",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ōi-n kōs. = Shin-bone."
+    },
+    {
+      "headword": "ḳos",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "ḳos"
+        }
+      ],
+      "english": [
+        "be rich",
+        "satisfied",
+        "increase",
+        "grow larger"
+      ],
+      "variant_forms": [
+        "ḳos-ar",
+        "ḳosa-kanē",
+        "ḳosi",
+        "ḳosátti",
+        "ḳos-an",
+        "ḳos-ir",
+        "ḳos-bū"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ḳoši",
+          "meaning": "Hausa"
+        }
+      ],
+      "arabic_translation": "يشبع",
+      "arabic_script": "شبع",
+      "ipa": "/kʼɔs/",
+      "simple_roman": "kos",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay ḳos-bū-r-i. = I am satisfied."
+    },
+    {
+      "headword": "koss",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "koss"
+        }
+      ],
+      "english": [
+        "bad",
+        "lazy"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "koš-ko",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "سيء",
+      "arabic_script": "سيء",
+      "ipa": "/kɔsː/",
+      "simple_roman": "koss",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in tōd koss-i. = This boy is lazy."
+    },
+    {
+      "headword": "kóssor",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kóssor"
+        },
+        {
+          "dialect": "DM",
+          "form": "kíssur"
+        }
+      ],
+      "english": [
+        "shears",
+        "cricket",
+        "cicada"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḳaṣr",
+          "meaning": "clip hair"
+        }
+      ],
+      "arabic_translation": "مقص",
+      "arabic_script": "مقص",
+      "ipa": "/ˈkɔs.sɔr/",
+      "simple_roman": "kossor",
+      "categories": [
+        "tool",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kóssor-ka tí-i. = Give the shears."
+    }
+  ],
+  "extraction_notes": "Extracted the range kōrm to kóssor from page 107. Noted dialectal variations for 'man' and 'rich' in the Dairawi (Dai) dialect. Standardized Arabic translations reflect Modern Standard usage rather than the comparative cognates."
+}

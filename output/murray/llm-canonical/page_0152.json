@@ -1,0 +1,640 @@
+{
+  "book_page_number": 104,
+  "letter_section": "k",
+  "entries": [
+    {
+      "headword": "kōk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kōk"
+        },
+        {
+          "dialect": "K",
+          "form": "kōjj",
+          "plural": "kōk-j"
+        }
+      ],
+      "english": [
+        "be fixed",
+        "be planted",
+        "be driven in"
+      ],
+      "variant_forms": [
+        "kōjj",
+        "kōk-kir",
+        "kōjji-kir",
+        "kōjji-r",
+        "kōjjir-dīgirti"
+      ],
+      "usage_examples": [
+        "šārti sai kōki-būm K. where is the iron (peg) driven in?"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kago",
+          "meaning": "plant"
+        }
+      ],
+      "arabic_translation": "ثبت",
+      "arabic_script": "ثبت",
+      "ipa": "/ˈkoːk/",
+      "simple_roman": "kook",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šārti sai kōki-būm? = Where is the iron peg driven in?"
+    },
+    {
+      "headword": "kōka",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kōka"
+        },
+        {
+          "dialect": "M",
+          "form": "kokō(r)"
+        }
+      ],
+      "english": [
+        "unlucky",
+        "sick",
+        "ill"
+      ],
+      "arabic_translation": "مريض",
+      "arabic_script": "مريض",
+      "ipa": "/ˈkoːka/",
+      "simple_roman": "kooka",
+      "categories": [
+        "emotion",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōka-ba takki kōs-ir. = He became unlucky and sick."
+    },
+    {
+      "headword": "kokk",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kokk"
+        }
+      ],
+      "english": [
+        "knock at a door"
+      ],
+      "variant_forms": [
+        "ḥaḳḳ"
+      ],
+      "simple_roman": "kokk",
+      "categories": [
+        "action",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "root": "ḥaḳḳ",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kokker",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kokker"
+        }
+      ],
+      "english": [
+        "bold",
+        "brave"
+      ],
+      "usage_examples": [
+        "kokker-añ grow bold"
+      ],
+      "arabic_translation": "جريء",
+      "arabic_script": "جريء",
+      "ipa": "/ˈkokkɛr/",
+      "simple_roman": "kokker",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kokki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kokki"
+        }
+      ],
+      "english": [
+        "nipple"
+      ],
+      "arabic_translation": "حلمة",
+      "arabic_script": "حلمة",
+      "ipa": "/ˈkokki/",
+      "simple_roman": "kokki",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kokon-de",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kokon-de"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kakar"
+        },
+        {
+          "dialect": "Kold",
+          "form": "kager"
+        }
+      ],
+      "english": [
+        "stone"
+      ],
+      "arabic_translation": "حجر",
+      "arabic_script": "حجر",
+      "ipa": "/koˈkonde/",
+      "simple_roman": "kokonde",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kol",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kol"
+        },
+        {
+          "dialect": "KD",
+          "form": "koll"
+        }
+      ],
+      "english": [
+        "cling to",
+        "stick to",
+        "join oneself to"
+      ],
+      "usage_examples": [
+        "jōmar-ki bi-kol-in Luke xii. 45 shall begin to beat.",
+        "koli-gir, koli-kir fasten, stick to."
+      ],
+      "arabic_translation": "تمسك",
+      "arabic_script": "تمسك",
+      "ipa": "/kol/",
+      "simple_roman": "kol",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kol",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kol"
+        }
+      ],
+      "english": [
+        "room"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gol",
+          "meaning": "room in Somali"
+        }
+      ],
+      "arabic_translation": "غرفة",
+      "arabic_script": "غرفة",
+      "ipa": "/kol/",
+      "simple_roman": "kol",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kōl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kōl"
+        }
+      ],
+      "english": [
+        "stick"
+      ],
+      "arabic_translation": "عصا",
+      "arabic_script": "عصا",
+      "ipa": "/koːl/",
+      "simple_roman": "kool",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kō-l",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kō-l"
+        },
+        {
+          "dialect": "M",
+          "form": "kō"
+        },
+        {
+          "dialect": "M",
+          "form": "kō-tōd"
+        }
+      ],
+      "english": [
+        "alone"
+      ],
+      "arabic_translation": "وحده",
+      "arabic_script": "وحده",
+      "ipa": "/koːl/",
+      "simple_roman": "kool",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kole",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kole"
+        }
+      ],
+      "english": [
+        "harvest",
+        "dura harvest"
+      ],
+      "arabic_translation": "حصاد",
+      "arabic_script": "حصاد",
+      "ipa": "/ˈkolɛ/",
+      "simple_roman": "kole",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kōle",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kōle"
+        },
+        {
+          "dialect": "M",
+          "form": "es-kal-ē"
+        }
+      ],
+      "english": [
+        "water-wheel"
+      ],
+      "arabic_translation": "ساقية",
+      "arabic_script": "ساقية",
+      "ipa": "/ˈkoːlɛ/",
+      "simple_roman": "koole",
+      "categories": [
+        "agriculture",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "koll",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "koll"
+        }
+      ],
+      "english": [
+        "want"
+      ],
+      "arabic_translation": "يريد",
+      "arabic_script": "أراد",
+      "ipa": "/koll/",
+      "simple_roman": "koll",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kolli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kolli"
+        }
+      ],
+      "english": [
+        "blow"
+      ],
+      "variant_forms": [
+        "kal"
+      ],
+      "arabic_translation": "ضربة",
+      "arabic_script": "ضربة",
+      "simple_roman": "kolli",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kollid-a",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kollid-a"
+        }
+      ],
+      "english": [
+        "light",
+        "not heavy"
+      ],
+      "arabic_translation": "خفيف",
+      "arabic_script": "خفيف",
+      "ipa": "/ˈkollida/",
+      "simple_roman": "kollida",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kol-lo",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kol-lo"
+        }
+      ],
+      "english": [
+        "at",
+        "beside",
+        "when"
+      ],
+      "usage_examples": [
+        "man ūgros kol-lo Matt. xiii. 1 on that day.",
+        "ted-do kol-lo there."
+      ],
+      "arabic_translation": "إلى جانب",
+      "arabic_script": "إلى جانب",
+      "ipa": "/ˈkol.lo/",
+      "simple_roman": "kol-lo",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "man ūgros kol-lo. = on that day."
+    },
+    {
+      "headword": "kollo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kollo"
+        }
+      ],
+      "english": [
+        "game in which small boys ride on each other"
+      ],
+      "ipa": "/ˈkol.lo/",
+      "simple_roman": "kollo",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "kōl",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kolloñ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kolloñ"
+        }
+      ],
+      "english": [
+        "bell hung on cattle",
+        "war-drum"
+      ],
+      "usage_examples": [
+        "kolloñ-gu-ga kaša-wigi-tam! don't make a row with the bells!"
+      ],
+      "arabic_translation": "جرس",
+      "arabic_script": "جرس",
+      "ipa": "/ˈkol.loɲ/",
+      "simple_roman": "kollony",
+      "categories": [
+        "animal",
+        "music"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kolloñ-gu-ga kaša-wigi-tam! = don't make a row with the bells!"
+    },
+    {
+      "headword": "kōlōd",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kōlōd"
+        },
+        {
+          "dialect": "K",
+          "form": "kōlōd-u"
+        },
+        {
+          "dialect": "D",
+          "form": "kōlōd-i"
+        },
+        {
+          "dialect": "M",
+          "form": "kōlōd-a"
+        },
+        {
+          "dialect": "ON",
+          "form": "ἕλὸτ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kualād"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kolāde"
+        },
+        {
+          "dialect": "Mid",
+          "form": "olot-ti"
+        }
+      ],
+      "english": [
+        "seven"
+      ],
+      "variant_forms": [
+        "kōlōd-īnti",
+        "kōlōd-ītti",
+        "kōlōdi-rēKD.a"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "kel'ētu",
+          "meaning": "two (note discrepancy)"
+        }
+      ],
+      "arabic_translation": "سبعة",
+      "arabic_script": "سبعة",
+      "ipa": "/ˈkoːloːd/",
+      "simple_roman": "kolod",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kolu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kolu"
+        },
+        {
+          "dialect": "Dai",
+          "form": "koru"
+        }
+      ],
+      "english": [
+        "eagle"
+      ],
+      "arabic_translation": "نظام",
+      "arabic_script": "عقاب",
+      "ipa": "/ˈkolu/",
+      "simple_roman": "kolu",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "komán",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "komán"
+        },
+        {
+          "dialect": "M",
+          "form": "komán baš"
+        },
+        {
+          "dialect": "D",
+          "form": "koban"
+        }
+      ],
+      "english": [
+        "shirt",
+        "outer garment"
+      ],
+      "arabic_translation": "قميص",
+      "arabic_script": "قميص",
+      "ipa": "/koˈman/",
+      "simple_roman": "koman",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 104. Note the interesting numerical discrepancy in kōlōd where Ge'ez cognate 'kel'ētu' means two, but the headword means seven. Dialect forms for numbers show significant historical progression from Old Nubian (ON)."
+}

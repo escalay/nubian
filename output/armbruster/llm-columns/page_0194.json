@@ -1,0 +1,1055 @@
+{
+  "page_number": 194,
+  "total_entries": 44,
+  "entries": [
+    {
+      "headword": "síkk-",
+      "headword_simple": "sikk-",
+      "pos": "v.",
+      "english": [
+        "to ask",
+        "to tell someone to ask"
+      ],
+      "verb_forms": {
+        "present": "āî˘síkkısı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bābúr˘tāgoná?",
+          "english": "has the steamer (train) come?"
+        },
+        {
+          "nubian": "wḗs˘síkk˘ándi?",
+          "english": "I'll tell someone to ask."
+        },
+        {
+          "nubian": "síkkandi?",
+          "english": "I'll tell (him, someone) to ask."
+        },
+        {
+          "nubian": "āî˘noğusíkkıri?",
+          "english": "I'll go along and ask."
+        },
+        {
+          "nubian": "tírtıs˘síkkıgoran",
+          "english": "they (have) asked the owner."
+        },
+        {
+          "nubian": "éssıs˘síkkıran",
+          "english": "they ask for water."
+        },
+        {
+          "nubian": "tírtıg˘éssıs˘síkkıgoran",
+          "english": "they (have) asked the owner for (some) water."
+        },
+        {
+          "nubian": "āî˘bı-maŋ-kánd˘éssıs˘sıkkır˘ḗgi",
+          "english": "I shall go to that house to ask for water."
+        },
+        {
+          "nubian": "āî˘tírgı˘sıkkıríddi",
+          "english": "I('ll) ask (each of) them."
+        }
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "síkkăr",
+      "headword_simple": "sikkar",
+      "pos": "n.",
+      "english": [
+        "asking",
+        "inquiry",
+        "request"
+      ],
+      "verb_forms": {
+        "present": "(-kár˘; §§2200ff.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "án˘sıkkít˘tamám˘ré?",
+          "english": "is my question correct?"
+        }
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "síkk-an",
+      "headword_simple": "sikkan",
+      "pos": "v.t.",
+      "english": [
+        "tell to ask",
+        "let ask"
+      ],
+      "verb_forms": {
+        "present": "(-s˘s- < -g˘s- §678)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "álıs˘síkkan",
+          "english": "let áli ask."
+        },
+        {
+          "nubian": "síkkıwan",
+          "english": "let them ask."
+        }
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "síkked-ā́g-",
+      "headword_simple": "sikkedaag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having asked"
+      ],
+      "verb_forms": {
+        "present": "§§3877ff."
+      },
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sikkı-kattı-",
+      "headword_simple": "sikkikatti",
+      "pos": "v.p.",
+      "english": [
+        "be asked"
+      ],
+      "verb_forms": {
+        "present": "(N. -ıha-; §4093)"
+      },
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sikkı-nál",
+      "headword_simple": "sikkinal",
+      "pos": "v.t.",
+      "english": [
+        "see by asking",
+        "ascertain"
+      ],
+      "verb_forms": {
+        "present": "āî˘sıkkınálli",
+        "imperative": "sikkınál! and síkkınal! (§1871)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āî˘sıkkınálli",
+          "english": "I am ascertaining (by asking)."
+        }
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sikkı-nal",
+      "headword_simple": "sikkinal",
+      "pos": "v.t.",
+      "english": [
+        "see by asking",
+        "ask so as to see",
+        "ask in order to see"
+      ],
+      "verb_forms": {
+        "present": "āî˘síkkınalli"
+      },
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sikkınál-an",
+      "headword_simple": "sikkinalan",
+      "pos": "v.t.",
+      "english": [
+        "tell to ascertain",
+        "let ascertain"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sikkır-ɛ-ğú-bū-",
+      "headword_simple": "sikkireguubuu",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on one's way (coming) to ask"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sikkır-ɛ-nóg",
+      "headword_simple": "sikkirenog",
+      "pos": "v.t.",
+      "english": [
+        "go to ask"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sikkırɛnókkoran",
+          "english": "they went (have gone) to ask."
+        }
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sikkır-ɛ-nóg-bū-",
+      "headword_simple": "sikkirenogbuu",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on one's way (going) to ask"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sikkır-ɛ-tā́",
+      "headword_simple": "sikkiretaa",
+      "pos": "v.t.",
+      "english": [
+        "come to ask"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sikkṓd˘",
+      "headword_simple": "sikkood",
+      "pos": "n.",
+      "english": [
+        "Sukkōt, a district on the Nile from about 20° 30' to 21° 30' N. lat., north of Máhas"
+      ],
+      "verb_forms": {
+        "present": "(suk-, -ṓt? §469)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ısái-tɛ˘sıkkót?",
+          "english": "which is Sukkōt?"
+        },
+        {
+          "nubian": "mán˘sıkkódun and mán˘sukkódũ",
+          "english": "that (yonder) is Sukkōt."
+        },
+        {
+          "nubian": "sıkkódırtōn˘tāgoran",
+          "english": "they came (have come) from Sukkōt."
+        }
+      ],
+      "categories": [
+        "geography",
+        "place-names"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sikkṓn-d(ı)˘",
+      "headword_simple": "sikkoondi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to Sukkōt",
+        "of Sukkōt"
+      ],
+      "categories": [
+        "ethnography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sılắdɛ˘",
+      "headword_simple": "silade",
+      "pos": "adj.",
+      "english": [
+        "round",
+        "circular"
+      ],
+      "verb_forms": {
+        "present": "[< √sıl- *circle (§4589) + -ád˘ *holding (§§2061, 2186) + -ɛ˘ that says, that is (§2517)]"
+      },
+      "categories": [
+        "shapes"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 194
+    },
+    {
+      "headword": "sılátte˘",
+      "headword_simple": "silatte",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2412",
+        "§2226"
+      ],
+      "english": [
+        "fabric of coarse grass",
+        "rough matting"
+      ],
+      "object_form": "-tɛg˘",
+      "plural_form": "-tɛnč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "sılátte˘hamártertōn˘āúkattın, awıč-kattımunun, dıgırkattın",
+          "english": "sılátte is made of hálfa grass, it is not plaited, it is tied."
+        },
+        {
+          "nubian": "kólɛn˘dára˘hamártertōn˘sılátté",
+          "english": "the screen of the water-wheel is sılátte made of hálfa grass."
+        },
+        {
+          "nubian": "kérrı˘sıláttertōn˘āúkattın",
+          "english": "the shed is made of sılátte."
+        }
+      ],
+      "etymology": "[< *sılárte (§ 713) < √síl- *circle (§ 4589) + -ar nominal -ing (§ 2200) + -t dem. (§§ 2323 ff.) + -ɛ of n. dic. or n. ess. (§ 2234), so what says (or is) ‘encirclement’, either from its uses, sılátte being employed as wind-screen for waterwheel, to build sheds for cattle, etc., or from the way it is made, the grass stems being tied, not plaited; § 2226]",
+      "arabic_translation": "slātīk",
+      "arabic_script": "سلاتيك",
+      "categories": [
+        "materials"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 194
+    },
+    {
+      "headword": "sílıg˘",
+      "headword_simple": "silig",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1359",
+        "§4696d",
+        "§1368"
+      ],
+      "english": [
+        "wire",
+        "string of musical instrument",
+        "telegraph",
+        "telegram"
+      ],
+      "object_form": "sílıgk(ı)˘, -íkk(ı)˘, -kı˘",
+      "plural_form": "síl(ı)gı˘",
+      "compounds": [
+        {
+          "form": "sílıg˘máktáb",
+          "meaning": "telegraph-office"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kísır˘sílıg˘díččı˘kó",
+          "english": "the guitar has five strings."
+        }
+      ],
+      "etymology": "[< سِلْك id. § 1359]",
+      "arabic_translation": "silk",
+      "arabic_script": "سِلْك",
+      "categories": [
+        "technology",
+        "music"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 194
+    },
+    {
+      "headword": "sílk(ı)˘",
+      "headword_simple": "silki",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1359"
+      ],
+      "english": [
+        "wire"
+      ],
+      "object_form": "-kıg˘",
+      "plural_form": "-kınč(ı)˘",
+      "compounds": [
+        {
+          "form": "sílkım˘máktáb˘",
+          "meaning": "telegraph-office"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kísır˘sílkı˘díččı˘kó",
+          "english": "the guitar has five strings."
+        }
+      ],
+      "etymology": "[< سِلْك id. § 1359]",
+      "arabic_translation": "silk",
+      "arabic_script": "سِلْك",
+      "categories": [
+        "technology"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 194
+    },
+    {
+      "headword": "sill(ı)˘",
+      "headword_simple": "silli",
+      "pos": "v.t.",
+      "english": [
+        "winnow",
+        "clean (grain) by passing (it) through wind"
+      ],
+      "verb_forms": {
+        "present": "ā˘síllırı˘",
+        "perfect": "ā˘síllıgorı˘",
+        "imperative": "síllı!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ɛ́nč˘íllɛt˘tabákkɛs˘síllıran, íllɛ˘tabágırton˘árıdır˘bógın, túrug˘síltıs˘sókkɛn",
+          "english": "(the) women winnow (the) wheat by taking a tray, the wheat pours down from the tray to the ground, the wind removes the chaff."
+        }
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 194
+    },
+    {
+      "headword": "síllar",
+      "headword_simple": "sillar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2200"
+      ],
+      "english": [
+        "winnowing"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 194
+    },
+    {
+      "headword": "síllíd",
+      "headword_simple": "sillid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2256"
+      ],
+      "english": [
+        "winnowing"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 194
+    },
+    {
+      "headword": "sílt(ı)˘",
+      "headword_simple": "silti",
+      "pos": "n.",
+      "english": [
+        "chaff",
+        "fragments of straw winnowed from grain"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tınč(ı)˘",
+      "etymology": "[§ 2325 β]",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 194
+    },
+    {
+      "headword": "síll-an",
+      "headword_simple": "sill-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890"
+      ],
+      "english": [
+        "tell to winnow",
+        "let winnow"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 194
+    },
+    {
+      "headword": "síllı-bū-",
+      "headword_simple": "silli-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a winnowed state",
+        "be in a winnowed condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "márɛ˘síllıbūn",
+          "english": "the millet is (has been) winnowed."
+        }
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 194
+    },
+    {
+      "headword": "sıllır-eg-ág-",
+      "headword_simple": "sıllıregag",
+      "pos": "v.t.",
+      "english": [
+        "to winnow"
+      ],
+      "verb_forms": {
+        "present": "sıllεdól-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "sıllır-eg-ág-",
+          "english": "to winnow (intensive/habitual form)"
+        }
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sıll˘ε˘dól-",
+      "headword_simple": "silledol",
+      "pos": "v.t.",
+      "english": [
+        "be about to winnow"
+      ],
+      "verb_forms": {
+        "perfect": "-l˘d-"
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sıllır˘ε˘dól-",
+      "headword_simple": "silliredol",
+      "pos": "v.t.",
+      "english": [
+        "be about to winnow"
+      ],
+      "verb_forms": {
+        "perfect": "-r˘d-"
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sıll˘ε˘má-",
+      "headword_simple": "sillema",
+      "pos": "v.t.",
+      "english": [
+        "become unable to winnow"
+      ],
+      "verb_forms": {
+        "present": "sıll˘ε˘má-"
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sıllır˘ε˘má-",
+      "headword_simple": "sillirema",
+      "pos": "v.t.",
+      "english": [
+        "become unable to winnow"
+      ],
+      "verb_forms": {
+        "present": "sıllır˘ε˘má-"
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sıllεd˘ág-",
+      "headword_simple": "silledag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877 ff."
+      ],
+      "english": [
+        "be in the situation of having winnowed"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sıllí˘kattı˘",
+      "headword_simple": "sillikatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be winnowed"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "síllım˘",
+      "headword_simple": "sillim",
+      "pos": "n.",
+      "english": [
+        "stair",
+        "step",
+        "ladder"
+      ],
+      "object_form": "síllımg(ı)˘, -gi˘",
+      "plural_form": "síllımı˘",
+      "usage_examples": [
+        {
+          "nubian": "síllım˘",
+          "english": "stairs, ladder"
+        }
+      ],
+      "etymology": "< Sudan Ar. سلم id.",
+      "arabic_translation": "سلم",
+      "arabic_script": "سلم",
+      "categories": [
+        "architecture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sílsıle˘",
+      "headword_simple": "silsile",
+      "pos": "n.",
+      "english": [
+        "chain"
+      ],
+      "object_form": "-lεg˘",
+      "plural_form": "-lεnč(ı)˘",
+      "etymology": "سلسلة id.",
+      "arabic_script": "سلسلة",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sílt(ı)˘",
+      "headword_simple": "silti",
+      "pos": "n.",
+      "english": [
+        "chaff"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sílt(ı)˘",
+          "english": "chaff (see also sılly˘)"
+        }
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "símıd˘",
+      "headword_simple": "simid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 716",
+        "§ 6007"
+      ],
+      "english": [
+        "Simit (island)",
+        "an island and district in Máḥas"
+      ],
+      "object_form": "símídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘, -ki˘, -ti˘",
+      "usage_examples": [
+        {
+          "nubian": "símídn˘árt(ı)˘",
+          "english": "the island of Simit"
+        },
+        {
+          "nubian": "símídır˘",
+          "english": "in (to) Simit"
+        },
+        {
+          "nubian": "símídır˘",
+          "english": "(s)he (it) is (they are) in Simit"
+        }
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "símm(ı)˘",
+      "headword_simple": "simmi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1370"
+      ],
+      "english": [
+        "poison"
+      ],
+      "object_form": "-mıg˘",
+      "plural_form": "-mınč(ı)˘",
+      "etymology": "< Sudan Ar. سم id.",
+      "arabic_script": "سم",
+      "categories": [
+        "biology"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "símsım˘",
+      "headword_simple": "simsim",
+      "pos": "n.",
+      "english": [
+        "sesame",
+        "Sesamum indicum"
+      ],
+      "object_form": "símsímg(ı)˘, -gi˘",
+      "compounds": [
+        {
+          "form": "símsım˘dés˘",
+          "meaning": "sesame oil"
+        },
+        {
+          "form": "símsım˘zḗd˘",
+          "meaning": "sesame oil"
+        },
+        {
+          "form": "símsım˘hábba˘",
+          "meaning": "grain(s) of sesame"
+        }
+      ],
+      "etymology": "سمسم id.",
+      "arabic_script": "سمسم",
+      "categories": [
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sína˘",
+      "headword_simple": "sina",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1353"
+      ],
+      "english": [
+        "art",
+        "craft",
+        "skill"
+      ],
+      "object_form": "-nag˘",
+      "plural_form": "-nanč(ı)˘",
+      "etymology": "< صناعة id. § 1353",
+      "arabic_script": "صناعة",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sındála˘",
+      "headword_simple": "sindala",
+      "pos": "n.",
+      "english": [
+        "anvil"
+      ],
+      "object_form": "-lag˘",
+      "plural_form": "-lanč(ı)˘",
+      "etymology": "< Sudan Ar. سندالة id.",
+      "arabic_script": "سندالة",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sınnár˘",
+      "headword_simple": "sinnar",
+      "pos": "n.",
+      "english": [
+        "Sennár",
+        "a district on the Blue Nile"
+      ],
+      "object_form": "-árk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "sınnárro˘",
+          "english": "in (to) Sennár"
+        },
+        {
+          "nubian": "sınnárro˘",
+          "english": "(s)he (it) is (they are) in Sennár"
+        }
+      ],
+      "etymology": "سنار id.",
+      "arabic_script": "سنار",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sínne",
+      "headword_simple": "sinne",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 2870 ff.",
+        "§ 5369a"
+      ],
+      "english": [
+        "get angry"
+      ],
+      "verb_forms": {
+        "present": "aî˘sínneri˘o˘í˘sínneri˘sínne˘bū˘-sínneg˘ırANDsínneraranger, ragetén˘sínneríd˘dúllón˘sínne˘bū˘-tı˘ékkonō˘sínnebūrā˘sínneg˘ırpresent present aî˘sínneri˘; perf. aî˘sínnegori˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tékkonon˘sínneri˘",
+          "english": "I shall get angry with him (her, it)"
+        }
+      ],
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sínnerar",
+      "headword_simple": "sinnerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200 ff.",
+        "2210",
+        "§§ 2256 ff.",
+        "2263"
+      ],
+      "english": [
+        "anger",
+        "rage"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tén˘sínneríd˘dúllón˘",
+          "english": "his (her) anger is great (lit. heavy)"
+        }
+      ],
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sínne˘bū˘-",
+      "headword_simple": "sinnebu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931α"
+      ],
+      "english": [
+        "be in an angry state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tı˘ékkonō˘sínnebūrā˘",
+          "english": "they are angry with you"
+        }
+      ],
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    },
+    {
+      "headword": "sínneg˘ır",
+      "headword_simple": "sinnegir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3679"
+      ],
+      "english": [
+        "cause or allow to get angry",
+        "render angry",
+        "anger",
+        "vex"
+      ],
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 194
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+{
+  "book_page_number": 3,
+  "letter_section": "A",
+  "page_header": "abir—ádem",
+  "entries": [
+    {
+      "headword": "abi-n",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "abi-n"
+        }
+      ],
+      "english": [
+        "large black ant",
+        "white eagle"
+      ],
+      "variant_forms": [
+        "abin kôdro"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "qadr",
+          "meaning": "power"
+        }
+      ]
+    },
+    {
+      "headword": "abir",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "abir"
+        },
+        {
+          "dialect": "K",
+          "romanization": "awir"
+        }
+      ],
+      "english": [
+        "arm"
+      ],
+      "variant_forms": [
+        "abir-togō",
+        "awir-togō"
+      ],
+      "cross_references": [
+        "áwir"
+      ]
+    },
+    {
+      "headword": "ábit",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "ábit"
+        },
+        {
+          "dialect": "D",
+          "romanization": "hábit"
+        },
+        {
+          "dialect": "M",
+          "romanization": "abad"
+        }
+      ],
+      "english": [
+        "plant",
+        "Calotropis procera"
+      ],
+      "cross_references": [
+        "hábit"
+      ]
+    },
+    {
+      "headword": "abnobéddi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "abnobéddi"
+        }
+      ],
+      "english": [
+        "plant",
+        "Nitraria retusa"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "anab el zīb"
+        }
+      ]
+    },
+    {
+      "headword": "abō",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "abō"
+        },
+        {
+          "dialect": "KD",
+          "romanization": "ambāb"
+        }
+      ],
+      "english": [
+        "my father"
+      ],
+      "variant_forms": [
+        "abo-n énga(r)",
+        "abo-n énga-n as",
+        "abo-n énga-n tōd"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "abuy"
+        }
+      ],
+      "cross_references": [
+        "bāb"
+      ]
+    },
+    {
+      "headword": "abra",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "abra"
+        }
+      ],
+      "english": [
+        "leather bag"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "habra-t"
+        }
+      ]
+    },
+    {
+      "headword": "abras",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KM",
+          "romanization": "abras"
+        }
+      ],
+      "english": [
+        "leprosy"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "baraş"
+        },
+        {
+          "language": "Coptic",
+          "form": "ehpoc"
+        }
+      ]
+    },
+    {
+      "headword": "ábras",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KM",
+          "romanization": "ábras"
+        }
+      ],
+      "english": [
+        "lizard",
+        "Agama sp."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "burş"
+        },
+        {
+          "language": "Arabic",
+          "form": "abu bi-reiş"
+        }
+      ]
+    },
+    {
+      "headword": "absēya",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "absēya"
+        },
+        {
+          "dialect": "M",
+          "romanization": "fasīya"
+        }
+      ],
+      "english": [
+        "water-wagtail"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "abu fasāda-t"
+        }
+      ]
+    },
+    {
+      "headword": "abti",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "abti"
+        }
+      ],
+      "english": [
+        "nigh",
+        "near"
+      ],
+      "variant_forms": [
+        "abti-kir"
+      ],
+      "cross_references": [
+        "ábid",
+        "āwti"
+      ]
+    },
+    {
+      "headword": "ábtūr",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "ábtūr"
+        }
+      ],
+      "english": [
+        "safflower",
+        "Carthamus tinctorius"
+      ]
+    },
+    {
+      "headword": "ábūg",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "romanization": "ábūg"
+        },
+        {
+          "dialect": "KD",
+          "romanization": "ábuk"
+        },
+        {
+          "dialect": "M",
+          "romanization": "fāk"
+        },
+        {
+          "dialect": "M",
+          "romanization": "fāg"
+        }
+      ],
+      "english": [
+        "wool",
+        "cotton"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "abangi",
+          "meaning": "Gule"
+        },
+        {
+          "language": "Nilotic",
+          "form": "byōng",
+          "meaning": "Dinka"
+        },
+        {
+          "language": "Nilotic",
+          "form": "byog",
+          "meaning": "Dinka"
+        }
+      ]
+    },
+    {
+      "headword": "ā-bul",
+      "pos": "participle",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "ā-bul"
+        }
+      ],
+      "english": [
+        "made",
+        "finished"
+      ],
+      "usage_examples": [
+        "participle for āw-būl"
+      ],
+      "cross_references": [
+        "āw"
+      ]
+    },
+    {
+      "headword": "ábur-ē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "ábur-ē"
+        },
+        {
+          "dialect": "M",
+          "romanization": "ábir-ē"
+        },
+        {
+          "dialect": "M",
+          "romanization": "hábir-ē"
+        }
+      ],
+      "english": [
+        "senna",
+        "Cassia acutifolia",
+        "thin cakes of bread",
+        "very bitter",
+        "eaten in Ramadan"
+      ],
+      "variant_forms": [
+        "šáddi"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "şabir",
+          "meaning": "juice of bitter plants"
+        },
+        {
+          "language": "Arabic",
+          "form": "şabīra-t",
+          "meaning": "thin bread cakes"
+        }
+      ]
+    },
+    {
+      "headword": "aburkôdro",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "aburkôdro"
+        },
+        {
+          "dialect": "K",
+          "romanization": "abitkôdro"
+        },
+        {
+          "dialect": "K",
+          "romanization": "abinkôdro"
+        },
+        {
+          "dialect": "M",
+          "romanization": "abakúrdō"
+        },
+        {
+          "dialect": "M",
+          "romanization": "arabkôdro"
+        }
+      ],
+      "english": [
+        "white eagle"
+      ],
+      "cross_references": [
+        "abi-n",
+        "aba-kúr-do"
+      ]
+    },
+    {
+      "headword": "ačč",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "romanization": "ačč"
+        },
+        {
+          "dialect": "M",
+          "romanization": "ač"
+        }
+      ],
+      "english": [
+        "bite"
+      ],
+      "cross_references": [
+        "ajj-ē"
+      ]
+    },
+    {
+      "headword": "aččē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "aččē"
+        }
+      ],
+      "english": [
+        "we who have married into the same family"
+      ],
+      "variant_forms": [
+        "aččē-čī",
+        "tiččē-čī"
+      ],
+      "usage_examples": [
+        "in pl. aččē-čī 'we who have married into the same family'. Called by others tiččē-čī 'they who have, &c.'"
+      ]
+    },
+    {
+      "headword": "āči",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "āči"
+        }
+      ],
+      "english": [
+        "bark of trees"
+      ]
+    },
+    {
+      "headword": "ād",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KM",
+          "romanization": "ād"
+        },
+        {
+          "dialect": "KM",
+          "romanization": "at"
+        },
+        {
+          "dialect": "Dai",
+          "romanization": "id"
+        }
+      ],
+      "english": [
+        "wood",
+        "timber",
+        "tree"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "āt",
+          "meaning": "staff"
+        },
+        {
+          "language": "Egyptian",
+          "form": "at",
+          "meaning": "staff"
+        },
+        {
+          "language": "Central African",
+          "form": "uddu",
+          "meaning": "Zaghawa"
+        }
+      ]
+    },
+    {
+      "headword": "áda",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "áda"
+        }
+      ],
+      "english": [
+        "wicker-basket"
+      ],
+      "usage_examples": [
+        "abā-n áda the basket in which the bridesmaids carry the trousseau."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "adā-t"
+        }
+      ]
+    },
+    {
+      "headword": "ádem",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "ádem"
+        }
+      ],
+      "english": [
+        "man"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "adam"
+        }
+      ]
+    }
+  ],
+  "extraction_notes": "Extracted all headwords including the fragment starting at the top of the page (abi-n). Cleaned definitions to remove dialect codes and internal references. Captured botanical Latin names in the English array. Standardized dialect codes."
+}

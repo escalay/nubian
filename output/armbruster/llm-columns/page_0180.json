@@ -1,0 +1,988 @@
+{
+  "page_number": 180,
+  "total_entries": 41,
+  "entries": [
+    {
+      "headword": "kódden˘ónd(ı)˘",
+      "headword_simple": "koddenondi",
+      "pos": "n.",
+      "grammar_refs": [
+        "s.v. kóddε"
+      ],
+      "english": [
+        "a scented herb",
+        "Ambrosia maritima"
+      ],
+      "usage_examples": [],
+      "ipa": "/kɔd.dɛn.ɔn.di/",
+      "categories": [
+        "nature",
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 180
+    },
+    {
+      "headword": "múgdon˘ónd(ı)˘",
+      "headword_simple": "mugdonondi",
+      "pos": "n.",
+      "english": [
+        "male post",
+        "stronger post supporting heavier end of crossbeam (díū) in water-wheel (kólε)"
+      ],
+      "usage_examples": [],
+      "ipa": "/mug.dɔn.ɔn.di/",
+      "categories": [
+        "agriculture",
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 180
+    },
+    {
+      "headword": "máltın˘ónd(ı)˘",
+      "headword_simple": "maltinondi",
+      "pos": "n.",
+      "english": [
+        "main runnel in irrigable estate (kólε)"
+      ],
+      "usage_examples": [],
+      "ipa": "/mɑl.tɪn.ɔn.di/",
+      "categories": [
+        "agriculture",
+        "irrigation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 180
+    },
+    {
+      "headword": "-on-on˘",
+      "headword_simple": "on-on",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§939",
+        "§4347",
+        "§4288",
+        "§4584"
+      ],
+      "english": [
+        "together with",
+        "accompanying"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ar˘ahmétkonon˘tágoru",
+          "english": "we came (have come) with Ahmad."
+        },
+        {
+          "nubian": "ténn˘askárkonon˘ıšíŋkon",
+          "english": "he (has) sent him (her, it, them) with (...it, them by) his soldier (policeman)."
+        },
+        {
+          "nubian": "âıgonon˘",
+          "english": "with me."
+        },
+        {
+          "nubian": "ékkonon˘",
+          "english": "with you."
+        },
+        {
+          "nubian": "tékkonon˘",
+          "english": "with him (her, it)."
+        },
+        {
+          "nubian": "árgonon˘",
+          "english": "with us."
+        },
+        {
+          "nubian": "írgonon˘",
+          "english": "with you (pl.)."
+        },
+        {
+          "nubian": "tírgonon˘",
+          "english": "with them."
+        },
+        {
+          "nubian": "âıgonon˘tágoran",
+          "english": "they came (have come) with me."
+        },
+        {
+          "nubian": "âıgonón˘ta!",
+          "english": "come with me!"
+        },
+        {
+          "nubian": "ékkonom˘bıtárı",
+          "english": "I shall (I'll) come with you."
+        },
+        {
+          "nubian": "tékkonon˘nókkorı",
+          "english": "I went with him (her, it)."
+        },
+        {
+          "nubian": "ar˘tékkonom˘béddıgoru",
+          "english": "we (have) attended his (her) funeral service (s.v. bédd(ı))."
+        },
+        {
+          "nubian": "sámıl˘ékkonom˘baññıráŋı˘dólın",
+          "english": "the sheikh wishes to speak with (to) you."
+        },
+        {
+          "nubian": "wεrwέgonon˘gendınógran",
+          "english": "they go in step."
+        }
+      ],
+      "arabic_translation": "مع / برفقة",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 180
+    },
+    {
+      "headword": "-on-on˘",
+      "headword_simple": "on-on",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§§4348, 6206",
+        "§§2943, 2953",
+        "§662"
+      ],
+      "english": [
+        "as soon as",
+        "at the same time as"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árgı˘nalláŋgonom˘bốdran",
+          "english": "as soon as they see us they run away."
+        },
+        {
+          "nubian": "árgı˘nalsáŋgonom˘bốtkoran",
+          "english": "as soon as they saw us they ran away."
+        },
+        {
+          "nubian": "hádıranı́ngonon˘éttaran",
+          "english": "they (will) bring him (her, it) as soon as (s)he (it) is ready."
+        },
+        {
+          "nubian": "hádırandáŋgonon˘éttaran",
+          "english": "they (will) bring them as soon as they are ready."
+        }
+      ],
+      "arabic_translation": "بمجرد أن",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 180
+    },
+    {
+      "headword": "óñ",
+      "headword_simple": "oñ",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§2895"
+      ],
+      "english": [
+        "weep aloud",
+        "wail",
+        "cry",
+        "weep aloud for",
+        "bewail"
+      ],
+      "verb_forms": {
+        "present": "âı˘óñ(!)rı, εr˘óñīn (óñĩ, óñíā⸗); fut. âı˘bóñ(!)rı; perf. âı˘óñkorı"
+      },
+      "usage_examples": [
+        {
+          "nubian": "diέlg˘oñóskoran",
+          "english": "they have bewailed the deceased."
+        }
+      ],
+      "etymology": "onom., extension of ó sing §2895",
+      "arabic_translation": "يبكي / ينوح",
+      "ipa": "/oːɲ/",
+      "categories": [
+        "emotion",
+        "human actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 180
+    },
+    {
+      "headword": "óñar˘",
+      "headword_simple": "oñar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2200ff."
+      ],
+      "english": [
+        "weeping aloud"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 180
+    },
+    {
+      "headword": "oñíd˘",
+      "headword_simple": "oñid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2256ff."
+      ],
+      "english": [
+        "weeping aloud"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 180
+    },
+    {
+      "headword": "oñ-kā˘",
+      "headword_simple": "oñ-kaa",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2384"
+      ],
+      "english": [
+        "house of wailing",
+        "house of a recently dead person, where the mourners assemble"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "oñkār˘ắgran",
+          "english": "they are in the house of wailing."
+        }
+      ],
+      "arabic_translation": "بيت العزاء / بيت النواح",
+      "categories": [
+        "culture",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 180
+    },
+    {
+      "headword": "oñ-kátt(ı)˘",
+      "headword_simple": "oñ-katti",
+      "pos": "adj., n.",
+      "english": [
+        "weeping aloud",
+        "wailing",
+        "mourner"
+      ],
+      "object_form": "-tıgı˘",
+      "plural_form": "-tınč(ı)˘",
+      "usage_examples": [],
+      "etymology": "[§§2534, 2535b]",
+      "categories": [
+        "people",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 180
+    },
+    {
+      "headword": "óñ-mıssɛ",
+      "headword_simple": "on-misse",
+      "pos": "n.",
+      "english": [
+        "tear",
+        "tear-drop"
+      ],
+      "verb_forms": {
+        "present": "óñ-mıssɛ-sɛg˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "oñmısséñč(ı)˘",
+          "english": "tears (plural)"
+        }
+      ],
+      "ipa": "/oɲ.misse/",
+      "categories": [
+        "Anatomy",
+        "Body Parts"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "óñ-bŭ-",
+      "headword_simple": "on-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in the state or condition of being wept aloud for",
+        "be bewailed"
+      ],
+      "verb_forms": {
+        "present": "óñ-bŭ-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "díɛl˘óñbūn⸗",
+          "english": "a (the) dead person is being bewailed."
+        }
+      ],
+      "categories": [
+        "Rituals",
+        "Loss"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "oñɛd-ág-",
+      "headword_simple": "oñed-ag",
+      "pos": "v.i. and t.",
+      "english": [
+        "be in the situation of having wept aloud for",
+        "bewail"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "diélg˘oñɛdágran⸗",
+          "english": "they have bewailed the deceased."
+        }
+      ],
+      "categories": [
+        "Rituals",
+        "Loss"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "óñ-kattı-",
+      "headword_simple": "on-katti",
+      "pos": "v.p.",
+      "english": [
+        "be wept aloud for"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "díɛl˘óñkattın⸗",
+          "english": "a (the) dead person is bewailed."
+        }
+      ],
+      "categories": [
+        "Loss"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "óngo",
+      "headword_simple": "ongo",
+      "pos": "n.",
+      "english": [
+        "south"
+      ],
+      "verb_forms": {
+        "present": "ongóg˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íŋk˘óŋgōn⸗",
+          "english": "in this direction is south."
+        },
+        {
+          "nubian": "óŋgŏr˘ágran⸗",
+          "english": "they live in the south."
+        }
+      ],
+      "arabic_translation": "جنوب",
+      "categories": [
+        "Geography",
+        "Directions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "ongón-d(ı)˘",
+      "headword_simple": "ongon-di",
+      "pos": "adj.",
+      "english": [
+        "southern"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dérib˘ongóndıgɛn˘nókkoran⸗",
+          "english": "they went by the southern track."
+        }
+      ],
+      "categories": [
+        "Geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "óng-an-",
+      "headword_simple": "ong-an",
+      "pos": "v.i.",
+      "english": [
+        "go to the south",
+        "go southwards"
+      ],
+      "verb_forms": {
+        "present": "âı˘óngandı⸗"
+      },
+      "categories": [
+        "Movement",
+        "Geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "ongōgı̊r-nóg",
+      "headword_simple": "ongogir-nog",
+      "pos": "v.i.",
+      "english": [
+        "go southwards"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ongōgı̊rnógran⸗",
+          "english": "they go southwards."
+        },
+        {
+          "nubian": "N. báŋganč˘ongōkırnókkoran, dıgríñčı-taran⸗",
+          "english": "the locusts went southwards, they are numerous."
+        }
+      ],
+      "categories": [
+        "Movement",
+        "Geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "ór˘",
+      "headword_simple": "or",
+      "pos": "n.",
+      "english": [
+        "king"
+      ],
+      "verb_forms": {
+        "present": "órk(ı)˘, -kı˘"
+      },
+      "usage_examples": [],
+      "arabic_translation": "ملك",
+      "categories": [
+        "Royalty",
+        "Titles"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "órn-d(ı)˘",
+      "headword_simple": "orn-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the (a) king",
+        "royal"
+      ],
+      "categories": [
+        "Royalty"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "orwın-d(ı)˘",
+      "headword_simple": "orwin-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to kings",
+        "royal"
+      ],
+      "categories": [
+        "Royalty"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "órıg",
+      "headword_simple": "orig",
+      "pos": "v.i.",
+      "english": [
+        "get hungry"
+      ],
+      "verb_forms": {
+        "present": "âı˘órıg(ı)rı⸗, ɛr˘ór(ı)gın⸗ (-gī⸗, -gí⸗); fut. âı˘bórıg(ı)rı⸗; perf. âı˘órıgkorı⸗ (-íkko-). imperat. órık! subj. past âı˘órıgsı⸗ (-ıksı, -su). part. pres. ór(ı)gıl˘; past ór(ı)gɛl˘"
+      },
+      "arabic_translation": "جاع",
+      "categories": [
+        "Physical States",
+        "Verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "or(ı)gíd˘",
+      "headword_simple": "origid",
+      "pos": "n.",
+      "english": [
+        "hunger"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âı˘órgıd˘árın⸗",
+          "english": "I am hungry."
+        },
+        {
+          "nubian": "éssın˘orgíd˘ (órgıd˘)",
+          "english": "thirst."
+        }
+      ],
+      "arabic_translation": "جوع",
+      "categories": [
+        "Physical States"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "órıg-ág-",
+      "headword_simple": "orig-ag",
+      "pos": "v.i.",
+      "english": [
+        "sit (be, etc.) hungry"
+      ],
+      "categories": [
+        "Physical States"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "órıg-bŭ-",
+      "headword_simple": "orig-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a hungry state or condition"
+      ],
+      "categories": [
+        "Physical States"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "orıgíng-ır",
+      "headword_simple": "origing-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to get hungry"
+      ],
+      "categories": [
+        "Physical States",
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 180
+    },
+    {
+      "headword": "órĭǧ",
+      "headword_simple": "oriǧ",
+      "pos": "v.t., v.i.",
+      "english": [
+        "tear up",
+        "tear to pieces",
+        "get torn up"
+      ],
+      "verb_forms": {
+        "present": "âi˘órĭǧ(i)ri, er˘órĭǧin (-ǧi, -ǧí); fut. âi˘bórĭǧ(i)ri; perf. âi˘órĭǧkori (-íčk-). imperat. órĭč!"
+      },
+      "arabic_translation": "يمزق / يتمزق",
+      "ipa": "/ɔ́rɪɟ/",
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "órĭǧar",
+      "headword_simple": "oriǧar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§2256ff."
+      ],
+      "english": [
+        "tearing up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "órĭǧíd",
+          "english": "variants of tearing up"
+        }
+      ],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "órĭǧ-an",
+      "headword_simple": "oriǧ-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to tear up",
+        "let tear up"
+      ],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "órĭǧ-bū-",
+      "headword_simple": "oriǧ-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a torn up state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wárag˘órĭǧbūn",
+          "english": "the paper is (has been) torn up."
+        }
+      ],
+      "categories": [
+        "States"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "orĭǧed-áǧ-",
+      "headword_simple": "oriǧed-aǧ",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having torn up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "warákk˘orĭǧedáǧin",
+          "english": "(s)he has torn the paper up."
+        }
+      ],
+      "categories": [
+        "States"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "orĭǧing-ir",
+      "headword_simple": "oriǧing-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to tear up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "N. -ŋkır",
+          "english": "Nobiin variant"
+        }
+      ],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "órĭǧ-kattı-",
+      "headword_simple": "oriǧ-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be torn up"
+      ],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "orṓfɛ",
+      "headword_simple": "oroofe",
+      "pos": "v.i.",
+      "english": [
+        "become cold",
+        "grow cold",
+        "cool"
+      ],
+      "verb_forms": {
+        "present": "âi˘orṓfɛri, er˘orṓfɛn (-fέ, -fέ, orṓfέn, orṓfέ, orófέn, orófέ); fut. âi˘borṓfɛri; perf. âi˘oróffegori (N. -ɛko-, -ɛho-)."
+      },
+      "arabic_translation": "يبرد",
+      "ipa": "/orɔːfɛ/",
+      "categories": [
+        "Temperature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "orṓfɛl",
+      "headword_simple": "oroofel",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2524"
+      ],
+      "english": [
+        "cold",
+        "cool"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éss˘orṓfɛlun",
+          "english": "the water is cold."
+        },
+        {
+          "nubian": "gálo˘digríğı r˘orṓfέl-lēr",
+          "english": "a very cool water-jar."
+        }
+      ],
+      "categories": [
+        "Temperature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "orṓfɛrar",
+      "headword_simple": "orooferar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§2210"
+      ],
+      "english": [
+        "becoming cold"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "orṓfɛríd",
+          "english": "variant noun for becoming cold"
+        }
+      ],
+      "categories": [
+        "Temperature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "orṓfɛl-an-",
+      "headword_simple": "oroofel-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become cold",
+        "cool"
+      ],
+      "categories": [
+        "Temperature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "orṓfɛlam-bū-",
+      "headword_simple": "oroofelam-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§1932a",
+        "§§3949ff."
+      ],
+      "english": [
+        "be in a cooling or cooled state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éss˘orṓfɛlambūn",
+          "english": "the water is getting cooled."
+        }
+      ],
+      "categories": [
+        "States",
+        "Temperature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "orṓfɛlanɛd-áǧ-",
+      "headword_simple": "oroofelanedaǧ",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in a condition of having become cold"
+      ],
+      "categories": [
+        "States",
+        "Temperature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "orṓfɛ-bū-",
+      "headword_simple": "oroofe-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a cold state or condition"
+      ],
+      "verb_forms": {
+        "present": "âi˘orṓfɛbūri, er˘orṓfɛbūn (-fḗ-, -fέ-, -bū͂-, -bū⁚, -bū́⁚); perf. âi˘orṓfɛbúgori (N. -búko-, -búho-)."
+      },
+      "categories": [
+        "States",
+        "Temperature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    },
+    {
+      "headword": "orṓfɛr-eg-áǧ-",
+      "headword_simple": "oroofer-eg-aǧ",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "become cold"
+      ],
+      "categories": [
+        "Temperature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 180
+    }
+  ]
+}

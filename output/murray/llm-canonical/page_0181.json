@@ -1,0 +1,614 @@
+{
+  "book_page_number": 133,
+  "letter_section": "n",
+  "entries": [
+    {
+      "headword": "n%re",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "n%re"
+        },
+        {
+          "dialect": "M",
+          "form": "nure"
+        }
+      ],
+      "english": [
+        "white ant",
+        "termite"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "n%rre",
+          "meaning": "termite"
+        }
+      ],
+      "arabic_translation": "النمل الأبفض",
+      "arabic_script": "نمل أبفض",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nore",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Nure kagar-ir %r-re. = The termites are in the wall."
+    },
+    {
+      "headword": "n%rod",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "n%rod"
+        }
+      ],
+      "english": [
+        "act without haste",
+        "act without effort"
+      ],
+      "usage_examples": [
+        "n%rod-in-g%n āgsum he took his time over it."
+      ],
+      "arabic_translation": "ببطء",
+      "arabic_script": "بطء",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "norod",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "n%rod-in-g%n āgsum. = He took his time over it."
+    },
+    {
+      "headword": "noro-j",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "noro-j"
+        }
+      ],
+      "english": [
+        "millstone"
+      ],
+      "arabic_translation": "ؤؤ",
+      "arabic_script": "ؤؤ",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "noroj",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "root": "nur",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Noroj-la nor-ti gir-re. = Grind the meal on the millstone."
+    },
+    {
+      "headword": "nos-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nos-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "noš-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "došē-bū"
+        }
+      ],
+      "english": [
+        "itch"
+      ],
+      "arabic_translation": "آ",
+      "arabic_script": "آ",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nosee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ai nos-ē-ri. = I feel an itch."
+    },
+    {
+      "headword": "nosō",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nosō",
+          "plural": "nosō-rī"
+        },
+        {
+          "dialect": "KD",
+          "form": "nossō"
+        },
+        {
+          "dialect": "M",
+          "form": "nasi"
+        },
+        {
+          "dialect": "M",
+          "form": "nassi"
+        }
+      ],
+      "english": [
+        "long",
+        "high"
+      ],
+      "arabic_translation": "رء",
+      "arabic_script": "رء",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nosoo",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Id nosō ēn kō-n-ir. = The long man is in the field."
+    },
+    {
+      "headword": "nōwi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nōwi"
+        },
+        {
+          "dialect": "M",
+          "form": "nŁi"
+        }
+      ],
+      "english": [
+        "stale lard",
+        "butter"
+      ],
+      "arabic_translation": "آ",
+      "arabic_script": "آ",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nowi",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Nōwi gader ēn. = The lard is stale."
+    },
+    {
+      "headword": "nowir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nowir"
+        }
+      ],
+      "english": [
+        "shine"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "nobir",
+          "meaning": "shine"
+        }
+      ],
+      "arabic_translation": "ر",
+      "arabic_script": "ر",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nowir",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Wišē nowir-re. = The star is shining."
+    },
+    {
+      "headword": "n%ro",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "n%ro"
+        },
+        {
+          "dialect": "M",
+          "form": "n%ra"
+        }
+      ],
+      "english": [
+        "young",
+        "small",
+        "fine",
+        "ground small",
+        "smooth",
+        "soft"
+      ],
+      "variant_forms": [
+        "n%r-ti n%ro",
+        "n%ro-gid",
+        "n%ro-gir"
+      ],
+      "usage_examples": [
+        "n%r-Łd very fine, small.",
+        "iskinte n%ra mouse.",
+        "kāre n%ro young fish, fry.",
+        "bū n%ro-čī young girls.",
+        "affī-čī noro-rī young boys.",
+        "mīsi n%ro-kŀl with half shut eyes.",
+        "ayar n%ro a quiet life.",
+        "n%r-e K., n%r-ēn D. advb. little by little, slowly.",
+        "n%r-in jū walk slowly and carefully."
+      ],
+      "arabic_translation": "ر",
+      "arabic_script": "ر",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "noro",
+      "categories": [
+        "nature",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kāre n%ro-kō. = There is a young fish."
+    },
+    {
+      "headword": "nor-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "nor-ti"
+        }
+      ],
+      "english": [
+        "meal"
+      ],
+      "arabic_translation": "آ",
+      "arabic_script": "آ",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "norti",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "nur",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Nor-ti n%ro ēn. = The meal is fine."
+    },
+    {
+      "headword": "nū d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nū d"
+        },
+        {
+          "dialect": "M",
+          "form": "nū t"
+        },
+        {
+          "dialect": "K",
+          "form": "nuk"
+        }
+      ],
+      "english": [
+        "ear of corn"
+      ],
+      "arabic_translation": "ر",
+      "arabic_script": "ر",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nuud",
+      "categories": [
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Nū d jū-r-re. = The ear of corn is ripe."
+    },
+    {
+      "headword": "nueri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "nueri"
+        }
+      ],
+      "english": [
+        "drum"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "nakḳāra-t",
+          "meaning": "drum"
+        }
+      ],
+      "arabic_translation": "ء",
+      "arabic_script": "ء",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nueri",
+      "categories": [
+        "music"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Dōud nueri fī-re. = The slave beats the drum."
+    },
+    {
+      "headword": "nugnug",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nugnug"
+        }
+      ],
+      "english": [
+        "grumble"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "nakḳ",
+          "meaning": "grumble"
+        },
+        {
+          "language": "Nilotic",
+          "form": "n%ňogu",
+          "meaning": "grumble"
+        }
+      ],
+      "arabic_translation": "ك",
+      "arabic_script": "ك",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nugnug",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Id nugnug-gir-re. = The man is grumbling."
+    },
+    {
+      "headword": "núgud",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "núgud"
+        },
+        {
+          "dialect": "K",
+          "form": "dugud"
+        },
+        {
+          "dialect": "Dai",
+          "form": "dōud"
+        }
+      ],
+      "english": [
+        "slave",
+        "negro"
+      ],
+      "variant_forms": [
+        "núgud-kanē",
+        "nūgd-an",
+        "nūgd-úrumē"
+      ],
+      "usage_examples": [
+        "núgud-kanē servitude, slavery.",
+        "nūgd-an v.i. become a slave, serve.",
+        "nūgd-úrumē K. fennel."
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ṭúḳur",
+          "meaning": "black (Amharic)"
+        }
+      ],
+      "arabic_translation": "ر",
+      "arabic_script": "ر",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nugud",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "Núgud ēn kō-n-ir ṣaff-re. = The slave works in the field."
+    },
+    {
+      "headword": "nuī-bū",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nuī-bū"
+        },
+        {
+          "dialect": "M",
+          "form": "nuúa-fī"
+        }
+      ],
+      "english": [
+        "swim under water"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "něń",
+          "meaning": "swim"
+        }
+      ],
+      "arabic_translation": "ر ء",
+      "arabic_script": "ر ء",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nuiibuu",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Id aman-ir nuī-bū-re. = The man swims under the water."
+    },
+    {
+      "headword": "nulū",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nulū"
+        },
+        {
+          "dialect": "ON",
+          "form": "nulū"
+        }
+      ],
+      "english": [
+        "white"
+      ],
+      "variant_forms": [
+        "nūlu-wō d",
+        "nulū-kir"
+      ],
+      "usage_examples": [
+        "nūlu-wō d blinding white.",
+        "nulū-kir, nulwa-kir v.t. whiten."
+      ],
+      "arabic_translation": "ر",
+      "arabic_script": "ر",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nuluu",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Id nulū ēn. = The person is white."
+    },
+    {
+      "headword": "num-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "num-ē"
+        }
+      ],
+      "english": [
+        "sweet-scented",
+        "smell",
+        "anoint"
+      ],
+      "variant_forms": [
+        "numē-l",
+        "numē-gir",
+        "numē-bū l"
+      ],
+      "usage_examples": [
+        "numē-l sweet-scented.",
+        "numē-gir smell. anoint.",
+        "numē-bū l anointed."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "namm",
+          "meaning": "smell"
+        }
+      ],
+      "arabic_translation": "م",
+      "arabic_script": "م",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "numee",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Tawal-li num-ē-gir-re. = He anoints the head."
+    },
+    {
+      "headword": "nūne",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nūne"
+        },
+        {
+          "dialect": "K",
+          "form": "nū nē"
+        }
+      ],
+      "english": [
+        "shade",
+        "shadow"
+      ],
+      "variant_forms": [
+        "nū nē-kińir"
+      ],
+      "usage_examples": [
+        "nū nē-kińir shadeless."
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "nū r",
+          "meaning": "shade"
+        }
+      ],
+      "arabic_translation": "آ",
+      "arabic_script": "آ",
+      "ipa": "/ɑʀɑɑn/",
+      "simple_roman": "nuune",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Kaga-n nūne-lo āg-gē-re. = Sit in the shadow of the wall."
+    }
+  ],
+  "extraction_notes": "Page 133 covers words starting with 'n', notably 'noro' (young/small) and its many derivations, 'nugud' (slave), and 'nulu' (white). The entries include variations across Kenzi, Mahas, and Dongola dialects, with some references to Old Nubian (O.N.). Diacritics such as the slashed 'o' (%) and macron (ā) were standardized in the simple_roman field."
+}

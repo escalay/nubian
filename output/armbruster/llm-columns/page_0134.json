@@ -1,0 +1,1119 @@
+{
+  "page_number": 134,
+  "total_entries": 44,
+  "entries": [
+    {
+      "headword": "kal-ε-má-",
+      "headword_simple": "kal-e-ma",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to eat"
+      ],
+      "verb_forms": {
+        "present": "kal-ε-má-"
+      },
+      "usage_examples": [],
+      "arabic_translation": "يعجز عن الأكل",
+      "ipa": "/kalɛmaː/",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kall-ε-nóg",
+      "headword_simple": "kall-e-nog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to eat"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "يذهب ليأكل",
+      "ipa": "/kalːɛnoɡ/",
+      "categories": [
+        "movement",
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kall-ε-nóg-bū-",
+      "headword_simple": "kall-e-nog-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to eat"
+      ],
+      "arabic_translation": "في طريقه للأكل",
+      "ipa": "/kalːɛnoɡbuː/",
+      "categories": [
+        "movement",
+        "actions",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kall-ε-tá",
+      "headword_simple": "kall-e-ta",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4060ff."
+      ],
+      "english": [
+        "come to eat"
+      ],
+      "arabic_translation": "يأتي ليأكل",
+      "ipa": "/kalːɛtaː/",
+      "categories": [
+        "movement",
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kalεd-ág-",
+      "headword_simple": "kaled-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the condition of having eaten"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mállek˘kalεdágran˘",
+          "english": "they have eaten it all"
+        }
+      ],
+      "ipa": "/kalɛdaːɡ/",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kalg-ídd(i)",
+      "headword_simple": "kalg-iddi",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3725"
+      ],
+      "english": [
+        "cause or allow to eat",
+        "feed"
+      ],
+      "verb_forms": {
+        "present": "âı˘kalgíddırı˘",
+        "perfect": "âı˘kalgíddígori˘",
+        "imperative": "kalgíddi!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ar˘tírgı˘kalgíddıríddu˘",
+          "english": "we feed them"
+        },
+        {
+          "nubian": "ter˘tírgı˘kalgíddırırın˘",
+          "english": "(s)he feeds them"
+        }
+      ],
+      "arabic_translation": "يطعم",
+      "ipa": "/kalɡidːi/",
+      "categories": [
+        "actions",
+        "consumption"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kalgíddar-",
+      "headword_simple": "kalgiddar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§2212"
+      ],
+      "english": [
+        "causing or allowing to eat",
+        "feeding"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "إطعام",
+      "ipa": "/kalɡidːar/",
+      "categories": [
+        "actions",
+        "consumption"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kalgídd-an",
+      "headword_simple": "kalgidd-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "§3904"
+      ],
+      "english": [
+        "tell to feed",
+        "let feed"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álıh˘hánuk˘kalgíddandi˘",
+          "english": "I'll tell Ali to feed the donkey"
+        }
+      ],
+      "ipa": "/kalɡidːan/",
+      "categories": [
+        "actions",
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kalgıddır-εg-ág-",
+      "headword_simple": "kalgiddir-eg-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to feed"
+      ],
+      "ipa": "/kalɡidːirɛɡaːɡ/",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kalgıdd-ε-dól-",
+      "headword_simple": "kalgidd-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4025",
+        "§4033"
+      ],
+      "english": [
+        "be about to feed"
+      ],
+      "ipa": "/kalɡidːɛdol/",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kalgıddır-ε-ǧú-bū-",
+      "headword_simple": "kalgiddir-e-gu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to feed"
+      ],
+      "ipa": "/kalɡidːirɛɟuːbuː/",
+      "categories": [
+        "movement",
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kalgıdd-ε-má-",
+      "headword_simple": "kalgidd-e-ma",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4039",
+        "§4046"
+      ],
+      "english": [
+        "become unable to feed"
+      ],
+      "ipa": "/kalɡidːɛmaː/",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kalgıddır-ε-nóg-bū-",
+      "headword_simple": "kalgiddir-e-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4858"
+      ],
+      "english": [
+        "be on one's way (going) to feed"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tíŋ˘káǧlık˘kalgıddırεnógbūran˘",
+          "english": "they are going to feed their horses"
+        }
+      ],
+      "ipa": "/kalɡidːirɛnoɡbuː/",
+      "categories": [
+        "movement",
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kalgıddır-ε-tá",
+      "headword_simple": "kalgiddir-e-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060ff."
+      ],
+      "english": [
+        "come to feed"
+      ],
+      "ipa": "/kalɡidːirɛtaː/",
+      "categories": [
+        "movement",
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kál-kattı-",
+      "headword_simple": "kal-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be eaten"
+      ],
+      "arabic_translation": "يؤكل",
+      "ipa": "/kalkatːi/",
+      "categories": [
+        "passive",
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kálkattar˘",
+      "headword_simple": "kalkattar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§2213"
+      ],
+      "english": [
+        "being eaten"
+      ],
+      "ipa": "/kalkatːar/",
+      "categories": [
+        "passive",
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kákattı-bū-",
+      "headword_simple": "kalkatti-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4105"
+      ],
+      "english": [
+        "be in an eaten state or condition"
+      ],
+      "ipa": "/kalkatːibuː/",
+      "categories": [
+        "passive",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kal-ní",
+      "headword_simple": "kal-ni",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "drink while eating",
+        "eat and drink"
+      ],
+      "verb_forms": {
+        "imperative": "kalní!, pl. kalníwε!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tır˘kalnírá˘",
+          "english": "they eat and drink"
+        }
+      ],
+      "arabic_translation": "يأكل ويشرب",
+      "ipa": "/kalniː/",
+      "categories": [
+        "actions",
+        "consumption"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kal-ní-an",
+      "headword_simple": "kal-ni-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3905"
+      ],
+      "english": [
+        "tell to eat and drink",
+        "let eat and drink"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kalnífá˘",
+          "english": "tell him (her) to eat and drink (let it eat and drink)"
+        }
+      ],
+      "ipa": "/kalniːan/",
+      "categories": [
+        "actions",
+        "speech",
+        "consumption"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 134
+    },
+    {
+      "headword": "kal-ni-baññ-ō-bán",
+      "headword_simple": "kal-ni-baññ-o-ban",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3840",
+        "RN",
+        "§423"
+      ],
+      "english": [
+        "eat, drink, talk, sing and dance"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bĭkalnībaññōbándan˘",
+          "english": "they will eat, drink, talk, sing and dance."
+        }
+      ],
+      "categories": [
+        "actions",
+        "social life"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kalos-ág",
+      "headword_simple": "kalos-ag",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "squat (sit) after eating",
+        "remain squatting (sit on) after a meal"
+      ],
+      "verb_forms": {
+        "present": "-osgág, -ozg-, -ogg-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "posture",
+        "eating"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kálos-an",
+      "headword_simple": "kalos-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to eat",
+        "let eat"
+      ],
+      "categories": [
+        "commands"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kalos-tég",
+      "headword_simple": "kalos-teg",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§714",
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "squat (sit) after eating",
+        "remain squatting (sit on) after a meal"
+      ],
+      "verb_forms": {
+        "present": "-ottég, -osgĭtég, -ozgĭ-, -oggĭ-"
+      },
+      "categories": [
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kállɛ˘",
+      "headword_simple": "kalle",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c"
+      ],
+      "english": [
+        "dropping(s)"
+      ],
+      "object_form": "-lɛg˘",
+      "usage_examples": [
+        {
+          "nubian": "bértĭŋ˘kállɛ˘",
+          "english": "goat’s droppings."
+        },
+        {
+          "nubian": "bértĭnčĭŋ˘kállɛ˘",
+          "english": "goats’ droppings."
+        },
+        {
+          "nubian": "ɛgén˘kállɛ˘",
+          "english": "sheep’s droppings."
+        },
+        {
+          "nubian": "égɛdĭŋ˘kállɛ˘",
+          "english": "sheep’s (pl.) droppings."
+        },
+        {
+          "nubian": "úrtĭŋ˘kállɛ˘ and úrtĭnčĭŋ˘kállɛ˘",
+          "english": "goat or sheep droppings."
+        }
+      ],
+      "etymology": "[< √kál- *round* (§4543) + -l˘ det. or part (§§4558-9) + -ɛ˘ of n. ess., so *that that is round* §2234β]",
+      "categories": [
+        "nature",
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kállĭ",
+      "headword_simple": "kalli",
+      "english": [
+        "I eat"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kállĭ I eat s.v. kál.",
+          "english": "I eat (see entry under kál)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "káll(ĭ)",
+      "headword_simple": "kalli",
+      "pos": "v.t.",
+      "english": [
+        "push",
+        "press (oneself, one’s hand) against"
+      ],
+      "verb_forms": {
+        "present": "aî˘kállĭrĭ˘, ɛr˘kállĭn˘ (-lĭr˘, -lĭ˘)",
+        "perfect": "aî˘kállĭgorĭ˘ (N. -ĭko-, -ĭho-)",
+        "imperative": "kállĭ!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "túrug˘kobíttĭ˘kállĭn˘",
+          "english": "the wind presses against the door."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kállar˘",
+      "headword_simple": "kallar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "pushing"
+      ],
+      "verb_forms": {
+        "present": "-lår˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kallíd˘",
+      "headword_simple": "kallid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "pushing"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kallĭdk-ĭr-káll(ĭ)",
+      "headword_simple": "kallidk-ir-kalli",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§716",
+        "§4156"
+      ],
+      "english": [
+        "push much",
+        "push heavily",
+        "give a powerful push to"
+      ],
+      "verb_forms": {
+        "present": "-ĭtkĭr-, -ĭttĭr-"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "káll-an",
+      "headword_simple": "kall-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to push",
+        "let push"
+      ],
+      "categories": [
+        "commands"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kállĭ-bŭ-",
+      "headword_simple": "kalli-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a pushed state or condition"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kallɛd-ág-",
+      "headword_simple": "kalled-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having pushed"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kállĭ-kattĭ-",
+      "headword_simple": "kalli-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be pushed"
+      ],
+      "categories": [
+        "passive verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kallĭ-kus-os-tó",
+      "headword_simple": "kalli-kus-os-to",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§714",
+        "§4189",
+        "§4190"
+      ],
+      "english": [
+        "enter after opening by pushing"
+      ],
+      "verb_forms": {
+        "present": "-ottó, -osgĭtó, -ozgĭ-, -oggĭ-",
+        "imperative": "kallĭkusostól!, -ottó!, -óstó!, -ótto! (§1958), -osgĭtó!, -ósgĭto!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kobíttĭ˘kallĭkusottógoran˘",
+          "english": "pushing the door open they came (went) in."
+        }
+      ],
+      "categories": [
+        "actions",
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kallĭ-nál",
+      "headword_simple": "kalli-nal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε"
+      ],
+      "english": [
+        "see by pushing"
+      ],
+      "verb_forms": {
+        "imperative": "kallĭnáll and -˘u (§1871)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kobídkĭ˘tɛr-oŋ˘kóbbūgĭŋ˘kallĭnal˘",
+          "english": "see by pushing it whether the door is shut."
+        }
+      ],
+      "categories": [
+        "actions",
+        "perception"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kallĭfέ",
+      "headword_simple": "kallife",
+      "pos": "v.t.",
+      "english": [
+        "charge",
+        "command",
+        "enjoin",
+        "bid",
+        "order",
+        "direct",
+        "cost"
+      ],
+      "verb_forms": {
+        "present": "aî˘kallĭférĭ˘",
+        "perfect": "aî˘kallĭfégorĭ˘ (N. -έko-, -έho-)",
+        "imperative": "kallĭfέ!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "X. ɛr˘mén˘nókkó? Y. tɛr˘aîgĭ˘kɛllĭfégon˘",
+          "english": "X. Why did you go? Y. (S)he ordered me (to)."
+        }
+      ],
+      "etymology": "[< imperat. or imperf. stem of كلّف id. + -έ §3635]",
+      "arabic_translation": "to charge, to cost",
+      "arabic_script": "كلّف",
+      "categories": [
+        "commands",
+        "commerce"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 134
+    },
+    {
+      "headword": "kálo˘",
+      "headword_simple": "kalo",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2308"
+      ],
+      "english": [
+        "bearing",
+        "half-socket",
+        "half-collar in water-wheel (kóle˘)"
+      ],
+      "object_form": "-log˘",
+      "plural_form": "-lonč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "áren˘kálo˘",
+          "english": "inner bearing, where river end of horizontal axle (tốre˘) turns, resting on εssıkắg"
+        },
+        {
+          "nubian": "bóččıŋ˘kálo˘",
+          "english": "outer bearing on which shoreward end of horizontal axle turns; it is a small half-socket or half-collar, fixed on end of téwre˘ near vertical cog-wheel (árgaden˘ tṓd)"
+        },
+        {
+          "nubian": "tṓre˘kálor˘tōróskon?",
+          "english": "the horizontal axle has gone into the bearing."
+        },
+        {
+          "nubian": "tṓre˘bóččıŋ˘kálórtōŋ˘kutteróskon?",
+          "english": "the horizontal axle has come (down) off the outer bearing."
+        }
+      ],
+      "arabic_translation": "حامل (في الساقية)",
+      "categories": [
+        "mechanics",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 134
+    },
+    {
+      "headword": "kám˘",
+      "headword_simple": "kam",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2391",
+        "§§816-31",
+        "§2433"
+      ],
+      "english": [
+        "camel"
+      ],
+      "object_form": "kámg(ı)˘, -gi˘",
+      "plural_form": "kámlı˘ and kámi˘",
+      "usage_examples": [
+        {
+          "nubian": "kámm˘dilt(ı)˘ and kám˘dilt(ı)˘",
+          "english": "the camel's coat."
+        },
+        {
+          "nubian": "kám˘gḗr",
+          "english": "the camel's back."
+        },
+        {
+          "nubian": "kám˘hóss(ı)˘ and kám˘túr",
+          "english": "camel's dung."
+        },
+        {
+          "nubian": "kám˘míss(ı)˘",
+          "english": "the camel's eye(s) (§4696a)."
+        },
+        {
+          "nubian": "kámn˘óss(ı)˘",
+          "english": "the camel's leg(s) (§4696a); foot, feet."
+        },
+        {
+          "nubian": "kám˘tú˘",
+          "english": "the camel's belly."
+        },
+        {
+          "nubian": "kámlıg˘íwıl",
+          "english": "camel herdsman."
+        },
+        {
+          "nubian": "górṇ˘kám and órṇ˘kám",
+          "english": "large ant."
+        }
+      ],
+      "etymology": "[< Beḍ. kam id. pl. §2391]",
+      "arabic_translation": "جمل",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 134
+    },
+    {
+      "headword": "kam-kárr(i)˘",
+      "headword_simple": "kam-karri",
+      "pos": "n.",
+      "english": [
+        "she-camel"
+      ],
+      "arabic_translation": "ناقة",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 134
+    },
+    {
+      "headword": "kamn-ár˘",
+      "headword_simple": "kamn-ar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4810",
+        "§4817"
+      ],
+      "english": [
+        "Kimnar (a village on the right bank of the Nile, east of centre of Argo Island)"
+      ],
+      "object_form": "-ǎrk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "kamnárrō˘massınčídıb˘báññıran",
+          "english": "at Kamnar they talk Máhasi."
+        },
+        {
+          "nubian": "úrdır˘kamnárkı˘kamınnárk˘erán",
+          "english": "at El-Ordi they call Kamnar Kaminnár."
+        }
+      ],
+      "arabic_translation": "دمنار (قرية)",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 134
+    },
+    {
+      "headword": "kam-tṓd˘",
+      "headword_simple": "kam-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2366",
+        "§2462"
+      ],
+      "english": [
+        "young camel"
+      ],
+      "object_form": "-tṓdk(ı)˘, -tṓtk(ı)˘, -tṓkk(ı)˘, -tṓtt(ı)˘, -ki˘, -ti˘",
+      "plural_form": "kámtōnı˘",
+      "usage_examples": [
+        {
+          "nubian": "kamtṓdun?",
+          "english": "it's a young camel."
+        }
+      ],
+      "arabic_translation": "قعود (جمل صغير)",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 134
+    },
+    {
+      "headword": "kám-tod˘",
+      "headword_simple": "kam-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2369",
+        "§2462"
+      ],
+      "english": [
+        "rather poor camel",
+        "indifferent specimen of camel"
+      ],
+      "object_form": "kámtŏdk(ı)˘, -tŏtk(ı)˘, -tŏkk(ı)˘, -tŏtt(ı)˘, -ki˘, -ti˘",
+      "plural_form": "kámtonı˘",
+      "usage_examples": [
+        {
+          "nubian": "kámtodun?",
+          "english": "it's a (rather poor) camel."
+        }
+      ],
+      "arabic_translation": "جمل رديء",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 134
+    },
+    {
+      "headword": "kám-d(ı)˘",
+      "headword_simple": "kam-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the camel",
+        "camel's"
+      ],
+      "arabic_translation": "خاص بالجمال",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 134
+    },
+    {
+      "headword": "kámıl˘",
+      "headword_simple": "kamil",
+      "pos": "adj.",
+      "english": [
+        "complete",
+        "whole",
+        "perfect"
+      ],
+      "etymology": "[< كَامِل Ar. id.]",
+      "arabic_translation": "كامل",
+      "arabic_script": "كامل",
+      "categories": [
+        "quality"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 134
+    }
+  ]
+}

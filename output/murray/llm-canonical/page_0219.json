@@ -1,0 +1,689 @@
+{
+  "book_page_number": 171,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "túltal-ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "túltal-ō"
+        }
+      ],
+      "english": [
+        "sling"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "thulthul",
+          "meaning": "destruction"
+        }
+      ],
+      "arabic_translation": "مقلاع",
+      "arabic_script": "مقلاع",
+      "ipa": "/ˈtul.tal.oː/",
+      "simple_roman": "tultaloo",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "túltal-ō-ka dumm-ir. = Grab the sling."
+    },
+    {
+      "headword": "tul-ūni",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tul-ūni"
+        },
+        {
+          "dialect": "D",
+          "form": "tul-uñí"
+        },
+        {
+          "dialect": "K",
+          "form": "tu-n uñí"
+        }
+      ],
+      "english": [
+        "cow's dung"
+      ],
+      "arabic_translation": "روث البقر",
+      "arabic_script": "روث البقر",
+      "ipa": "/tul.ˈuː.ni/",
+      "simple_roman": "tuluuni",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "root": "tu-r",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tul-ūni-ga berr-ir. = Spread the cow dung."
+    },
+    {
+      "headword": "tuma",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tuma"
+        }
+      ],
+      "english": [
+        "all"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "tm",
+          "meaning": "all"
+        }
+      ],
+      "arabic_translation": "كل",
+      "arabic_script": "كل",
+      "ipa": "/ˈtu.ma/",
+      "simple_roman": "tuma",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tuma-ga tōg-ir. = Call them all."
+    },
+    {
+      "headword": "tūmat",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tūmat"
+        }
+      ],
+      "english": [
+        "half-grown"
+      ],
+      "arabic_translation": "نصف ناضج",
+      "arabic_script": "نصف ناضج",
+      "ipa": "/ˈtuː.mat/",
+      "simple_roman": "tuumat",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tumbāk",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tumbāk"
+        },
+        {
+          "dialect": "D",
+          "form": "timbe"
+        },
+        {
+          "dialect": "D",
+          "form": "tumbe"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tabe"
+        }
+      ],
+      "english": [
+        "tobacco"
+      ],
+      "variant_forms": [
+        "tabe-di pipe"
+      ],
+      "arabic_translation": "تبغ",
+      "arabic_script": "تبغ",
+      "simple_roman": "tumbaak",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Turkish",
+      "is_archaic": false
+    },
+    {
+      "headword": "tumbuñgul",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tumbuñgul"
+        }
+      ],
+      "english": [
+        "thin air"
+      ],
+      "variant_forms": [
+        "tumbuñgúl-ir"
+      ],
+      "usage_examples": [
+        "in tumbuñgúl-ir tor-óssum = he vanished into thin air."
+      ],
+      "arabic_translation": "هباء",
+      "arabic_script": "هباء",
+      "simple_roman": "tumbunyagul",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tunó",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tunó"
+        }
+      ],
+      "english": [
+        "afternoon"
+      ],
+      "variant_forms": [
+        "tunōwía the sixth watch 2–6 p.m.",
+        "tunó-n ártē patch of afternoon shade"
+      ],
+      "arabic_translation": "بعد الظهر",
+      "arabic_script": "بعد الظهر",
+      "ipa": "/tu.ˈno/",
+      "simple_roman": "tuno",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tunó-n ártē-n tog-ō. = Let's sit in the afternoon shade."
+    },
+    {
+      "headword": "tuñg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "tuñg"
+        }
+      ],
+      "english": [
+        "card",
+        "tease cotton with a bow"
+      ],
+      "variant_forms": [
+        "tuñg-ir bow",
+        "tuñg-ūr bow"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "dāgán",
+          "meaning": "Amharic"
+        },
+        {
+          "language": "Hamitic",
+          "form": "dagan",
+          "meaning": "Agaw"
+        },
+        {
+          "language": "Nilotic",
+          "form": "dañ",
+          "meaning": "Dinka"
+        }
+      ],
+      "arabic_translation": "ندف القطن",
+      "arabic_script": "ندف القطن",
+      "ipa": "/tuŋ/",
+      "simple_roman": "tung",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tuñg-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tuñg-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "tuñgě"
+        },
+        {
+          "dialect": "K",
+          "form": "túñg-ur"
+        }
+      ],
+      "english": [
+        "electric catfish"
+      ],
+      "arabic_translation": "الرعاش",
+      "arabic_script": "الرعاش",
+      "ipa": "/ˈtuŋ.eː/",
+      "simple_roman": "tungee",
+      "categories": [
+        "animal",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tuñšer",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "tuñšer"
+        }
+      ],
+      "english": [
+        "body"
+      ],
+      "usage_examples": [
+        "tuñšer kwajǔ = body"
+      ],
+      "arabic_translation": "جسم",
+      "arabic_script": "جسم",
+      "simple_roman": "tunsher",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tuñu",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tuñu"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tongo-ra"
+        }
+      ],
+      "english": [
+        "behind",
+        "after"
+      ],
+      "arabic_translation": "خلف",
+      "arabic_script": "خلف",
+      "ipa": "/ˈtu.ŋu/",
+      "simple_roman": "tungu",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tuñ",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tuñ"
+        }
+      ],
+      "english": [
+        "small",
+        "little"
+      ],
+      "arabic_translation": "صغير",
+      "arabic_script": "صغير",
+      "ipa": "/tuŋ/",
+      "simple_roman": "tung",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tod tuñ-ga tak-ō. = Pick up the small child."
+    },
+    {
+      "headword": "tuñ",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tuñ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ṭul"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ṭuñ"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "tuñu"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tuma"
+        }
+      ],
+      "english": [
+        "all",
+        "entirely"
+      ],
+      "variant_forms": [
+        "tur-du entirely"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tung",
+          "meaning": "Latta altogether"
+        }
+      ],
+      "arabic_translation": "جميعاً",
+      "arabic_script": "جميعاً",
+      "simple_roman": "tung",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tuñě",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "tuñě"
+        }
+      ],
+      "english": [
+        "buttocks"
+      ],
+      "arabic_translation": "أرداف",
+      "arabic_script": "أرداف",
+      "ipa": "/ˈtu.ŋɛ/",
+      "simple_roman": "tungye",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tuñǔ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "tuñǔ"
+        }
+      ],
+      "english": [
+        "stomach"
+      ],
+      "arabic_translation": "معدة",
+      "arabic_script": "معدة",
+      "ipa": "/ˈtu.ŋu/",
+      "simple_roman": "tungu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tūr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tūr"
+        }
+      ],
+      "english": [
+        "expel",
+        "drive out",
+        "pursue",
+        "persecute"
+      ],
+      "usage_examples": [
+        "ikke inn owól-lo darelī-gi tǔr-ir-san = So they persecuted those that were before you."
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "ter",
+          "meaning": "persecute"
+        },
+        {
+          "language": "Hamitic",
+          "form": "tura",
+          "meaning": "Hausa"
+        }
+      ],
+      "arabic_translation": "طرد",
+      "arabic_script": "طرد",
+      "ipa": "/tuːr/",
+      "simple_roman": "tuur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tu-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tu-r"
+        },
+        {
+          "dialect": "ON",
+          "form": "ṭorei"
+        }
+      ],
+      "english": [
+        "cow"
+      ],
+      "arabic_translation": "بقرة",
+      "arabic_script": "بقرة",
+      "ipa": "/tur/",
+      "simple_roman": "tur",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tūr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "tūr"
+        }
+      ],
+      "english": [
+        "bellows"
+      ],
+      "arabic_translation": "منفاخ",
+      "arabic_script": "منفاخ",
+      "ipa": "/tuːr/",
+      "simple_roman": "tuur",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tūr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tūr"
+        },
+        {
+          "dialect": "K",
+          "form": "tūri"
+        }
+      ],
+      "english": [
+        "evening"
+      ],
+      "usage_examples": [
+        "it tur-ki = to-night"
+      ],
+      "arabic_translation": "مساء",
+      "arabic_script": "مساء",
+      "ipa": "/tuːr/",
+      "simple_roman": "tuur",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "turb",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "turb"
+        },
+        {
+          "dialect": "KD",
+          "form": "turub"
+        }
+      ],
+      "english": [
+        "be at rest",
+        "cease",
+        "sleep"
+      ],
+      "variant_forms": [
+        "turb-ar s. sleep"
+      ],
+      "arabic_translation": "نام",
+      "arabic_script": "نام",
+      "ipa": "/turb/",
+      "simple_roman": "turb",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "turba-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "turba-r"
+        },
+        {
+          "dialect": "M",
+          "form": "torba-r"
+        },
+        {
+          "dialect": "D",
+          "form": "turbā-l"
+        }
+      ],
+      "english": [
+        "peasant"
+      ],
+      "arabic_translation": "فلاح",
+      "arabic_script": "فلاح",
+      "ipa": "/tur.ˈbar/",
+      "simple_roman": "turbar",
+      "categories": [
+        "family",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "turi-n",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "turi-n"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "tuñe"
+        }
+      ],
+      "english": [
+        "backside",
+        "bottom"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ṭuri",
+          "meaning": "Galla dirty"
+        }
+      ],
+      "arabic_translation": "مؤخرة",
+      "arabic_script": "مؤخرة",
+      "ipa": "/tu.ˈrin/",
+      "simple_roman": "turin",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted multiple distinct entries for tūr (expel, cow, bellows, evening) and tuñ (small, all). Loanword status for tumbāk confirmed as Turkish/Arabic source. The root of tul-ūni is identified as tu-r based on cross-references."
+}

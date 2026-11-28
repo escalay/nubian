@@ -1,0 +1,615 @@
+{
+  "book_page_number": 145,
+  "letter_section": "s",
+  "entries": [
+    {
+      "headword": "săm",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "săm"
+        },
+        {
+          "dialect": "KD",
+          "form": "sōw"
+        }
+      ],
+      "english": [
+        "dry up",
+        "wither",
+        "be ashamed"
+      ],
+      "variant_forms": [
+        "sām-ir",
+        "sām-ij",
+        "sama-dē",
+        "samárrōd"
+      ],
+      "usage_examples": [
+        "gīd sama hay."
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "Ge'ez şama",
+          "meaning": "be thirsty"
+        },
+        {
+          "language": "Arabic",
+          "form": "zamā",
+          "meaning": "be withered"
+        }
+      ],
+      "arabic_translation": "jaffa / khajila",
+      "arabic_script": "جف / خجل",
+      "ipa": "/ˈsʌm/",
+      "simple_roman": "sam",
+      "categories": [
+        "nature",
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "aman sōw-ōn. = The water dried up."
+    },
+    {
+      "headword": "sām",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "sām"
+        }
+      ],
+      "english": [
+        "stupefied",
+        "dull",
+        "intoxicated"
+      ],
+      "variant_forms": [
+        "sām-būl",
+        "sām-kir"
+      ],
+      "arabic_translation": "madhhūl / sakrān",
+      "arabic_script": "مذهول / سكران",
+      "ipa": "/ˈsaːm/",
+      "simple_roman": "sam",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter sām-būl-on. = He became intoxicated."
+    },
+    {
+      "headword": "sāmé",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sāmé"
+        },
+        {
+          "dialect": "KD",
+          "form": "sāmē"
+        },
+        {
+          "dialect": "M",
+          "form": "sāmē"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "sama"
+        }
+      ],
+      "english": [
+        "beard",
+        "chin"
+      ],
+      "variant_forms": [
+        "sām-il",
+        "sama-n dēlū",
+        "selman-dé"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. hamo",
+          "meaning": "hair, beard"
+        }
+      ],
+      "arabic_translation": "liḥya / dhaqn",
+      "arabic_script": "لحية / ذقن",
+      "ipa": "/ˈsaː.mɛ/",
+      "simple_roman": "saamee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sāmē-gū bā-r-ī. = I see the beard."
+    },
+    {
+      "headword": "sami",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "sami"
+        }
+      ],
+      "english": [
+        "court",
+        "yard"
+      ],
+      "arabic_translation": "bāḥa / finā’",
+      "arabic_script": "باحة / فناء",
+      "ipa": "/ˈsa.mi/",
+      "simple_roman": "sami",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sami-r ā-g-ī. = I am in the yard."
+    },
+    {
+      "headword": "samt-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "samt-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "sant-ē"
+        },
+        {
+          "dialect": "Dai",
+          "form": "samdé"
+        }
+      ],
+      "english": [
+        "Saturday"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sabt",
+          "meaning": "Saturday"
+        }
+      ],
+      "arabic_translation": "al-sabt",
+      "arabic_script": "السبت",
+      "ipa": "/ˈsam.teː/",
+      "simple_roman": "samtee",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "samt-ē gir sillage. = We travel on Saturday."
+    },
+    {
+      "headword": "sāmūs",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sāmūs"
+        }
+      ],
+      "english": [
+        "fish species",
+        "fish-scale"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian Arabic",
+          "form": "samūs",
+          "meaning": "fish or scale"
+        }
+      ],
+      "arabic_translation": "qushūr al-samak",
+      "arabic_script": "قشور السمك",
+      "ipa": "/ˈsaː.muːs/",
+      "simple_roman": "saamuus",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false,
+      "example_sentence": "kari-n sāmūs-kā dar-ī. = I count the scales of the fish."
+    },
+    {
+      "headword": "sanaj",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sanaj"
+        }
+      ],
+      "english": [
+        "mischievous"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šanaš",
+          "meaning": "mischievous"
+        }
+      ],
+      "arabic_translation": "mushākis",
+      "arabic_script": "مشاكس",
+      "ipa": "/ˈsa.nad͡ʒ/",
+      "simple_roman": "sanaj",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "todd sanaj-on. = The boy is mischievous."
+    },
+    {
+      "headword": "saṅg-ad",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "saṅg-ad"
+        }
+      ],
+      "english": [
+        "presumption"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zuṅg",
+          "meaning": "presumption"
+        }
+      ],
+      "arabic_translation": "iftirāḍ / takhmīn",
+      "arabic_script": "افتراض / تخمين",
+      "ipa": "/ˈsaŋ.ɡad/",
+      "simple_roman": "sang-ad",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sant-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sant-ē"
+        }
+      ],
+      "english": [
+        "flay"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Somali sān",
+          "meaning": "hide"
+        }
+      ],
+      "arabic_translation": "yaslakhu",
+      "arabic_script": "يسلخ",
+      "ipa": "/ˈsan.teː/",
+      "simple_roman": "santee",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sánte",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "sánte"
+        },
+        {
+          "dialect": "KM",
+          "form": "sátte"
+        }
+      ],
+      "english": [
+        "half-pumpkin gourd"
+      ],
+      "arabic_translation": "qar'a",
+      "arabic_script": "قرعة",
+      "ipa": "/ˈsan.te/",
+      "simple_roman": "sante",
+      "categories": [
+        "tool",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sátte-r aman ā-tir-ī. = I put water in the gourd."
+    },
+    {
+      "headword": "sant-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sant-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "satt-ē"
+        }
+      ],
+      "english": [
+        "be silent",
+        "obey"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṣamt",
+          "meaning": "silence"
+        }
+      ],
+      "arabic_translation": "ṣamata / aṭā'a",
+      "arabic_script": "صمت / أطاع",
+      "ipa": "/ˈsan.teː/",
+      "simple_roman": "santee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sárbē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "sárbē"
+        },
+        {
+          "dialect": "M",
+          "form": "sarb-ē"
+        }
+      ],
+      "english": [
+        "finger",
+        "toe"
+      ],
+      "variant_forms": [
+        "éddi-n sarbē",
+        "s. kína",
+        "s. šáhid",
+        "s. dūl",
+        "sarbē mudul"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Kham. ṣafīr",
+          "meaning": "finger"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Barea šelma",
+          "meaning": "finger"
+        }
+      ],
+      "arabic_translation": "iṣba'",
+      "arabic_script": "إصبع",
+      "ipa": "/ˈsaɾ.beː/",
+      "simple_roman": "sarbee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ī-n sárbē cel-ī. = Five fingers."
+    },
+    {
+      "headword": "sarb-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sarb-ē"
+        }
+      ],
+      "english": [
+        "cotton thread",
+        "twine"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sarb",
+          "meaning": "a stitch"
+        }
+      ],
+      "arabic_translation": "khayṭ quṭnī",
+      "arabic_script": "خيط قطني",
+      "ipa": "/ˈsaɾ.beː/",
+      "simple_roman": "sarbee",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sǎrk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sǎrk"
+        },
+        {
+          "dialect": "Dai",
+          "form": "šark"
+        }
+      ],
+      "english": [
+        "fear",
+        "be afraid"
+      ],
+      "variant_forms": [
+        "sǎrk-ar",
+        "sǎrki",
+        "sǎrk-ir"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "ϣⲟⲗϩ",
+          "meaning": "fear"
+        }
+      ],
+      "arabic_translation": "khawf",
+      "arabic_script": "خوف",
+      "ipa": "/ˈsɑɾk/",
+      "simple_roman": "sark",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter sǎrk-u-n. = He is afraid."
+    },
+    {
+      "headword": "sarm",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sarm"
+        }
+      ],
+      "english": [
+        "be chipped"
+      ],
+      "variant_forms": [
+        "sarúm-būl"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṣarm",
+          "meaning": "chip"
+        }
+      ],
+      "arabic_translation": "yanthalimu / yatashaqqaqu",
+      "arabic_script": "ينثلم / يتشقق",
+      "ipa": "/ˈsaɾm/",
+      "simple_roman": "sarm",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kīsib sarm-ēssum. = The dish got chipped."
+    },
+    {
+      "headword": "sarri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "sarri"
+        }
+      ],
+      "english": [
+        "rank",
+        "row"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Somali sarsar",
+          "meaning": "put one over another"
+        },
+        {
+          "language": "Hausa",
+          "form": "zura",
+          "meaning": "arrange in line"
+        }
+      ],
+      "arabic_translation": "ṣaff / rutba",
+      "arabic_script": "صف / رتبة",
+      "ipa": "/ˈsaɾ.ri/",
+      "simple_roman": "sarri",
+      "categories": [
+        "grammar",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sarsar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sarsar"
+        }
+      ],
+      "english": [
+        "grain refuse"
+      ],
+      "usage_examples": [
+        "íu-nan sarsar"
+      ],
+      "arabic_translation": "nukhāla",
+      "arabic_script": "نخالة",
+      "ipa": "/ˈsaɾ.saɾ/",
+      "simple_roman": "sarsar",
+      "categories": [
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "íu-nan sarsar tukk-ir-ī. = I throw away the grain refuse."
+    }
+  ],
+  "extraction_notes": "Entries extracted from page 145. Noted several variations for 'Saturday' and multiple entries for 'sām' with distinct meanings (dry up vs. stupefied). Enriched with Arabic translations relevant to the core meanings."
+}

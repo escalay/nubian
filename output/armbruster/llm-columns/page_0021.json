@@ -1,0 +1,1156 @@
+{
+  "page_number": 21,
+  "total_entries": 51,
+  "entries": [
+    {
+      "headword": "ábkoñ˘",
+      "headword_simple": "abkoñ",
+      "pos": "n.",
+      "english": [
+        "castor-oil plant",
+        "Ricinus communis, Linn."
+      ],
+      "object_form": "abkóñg(i)˘, -gi˘",
+      "verb_forms": {
+        "participle": "ápk-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ábkoñ˘ — ād-déssan-",
+          "english": "castor-oil plant (variant name or relation)"
+        }
+      ],
+      "categories": [
+        "botany",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "ábol˘",
+      "headword_simple": "abol",
+      "pos": "n.",
+      "english": [
+        "steep declivity",
+        "sudden drop in level of ground"
+      ],
+      "object_form": "abólg(i)˘, -gi˘",
+      "plural_form": "ábolı˘",
+      "verb_forms": {
+        "present": "ábon˘tógor˘ (-n˘t- < -ln˘t- § 814; § 5858) (s)he (it) is (they are) under the steep bank."
+      },
+      "usage_examples": [
+        {
+          "nubian": "úrun˘ábol˘",
+          "english": "steep bank of river."
+        },
+        {
+          "nubian": "hórn˘ábol˘",
+          "english": "steep bank of watercourse."
+        },
+        {
+          "nubian": "abóllo˘digíkori˘",
+          "english": "I fell on (over, down) the declivity."
+        }
+      ],
+      "categories": [
+        "topography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "abrahín˘",
+      "headword_simple": "abrahin",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 1290, 1339"
+      ],
+      "english": [
+        "Abraham"
+      ],
+      "object_form": "-íng(i)˘, -gi˘",
+      "etymology": "[أبراهيم id. §§ 1290, 1339]",
+      "arabic_translation": "إبراهيم",
+      "arabic_script": "إِبْرَاهِيم",
+      "categories": [
+        "names"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "ábre˘",
+      "headword_simple": "abre",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2236"
+      ],
+      "english": [
+        "dry fermented-millet-bread"
+      ],
+      "object_form": "ábreg˘, -gi˘",
+      "usage_examples": [
+        {
+          "nubian": "ábrε˘íwirtōn˘âukattın˘",
+          "english": "ábre˘ is made from great millet."
+        }
+      ],
+      "etymology": "[Sudan Ar. أَبْرِي id. § 2236]",
+      "arabic_translation": "ابري",
+      "arabic_script": "أَبْرِي",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "abríš˘",
+      "headword_simple": "abriš",
+      "pos": "n.",
+      "english": [
+        "Abu Rish (on map)",
+        "an island five miles below Débba"
+      ],
+      "object_form": "-íšk(i)˘, -ki˘",
+      "etymology": "[أَبُو رِيش id.]",
+      "arabic_translation": "أبو ريش",
+      "arabic_script": "أَبُو رِيش",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "abšóğ˘",
+      "headword_simple": "abšoğ",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1297"
+      ],
+      "english": [
+        "hedgehog",
+        "porcupine"
+      ],
+      "object_form": "-őgk(i)˘, -ókk(i)˘, -ki˘",
+      "plural_form": "abšóğı˘",
+      "etymology": "[أَبُو شَوْك id. § 1297]",
+      "arabic_translation": "أبو شوك",
+      "arabic_script": "أَبُو شَوْك",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "ábır˘",
+      "headword_simple": "abır",
+      "pos": "postp.",
+      "english": [
+        "alongside (of)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sv. áb",
+          "english": "refer to entry áb"
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "abufátma˘",
+      "headword_simple": "abufatma",
+      "pos": "n.",
+      "english": [
+        "Abu Fatma (on map)",
+        "a domed tomb near Áškán",
+        "linguistic frontier between Dóngola and Máhas"
+      ],
+      "object_form": "-nag˘",
+      "etymology": "[قُبّة near Áškán... أَبُو فَاطِمَة id.]",
+      "arabic_translation": "أبو فاطمة",
+      "arabic_script": "أَبُو فَاطِمَة",
+      "categories": [
+        "geography",
+        "history"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "ábug˘",
+      "headword_simple": "abug",
+      "pos": "n.",
+      "grammar_refs": [
+        "RSN, § 200",
+        "§ 642"
+      ],
+      "english": [
+        "wool"
+      ],
+      "object_form": "abúgk(i)˘, -úkk(i)˘, -ki˘",
+      "verb_forms": {
+        "present": "abúgn˘u˘, -úñ˘c. (§ 642)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "εgédn˘ábug˘",
+          "english": "sheep’s wool."
+        },
+        {
+          "nubian": "kámn˘ábug˘",
+          "english": "camel’s wool."
+        },
+        {
+          "nubian": "ín˘ábugun˘",
+          "english": "this is wool."
+        }
+      ],
+      "etymology": "[RSN, § 200 s.v. bāg]",
+      "categories": [
+        "materials"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "abún-d(ı)˘",
+      "headword_simple": "abun-dı",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to wool",
+        "woollen"
+      ],
+      "object_form": "-dıg˘",
+      "categories": [
+        "materials"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "abúrre˘",
+      "headword_simple": "aburre",
+      "pos": "n.",
+      "english": [
+        "Tripoli senna",
+        "Cassia obovata, Collad."
+      ],
+      "object_form": "-reg˘",
+      "etymology": "[BSP, 166]",
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "abušébεd˘",
+      "headword_simple": "abušebεd",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2462"
+      ],
+      "english": [
+        "a large spider, of rapid pace and (?) venomous"
+      ],
+      "object_form": "-šεbédk(ı)˘, -étk(ı)˘, -étt(ı)˘ (§ 2462), -ki˘, -ti˘",
+      "plural_form": "-šébεdı˘",
+      "etymology": "[أبو شَبَت id.]",
+      "arabic_translation": "أبو شبت",
+      "arabic_script": "أَبُو شَبَت",
+      "categories": [
+        "nature",
+        "animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "áčč(ı)˘",
+      "headword_simple": "áččı",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 2864"
+      ],
+      "english": [
+        "bite"
+      ],
+      "verb_forms": {
+        "present": "âi˘áččiri˘, εr˘áččın˘ (-čı˘, -čí˘); fut. âi˘báččiri˘; perf. âi˘áččı- gori˘ (N. -ıko-, -ıho-). imperat. áccil subj. past âi˘áččısı˘ (-su˘)."
+      },
+      "compounds": [
+        {
+          "form": "áččar˘",
+          "meaning": "(-čȧr˘; §§ 2200 ff.)"
+        },
+        {
+          "form": "áččíd˘",
+          "meaning": "(§§ 2256 ff.) n. biting."
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wél˘bıtáng˘aččóskó˘",
+          "english": "the dog has bitten the child."
+        }
+      ],
+      "etymology": "[cogn. ág-ıl mouth § 2864]",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 21
+    },
+    {
+      "headword": "áčč˘an",
+      "headword_simple": "accan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890"
+      ],
+      "english": [
+        "tell to bite",
+        "let bite"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "áččı˘bū-",
+      "headword_simple": "accibuu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a bitten state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wél˘áččıbūn˘",
+          "english": "the dog is (has been) bitten."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "áččır˘eg˘ág-",
+      "headword_simple": "acciregaag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071 ff."
+      ],
+      "english": [
+        "be just going to bite"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wél˘áččıregágın˘",
+          "english": "the dog is just going to bite."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "áčč˘ɛ˘dól-",
+      "headword_simple": "accedol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to bite"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "áččır˘ɛ˘dól-",
+          "english": "be about to bite (variant form)"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "áčč˘ɛ˘má-",
+      "headword_simple": "accema",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to bite"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "áččır˘ɛ˘má-",
+          "english": "become unable to bite (variant form)"
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "áččɛd˘ág-",
+      "headword_simple": "accedag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having bitten"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wél˘bıtáng˘áččɛdágın˘",
+          "english": "the dog has bitten the child."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "áččı˘kattı-",
+      "headword_simple": "accikatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be bitten"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "ád",
+      "headword_simple": "ad",
+      "pos": "n.",
+      "english": [
+        "handle",
+        "helve",
+        "hilt (of wood or substitute fitted to metal)"
+      ],
+      "object_form": "ádk(ı)˘, átk(ı)˘, átt(ı) (§2462), -kı˘, -tı˘",
+      "plural_form": "ádı˘",
+      "verb_forms": {
+        "present": "āî˘āddábíddı˘"
+      },
+      "usage_examples": [],
+      "etymology": "[cogn. á-r seize § 2061]",
+      "arabic_translation": "مقبض",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "ád˘kıññ(ı)˘",
+      "headword_simple": "adkinnni",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2536"
+      ],
+      "english": [
+        "without a handle"
+      ],
+      "categories": [
+        "description"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "áda˘",
+      "headword_simple": "ada",
+      "pos": "n.",
+      "english": [
+        "basket-work plate",
+        "tray"
+      ],
+      "object_form": "ádag˘",
+      "plural_form": "adánč(ı)˘",
+      "etymology": "[< أداة utensil or (?) < قداح bowl §1278]",
+      "arabic_script": "أداة",
+      "categories": [
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "ádam˘",
+      "headword_simple": "adam",
+      "pos": "n.",
+      "english": [
+        "human being"
+      ],
+      "arabic_translation": "إنسان",
+      "categories": [
+        "people"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "ād˘dáb-",
+      "headword_simple": "addab",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§534",
+        "§§3831 ff."
+      ],
+      "english": [
+        "be (in course of) disappearing",
+        "be coming to an end",
+        "continually (habitually) disappear"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ár˘˘āddábın˘",
+          "english": "the rain is coming to an end."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "ād˘dábır-",
+      "headword_simple": "addabir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§534",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in causing or allowing to disappear",
+        "continually (habitually) cause or allow to disappear"
+      ],
+      "verb_forms": {
+        "present": "āî˘āddábíddı˘ and āî˘āddábírrı˘"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "ād˘dáǧı-",
+      "headword_simple": "addagi",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§534",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in walking about",
+        "continually (habitually) walk about"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "ād˘dárrı-",
+      "headword_simple": "addarri",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§534",
+        "§§3831 ff."
+      ],
+      "english": [
+        "be engaged in ascending",
+        "continually (habitually) ascend"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "ād˘darrı˘mér-",
+      "headword_simple": "addarrimer",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§534",
+        "§3839"
+      ],
+      "english": [
+        "be engaged in ascending and cutting",
+        "continually (habitually) ascend and cut"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "ād˘dáttı-",
+      "headword_simple": "addatti",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§534",
+        "§§3831 ff."
+      ],
+      "english": [
+        "be engaged in walking stumblingly",
+        "continually (habitually) walk stumblingly"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "addé",
+      "headword_simple": "adde",
+      "pos": "v.t.",
+      "english": [
+        "finish",
+        "end",
+        "complete"
+      ],
+      "verb_forms": {
+        "present": "āî˘addérı˘, er˘addén"
+      },
+      "etymology": "[? < a stem of قَضَى finish + -é §§1277, 3642]",
+      "arabic_translation": "انتهى",
+      "arabic_script": "قَضَى",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 21
+    },
+    {
+      "headword": "add-",
+      "headword_simple": "add",
+      "english": [
+        "finish",
+        "have done"
+      ],
+      "verb_forms": {
+        "present": "-dérin-an-ε-mă-ari-d-āg-āg-ε-mă-āg-āg-ε-dól-āg-āg-εg-āg-kattı-defédeféděn-defétır-dég-dég-dékkı-děn-děn-déngelan-deréñε-déssan-presentsuffixesexcluded-seeusageexamples-ari-; perf. āi˘addégori (N. -éko-, -ého-). def. perf. āi˘addĕróskori. addé! finish!, have done!, pl. addéwε! (addéwέ!)."
+      },
+      "arabic_translation": "أنهى / كمل",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "addérar˘",
+      "headword_simple": "adderar",
+      "pos": "n.",
+      "english": [
+        "finishing",
+        "completion"
+      ],
+      "verb_forms": {
+        "imperative": "addé!, pl. addéwε!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "súttε˘tékk˘addé",
+          "english": "finish it (that) quickly"
+        },
+        {
+          "nubian": "ǧéllig˘addēgómunan",
+          "english": "they did not finish (have not finished) the work"
+        },
+        {
+          "nubian": "inǔ˘ǧéllig˘addĕróskın˘ánnár˘ta",
+          "english": "as soon as you finish this matter (work) come to me"
+        }
+      ],
+      "categories": [
+        "completion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "adděríd",
+      "headword_simple": "adderid",
+      "pos": "n.",
+      "english": [
+        "finishing",
+        "completion"
+      ],
+      "verb_forms": {
+        "imperative": "addé!, pl. addéwε!"
+      },
+      "categories": [
+        "completion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "addér-an",
+      "headword_simple": "adder-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890"
+      ],
+      "english": [
+        "tell to finish",
+        "let finish"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "addé-bū-",
+      "headword_simple": "adde-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a finished state or condition"
+      ],
+      "categories": [
+        "condition",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "addēr-εg-āg-",
+      "headword_simple": "addere-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to finish"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "addēr-ε-dól-",
+      "headword_simple": "addere-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§§4017, 4022",
+        "4027"
+      ],
+      "english": [
+        "be about to finish"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "addēr-ε-mă-",
+      "headword_simple": "addere-ma",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4036, 4041"
+      ],
+      "english": [
+        "become unable to finish"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "addēred-āg-",
+      "headword_simple": "addered-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having finished"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "addé-kattı-",
+      "headword_simple": "adde-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be finished"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ékkenε˘baddékattī",
+          "english": "it will be finished immediately (lit. ... now)"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "ād-defé",
+      "headword_simple": "ad-defe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§534",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in paying",
+        "continually (habitually) pay"
+      ],
+      "categories": [
+        "verbs",
+        "finance"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "ād-deféděn-",
+      "headword_simple": "ad-defeden",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§534",
+        "§3839"
+      ],
+      "english": [
+        "be engaged in paying (to the speaker)",
+        "continually (habitually) pay"
+      ],
+      "categories": [
+        "verbs",
+        "finance"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "ād-defétır-",
+      "headword_simple": "ad-defetir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§534",
+        "§3839"
+      ],
+      "english": [
+        "be engaged in paying (to other than the speaker)",
+        "continually (habitually) pay"
+      ],
+      "categories": [
+        "verbs",
+        "finance"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "ād-dég-",
+      "headword_simple": "ad-deg",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§534",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in putting on",
+        "continually (habitually) put on"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "ād-dég-",
+      "headword_simple": "ad-deg",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§534",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in irrigating",
+        "continually (habitually) irrigate"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "déssεg˘āddégın",
+          "english": "he (it) is irrigating (habitually irrigates) the vegetables (crops, etc.)"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "ād-dékkı-",
+      "headword_simple": "ad-dekki",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§534",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in hopping",
+        "continually (habitually) hop"
+      ],
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "ād-děn-",
+      "headword_simple": "ad-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§534",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in giving (to the speaker)",
+        "continually (habitually) give"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "ād-déngelan-",
+      "headword_simple": "ad-dengelan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§534",
+        "§3839"
+      ],
+      "english": [
+        "be in process of becoming solid",
+        "continually become solid"
+      ],
+      "categories": [
+        "verbs",
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "ād-deréñε-",
+      "headword_simple": "ad-derene",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§534",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in bending down",
+        "continually (habitually) bend down"
+      ],
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    },
+    {
+      "headword": "ād-déssan-",
+      "headword_simple": "ad-dessan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§534",
+        "§3839"
+      ],
+      "english": [
+        "be in process of becoming green",
+        "continually become green"
+      ],
+      "categories": [
+        "verbs",
+        "colors"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 21
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "book_page_number": 1,
+  "letter_section": "A",
+  "page_header": "a — aba",
+  "entries": [
+    {
+      "headword": "a",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "a"
+        },
+        {
+          "dialect": "D",
+          "romanization": "an"
+        }
+      ],
+      "english": [
+        "say",
+        "speak"
+      ],
+      "variant_forms": [
+        "an"
+      ]
+    },
+    {
+      "headword": "-a",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "-a"
+        },
+        {
+          "dialect": "Mid",
+          "romanization": "-a"
+        }
+      ],
+      "english": [
+        "predicative suffix"
+      ],
+      "variant_forms": [
+        "an"
+      ],
+      "usage_examples": [
+        "ašri-a M. my daughter is beautiful.",
+        "pesi ayr-a ha arr-a Mid. is the gazelle male or female?"
+      ]
+    },
+    {
+      "headword": "-ā",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "-ā"
+        },
+        {
+          "dialect": "M",
+          "romanization": "-ē"
+        }
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "usage_examples": [
+        "ai tōgri-á? am I striking?"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Kham. -ā"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Sa. 'Af. -ay"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Shi. -ā"
+        }
+      ]
+    },
+    {
+      "headword": "ā",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "romanization": "ā"
+        },
+        {
+          "dialect": "M",
+          "romanization": "āi"
+        },
+        {
+          "dialect": "M",
+          "romanization": "āil"
+        }
+      ],
+      "english": [
+        "heart",
+        "soul",
+        "mind",
+        "self"
+      ],
+      "variant_forms": [
+        "ā-n bētti heart",
+        "ā-n etti gall",
+        "ā-na kōgor-kanē fortitude",
+        "ā-na kōgor-kanē hardness of heart",
+        "ā-dūl pride",
+        "ā-dūl-kōl proud",
+        "ārōkōl pure in heart",
+        "ā-jagadel-kōl kind-hearted"
+      ],
+      "usage_examples": [
+        "ai an ā, er en ā, ter ten ā I myself, thou thyself, he himself.",
+        "ten ā-gi wētir-kōn he has said in his heart."
+      ]
+    },
+    {
+      "headword": "ā",
+      "forms": [
+        {
+          "dialect": "KM",
+          "romanization": "ā"
+        }
+      ],
+      "english": [
+        "prefixed to the verb to express habit",
+        "denote a trade"
+      ],
+      "variant_forms": [
+        "āg"
+      ],
+      "usage_examples": [
+        "ā-nīj-il tailor",
+        "ā-mer-ti-j-ír-il executioner"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Mas. a-",
+          "meaning": "in words such as a-rešō-ni trapper, a-barnō-ni barber"
+        }
+      ]
+    },
+    {
+      "headword": "-ā",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "-ā"
+        }
+      ],
+      "english": [
+        "in order that"
+      ],
+      "variant_forms": [
+        "-eiā",
+        "-iā"
+      ]
+    },
+    {
+      "headword": "-ab",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "-ab"
+        }
+      ],
+      "english": [
+        "children of"
+      ],
+      "usage_examples": [
+        "Ali-ab children of Aly",
+        "Bisin-čī-n-ab children of the Bosnians"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. -ab"
+        }
+      ]
+    },
+    {
+      "headword": "ab",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "romanization": "ab"
+        },
+        {
+          "dialect": "M",
+          "romanization": "af"
+        }
+      ],
+      "english": [
+        "throw",
+        "rock in the arms"
+      ]
+    },
+    {
+      "headword": "āb",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "āb"
+        }
+      ],
+      "english": [
+        "small steep bank of alluvium"
+      ],
+      "variant_forms": [
+        "s."
+      ]
+    },
+    {
+      "headword": "āb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "āb"
+        }
+      ],
+      "english": [
+        "catch",
+        "catch in the arms",
+        "catch in a net",
+        "scoop up",
+        "skim"
+      ],
+      "variant_forms": [
+        "ābe fishing net",
+        "āb-ō fishing net",
+        "ab-il fisherman"
+      ]
+    },
+    {
+      "headword": "aba",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "aba"
+        }
+      ],
+      "english": [
+        "some one",
+        "any one"
+      ],
+      "variant_forms": [
+        "s."
+      ],
+      "usage_examples": [
+        "aba wēr some one, any one"
+      ]
+    }
+  ]
+}

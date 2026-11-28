@@ -1,0 +1,1154 @@
+{
+  "page_number": 173,
+  "total_entries": 49,
+  "entries": [
+    {
+      "headword": "nogǧunál-an",
+      "headword_simple": "noggunal-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to go along and see",
+        "let go along and see"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wέm˘muháttar˘nogǧunálaŋ˘gátırōn˘ tém˘mawaídır˘égin˘",
+          "english": "send someone to the station to see whether the train is on time."
+        },
+        {
+          "nubian": "nogǧunálwan˘",
+          "english": "tell them to go along and see (etc.)."
+        }
+      ],
+      "categories": [
+        "movement",
+        "vision",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nog-ǧu-nér",
+      "headword_simple": "nog-gu-ner",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4147"
+      ],
+      "english": [
+        "sleep after going along",
+        "go along and sleep"
+      ],
+      "verb_forms": {
+        "present": "āi˘nogǧunέrrī˘; er˘nogǧunέrın˘ (-rī˘, -rī˘); perf. āi˘nogǧunέrkorī˘."
+      },
+      "categories": [
+        "movement",
+        "rest"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nog-ǧu-síkk(i)",
+      "headword_simple": "nog-gu-sikki",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4147"
+      ],
+      "english": [
+        "after going along ask",
+        "go along and ask"
+      ],
+      "verb_forms": {
+        "imperative": "nogǧusíkkıl"
+      },
+      "categories": [
+        "movement",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nog-ǧ-úskur",
+      "headword_simple": "nog-g-uskur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1111",
+        "§4147"
+      ],
+      "english": [
+        "put (down) after going along",
+        "go along and put (down, etc.)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nog-ǧ-úskur (-ǧ- < -ǧu-)",
+          "english": "put down after going along"
+        }
+      ],
+      "categories": [
+        "movement",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nog-ǧu-tā",
+      "headword_simple": "nog-gu-taa",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4147"
+      ],
+      "english": [
+        "come back after going along",
+        "come back after going off",
+        "come back after going away"
+      ],
+      "verb_forms": {
+        "present": "plur. nogǧutáwε!, -táwέ!",
+        "imperative": "nogǧutá!, -έu, -όu"
+      },
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nogíng-ir",
+      "headword_simple": "noging-ir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3688",
+        "§3690"
+      ],
+      "english": [
+        "cause to go",
+        "allow to go"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘tírgı˘nograŋgírımmεn˘",
+          "english": "don't make (let, any of) them go."
+        }
+      ],
+      "categories": [
+        "movement",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nógos-an",
+      "headword_simple": "nogos-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to go"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tírgı˘nogóswan˘ (-swā˘, -swá˘, -óssan˘, -sā˘, -sá˘, -ówwan˘, -wā˘, -wá˘, -wá˘, -óswanır˘)",
+          "english": "tell them to go."
+        }
+      ],
+      "categories": [
+        "movement",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nogos-widε-tā",
+      "headword_simple": "nogos-wide-taa",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§724",
+        "§4203",
+        "§4205"
+      ],
+      "english": [
+        "return after going"
+      ],
+      "verb_forms": {
+        "present": "-owwı-, -osgıwı-, -ozgı-, -oggı-; -wᵘdε-"
+      },
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nógo",
+      "headword_simple": "nogo",
+      "pos": "n.",
+      "english": [
+        "female slave"
+      ],
+      "object_form": "nógog˘",
+      "plural_form": "nógorı˘",
+      "etymology": "[app. < nóg go, as جارية id. < جرى run; but nóg- perhaps cogn. with núg- of núgud male slave (§2341); -o §2306]",
+      "arabic_translation": "جارية",
+      "arabic_script": "جارية",
+      "categories": [
+        "people",
+        "social status"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nónga",
+      "headword_simple": "nonga",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2182",
+        "RSN, §§129, 200"
+      ],
+      "english": [
+        "chameleon"
+      ],
+      "verb_forms": {
+        "present": "obj. -gag˘, -gεg˘, -gog˘. pl. -ganč(ı)˘, -genč(ı)˘, -gonč(ı)˘."
+      },
+      "usage_examples": [
+        {
+          "nubian": "nónga, nóngε, nóngo",
+          "english": "chameleon"
+        }
+      ],
+      "categories": [
+        "animals",
+        "reptiles"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nóp!",
+      "headword_simple": "nop!",
+      "pos": "n.",
+      "english": [
+        "vocative of Nubian",
+        "imperative of stew"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nóp!",
+          "english": "voc. of nób Nubian, imperat. of nób stew."
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nōr",
+      "headword_simple": "noor",
+      "pos": "v.t.",
+      "english": [
+        "grind"
+      ],
+      "verb_forms": {
+        "present": "āi˘nōrrī˘, er˘nōrın˘ (-rī˘, -rī˘); perf. āi˘nōrkorī˘. part. pres. nōrıl - (one) that grinds, grinder, grinding, obj. nōrílg(ı)˘, -gi˘; past nōrεl (one) that ground, grinder, grinding, obj. nōrέlg(ı)˘, -gi˘."
+      },
+      "etymology": "[§4571; RSN, §129]",
+      "categories": [
+        "activities",
+        "food preparation"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nōrar",
+      "headword_simple": "noorar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "grinding"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nōríd",
+      "headword_simple": "noorid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "grinding"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 173
+    },
+    {
+      "headword": "nórt(ı)˘",
+      "headword_simple": "norti",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2325β"
+      ],
+      "english": [
+        "flour",
+        "grinding",
+        "what is ground"
+      ],
+      "object_form": "-tıg˘",
+      "arabic_translation": "دقيق",
+      "categories": [
+        "food",
+        "nouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nór-an",
+      "headword_simple": "noran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to grind",
+        "let grind"
+      ],
+      "arabic_translation": "يأمر بالطحن",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nór-bŭ-",
+      "headword_simple": "norbu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a ground state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íllɛ˘nórbūn",
+          "english": "the wheat is (has been) ground."
+        },
+        {
+          "nubian": "nórtı˘nórbūn",
+          "english": "the flour is (has been) ground."
+        }
+      ],
+      "arabic_translation": "يكون مطحوناُ",
+      "categories": [
+        "verbs",
+        "stative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōrr-ɛg-ắg-",
+      "headword_simple": "norregag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to grind"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōr-ɛ-dól-",
+      "headword_simple": "noredol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022"
+      ],
+      "english": [
+        "be about to grind"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōrr-ɛ-dól-",
+      "headword_simple": "norredol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4027"
+      ],
+      "english": [
+        "be about to grind"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōrr-ɛ-ğṹ-bŭ-",
+      "headword_simple": "norregubu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one’s way (coming) to grind"
+      ],
+      "categories": [
+        "verbs",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōr-ɛ-mắ-",
+      "headword_simple": "norema",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036"
+      ],
+      "english": [
+        "become unable to grind"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōrr-ɛ-mắ-",
+      "headword_simple": "norrema",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4041"
+      ],
+      "english": [
+        "become unable to grind"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōrr-ɛ-nóg",
+      "headword_simple": "norrenog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to grind"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōrr-ɛ-nóg-bŭ-",
+      "headword_simple": "norrenogbu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one’s way (going) to grind"
+      ],
+      "categories": [
+        "verbs",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōrr-ɛ-tắ",
+      "headword_simple": "norreta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060ff."
+      ],
+      "english": [
+        "come to grind"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōred-ắg-",
+      "headword_simple": "noredag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having ground"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nórk-ıdd(ı)",
+      "headword_simple": "norkiddi",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3725"
+      ],
+      "english": [
+        "cause or allow to grind"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āı˘nógon˘nórkıddırı",
+          "english": "I (I'll §5369) make (let) the female slave grind (it)."
+        },
+        {
+          "nubian": "nógom˘máren˘nórkıddóskoran",
+          "english": "they have made the female slave grind the millet."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nór-kattı-",
+      "headword_simple": "norkatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be ground"
+      ],
+      "categories": [
+        "verbs",
+        "passive"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nórɛ",
+      "headword_simple": "nore",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c"
+      ],
+      "english": [
+        "termite",
+        "white ant",
+        "what goes in swarms"
+      ],
+      "object_form": "-rɛg˘",
+      "plural_form": "norénč(ı)˘",
+      "etymology": "[< *nórτɛ (cp. §§1000ff.) < *nógre (§669) < nóg go + -r intensive (§4586) + -ɛ of n. act. (§2234), so *what goes in swarms §2317]",
+      "arabic_translation": "نمل أبيض",
+      "categories": [
+        "animals",
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nórɛn",
+      "headword_simple": "noren",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§939"
+      ],
+      "english": [
+        "slowly",
+        "gently"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nórɛn˘āû",
+          "english": "do it slowly!"
+        },
+        {
+          "nubian": "āı˘nórɛm˘bắurı",
+          "english": "I will (do it slowly)."
+        },
+        {
+          "nubian": "nórɛn˘úndur",
+          "english": "put him (her, it, them) in gently."
+        },
+        {
+          "nubian": "nórɛm˘bắññı",
+          "english": "speak slowly."
+        }
+      ],
+      "etymology": "[stereotyped sg. 3 of *nór-ɛ be fine, in minute particles §§4421, 4571, so or quasi *it is little by little]",
+      "arabic_translation": "ببطء",
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōrɛm-bắññ(ı)",
+      "headword_simple": "norembanni",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4127",
+        "§1964"
+      ],
+      "english": [
+        "speak slowly",
+        "speak gently"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōrɛn-nog",
+      "headword_simple": "norennog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4127",
+        "§1964"
+      ],
+      "english": [
+        "go slowly",
+        "go gently"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nōrɛn-nóg-bŭ-",
+      "headword_simple": "norennogbu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4217"
+      ],
+      "english": [
+        "be in a state of slow motion (going, etc.)",
+        "be slowly on one’s way (going, etc.)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bābúr˘nōrɛnnógbūgon",
+          "english": "the steamer (train) was moving slowly."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nórɛn!",
+      "headword_simple": "noren",
+      "pos": "interj. and v. imperat.",
+      "grammar_refs": [
+        "§3601"
+      ],
+      "english": [
+        "slowly!",
+        "gently!",
+        "take care!"
+      ],
+      "plural_form": "nórɛwwɛ! (-wé!)",
+      "usage_examples": [
+        {
+          "nubian": "nórɛ̃! tókkon˘sandúgır˘wasắhat˘tṓngırmẽ!",
+          "english": "slowly! don’t let (the) dirt get into the box!"
+        }
+      ],
+      "categories": [
+        "interjections"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nṓro˘",
+      "headword_simple": "noro",
+      "pos": "adj.",
+      "english": [
+        "fine-ground",
+        "powdered",
+        "in minute particles",
+        "fine",
+        "cut fine",
+        "torn"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 173
+    },
+    {
+      "headword": "nóro˘",
+      "headword_simple": "noro",
+      "pos": "adj. stat.",
+      "grammar_refs": [
+        "§§2561α",
+        "4573"
+      ],
+      "english": [
+        "fine",
+        "very small",
+        "minute",
+        "very short"
+      ],
+      "object_form": "-rog˘",
+      "plural_form": "-ronč(ı)˘",
+      "verb_forms": {
+        "present": "ɛrán˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "wárag˘órıǧbūlgı˘nórog˘ɛrán˘",
+          "english": "they call torn-up paper nóro"
+        },
+        {
+          "nubian": "núgun˘díltı˘nóró",
+          "english": "the slave’s hair is very short"
+        }
+      ],
+      "categories": [
+        "size",
+        "description"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nórokane",
+      "headword_simple": "norokane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2295"
+      ],
+      "english": [
+        "fineness",
+        "minuteness"
+      ],
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nóro-tod˘",
+      "headword_simple": "noro-tod",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2582"
+      ],
+      "english": [
+        "not satisfactorily fine-ground",
+        "miserably short"
+      ],
+      "object_form": "-tõdk(ı)˘, -tõtk(ı)˘, -tõkk(ı)˘, -tõtt(ı)˘ §2462, -ki˘, -ti˘",
+      "plural_form": "nórotonı˘",
+      "usage_examples": [
+        {
+          "nubian": "tén˘díltı˘nórotodun˘",
+          "english": "his (her, its) hair is miserably short."
+        }
+      ],
+      "categories": [
+        "description"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nór-an-",
+      "headword_simple": "nor-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become fine-ground"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nóram-bǔ-",
+      "headword_simple": "noram-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in the state or condition of becoming or having become fine-ground",
+        "be getting fine-ground"
+      ],
+      "categories": [
+        "verbs",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nōranɛd-ǎg-",
+      "headword_simple": "noraned-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in the condition of having become fine-ground",
+        "be in a fine-ground condition"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nórog-ır",
+      "headword_simple": "norog-ir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3701"
+      ],
+      "english": [
+        "cause to be fine-ground",
+        "allow to be fine-ground",
+        "render fine-ground"
+      ],
+      "verb_forms": {
+        "present": "âı˘nórogıddi˘"
+      },
+      "categories": [
+        "verbs",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nórogirg(ı)",
+      "headword_simple": "norogirg(i)",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4467"
+      ],
+      "english": [
+        "fine",
+        "into very small pieces"
+      ],
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nórogır-bíll(ı)",
+      "headword_simple": "norogir-bill(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4137"
+      ],
+      "english": [
+        "pick into very small pieces"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nórogır-mér",
+      "headword_simple": "norogir-mer",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4137"
+      ],
+      "english": [
+        "cut fine",
+        "cut into very small pieces"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nórogır-nódd(ı)",
+      "headword_simple": "norogir-nodd(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4137"
+      ],
+      "english": [
+        "cut up fine",
+        "cut up into very small pieces"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nósŏ",
+      "headword_simple": "noso",
+      "pos": "adj.",
+      "english": [
+        "long (in space)",
+        "tall (of persons)"
+      ],
+      "object_form": "nosóg˘",
+      "plural_form": "nosórı˘ and nosónč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "úl˘nósŏ",
+          "english": "the long thread"
+        },
+        {
+          "nubian": "sárbe˘nósŏ",
+          "english": "middle finger"
+        },
+        {
+          "nubian": "írı˘nosón˘",
+          "english": "the rope is (too) long"
+        },
+        {
+          "nubian": "írı˘nosómunun˘",
+          "english": "the rope is not long (enough)"
+        },
+        {
+          "nubian": "ín˘nosón˘",
+          "english": "this is (too) long"
+        },
+        {
+          "nubian": "ká˘nosón˘",
+          "english": "the house is long"
+        },
+        {
+          "nubian": "ká˘nosón˘álımunun˘",
+          "english": "the house is long (but) not high"
+        },
+        {
+          "nubian": "ógıǧ˘nósŏ",
+          "english": "the (a) tall man"
+        },
+        {
+          "nubian": "ógıǧ˘nosóm˘boǧómunun˘",
+          "english": "the man is tall (but) not broad in build"
+        },
+        {
+          "nubian": "nósŏ-wēd˘dóllan˘",
+          "english": "they want a long one"
+        }
+      ],
+      "etymology": "like طويل",
+      "arabic_translation": "طويل",
+      "arabic_script": "طويل",
+      "ipa": "/nɔːsɔ/",
+      "categories": [
+        "measurement",
+        "physical description"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 173
+    },
+    {
+      "headword": "nósogıd˘",
+      "headword_simple": "nosogid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2247-9"
+      ],
+      "english": [
+        "length",
+        "tallness",
+        "height"
+      ],
+      "object_form": "nosogídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘ (§2462), -ki˘, -ti˘",
+      "usage_examples": [
+        {
+          "nubian": "tén˘nósogıd˘mukóttērré?",
+          "english": "what is its length?"
+        }
+      ],
+      "categories": [
+        "measurement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 173
+    }
+  ]
+}

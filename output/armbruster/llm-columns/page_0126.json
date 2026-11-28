@@ -1,0 +1,1195 @@
+{
+  "page_number": 126,
+  "total_entries": 58,
+  "entries": [
+    {
+      "headword": "indéd-dā-",
+      "headword_simple": "inded-da",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3990",
+        "-déggidā- §§3993-4"
+      ],
+      "english": [
+        "be going along having lifted",
+        "be going along bearing"
+      ],
+      "verb_forms": {
+        "present": "indéd-dā-"
+      },
+      "arabic_translation": "to be going along carrying",
+      "arabic_script": "مستمر في الذهاب حاملاً",
+      "categories": [
+        "movement",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛǧ-ǧú",
+      "headword_simple": "indeg-gu",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4169ff.",
+        "5722",
+        "indɛggıǧú §§4176-8"
+      ],
+      "english": [
+        "proceed after lifting",
+        "carry along",
+        "carry away"
+      ],
+      "verb_forms": {
+        "imperative": "indɛǧǧu!, indɛggıǧu!"
+      },
+      "arabic_translation": "to carry away",
+      "arabic_script": "يحمل ويذهب",
+      "categories": [
+        "action",
+        "movement",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "ind-ɛǧǧú",
+      "headword_simple": "ind-eggu",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4169ff.",
+        "5722"
+      ],
+      "english": [
+        "convey after lifting",
+        "carry along",
+        "carry away"
+      ],
+      "verb_forms": {
+        "imperative": "indɛǧǧu!"
+      },
+      "arabic_translation": "to carry along",
+      "categories": [
+        "action",
+        "movement",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛǧǧu-an",
+      "headword_simple": "indeggu-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3898",
+        "§3905"
+      ],
+      "english": [
+        "tell to carry along (away)",
+        "let carry along (away)"
+      ],
+      "arabic_translation": "يأمر بحمل الشيء",
+      "categories": [
+        "action",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛǧǧ-árk(ı)",
+      "headword_simple": "indegg-ark",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3766"
+      ],
+      "english": [
+        "throw (away) after carrying along (away)"
+      ],
+      "arabic_translation": "يرمي بعد الحمل",
+      "categories": [
+        "action",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛǧǧárk-an",
+      "headword_simple": "indeggark-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to throw (away) after carrying along (away)",
+        "let throw (away) after carrying along (away)"
+      ],
+      "categories": [
+        "action",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛǧǧ-éwır",
+      "headword_simple": "indegg-ewir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3765"
+      ],
+      "english": [
+        "exchange after carrying along (away)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ár˘ıngı˘dólmunun, indɛǧǧéwır",
+          "english": "we don't like this, take it away and exchange it."
+        }
+      ],
+      "arabic_translation": "يبدل بعد حمل الشيء",
+      "categories": [
+        "action",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛǧǧéwır-an",
+      "headword_simple": "indeggewir-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to exchange after carrying along (away)",
+        "let exchange after carrying along (away)"
+      ],
+      "categories": [
+        "action",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛǧǧu-bóǧ",
+      "headword_simple": "indeggu-bog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3765"
+      ],
+      "english": [
+        "pour (away) after carrying along (away)"
+      ],
+      "verb_forms": {
+        "imperative": "indɛǧǧubók!"
+      },
+      "arabic_translation": "يسكب بعد الحمل",
+      "categories": [
+        "action",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛǧǧubóǧ-an",
+      "headword_simple": "indeggubog-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to pour (away) after carrying along (away)",
+        "let pour (away) after carrying along (away)"
+      ],
+      "categories": [
+        "action",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛǧ-ǧú-bŭ-",
+      "headword_simple": "indeg-gu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§§4220",
+        "5724",
+        "-deggıǧú- §4221"
+      ],
+      "english": [
+        "be on one's way (coming) after lifting",
+        "be coming laden with"
+      ],
+      "arabic_translation": "في طريقه (يأتي) محملاً",
+      "categories": [
+        "movement",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "ind-ɛǧǧúbŭ-",
+      "headword_simple": "ind-eggubu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§§4220",
+        "5724"
+      ],
+      "english": [
+        "be on one's way (coming) with after lifting",
+        "be bringing after lifting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. marákk˘éttagoná? Y. indɛǧǧúbūn",
+          "english": "X. has he brought (did he bring) the soup? Y. he (has) picked it up and is bringing it."
+        },
+        {
+          "nubian": "X. ɛsmánó? Y. endıs˘saíd˘ındɛǧǧúbūn",
+          "english": "X. who is? — Othman? Y. Said is getting and bringing yours."
+        }
+      ],
+      "arabic_translation": "يُحضر (في الطريق)",
+      "categories": [
+        "movement",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛn-nóg",
+      "headword_simple": "inden-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4169ff.",
+        "4193",
+        "-deggınóg §§4176-8"
+      ],
+      "english": [
+        "go after lifting",
+        "bear away",
+        "carry off"
+      ],
+      "verb_forms": {
+        "present": "ai˘bindɛnnógri- (ind. fut.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "fänúsk˘ındɛnnók",
+          "english": "take the lantern and go."
+        },
+        {
+          "nubian": "sáb˘ındɛnnógóskõ and sáb˘indɛggınógóskõ",
+          "english": "the cat has carried it off."
+        },
+        {
+          "nubian": "sāmtṓdk˘ındɛnnógruá?",
+          "english": "are we to (shall we) take the kitten away?"
+        }
+      ],
+      "arabic_translation": "يذهب به",
+      "categories": [
+        "movement",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛn-nóg-bŭ-",
+      "headword_simple": "inden-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4220",
+        "indɛggı-nóg-bŭ- §4221",
+        "-nóggŭ- §546"
+      ],
+      "english": [
+        "be on one's way (going) after lifting",
+        "be bearing away",
+        "be carrying off"
+      ],
+      "categories": [
+        "movement",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "indɛt-tắ",
+      "headword_simple": "indet-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4169ff.",
+        "5723",
+        "-deggitắ §§4176-8"
+      ],
+      "english": [
+        "come after lifting",
+        "lift and come",
+        "just go and get",
+        "fetch",
+        "bring"
+      ],
+      "arabic_translation": "يُحضر",
+      "categories": [
+        "action",
+        "movement",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 126
+    },
+    {
+      "headword": "ind-ettǎ",
+      "headword_simple": "ind-etta",
+      "pos": "v.t.",
+      "english": [
+        "bring",
+        "after lifting"
+      ],
+      "verb_forms": {
+        "present": "indétta",
+        "perfect": "indettāwe!",
+        "imperative": "indétta!, indéggita!"
+      },
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "indett-āú",
+      "headword_simple": "indett-au",
+      "pos": "v.t.",
+      "english": [
+        "make after bringing"
+      ],
+      "verb_forms": {
+        "present": "indettāú"
+      },
+      "usage_examples": [
+        {
+          "nubian": "írig˘índ˘indettâu",
+          "english": "pick up the rope, bring and make (construct) it here"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "construction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "indett-úskur",
+      "headword_simple": "indett-uskur",
+      "pos": "v.t.",
+      "english": [
+        "set after bringing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sandúg˘éččél-lēg˘indettuskúddi",
+          "english": "I'll fetch another box and set it down"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "índig-ır",
+      "headword_simple": "indig-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause to lift",
+        "allow to lift"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "índı-kattı-",
+      "headword_simple": "indi-katti",
+      "pos": "v.p.",
+      "english": [
+        "be lifted"
+      ],
+      "categories": [
+        "verbs",
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "indos-nóg",
+      "headword_simple": "indos-nog",
+      "pos": "v.t.",
+      "english": [
+        "go away after lifting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tód˘digírkó, ámbεs˘indonnókkó",
+          "english": "the child fell down; my brother after picking it up went away (sc. leaving the child)"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "índikεgid",
+      "headword_simple": "indikegid",
+      "pos": "n.",
+      "english": [
+        "my mother's sister"
+      ],
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "índo",
+      "headword_simple": "indo",
+      "pos": "adv.",
+      "english": [
+        "in this",
+        "here"
+      ],
+      "categories": [
+        "grammar",
+        "location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "ınέn",
+      "headword_simple": "inen",
+      "english": [
+        "your mother"
+      ],
+      "compounds": [
+        {
+          "form": "ınέn˘kumátte!",
+          "meaning": "a vulgar curse"
+        }
+      ],
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "ınέŋkεgıd",
+      "headword_simple": "inenkegid",
+      "english": [
+        "your mother's sister"
+      ],
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "íŋgεn",
+      "headword_simple": "ingen",
+      "english": [
+        "this year"
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "ının",
+      "headword_simple": "inin",
+      "english": [
+        "of this"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "ínn",
+      "headword_simple": "inn",
+      "english": [
+        "of you (pl.)",
+        "your (pl.)"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "ínnáu",
+      "headword_simple": "innau",
+      "english": [
+        "your grandmother"
+      ],
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "ínnεss(ı)",
+      "headword_simple": "inness(i)",
+      "english": [
+        "your sister"
+      ],
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "ínn-i",
+      "headword_simple": "inn-i",
+      "english": [
+        "your (pl.) hands"
+      ],
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "ínnogo",
+      "headword_simple": "innogo",
+      "english": [
+        "your mother-in-law"
+      ],
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "ınóng(ı)",
+      "headword_simple": "inong(i)",
+      "pos": "n.",
+      "english": [
+        "today",
+        "the current day"
+      ],
+      "verb_forms": {
+        "present": "ınóŋgıg, -gi"
+      },
+      "usage_examples": [
+        {
+          "nubian": "N. gutár˘ınóŋgıd˘dıgranımbélbūn",
+          "english": "the dust has blown up today in a great quantity"
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "ınnǒww(ı)",
+      "headword_simple": "innoww(i)",
+      "pos": "n.",
+      "english": [
+        "today",
+        "the current day"
+      ],
+      "verb_forms": {
+        "present": "ınnǒww(ı)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ınnǒww˘ádırun",
+          "english": "today is wintry"
+        },
+        {
+          "nubian": "ınnǒwwı˘túrugun, âi˘bısafarέmunun",
+          "english": "today is (too) windy, I shall not travel"
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 126
+    },
+    {
+      "headword": "ınnőwwıg˘",
+      "headword_simple": "innowwig",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4665",
+        "§4750",
+        "§707",
+        "§534",
+        "§601"
+      ],
+      "english": [
+        "today"
+      ],
+      "verb_forms": {
+        "present": "ınnőwwıg˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "hán˘ınnőwwı˘feğírkı˘dábugó",
+          "english": "the donkey was present today at dawn (early this morning)"
+        },
+        {
+          "nubian": "ınnőwwıg˘ádırun",
+          "english": "today it's wintry"
+        },
+        {
+          "nubian": "ınnőwwıt˘tālàgráfkı˘ğómkó",
+          "english": "today (s)he (has) sent a telegram"
+        },
+        {
+          "nubian": "hán˘ınnőwwıd˘dabóskó",
+          "english": "the donkey has disappeared today"
+        },
+        {
+          "nubian": "āı˘tékkı˘bīğāzérī",
+          "english": "I shall punish him (her, it)"
+        },
+        {
+          "nubian": "ınnőwwım˘mugó",
+          "english": "let him (her, it) off this time"
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ınnőww˘ugrésk(ı)˘",
+      "headword_simple": "innowwugreski",
+      "pos": "adv.",
+      "english": [
+        "today"
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ınnőwwín-d(ı)˘",
+      "headword_simple": "innowwin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to today",
+        "of today",
+        "today's"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ınnőwíndın",
+          "english": "it is today's"
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ınnőwwíndı-kırı˘",
+      "headword_simple": "innowwindi-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2541",
+        "§534"
+      ],
+      "english": [
+        "resembling that of today",
+        "like today's"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ınnőwwíndıkırıd˘dóllan",
+          "english": "they like it (want some) like today's"
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ınnu˘",
+      "headword_simple": "innu",
+      "english": [
+        "your grandfather"
+      ],
+      "etymology": "s.v. -u˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ınod˘",
+      "headword_simple": "inod",
+      "english": [
+        "your father-in-law"
+      ],
+      "etymology": "s.v. -od˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntǻ?",
+      "headword_simple": "inta",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4439"
+      ],
+      "english": [
+        "when?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álı˘tágon",
+          "english": "Ali came (has come)"
+        }
+      ],
+      "etymology": "[remains of ısantåt? §4439]",
+      "categories": [
+        "question"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntǻgk(ı)˘...?",
+      "headword_simple": "intagki",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4441"
+      ],
+      "english": [
+        "when...?"
+      ],
+      "etymology": "[remains of ısantǻgk(ı)...? §4441]",
+      "categories": [
+        "question"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntílle˘",
+      "headword_simple": "intille",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c"
+      ],
+      "english": [
+        "needle"
+      ],
+      "verb_forms": {
+        "present": "ı"
+      },
+      "usage_examples": [],
+      "etymology": "[RSN, §80]",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntımbáb˘",
+      "headword_simple": "intimbab",
+      "english": [
+        "your (pl.) father"
+      ],
+      "etymology": "s.v. -báb˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntımbánεss(ı)˘",
+      "headword_simple": "intimbanessi",
+      "english": [
+        "your (pl.) paternal aunt"
+      ],
+      "etymology": "s.v. -báb˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntımbánna˘",
+      "headword_simple": "intimbanna",
+      "english": [
+        "your (pl.) paternal uncle"
+      ],
+      "etymology": "s.v. -báb˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntımbέnna˘",
+      "headword_simple": "intimbenna",
+      "english": [
+        "your (pl.) paternal uncle"
+      ],
+      "etymology": "s.v. -bέnna˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntımbεs˘",
+      "headword_simple": "intimbes",
+      "english": [
+        "your (pl.) brother"
+      ],
+      "etymology": "s.v. -bεs˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntınέn˘",
+      "headword_simple": "intinen",
+      "english": [
+        "your (pl.) mother"
+      ],
+      "etymology": "s.v. -έn˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntınέñkεgıd˘",
+      "headword_simple": "intinenkegid",
+      "english": [
+        "your (pl.) maternal aunt"
+      ],
+      "etymology": "s.v. -έn˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntınnā́ū˘",
+      "headword_simple": "intinnaau",
+      "english": [
+        "your (pl.) grandmother"
+      ],
+      "etymology": "s.v. -āū˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntínnεss(ı)˘",
+      "headword_simple": "intinnessi",
+      "english": [
+        "your (pl.) sister"
+      ],
+      "etymology": "s.v. -εss(ı)˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntínnogo˘",
+      "headword_simple": "intinnogo",
+      "english": [
+        "your (pl.) mother-in-law"
+      ],
+      "etymology": "s.v. -ogo˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntínnu˘",
+      "headword_simple": "intinnu",
+      "english": [
+        "your (pl.) grandfather"
+      ],
+      "etymology": "s.v. -u˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntínod˘",
+      "headword_simple": "intinod",
+      "english": [
+        "your (pl.) father-in-law"
+      ],
+      "etymology": "s.v. -od˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntíng(ı)˘",
+      "headword_simple": "intingi",
+      "english": [
+        "your (pl.) maternal uncle"
+      ],
+      "etymology": "s.v. -g(ı)˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "ıntíssōd˘",
+      "headword_simple": "intissood",
+      "english": [
+        "your (pl.) sister's child"
+      ],
+      "etymology": "s.v. -ssōd˘",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    },
+    {
+      "headword": "íñır",
+      "headword_simple": "ingir",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§1752",
+        "§899"
+      ],
+      "english": [
+        "wait",
+        "remain",
+        "stay",
+        "wait for",
+        "await",
+        "expect"
+      ],
+      "verb_forms": {
+        "present": "āı˘íñírrı, εr˘íñírın (-ı˘, -rı˘, -rí˘); fut. āı˘bıñírrı; perf. āı˘íñírkorı."
+      },
+      "usage_examples": [
+        {
+          "nubian": "índo˘bıñírran ",
+          "english": "they will wait (etc.) here"
+        },
+        {
+          "nubian": "έr˘níg˘íñírın?",
+          "english": "whom are you waiting for (...do you expect)?"
+        }
+      ],
+      "etymology": "[< írıñ id. §899]",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 126
+    }
+  ]
+}

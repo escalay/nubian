@@ -1,0 +1,413 @@
+{
+  "book_page_number": 151,
+  "letter_section": "s",
+  "entries": [
+    {
+      "headword": "sóri-n",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sóri-n"
+        },
+        {
+          "dialect": "KD",
+          "form": "sóri-n"
+        }
+      ],
+      "english": [
+        "nose"
+      ],
+      "variant_forms": [
+        "sórin-n úrbur",
+        "sórin-n úffi",
+        "sórin dógo",
+        "sórin dóro",
+        "sórin-dūl-kōl",
+        "sórin-baččād-tōl"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "šr-t"
+        },
+        {
+          "language": "Coptic",
+          "form": "ϣⲁⲓ"
+        },
+        {
+          "language": "Coptic",
+          "form": "ϣⲁ"
+        },
+        {
+          "language": "Hamitic",
+          "form": "seru-t",
+          "meaning": "Nan."
+        }
+      ],
+      "arabic_translation": "Anf",
+      "arabic_script": "أنف",
+      "ipa": "/ˈsoːrin/",
+      "simple_roman": "sorin",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sórin-n úrbur KD. = nostril."
+    },
+    {
+      "headword": "soro-",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "soro-d"
+        },
+        {
+          "dialect": "DM",
+          "form": "soro-d"
+        }
+      ],
+      "english": [
+        "penis",
+        "scrotum",
+        "harlot",
+        "adultery"
+      ],
+      "variant_forms": [
+        "sorod-n ur",
+        "sorod-n kúmbu",
+        "sóro-s",
+        "sóros-kanē"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "saro",
+          "meaning": "copulate (Somali)"
+        }
+      ],
+      "arabic_translation": "Qadib / 'Ahira",
+      "arabic_script": "قضيب / عاهرة",
+      "ipa": "/ˈsoro/",
+      "simple_roman": "sorod",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sóros-kir. = commit adultery."
+    },
+    {
+      "headword": "sortoń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sortoń"
+        },
+        {
+          "dialect": "D",
+          "form": "sortomōńa"
+        }
+      ],
+      "english": [
+        "mallow"
+      ],
+      "arabic_translation": "Khubbayza",
+      "arabic_script": "خبيزة",
+      "ipa": "/sortoɲ/",
+      "simple_roman": "sortony",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sōw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sōw"
+        },
+        {
+          "dialect": "M",
+          "form": "sōww"
+        },
+        {
+          "dialect": "M",
+          "form": "sām"
+        }
+      ],
+      "english": [
+        "be dry",
+        "be withered",
+        "be ashamed"
+      ],
+      "variant_forms": [
+        "sōwa-d",
+        "sōwo-d",
+        "sōwi-būl",
+        "sōwo",
+        "sōw-ir"
+      ],
+      "usage_examples": [
+        "sōwi-būl (palsied)",
+        "sowa-dē (ashamed, shy)",
+        "sōwo (dryness)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ẓawa"
+        },
+        {
+          "language": "Arabic",
+          "form": "sām"
+        }
+      ],
+      "arabic_translation": "Jaffa / Khajila",
+      "arabic_script": "جف / خجل",
+      "ipa": "/soːw/",
+      "simple_roman": "soow",
+      "categories": [
+        "nature",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "sōwadē-ged tēgir mārōssin. = she could not stay owing to shyness."
+    },
+    {
+      "headword": "sowwār-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sowwār-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "sowwāw-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "suar-dē"
+        }
+      ],
+      "english": [
+        "bat"
+      ],
+      "arabic_translation": "Khuffash",
+      "arabic_script": "خفاش",
+      "ipa": "/sowˈwaːreː/",
+      "simple_roman": "sowwaaree",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sū"
+        }
+      ],
+      "english": [
+        "milk"
+      ],
+      "variant_forms": [
+        "sū fássi(r)",
+        "sū narri",
+        "sū-n koń",
+        "sū nīyo"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "ⲥⲉ"
+        },
+        {
+          "language": "Hamitic",
+          "form": "šab",
+          "meaning": "Bil."
+        },
+        {
+          "language": "Nilotic",
+          "form": "sā",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "Halib",
+      "arabic_script": "حليب",
+      "ipa": "/suː/",
+      "simple_roman": "suu",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sū fássi fresh milk. = Fresh milk."
+    },
+    {
+      "headword": "subūba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "subūba"
+        }
+      ],
+      "english": [
+        "demon leopard or hyena"
+      ],
+      "arabic_translation": "Shaytan muraqqat (fahd aw dab')",
+      "arabic_script": "شيطان مرقط (فهد أو ضبع)",
+      "ipa": "/suˈbuːba/",
+      "simple_roman": "subuuba",
+      "categories": [
+        "animal",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "sub-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sub-ē"
+        }
+      ],
+      "english": [
+        "little paddle"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sīb",
+          "meaning": "punt pole"
+        },
+        {
+          "language": "Hamitic",
+          "form": "sēb",
+          "meaning": "Somali/Beja paddle"
+        }
+      ],
+      "arabic_translation": "Mijdaf saghir",
+      "arabic_script": "مجذاف صغير",
+      "ipa": "/suˈbeː/",
+      "simple_roman": "subee",
+      "categories": [
+        "tool",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "súbro",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "súbro"
+        }
+      ],
+      "english": [
+        "leaves of Hibiscus"
+      ],
+      "arabic_translation": "Awraq al-karkade",
+      "arabic_script": "أوراق الكركديه",
+      "ipa": "/ˈsubro/",
+      "simple_roman": "subro",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sud",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sud"
+        },
+        {
+          "dialect": "M",
+          "form": "zūd"
+        }
+      ],
+      "english": [
+        "slip from the hand",
+        "fall"
+      ],
+      "arabic_translation": "Inzalaqa",
+      "arabic_script": "انزلق",
+      "ipa": "/sud/",
+      "simple_roman": "sud",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sūd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sūd"
+        }
+      ],
+      "english": [
+        "the height of",
+        "extremely",
+        "all manner of"
+      ],
+      "usage_examples": [
+        "adel sūd (very good things)",
+        "mili sūd (all manner of evil)",
+        "nard-in sūd (a sort of spikenard)"
+      ],
+      "arabic_translation": "Ghaya / Qimma",
+      "arabic_script": "غاية / قمة",
+      "ipa": "/suːd/",
+      "simple_roman": "suud",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "adel sūd. = very good things."
+    }
+  ],
+  "extraction_notes": "Page 151 covers entries beginning with 's'. Note the variation between K (Kenzi) and M (Mahas) dialects in phonetic shifts such as s/z in 'sud/zud' and 'sorin' variants."
+}

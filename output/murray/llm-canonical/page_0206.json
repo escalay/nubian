@@ -1,0 +1,503 @@
+{
+  "book_page_number": 158,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "šur-e",
+      "pos": "v.i.",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šur-e"
+        },
+        {
+          "dialect": "D",
+          "form": "šōr"
+        }
+      ],
+      "english": [
+        "take counsel",
+        "counsel"
+      ],
+      "usage_examples": [
+        "šur-e K. v.i. take counsel.",
+        "šōr D. s. counsel."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šūr",
+          "meaning": "counsel"
+        }
+      ],
+      "arabic_translation": "يستشير",
+      "arabic_script": "استشار",
+      "ipa": "/ˈʃuːr.e/",
+      "simple_roman": "shure",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "šūr",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "ter-ga šur-e-ki. = Go take counsel with him."
+    },
+    {
+      "headword": "šur-tē",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šur-tē"
+        },
+        {
+          "dialect": "K",
+          "form": "šuttē"
+        },
+        {
+          "dialect": "D",
+          "form": "suttē"
+        },
+        {
+          "dialect": "M",
+          "form": "surutti"
+        }
+      ],
+      "english": [
+        "quickly",
+        "at once",
+        "running noose",
+        "slip knot"
+      ],
+      "variant_forms": [
+        "šúrti-kobē",
+        "širta-kofē"
+      ],
+      "arabic_translation": "بسرعة",
+      "arabic_script": "بسرعة",
+      "ipa": "/ˈʃur.teː/",
+      "simple_roman": "shurtee",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šur-tē tā. = Come quickly!"
+    },
+    {
+      "headword": "šuru",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šuru"
+        }
+      ],
+      "english": [
+        "movable part of the wooden fastening of the door"
+      ],
+      "arabic_translation": "مزلاج",
+      "arabic_script": "مزلاج الباب الخشبي",
+      "ipa": "/ˈʃu.ru/",
+      "simple_roman": "shuru",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "šúwwi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šúwwi"
+        }
+      ],
+      "english": [
+        "disobedient",
+        "mischievous"
+      ],
+      "arabic_translation": "عاصي",
+      "arabic_script": "عاصي",
+      "ipa": "/ˈʃuw.vi/",
+      "simple_roman": "shuwwi",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tā",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tā"
+        }
+      ],
+      "english": [
+        "only"
+      ],
+      "arabic_translation": "فقط",
+      "arabic_script": "فقط",
+      "ipa": "/taː/",
+      "simple_roman": "ta",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ta"
+        },
+        {
+          "dialect": "ON",
+          "form": "taa"
+        }
+      ],
+      "english": [
+        "maid"
+      ],
+      "arabic_translation": "خادمة",
+      "arabic_script": "خادمة",
+      "ipa": "/taː/",
+      "simple_roman": "ta",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "tā",
+      "pos": "v.i.",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tā"
+        },
+        {
+          "dialect": "KDM",
+          "form": "tār"
+        }
+      ],
+      "english": [
+        "come"
+      ],
+      "arabic_translation": "يأتي",
+      "arabic_script": "تعال",
+      "ipa": "/taː/",
+      "simple_roman": "ta",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "tār",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "milla-ni tā. = Come well."
+    },
+    {
+      "headword": "tā",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tā"
+        }
+      ],
+      "english": [
+        "in order that",
+        "as",
+        "like"
+      ],
+      "usage_examples": [
+        "tā ur-kōn irbē-rókom = that ye too may know.",
+        "ai káb-ir tā ir káb-nam = I eat what you eat."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tá",
+          "meaning": "because of"
+        }
+      ],
+      "arabic_translation": "لكي",
+      "arabic_script": "لكي",
+      "ipa": "/taː/",
+      "simple_roman": "ta",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tăb",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tăb"
+        },
+        {
+          "dialect": "KD",
+          "form": "tabb"
+        },
+        {
+          "dialect": "M",
+          "form": "tăf"
+        }
+      ],
+      "english": [
+        "touch",
+        "sense of touch",
+        "grope",
+        "feel for"
+      ],
+      "variant_forms": [
+        "tab-ir KD.",
+        "taf-ir M.",
+        "tabtab K."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tăb",
+          "meaning": "touch"
+        },
+        {
+          "language": "Egyptian",
+          "form": "dp-t",
+          "meaning": "taste"
+        }
+      ],
+      "arabic_translation": "يلمس",
+      "arabic_script": "لمس",
+      "ipa": "/tæb/",
+      "simple_roman": "tab",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tab",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tab"
+        }
+      ],
+      "english": [
+        "dip in",
+        "quench"
+      ],
+      "arabic_translation": "يغمس",
+      "arabic_script": "غمس",
+      "ipa": "/tab/",
+      "simple_roman": "tab",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tăb-īd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tăb-īd"
+        },
+        {
+          "dialect": "KDM",
+          "form": "tamb-īd"
+        }
+      ],
+      "english": [
+        "smith"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tum-ál",
+          "meaning": "smith"
+        },
+        {
+          "language": "Hamitic",
+          "form": "tamb-iti",
+          "meaning": "beat"
+        }
+      ],
+      "arabic_translation": "حداد",
+      "arabic_script": "حداد",
+      "ipa": "/tæˈbiːd/",
+      "simple_roman": "tabiid",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "root": "tamb",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tab-ir",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tab-ir"
+        },
+        {
+          "dialect": "K",
+          "form": "tabb-ir"
+        }
+      ],
+      "english": [
+        "console",
+        "comfort"
+      ],
+      "variant_forms": [
+        "tabe-takk"
+      ],
+      "usage_examples": [
+        "aigi tabbir-el dāmūnum = I have no one to comfort me."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ta'b",
+          "meaning": "pleasure"
+        }
+      ],
+      "arabic_translation": "يعزي",
+      "arabic_script": "عزى",
+      "ipa": "/tabˈir/",
+      "simple_roman": "tabir",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "tač",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tač"
+        }
+      ],
+      "english": [
+        "call out to",
+        "call out for"
+      ],
+      "usage_examples": [
+        "ikka tačinnan = they are calling for you."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tak",
+          "meaning": "speak"
+        }
+      ],
+      "arabic_translation": "ينادي",
+      "arabic_script": "ينادي",
+      "ipa": "/tatʃ/",
+      "simple_roman": "tach",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "taddo",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "taddo"
+        },
+        {
+          "dialect": "K",
+          "form": "teddo"
+        }
+      ],
+      "english": [
+        "there",
+        "thither"
+      ],
+      "arabic_translation": "هناك",
+      "arabic_script": "هناك",
+      "ipa": "/ˈtad.do/",
+      "simple_roman": "taddo",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tadur",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tadur"
+        }
+      ],
+      "english": [
+        "accomplish",
+        "complete"
+      ],
+      "usage_examples": [
+        "only in Luke ix. 31 accomplish, complete."
+      ],
+      "arabic_translation": "يكمل",
+      "arabic_script": "أنجز",
+      "ipa": "/taˈdur/",
+      "simple_roman": "tadur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    }
+  ],
+  "extraction_notes": "Page 158 contains entries for the letter T begins after a few leftover entries for Š (Sh). Several forms of 'tā' appear with different meanings (only, maid, come, conj). The entry for smith (tăb-īd) is noted as derived from a root 'tamb' meaning beat. Cognitive references include Hamitic, Nilotic, and Arabic sources."
+}

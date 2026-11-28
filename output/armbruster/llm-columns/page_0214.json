@@ -1,0 +1,888 @@
+{
+  "page_number": 214,
+  "total_entries": 25,
+  "entries": [
+    {
+      "headword": "témmé-katti-",
+      "headword_simple": "temme-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be completed"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğéllıt˘tεmmέgoran",
+          "english": "they (have) finished the work."
+        },
+        {
+          "nubian": "ğéllıt˘tεmmέgómunan",
+          "english": "they did not finish (have not finished) the work."
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "tén˘",
+      "headword_simple": "ten",
+      "pos": "gen.",
+      "english": [
+        "of him",
+        "of her",
+        "of it",
+        "his",
+        "her",
+        "its"
+      ],
+      "verb_forms": {
+        "present": "gen. of tér˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ténn˘",
+          "english": "variant form"
+        }
+      ],
+      "categories": [
+        "pronouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "ténd(ı)˘",
+      "headword_simple": "tendi",
+      "grammar_refs": [
+        "s.v. tér˘"
+      ],
+      "english": [
+        "his",
+        "hers",
+        "its"
+      ],
+      "categories": [
+        "pronouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "tennĕ˘",
+      "headword_simple": "tenne",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§1995",
+        "§4469"
+      ],
+      "english": [
+        "again",
+        "more"
+      ],
+      "verb_forms": {
+        "present": "tennĕc., ténnεv."
+      },
+      "usage_examples": [
+        {
+          "nubian": "tennĕ˘báññi",
+          "english": "say it again."
+        },
+        {
+          "nubian": "dókkon˘ténn˘āumεwwέ",
+          "english": "(a) don’t (pl.) do it again; (b) don’t (pl.) make any more."
+        },
+        {
+          "nubian": "kálgı˘ténn˘étta and ténne˘kálgı˘étta",
+          "english": "bring some more food (bread)."
+        },
+        {
+          "nubian": "éssıt˘ténn˘étta",
+          "english": "bring some more water."
+        },
+        {
+          "nubian": "ténn˘éssıg˘étta",
+          "english": "(a) bring some more water; (b, ténn gen. of tér) bring his (her, its) water."
+        },
+        {
+          "nubian": "εr˘ténne˘sáhanıd˘dólná?",
+          "english": "do you want some more plates?"
+        },
+        {
+          "nubian": "ádεmı˘ténne˘dīgoran",
+          "english": "more people (have) died."
+        }
+      ],
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "tennĕ-g˘",
+      "headword_simple": "tenne-g",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§1995",
+        "§4470",
+        "5981",
+        "§626b"
+      ],
+      "english": [
+        "again",
+        "more"
+      ],
+      "verb_forms": {
+        "present": "ténnĕg"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tennĕ˘bitámunan and tennέb˘bitámunan",
+          "english": "they will not come again."
+        },
+        {
+          "nubian": "ténne˘naddufέ, ténnegı˘naddufέ and ténnen˘naddufέ",
+          "english": "clean him (her, it, them) again."
+        },
+        {
+          "nubian": "ténn˘étta and tennĕg˘étta",
+          "english": "bring some more (apporte encore)."
+        },
+        {
+          "nubian": "ténne˘wέg˘étta",
+          "english": "bring another (one more, encore un)."
+        }
+      ],
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "tennĕgon˘",
+      "headword_simple": "tennegon",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§1995",
+        "§4471",
+        "§626b"
+      ],
+      "english": [
+        "again",
+        "also"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tennĕgon˘āgón",
+          "english": "(s)he is (you are) singing again."
+        },
+        {
+          "nubian": "tennegom˘báññi",
+          "english": "say it again."
+        }
+      ],
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "tennĕgóng(ı)˘",
+      "headword_simple": "tennegongi",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§1995",
+        "§5981"
+      ],
+      "english": [
+        "again"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tennegóngı˘tágoran",
+          "english": "they came (have come) again."
+        }
+      ],
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "ténn-í˘",
+      "headword_simple": "tenn-i",
+      "grammar_refs": [
+        "s.v. í˘"
+      ],
+      "english": [
+        "his hand",
+        "her hand"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "tennūra˘",
+      "headword_simple": "tennura",
+      "pos": "n.",
+      "english": [
+        "petticoat"
+      ],
+      "object_form": "-rag˘",
+      "plural_form": "-ranč(ı)˘",
+      "etymology": "[< تنورة id.]",
+      "arabic_translation": "تنورة",
+      "arabic_script": "تـنـّـورة",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "tenšīga˘",
+      "headword_simple": "tenshiga",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d"
+      ],
+      "english": [
+        "pinch of snuff"
+      ],
+      "object_form": "-gag˘",
+      "etymology": "[< Sudan Ar. تنشيقة tenšīga id.]",
+      "arabic_translation": "تنشيقة",
+      "arabic_script": "تنشيقة",
+      "categories": [
+        "household"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "tέp!",
+      "headword_simple": "tep",
+      "pos": "imperat.",
+      "english": [
+        "stand"
+      ],
+      "verb_forms": {
+        "present": "of tέb v.i. stand, etc.",
+        "imperative": "tέp!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "tér˘",
+      "headword_simple": "ter",
+      "pos": "pers. pron.",
+      "grammar_refs": [
+        "§1718",
+        "§2604ff.",
+        "§5076ff.",
+        "§4591"
+      ],
+      "english": [
+        "he",
+        "she",
+        "it"
+      ],
+      "object_form": "tékk(ı)˘, -ki",
+      "plural_form": "tír˘ q.v.",
+      "usage_examples": [
+        {
+          "nubian": "tεr˘ógığun",
+          "english": "he’s a man."
+        }
+      ],
+      "etymology": "[cp. ON. Tap id. GNT s.v.]",
+      "arabic_translation": "هو ، هي",
+      "categories": [
+        "pronouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 214
+    },
+    {
+      "headword": "tér",
+      "headword_simple": "ter",
+      "english": [
+        "he",
+        "she",
+        "it"
+      ],
+      "verb_forms": {
+        "present": "térun˘ or taran˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tér˘ogíč-taran˘",
+          "english": "he's the man."
+        },
+        {
+          "nubian": "tér˘ēn-un˘",
+          "english": "she's a woman."
+        },
+        {
+          "nubian": "tér˘ēn-taran˘",
+          "english": "she's the woman."
+        },
+        {
+          "nubian": "tér˘sé? and tés˘sé? (§683)",
+          "english": "where is (s)he (it)?"
+        },
+        {
+          "nubian": "tékk˘úwe˘",
+          "english": "call him (her, it)."
+        },
+        {
+          "nubian": "tékkı˘nálli˘",
+          "english": "I see him (her, it)."
+        },
+        {
+          "nubian": "ténn-ā˘ (§1671)",
+          "english": "his (her, its) heart."
+        },
+        {
+          "nubian": "ténn-ur˘dúlun˘",
+          "english": "his (her, its) head is large."
+        },
+        {
+          "nubian": "ténn˘úrkı˘nálli˘",
+          "english": "I see his (her, its) head."
+        },
+        {
+          "nubian": "ténn˘ágıl˘",
+          "english": "his (her, its) mouth."
+        },
+        {
+          "nubian": "tém˘béledun˘ (§595)",
+          "english": "it's his (her, its) country (village)."
+        },
+        {
+          "nubian": "tén˘dúngı˘sé?",
+          "english": "where is his (her) money?"
+        },
+        {
+          "nubian": "tén˘fēriš˘, tém˘fēriš˘ and téf˘fēriš˘ (§543)",
+          "english": "his (her) bed-clothes."
+        },
+        {
+          "nubian": "tén˘gadíje˘ (§648)",
+          "english": "his (her) lawsuit."
+        },
+        {
+          "nubian": "tén˘ǧéb˘",
+          "english": "his (her) pocket."
+        },
+        {
+          "nubian": "tén˘hánu˘ and téh˘hánu˘ (§561)",
+          "english": "his (her) donkey."
+        },
+        {
+          "nubian": "tén˘ká˘ (§659)",
+          "english": "his (her) house."
+        },
+        {
+          "nubian": "tén˘luzúm˘ and tél˘luzúm˘ (§583)",
+          "english": "his (her, its) necessity."
+        },
+        {
+          "nubian": "tém˘míss(ı)˘ (§608 §4696a)",
+          "english": "his (her, its) eye(s)."
+        },
+        {
+          "nubian": "tén˘néd˘",
+          "english": "his (her, its) tongue."
+        },
+        {
+          "nubian": "tén˘ráddı-taran˘ and tér˘ráddı-tànnan˘ (§671)",
+          "english": "it's his (her) answer (it's the answer to it)."
+        },
+        {
+          "nubian": "tén˘súkkar˘ and tés˘súkkar˘ (§681)",
+          "english": "his (her, its) sugar."
+        },
+        {
+          "nubian": "tén˘šawál˘ and tēš˘šawál˘ (§699)",
+          "english": "his (her, its) sack."
+        },
+        {
+          "nubian": "tén˘tábla˘",
+          "english": "his (her, its) padlock."
+        },
+        {
+          "nubian": "téw˘wél˘ (§722)",
+          "english": "his (her) dog."
+        },
+        {
+          "nubian": "tén˘zábıd˘ and téz˘zábıd˘ (§736)",
+          "english": "his (its) officer."
+        },
+        {
+          "nubian": "tér˘mállɛ˘ (§5195)",
+          "english": "all of him (her, it)."
+        },
+        {
+          "nubian": "tér˘málles˘sókkɛgoran˘ (-s˘s- < -g˘s- §678)",
+          "english": "they took (have taken) it all."
+        },
+        {
+          "nubian": "tér˘ogíǧ˘mágasun˘ (§4843)",
+          "english": "that man is a thief."
+        },
+        {
+          "nubian": "íčči-tarán-ter˘ (§5104)",
+          "english": "that's the milk."
+        }
+      ],
+      "arabic_translation": "هو، هي، هو (لغير العاقل)",
+      "arabic_script": "هو / هي",
+      "ipa": "/tɛr/",
+      "categories": [
+        "pronouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 214
+    },
+    {
+      "headword": "-tèdde˘...?",
+      "headword_simple": "-tedde...?",
+      "grammar_refs": [
+        "§§4277",
+        "5853",
+        "5083",
+        "5855"
+      ],
+      "english": [
+        "interrogative particle is it that...?",
+        "sign of predication",
+        "is...?, are...?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ér˘élgon-tèdde˘-nálin? (§5083)",
+          "english": "do you still see him (her, it, them)?"
+        },
+        {
+          "nubian": "ír˘élgon-tèdde˘-nállu?",
+          "english": "do you (pl.) still see him (her, it, them)?"
+        },
+        {
+          "nubian": "ní-tèdde˘-mán˘ǧūbūl?",
+          "english": "who's that (over there) coming?"
+        },
+        {
+          "nubian": "nígu-tèdde˘-mán˘ǧūbūli?",
+          "english": "who are those (over there) coming?"
+        }
+      ],
+      "arabic_translation": "هل...؟ (أداة استفهام إخبارية)",
+      "arabic_script": "هل...؟",
+      "categories": [
+        "grammar",
+        "particles"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 214
+    },
+    {
+      "headword": "-tèddé?",
+      "headword_simple": "tedde?",
+      "grammar_refs": [
+        "§§4248",
+        "5808-16",
+        "537"
+      ],
+      "english": [
+        "deictic interrogative sign of predication",
+        "is it...?",
+        "is that...?",
+        "are (they)...?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tér˘ogíču-tèddé?",
+          "english": "is that the man?"
+        },
+        {
+          "nubian": "tér˘ní˘-tèddé?",
+          "english": "who's that? (who is (s)he?)"
+        },
+        {
+          "nubian": "māmángu˘nígu˘-tèddé?",
+          "english": "who are those yonder?"
+        },
+        {
+          "nubian": "ǧélli˘halás˘-tèddé?",
+          "english": "is the work finished?"
+        }
+      ],
+      "etymology": "[= ˘té? [< ˘tér-*dé? §537]]",
+      "arabic_translation": "أهو؟ هل ذلك؟",
+      "arabic_script": "أأنت؟ / أذاك؟",
+      "categories": [
+        "grammar",
+        "particles"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 214
+    },
+    {
+      "headword": "téddo",
+      "headword_simple": "teddo",
+      "pos": "adv., pron.",
+      "grammar_refs": [
+        "§4447",
+        "§§5858-60"
+      ],
+      "english": [
+        "on him/her/it",
+        "in him/her/it",
+        "to him/her/it",
+        "there (near)",
+        "thither (near)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "téddo˘",
+          "english": "(s)he (it) is (they are) in him (her, it), (s)he (it) is there, they are there."
+        },
+        {
+          "nubian": "téddo˘tōrεdágran˘",
+          "english": "they have gone in there."
+        },
+        {
+          "nubian": "téddo˘bún˘",
+          "english": "(s)he (it) lies (is) in there."
+        }
+      ],
+      "arabic_translation": "عليه، فيه، إليه، هناك، إلى هناك",
+      "categories": [
+        "pronouns",
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 214
+    },
+    {
+      "headword": "tékk-ε",
+      "headword_simple": "tekke",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§1532",
+        "§§4409, 5940, 5955"
+      ],
+      "english": [
+        "in that (this) manner",
+        "way",
+        "position",
+        "posture",
+        "direction",
+        "so",
+        "thus",
+        "like that (this)"
+      ],
+      "verb_forms": {
+        "present": "tékkέ"
+      },
+      "usage_examples": [
+        {
+          "nubian": "serεgīráu, tέkkέ!",
+          "english": "do it properly, like that!"
+        }
+      ],
+      "etymology": "[< tékk- demonstrative (§5103) that (this) + -έ *have a tendency to (§213), so *having a tendency to that (this)]",
+      "arabic_translation": "بهذه الطريقة، هكذا",
+      "categories": [
+        "adverbs",
+        "demonstratives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 214
+    },
+    {
+      "headword": "tékk-εd",
+      "headword_simple": "tekked",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§469",
+        "§1532",
+        "§966",
+        "§§5858-60",
+        "§§4460",
+        "§6007"
+      ],
+      "english": [
+        "by (with, at, to, from, etc.) him (her, it, that, this)",
+        "in that (this) way",
+        "thereby",
+        "thus",
+        "so",
+        "there"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tέkkεk˘kús˘",
+          "english": "(pointing to an instrument) open it with that."
+        },
+        {
+          "nubian": "tέkkεk˘kúlub˘bálko!",
+          "english": "mind the stone(s) there (in that place)!"
+        },
+        {
+          "nubian": "tέkkεd˘εsmáng˘úwε˘",
+          "english": "from there (where you are) call εoθmán."
+        }
+      ],
+      "arabic_translation": "معه، به، هناك، بتلك الطريقة",
+      "categories": [
+        "adverbs",
+        "demonstratives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 214
+    },
+    {
+      "headword": "tékk-εg, -gi",
+      "headword_simple": "tekkeg",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§§4409a",
+        "5940",
+        "5982"
+      ],
+      "english": [
+        "in that (this) manner",
+        "in that way"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tέkkεg˘áu˘",
+          "english": "do it in that way."
+        }
+      ],
+      "arabic_translation": "بتلك الطريقة",
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 214
+    },
+    {
+      "headword": "ték-kiri",
+      "headword_simple": "tekkiri",
+      "pos": "pers. pron. adj.",
+      "grammar_refs": [
+        "§1701",
+        "§§2539-40",
+        "2635"
+      ],
+      "english": [
+        "like him",
+        "like her",
+        "like it"
+      ],
+      "arabic_translation": "مثله، مثلها",
+      "categories": [
+        "pronouns",
+        "comparisons"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 214
+    },
+    {
+      "headword": "tén-d(ı), -di",
+      "headword_simple": "tendi",
+      "pos": "abs. poss. pron.",
+      "grammar_refs": [
+        "§2637"
+      ],
+      "english": [
+        "his",
+        "hers",
+        "its"
+      ],
+      "object_form": "-dig˘",
+      "plural_form": "-dinč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "téndıg˘έtta˘",
+          "english": "bring his (hers, its)."
+        }
+      ],
+      "arabic_translation": "ملكه، ملكها",
+      "categories": [
+        "pronouns",
+        "possessives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 214
+    },
+    {
+      "headword": "téndı-kıri",
+      "headword_simple": "tendikiri",
+      "pos": "pers. pron. adj.",
+      "grammar_refs": [
+        "§2638"
+      ],
+      "english": [
+        "resembling that appertaining to him (her, it)",
+        "like his (hers, its)"
+      ],
+      "arabic_translation": "يشبه ما يخصه/يخصها",
+      "categories": [
+        "pronouns",
+        "comparisons"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 214
+    },
+    {
+      "headword": "tεndínčı-kıri",
+      "headword_simple": "tendinchikiri",
+      "pos": "pers. pron. adj.",
+      "grammar_refs": [
+        "§2638"
+      ],
+      "english": [
+        "resembling those appertaining to him (her, it)",
+        "like his (hers, its)"
+      ],
+      "arabic_translation": "يشبه الأشياء التي تخصه/يخصها",
+      "categories": [
+        "pronouns",
+        "comparisons"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 214
+    },
+    {
+      "headword": "tέr",
+      "headword_simple": "ter",
+      "pos": "v.t.",
+      "english": [
+        "sow",
+        "plant"
+      ],
+      "verb_forms": {
+        "present": "aı˘tέrrı˘, εr˘tέrın˘ (-rī˘, rí˘ )"
+      },
+      "usage_examples": [
+        {
+          "nubian": "máret˘tέrkoran˘",
+          "english": "they sowed (have sown) (the) millet."
+        },
+        {
+          "nubian": "innówıd˘dúhurm˘bádır˘máron˘ tέrıb˘bıtέru˘",
+          "english": "this afternoon we shall sow the millet (seeds)."
+        },
+        {
+          "nubian": "arídkı˘tέrran˘",
+          "english": "they sow the land."
+        }
+      ],
+      "arabic_translation": "يزرع، يبذر",
+      "categories": [
+        "agriculture",
+        "verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 214
+    },
+    {
+      "headword": "tέrar",
+      "headword_simple": "terar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "sowing",
+        "tillage",
+        "cultivation",
+        "growing crop"
+      ],
+      "object_form": "tέrark(ı)˘, -rárk(ı)˘, -ki˘",
+      "plural_form": "tέrari˘",
+      "usage_examples": [
+        {
+          "nubian": "tέrarn˘árıd˘",
+          "english": "sown ground, cultivated land."
+        }
+      ],
+      "arabic_translation": "زراعة، حراثة، محصول",
+      "categories": [
+        "agriculture",
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 214
+    }
+  ]
+}

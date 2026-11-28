@@ -1,0 +1,676 @@
+{
+  "page_number": 140,
+  "total_entries": 19,
+  "entries": [
+    {
+      "headword": "-kiññ˘",
+      "headword_simple": "kinn",
+      "pos": "suffix",
+      "english": [
+        "out",
+        "without",
+        "penniless",
+        "devoid of",
+        "useless",
+        "waterless",
+        "free from"
+      ],
+      "object_form": "-kiññıg˘",
+      "plural_form": "-kiññınč(ı)˘",
+      "verb_forms": {
+        "present": "(-gud- §534), (-tut- < -gut- §707)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âi˘dúngıkıññ˘éri",
+          "english": "I am penniless."
+        },
+        {
+          "nubian": "ér˘dúngıkıññın",
+          "english": "you are penniless."
+        },
+        {
+          "nubian": "tér˘dúngıkıññın",
+          "english": "(s)he is penniless."
+        },
+        {
+          "nubian": "ár˘dúngıkıññınč˘éru",
+          "english": "we are penniless."
+        },
+        {
+          "nubian": "ír˘dúngıkıññınč˘éru",
+          "english": "you (pl.) are penniless."
+        },
+        {
+          "nubian": "tír˘dúngıkıññınč˘erán",
+          "english": "they are penniless."
+        },
+        {
+          "nubian": "gámb˘ádkıññı˘nεfémunun",
+          "english": "the (an) axe without a handle is useless."
+        },
+        {
+          "nubian": "ágar˘éssıkıññıd˘dólmunan",
+          "english": "they don't like (want) a waterless place."
+        },
+        {
+          "nubian": "ágarı˘kultıkıññınčıt˘tebéran",
+          "english": "they search for (the) places free from flies."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "privative suffix"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 140
+    },
+    {
+      "headword": "-kiññır˘",
+      "headword_simple": "kinnir",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§5860",
+        "§4287",
+        "§4442"
+      ],
+      "english": [
+        "without"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âi˘dúngıkıññır˘ágri",
+          "english": "I am (etc. s.v. ág) without money."
+        },
+        {
+          "nubian": "dúngıkıññır˘āğğéllıgāwın",
+          "english": "(s)he is working without money (i.e. wages)."
+        },
+        {
+          "nubian": "óllıkıññır˘tókkon˘âig˘óğımen",
+          "english": "don't take me to a place without shade."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "adverbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 140
+    },
+    {
+      "headword": "kıññıg˘ır",
+      "headword_simple": "kinnigir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3703",
+        "§3747α, b, i",
+        "§5580",
+        "§5708"
+      ],
+      "english": [
+        "cause or allow to be devoid of",
+        "deprive of",
+        "not give"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngık˘kıññıgır",
+          "english": "cause or allow to lack money, not give money to."
+        },
+        {
+          "nubian": "âi˘ékkı˘kálgı˘kıññıgíddi",
+          "english": "I do (shall) not give you food."
+        },
+        {
+          "nubian": "át˘tírgı˘kálgı˘kıññıgıríddu",
+          "english": "we do (shall) not give them food."
+        },
+        {
+          "nubian": "tımbáb˘tékkı˘hāğak˘kıññıgírkó",
+          "english": "his father didn't give (hasn't given) him anything."
+        },
+        {
+          "nubian": "âi˘ékkı˘mahījakıññıgíddi",
+          "english": "I shall pay you no wages."
+        },
+        {
+          "nubian": "âi˘ékk˘ém˘mahíjak˘kıññıgíddi",
+          "english": "I shall deprive you of your wages (...not pay you your wages)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 140
+    },
+    {
+      "headword": "kínja˘",
+      "headword_simple": "kinja",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§1034"
+      ],
+      "english": [
+        "small",
+        "young"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kínja˘ = kíñña˘",
+          "english": "small, young."
+        }
+      ],
+      "ipa": "/kindʒa/",
+      "categories": [
+        "descriptors"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 140
+    },
+    {
+      "headword": "-k˘ır",
+      "headword_simple": "k-ir",
+      "pos": "suffix",
+      "grammar_refs": [
+        "§3665",
+        "§908"
+      ],
+      "english": [
+        "objective causative suffix"
+      ],
+      "etymology": "objective suffix (§908) + -ır causative suffix (§3665)",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 140
+    },
+    {
+      "headword": "kırā́gε˘",
+      "headword_simple": "kirage",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1017",
+        "§4750",
+        "§4810"
+      ],
+      "english": [
+        "Sunday"
+      ],
+      "object_form": "-gεg˘",
+      "plural_form": "-gεnč(ı)˘",
+      "compounds": [
+        {
+          "form": "kırā́gε˘jóm",
+          "meaning": "Sunday"
+        },
+        {
+          "form": "kırā́gε˘nahár",
+          "meaning": "Sunday"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ásal˘kırā́gεn tomorrow",
+          "english": "tomorrow is Sunday."
+        }
+      ],
+      "etymology": "[< Κυριακή id. RN, LN, AZN s.v., cp. ON. κυριακε id. GNT s.v., GCD, p. 11]",
+      "arabic_translation": "الأحد",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 140
+    },
+    {
+      "headword": "kırágε",
+      "headword_simple": "kiraage",
+      "english": [
+        "Sunday"
+      ],
+      "verb_forms": {
+        "present": "táran˘"
+      },
+      "compounds": [
+        {
+          "form": "kırágεg˘, -gεgi˘",
+          "meaning": "on Sunday",
+          "grammar_ref": "§4665"
+        },
+        {
+          "form": "kırágε˘jómg(ı)˘, -gi˘",
+          "meaning": "on Sunday"
+        },
+        {
+          "form": "kırágε˘jómır˘",
+          "meaning": "on Sunday"
+        },
+        {
+          "form": "kırágε˘nahárk(ı)˘, -ki˘",
+          "meaning": "on Sunday"
+        },
+        {
+          "form": "kırágε˘nahárro˘",
+          "meaning": "on Sunday"
+        },
+        {
+          "form": "kırágεrtōn˘",
+          "meaning": "since Sunday"
+        },
+        {
+          "form": "kırágε˘jómırtōn˘",
+          "meaning": "since Sunday"
+        },
+        {
+          "form": "kırágε˘nahárrotōn˘",
+          "meaning": "since Sunday"
+        },
+        {
+          "form": "kırágεm˘móṇkon˘",
+          "meaning": "till Sunday"
+        },
+        {
+          "form": "kırágεm˘bókkon˘",
+          "meaning": "till Sunday"
+        },
+        {
+          "form": "kırágε˘tál˘",
+          "meaning": "next Sunday",
+          "grammar_ref": "§4794"
+        },
+        {
+          "form": "kırágε˘táln˘dór˘",
+          "meaning": "next Sunday week",
+          "grammar_ref": "§4796"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kırágεt˘táran˘",
+          "english": "they come on Sunday."
+        },
+        {
+          "nubian": "kırágεb˘bitáran˘",
+          "english": "they will come on Sunday."
+        },
+        {
+          "nubian": "kırágε˘jómgı˘tágoran˘",
+          "english": "they came on Sunday."
+        }
+      ],
+      "arabic_translation": "الأحد",
+      "arabic_script": "الأحد",
+      "categories": [
+        "time",
+        "calendar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 140
+    },
+    {
+      "headword": "kırāgέn-d(ı)˘",
+      "headword_simple": "kiraageen-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to Sunday",
+        "Sunday's"
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 140
+    },
+    {
+      "headword": "kırâı",
+      "headword_simple": "kirai",
+      "pos": "n.",
+      "english": [
+        "payment for service",
+        "pay",
+        "wage",
+        "hire"
+      ],
+      "object_form": "-râig˘",
+      "plural_form": "-râinč(ı)˘",
+      "verb_forms": {
+        "perfect": "bitíddan˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éṇ˘kırâig˘ékkı˘bitíddan˘",
+          "english": "they will give you your pay."
+        }
+      ],
+      "etymology": "[< كراء id. (§1215a); cp. Amh. kiray id.]",
+      "arabic_translation": "كراء، أجرة",
+      "arabic_script": "كراء",
+      "categories": [
+        "economy",
+        "legal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 140
+    },
+    {
+      "headword": "-kırı",
+      "headword_simple": "-kiri",
+      "pos": "suffix",
+      "grammar_refs": [
+        "§1701",
+        "§§2539-42",
+        "5055-8",
+        "§1162",
+        "§534"
+      ],
+      "english": [
+        "forming adjectives like, resembling, similar to, -ish"
+      ],
+      "object_form": "-kırıg˘",
+      "plural_form": "-kırínč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "ter˘gírídkírın˘ (˘gírídkírın˘)",
+          "english": "(s)he (it) is like an ape."
+        },
+        {
+          "nubian": "tır˘gírídkírínčı́n˘",
+          "english": "they are like apes."
+        },
+        {
+          "nubian": "kúlu˘kúmbukírı-wēn˘nálkoran˘",
+          "english": "they saw (have seen) a stone resembling an egg."
+        },
+        {
+          "nubian": "ter˘âıkírın˘",
+          "english": "(s)he (it) is like me."
+        },
+        {
+          "nubian": "ter˘ékkírın˘",
+          "english": "(s)he (it) is like you."
+        },
+        {
+          "nubian": "ter˘tékkírın˘",
+          "english": "(s)he (it) is like him (her) it."
+        },
+        {
+          "nubian": "ter˘árkírın˘",
+          "english": "(s)he (it) is like us."
+        },
+        {
+          "nubian": "ter˘írkírın˘",
+          "english": "(s)he (it) is like you (pl.)."
+        },
+        {
+          "nubian": "ter˘tírkírın˘",
+          "english": "(s)he (it) is like them."
+        },
+        {
+          "nubian": "aı˘ékkır˘éri˘",
+          "english": "I am like you."
+        },
+        {
+          "nubian": "ar˘ékkır˘éru˘",
+          "english": "we are like you."
+        },
+        {
+          "nubian": "tır˘ékkır˘erán˘",
+          "english": "they are like you."
+        },
+        {
+          "nubian": "ar˘ékkırínčı́n˘",
+          "english": "we are like you."
+        },
+        {
+          "nubian": "tır˘ékkırínčı́n˘",
+          "english": "they are like you."
+        },
+        {
+          "nubian": "tínn˘óıŋkírın˘",
+          "english": "their singing is like this (that)."
+        },
+        {
+          "nubian": "íŋkírıd˘dólli˘",
+          "english": "(a) I like this kind; (b) I want him (her, it) like this."
+        }
+      ],
+      "etymology": "[< -k- obj. suff. (§907) + -ir- caus. suff. (§3665) + -ı˘ adjectival (§2529), so or. making (part.)]",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 140
+    },
+    {
+      "headword": "kísir",
+      "headword_simple": "kisir",
+      "pos": "n.",
+      "english": [
+        "guitar",
+        "lute"
+      ],
+      "verb_forms": {
+        "present": "āı˘kítteri˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kísírk˘āğğómın",
+          "english": "he is (keeps on) playing the guitar."
+        }
+      ],
+      "ipa": "ˈkisir",
+      "categories": [
+        "musical instruments"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 140
+    },
+    {
+      "headword": "kısṓr",
+      "headword_simple": "kisoor",
+      "pos": "n.",
+      "english": [
+        "scissors",
+        "shears"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[app. < كسور limbs]",
+      "ipa": "kiˈsoːr",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 140
+    },
+    {
+      "headword": "kıštenḗr",
+      "headword_simple": "kishteneer",
+      "pos": "n.",
+      "english": [
+        "Kitchener"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[ < Sudan Ar. كشتنير kuštenēr id.]",
+      "ipa": "kiʃteˈneːr",
+      "categories": [
+        "proper nouns",
+        "historical people"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 140
+    },
+    {
+      "headword": "kıtā́b",
+      "headword_simple": "kitaab",
+      "pos": "n.",
+      "english": [
+        "book"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "kıtā́bıgı˘étta",
+          "english": "bring the books."
+        },
+        {
+          "nubian": "kıtā́bın˘nalkómunun",
+          "english": "I haven't seen the books."
+        }
+      ],
+      "etymology": "[ < كتاب id.]",
+      "ipa": "kiˈtaːb",
+      "categories": [
+        "objects",
+        "education"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 140
+    },
+    {
+      "headword": "kıtā́m-d(ı)˘",
+      "headword_simple": "kitaam-d(i)",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the (a) book",
+        "book's"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "kiˈtaːm-di",
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 140
+    },
+    {
+      "headword": "kıtābín-d(ı)˘",
+      "headword_simple": "kitaabin-d(i)",
+      "pos": "adj.",
+      "english": [
+        "appertaining to (the) books",
+        "books'"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "kiˈtaːbin-di",
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 140
+    },
+    {
+      "headword": "kítte",
+      "headword_simple": "kitte",
+      "pos": "v.i.",
+      "english": [
+        "be silent"
+      ],
+      "verb_forms": {
+        "present": "āı˘kítteri˘ (ind. pres.) / kíttel˘ (participle pres.) / āı˘kítteróskori˘ (def. perf.) / āı˘kıttóskori˘ (def. perf.) / kítteros! (def. imperat.) / -rós! / -ró! / kítterósweı (-róswél, -rówwel, -wél, -róssel, -sél!) (def. imperat. pl.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ólgon˘āğğáwwuná?",
+          "english": "is (s)he still brawling?"
+        },
+        {
+          "nubian": "wáraŋ˘kıttóskó˘no",
+          "english": "(s)he has shut up."
+        },
+        {
+          "nubian": "áru˘kıttósko",
+          "english": "the rain has ceased."
+        }
+      ],
+      "ipa": "ˈkitte",
+      "categories": [
+        "verbs",
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 140
+    },
+    {
+      "headword": "kítterar",
+      "headword_simple": "kitterar",
+      "pos": "n.",
+      "english": [
+        "being silent",
+        "silence"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "ˈkitterar",
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 140
+    },
+    {
+      "headword": "kítteríd",
+      "headword_simple": "kitterid",
+      "pos": "n.",
+      "english": [
+        "being silent",
+        "silence"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "ˈkitterid",
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 140
+    }
+  ]
+}

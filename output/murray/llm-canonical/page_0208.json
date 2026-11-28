@@ -1,0 +1,676 @@
+{
+  "book_page_number": 160,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "tāman",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tāman"
+        }
+      ],
+      "english": [
+        "vegetables"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "khudrawāt",
+      "arabic_script": "خضروات",
+      "ipa": "/ˈtaːman/",
+      "simple_roman": "taaman",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "taml-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "taml-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "tamme"
+        }
+      ],
+      "english": [
+        "small unripe water-melons"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṭiml",
+          "meaning": "dark green"
+        }
+      ],
+      "arabic_translation": "baṭṭīkh ghayr nāḍij",
+      "arabic_script": "بطيخ غير ناضج",
+      "ipa": "/ˈtamleː/",
+      "simple_roman": "tamlee",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "tamūg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tamūg"
+        }
+      ],
+      "english": [
+        "strive",
+        "fight"
+      ],
+      "variant_forms": [
+        "támug-īd",
+        "támug-ir"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "tamahaka",
+          "meaning": "irritate (Ge'ez)"
+        }
+      ],
+      "arabic_translation": "jāhada",
+      "arabic_script": "جاهد",
+      "ipa": "/taˈmuːɡ/",
+      "simple_roman": "tamuug",
+      "categories": [
+        "action",
+        "military"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tan-č",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tan-č"
+        }
+      ],
+      "english": [
+        "taste"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "tanča-nar M. taste and see.",
+        "tanč-īd a taste."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dagdag",
+          "meaning": "Saho"
+        },
+        {
+          "language": "Hamitic",
+          "form": "dandan",
+          "meaning": "Hausa"
+        }
+      ],
+      "arabic_translation": "tadhawwaq",
+      "arabic_script": "تذوق",
+      "ipa": "/tant͡ʃ/",
+      "simple_roman": "tanch",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tanga",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tanga"
+        }
+      ],
+      "english": [
+        "leg"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "rijl",
+      "arabic_script": "رجل",
+      "ipa": "/ˈtaŋɡa/",
+      "simple_roman": "tanga",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-tāni",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-tāni"
+        }
+      ],
+      "english": [
+        "when"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "matā",
+      "arabic_script": "متى",
+      "ipa": "/ˈtaːni/",
+      "simple_roman": "taani",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tanni",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tanni"
+        }
+      ],
+      "english": [
+        "his",
+        "her",
+        "its"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "lahu",
+      "arabic_script": "له",
+      "ipa": "/ˈtanni/",
+      "simple_roman": "tanni",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "tar",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tanni",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tanni"
+        }
+      ],
+      "english": [
+        "monkey"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "qird",
+      "arabic_script": "قرد",
+      "ipa": "/ˈtanni/",
+      "simple_roman": "tanni",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tañ-uddi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tañ-uddi"
+        }
+      ],
+      "english": [
+        "time of spring showers"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "waqt 'amṭār al-rabīʿ",
+      "arabic_script": "وقت أمطار الربيع",
+      "ipa": "/taɲˈuddi/",
+      "simple_roman": "tany-uddi",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "root": "tāñ",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tãñ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tãñ"
+        },
+        {
+          "dialect": "KD",
+          "form": "tain"
+        },
+        {
+          "dialect": "KD",
+          "form": "talin"
+        }
+      ],
+      "english": [
+        "go",
+        "come",
+        "go astray"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "yadhhab",
+      "arabic_script": "يذهب",
+      "ipa": "/tãɲ/",
+      "simple_roman": "tany",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ta-r",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ta-r"
+        },
+        {
+          "dialect": "KD",
+          "form": "te-r"
+        },
+        {
+          "dialect": "KD",
+          "form": "ti-r"
+        },
+        {
+          "dialect": "ON",
+          "form": "ταρ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "to"
+        }
+      ],
+      "english": [
+        "he",
+        "she",
+        "it"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "tad-do, ted-do there."
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tōb",
+          "meaning": "Barea"
+        },
+        {
+          "language": "Central African",
+          "form": "ti",
+          "meaning": "Maba"
+        }
+      ],
+      "arabic_translation": "huwa",
+      "arabic_script": "هو",
+      "ipa": "/tar/",
+      "simple_roman": "tar",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tã(r)",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tã(r)"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ta"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tal"
+        }
+      ],
+      "english": [
+        "come",
+        "go",
+        "pass"
+      ],
+      "variant_forms": [
+        "tã-nog",
+        "jū-tã",
+        "bẽl-tã",
+        "ettã",
+        "wettã",
+        "tã-tir"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "taʿāl",
+          "meaning": "come"
+        }
+      ],
+      "arabic_translation": "jā'a",
+      "arabic_script": "جاء",
+      "ipa": "/tãr/",
+      "simple_roman": "ta(r)",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tara",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ταρα"
+        }
+      ],
+      "english": [
+        "from",
+        "out"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "min",
+      "arabic_script": "من",
+      "ipa": "/ˈtara/",
+      "simple_roman": "tara",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "tāraka",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tāraka"
+        },
+        {
+          "dialect": "K",
+          "form": "taraga"
+        },
+        {
+          "dialect": "D",
+          "form": "taraká-d"
+        }
+      ],
+      "english": [
+        "sandal",
+        "hoof"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "taraga-kōl K. cobra."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "tarak",
+          "meaning": "hoof print"
+        }
+      ],
+      "arabic_translation": "ṣandal",
+      "arabic_script": "صندل",
+      "ipa": "/ˈtaːraka/",
+      "simple_roman": "taaraka",
+      "categories": [
+        "clothing",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "tarāmb-el",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tarāmb-el"
+        }
+      ],
+      "english": [
+        "flexible",
+        "tender"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "marin",
+      "arabic_script": "مرن",
+      "ipa": "/taˈraːmbel/",
+      "simple_roman": "taraamb-el",
+      "categories": [],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "taran",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "taran"
+        }
+      ],
+      "english": [
+        "it is"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "innahu",
+      "arabic_script": "إنه",
+      "ipa": "/ˈtaran/",
+      "simple_roman": "taran",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "tar",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tarkīn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tarkīn"
+        }
+      ],
+      "english": [
+        "small fish which are dried and eaten"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "tharpiki",
+          "meaning": "scaleless fish"
+        }
+      ],
+      "arabic_translation": "tarkīn",
+      "arabic_script": "تركين",
+      "ipa": "/tarˈkiːn/",
+      "simple_roman": "tarkiin",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tartūma",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tartūma"
+        }
+      ],
+      "english": [
+        "chicken"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "dajāja",
+      "arabic_script": "دجاجة",
+      "ipa": "/tarˈtuːma/",
+      "simple_roman": "tartuuma",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tāru",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tāru"
+        }
+      ],
+      "english": [
+        "mourn"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "bi-tǎrú-ran they shall mourn (Matt. xxiv. 30)"
+      ],
+      "arabic_translation": "yanūḥ",
+      "arabic_script": "ينوح",
+      "ipa": "/ˈtaːru/",
+      "simple_roman": "taaru",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "táruf",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "táruf"
+        }
+      ],
+      "english": [
+        "cable",
+        "rope"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṭarf",
+          "meaning": "end"
+        }
+      ],
+      "arabic_translation": "ḥabl",
+      "arabic_script": "حبل",
+      "ipa": "/ˈtaruf/",
+      "simple_roman": "taruf",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted various forms for 'tā(r)' including derivations like 'jū-tā' (come and go). Noted 'tarkīn' as a culturally significant food item. Standardized dialect labels to match modern conventions where possible."
+}

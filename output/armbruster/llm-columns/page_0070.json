@@ -1,0 +1,1312 @@
+{
+  "page_number": 70,
+  "total_entries": 57,
+  "entries": [
+    {
+      "headword": "dımın-ıskōd˘",
+      "headword_simple": "dimin-iskod",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2716"
+      ],
+      "english": [
+        "ninety"
+      ],
+      "verb_forms": {
+        "present": "-ıskōd˘"
+      },
+      "arabic_translation": "تسعون",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dımın-tósk(ı)˘",
+      "headword_simple": "dimin-toski",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2716"
+      ],
+      "english": [
+        "thirty"
+      ],
+      "arabic_translation": "ثلاثون",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dımıngā́r˘",
+      "headword_simple": "dimingaar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2758",
+        "§5261-7"
+      ],
+      "english": [
+        "the whole ten",
+        "all ten"
+      ],
+      "object_form": "-ā́rk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "iruter˘dımıngā́rk˘ettā́goruá?",
+          "english": "did you (pl.) bring (have you (pl.) brought) the whole ten?"
+        }
+      ],
+      "arabic_translation": "العشرة كاملة",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dımın-górıǧ˘",
+      "headword_simple": "dimin-gorig",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2716"
+      ],
+      "english": [
+        "sixty"
+      ],
+      "arabic_translation": "ستون",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dımın-kémıs˘",
+      "headword_simple": "dimin-kemis",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2716"
+      ],
+      "english": [
+        "forty"
+      ],
+      "arabic_translation": "أربعون",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dımíη-kırı˘",
+      "headword_simple": "dimin-kiri",
+      "pos": "num. adj.",
+      "grammar_refs": [
+        "§1532",
+        "§2736"
+      ],
+      "english": [
+        "about ten"
+      ],
+      "arabic_translation": "نحو عشرة",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dımın-kólod˘",
+      "headword_simple": "dimin-kolod",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2716"
+      ],
+      "english": [
+        "seventy"
+      ],
+      "arabic_translation": "سبعون",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dím(ı)n-an-",
+      "headword_simple": "dimn-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2760"
+      ],
+      "english": [
+        "become ten"
+      ],
+      "arabic_translation": "يصير عشرة",
+      "categories": [
+        "actions",
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dím(ı)nam-bū-",
+      "headword_simple": "dimnam-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§2761"
+      ],
+      "english": [
+        "be in a state or condition of becoming ten"
+      ],
+      "categories": [
+        "grammar",
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dımıηg-ır",
+      "headword_simple": "diming-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§2759"
+      ],
+      "english": [
+        "make into ten"
+      ],
+      "arabic_translation": "يُعشر",
+      "categories": [
+        "actions",
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dımıηgır-bā́ǧ",
+      "headword_simple": "dimingir-baag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "divide into ten"
+      ],
+      "verb_forms": {
+        "imperative": "dımıηgırbā́k!"
+      },
+      "arabic_translation": "يُقسم لعشرة",
+      "categories": [
+        "actions",
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dımıηgır-gásıǧ",
+      "headword_simple": "dimingir-gasig",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "split into ten"
+      ],
+      "verb_forms": {
+        "imperative": "dımıηgırgásıč!"
+      },
+      "categories": [
+        "actions",
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dımıηgır-órıǧ",
+      "headword_simple": "dimingir-orig",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "tear into ten"
+      ],
+      "categories": [
+        "actions",
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dırārnā́rt(ı)˘",
+      "headword_simple": "dirarnaarti",
+      "pos": "n.",
+      "grammar_refs": [
+        "§628"
+      ],
+      "english": [
+        "Derar (on map), two islands about 14 miles above Urdi"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-ti˘",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dírr(ı)˘",
+      "headword_simple": "dirri",
+      "pos": "n.",
+      "english": [
+        "(bird's) crest",
+        "comb"
+      ],
+      "object_form": "-rıg˘",
+      "plural_form": "-rıně(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "dúrmaden˘dírr(ı)˘",
+          "english": "fowl's comb"
+        },
+        {
+          "nubian": "kugulún˘dírr(ı)˘",
+          "english": "cock's comb"
+        }
+      ],
+      "arabic_translation": "عُرف الطائر",
+      "categories": [
+        "anatomy",
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dírr(ı)˘",
+      "headword_simple": "dirri",
+      "pos": "n.",
+      "english": [
+        "notch near top of spindle",
+        "whorl"
+      ],
+      "object_form": "-rıg˘",
+      "plural_form": "-rıně(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "núbron˘dírr(ı)˘",
+          "english": "notch of spindle"
+        }
+      ],
+      "etymology": "[either (§2408) < Sudan Ar. دُرَّة whorl (HESA, s.v. spindle), or specialization of dírr(ı) crest]",
+      "arabic_script": "دُرَّة",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dít!",
+      "headword_simple": "dit",
+      "pos": "imperat.",
+      "english": [
+        "revile"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "díd",
+          "english": "to revile"
+        }
+      ],
+      "arabic_translation": "يسب",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "-do˘",
+      "headword_simple": "do",
+      "pos": "postp.",
+      "english": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dódε˘",
+      "headword_simple": "dode",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c"
+      ],
+      "english": [
+        "grasshopper"
+      ],
+      "object_form": "dódεg˘",
+      "plural_form": "dódεně(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "báηgan˘dódε˘",
+          "english": "grasshopper"
+        }
+      ],
+      "arabic_translation": "جراد",
+      "categories": [
+        "animals",
+        "insects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dóǧ",
+      "headword_simple": "dog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§547"
+      ],
+      "english": [
+        "kiss"
+      ],
+      "verb_forms": {
+        "present": "áī˘dóǧ(ı)rı˘",
+        "perfect": "áī˘dóǧkori˘ (dókkori˘)",
+        "imperative": "dók!, pl. dógwε! (dógwέ!; dógge!)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ánnessıd˘dókkō˘",
+          "english": "(s)he (has) kissed my sister."
+        }
+      ],
+      "etymology": "[RSN, §129]",
+      "arabic_translation": "يقبّل",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dógar˘",
+      "headword_simple": "dogar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "kissing"
+      ],
+      "verb_forms": {
+        "present": "dōgíd"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dóǧ-an",
+      "headword_simple": "dog-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to kiss",
+        "let kiss"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dóǧ-bū-",
+      "headword_simple": "dog-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§3931β"
+      ],
+      "english": [
+        "be in a kissed condition"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dóǧ-kattı-",
+      "headword_simple": "dog-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be kissed"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dógge!",
+      "headword_simple": "dogge",
+      "pos": "imperat.",
+      "english": [
+        "kiss! (plural)"
+      ],
+      "arabic_translation": "قبّلوا",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 70
+    },
+    {
+      "headword": "dőggǔ-",
+      "headword_simple": "doggu",
+      "pos": "v.i.",
+      "english": [
+        "be in a kissed condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dőggǔ- < dóg-bǔ-",
+          "english": "be in a kissed condition"
+        }
+      ],
+      "categories": [
+        "passive",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "dőgĭr",
+      "headword_simple": "dogir",
+      "pos": "n.",
+      "english": [
+        "magician",
+        "sorcerer",
+        "sorceress",
+        "witch"
+      ],
+      "object_form": "dōgírk(ı)˘, -ki˘",
+      "plural_form": "dőg(ı)rı˘",
+      "verb_forms": {
+        "present": "kálın⸮"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dőgır˘ádamık˘kálın⸮",
+          "english": "the magician (witch) eats human beings."
+        }
+      ],
+      "arabic_translation": "saher",
+      "arabic_script": "ساحر",
+      "categories": [
+        "people",
+        "magic"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "dőgo",
+      "headword_simple": "dogo",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2310",
+        "§4574",
+        "§4577",
+        "RSN §129"
+      ],
+      "english": [
+        "upper part",
+        "top",
+        "summit"
+      ],
+      "object_form": "dogőgı˘c., -őg˘v.c. (§512), -őgi⸮",
+      "plural_form": "dogőnč(ı)˘",
+      "verb_forms": {
+        "present": "sókkɛgoran⸮"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dogős˘sókkɛgoran⸮ and dogőgı˘sókkɛgoran⸮",
+          "english": "they took (have taken) off (away) the top."
+        }
+      ],
+      "etymology": "cp. ON. ⲇⲟⲕ ride (GNT, s.v.) i.e. be on, M. dōg sich auf etwas setzen, reiten AZN, s.v., -o˘ directional §4574; §4577; RSN, § 129",
+      "arabic_translation": "qimma",
+      "arabic_script": "قمة",
+      "categories": [
+        "location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "dogőg-εd˘",
+      "headword_simple": "dogog-ed",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§966",
+        "§6007"
+      ],
+      "english": [
+        "by the upper part"
+      ],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "dógŏr",
+      "headword_simple": "dogor",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§6007"
+      ],
+      "english": [
+        "on the upper part",
+        "in the upper part",
+        "at the upper part",
+        "to the upper part",
+        "above",
+        "aloft",
+        "up",
+        "upwards"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dógŏr⸮",
+          "english": "(s)he (it) is (they are) on (in, at) the upper part, etc."
+        },
+        {
+          "nubian": "X. ter˘ólgon˘dógőré?",
+          "english": "is (s)he (it) still above?"
+        },
+        {
+          "nubian": "Y. εjjo, dógŏr",
+          "english": "yes, (s)he (it) is."
+        }
+      ],
+      "categories": [
+        "location",
+        "direction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "dógŏr˘",
+      "headword_simple": "dogor",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§5860",
+        "§5898",
+        "§4287",
+        "§4966",
+        "§4362",
+        "§4363"
+      ],
+      "english": [
+        "above",
+        "over",
+        "on top of",
+        "more"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kídı˘wεrwέn˘dógor˘búran⸮",
+          "english": "the bones lie one on top of the other."
+        },
+        {
+          "nubian": "tógo˘dógon˘dógor˘sérēn⸮",
+          "english": "the lower part is better than the upper part."
+        },
+        {
+          "nubian": "béled˘mállεn˘dógor˘ín˘sérēn⸮",
+          "english": "this is the best of all countries (§4968)."
+        },
+        {
+          "nubian": "mán˘ínın˘dógor˘εččélun⸮",
+          "english": "that (other, yonder) is different from this."
+        },
+        {
+          "nubian": "wíl˘dogor˘orófélun⸮",
+          "english": "it's colder than yesterday."
+        }
+      ],
+      "categories": [
+        "preposition",
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "dogőn-d(ı)˘",
+      "headword_simple": "dogon-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2545"
+      ],
+      "english": [
+        "appertaining to the upper part",
+        "upper"
+      ],
+      "object_form": "-dig˘",
+      "plural_form": "-dınč(ı)˘",
+      "categories": [
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "dogőndı-kır-ı˘",
+      "headword_simple": "dogondi-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2541"
+      ],
+      "english": [
+        "resembling the upper"
+      ],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "dóg-an-",
+      "headword_simple": "dog-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3913β"
+      ],
+      "english": [
+        "move to the upper part",
+        "move upwards",
+        "ascend"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "doganóskoran⸮",
+          "english": "they have gone (come) up."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "dogám-bǔ-",
+      "headword_simple": "dogam-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3952"
+      ],
+      "english": [
+        "be in a state of upward motion",
+        "be on one's way up",
+        "be ascending"
+      ],
+      "categories": [
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "doganεd-ág-",
+      "headword_simple": "doganed-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3965"
+      ],
+      "english": [
+        "be in the situation of having ascended"
+      ],
+      "categories": [
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "dogan-εgέččε",
+      "headword_simple": "dogan-egečče",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4150"
+      ],
+      "english": [
+        "ascend to the upper part"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "doganεgεččóskoran⸮",
+          "english": "they have gone up aloft."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "dogan-εgέččε-bǔ-",
+      "headword_simple": "dogan-egečče-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4153"
+      ],
+      "english": [
+        "be in a state of motion ascending to the upper part"
+      ],
+      "categories": [
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 70
+    },
+    {
+      "headword": "doganεgέččer-an",
+      "headword_simple": "doganegéccer-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3905"
+      ],
+      "english": [
+        "tell to ascend to the upper part",
+        "let ascend to the upper part"
+      ],
+      "verb_forms": {
+        "present": "doganεgέččer-an"
+      },
+      "categories": [
+        "movement",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dogan-nóg",
+      "headword_simple": "dogan-nog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4150"
+      ],
+      "english": [
+        "go upwards",
+        "ascend"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dogan-nóg-bŭ-",
+      "headword_simple": "dogan-nog-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4153"
+      ],
+      "english": [
+        "be in a state of motion (going) upwards"
+      ],
+      "categories": [
+        "movement",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dogṓg-ır",
+      "headword_simple": "dogog-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3697"
+      ],
+      "english": [
+        "cause or allow to be or become the upper part",
+        "raise",
+        "elevate"
+      ],
+      "verb_forms": {
+        "present": "āĭ˘dogṓgiddi˘, εr˘dogṓgırın˘ (-rĭ̄˘, -rί˘)"
+      },
+      "categories": [
+        "movement",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dogōgı̆r-",
+      "headword_simple": "dogogir-",
+      "pos": "composition",
+      "english": [
+        "aloft",
+        "up",
+        "upwards"
+      ],
+      "categories": [
+        "preposition",
+        "direction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dogōgı̆r-sókke",
+      "headword_simple": "dogogir-sokke",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "raise aloft",
+        "hoist"
+      ],
+      "categories": [
+        "movement",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dogōgı̆r-tólle",
+      "headword_simple": "dogogir-tolle",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "pull upwards",
+        "pull up"
+      ],
+      "categories": [
+        "movement",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dogōgı̆r-úskur",
+      "headword_simple": "dogogir-uskur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4141"
+      ],
+      "english": [
+        "set in the upper part",
+        "put up"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dogōgı̆r-wár",
+      "headword_simple": "dogogir-war",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4136"
+      ],
+      "english": [
+        "jump upwards",
+        "jump up"
+      ],
+      "verb_forms": {
+        "present": "āĭ˘dogōgı̆rwárri˘, εr˘dogōgı̆rwárın˘ (-rĭ̄˘, -rί˘); perf. āĭ˘dogōgı̆rwárkori˘"
+      },
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dōhέ",
+      "headword_simple": "dohe",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1397",
+        "§3624"
+      ],
+      "english": [
+        "get giddy"
+      ],
+      "verb_forms": {
+        "present": "āĭ˘dōhέri˘; perf. āĭ˘dōhέgori˘ (N. -έko-, -έho-)"
+      },
+      "etymology": "[Arabic دوخ giddiness or دوخ imperf. stem of داخ get giddy + -ε §3624]",
+      "arabic_translation": "يدوخ",
+      "arabic_script": "دوخ",
+      "categories": [
+        "health",
+        "physical state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dōhέrar",
+      "headword_simple": "doherar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "becoming giddy",
+        "giddiness"
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dōhέ-bŭ-",
+      "headword_simple": "dohe-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a giddy state",
+        "be giddy"
+      ],
+      "categories": [
+        "health",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dōbēr-εg-á g-",
+      "headword_simple": "dober-eg-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to become giddy"
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dōhēr-ε-dól-",
+      "headword_simple": "doher-e-dol-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§§4016-17",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to become giddy"
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dōhέg-ır",
+      "headword_simple": "doheg-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3681"
+      ],
+      "english": [
+        "cause or allow to become giddy"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "én˘tumbág˘āĭgı˘dōhέgırın˘",
+          "english": "your tobacco makes me giddy."
+        }
+      ],
+      "categories": [
+        "health",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dók!",
+      "headword_simple": "dok!",
+      "pos": "v.t.",
+      "english": [
+        "kiss"
+      ],
+      "verb_forms": {
+        "imperative": "dók!"
+      },
+      "categories": [
+        "interpersonal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "S. dōkkon",
+      "headword_simple": "dokkon",
+      "pos": "neg. adv.",
+      "english": [
+        "negative adverb"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dókna",
+      "headword_simple": "dokna",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b"
+      ],
+      "english": [
+        "one of the sorts of date growing in Dongola"
+      ],
+      "object_form": "-nag",
+      "plural_form": "-nanč(ı)",
+      "categories": [
+        "botany",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    },
+    {
+      "headword": "dól",
+      "headword_simple": "dol",
+      "pos": "v.t.",
+      "english": [
+        "desire",
+        "wish",
+        "want",
+        "like",
+        "love",
+        "require"
+      ],
+      "verb_forms": {
+        "present": "āĭ˘dólli˘, εr˘dólın˘ (-lĭ̄˘, -lί˘); perf. āĭ˘dólkori˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "míngı˘dólın?",
+          "english": "what do you (does (s)he (it)) want?"
+        },
+        {
+          "nubian": "āĭ˘nográngı˘dólli˘ (§5443)",
+          "english": "I wish to go."
+        },
+        {
+          "nubian": "āĭ˘tır˘nográngı˘dólli˘ (§5443)",
+          "english": "I wish them to go."
+        },
+        {
+          "nubian": "āĭgı˘dólmεn?",
+          "english": "don't you want me?"
+        },
+        {
+          "nubian": "nε˘āĭgı˘dólın?",
+          "english": "who wants me?"
+        },
+        {
+          "nubian": "ugúg˘udúdεd˘dólmunun? (-d˘d- < -g˘d- §534)",
+          "english": "I (etc. §3077) don't like thunder at night (§4665)."
+        }
+      ],
+      "etymology": "[cp. ON. ⲁⲟⲗⲗ wish GNT, s.v.; RSN, §129]",
+      "arabic_translation": "يريد",
+      "categories": [
+        "desires",
+        "emotions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 70
+    }
+  ]
+}

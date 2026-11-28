@@ -1,0 +1,1241 @@
+{
+  "page_number": 133,
+  "total_entries": 49,
+  "entries": [
+    {
+      "headword": "kahárt-",
+      "headword_simple": "kahart",
+      "pos": "v.t.",
+      "english": [
+        "warm"
+      ],
+      "verb_forms": {
+        "present": "aî˘kahártıgıddi˘"
+      },
+      "categories": [
+        "Action",
+        "Temperature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "†káhk(ı)˘",
+      "headword_simple": "kahki",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696 d"
+      ],
+      "english": [
+        "cake"
+      ],
+      "object_form": "-kıgı˘",
+      "plural_form": "-kın’č(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "íg˘aîgı˘kahártıgırın˘",
+          "english": "the fire warms me."
+        },
+        {
+          "nubian": "másıl˘tékkı˘kahártıgırın˘",
+          "english": "the sun warms him (her, it)."
+        },
+        {
+          "nubian": "bótt˘aîgı˘kahártıgírkó˘",
+          "english": "the running (has) warmed me."
+        }
+      ],
+      "etymology": "[< كعك id.]",
+      "arabic_translation": "كعك",
+      "arabic_script": "كعك",
+      "categories": [
+        "Food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "*káhkıg-ā́u",
+      "headword_simple": "kahkig-aau",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3747 α, b, 2"
+      ],
+      "english": [
+        "make cake(s)"
+      ],
+      "categories": [
+        "Cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "káh(ı)lĭ˘",
+      "headword_simple": "kahli",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§ 4542",
+        "§ 2530",
+        "§ 2529",
+        "§ 4541",
+        "§ 1698",
+        "1154"
+      ],
+      "english": [
+        "sharp",
+        "with keen edge"
+      ],
+      "object_form": "kah(ı)líg˘, káh(ı)lĭg˘",
+      "plural_form": "kah(ı)lín’č(ı)˘, káh(ı)lín’č(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘kándı˘káhlın˘",
+          "english": "this knife is sharp."
+        },
+        {
+          "nubian": "ín˘kándı˘káhlīn˘",
+          "english": "this knife is sharp."
+        },
+        {
+          "nubian": "ín˘kándı˘káhlīn˘ín˘kahlímunun˘",
+          "english": "this knife is sharp, that isn't."
+        },
+        {
+          "nubian": "káhlıgı˘étta˘",
+          "english": "bring the sharp one."
+        },
+        {
+          "nubian": "káhlí-wēg˘éttagori˘",
+          "english": "I (have) brought a sharp one."
+        }
+      ],
+      "etymology": "[< √ káh- get warm (§ 4542) + −ɩ participial (§ 2530) + -ĭ˘ adjectival (§ 2529); or perhaps < √ ká- cut (§ 4541)]",
+      "ipa": "/kahli/",
+      "categories": [
+        "Description",
+        "Tools"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "kah(ı)líkane˘",
+      "headword_simple": "kahlikane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2295"
+      ],
+      "english": [
+        "sharpness"
+      ],
+      "categories": [
+        "Description"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "kah(ı)líg-ır",
+      "headword_simple": "kahlig-ir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3701"
+      ],
+      "english": [
+        "cause or allow to be sharp",
+        "render sharp",
+        "sharpen"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "aî˘kándık˘kahlígıddi˘",
+          "english": "I sharpen the knife."
+        }
+      ],
+      "categories": [
+        "Action",
+        "Crafts"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "kah(ı)lígır-an",
+      "headword_simple": "kahligir-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff., 3904"
+      ],
+      "english": [
+        "tell to sharpen",
+        "let sharpen"
+      ],
+      "categories": [
+        "Communication",
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "kā́i",
+      "headword_simple": "kaai",
+      "pos": "v.t.",
+      "english": [
+        "fashion",
+        "form",
+        "shape",
+        "make"
+      ],
+      "verb_forms": {
+        "present": "aî˘kāîri˘ (káj(ı)rı˘), er˘kájın˘ (-jī˘, -jí˘)",
+        "imperative": "kāî!"
+      },
+      "compounds": [
+        {
+          "form": "bérkı˘kāîl˘",
+          "meaning": "carpenter"
+        },
+        {
+          "form": "šártık˘kāîl˘",
+          "meaning": "blacksmith"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúbkı˘ğōww˘urúmmertōn˘káıran˘",
+          "english": "they make the boat out of Acacia arabica."
+        },
+        {
+          "nubian": "tábıd˘šă-wēk˘kāîkon˘",
+          "english": "the smith (has) forged a spear."
+        }
+      ],
+      "etymology": "[?contains √ ká- *cut § 4541]",
+      "ipa": "/kaːi/",
+      "categories": [
+        "Action",
+        "Crafts"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "káj-an",
+      "headword_simple": "kaj-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff."
+      ],
+      "english": [
+        "tell to fashion",
+        "let fashion"
+      ],
+      "categories": [
+        "Communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "kājed-ā́ğ-",
+      "headword_simple": "kaajed-aag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877 ff."
+      ],
+      "english": [
+        "be in the situation of having fashioned"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "kāî-kattı-",
+      "headword_simple": "kaai-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be fashioned"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "kájjo˘",
+      "headword_simple": "kajjo",
+      "pos": "n.",
+      "english": [
+        "scab",
+        "incrustation formed over wound in healing"
+      ],
+      "object_form": "-jog˘",
+      "plural_form": "-jon’č(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "kórn˘kájjo˘",
+          "english": "the scab of the wound."
+        }
+      ],
+      "etymology": "[contains kál cause itching to; -o˘ § 2306]",
+      "categories": [
+        "Health",
+        "Body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "kǎk!",
+      "headword_simple": "kak",
+      "pos": "imperat.",
+      "english": [
+        "carry"
+      ],
+      "etymology": "imperat. of káğ carry, etc.",
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "kákkε",
+      "headword_simple": "kakke",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4542",
+        "§ 2870",
+        "RSN",
+        "§ 129"
+      ],
+      "english": [
+        "get warm at (in)",
+        "warm oneself at (in)",
+        "receive heat of"
+      ],
+      "verb_forms": {
+        "present": "aî˘kákkεri˘",
+        "perfect": "aî˘kákkεgori˘ (N. -εko-, -εho-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "aî˘fgkı˘kákkεri˘",
+          "english": "I warm myself at the fire."
+        },
+        {
+          "nubian": "másílgı˘kákkεgori˘",
+          "english": "I (have) got warm in the sun."
+        },
+        {
+          "nubian": "íkkı˘kákkε",
+          "english": "warm yourself at the fire."
+        }
+      ],
+      "etymology": "[< √ kág- get warm § 4542; -ε § 2870; RSN, § 129]",
+      "categories": [
+        "Temperature",
+        "Action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 133
+    },
+    {
+      "headword": "kákkerar˘ (-rår˘)",
+      "headword_simple": "kakkerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2210",
+        "§§2256ff.",
+        "2263"
+      ],
+      "english": [
+        "getting warm",
+        "warming oneself"
+      ],
+      "verb_forms": {
+        "present": "kákkerar˘ (-rår˘), kákkeríd˘"
+      },
+      "usage_examples": [],
+      "arabic_translation": "tadfi'a",
+      "arabic_script": "تدفئة",
+      "categories": [
+        "temperature",
+        "sensory"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kakker-ɛ-mā́-",
+      "headword_simple": "kakker-e-maa-",
+      "pos": "v.t.",
+      "english": [
+        "become unable to get warm at"
+      ],
+      "verb_forms": {
+        "present": "kakker-ɛ-mā́-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āī˘kakkerɛmā́gori˘",
+          "english": "I couldn't get warm."
+        }
+      ],
+      "categories": [
+        "temperature",
+        "physics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kákkır",
+      "headword_simple": "kakkir",
+      "pos": "v.t.",
+      "english": [
+        "hatch",
+        "render warm"
+      ],
+      "verb_forms": {
+        "present": "ter˘kákkırın˘ (-rĩ˘, -rí˘), tır˘kákkırran˘ (-rā̃˘, -rá˘); perf. ter˘kákkírkon˘ (-kõ˘, -kó˘)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dúrmade˘tén˘sisíwık˘kakkírkó˘",
+          "english": "the hen (has) hatched out her chickens."
+        },
+        {
+          "nubian": "káwirte˘tém˘bítánık˘kakkıróskó˘",
+          "english": "the bird has hatched out her young."
+        },
+        {
+          "nubian": "tíŋ˘kumbún˘cık˘kakkıríddan˘",
+          "english": "they hatch their eggs."
+        }
+      ],
+      "etymology": "[< √kág- get warm (§4542) + -k obj. suff. + -ır caus. so render warm §3684]",
+      "arabic_translation": "yafqis",
+      "arabic_script": "يفقس",
+      "categories": [
+        "animals",
+        "biology"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kákkırar˘ (-rår˘)",
+      "headword_simple": "kakkirar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2212",
+        "§§2256ff.",
+        "2265"
+      ],
+      "english": [
+        "hatching"
+      ],
+      "verb_forms": {
+        "present": "kákkırar˘, kákkıríd˘"
+      },
+      "categories": [
+        "biology",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kákkır-bū-",
+      "headword_simple": "kakkir-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3921β"
+      ],
+      "english": [
+        "be in a hatched state"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúmbu˘kákkırbūn˘",
+          "english": "the egg is (eggs are, has, have been) hatched."
+        },
+        {
+          "nubian": "kawírtem˘bítánık˘kakkírbūran˘",
+          "english": "the bird's young are (have been) hatched."
+        }
+      ],
+      "categories": [
+        "biology",
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kakkırr-ɛg-ā́g-",
+      "headword_simple": "kakkirr-eg-aag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to hatch"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "biology",
+        "timing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kakker-ɛ-dól-",
+      "headword_simple": "kakker-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to hatch"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúrmade˘kúmbuk˘kakkıredólín˘",
+          "english": "the hen is about to hatch the egg(s)."
+        }
+      ],
+      "categories": [
+        "biology",
+        "timing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kakkır-ɛ-mā́-",
+      "headword_simple": "kakkir-e-maa-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to hatch"
+      ],
+      "categories": [
+        "biology",
+        "ability"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kakkıred-ā́g-",
+      "headword_simple": "kakkired-aag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having hatched"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúrmade˘kúmbuk˘kakkıredā́gın˘",
+          "english": "the hen has hatched the egg(s)."
+        }
+      ],
+      "categories": [
+        "biology",
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kál",
+      "headword_simple": "kal",
+      "pos": "n.",
+      "english": [
+        "food",
+        "bread",
+        "loaf"
+      ],
+      "object_form": "kálg(ı)˘, -gi˘",
+      "plural_form": "kálı˘",
+      "usage_examples": [
+        {
+          "nubian": "míssıŋ˘kál",
+          "english": "mucus of the eye."
+        }
+      ],
+      "etymology": "[§2049]",
+      "arabic_translation": "ta'ām",
+      "arabic_script": "طعام",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kálg-ır",
+      "headword_simple": "kalg-ir",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3699"
+      ],
+      "english": [
+        "make bread"
+      ],
+      "verb_forms": {
+        "present": "āī˘kálgiddı˘ (˘kalgíddi˘), er˘kálgırın˘ (-rĩ˘, -rí˘); perf. āī˘kalgírkori˘"
+      },
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kálgır-an",
+      "headword_simple": "kalgir-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3904"
+      ],
+      "english": [
+        "tell to make bread",
+        "let make bread"
+      ],
+      "categories": [
+        "cooking",
+        "governance"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kalgıdd-ɛg-ā́g-",
+      "headword_simple": "kalgidd-eg-aag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to make bread"
+      ],
+      "categories": [
+        "cooking",
+        "timing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kalgır-ɛ-dól-",
+      "headword_simple": "kalgir-e-dol-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§4025",
+        "§4033"
+      ],
+      "english": [
+        "be about to make bread"
+      ],
+      "categories": [
+        "cooking",
+        "timing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kalgıdd-ɛ-ğū́-bū-",
+      "headword_simple": "kalgidd-e-ğuu-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to make bread"
+      ],
+      "categories": [
+        "cooking",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kalgır-ɛ-mā́-",
+      "headword_simple": "kalgir-e-maa-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4039",
+        "§4046"
+      ],
+      "english": [
+        "become unable to make bread"
+      ],
+      "categories": [
+        "cooking",
+        "ability"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kalgıdd-ɛ-nóg",
+      "headword_simple": "kalgidd-e-nog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to make bread"
+      ],
+      "categories": [
+        "cooking",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kalgıdd-ɛ-nóg-bū-",
+      "headword_simple": "kalgidd-e-nog-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to make bread"
+      ],
+      "categories": [
+        "cooking",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kalgıdd-ɛ-tā́",
+      "headword_simple": "kalgidd-e-taa",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4060ff."
+      ],
+      "english": [
+        "come to make bread"
+      ],
+      "categories": [
+        "cooking",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kalgıred-ā́g-",
+      "headword_simple": "kalgired-aag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having made bread"
+      ],
+      "categories": [
+        "cooking",
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kál-kıññ(ı)˘",
+      "headword_simple": "kal-kiññ(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "foodless",
+        "without food",
+        "devoid of food",
+        "lacking food"
+      ],
+      "categories": [
+        "food",
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 133
+    },
+    {
+      "headword": "kálkiññíg-ır",
+      "headword_simple": "kalkiññig-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3703",
+        "5708"
+      ],
+      "english": [
+        "cause or allow to be foodless",
+        "keep or leave without food",
+        "starve"
+      ],
+      "verb_forms": {
+        "imperative": "kálkiññígır"
+      },
+      "arabic_translation": "يجوّع",
+      "categories": [
+        "diet"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kál",
+      "headword_simple": "kal",
+      "pos": "v.i, v.t.",
+      "grammar_refs": [
+        "§ 143",
+        "16",
+        "§ 2049",
+        "§ 3789ff.",
+        "§ 1890",
+        "§ 962",
+        "§ 724",
+        "§ 687",
+        "§ 965",
+        "§ 5083",
+        "§ 4647",
+        "§ 4696c, d",
+        "§ 4696a"
+      ],
+      "english": [
+        "take food",
+        "feed",
+        "eat",
+        "consume",
+        "bite (of insect)",
+        "cause itching sensation"
+      ],
+      "verb_forms": {
+        "present": "âi˘kálli, er˘kálin (-līn, -lín); perf. âi˘kálkori. imperat. káll, pl. kálwe! (kálwél!). def. imperat. kálos! (kalós! § 1890, kaló! § 962); plur. kalóswel (-óswé!, -ówwε! § 724, -wé!, -óssel § 687, -sé!). def. imperat. kálél (˘, § 965); pl. kaléwwε! (-éwwél!)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "béndıgıl˘kálkiññîn",
+          "english": "the beggar is without food."
+        },
+        {
+          "nubian": "béled˘kálkiññîn",
+          "english": "the country is devoid of food."
+        },
+        {
+          "nubian": "kalóskoran",
+          "english": "(a) they have eaten (they have had their meal); (b) they have eaten it (them)"
+        },
+        {
+          "nubian": "élim˘adémgi˘kálin",
+          "english": "the crocodile eats human beings"
+        },
+        {
+          "nubian": "ítte˘kádek˘kálin",
+          "english": "(the) moth consume (the) cloth(es)"
+        },
+        {
+          "nubian": "mínd˘ékkı˘kálkó?",
+          "english": "what bit (has bitten) you?"
+        },
+        {
+          "nubian": "ánn-i˘âigı˘kálin",
+          "english": "my hand itches (my hands itch)"
+        }
+      ],
+      "etymology": "[RMB s.v. kal; TOB, § 143, 16; § 2049]",
+      "arabic_translation": "يأكل",
+      "arabic_script": "أكل",
+      "ipa": "/kaːl/",
+      "categories": [
+        "basic",
+        "eating",
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kallannárt(ı)",
+      "headword_simple": "kallannarti",
+      "pos": "n.",
+      "english": [
+        "Kalanarti (island near Bákır)",
+        "Isle of Eating"
+      ],
+      "object_form": "-tıg˘",
+      "usage_examples": [
+        {
+          "nubian": "kallannárt(ı), -ti",
+          "english": "Kalanarti (on map), an island near Bákır, about nineteen miles above Hándag"
+        }
+      ],
+      "etymology": "[Isle of Eating (§ 2961)]",
+      "arabic_translation": "جزيرة كولانارتي",
+      "arabic_script": "كولانارتي",
+      "categories": [
+        "place names"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kálar",
+      "headword_simple": "kalar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff."
+      ],
+      "english": [
+        "eating",
+        "consumption"
+      ],
+      "compounds": [
+        {
+          "form": "kalíd",
+          "meaning": "eating, consumption",
+          "grammar_ref": "§§ 2256ff."
+        }
+      ],
+      "arabic_translation": "أكل / استهلاك",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kále",
+      "headword_simple": "kale",
+      "pos": "n.",
+      "english": [
+        "cost of wedding-feast and refreshments provided by bride's parents (defrayed by bridegroom)"
+      ],
+      "object_form": "-lεg˘",
+      "etymology": "[lit. eating, what is eaten; -ε of n. act. § 2234ε]",
+      "arabic_translation": "تكاليف أكل العرس",
+      "categories": [
+        "traditions",
+        "wedding"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kal-kátt(ı)",
+      "headword_simple": "kal-katti",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2534-5b"
+      ],
+      "english": [
+        "gluttonous",
+        "greedy"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tinč(ı)˘",
+      "arabic_translation": "شره / أكول",
+      "categories": [
+        "traits"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kál-an",
+      "headword_simple": "kal-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to eat",
+        "let eat"
+      ],
+      "arabic_translation": "يجعل شخصا يأكل",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kal-bér",
+      "headword_simple": "kal-ber",
+      "pos": "v.i. and v.t.",
+      "grammar_refs": [
+        "§ 3747ε"
+      ],
+      "english": [
+        "eat one's fill",
+        "eat one's fill of"
+      ],
+      "arabic_translation": "يشبع",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kalbér-an",
+      "headword_simple": "kalber-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to eat to repletion",
+        "let eat to repletion"
+      ],
+      "arabic_translation": "يشبّع",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kal-bórkır",
+      "headword_simple": "kal-borkir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§§ 4132",
+        "5622",
+        "§ 4696c"
+      ],
+      "english": [
+        "cause to fall down by eating"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nóre˘kák˘kalbórkıran",
+          "english": "the white ants bring a house down by consuming it."
+        }
+      ],
+      "arabic_translation": "هدم الشيء من خلال أكله (كالأرضة)",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kál-bū-",
+      "headword_simple": "kal-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β",
+        "§ 6240"
+      ],
+      "english": [
+        "be in an eaten state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ím˘bér˘kálbūñ-kóse˘kálkó",
+          "english": "this wood is eaten (§ 6240), insects have eaten it (this wood is worm-eaten)."
+        }
+      ],
+      "arabic_translation": "يكون مأكولا",
+      "categories": [
+        "states"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kall-εg-áǧ-",
+      "headword_simple": "kallegag",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§§ 4071ff."
+      ],
+      "english": [
+        "state or condition of being about to eat"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kall-εg-áǧ-",
+          "english": "state or condition of being about to eat (= kalε-dól-)."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kal-ε-dól-",
+      "headword_simple": "kal-e-dol",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 4022",
+        "§ 4027"
+      ],
+      "english": [
+        "be about to eat"
+      ],
+      "compounds": [
+        {
+          "form": "kall-ε-dól-",
+          "meaning": "be about to eat, etc."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    },
+    {
+      "headword": "kall-ε-ǧú-bū-",
+      "headword_simple": "kalleǧubu",
+      "pos": "v.i. and t. stat.",
+      "grammar_refs": [
+        "§ 4069"
+      ],
+      "english": [
+        "be on one's way to eat"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 133
+    }
+  ]
+}

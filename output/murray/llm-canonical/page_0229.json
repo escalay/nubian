@@ -1,0 +1,634 @@
+{
+  "book_page_number": 181,
+  "letter_section": "u",
+  "entries": [
+    {
+      "headword": "usla-ň",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "usla-ň"
+        }
+      ],
+      "english": [
+        "snake"
+      ],
+      "variant_forms": [
+        "wisla-ňi"
+      ],
+      "arabic_translation": "ثعبان",
+      "arabic_script": "ثعبان",
+      "ipa": "/ˈus.laŋ/",
+      "simple_roman": "uslany",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "uson",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "uson"
+        },
+        {
+          "dialect": "M",
+          "form": "usoni"
+        }
+      ],
+      "english": [
+        "once more",
+        "again"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "thāny",
+          "meaning": "second / again"
+        }
+      ],
+      "arabic_translation": "مرة أخرى",
+      "arabic_script": "مرة ثانية",
+      "ipa": "/ˈu.son/",
+      "simple_roman": "uson",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ússi",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ússi"
+        }
+      ],
+      "english": [
+        "snake"
+      ],
+      "variant_forms": [
+        "ússi-duň",
+        "wíssi"
+      ],
+      "arabic_translation": "ثعبان",
+      "arabic_script": "ثعبان",
+      "simple_roman": "ussi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ussi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ussi"
+        }
+      ],
+      "english": [
+        "fire"
+      ],
+      "arabic_translation": "نار",
+      "arabic_script": "نار",
+      "ipa": "/ˈus.si/",
+      "simple_roman": "ussi",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ussu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "ussu"
+        },
+        {
+          "dialect": "KM",
+          "form": "ússu"
+        }
+      ],
+      "english": [
+        "column",
+        "pillar"
+      ],
+      "arabic_translation": "عمود",
+      "arabic_script": "عمود",
+      "ipa": "/ˈus.su/",
+      "simple_roman": "ussu",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úsu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "úsu"
+        }
+      ],
+      "english": [
+        "disease"
+      ],
+      "arabic_translation": "مرض",
+      "arabic_script": "مرض",
+      "ipa": "/ˈu.su/",
+      "simple_roman": "usu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úšú",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "úšú"
+        },
+        {
+          "dialect": "KD",
+          "form": "ús-ir"
+        }
+      ],
+      "english": [
+        "laugh"
+      ],
+      "variant_forms": [
+        "ús-ir"
+      ],
+      "usage_examples": [
+        "ten dogō-r usú-sum he had the laugh over him."
+      ],
+      "arabic_translation": "ضحك",
+      "arabic_script": "ضحك",
+      "ipa": "/ˈu.ʃuː/",
+      "simple_roman": "ushu",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úšuk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "úšuk"
+        },
+        {
+          "dialect": "KDM",
+          "form": "úsk-ur"
+        },
+        {
+          "dialect": "KDM",
+          "form": "úsk-ir"
+        },
+        {
+          "dialect": "M",
+          "form": "íšk-ir"
+        },
+        {
+          "dialect": "ON",
+          "form": "ὀσχεωρ"
+        }
+      ],
+      "english": [
+        "sit",
+        "put",
+        "place",
+        "abase",
+        "humble"
+      ],
+      "variant_forms": [
+        "úšuk-ěd-āg",
+        "úšuk-ěd-tēg",
+        "úsk-ur",
+        "úsk-ir",
+        "íšk-ir"
+      ],
+      "usage_examples": [
+        "ten newérti-gi in ógič-čōd nawite úskur-il he who humbleth himself as this little child",
+        "tekki úskir-ar-ki bírig-kōmūnum he was unwilling to make her a public example."
+      ],
+      "arabic_translation": "جلس",
+      "arabic_script": "جلس",
+      "ipa": "/ˈu.ʃuk/",
+      "simple_roman": "ushuk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úsur",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "úsur"
+        },
+        {
+          "dialect": "KD",
+          "form": "úsud"
+        }
+      ],
+      "english": [
+        "bottom",
+        "seat"
+      ],
+      "usage_examples": [
+        "kísib-n úsud bottom of a plate."
+      ],
+      "arabic_translation": "قاع",
+      "arabic_script": "قاع",
+      "simple_roman": "usur",
+      "categories": [
+        "house",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "úšuk",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úsur",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "úsur"
+        },
+        {
+          "dialect": "D",
+          "form": "urse"
+        }
+      ],
+      "english": [
+        "roots"
+      ],
+      "variant_forms": [
+        "ursi"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "serwu",
+          "meaning": "root"
+        },
+        {
+          "language": "Arabic",
+          "form": "sarr",
+          "meaning": "navel/root"
+        }
+      ],
+      "arabic_translation": "جذور",
+      "arabic_script": "جذور",
+      "simple_roman": "usur",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "uš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "uš"
+        },
+        {
+          "dialect": "KM",
+          "form": "wuš"
+        }
+      ],
+      "english": [
+        "strike",
+        "shoot",
+        "blow",
+        "dispatch"
+      ],
+      "variant_forms": [
+        "uš-ir",
+        "uš-ínti"
+      ],
+      "arabic_translation": "ضرب",
+      "arabic_script": "ضرب",
+      "ipa": "/uʃ/",
+      "simple_roman": "ush",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "uša",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "uša"
+        }
+      ],
+      "english": [
+        "nest",
+        "egg"
+      ],
+      "variant_forms": [
+        "uši",
+        "iši"
+      ],
+      "arabic_translation": "عش",
+      "arabic_script": "عش",
+      "ipa": "/ˈu.ʃa/",
+      "simple_roman": "usha",
+      "categories": [
+        "animal",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úšūši",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "úšūši"
+        }
+      ],
+      "english": [
+        "broken ground",
+        "bushland"
+      ],
+      "variant_forms": [
+        "huši"
+      ],
+      "arabic_translation": "أرض وعرة",
+      "arabic_script": "أرض وعرة",
+      "simple_roman": "ushuushi",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "u(t)",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "u(t)"
+        }
+      ],
+      "english": [
+        "house"
+      ],
+      "arabic_translation": "بيت",
+      "arabic_script": "بيت",
+      "ipa": "/ut/",
+      "simple_roman": "ut",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ū(t)",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ū(t)"
+        }
+      ],
+      "english": [
+        "watercourse"
+      ],
+      "arabic_translation": "مجرى مائي",
+      "arabic_script": "مجرى مائي",
+      "simple_roman": "uut",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ū-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ū-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "utti"
+        },
+        {
+          "dialect": "D",
+          "form": "unti"
+        }
+      ],
+      "english": [
+        "dream"
+      ],
+      "arabic_translation": "حلم",
+      "arabic_script": "حلم",
+      "ipa": "/ˈuː.ti/",
+      "simple_roman": "uuti",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úttū",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "úttū"
+        },
+        {
+          "dialect": "M",
+          "form": "uddū"
+        }
+      ],
+      "english": [
+        "people"
+      ],
+      "usage_examples": [
+        "Used as pl. of id man."
+      ],
+      "arabic_translation": "ناس",
+      "arabic_script": "ناس",
+      "simple_roman": "utuu",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "id",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "utu",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "utu"
+        }
+      ],
+      "english": [
+        "fat",
+        "broad"
+      ],
+      "arabic_translation": "سمين",
+      "arabic_script": "سمين",
+      "simple_roman": "utu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ūū",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "ūū"
+        }
+      ],
+      "english": [
+        "Oh!"
+      ],
+      "variant_forms": [
+        "wo"
+      ],
+      "arabic_translation": "يا",
+      "arabic_script": "يا",
+      "simple_roman": "uu",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "uw",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "uw"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ubba"
+        }
+      ],
+      "english": [
+        "grandfather"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "emhew",
+          "meaning": "ancestor"
+        },
+        {
+          "language": "Hamitic",
+          "form": "awow",
+          "meaning": "grandfather"
+        }
+      ],
+      "arabic_translation": "جد",
+      "arabic_script": "جد",
+      "ipa": "/uw/",
+      "simple_roman": "uw",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "uw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "uw"
+        }
+      ],
+      "english": [
+        "send for",
+        "summon"
+      ],
+      "variant_forms": [
+        "uw-ěd-tair"
+      ],
+      "arabic_translation": "يطلب / يستدعي",
+      "arabic_script": "استدعى",
+      "simple_roman": "uw",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 181. Multiple entries exist for the same headword spelling (e.g. úsur, ussi, uw) but differing dialects and meanings. IPA is estimated based on common Nubian vowel quantities and the marks provided by Murray."
+}

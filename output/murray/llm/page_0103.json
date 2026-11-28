@@ -1,0 +1,370 @@
+{
+  "page_number": 55,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "ga",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "ga"
+        }
+      ],
+      "english": [
+        "son",
+        "son's daughter",
+        "granddaughter",
+        "son's son"
+      ]
+    },
+    {
+      "headword": "-gā",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "-gā"
+        },
+        {
+          "dialect": "K",
+          "romanization": "-gād"
+        },
+        {
+          "dialect": "D",
+          "romanization": "-gāl"
+        }
+      ],
+      "english": [
+        "when"
+      ]
+    },
+    {
+      "headword": "gab",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "gab"
+        }
+      ],
+      "english": [
+        "fool"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ġaby"
+        }
+      ]
+    },
+    {
+      "headword": "gābad",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KM",
+          "romanization": "gābad"
+        },
+        {
+          "dialect": "D",
+          "romanization": "gāwed"
+        }
+      ],
+      "english": [
+        "bark of trees"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Qu. hambā"
+        }
+      ]
+    },
+    {
+      "headword": "gad",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "gad"
+        }
+      ],
+      "english": [
+        "flesh",
+        "body"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "Bud. gundo"
+        }
+      ]
+    },
+    {
+      "headword": "-gād",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "-gād"
+        },
+        {
+          "dialect": "D",
+          "romanization": "-gāl"
+        },
+        {
+          "dialect": "M",
+          "romanization": "-gā"
+        }
+      ],
+      "english": [
+        "when",
+        "after"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Mas. gata time"
+        }
+      ]
+    },
+    {
+      "headword": "gadab",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "DM",
+          "romanization": "gadab"
+        }
+      ],
+      "english": [
+        "thing"
+      ]
+    },
+    {
+      "headword": "gadagada",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "romanization": "gadagada"
+        }
+      ],
+      "english": [
+        "sandgrouse",
+        "Ardea stellaris"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kaṭā"
+        }
+      ]
+    },
+    {
+      "headword": "gag",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "romanization": "gag"
+        },
+        {
+          "dialect": "M",
+          "romanization": "gak"
+        }
+      ],
+      "english": [
+        "be split",
+        "ripped up",
+        "split",
+        "rip up"
+      ]
+    },
+    {
+      "headword": "gāi",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "gāi"
+        },
+        {
+          "dialect": "D",
+          "romanization": "gāń"
+        }
+      ],
+      "english": [
+        "lick",
+        "taste",
+        "nibble",
+        "taste and see"
+      ]
+    },
+    {
+      "headword": "gāi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "gāi"
+        }
+      ],
+      "english": [
+        "yawn"
+      ]
+    },
+    {
+      "headword": "-gāl",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "D",
+          "romanization": "-gāl"
+        }
+      ],
+      "english": [
+        "when",
+        "while",
+        "after"
+      ]
+    },
+    {
+      "headword": "gal",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "gal"
+        },
+        {
+          "dialect": "Dai",
+          "romanization": "kaāl"
+        }
+      ],
+      "english": [
+        "open",
+        "door"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "Ar. iḳa'al, Ge'ez ḳalea"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Sa. kala', gala'"
+        }
+      ]
+    },
+    {
+      "headword": "gal",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "romanization": "gal"
+        }
+      ],
+      "english": [
+        "let the mind wander",
+        "be at a loss",
+        "take by surprise"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḳala' be dull of understanding"
+        }
+      ]
+    },
+    {
+      "headword": "galag",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "galag"
+        }
+      ],
+      "english": [
+        "like",
+        "as",
+        "grow like",
+        "resemble"
+      ]
+    },
+    {
+      "headword": "gala-k-āg",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "romanization": "gala-k-āg"
+        },
+        {
+          "dialect": "M",
+          "romanization": "gāla-k-ag"
+        }
+      ],
+      "english": [
+        "slanderer"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḳāla-t evil report"
+        }
+      ]
+    },
+    {
+      "headword": "galat",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "galat"
+        }
+      ],
+      "english": [
+        "little adze"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ba. k'olo and s. alad"
+        }
+      ]
+    },
+    {
+      "headword": "gal-ē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "DM",
+          "romanization": "gal-ē"
+        },
+        {
+          "dialect": "Dai",
+          "romanization": "kōl"
+        }
+      ],
+      "english": [
+        "stick",
+        "staff",
+        "branch"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. kŭal-áy, kal-áy"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Barea kora, Shi. akol drumstick"
+        }
+      ]
+    }
+  ]
+}

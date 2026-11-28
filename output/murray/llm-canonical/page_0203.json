@@ -1,0 +1,839 @@
+{
+  "book_page_number": 155,
+  "letter_section": "š",
+  "entries": [
+    {
+      "headword": "šeggi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šeggi"
+        }
+      ],
+      "english": [
+        "cave"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šaḳḳ",
+          "meaning": "cleft/crack"
+        }
+      ],
+      "arabic_translation": "كهف",
+      "arabic_script": "كهف",
+      "ipa": "/ˈʃɛɡːi/",
+      "simple_roman": "sheggi",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "šeggi-ir bā-k-un. = It is in the cave."
+    },
+    {
+      "headword": "šēgir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šēgir"
+        },
+        {
+          "dialect": "M",
+          "form": "šēgir"
+        }
+      ],
+      "english": [
+        "support of mizan in a water-wheel"
+      ],
+      "arabic_translation": "دعامة الساقية",
+      "arabic_script": "دعامة الساقية",
+      "ipa": "/ˈʃeːɡir/",
+      "simple_roman": "sheegir",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šekk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šekk"
+        }
+      ],
+      "english": [
+        "stand in rows",
+        "stand in a mass"
+      ],
+      "usage_examples": [
+        "šekk-os-tēbran they stood in a row.",
+        "šekki-būl serried."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šakk",
+          "meaning": "build houses in one row"
+        }
+      ],
+      "arabic_translation": "اصطف",
+      "arabic_script": "اصطف",
+      "ipa": "/ʃɛkː/",
+      "simple_roman": "shekk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "šekk-os-tēbran. = They stood in a row."
+    },
+    {
+      "headword": "šekki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šekki"
+        }
+      ],
+      "english": [
+        "necklace"
+      ],
+      "variant_forms": [
+        "šenki"
+      ],
+      "arabic_translation": "قلادة",
+      "arabic_script": "قلادة",
+      "ipa": "/ˈʃɛkːi/",
+      "simple_roman": "shekki",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šekūne",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šekūne"
+        }
+      ],
+      "english": [
+        "be angry"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šakw",
+          "meaning": "complaint"
+        },
+        {
+          "language": "Nilotic",
+          "form": "šek",
+          "meaning": "accuse (Barea)"
+        }
+      ],
+      "arabic_translation": "يغضب",
+      "arabic_script": "غضب",
+      "ipa": "/ʃɛˈkuːnɛ/",
+      "simple_roman": "shekuune",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šélé",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šélé"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "seleh"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "selhē"
+        }
+      ],
+      "english": [
+        "salt"
+      ],
+      "arabic_translation": "ملح",
+      "arabic_script": "ملح",
+      "ipa": "/ˈʃɛlɛ/",
+      "simple_roman": "shele",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ari sele. = Gulf salt (Munzinger)."
+    },
+    {
+      "headword": "šelma",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šelma"
+        }
+      ],
+      "english": [
+        "wool",
+        "woollen clothes"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šamla-t",
+          "meaning": "cloak"
+        }
+      ],
+      "arabic_translation": "صوف",
+      "arabic_script": "صوف",
+      "ipa": "/ˈʃɛlma/",
+      "simple_roman": "shelma",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šélum-būl",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šélum-būl"
+        }
+      ],
+      "english": [
+        "fickle",
+        "one whose attention strays"
+      ],
+      "arabic_translation": "متقلب",
+      "arabic_script": "متقلب",
+      "ipa": "/ˈʃɛlum.buːl/",
+      "simple_roman": "shelum-buul",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šemāt",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "šemāt"
+        }
+      ],
+      "english": [
+        "narrative",
+        "tale"
+      ],
+      "arabic_translation": "حكاية",
+      "arabic_script": "قصة",
+      "ipa": "/ʃɛˈmaːt/",
+      "simple_roman": "shemaat",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šenad",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šenad"
+        }
+      ],
+      "english": [
+        "man's apron"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šanāṭa-t",
+          "meaning": "loin-cloth"
+        },
+        {
+          "language": "Egyptian",
+          "form": "šndw-t",
+          "meaning": "apron"
+        },
+        {
+          "language": "Coptic",
+          "form": "ⲥⲛⲧⲱ",
+          "meaning": "apron"
+        }
+      ],
+      "arabic_translation": "مئزر",
+      "arabic_script": "مئزر",
+      "ipa": "/ˈʃɛnad/",
+      "simple_roman": "shenad",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šeñgil-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šeñgil-ē"
+        }
+      ],
+      "english": [
+        "face downwards"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šandal / šanjal",
+          "meaning": "be upset (Egyptian dialect)"
+        }
+      ],
+      "arabic_translation": "منكب على وجهه",
+      "arabic_script": "منكب",
+      "ipa": "/ʃɛŋɡilˈeː/",
+      "simple_roman": "shengyil-ee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "in koi šeñgilē-būl. = Face downwards."
+    },
+    {
+      "headword": "šenki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šenki"
+        },
+        {
+          "dialect": "Dai",
+          "form": "šukeni"
+        }
+      ],
+      "english": [
+        "necklace"
+      ],
+      "variant_forms": [
+        "šekki"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "seghenge",
+          "meaning": "beads (Masai)"
+        }
+      ],
+      "arabic_translation": "عقد",
+      "arabic_script": "عقد",
+      "ipa": "/ˈʃɛnki/",
+      "simple_roman": "shenki",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šer",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šer"
+        }
+      ],
+      "english": [
+        "lance"
+      ],
+      "arabic_translation": "رمح",
+      "arabic_script": "رمح",
+      "ipa": "/ʃɛr/",
+      "simple_roman": "sher",
+      "categories": [
+        "military",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "šār",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šére",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šére"
+        }
+      ],
+      "english": [
+        "tamarisk"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "isr",
+          "meaning": "tamarisk"
+        }
+      ],
+      "arabic_translation": "طرفاء",
+      "arabic_script": "طرفاء",
+      "ipa": "/ˈʃɛrɛ/",
+      "simple_roman": "shere",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šer-do",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šer-do"
+        },
+        {
+          "dialect": "Dai",
+          "form": "šeri-l"
+        },
+        {
+          "dialect": "Dai",
+          "form": "šeran-do"
+        }
+      ],
+      "english": [
+        "short",
+        "small"
+      ],
+      "arabic_translation": "قصير",
+      "arabic_script": "قصير",
+      "ipa": "/ˈʃɛrdɔ/",
+      "simple_roman": "sher-do",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šerildiñ. = They are small."
+    },
+    {
+      "headword": "šeri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šeri"
+        }
+      ],
+      "english": [
+        "cooking-pot"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ter",
+          "meaning": "pot (Nandi)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "turi",
+          "meaning": "pot (Barea)"
+        }
+      ],
+      "arabic_translation": "قدر الطبخ",
+      "arabic_script": "قدر",
+      "ipa": "/ˈʃɛri/",
+      "simple_roman": "sheri",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šer-k",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šer-k"
+        }
+      ],
+      "english": [
+        "shut up a house",
+        "lock a box"
+      ],
+      "arabic_translation": "أغلق",
+      "arabic_script": "أغلق",
+      "ipa": "/ʃɛrk/",
+      "simple_roman": "sher-k",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šib",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šib"
+        },
+        {
+          "dialect": "M",
+          "form": "šib"
+        }
+      ],
+      "english": [
+        "hop",
+        "jump"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šabb",
+          "meaning": "rear up/jump"
+        }
+      ],
+      "arabic_translation": "يقفز",
+      "arabic_script": "وثب",
+      "ipa": "/ʃib/",
+      "simple_roman": "shib",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šibīle",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šibīle"
+        },
+        {
+          "dialect": "D",
+          "form": "šibīle"
+        },
+        {
+          "dialect": "M",
+          "form": "šibīle"
+        }
+      ],
+      "english": [
+        "kite"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šimbiro",
+          "meaning": "bird (Galla)"
+        }
+      ],
+      "arabic_translation": "حدأة",
+      "arabic_script": "حدأة",
+      "ipa": "/ʃiˈbiːlɛ/",
+      "simple_roman": "shibiile",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šíbir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šíbir"
+        },
+        {
+          "dialect": "D",
+          "form": "šíbir"
+        },
+        {
+          "dialect": "M",
+          "form": "šōwir"
+        }
+      ],
+      "english": [
+        "big open woven basket"
+      ],
+      "arabic_translation": "سلة كبيرة",
+      "arabic_script": "سلة",
+      "ipa": "/ˈʃibir/",
+      "simple_roman": "shibir",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šibi-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šibi-r"
+        },
+        {
+          "dialect": "K",
+          "form": "sibi-r"
+        }
+      ],
+      "english": [
+        "feather"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "šw-t",
+          "meaning": "feather"
+        }
+      ],
+      "arabic_translation": "ريشة",
+      "arabic_script": "ريش",
+      "ipa": "/ˈʃibir/",
+      "simple_roman": "shibi-r",
+      "categories": [
+        "animal",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šida",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šida"
+        },
+        {
+          "dialect": "M",
+          "form": "šida-gō"
+        },
+        {
+          "dialect": "D",
+          "form": "šiddad-tōl"
+        }
+      ],
+      "english": [
+        "violence",
+        "violent"
+      ],
+      "variant_forms": [
+        "šida-kōl"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šadd",
+          "meaning": "force/intensify"
+        }
+      ],
+      "arabic_translation": "عنف",
+      "arabic_script": "عنف",
+      "ipa": "/ˈʃida/",
+      "simple_roman": "shida",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šiddi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šiddi"
+        },
+        {
+          "dialect": "D",
+          "form": "šidde"
+        }
+      ],
+      "english": [
+        "necklace",
+        "dates strung on a string"
+      ],
+      "arabic_translation": "عقد أو خيط بلح",
+      "arabic_script": "عقد",
+      "ipa": "/ˈʃidːi/",
+      "simple_roman": "shiddi",
+      "categories": [
+        "clothing",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šik",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šik"
+        }
+      ],
+      "english": [
+        "sing",
+        "twitter"
+      ],
+      "variant_forms": [
+        "jik"
+      ],
+      "arabic_translation": "يغرد",
+      "arabic_script": "غرد",
+      "ipa": "/ʃik/",
+      "simple_roman": "shik",
+      "categories": [
+        "music",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šikal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šikal"
+        },
+        {
+          "dialect": "D",
+          "form": "sagar"
+        },
+        {
+          "dialect": "M",
+          "form": "sagar"
+        }
+      ],
+      "english": [
+        "pocket"
+      ],
+      "arabic_translation": "جيب",
+      "arabic_script": "جيب",
+      "ipa": "/ˈʃikal/",
+      "simple_roman": "shikal",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šil"
+        },
+        {
+          "dialect": "Kold",
+          "form": "šil"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "šil"
+        }
+      ],
+      "english": [
+        "king"
+      ],
+      "arabic_translation": "ملك",
+      "arabic_script": "ملك",
+      "ipa": "/ʃil/",
+      "simple_roman": "shil",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    }
+  ],
+  "extraction_notes": "Extracted terms from page 155. Noted several Kordofanian (Dai., Kold., Kargo) dialect variants for 'salt' and 'king'. The term 'šil' for king is historically significant in Old Nubian and related dialects."
+}

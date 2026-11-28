@@ -1,0 +1,651 @@
+{
+  "book_page_number": 3,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "abir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "abir"
+        },
+        {
+          "dialect": "K",
+          "form": "awir"
+        }
+      ],
+      "english": [
+        "arm"
+      ],
+      "variant_forms": [
+        "abir-togō",
+        "awir-togō"
+      ],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "dhira",
+      "arabic_script": "ذراع",
+      "ipa": "/ˈabir/",
+      "simple_roman": "abir",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay abir-ka dousir. = I hold the arm."
+    },
+    {
+      "headword": "ábit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ábit"
+        },
+        {
+          "dialect": "D",
+          "form": "hábit"
+        },
+        {
+          "dialect": "M",
+          "form": "abad"
+        }
+      ],
+      "english": [
+        "a plant",
+        "Calotropis procera"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "ushar",
+      "arabic_script": "عشار",
+      "ipa": "/ˈabit/",
+      "simple_roman": "abit",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ábit kōn-ir berr-e. = The calotropis grows in the valley."
+    },
+    {
+      "headword": "abnobéddi",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "abnobéddi"
+        }
+      ],
+      "english": [
+        "a plant",
+        "Nitraria retusa"
+      ],
+      "variant_forms": [
+        "abnobéddi"
+      ],
+      "arabic_translation": "anab el-zib",
+      "arabic_script": "عنب الذئب",
+      "simple_roman": "abnobeddi",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "abō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "abō"
+        },
+        {
+          "dialect": "KD",
+          "form": "ambāb"
+        }
+      ],
+      "english": [
+        "my father"
+      ],
+      "variant_forms": [
+        "abo-n énga",
+        "abo-n énga-n as",
+        "abo-n énga-n tōd"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "abuy",
+          "meaning": "my father"
+        }
+      ],
+      "arabic_translation": "abi",
+      "arabic_script": "أبي",
+      "ipa": "/aˈboː/",
+      "simple_roman": "abo",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "abō kadi ka-mun. = My father did not come."
+    },
+    {
+      "headword": "abra",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "abra"
+        }
+      ],
+      "english": [
+        "leather bag"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "habra-t",
+          "meaning": "garment/bag"
+        }
+      ],
+      "arabic_translation": "haqiba jildiya",
+      "arabic_script": "حقيبة جلدية",
+      "simple_roman": "abra",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "abras",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "abras"
+        }
+      ],
+      "english": [
+        "leprosy"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "baraş",
+          "meaning": "leprosy"
+        },
+        {
+          "language": "Coptic",
+          "form": "ehpoc",
+          "meaning": "leprosy"
+        }
+      ],
+      "arabic_translation": "baras",
+      "arabic_script": "برص",
+      "simple_roman": "abras",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "ábras",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "ábras"
+        }
+      ],
+      "english": [
+        "a lizard",
+        "Agama sp."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "burş",
+          "meaning": "gecko/lizard"
+        }
+      ],
+      "arabic_translation": "burs",
+      "arabic_script": "برص",
+      "simple_roman": "abras",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "absēya",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "absēya"
+        },
+        {
+          "dialect": "M",
+          "form": "fasīya"
+        }
+      ],
+      "english": [
+        "water-wagtail"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "abu fasāda-t",
+          "meaning": "wagtail"
+        }
+      ],
+      "arabic_translation": "dhu'ara",
+      "arabic_script": "ذعرة",
+      "simple_roman": "abseeya",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "abti",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "abti"
+        }
+      ],
+      "english": [
+        "nigh",
+        "near"
+      ],
+      "variant_forms": [
+        "abti-kir"
+      ],
+      "arabic_translation": "qarib",
+      "arabic_script": "قريب",
+      "ipa": "/ˈabti/",
+      "simple_roman": "abti",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "it-ka abti-kir. = Bring the person near."
+    },
+    {
+      "headword": "ábtūr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ábtūr"
+        }
+      ],
+      "english": [
+        "safflower",
+        "Carthamus tinctorius"
+      ],
+      "arabic_translation": "usfur",
+      "arabic_script": "عصفر",
+      "simple_roman": "abtur",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ábūg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ábūg"
+        },
+        {
+          "dialect": "KD",
+          "form": "ábuk"
+        },
+        {
+          "dialect": "M",
+          "form": "fāk"
+        },
+        {
+          "dialect": "M",
+          "form": "fāg"
+        }
+      ],
+      "english": [
+        "wool",
+        "cotton"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "abangi",
+          "meaning": "cotton"
+        }
+      ],
+      "arabic_translation": "suf",
+      "arabic_script": "صوف",
+      "ipa": "/ˈabuːɡ/",
+      "simple_roman": "abug",
+      "categories": [
+        "clothing",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ā-bul",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ā-bul"
+        }
+      ],
+      "english": [
+        "made",
+        "finished"
+      ],
+      "arabic_translation": "masnu'",
+      "arabic_script": "مصنوع",
+      "simple_roman": "aa-bul",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "āw",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ábúr-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ábúr-ē"
+        },
+        {
+          "dialect": "KD",
+          "form": "ábir-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "hábir-ē"
+        }
+      ],
+      "english": [
+        "senna",
+        "thin bread cakes"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "şabīra-t",
+          "meaning": "thin bread cakes"
+        }
+      ],
+      "arabic_translation": "sanamaki",
+      "arabic_script": "سنامكي",
+      "simple_roman": "aburee",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "aburkôdro",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "aburkôdro"
+        },
+        {
+          "dialect": "K",
+          "form": "abitkôdro"
+        },
+        {
+          "dialect": "M",
+          "form": "abakúrdō"
+        }
+      ],
+      "english": [
+        "white eagle"
+      ],
+      "arabic_translation": "iqab abyad",
+      "arabic_script": "عقاب أبيض",
+      "simple_roman": "aburkoodro",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ačč",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ačč"
+        },
+        {
+          "dialect": "M",
+          "form": "ač"
+        }
+      ],
+      "english": [
+        "bite"
+      ],
+      "arabic_translation": "ya'adu",
+      "arabic_script": "يعض",
+      "ipa": "/ˈatʃː/",
+      "simple_roman": "achch",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wel-li it-ka ačč-ir. = The dog bites the man."
+    },
+    {
+      "headword": "aččē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "aččē"
+        }
+      ],
+      "english": [
+        "those who married into the same family"
+      ],
+      "variant_forms": [
+        "aččē-čī"
+      ],
+      "arabic_translation": "aqarib bi-l-musahara",
+      "arabic_script": "أقارب بالمصاهرة",
+      "ipa": "/atʃːeː/",
+      "simple_roman": "achchee",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "āči",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "āči"
+        }
+      ],
+      "english": [
+        "bark of trees"
+      ],
+      "arabic_translation": "liha'",
+      "arabic_script": "لحاء",
+      "ipa": "/ˈaːtʃi/",
+      "simple_roman": "aachi",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ād",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "ād"
+        },
+        {
+          "dialect": "KM",
+          "form": "at"
+        },
+        {
+          "dialect": "Dai",
+          "form": "id"
+        }
+      ],
+      "english": [
+        "wood",
+        "timber",
+        "tree"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "āt",
+          "meaning": "staff"
+        }
+      ],
+      "arabic_translation": "khashab",
+      "arabic_script": "خشب",
+      "ipa": "/aːd/",
+      "simple_roman": "aad",
+      "categories": [
+        "nature",
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "áda",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "áda"
+        }
+      ],
+      "english": [
+        "wicker-basket"
+      ],
+      "usage_examples": [
+        "abā-n áda the basket in which the bridesmaids carry the trousseau."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "adā-t",
+          "meaning": "tool/implement"
+        }
+      ],
+      "arabic_translation": "salla",
+      "arabic_script": "سلة",
+      "simple_roman": "ada",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "ádem",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ádem"
+        }
+      ],
+      "english": [
+        "man"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "adam",
+          "meaning": "man"
+        }
+      ],
+      "arabic_translation": "insan",
+      "arabic_script": "إنسان",
+      "ipa": "/ˈadem/",
+      "simple_roman": "adem",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ádem gōr-ir dīn. = The man stays in the village."
+    }
+  ],
+  "extraction_notes": "Extracted entries from Murray (1923) page 3. Diacritics such as macrons and acute accents were normalized in the headword field but kept as per text in forms. Senna and bread entries for 'abure' reflect the multifaceted cultural usage in Kenzi and Mahas regions."
+}

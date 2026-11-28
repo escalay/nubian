@@ -1,0 +1,1318 @@
+{
+  "page_number": 26,
+  "total_entries": 61,
+  "entries": [
+    {
+      "headword": "āg-ıbırtıgúndur-",
+      "headword_simple": "ag-ibirtigundur",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in twisting",
+        "continually (habitually) twist"
+      ],
+      "verb_forms": {
+        "present": "ıbírt(ı)"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "agídd(ı)",
+      "headword_simple": "agiddi",
+      "english": [
+        "cause to squat"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "agídd(ı)",
+          "english": "cause to squat, etc. s.v. ág."
+        }
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-íddı-",
+      "headword_simple": "ag-iddi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in asking",
+        "continually (habitually) ask"
+      ],
+      "verb_forms": {
+        "present": "ídd(ı)"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ıgíddı-",
+      "headword_simple": "ag-igiddi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3838"
+      ],
+      "english": [
+        "be engaged in watering",
+        "continually (habitually) water"
+      ],
+      "verb_forms": {
+        "present": "ıgídd(ı)"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "ágıl˘",
+      "headword_simple": "agil",
+      "pos": "n.",
+      "english": [
+        "mouth",
+        "aperture",
+        "blade"
+      ],
+      "verb_forms": {
+        "present": "ág˘ id."
+      },
+      "usage_examples": [
+        {
+          "nubian": "énn˘agílgı˘kóp!",
+          "english": "close your mouth (shut up)!"
+        },
+        {
+          "nubian": "ínn˘aglık˘kóbwél",
+          "english": "close (pl.) your mouths (shut up)!"
+        },
+        {
+          "nubian": "tér˘âig˘agílgɛğ˘ğómın˘",
+          "english": "(s)he shouts me down, lit. (s)he hits me with his (her) mouth."
+        }
+      ],
+      "categories": [
+        "Anatomy",
+        "Tools"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "ágıl˘",
+      "headword_simple": "agil",
+      "pos": "adj.",
+      "english": [
+        "intelligent",
+        "wise"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ágıl˘",
+          "english": "intelligent, wise [< عاقل id.]"
+        }
+      ],
+      "arabic_translation": "عاقل",
+      "arabic_script": "عاقل",
+      "categories": [
+        "Human Traits"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "ágıldā-",
+      "headword_simple": "agilda",
+      "english": [
+        "be present squatting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ágıldā- (-ıllā-)",
+          "english": "be present squatting, etc. s.v. ág."
+        }
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ımbél-",
+      "headword_simple": "ag-imbel",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1880",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in rising",
+        "continually (habitually) rise"
+      ],
+      "verb_forms": {
+        "present": "ım-bél"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-índı-",
+      "headword_simple": "ag-indi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3838"
+      ],
+      "english": [
+        "be engaged in lifting",
+        "continually (habitually) lift"
+      ],
+      "verb_forms": {
+        "present": "índ(ı)"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ındɛğğú-",
+      "headword_simple": "ag-indeghghu",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3839",
+        "5722"
+      ],
+      "english": [
+        "be engaged in proceeding after lifting",
+        "continually (habitually) proceed after lifting"
+      ],
+      "verb_forms": {
+        "present": "ınd-ɛğ-ğú"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ınd-ɛttā-",
+      "headword_simple": "ag-ind-etta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3839"
+      ],
+      "english": [
+        "be engaged in bringing after lifting",
+        "continually (habitually) bring after lifting"
+      ],
+      "verb_forms": {
+        "present": "ınd-ɛt-tā"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-íñır-",
+      "headword_simple": "ag-inir",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in waiting (for)",
+        "continually (habitually) wait (for)"
+      ],
+      "verb_forms": {
+        "present": "íñır"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-írıñ-",
+      "headword_simple": "ag-irin",
+      "pos": "v.i.",
+      "english": [
+        "be engaged in waiting (for)",
+        "continually (habitually) wait (for)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āg-írıñ-",
+          "english": "v.i. and t. = āgíñır-."
+        }
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-írrı-",
+      "headword_simple": "ag-irri",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in roaring",
+        "continually (habitually) roar"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "ágıs",
+      "headword_simple": "agis",
+      "pos": "v.t.",
+      "english": [
+        "rouse",
+        "wake",
+        "sharpen",
+        "whet"
+      ],
+      "verb_forms": {
+        "present": "âi˘ágısrı˘, er˘ágısın˘ (-si˘, -sí˘); fut. âi˘bágısrı˘; perf. âi˘ágıskorı˘ (˘-˘)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "kándıg˘ágıskorı˘",
+          "english": "I (have) sharpened the knife."
+        }
+      ],
+      "etymology": "[<ág˘ heart (obj.) + -ıs caus. (§2894), quasi hearten]",
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āgısar˘",
+      "headword_simple": "agisar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "rousing"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "ágıs-an",
+      "headword_simple": "agis-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890"
+      ],
+      "english": [
+        "tell to rouse",
+        "let rouse"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "ágıs-kattı-",
+      "headword_simple": "agis-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be roused"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ıstɛlɛmɛ́-",
+      "headword_simple": "ag-isteleme",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3838"
+      ],
+      "english": [
+        "be engaged in taking over",
+        "continually (habitually) take over"
+      ],
+      "verb_forms": {
+        "present": "ıstɛlɛmɛ́"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-íśın-",
+      "headword_simple": "ag-ishin",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in sending",
+        "continually (habitually) send"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 26
+    },
+    {
+      "headword": "āg-íwıs-",
+      "headword_simple": "ag-iwis-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in twisting",
+        "continually twist",
+        "habitually twist"
+      ],
+      "verb_forms": {
+        "present": "āg-íwıs-"
+      },
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āgk-",
+      "headword_simple": "agk-",
+      "grammar_refs": [
+        "§ 569"
+      ],
+      "english": [
+        "see ākk-"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-káččı-",
+      "headword_simple": "ag-kacci-",
+      "grammar_refs": [
+        "āk-káččı-"
+      ],
+      "english": [
+        "be engaged in playing"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "áglo˘",
+      "headword_simple": "aglo",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1271",
+        "1345",
+        "§ 4696 d"
+      ],
+      "english": [
+        "wooden rung between the two cables that pass over the wheel over the water in the water-wheel",
+        "belt resembling an endless rope-ladder formed by the cables and these rungs",
+        "rungs keep the cables in position"
+      ],
+      "object_form": "áglog˘",
+      "plural_form": "áglonč(ı)˘",
+      "etymology": "[< عُقْلَة shackle §§ 1271, 1345; > Sudan Ar. لَقْلُوق laglúg id. (AESA, p. 426)]",
+      "arabic_translation": "shackle",
+      "arabic_script": "عُقْلَة",
+      "categories": [
+        "agriculture",
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āgm-",
+      "headword_simple": "agm-",
+      "grammar_refs": [
+        "§ 601"
+      ],
+      "english": [
+        "see āmm-"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-mér-",
+      "headword_simple": "ag-mer-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in cutting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ām-mér-",
+          "english": "be engaged in cutting"
+        }
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āgn-",
+      "headword_simple": "agn-",
+      "grammar_refs": [
+        "§ 625"
+      ],
+      "english": [
+        "see ānn-"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ní-",
+      "headword_simple": "ag-ni-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in drinking"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ān-ní-",
+          "english": "be engaged in drinking"
+        }
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āgñ-",
+      "headword_simple": "agñ-",
+      "grammar_refs": [
+        "§ 638"
+      ],
+      "english": [
+        "see āññ-"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ñúrrı-",
+      "headword_simple": "ag-nurri-",
+      "english": [
+        "be engaged in growling"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āñ-ñúrrı-",
+          "english": "be engaged in growling"
+        }
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ṓ-",
+      "headword_simple": "ag-oo-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in singing",
+        "continually sing",
+        "habitually sing"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ṓb-",
+      "headword_simple": "ag-oob-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be in process of becoming inverted",
+        "continually become inverted"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ṓbır-",
+      "headword_simple": "ag-oobir-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in inverting",
+        "continually invert",
+        "habitually invert"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-óččı-",
+      "headword_simple": "ag-occi-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in dragging",
+        "continually drag",
+        "habitually drag"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ógolan-",
+      "headword_simple": "ag-ogolan-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3839"
+      ],
+      "english": [
+        "be engaged in going ahead",
+        "continually go ahead",
+        "habitually go ahead"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-óğı-",
+      "headword_simple": "ag-ogi-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in conveying",
+        "continually convey",
+        "habitually convey"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-óñ-",
+      "headword_simple": "ag-on-",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in wailing",
+        "be engaged in bewailing",
+        "continually wail",
+        "continually bewail"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-órıǧ-",
+      "headword_simple": "ag-orig-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in tearing up",
+        "be in process of tearing up",
+        "continually tear up",
+        "habitually tear up"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-orófɛgır-",
+      "headword_simple": "ag-orofegir-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in cooling",
+        "continually cool",
+        "habitually cool"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-orófεlan-",
+      "headword_simple": "ag-orofelan-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3839"
+      ],
+      "english": [
+        "be in process of cooling",
+        "continually cool"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-órrı-",
+      "headword_simple": "ag-orri-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in tearing",
+        "continually tear",
+        "habitually tear"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kádɛg˘āgórrın˘",
+          "english": "(s)he (it) is (keeps on) tearing the cloth."
+        },
+        {
+          "nubian": "kád˘āgórrın˘",
+          "english": "the cloth is (keeps on) tearing."
+        }
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ós-",
+      "headword_simple": "ag-os-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in causing to issue",
+        "continually cause to issue",
+        "habitually cause to issue"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-óšog-",
+      "headword_simple": "ag-osog-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in shaking",
+        "continually shake",
+        "habitually shake"
+      ],
+      "categories": [
+        "action",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 26
+    },
+    {
+      "headword": "āg-óšon-",
+      "headword_simple": "agoson",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in dragging"
+      ],
+      "verb_forms": {
+        "present": "-ošóŋ-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ošóškı-",
+      "headword_simple": "agososki",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in dragging",
+        "continually drag",
+        "habitually drag"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úbbı-",
+      "headword_simple": "agubbi",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be in process of getting a hole",
+        "continually get holes"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úbbuğ-",
+      "headword_simple": "agubbug",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in perforating",
+        "continually perforate",
+        "habitually perforate"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úbbur-",
+      "headword_simple": "agubbur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in tearing a hole in",
+        "continually tear a hole in",
+        "habitually tear a hole in"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úffε-",
+      "headword_simple": "aguffe",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be in process of blowing",
+        "engaged in blowing",
+        "continually blow",
+        "habitually blow"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ınnówwıg˘éskεd˘āgúffεn",
+          "english": "today the dust is (keeps on) blowing about"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úkkı-",
+      "headword_simple": "agukki",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in barking",
+        "continually bark",
+        "habitually bark"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úllı-",
+      "headword_simple": "agulli",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in kindling",
+        "continually kindle",
+        "habitually kindle"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úndur-",
+      "headword_simple": "agundur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in putting in",
+        "continually put in",
+        "habitually put in"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úrrı-",
+      "headword_simple": "agurri",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in pressing",
+        "continually press",
+        "habitually press"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úskı-",
+      "headword_simple": "aguski",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in giving birth to",
+        "continually give birth to",
+        "habitually give birth to"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úskur-",
+      "headword_simple": "aguskur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in setting",
+        "continually set",
+        "habitually set"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šahárrō˘kán˘úğrer˘rıjál˘díčč˘āguskúddı",
+          "english": "I am paying five dollars a month house-rent"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-ússı-",
+      "headword_simple": "agussi",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in defecating",
+        "continually defecate",
+        "habitually defecate"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úsu",
+      "headword_simple": "agusu",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in laughing",
+        "continually laugh",
+        "habitually laugh"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āî˘téŋ˘kóččır˘āgúsuri",
+          "english": "I am laughing (always laugh) at him (her, it)"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "āg-úwε-",
+      "headword_simple": "aguwe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in calling",
+        "continually call",
+        "habitually call"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "ağabέ",
+      "headword_simple": "agabe",
+      "pos": "v.i. and v.t.",
+      "grammar_refs": [
+        "§ 3622"
+      ],
+      "english": [
+        "wonder",
+        "marvel",
+        "be astonished",
+        "wonder at"
+      ],
+      "verb_forms": {
+        "present": "āî˘ağabéri; ind. pres. āî˘ağabéri; perf. āî˘ağabégori (N. -éko-, -ého-). imperat. ağabέ!"
+      },
+      "etymology": "[< عجب ]",
+      "categories": [
+        "verbs",
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "ağabέrar",
+      "headword_simple": "agaberar",
+      "pos": "n.",
+      "english": [
+        "wondering",
+        "astonishment"
+      ],
+      "verb_forms": {
+        "participle": "-rår˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āî˘tékk˘ağabéri",
+          "english": "I am astonished at him (her, it)"
+        }
+      ],
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 26
+    },
+    {
+      "headword": "ağabέríd˘",
+      "headword_simple": "agaberid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff."
+      ],
+      "english": [
+        "wondering",
+        "astonishment"
+      ],
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 26
+    }
+  ]
+}

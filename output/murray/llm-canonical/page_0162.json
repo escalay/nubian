@@ -1,0 +1,503 @@
+{
+  "book_page_number": 114,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "küs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "küs"
+        },
+        {
+          "dialect": "ON",
+          "form": "көсе"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kudy"
+        },
+        {
+          "dialect": "Mid",
+          "form": "kos"
+        },
+        {
+          "dialect": "Mid",
+          "form": "gus"
+        }
+      ],
+      "english": [
+        "open",
+        "let go",
+        "set free"
+      ],
+      "variant_forms": [
+        "küse-dī",
+        "kus-ār",
+        "kuš-ar"
+      ],
+      "usage_examples": [
+        "en ágil-gi küs K. open your mouth!",
+        "küse-dī K., kus-ār D., kuš-ar M., košē Dai. key"
+      ],
+      "arabic_translation": "fataḥa / ḥarrara",
+      "arabic_script": "فتح / حرر",
+      "ipa": "/kyːs/",
+      "simple_roman": "kus",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "küs",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "küs"
+        }
+      ],
+      "english": [
+        "dirty",
+        "soiled",
+        "bad",
+        "lazy",
+        "weak",
+        "cowardly"
+      ],
+      "arabic_translation": "qadhir / sayyi'",
+      "arabic_script": "قذر / سيء",
+      "ipa": "/kyːs/",
+      "simple_roman": "kus",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kusm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kusm"
+        },
+        {
+          "dialect": "KD",
+          "form": "kōmis"
+        }
+      ],
+      "english": [
+        "wipe",
+        "smear",
+        "anoint"
+      ],
+      "arabic_translation": "masaḥa / dahana",
+      "arabic_script": "مسح / دهن",
+      "ipa": "/ˈkusm/",
+      "simple_roman": "kusm",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kúsu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kúsu"
+        },
+        {
+          "dialect": "Dai",
+          "form": "küadye"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kwajü"
+        },
+        {
+          "dialect": "Mid",
+          "form": "oso-ñye"
+        },
+        {
+          "dialect": "Bir",
+          "form": "kózi"
+        }
+      ],
+      "english": [
+        "meat"
+      ],
+      "arabic_translation": "laḥm",
+      "arabic_script": "لحم",
+      "ipa": "/ˈkuːsu/",
+      "simple_roman": "kusu",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "root": "kúsu",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kuš"
+        },
+        {
+          "dialect": "D",
+          "form": "kuš"
+        }
+      ],
+      "english": [
+        "stink"
+      ],
+      "variant_forms": [
+        "kušā-d",
+        "kuš-ar"
+      ],
+      "arabic_translation": "natana",
+      "arabic_script": "نتتن",
+      "ipa": "/kuʃ/",
+      "simple_roman": "kush",
+      "categories": [
+        "body",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuš-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kuš-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "küše"
+        }
+      ],
+      "english": [
+        "safflower"
+      ],
+      "arabic_translation": "ʿuṣfur",
+      "arabic_script": "عصفر",
+      "ipa": "/kuˈʃeː/",
+      "simple_roman": "kushee",
+      "categories": [
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuš-kir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kuš-kir"
+        }
+      ],
+      "english": [
+        "carry up"
+      ],
+      "arabic_translation": "rafaʿa ʿāliyan",
+      "arabic_script": "رفع عاليًا",
+      "ipa": "/ˈkuʃkir/",
+      "simple_roman": "kush-kir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "küj",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kut",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kut"
+        },
+        {
+          "dialect": "D",
+          "form": "kud"
+        }
+      ],
+      "english": [
+        "be clean",
+        "be clear"
+      ],
+      "variant_forms": [
+        "kút-el",
+        "kut-ar"
+      ],
+      "arabic_translation": "naẓufa",
+      "arabic_script": "نظف",
+      "ipa": "/kut/",
+      "simple_roman": "kut",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "küt",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "küt"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kul"
+        }
+      ],
+      "english": [
+        "bull"
+      ],
+      "arabic_translation": "thawr",
+      "arabic_script": "ثور",
+      "ipa": "/kyːt/",
+      "simple_roman": "kut",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kuti"
+        },
+        {
+          "dialect": "M",
+          "form": "kit"
+        }
+      ],
+      "english": [
+        "bank",
+        "heap of stones",
+        "dung-hill"
+      ],
+      "usage_examples": [
+        "sīu kuti sand-bank",
+        "árid-na kuti-kanē the stoniness of the soil"
+      ],
+      "arabic_translation": "tall / haḍaba",
+      "arabic_script": "تل / هضبة",
+      "ipa": "/ˈkuti/",
+      "simple_roman": "kuti",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kūti-g",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kūti-g"
+        },
+        {
+          "dialect": "D",
+          "form": "kuti-ñ"
+        }
+      ],
+      "english": [
+        "covet",
+        "envy",
+        "grudge"
+      ],
+      "usage_examples": [
+        "ai Ali-nan dúgu-gi ā-kütig-ri K. I covet Aly's money.",
+        "kūti-n-ag(l) M. 'greedy man's mouth'—a species of thorn."
+      ],
+      "arabic_translation": "ḥasada",
+      "arabic_script": "حسد",
+      "ipa": "/ˈkuːtig/",
+      "simple_roman": "kuutig",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kutt",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kutt"
+        },
+        {
+          "dialect": "ON",
+          "form": "көтт"
+        }
+      ],
+      "english": [
+        "rise",
+        "stand up",
+        "dismount"
+      ],
+      "variant_forms": [
+        "kutta-fäl",
+        "kutte-tēb",
+        "kutta-men-j",
+        "kútti-kir"
+      ],
+      "usage_examples": [
+        "newérti en-dogōr bi-kut-en K. the Spirit shall come upon thee.",
+        "kutta-fäl M. stop",
+        "kutte-tēb KD. stand up"
+      ],
+      "arabic_translation": "waqafa / nahaḍa",
+      "arabic_script": "وقف / نهض",
+      "ipa": "/kutː/",
+      "simple_roman": "kutt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kutulū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kutulū"
+        }
+      ],
+      "english": [
+        "pus",
+        "matter"
+      ],
+      "arabic_translation": "qayḥ",
+      "arabic_script": "قيح",
+      "ipa": "/kuˈtuluː/",
+      "simple_roman": "kutuluu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kuwa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kuwa"
+        }
+      ],
+      "english": [
+        "stopper",
+        "cork of a corn-bin"
+      ],
+      "arabic_translation": "sadāda",
+      "arabic_script": "سدادة",
+      "ipa": "/ˈkuwa/",
+      "simple_roman": "kuwa",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kwalū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kwalū"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kwalū"
+        }
+      ],
+      "english": [
+        "night"
+      ],
+      "arabic_translation": "layl",
+      "arabic_script": "ليل",
+      "ipa": "/kuaˈluː/",
+      "simple_roman": "kwaluu",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kwin-dǔ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kwin-dǔ"
+        }
+      ],
+      "english": [
+        "smoke"
+      ],
+      "arabic_translation": "dukhān",
+      "arabic_script": "دخان",
+      "ipa": "/ˈkwindu/",
+      "simple_roman": "kwindu",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 114. Includes several entries with dialectal variants from Kordofan (Kdr.), Dairawi (Dai.), and Old Nubian (O.N.)."
+}

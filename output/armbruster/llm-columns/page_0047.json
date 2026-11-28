@@ -1,0 +1,989 @@
+{
+  "page_number": 47,
+  "total_entries": 42,
+  "entries": [
+    {
+      "headword": "báram˘ — báse˘",
+      "headword_simple": "baram - base",
+      "english": [
+        "(Grammatical forms likely belonging to a preceding entry)"
+      ],
+      "object_form": "-wig˘",
+      "plural_form": "-winč(ı)˘",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "báram˘",
+      "headword_simple": "baram",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b"
+      ],
+      "english": [
+        "acacia blossom"
+      ],
+      "object_form": "barámg(ı), -gi˘",
+      "plural_form": "báramı",
+      "usage_examples": [
+        {
+          "nubian": "báram˘móren˘sállen˘gánden˘ǧów˘win˘ígun˘",
+          "english": "báram is the blossom of Acacia ehrenbergiana, A. seyal, A. spirocarpa and A. arabica."
+        }
+      ],
+      "etymology": "[< برم fruit of the عضاه LA, s.v. برم]",
+      "arabic_translation": "زهرة السنط",
+      "arabic_script": "برم",
+      "categories": [
+        "nature",
+        "botany"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "bárandi˘",
+      "headword_simple": "barandi",
+      "pos": "v. form",
+      "english": [
+        "I shall become white"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bárandi˘",
+          "english": "I shall become white (s.v. áro˘)"
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "bárbarı (bárbárı)",
+      "headword_simple": "barbari",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1532"
+      ],
+      "english": [
+        "Nubian"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bárbarı",
+          "english": "Nubian = bérberı"
+        }
+      ],
+      "categories": [
+        "people"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "bargúd˘",
+      "headword_simple": "bargud",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c"
+      ],
+      "english": [
+        "flea"
+      ],
+      "object_form": "-údk(ı)˘, -útk(ı)˘, -ki˘",
+      "plural_form": "-údıl",
+      "etymology": "[< برغوث id.]",
+      "arabic_translation": "برغوث",
+      "arabic_script": "برغوث",
+      "categories": [
+        "insects",
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "bárıǧ",
+      "headword_simple": "barig",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§323"
+      ],
+      "english": [
+        "scratch"
+      ],
+      "verb_forms": {
+        "present": "ai˘bárıǧ(ı)rı, er˘bárıǧın(ı) (-ǧí˘, -ǧí˘); perf. ai˘barıǧkori (-íčk-; -íǧko-, -íčko- §323). im- perat. bárıč!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "sáb˘aiǧı˘baríčkó˘",
+          "english": "the cat (has) scratched me."
+        },
+        {
+          "nubian": "ín˘sáb˘baríǧmunun, ím˘bárıǧın˘",
+          "english": "this cat doesn't scratch, that one does."
+        }
+      ],
+      "etymology": "[< bár id. + -ı- euphonic (§483β) + -ǧ or. intensive §2884]",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "bárıǧar˘, barıǧíd˘",
+      "headword_simple": "barigar, barigid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "scratching"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "bárıǧ-an",
+      "headword_simple": "barig-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to scratch",
+        "let scratch"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "barıǧ-bǔ-",
+      "headword_simple": "barig-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§552",
+        "§3931β"
+      ],
+      "english": [
+        "be in a scratched state or condition"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "barıǧ(ı)r-ɛg-ǎg-",
+      "headword_simple": "barigr-eg-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "(same as barıǧɛ-dól-)"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "barıǧ-ɛ-dól-, barıǧ(ı)r-ɛ-dól-",
+      "headword_simple": "barig-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to scratch"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "barıǧed-ǎg-",
+      "headword_simple": "bariged-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having scratched"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "barıǧ-kattı-",
+      "headword_simple": "barig-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§1522",
+        "§323",
+        "§4093"
+      ],
+      "english": [
+        "be scratched"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ér˘kiníssegeb˘bıbárıčkattın˘",
+          "english": "you will be scratched by the thorns"
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "bárıǧ",
+      "headword_simple": "barig",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§523",
+        "§323",
+        "§632"
+      ],
+      "english": [
+        "above average size",
+        "larger (than the average)",
+        "coarse",
+        "thick"
+      ],
+      "object_form": "baríǧk(ı)˘, -íčk(ı)˘, -íčč(ı)˘, -íǧk(ı)˘, -íčk(ı)˘, -ki˘, -či˘",
+      "plural_form": "bárıǧı˘",
+      "usage_examples": [
+        {
+          "nubian": "ím˘béntırtōm˘bárıǧ˘baríččı˘bíttı˘",
+          "english": "pick out each larger one from these dates (pick out all the larger ones...)"
+        },
+        {
+          "nubian": "ín˘nórtı˘baríǧun˘",
+          "english": "this flour is coarse."
+        },
+        {
+          "nubian": "írı˘baríǧ-ǧēg˘éttāgoran˘",
+          "english": "they (have) brought a thick rope"
+        }
+      ],
+      "etymology": "[adjectival presentation of the stem bárıǧ §2493]",
+      "categories": [
+        "descriptions",
+        "size"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "bārıkɛ́",
+      "headword_simple": "barike",
+      "pos": "v.i.",
+      "english": [
+        "bestow a blessing"
+      ],
+      "etymology": "[< imperat. or imperf. stem of بَارَكَ id. + -ɛ́ §3647]",
+      "arabic_translation": "بارك",
+      "arabic_script": "بَارَكَ",
+      "categories": [
+        "religion",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 47
+    },
+    {
+      "headword": "bārīk",
+      "headword_simple": "baarik",
+      "grammar_refs": [
+        "§§6264-6"
+      ],
+      "english": [
+        "formulae used for thanking",
+        "God bless you"
+      ],
+      "verb_forms": {
+        "present": "بارك الله فيك"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ártón˘éddo˘bārīkér˘en˘",
+          "english": "God bless you, lit. if God say 'I bless you', sc. I am content"
+        },
+        {
+          "nubian": "éddo˘bārīkér˘en˘ (-kér˘ẽñ, -kér˘én˘)",
+          "english": "God bless you (abbreviated)"
+        },
+        {
+          "nubian": "íddo˘bārīkér˘en˘",
+          "english": "God bless you (pl.)"
+        },
+        {
+          "nubian": "ártón˘éddo˘bārīkér˘el˘",
+          "english": "God bless you, lit. if God (is) saying 'I bless you', sc. I am content."
+        }
+      ],
+      "arabic_script": "بارك",
+      "categories": [
+        "religion",
+        "social",
+        "language"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "bārīké-dĕn",
+      "headword_simple": "baarikeden",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3996-7",
+        "§1935"
+      ],
+      "english": [
+        "congratulate (the speaker)"
+      ],
+      "verb_forms": {
+        "present": "er˘bārīkĕdénin˘ (-nĩn˘, -nín˘; §1935); perf. er˘bārīkĕdénkon˘ (-kōñ˘, -kón˘). imperat. bārīkĕdĕn! (-dē̃!, -dēl, -dĕl!)"
+      },
+      "arabic_script": "بارك",
+      "categories": [
+        "social"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "bārīkĕ-tɩr",
+      "headword_simple": "baariketir",
+      "pos": "v.t.",
+      "english": [
+        "congratulate (other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "âi˘bārīkétıddi; perf. âi˘bārīkétīrkori˘ (-tíkkori˘). imperat. bārīkétır!"
+      },
+      "arabic_script": "بارك",
+      "categories": [
+        "social"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "barísk(ɩ)",
+      "headword_simple": "bariski",
+      "pos": "v.t.",
+      "english": [
+        "vomit"
+      ],
+      "verb_forms": {
+        "present": "âi˘barískıri˘ (barískírī §1532), er˘barískın˘ (-kĩn, -kín); perf. âi˘barískigori˘ (-ískíg-; N. -iko-, -iho-, -íko-, -ího-)."
+      },
+      "categories": [
+        "body",
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "barískar˘",
+      "headword_simple": "bariskar",
+      "pos": "n.",
+      "english": [
+        "vomiting"
+      ],
+      "verb_forms": {
+        "present": "barískar˘ (-kår˘; §§2200ff.) and bariskíd˘ (§§2256ff.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ter˘kalíngı˘barískın˘",
+          "english": "(s)he (it) vomits what (s)he (it) eats (§6122)."
+        }
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "bariskır-eg-ág-",
+      "headword_simple": "bariskir-eg-ag",
+      "pos": "v.t.",
+      "english": [
+        "vomit"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bariskır-eg-ág- (§§4071ff.) v.t. = bariskɛdól-.",
+          "english": "vomit."
+        }
+      ],
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "barisk-ɛ-dól-",
+      "headword_simple": "barisk-e-dol",
+      "pos": "v.t.",
+      "english": [
+        "be about to vomit"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "barisk-ɛ-dól- (-kᵒdól- §1178; §4022) and bariskır-ɛ-dól- (-rᵒdól-; §4027)",
+          "english": "be about to vomit."
+        }
+      ],
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "bariskɛd-ág-",
+      "headword_simple": "barisked-ag",
+      "pos": "v.t.",
+      "english": [
+        "be in the condition of having vomited"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bariskɛd-ág- (§3877)",
+          "english": "be in the condition of having vomited."
+        }
+      ],
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "bariskíng-ır",
+      "headword_simple": "barisking-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to vomit"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bariskíng-ır (ˇ-˘; N. -ŋkır; §3688)",
+          "english": "cause or allow to vomit."
+        }
+      ],
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "bárra-",
+      "headword_simple": "barra",
+      "english": [
+        "outside"
+      ],
+      "usage_examples": [],
+      "etymology": "[برّا outside]",
+      "categories": [
+        "space"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "bárrarr˘",
+      "headword_simple": "barrarr",
+      "pos": "adv.",
+      "english": [
+        "at",
+        "on",
+        "to the outside",
+        "outside"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bárrarr˘âgran˘",
+          "english": "they sit (etc. s.v. ág) outside."
+        },
+        {
+          "nubian": "bárrarr˘",
+          "english": "(s)he (it) is (they are) outside."
+        },
+        {
+          "nubian": "X. tír˘káré˘wálla˘bárraré? are they in the house or outside?",
+          "english": "Y. bárrarr˘ outside."
+        }
+      ],
+      "categories": [
+        "space"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "barrád˘",
+      "headword_simple": "barrad",
+      "pos": "n.",
+      "english": [
+        "pot"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "barrád˘ = berrád˘.",
+          "english": "pot"
+        }
+      ],
+      "categories": [
+        "household"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "bárre˘",
+      "headword_simple": "barre",
+      "pos": "n.",
+      "english": [
+        "intervening space",
+        "interstice",
+        "room between or among"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bárrek˘kón˘ (-k˘k- < -g˘k- §569)",
+          "english": "it has (they have) an intervening space (intervening spaces)."
+        },
+        {
+          "nubian": "bárrenčık˘kón˘",
+          "english": "it has (they have) intervening spaces."
+        }
+      ],
+      "etymology": "[< *bágrɛ (§669) < bág distribute + intensive -r + -ε of n. ess., so *numerous distribution, concrete what is numerously distributed §2317]",
+      "categories": [
+        "space"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "bárre-r˘",
+      "headword_simple": "barre-r",
+      "pos": "adv.",
+      "english": [
+        "in (to) the intervening space",
+        "between"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bárrer˘",
+          "english": "(s)he (it) is (they are) between."
+        }
+      ],
+      "categories": [
+        "space"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "˘bárrer˘",
+      "headword_simple": "barrer",
+      "pos": "postp.",
+      "english": [
+        "between"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "˘bárrer˘ (§§4361, 5897) postp.",
+          "english": "between"
+        }
+      ],
+      "categories": [
+        "space"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 47
+    },
+    {
+      "headword": "bárrer",
+      "headword_simple": "barrer",
+      "pos": "prep.",
+      "grammar_refs": [
+        "§4287",
+        "§592"
+      ],
+      "english": [
+        "between",
+        "among"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kág˘kúlum˘bárrer˘bokkıtúbbın",
+          "english": "the snake lies (snakes lie) hid among the stones (§4696d)."
+        },
+        {
+          "nubian": "kóbıd˘ówwım˘bárrer",
+          "english": "(s)he (it) is (they are) between the two doors."
+        },
+        {
+          "nubian": "kágon˘ǧówwu˘gom˘bárrer",
+          "english": "(s)he (it) is (they are) between the house and the tree; ǧówwu˘gom < ǧówwıgom (§1192)."
+        },
+        {
+          "nubian": "kágon˘úrugom˘bárrer",
+          "english": "(s)he (it) is (they are) between the house and the river."
+        },
+        {
+          "nubian": "ékkon˘ogíččom˘bárrer",
+          "english": "(s)he (it) is (they are) between you and the man; ogíččom < ogíǧkom (§523)."
+        },
+        {
+          "nubian": "ánda˘árgogon˘úrdıgom˘bárrer",
+          "english": "my (our) home is between Argo and El-Ordi."
+        }
+      ],
+      "categories": [
+        "prepositions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 47
+    },
+    {
+      "headword": "barrén-d(ı)˘",
+      "headword_simple": "barren-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "intervening",
+        "middle",
+        "central"
+      ],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 47
+    },
+    {
+      "headword": "bárr-an-",
+      "headword_simple": "barr-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3913β"
+      ],
+      "english": [
+        "go to the intervening space"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tím˘bárrankó",
+          "english": "(s)he (it) went (has gone) between (among) them."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 47
+    },
+    {
+      "headword": "bárram-bŭ-",
+      "headword_simple": "barram-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3952"
+      ],
+      "english": [
+        "be in a state of motion towards the intervening space",
+        "be going between or among"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 47
+    },
+    {
+      "headword": "bárr(ı)˘",
+      "headword_simple": "barri",
+      "pos": "n.",
+      "english": [
+        "land as opposed to water",
+        "bank",
+        "shore"
+      ],
+      "object_form": "-rıg˘",
+      "verb_forms": {},
+      "etymology": "[ < بَرّ id. ]",
+      "categories": [
+        "topography"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 47
+    },
+    {
+      "headword": "bárrır˘",
+      "headword_simple": "barrir",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§6007"
+      ],
+      "english": [
+        "on (to, the) land",
+        "ashore"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bárrır˘ágran",
+          "english": "they are (etc. s.v. ág) ashore."
+        },
+        {
+          "nubian": "bárrır",
+          "english": "(s)he (it) is (they are) ashore (§§5858–60)."
+        }
+      ],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 47
+    },
+    {
+      "headword": "barrín-d(ı)˘",
+      "headword_simple": "barrin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to the land"
+      ],
+      "categories": [
+        "topography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 47
+    },
+    {
+      "headword": "bárr-an-",
+      "headword_simple": "barr-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3913β"
+      ],
+      "english": [
+        "go ashore",
+        "land"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 47
+    },
+    {
+      "headword": "bárram-bŭ-",
+      "headword_simple": "barram-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3952"
+      ],
+      "english": [
+        "be in a state of motion towards the land",
+        "be on one's way ashore"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 47
+    },
+    {
+      "headword": "bárs(ı)˘",
+      "headword_simple": "barsi",
+      "pos": "n.",
+      "english": [
+        "twin"
+      ],
+      "object_form": "-sıg˘",
+      "plural_form": "-sınč(ı)˘",
+      "etymology": "[(?) < bár separate, choose + -s of n. act. (§2319), so *separation, choice, cp. the name مختار ; al. WS, p. 114, 29.]",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 47
+    },
+    {
+      "headword": "bārúd˘",
+      "headword_simple": "baarud",
+      "pos": "n.",
+      "english": [
+        "gunpowder",
+        "cartridge"
+      ],
+      "object_form": "-údk(ı)˘, -útk(ı)˘, -útt(ı)˘, -úkk(ı)˘ (§2462), -kī˘, -tī˘",
+      "plural_form": "-údī˘",
+      "usage_examples": [
+        {
+          "nubian": "bārúd-dēd˘dén",
+          "english": "give me a cartridge (-d-d- < -d-w- §533, -d-d- < -g-d- §534)."
+        }
+      ],
+      "etymology": "[ < بارود id. ]",
+      "categories": [
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 47
+    },
+    {
+      "headword": "básɛ˘",
+      "headword_simple": "base",
+      "pos": "n.",
+      "english": [
+        "pool, esp. long winding pool left by falling river",
+        "standing water"
+      ],
+      "object_form": "-sɛg˘",
+      "plural_form": "básɛnč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘éssı˘básén",
+          "english": "this water does not flow."
+        },
+        {
+          "nubian": "úr˘ím˘básɛm˘múkkó",
+          "english": "the river (has) left this pool; úr˘ím < úru˘ím (§1122)."
+        }
+      ],
+      "etymology": "[ < *bássɛ (§1011) < *bágsɛ (§678) < bág distribute + -s dem. + -ɛ of n. ess., so *that (those) distribution(s) sc. in river-bed §2320]",
+      "categories": [
+        "topography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 47
+    }
+  ]
+}

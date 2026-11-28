@@ -1,0 +1,1002 @@
+{
+  "page_number": 148,
+  "total_entries": 40,
+  "entries": [
+    {
+      "headword": "kúğ-",
+      "headword_simple": "kug-",
+      "grammar_refs": [
+        "§625",
+        "§4696d"
+      ],
+      "english": [
+        "to be on",
+        "to be situated upon"
+      ],
+      "verb_forms": {
+        "imperative": "kúğbᵘan!, kúğğᵘan!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "káden˘níbı̄dır˘kúğğan⸗",
+          "english": "the cloth is (clothes are) on the mat."
+        }
+      ],
+      "arabic_translation": "يقع على",
+      "arabic_script": "على",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kuč-čếg",
+      "headword_simple": "kuč-čeg",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§2861",
+        "§3747є'",
+        "§526"
+      ],
+      "english": [
+        "mount",
+        "ride"
+      ],
+      "verb_forms": {
+        "present": "aî˘kuččếg(l)ri⸗, er˘kuččếgın⸗ (-gĭ⸗, -gí⸗); perf. aî˘kuččếgkori⸗ (-ččékkori⸗). imperat. kuččếk!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "hánuk˘kuččếgkō⸗",
+          "english": "(s)he rode (has ridden) the (a) donkey."
+        },
+        {
+          "nubian": "gátır˘mawaîdk˘uñurkógıri, bıkuččēgóskori⸗",
+          "english": "if I had known the train's times, I should have gone (come) by it, I should have ridden."
+        }
+      ],
+      "etymology": "[< *kuğ-tếg (§526) < kuğ- being on + -tếg sit (§3747є')]",
+      "arabic_translation": "يركب",
+      "arabic_script": "ركب",
+      "ipa": "/kut͡ʃ.t͡ʃeːɡ/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kuččếg-an",
+      "headword_simple": "kuččeg-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to mount",
+        "let mount"
+      ],
+      "verb_forms": {
+        "present": "kuččếg-an"
+      },
+      "categories": [
+        "verbs",
+        "imperative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kuččếg-kattı-",
+      "headword_simple": "kuččeg-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093",
+        "§1939",
+        "§5704"
+      ],
+      "english": [
+        "be mounted",
+        "ridden"
+      ],
+      "object_form": "-ěkka-",
+      "usage_examples": [
+        {
+          "nubian": "íñ˘kám˘kuččēkkáttımunun⸗",
+          "english": "this camel is not (cannot be) ridden."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kúğ-ur",
+      "headword_simple": "kug-ur",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3673",
+        "§1189"
+      ],
+      "english": [
+        "cause to be upon",
+        "allow to be upon",
+        "place on",
+        "set upon"
+      ],
+      "verb_forms": {
+        "present": "aî˘kuğúrrı⸗, er˘kúğurın⸗ (-rī⸗, -rí⸗)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "barrádkı˘kuğúrkon⸗",
+          "english": "(s)he (has) put the kettle on (sc. the fire)."
+        },
+        {
+          "nubian": "éssık˘kuğúrkoná?",
+          "english": "did (has) (s)he put the water on? (sc. on the fire)."
+        },
+        {
+          "nubian": "ākkúğurın⸗",
+          "english": "(s)he is putting it on."
+        },
+        {
+          "nubian": "kúsuk˘kuğúrkoná?",
+          "english": "has (s)he put the meat on? (sc. to cook)."
+        },
+        {
+          "nubian": "afếškı˘kám˘kóččıv˘kúğur⸗",
+          "english": "place the baggage on the (a) camel."
+        },
+        {
+          "nubian": "afếškı˘kúğur⸗",
+          "english": "load the baggage (put the baggage on)."
+        },
+        {
+          "nubian": "hodárkı˘togőğεd˘úskur, kúmbud˘dogőğεk˘kúğur⸗",
+          "english": "put the vegetables underneath, put the eggs on them on top."
+        },
+        {
+          "nubian": "tábak˘kúğur⸗",
+          "english": "put the (a) stamp on (sc. the letter)."
+        }
+      ],
+      "etymology": "[< *kúğ-ır §1189]",
+      "arabic_translation": "يضع على / يُحمل على",
+      "arabic_script": "وضع على",
+      "categories": [
+        "verbs",
+        "causative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kǔğurar",
+      "headword_simple": "kugurar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200, 2212",
+        "§§2256ff.",
+        "2265"
+      ],
+      "english": [
+        "placing on",
+        "superimposition",
+        "burden",
+        "load"
+      ],
+      "object_form": "-rår",
+      "plural_form": "kuğuříd",
+      "usage_examples": [
+        {
+          "nubian": "hánuŋ˘kuğuříd˘mınéllé?",
+          "english": "what is the donkey's load?"
+        }
+      ],
+      "arabic_translation": "حمولة / وضع شيء فوق",
+      "arabic_script": "حمل / وضع",
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kúğur-an",
+      "headword_simple": "kugur-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3904"
+      ],
+      "english": [
+        "tell to place on",
+        "let place on"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kuğurr-εg-ǎğ-",
+      "headword_simple": "kugurr-eg-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "place on"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kuğurr-εg-ǎğ-",
+          "english": "=kuğurεdól-."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kuğur-ε-dól-",
+      "headword_simple": "kugur-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4025",
+        "§4033"
+      ],
+      "english": [
+        "be about to place on"
+      ],
+      "object_form": "-rºd-",
+      "compounds": [
+        {
+          "form": "kuğurr-ε-dól-",
+          "meaning": "be about to place on"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kuğurr-ε-ğú-bū-",
+      "headword_simple": "kugurr-e-gu-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to place on"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kuğur-ε-mắ-",
+      "headword_simple": "kugur-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4039",
+        "§4046"
+      ],
+      "english": [
+        "become unable to place on"
+      ],
+      "compounds": [
+        {
+          "form": "kuğurr-ε-mắ-",
+          "meaning": "become unable to place on"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kuğurr-ε-nóg",
+      "headword_simple": "kugurr-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to place on"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kuğurr-ε-nóg-bū-",
+      "headword_simple": "kugurr-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to place on"
+      ],
+      "object_form": "-nóggǔ-",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 148
+    },
+    {
+      "headword": "kuǧurr-ε-tá",
+      "headword_simple": "kuǧurre-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4060ff."
+      ],
+      "english": [
+        "come to place on, etc."
+      ],
+      "arabic_translation": "يضع فوقه",
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kuǧurεd-áǧ-",
+      "headword_simple": "kuǧuredaǧ-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877ff."
+      ],
+      "english": [
+        "be in the situation of having placed on, etc."
+      ],
+      "categories": [
+        "Status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kuǧuríng-ir",
+      "headword_simple": "kuǧuring-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3691"
+      ],
+      "english": [
+        "cause or allow to place on, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "N. -ŋkır",
+          "english": "cause or allow to place on, etc."
+        }
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kúǧur-kattı-",
+      "headword_simple": "kuǧur-kattı-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 1940",
+        "§ 4093"
+      ],
+      "english": [
+        "be placed on, etc."
+      ],
+      "categories": [
+        "Passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kuǧuros-tá",
+      "headword_simple": "kuǧuros-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 714",
+        "§§ 4180-4",
+        "§ 4185",
+        "§ 5713",
+        "§ 1871"
+      ],
+      "english": [
+        "come after placing on, etc.",
+        "place on, etc.",
+        "go and place on, etc."
+      ],
+      "verb_forms": {
+        "imperative": "kuǧurostá!, -osgııá!, -ozgı-, -oggı-, -ósta!, -ósgıta!, -ózgı-, -óggı-"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kúǧǧá!",
+      "headword_simple": "kuǧǧa",
+      "grammar_refs": [
+        "s.v. kúǧ"
+      ],
+      "english": [
+        "let it be upon"
+      ],
+      "etymology": "kúǧ-bⁿ-an!",
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kuhundára",
+      "headword_simple": "kuhundara",
+      "grammar_refs": [
+        "§ 1017"
+      ],
+      "english": [
+        "beetle"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kugundára˘",
+          "english": "beetle"
+        }
+      ],
+      "arabic_translation": "خنفساء",
+      "categories": [
+        "Nature",
+        "Animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kukkőS",
+      "headword_simple": "kukkos",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696b"
+      ],
+      "english": [
+        "cotton-seed"
+      ],
+      "object_form": "-őSk(ı)˘, -kı˘",
+      "plural_form": "-ősı˘",
+      "etymology": "< κόκκος kernel, berry §2393",
+      "arabic_translation": "بذور القطن",
+      "categories": [
+        "Nature",
+        "Plants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kuk(u)lúg˘",
+      "headword_simple": "kuk(u)lug",
+      "pos": "n.",
+      "english": [
+        "cock"
+      ],
+      "arabic_translation": "ديك",
+      "categories": [
+        "Nature",
+        "Animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kúl˘",
+      "headword_simple": "kul",
+      "pos": "n.",
+      "english": [
+        "hole (in)",
+        "cavity"
+      ],
+      "object_form": "kúlg(ı)˘, -gi˘",
+      "plural_form": "kúlı˘",
+      "compounds": [
+        {
+          "form": "kúl-kıññ(ı)˘",
+          "meaning": "devoid of holes.",
+          "grammar_ref": "§§2536-7"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúllo˘",
+          "english": "in (to, into) the (a) hole."
+        },
+        {
+          "nubian": "kúllo˘",
+          "english": "(s)he (it) is (they are) in the (a) hole."
+        },
+        {
+          "nubian": "kúll˘úndur˘",
+          "english": "put him (her, it, them) into the hole."
+        },
+        {
+          "nubian": "índo˘kúl-lēw˘wáddi˘",
+          "english": "dig a hole here."
+        },
+        {
+          "nubian": "árıd˘kúlkıññıñ˘",
+          "english": "the ground is devoid of holes."
+        }
+      ],
+      "etymology": "< √kúl- *round §4543; cp. MN. kọl Loch KBW s.v.",
+      "arabic_translation": "حفرة",
+      "categories": [
+        "Architecture",
+        "Objects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kúl",
+      "headword_simple": "kul",
+      "pos": "v.t.",
+      "english": [
+        "cause (a fixed object) to issue",
+        "put out",
+        "protrude",
+        "take out",
+        "extract"
+      ],
+      "verb_forms": {
+        "present": "â˘kúllı˘, ɛr˘kúlıñ˘ (-lıñ˘, -lí˘)",
+        "perfect": "â˘kúlkori˘"
+      },
+      "compounds": [
+        {
+          "form": "kúl-an",
+          "meaning": "tell to put out, etc., let put out, etc.",
+          "grammar_ref": "§§ 3890ff."
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "án˘nétkı˘kúlkori˘",
+          "english": "I (have) put my tongue out."
+        },
+        {
+          "nubian": "kártōm˘bér-rēk˘kúlkoran˘",
+          "english": "they took (have taken) a (piece of) wood out of the house: the wood was a fixture"
+        },
+        {
+          "nubian": "kártōm˘bér-rēg˘őskoran˘",
+          "english": "they took a piece of wood out of the house"
+        },
+        {
+          "nubian": "kártōm˘bér-rēs˘sókkεgoran˘",
+          "english": "they took (have taken, moved, carried) a piece of wood out of the house: the wood was not a fixture."
+        },
+        {
+          "nubian": "gεzáz-zēS˘sandúgırtōñ˘kúlkori˘",
+          "english": "I (have) got a bottle out of the case (sc. in which it was packed)."
+        }
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kúlal˘",
+      "headword_simple": "kulal",
+      "pos": "n.",
+      "english": [
+        "ring"
+      ],
+      "object_form": "kulálg(ı)˘, -gi˘",
+      "plural_form": "kulalı˘",
+      "etymology": "< √kúl- *round §4543; RSN, §§ 80, 129",
+      "arabic_translation": "خاتم",
+      "categories": [
+        "Objects",
+        "Jewelry"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kuljőmg(ı)˘",
+      "headword_simple": "kuljomg(ı)",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§§ 804, 1396"
+      ],
+      "english": [
+        "every day"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. íŋk˘úskur˘",
+          "english": "put it like that (in this position, etc.)."
+        },
+        {
+          "nubian": "Y. kuljőmgá?",
+          "english": "every day?"
+        }
+      ],
+      "etymology": "< كُلّ يَوْمٍ id. + -g(ı)˘ § 4476",
+      "arabic_translation": "كل يوم",
+      "arabic_script": "كُلّ يَوْمٍ",
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 148
+    },
+    {
+      "headword": "kúlma˘",
+      "headword_simple": "kulma",
+      "pos": "n.",
+      "english": [
+        "one of the sorts of date growing in Dóngola"
+      ],
+      "verb_forms": {
+        "present": "bént(i)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kúrma˘",
+          "english": "dialectal variant"
+        }
+      ],
+      "categories": [
+        "botany",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kúlt(i)˘",
+      "headword_simple": "kulti",
+      "pos": "n.",
+      "english": [
+        "fly",
+        "small winged insect"
+      ],
+      "verb_forms": {
+        "present": "bɛ́"
+      },
+      "usage_examples": [
+        {
+          "nubian": "asáln˘kúlt(i)˘",
+          "english": "bee(s)"
+        },
+        {
+          "nubian": "kúltıgɛb˘bɛ́ran˘",
+          "english": "fly-killer"
+        }
+      ],
+      "categories": [
+        "nature",
+        "insects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kúlti-kĭññ(i)˘",
+      "headword_simple": "kulti-kiññi",
+      "pos": "adj.",
+      "english": [
+        "devoid of flies"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árid˘kúlukĭññĭŋ˘",
+          "english": "the ground is devoid of stones"
+        }
+      ],
+      "categories": [
+        "description"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kúlti-kıri˘",
+      "headword_simple": "kulti-kiri",
+      "pos": "adj.",
+      "english": [
+        "like a fly",
+        "like flies"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. túpkɛd˘āggóñran˘",
+          "english": "they are building in brick"
+        },
+        {
+          "nubian": "Y. wáraŋ˘kúlugédun˘",
+          "english": "no, it's in stone"
+        }
+      ],
+      "categories": [
+        "description"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kúltīn-d(i)˘",
+      "headword_simple": "kultiin-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the fly",
+        "of the fly",
+        "fly's"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kúlu˘",
+      "headword_simple": "kulu",
+      "pos": "n.",
+      "english": [
+        "stone"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. túpkɛd˘āggóñran˘",
+          "english": "they are building in brick"
+        },
+        {
+          "nubian": "Y. wáraŋ˘kúlugédun˘",
+          "english": "no, it's in stone"
+        }
+      ],
+      "categories": [
+        "minerals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kulum-mısíd˘",
+      "headword_simple": "kulum-misid",
+      "english": [
+        "Kulumesid, a village on the left bank of the Nile near the southern end of Argo Island"
+      ],
+      "etymology": "[Stone Mosque; Sudan Ar. مسيد < مسجد]",
+      "arabic_translation": "Stone Mosque",
+      "arabic_script": "مسيد < مسجد",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kulún-d(i)˘",
+      "headword_simple": "kulun-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to stone(s)",
+        "of stone(s)",
+        "stone"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kā˘kulúndıg˘āggóñran˘",
+          "english": "they are building a house of stone"
+        }
+      ],
+      "categories": [
+        "description"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kulún-tu˘",
+      "headword_simple": "kulun-tu",
+      "english": [
+        "Inside of the Stone(s)",
+        "name of the district of the second cataract, just south of Wadi Halfa"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kulún-tūr˘ágran˘",
+          "english": "they live in the Batn el-Hagar"
+        }
+      ],
+      "etymology": "[Sudan Ar. بطن الحجر Batn˘el-Hágar]",
+      "arabic_translation": "Batn el-Hagar",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kúlud˘",
+      "headword_simple": "kulud",
+      "pos": "n.",
+      "english": [
+        "Kulud, a village on the left bank of the Nile about 29 miles above Ed-Debbah"
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kuludnårt(i)˘",
+      "headword_simple": "kuludnarti",
+      "pos": "n.",
+      "english": [
+        "Kulud Island"
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kúlul˘",
+      "headword_simple": "kulul",
+      "pos": "n.",
+      "english": [
+        "hip"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kúlus˘",
+      "headword_simple": "kulus",
+      "pos": "n.",
+      "english": [
+        "Kulus, a village on the right bank of the Nile, about ten miles above Ed-Debbah"
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 148
+    },
+    {
+      "headword": "kulwáhid˘",
+      "headword_simple": "kulwahid",
+      "pos": "distr. pron.",
+      "english": [
+        "each one"
+      ],
+      "etymology": "[Ar. كل واحد id.]",
+      "arabic_translation": "each one",
+      "arabic_script": "كل واحد",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 148
+    }
+  ]
+}

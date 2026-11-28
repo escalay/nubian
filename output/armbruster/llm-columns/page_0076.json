@@ -1,0 +1,915 @@
+{
+  "page_number": 76,
+  "total_entries": 35,
+  "entries": [
+    {
+      "headword": "[-έν-]",
+      "headword_simple": "en",
+      "english": [
+        "because",
+        "when",
+        "provided",
+        "though"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "εr˘ırğέn˘ένn˘íllar",
+          "english": "because you are rich."
+        },
+        {
+          "nubian": "ter˘ırğέn˘ένn˘íllar",
+          "english": "because (s)he is rich."
+        },
+        {
+          "nubian": "âı˘índ˘έsı˘wεkítt(ı)˘",
+          "english": "when I was here."
+        },
+        {
+          "nubian": "εr˘índ˘έsıw˘wεkítt(ı)˘",
+          "english": "when you were here."
+        },
+        {
+          "nubian": "éss˘orőfεl˘έν˘níran~",
+          "english": "and they drink the water cold (provided it be, when it is)."
+        },
+        {
+          "nubian": "kárε˘siέl˘εn˘έttagő~",
+          "english": "(s)he (has) brought the fish stinking."
+        },
+        {
+          "nubian": "ğúgr˘έν˘dóllan~",
+          "english": "they like it hot."
+        },
+        {
+          "nubian": "tén˘dőr˘ένgέ~",
+          "english": "because it was his turn."
+        },
+        {
+          "nubian": "nádd˘ένnεm˘móndan~",
+          "english": "because it is bitter they dislike it."
+        },
+        {
+          "nubian": "kúl˘ένŋon˘ulúdkı˘gálıgın~",
+          "english": "though it is stone it resembles coal."
+        },
+        {
+          "nubian": "kấğ˘ıŋkır˘ένŋon˘dúlú~",
+          "english": "the snake is like this but larger."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "conjunctions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 76
+    },
+    {
+      "headword": "-έ-",
+      "headword_simple": "e",
+      "pos": "v.t.",
+      "english": [
+        "say"
+      ],
+      "verb_forms": {
+        "present": "-έ-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "X. tá! come (here)! Y. âı˘índ˘έrı~",
+          "english": "here I am! (me voici!, eccomi!)"
+        },
+        {
+          "nubian": "ékkεn˘índ˘έğő~",
+          "english": "just now (s)he (it) was here."
+        },
+        {
+          "nubian": "fεğírr˘índo˘gőn~",
+          "english": "(s)he (it) was here in the morning."
+        },
+        {
+          "nubian": "búšk˘ód˘εgőn~",
+          "english": "on Monday it (the weather) was cold."
+        },
+        {
+          "nubian": "tεrōm˘mánd˘έgım˘mugótta~",
+          "english": "if (s)he (it) is (over) there leave him (her, it) and come."
+        }
+      ],
+      "categories": [
+        "speech"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 76
+    },
+    {
+      "headword": "εbbıdά",
+      "headword_simple": "ebbida",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "s.v. έd."
+      ],
+      "english": [
+        "bring",
+        "fetch"
+      ],
+      "usage_examples": [],
+      "ipa": "/ɛbːidá/",
+      "categories": [
+        "verbs of motion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 76
+    },
+    {
+      "headword": "έbɛdɛn˘",
+      "headword_simple": "ebeden",
+      "english": [
+        "ever",
+        "never"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "έbɛdɛn˘ (εbεdέng(ı)˘)",
+          "english": "ever, never = ábadan˘."
+        }
+      ],
+      "etymology": "[Arabic أَبَدًا ábadan]",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 76
+    },
+    {
+      "headword": "εbétta˘",
+      "headword_simple": "ebetta",
+      "pos": "n.",
+      "english": [
+        "a sort of date"
+      ],
+      "object_form": "-tag˘",
+      "plural_form": "-tanč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "εbétta˘ = εbéttε˘",
+          "english": "a sort of date."
+        }
+      ],
+      "categories": [
+        "agriculture",
+        "plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 76
+    },
+    {
+      "headword": "εbεttamőda˘",
+      "headword_simple": "ebettamooda",
+      "pos": "n.",
+      "english": [
+        "one of the better sorts of date growing in Dóngola"
+      ],
+      "verb_forms": {
+        "participle": "(ıbε-, -tεm-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "εbεttamőda˘ (ıbε-, -tεm-)",
+          "english": "One of the better varieties of dates found in Dongola; used with collective sg."
+        }
+      ],
+      "categories": [
+        "agriculture",
+        "plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 76
+    },
+    {
+      "headword": "εbéttε (-ta˘)",
+      "headword_simple": "ebette",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b"
+      ],
+      "english": [
+        "one of the better sorts of date growing in Dongola",
+        "barakáwı"
+      ],
+      "object_form": "-tεg˘",
+      "plural_form": "-tεnč(ı)˘",
+      "etymology": "[cp. K. εbéttε clitoris]",
+      "arabic_translation": "بلح بركاوي",
+      "categories": [
+        "nature",
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "έbır",
+      "headword_simple": "ebir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§2837"
+      ],
+      "english": [
+        "stop (check the motion of)"
+      ],
+      "verb_forms": {
+        "present": "âı˘εbírrı⌢, εr˘έbırın⌢ (-rı⌢, -rı⌢+A1303:A1318⌢ ) or simply âı˘εbírrı⌢, εr˘έbırın⌢ (-rı⌢, -rı⌢) per scan text in brackets indicates variants/endings. I will provide main forms as extracted: âı˘εbírrı⌢, εr˘έbırın⌢ (-rı⌢, -rı⌢); perf. âı˘εbírkorı⌢; imperat. ébır!, pl. ebírwe! (εbírwé!)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "hánug˘ébır⌢",
+          "english": "stop the donkey."
+        },
+        {
+          "nubian": "bābúrk˘ebírkoran⌢",
+          "english": "they (have) stopped the steamer (train)."
+        }
+      ],
+      "arabic_translation": "يوقف",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "έbır-an",
+      "headword_simple": "ebiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to stop",
+        "let stop"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hánug˘ébıran⌢",
+          "english": "let him (her) stop the donkey."
+        }
+      ],
+      "arabic_translation": "دعه يتوقف",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "εbír-kattı-",
+      "headword_simple": "ebirkatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be stopped"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gátır˘índı˘εbırkáttımunun⌢",
+          "english": "the train is not (to be §5704) stopped here."
+        }
+      ],
+      "arabic_translation": "يُوقَف",
+      "categories": [
+        "action",
+        "passive"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "√έčč-",
+      "headword_simple": "ecc-",
+      "grammar_refs": [
+        "§4513"
+      ],
+      "english": [
+        "apart",
+        "separate"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "έččε-",
+      "headword_simple": "ecce",
+      "pos": "verbal stem",
+      "grammar_refs": [
+        "§§2870ff."
+      ],
+      "english": [
+        "be apart",
+        "be alone",
+        "be separate",
+        "differ"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "έččεn",
+      "headword_simple": "eccen",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§§4422, 5961"
+      ],
+      "english": [
+        "separately",
+        "alone",
+        "by oneself",
+        "by itself"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘έččεn˘dăbugó⌢",
+          "english": "(a) this person was (present) by himself (herself); (b) this was (present) by itself (separately)."
+        },
+        {
+          "nubian": "tékk˘ıngı˘tír, íngong˘έččέn˘tír⌢",
+          "english": "give him (her) this, and give him (her) this (that) separately."
+        },
+        {
+          "nubian": "éndıg˘έččεn˘én˘ıšıñkorı⌢",
+          "english": "I (have) sent yours separately."
+        }
+      ],
+      "arabic_translation": "منفصل، لوحده",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "εččεn-έččεn",
+      "headword_simple": "eccen-eccen",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4438a"
+      ],
+      "english": [
+        "each apart from other",
+        "each separately"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "εččεnέččεn˘tágoran⌢",
+          "english": "they came each by himself (herself, itself)."
+        },
+        {
+          "nubian": "kullwahídk˘εččεnέččεn˘tέr⌢",
+          "english": "plant each one by itself."
+        }
+      ],
+      "arabic_translation": "كل واحد على حدة",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "έččεl",
+      "headword_simple": "eccel",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2680, 5165-6"
+      ],
+      "english": [
+        "different",
+        "other"
+      ],
+      "object_form": "εččέlg(ı)˘, -gı˘",
+      "plural_form": "έččεlı˘",
+      "compounds": [
+        {
+          "form": "... dógor˘έččέl",
+          "meaning": "different from ..."
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘έččεlun⌢",
+          "english": "and (§1967) this is different (another)."
+        },
+        {
+          "nubian": "έččέl˘lēd˘dóllan⌢",
+          "english": "they want a different one."
+        },
+        {
+          "nubian": "índo˘dúngulam˘baññídk˘uñúrmunan, tím˘baññıd˘έččέlun⌢",
+          "english": "here they do not know the language of Dongola, their language is different."
+        },
+        {
+          "nubian": "ím˘bélεd˘mānın˘dógor˘έččέlun⌢",
+          "english": "this country is different from that one."
+        },
+        {
+          "nubian": "éndın˘dógor˘έččέl-lēd˘dóllu⌢",
+          "english": "we want a different one from yours."
+        }
+      ],
+      "arabic_translation": "مختلف، آخر",
+      "categories": [
+        "comparison"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "εččέln-d(ı)˘",
+      "headword_simple": "eccelndi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to different",
+        "etc."
+      ],
+      "categories": [
+        "comparison"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "έččεl-an-",
+      "headword_simple": "eccelan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become different",
+        "change",
+        "alter"
+      ],
+      "arabic_translation": "تغير",
+      "categories": [
+        "change"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "εččέlg-ır",
+      "headword_simple": "eccelgir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3702"
+      ],
+      "english": [
+        "cause or allow to be or become different",
+        "render different",
+        "change",
+        "alter"
+      ],
+      "arabic_translation": "يغيّر",
+      "categories": [
+        "change"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "έd",
+      "headword_simple": "ed",
+      "pos": "v.t.",
+      "english": [
+        "take in marriage",
+        "marry"
+      ],
+      "arabic_translation": "يتزوج",
+      "categories": [
+        "family",
+        "marriage"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 76
+    },
+    {
+      "headword": "éd-",
+      "headword_simple": "ed",
+      "pos": "v.t.",
+      "english": [
+        "take",
+        "receive",
+        "carry off as plunder",
+        "marry"
+      ],
+      "verb_forms": {
+        "present": "ai˘édri, er˘édin (jédin˘, jédin˘n); fut. ai˘bédri; perf. ai˘édkori (˘étk-). imperative: ét!, pl. édwε! (édwé!). subj. past ai˘édsi (˘étsi˘, ˘éssi˘ §688 ; -su˘). "
+      },
+      "categories": [
+        "verbs",
+        "marriage"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "édar˘ (édår˘) and édid˘",
+      "headword_simple": "edar and edid",
+      "pos": "n.",
+      "english": [
+        "marrying",
+        "marriage"
+      ],
+      "verb_forms": {
+        "present": "ai˘édri, er˘édin (jédin˘, jédin˘n)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "búrug˘étkōn",
+          "english": "he (has) married the (a) girl."
+        },
+        {
+          "nubian": "ogíčk˘étkōn",
+          "english": "she (has) married the (a) man."
+        },
+        {
+          "nubian": "ter˘étkōn",
+          "english": "(s)he (has) married."
+        },
+        {
+          "nubian": "ém˘búrug˘édilgi˘tír",
+          "english": "give it to the man that is marrying your daughter."
+        },
+        {
+          "nubian": "ém˘búrug˘edélgi˘tír",
+          "english": "give it to the man that married your daughter."
+        }
+      ],
+      "categories": [
+        "marriage"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "érkanε",
+      "headword_simple": "erkane",
+      "pos": "n.",
+      "english": [
+        "marriage"
+      ],
+      "verb_forms": {
+        "present": "érkanε (§2296)"
+      },
+      "usage_examples": [],
+      "categories": [
+        "marriage"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "érkanε",
+      "headword_simple": "erkane",
+      "pos": "n.",
+      "english": [
+        "marriage"
+      ],
+      "verb_forms": {
+        "present": "érkanε (§2296)"
+      },
+      "usage_examples": [],
+      "categories": [
+        "marriage"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "èrkanε-kól˘",
+      "headword_simple": "erkane-kol",
+      "pos": "n.",
+      "english": [
+        "party to a marriage",
+        "bridegroom",
+        "bride"
+      ],
+      "verb_forms": {
+        "present": "èrkanε-kól˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "marriage",
+        "people"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "ért(i)˘",
+      "headword_simple": "erti",
+      "pos": "n.",
+      "english": [
+        "mamma",
+        "teat",
+        "nipple",
+        "dug",
+        "udder",
+        "breast"
+      ],
+      "verb_forms": {
+        "present": "ért(i)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "béntin˘ért(i)˘",
+          "english": "date-bearing stem(s) of palm."
+        }
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "ertín-d(i)˘",
+      "headword_simple": "ertin-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the mamma"
+      ],
+      "verb_forms": {
+        "present": "ertín-d(i)˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "ért(i)˘",
+      "headword_simple": "erti",
+      "pos": "n., adj.",
+      "english": [
+        "dirt",
+        "filth",
+        "dirty",
+        "filthy",
+        "foul",
+        "soiled"
+      ],
+      "verb_forms": {
+        "present": "ért(i)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "án˘gísim˘értín",
+          "english": "I am dirty, lit. my body is dirt."
+        },
+        {
+          "nubian": "bitáw-wēr˘értin˘nálkori",
+          "english": "I saw a dirty child."
+        }
+      ],
+      "categories": [
+        "descriptive"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "ért-an-",
+      "headword_simple": "ert-an",
+      "pos": "v.i.",
+      "english": [
+        "become dirty"
+      ],
+      "verb_forms": {
+        "present": "ért-an-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "értam-bŭ-",
+      "headword_simple": "ertam-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in the state of becoming dirty",
+        "be in the state of having become dirty"
+      ],
+      "verb_forms": {
+        "present": "értam-bŭ-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "εrtanεd-ág-",
+      "headword_simple": "ertaned-ag",
+      "pos": "v.i.",
+      "english": [
+        "be in the condition of having become dirty"
+      ],
+      "verb_forms": {
+        "present": "εrtanεd-ág-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "értig-ir",
+      "headword_simple": "ertig-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to be dirty",
+        "render dirty",
+        "foul",
+        "soil"
+      ],
+      "verb_forms": {
+        "present": "értig-ir"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "étt(i)˘",
+      "headword_simple": "etti",
+      "pos": "n.",
+      "english": [
+        "bile",
+        "gall"
+      ],
+      "verb_forms": {
+        "present": "étt(i)˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "physiology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "εttín-d(i)˘",
+      "headword_simple": "ettin-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the bile or gall"
+      ],
+      "verb_forms": {
+        "present": "εttín-d(i)˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "physiology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "éd-an",
+      "headword_simple": "ed-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to marry",
+        "let marry"
+      ],
+      "verb_forms": {
+        "present": "éd-an"
+      },
+      "usage_examples": [],
+      "categories": [
+        "marriage",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    },
+    {
+      "headword": "εb-bidǎ",
+      "headword_simple": "eb-bida",
+      "pos": "v.t.",
+      "english": [
+        "bring",
+        "fetch",
+        "hand",
+        "pass",
+        "give"
+      ],
+      "verb_forms": {
+        "present": "εb-bidǎ"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 76
+    }
+  ]
+}

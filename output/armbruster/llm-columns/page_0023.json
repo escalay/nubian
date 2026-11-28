@@ -1,0 +1,754 @@
+{
+  "page_number": 23,
+  "total_entries": 25,
+  "entries": [
+    {
+      "headword": "āf-fıláttı-",
+      "headword_simple": "af-filatti",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§541",
+        "§§3831ff.",
+        "-líttı-"
+      ],
+      "english": [
+        "be shining"
+      ],
+      "verb_forms": {
+        "present": "āk-fı- stage root §541/§§3831ff"
+      },
+      "categories": [
+        "Light"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 23
+    },
+    {
+      "headword": "āf-fılínčı-",
+      "headword_simple": "af-filinci",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§541",
+        "§§3831ff."
+      ],
+      "english": [
+        "be shining",
+        "continually shine",
+        "habitually shine"
+      ],
+      "verb_forms": {
+        "present": "āk-fı- §541/§§3831ff"
+      },
+      "categories": [
+        "Light"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 23
+    },
+    {
+      "headword": "āf-fírrı-",
+      "headword_simple": "af-firri",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§541",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in flying",
+        "continually fly",
+        "habitually fly"
+      ],
+      "verb_forms": {
+        "present": "āk-fírr- §541/§§3831ff"
+      },
+      "categories": [
+        "Movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 23
+    },
+    {
+      "headword": "āf-físsı-",
+      "headword_simple": "af-fissi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§541",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in splashing",
+        "continually splash",
+        "habitually splash"
+      ],
+      "verb_forms": {
+        "present": "āk-fís- §541/§§3831ff"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 23
+    },
+    {
+      "headword": "āf-fórrɛ-",
+      "headword_simple": "af-forre",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§541",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in snorting",
+        "continually snort",
+        "habitually snort"
+      ],
+      "verb_forms": {
+        "present": "āk-fór- §541/§§3831ff"
+      },
+      "categories": [
+        "Action",
+        "Body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 23
+    },
+    {
+      "headword": "āf-fúčɛ-",
+      "headword_simple": "af-fuce",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§541",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in blowing one's nose",
+        "continually blow one's nose",
+        "habitually blow one's nose"
+      ],
+      "verb_forms": {
+        "present": "āk-fú- §541/§§3831ff"
+      },
+      "categories": [
+        "Body",
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 23
+    },
+    {
+      "headword": "áfja˘",
+      "headword_simple": "afja",
+      "pos": "n.",
+      "english": [
+        "health",
+        "good health"
+      ],
+      "object_form": "-ag˘",
+      "etymology": "[< عافية id.]",
+      "arabic_translation": "عافية",
+      "arabic_script": "عافية",
+      "categories": [
+        "Body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 23
+    },
+    {
+      "headword": "afránǧı˘",
+      "headword_simple": "afranji",
+      "pos": "adj. and n.",
+      "english": [
+        "European"
+      ],
+      "object_form": "-ǧıg˘",
+      "plural_form": "-ǧınč(ı)˘",
+      "etymology": "[< أَفْرَنْجِي id.]",
+      "arabic_translation": "أفرنجي",
+      "arabic_script": "أَفْرَنْجِي",
+      "categories": [
+        "People"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 23
+    },
+    {
+      "headword": "āg",
+      "headword_simple": "ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§2806, 3815, 4491",
+        "§679",
+        "§547",
+        "§661",
+        "§947",
+        "§5743"
+      ],
+      "english": [
+        "squat",
+        "sit down",
+        "sit",
+        "settle",
+        "reside",
+        "live",
+        "remain",
+        "stay",
+        "wait (not depart)",
+        "be in a situation",
+        "be in a position",
+        "be in a place",
+        "be continuously",
+        "be present",
+        "be here",
+        "be there"
+      ],
+      "verb_forms": {
+        "present": "aî˘ág(ı)rı-, ɛr˘ágın- (˘ágî-, ˘ágí-); neg. pres. aî˘ágmunun- (áŋŋunun- §661, -unū-, -unu-, -un- §947). Part. pres. ágıl (obj. āgílg(ı)˘). Part. past ágɛl (obj. āgélg(ı)˘). Subj. past aî˘ágsu- (áksı- §679; -su˘). Fut. aî˘bágrı- (replaced by aî˘bıtḗgrı-). Perf. aî˘ágkorı- (˘ákko-). Imp. ák!, pl. ágwɛ! (ágwé!, ággɛ! §547, -gé!)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "índ˘ág˘ɛgó-",
+          "english": "(s)he said 'sit here'"
+        },
+        {
+          "nubian": "kúrsır˘ágın",
+          "english": "(s)he sits on (in) the chair"
+        },
+        {
+          "nubian": "ter˘ımbélmɛngon˘ágın",
+          "english": "(s)he (it) remains squatting instead of getting up; (s)he (it) remains instead of starting"
+        },
+        {
+          "nubian": "šétıl˘ımbélmɛŋŋon˘ágın",
+          "english": "the young plant remains stunted instead of growing up"
+        },
+        {
+          "nubian": "X. álı˘míng˘āgâwın? Y. súdır˘ágın",
+          "english": "what is Ali doing? just sitting, i.e. nothing (قاعد ساكت)"
+        },
+        {
+          "nubian": "índ˘ákkoran",
+          "english": "they (have) settled (etc.) here"
+        },
+        {
+          "nubian": "X. sáır˘ágran?",
+          "english": "where do they live?"
+        }
+      ],
+      "etymology": "[cp. ON. ar id. GNT, s.v.; RSN, §129; contains √á- §4491]",
+      "categories": [
+        "Action",
+        "Movement",
+        "Household"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 23
+    },
+    {
+      "headword": "āg-",
+      "headword_simple": "ag",
+      "pos": "v.i.",
+      "english": [
+        "live",
+        "remain",
+        "wait",
+        "be present",
+        "be engaged in"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mássín˘dār˘ágran",
+          "english": "they live in Máhas."
+        },
+        {
+          "nubian": "ógıǧ˘ídıw˘nogóskoran, tósk˘ág'ran",
+          "english": "eight men have gone, three remain."
+        },
+        {
+          "nubian": "muráslı˘wēr˘āgın",
+          "english": "a messenger is waiting (is in attendance)."
+        },
+        {
+          "nubian": "íng˘éttārel˘ágná?",
+          "english": "is the person that brought this waiting?"
+        },
+        {
+          "nubian": "âi˘āgríddo˘bitēgrí",
+          "english": "I shall remain where I am (§6207)."
+        },
+        {
+          "nubian": "n˘āgın? (nāgî?, nāgí?; < nı˘āgın? § 1125)",
+          "english": "who's here?, who's there?"
+        },
+        {
+          "nubian": "án˘gēr˘índ˘ánŋunun",
+          "english": "there's no-one here but me (us)."
+        },
+        {
+          "nubian": "šáhíd-dēr˘ákkon (-d-d- < -d-w- § 533)",
+          "english": "a witness was present."
+        },
+        {
+          "nubian": "tín˘kár˘ágran",
+          "english": "they are in their house (are at home)."
+        },
+        {
+          "nubian": "álı˘méktebır˘āgın",
+          "english": "Ali is in the office."
+        },
+        {
+          "nubian": "kálıŋŋon˘ágran (§ 5738)",
+          "english": "they are (engaged in) eating = ākkállan."
+        },
+        {
+          "nubian": "âi˘gerjéŋgon˘ágri",
+          "english": "I am engaged in reading."
+        },
+        {
+          "nubian": "ter˘gerjéŋgon˘āgın",
+          "english": "(s)he is engaged in reading."
+        }
+      ],
+      "arabic_translation": "يسكن، يبقى، ينتظر، يوجد",
+      "ipa": "/aːg/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 23
+    },
+    {
+      "headword": "ágar˘",
+      "headword_simple": "agar",
+      "pos": "n.",
+      "english": [
+        "squatting"
+      ],
+      "verb_forms": {
+        "participle": "āgíd"
+      },
+      "usage_examples": [],
+      "arabic_translation": "جلسة القرفصاء",
+      "ipa": "/ˈagar/",
+      "categories": [
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 23
+    },
+    {
+      "headword": "ágar˘",
+      "headword_simple": "agar",
+      "pos": "n.",
+      "english": [
+        "place",
+        "position",
+        "space"
+      ],
+      "verb_forms": {
+        "present": "géndıgıran"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tínn˘íllár˘ágar˘dámunun",
+          "english": "there's no place (room) for them."
+        },
+        {
+          "nubian": "ínın˘íllár˘agárk˘áū",
+          "english": "make a place (make room) for this (one)."
+        },
+        {
+          "nubian": "mohámmmed˘fadílgı˘wél˘tónn˘agárkı˘ géndıgıran",
+          "english": "let Muhámmad Fadl mend the place (sc. in the fence) where the dog comes in"
+        }
+      ],
+      "arabic_translation": "مكان، موضع، فراغ",
+      "ipa": "/ˈagar/",
+      "categories": [
+        "location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 23
+    },
+    {
+      "headword": "súdn˘ágar˘",
+      "headword_simple": "sudnagar",
+      "pos": "n.",
+      "english": [
+        "time or situation in which one has nothing to do",
+        "spare time",
+        "leisure"
+      ],
+      "verb_forms": {
+        "present": "dóllı"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âi˘sūdmagárkı˘dóllı",
+          "english": "I want (like) leisure."
+        }
+      ],
+      "arabic_translation": "وقت الفراغ، فراغ",
+      "ipa": "/ˈsudnˌagar/",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 23
+    },
+    {
+      "headword": "agár-ro˘",
+      "headword_simple": "agar-ro",
+      "pos": "adv.",
+      "english": [
+        "in (to) the place"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúšar˘ténn˘agárró",
+          "english": "the key is in its place."
+        },
+        {
+          "nubian": "kıtábı˘tínn˘agárró",
+          "english": "the books are in their place."
+        }
+      ],
+      "arabic_translation": "في المكان",
+      "ipa": "/agˈarro/",
+      "categories": [
+        "adverbs",
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 23
+    },
+    {
+      "headword": "˘agárró",
+      "headword_simple": "agarro",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§§ 5860",
+        "5893 ff.",
+        "§ 4287"
+      ],
+      "english": [
+        "in the place (of)",
+        "instead (of)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. kúšar˘isé?",
+          "english": "where's the key?"
+        },
+        {
+          "nubian": "Y. ténn˘agárró",
+          "english": "it's in its place."
+        },
+        {
+          "nubian": "hánuk˘káğn˘agárr˘ettágoran",
+          "english": "they (have) brought the (a) donkey instead of the (a) horse."
+        },
+        {
+          "nubian": "X. esmán˘ter˘mén˘tágomenin?",
+          "english": "why didn't (hasn't) Osman come?"
+        },
+        {
+          "nubian": "Y. álí˘ténn˘agárró",
+          "english": "Ali is instead of him."
+        },
+        {
+          "nubian": "íngu˘tínn˘agárró",
+          "english": "these are (a) in their (own) place; (b) instead of them."
+        }
+      ],
+      "categories": [
+        "prepositions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 23
+    },
+    {
+      "headword": "ā́g-an",
+      "headword_simple": "agan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3890"
+      ],
+      "english": [
+        "tell to squat",
+        "let squat"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āi˘tékk˘ā́gandi",
+          "english": "I'll tell him (her) to sit down (etc.)."
+        },
+        {
+          "nubian": "iškártig˘ā́ngarεr˘ā́gan",
+          "english": "let the guest sit on the bedstead."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 23
+    },
+    {
+      "headword": "ā́gıl-dā-",
+      "headword_simple": "agilda",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 578",
+        "§ 3985"
+      ],
+      "english": [
+        "be present squatting",
+        "be at hand squatting",
+        "be squatting at hand"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hakī́m˘ā́gıllāná?",
+          "english": "is the (is there a) doctor present (in residence)?"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 23
+    },
+    {
+      "headword": "ag-ídd(ı)",
+      "headword_simple": "agiddi",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3722"
+      ],
+      "english": [
+        "cause or allow to squat or sit",
+        "give a seat to",
+        "seat"
+      ],
+      "verb_forms": {
+        "present": "āi˘agíddıri; fut. āi˘bagíddıri; perf. āi˘agíddıgori (N. -ıko-, -ıho-). imperat. agíddı!; pl.-obj. agíddırır. def. imperat. agıddós!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āi˘tékk˘agíddıri",
+          "english": "I'll make (let) him (her) sit down."
+        },
+        {
+          "nubian": "ter˘āíg˘agíddın",
+          "english": "(s)he makes (lets) me sit down."
+        },
+        {
+          "nubian": "āi˘tékkı˘níbıdır˘bagíddıri",
+          "english": "I shall seat him (her) on the (a) mat."
+        },
+        {
+          "nubian": "ter˘āíg˘ángarεr˘agíddıgó",
+          "english": "(s)he seated me on the (a) bedstead."
+        }
+      ],
+      "etymology": "[āg- > ag- § 1062]",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 23
+    },
+    {
+      "headword": "agíddar",
+      "headword_simple": "agiddar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200 ff.",
+        "§§ 2256 ff."
+      ],
+      "english": [
+        "causing or allowing to squat or sit",
+        "giving a seat"
+      ],
+      "verb_forms": {
+        "participle": "agıddíd"
+      },
+      "usage_examples": [],
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 23
+    },
+    {
+      "headword": "agídd-an",
+      "headword_simple": "agiddan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3890"
+      ],
+      "english": [
+        "tell to give a seat to",
+        "let give a seat to"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álıt˘tékk˘agíddan",
+          "english": "let Ali give him (her) a seat (tell Ali to make him (her) sit down)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 23
+    },
+    {
+      "headword": "āg-áb-",
+      "headword_simple": "agab",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in catching (a thrown or falling body)",
+        "continually (habitually) catch"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 23
+    },
+    {
+      "headword": "āg-ā́b-",
+      "headword_simple": "agāb",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in netting",
+        "continually (habitually) net"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kárεg˘āgáb'ran",
+          "english": "(a) they are netting fish; (b) they habitually net fish."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "fishing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 23
+    },
+    {
+      "headword": "ágaba",
+      "headword_simple": "agaba",
+      "pos": "n.",
+      "english": [
+        "desert"
+      ],
+      "object_form": "-bag˘",
+      "plural_form": "-banč(ı)˘",
+      "usage_examples": [],
+      "etymology": "[< عقبة id.]",
+      "arabic_translation": "عقبة",
+      "arabic_script": "عقبة",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 23
+    },
+    {
+      "headword": "āg-abā́gan-",
+      "headword_simple": "agabāgan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3839"
+      ],
+      "english": [
+        "be engaged in moving backwards",
+        "continually (habitually) move backwards"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 23
+    },
+    {
+      "headword": "āg-abā́gkır-",
+      "headword_simple": "agabagkir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in causing or allowing to be behind"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 23
+    }
+  ]
+}

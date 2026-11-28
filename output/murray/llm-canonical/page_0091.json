@@ -1,0 +1,506 @@
+{
+  "book_page_number": 43,
+  "letter_section": "E",
+  "entries": [
+    {
+      "headword": "édye",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "édye"
+        }
+      ],
+      "english": [
+        "the desert",
+        "the north"
+      ],
+      "variant_forms": [
+        "édye-ko"
+      ],
+      "arabic_translation": "al-ṣaḥrā', al-shamāl",
+      "arabic_script": "الصحراء، الشمال",
+      "ipa": "/ˈɛd.jɛ/",
+      "simple_roman": "edye",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ěf",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ěf"
+        }
+      ],
+      "english": [
+        "skim"
+      ],
+      "arabic_translation": "yaqshud",
+      "arabic_script": "يقشد",
+      "ipa": "/ɛf/",
+      "simple_roman": "ef",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "af",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ěf",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ěf"
+        },
+        {
+          "dialect": "KD",
+          "form": "eff"
+        }
+      ],
+      "english": [
+        "groan"
+      ],
+      "arabic_translation": "ya'inn",
+      "arabic_script": "يئن",
+      "ipa": "/ɛf/",
+      "simple_roman": "ef",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ege-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ege-d"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ok-ur"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ügědi"
+        }
+      ],
+      "english": [
+        "neighbourhood",
+        "vicinity",
+        "near",
+        "neighbour"
+      ],
+      "variant_forms": [
+        "igit",
+        "egětti",
+        "egitti-r",
+        "egit-tōd"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Som. ḥig",
+          "meaning": "vicinity"
+        }
+      ],
+      "arabic_translation": "ḥayy, jiwār, qarīb",
+      "arabic_script": "حي، جوار، قريب",
+      "ipa": "/ˈɛ.ɡɛd/",
+      "simple_roman": "eged",
+      "categories": [
+        "place",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ěged",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ěged"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ogut"
+        }
+      ],
+      "english": [
+        "sheep",
+        "ram",
+        "wether"
+      ],
+      "variant_forms": [
+        "égennondi",
+        "ěged-in gannam"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Kab. i-gid",
+          "meaning": "kid"
+        }
+      ],
+      "arabic_translation": "kharūf",
+      "arabic_script": "خروف",
+      "ipa": "/ˈɛ.ɡɛd/",
+      "simple_roman": "eged",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "egedi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "egedi"
+        }
+      ],
+      "english": [
+        "kettle"
+      ],
+      "arabic_translation": "ghallāya",
+      "arabic_script": "غلاية",
+      "ipa": "/ɛˈɡɛ.di/",
+      "simple_roman": "egedi",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "egid",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ειδω"
+        },
+        {
+          "dialect": "ON",
+          "form": "ειρω"
+        }
+      ],
+      "english": [
+        "ask",
+        "inquire"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Tam. akid",
+          "meaning": "examine"
+        }
+      ],
+      "arabic_translation": "yas'al",
+      "arabic_script": "يسأل",
+      "ipa": "/ɛˈɡid/",
+      "simple_roman": "egid",
+      "categories": [
+        "grammar",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "egínd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "egínd"
+        }
+      ],
+      "english": [
+        "vomit"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Sa. galda",
+          "meaning": "vomit"
+        }
+      ],
+      "arabic_translation": "yataqayya'",
+      "arabic_script": "يتقيأ",
+      "ipa": "/ɛˈɡind/",
+      "simple_roman": "egind",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "eg-ir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "eg-ir"
+        },
+        {
+          "dialect": "DM",
+          "form": "ok"
+        }
+      ],
+      "english": [
+        "sit on",
+        "ride"
+      ],
+      "variant_forms": [
+        "egir-āg",
+        "egir-kidir"
+      ],
+      "arabic_translation": "yarkab, yajlis",
+      "arabic_script": "يركب، يجلس",
+      "ipa": "/ɛˈɡir/",
+      "simple_roman": "egir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā-ka egir-āg. = He is sitting on the house (riding)."
+    },
+    {
+      "headword": "-eiā",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-eiā"
+        }
+      ],
+      "english": [
+        "in order that"
+      ],
+      "arabic_translation": "likay",
+      "arabic_script": "لكي",
+      "ipa": "/ɛˈjaː/",
+      "simple_roman": "eia",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "eir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ειρ"
+        }
+      ],
+      "english": [
+        "be able"
+      ],
+      "arabic_translation": "yastaṭīʿ",
+      "arabic_script": "يستطيع",
+      "ipa": "/ɛir/",
+      "simple_roman": "eir",
+      "categories": [
+        "grammar",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "eiskel",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "εισκελ"
+        }
+      ],
+      "english": [
+        "request"
+      ],
+      "arabic_translation": "yaṭlub",
+      "arabic_script": "يطلب",
+      "ipa": "/ˈɛis.kɛl/",
+      "simple_roman": "eiskel",
+      "categories": [
+        "grammar",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "isig",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "eiss",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "eiss"
+        },
+        {
+          "dialect": "Dai",
+          "form": "idyo"
+        }
+      ],
+      "english": [
+        "sunlight",
+        "heat",
+        "day",
+        "daylight"
+      ],
+      "variant_forms": [
+        "eiss-īa",
+        "ūgr-es"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "Bon. ešiš",
+          "meaning": "sun"
+        }
+      ],
+      "arabic_translation": "ḥarāra, ḍaw' al-shams",
+      "arabic_script": "حرارة، ضوء الشمس",
+      "ipa": "/ɛis/",
+      "simple_roman": "eiss",
+      "categories": [
+        "nature",
+        "weather",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "eiyē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "eiyē"
+        },
+        {
+          "dialect": "M",
+          "form": "iyi"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ēj-ǔ"
+        }
+      ],
+      "english": [
+        "neck"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. ō",
+          "meaning": "neck"
+        }
+      ],
+      "arabic_translation": "ʿunuq",
+      "arabic_script": "عنق",
+      "ipa": "/ɛiˈjeː/",
+      "simple_roman": "eiyee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ejekk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ejekk"
+        }
+      ],
+      "english": [
+        "lie supine",
+        "lie on one's back"
+      ],
+      "variant_forms": [
+        "ejekke-bū",
+        "ejekke-kir",
+        "ejekke-kir iskir"
+      ],
+      "arabic_translation": "yastalqī",
+      "arabic_script": "يستلقي",
+      "ipa": "/ɛˈdʒɛk/",
+      "simple_roman": "ejekk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ejjū",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ejjū"
+        }
+      ],
+      "english": [
+        "bring"
+      ],
+      "arabic_translation": "yuḥḍir",
+      "arabic_script": "يحضر",
+      "ipa": "/ɛˈdʒuː/",
+      "simple_roman": "ejjuu",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "er + jū",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 43. Note the concentration of Old Nubian (ON) verbs in the E section and the mapping of the Dairawi 'idy' root for sun/heat to Kenzi/Dongolawi 'eiss'. Compound forms like 'égennondi' (sheep/ram) and 'ejekka-fi' (lying) have been categorized under their parent headwords."
+}

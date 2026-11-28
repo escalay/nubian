@@ -1,0 +1,631 @@
+{
+  "book_page_number": 54,
+  "letter_section": "F",
+  "entries": [
+    {
+      "headword": "fūd-ō",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fūd-ō"
+        }
+      ],
+      "english": [
+        "clean with a feather"
+      ],
+      "usage_examples": [
+        "ai ūlug-ki fūdō-ri"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "findi'ilo",
+          "meaning": "pick the teeth"
+        }
+      ],
+      "arabic_translation": "cleans with a feather",
+      "arabic_script": "ينظف بريشة",
+      "ipa": "/ˈfuːd.ɔː/",
+      "simple_roman": "fuud-oo",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai ūlug-ki fūdō-ri. = I clean my ear."
+    },
+    {
+      "headword": "fuēt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "fuēt"
+        }
+      ],
+      "english": [
+        "kiss"
+      ],
+      "arabic_translation": "kiss",
+      "arabic_script": "يقبل",
+      "ipa": "/ˈfu.eːt/",
+      "simple_roman": "fueet",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fui",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "fui"
+        }
+      ],
+      "english": [
+        "joist"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "fu",
+          "meaning": "tent-pole, post"
+        }
+      ],
+      "arabic_translation": "joist",
+      "arabic_script": "عارضة",
+      "ipa": "/ˈfu.i/",
+      "simple_roman": "fui",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "fuinni",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "fuinni"
+        }
+      ],
+      "english": [
+        "Monday"
+      ],
+      "arabic_translation": "Monday",
+      "arabic_script": "الإثنين",
+      "ipa": "/ˈfu.in.ni/",
+      "simple_roman": "fuinni",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "fukk-ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "fukk-ō"
+        }
+      ],
+      "english": [
+        "water-jar"
+      ],
+      "arabic_translation": "water jar",
+      "arabic_script": "جرة ماء",
+      "ipa": "/ˈfuk.kɔː/",
+      "simple_roman": "fukk-oo",
+      "categories": [
+        "house",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fūkū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "fūkū"
+        }
+      ],
+      "english": [
+        "shoulder"
+      ],
+      "arabic_translation": "shoulder",
+      "arabic_script": "كتف",
+      "ipa": "/ˈfuː.kuː/",
+      "simple_roman": "fuukuu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "fur",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fur"
+        }
+      ],
+      "english": [
+        "parti-coloured"
+      ],
+      "arabic_translation": "parti-colored",
+      "arabic_script": "ملون",
+      "ipa": "/fuɾ/",
+      "simple_roman": "fur",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "furfuk-ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "furfuk-ō"
+        }
+      ],
+      "english": [
+        "ground cracked by the sun"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "furuk",
+          "meaning": "hole"
+        }
+      ],
+      "arabic_translation": "sun-cracked ground",
+      "arabic_script": "أرض مشققة",
+      "ipa": "/ˈfuɾ.fuk.ɔː/",
+      "simple_roman": "furfuk-oo",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "furfur-ō",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "furfur-ō"
+        },
+        {
+          "dialect": "M",
+          "form": "furri"
+        },
+        {
+          "dialect": "M",
+          "form": "furruči"
+        },
+        {
+          "dialect": "M",
+          "form": "furfuriči"
+        }
+      ],
+      "english": [
+        "quail"
+      ],
+      "variant_forms": [
+        "furri",
+        "furruči",
+        "furfuriči"
+      ],
+      "arabic_translation": "quail",
+      "arabic_script": "سمان",
+      "simple_roman": "furfur-oo",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "fūro",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fūro"
+        },
+        {
+          "dialect": "D",
+          "form": "bura"
+        }
+      ],
+      "english": [
+        "fish spec."
+      ],
+      "variant_forms": [
+        "bura"
+      ],
+      "arabic_translation": "fish",
+      "arabic_script": "سمكة",
+      "ipa": "/ˈfuː.ɾo/",
+      "simple_roman": "fuuro",
+      "categories": [
+        "animal",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "furū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "furū"
+        }
+      ],
+      "english": [
+        "cream",
+        "butter"
+      ],
+      "variant_forms": [
+        "des furū"
+      ],
+      "arabic_translation": "butter",
+      "arabic_script": "زبدة",
+      "ipa": "/fuˈɾuː/",
+      "simple_roman": "furuu",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "furuk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "furuk"
+        }
+      ],
+      "english": [
+        "tremble"
+      ],
+      "usage_examples": [
+        "an ā ā-furuk-in"
+      ],
+      "arabic_translation": "tremble",
+      "arabic_script": "يرتعد",
+      "ipa": "/fuˈɾuk/",
+      "simple_roman": "furuk",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "an ā ā-furuk-in. = my heart is trembling."
+    },
+    {
+      "headword": "fūs",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fūs"
+        }
+      ],
+      "english": [
+        "corn on the foot"
+      ],
+      "arabic_translation": "foot corn",
+      "arabic_script": "مسمار القدم",
+      "ipa": "/fuːs/",
+      "simple_roman": "fuus",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fūs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "fūs"
+        },
+        {
+          "dialect": "K",
+          "form": "būs"
+        }
+      ],
+      "english": [
+        "pound",
+        "beat",
+        "remove husks",
+        "shell"
+      ],
+      "variant_forms": [
+        "fūs-īd",
+        "fusu-d"
+      ],
+      "arabic_translation": "to pound",
+      "arabic_script": "يدق",
+      "ipa": "/fuːs/",
+      "simple_roman": "fuus",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fússe",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fússe"
+        }
+      ],
+      "english": [
+        "knuckle"
+      ],
+      "arabic_translation": "knuckle",
+      "arabic_script": "مفصل الإصبع",
+      "ipa": "/ˈfus.se/",
+      "simple_roman": "fusse",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "f-uš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "f-uš"
+        }
+      ],
+      "english": [
+        "strike",
+        "beat"
+      ],
+      "arabic_translation": "to strike",
+      "arabic_script": "يضرب",
+      "ipa": "/fuʃ/",
+      "simple_roman": "f-ush",
+      "categories": [
+        "action",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "uš",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fūš",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fūš"
+        },
+        {
+          "dialect": "D",
+          "form": "būš"
+        }
+      ],
+      "english": [
+        "Monday"
+      ],
+      "variant_forms": [
+        "fūš-n ugu"
+      ],
+      "arabic_translation": "Monday",
+      "arabic_script": "الإثنين",
+      "ipa": "/fuːʃ/",
+      "simple_roman": "fuush",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fūt",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fūt"
+        },
+        {
+          "dialect": "M",
+          "form": "fūd"
+        }
+      ],
+      "english": [
+        "navel"
+      ],
+      "arabic_translation": "navel",
+      "arabic_script": "سرة",
+      "ipa": "/fuːt/",
+      "simple_roman": "fuut",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "futfut",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "futfut"
+        }
+      ],
+      "english": [
+        "hoopoe"
+      ],
+      "arabic_translation": "hoopoe",
+      "arabic_script": "هدهد",
+      "simple_roman": "futfut",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "fúttū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fúttū"
+        },
+        {
+          "dialect": "D",
+          "form": "búttū"
+        }
+      ],
+      "english": [
+        "millet"
+      ],
+      "arabic_translation": "millet",
+      "arabic_script": "دخن",
+      "ipa": "/ˈfut.tuː/",
+      "simple_roman": "futtuu",
+      "categories": [
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-g",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-g"
+        }
+      ],
+      "english": [
+        "causative suffix"
+      ],
+      "usage_examples": [
+        "isi-g ask questions",
+        "murti-g tie knots"
+      ],
+      "arabic_translation": "causative suffix",
+      "arabic_script": "تلاحق السببية",
+      "ipa": "/-ɡ/",
+      "simple_roman": "-g",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ga",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-ga"
+        },
+        {
+          "dialect": "KD",
+          "form": "-gi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-gi"
+        },
+        {
+          "dialect": "Mid",
+          "form": "-gi"
+        },
+        {
+          "dialect": "ON",
+          "form": "-ra"
+        }
+      ],
+      "english": [
+        "objective suffix",
+        "accusative suffix",
+        "dative suffix"
+      ],
+      "usage_examples": [
+        "as-ka tirē kabar-ka M. = give the girl the bread."
+      ],
+      "arabic_translation": "object suffix",
+      "arabic_script": "تلاحق المفعول",
+      "ipa": "/-ɡa/",
+      "simple_roman": "-ga",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries for the end of 'F' and start of 'G'. Forms include various dialectal variants such as Dongolawi (D), Kenzi (K), and Mahas (M). The headword 'fūš' and 'fuinni' both surprisingly refer to 'Monday' in different dialects, with a note that 'fūš-n ugu' refers to 'Sunday'."
+}

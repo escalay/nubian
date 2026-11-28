@@ -1,0 +1,748 @@
+{
+  "book_page_number": 30,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "dad",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dad"
+        }
+      ],
+      "english": [
+        "company",
+        "partnership"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dad",
+          "meaning": "association"
+        },
+        {
+          "language": "Nilotic",
+          "form": "dádi",
+          "meaning": "Kunama"
+        },
+        {
+          "language": "Coptic",
+          "form": "θωουτ",
+          "meaning": "assembly"
+        }
+      ],
+      "arabic_translation": "شركة، رفقة",
+      "arabic_script": "شركة",
+      "ipa": "/dad/",
+      "simple_roman": "dad",
+      "categories": [
+        "family",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dad-ir er-ga kōn-ir. = I am with you in partnership."
+    },
+    {
+      "headword": "dādi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dādi"
+        },
+        {
+          "dialect": "M",
+          "form": "dīdē"
+        },
+        {
+          "dialect": "K",
+          "form": "dādi-čī",
+          "plural": "dādi-čī"
+        }
+      ],
+      "english": [
+        "breadpan",
+        "plate",
+        "dish",
+        "box",
+        "goods and chattels"
+      ],
+      "variant_forms": [
+        "dúgu-n dādi"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ḍādāw",
+          "meaning": "Egyptian"
+        }
+      ],
+      "arabic_translation": "طبق، وعاء، صندوق",
+      "arabic_script": "طبق",
+      "ipa": "/ˈdaːdi/",
+      "simple_roman": "daadi",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dādi-gu gellé-r. = The dishes are on the table."
+    },
+    {
+      "headword": "dāf",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dāf"
+        }
+      ],
+      "english": [
+        "disappear",
+        "perish"
+      ],
+      "arabic_translation": "يختفي، يهلك",
+      "arabic_script": "يهلك",
+      "ipa": "/daːf/",
+      "simple_roman": "daaf",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dāfs",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dāfs"
+        }
+      ],
+      "english": [
+        "Nile carp"
+      ],
+      "arabic_translation": "سمك الكارب النيلي",
+      "arabic_script": "سمك الشبوط",
+      "ipa": "/daːfs/",
+      "simple_roman": "daafs",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dāgmil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dāgmil"
+        }
+      ],
+      "english": [
+        "red clay",
+        "burnt red brick"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "dilgām",
+          "meaning": "clay"
+        }
+      ],
+      "arabic_translation": "طين أحمر، طوب محروق",
+      "arabic_script": "طين أحمر",
+      "ipa": "/ˈdaːɡmil/",
+      "simple_roman": "daagmil",
+      "categories": [
+        "nature",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dahy-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dahy-ē"
+        }
+      ],
+      "english": [
+        "sacrifice",
+        "ransom"
+      ],
+      "usage_examples": [
+        "Matt. xx. 28 ten newérti-gi dahyē-ri an"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḍahīya-t",
+          "meaning": "sacrifice"
+        }
+      ],
+      "arabic_translation": "يضحّي، يدفع فدية",
+      "arabic_script": "يضحي",
+      "ipa": "/ˈdahje/",
+      "simple_roman": "dahye",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": true,
+      "example_sentence": "dahyē-ri an. = To give his life as ransom."
+    },
+    {
+      "headword": "dai-kátti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dai-kátti"
+        }
+      ],
+      "english": [
+        "sphere",
+        "egg"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "daira-t",
+          "meaning": "circle"
+        }
+      ],
+      "arabic_translation": "بيضة، كرة، مجال",
+      "arabic_script": "بيضة",
+      "ipa": "/daɪˈkatːi/",
+      "simple_roman": "daikatti",
+      "categories": [
+        "nature",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "dair",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dāj",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dāj"
+        }
+      ],
+      "english": [
+        "lick",
+        "taste"
+      ],
+      "usage_examples": [
+        "ir ummut-ga dāj-name = you lick salt (i.e. say no)"
+      ],
+      "arabic_translation": "يلعق، يتذوق",
+      "arabic_script": "يلعق",
+      "ipa": "/daːdʒ/",
+      "simple_roman": "daaj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "dañ-j",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dajī",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dajī"
+        }
+      ],
+      "english": [
+        "wander"
+      ],
+      "usage_examples": [
+        "er sai-r dajī-n? = whither are you wandering?"
+      ],
+      "arabic_translation": "يتجول، يهيم",
+      "arabic_script": "يتجول",
+      "ipa": "/daˈdʒiː/",
+      "simple_roman": "daji",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dákkara",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dákkara"
+        }
+      ],
+      "english": [
+        "drum",
+        "copper kettle-drum",
+        "naker"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "naḳḳāra-t",
+          "meaning": "kettle-drum"
+        }
+      ],
+      "arabic_translation": "طبل، نقارة",
+      "arabic_script": "طبلة",
+      "ipa": "/ˈdakːara/",
+      "simple_roman": "dakkara",
+      "categories": [
+        "music"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dākk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dākk"
+        },
+        {
+          "dialect": "M",
+          "form": "dāk"
+        }
+      ],
+      "english": [
+        "milk"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḍakk",
+          "meaning": "press"
+        }
+      ],
+      "arabic_translation": "يحلب، يستخرج الحليب",
+      "arabic_script": "يحلب",
+      "ipa": "/daːkː/",
+      "simple_roman": "daakk",
+      "categories": [
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dakka-dakka",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dakka-dakka"
+        }
+      ],
+      "english": [
+        "spotted"
+      ],
+      "arabic_translation": "أرقط، منقط",
+      "arabic_script": "منقط",
+      "ipa": "/ˈdakːaˌdakːa/",
+      "simple_roman": "dakka-dakka",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dakkāi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dakkāi"
+        }
+      ],
+      "english": [
+        "fermented date-wine"
+      ],
+      "arabic_translation": "نبيذ التمر المخمر",
+      "arabic_script": "نبيذ",
+      "ipa": "/dakːaːɪ/",
+      "simple_roman": "dakkai",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dákki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "dákki"
+        }
+      ],
+      "english": [
+        "flat wooden dish",
+        "tortoise"
+      ],
+      "variant_forms": [
+        "aman-dákki"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "daraḳa-t",
+          "meaning": "shield"
+        },
+        {
+          "language": "Hamitic",
+          "form": "dérküa",
+          "meaning": "shield, tortoise (Bedouin)"
+        }
+      ],
+      "arabic_translation": "طبق خشبي مسطح، سلحفاة",
+      "arabic_script": "صحن خشبي",
+      "ipa": "/ˈdakːi/",
+      "simple_roman": "dakki",
+      "categories": [
+        "house",
+        "tool",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dakšu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dakšu"
+        }
+      ],
+      "english": [
+        "a sort of fish"
+      ],
+      "arabic_translation": "نوع من السمك",
+      "arabic_script": "سمكة",
+      "ipa": "/ˈdakʃu/",
+      "simple_roman": "dakshu",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dalál",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dalál"
+        }
+      ],
+      "english": [
+        "blackness",
+        "dried up ink",
+        "soot"
+      ],
+      "variant_forms": [
+        "dēu-nan dalál"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zill",
+          "meaning": "shade, darkness"
+        }
+      ],
+      "arabic_translation": "سواد، حبر جاف، سناج",
+      "arabic_script": "سواد",
+      "ipa": "/daˈlal/",
+      "simple_roman": "dalal",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dalál",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dalál"
+        }
+      ],
+      "english": [
+        "wattles of a cock"
+      ],
+      "usage_examples": [
+        "kuklu-ñ dalál"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "dalál",
+          "meaning": "coquetry"
+        }
+      ],
+      "arabic_translation": "زوائد لحمية للديك",
+      "arabic_script": "لغد الديك",
+      "ipa": "/daˈlal/",
+      "simple_roman": "dalal",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dalla",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dalla"
+        },
+        {
+          "dialect": "M",
+          "form": "dúlla"
+        }
+      ],
+      "english": [
+        "lance"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ṭore",
+          "meaning": "Amharic"
+        },
+        {
+          "language": "Hamitic",
+          "form": "teri",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "رمح",
+      "arabic_script": "رمح",
+      "ipa": "/ˈdalːa/",
+      "simple_roman": "dalla",
+      "categories": [
+        "military",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dalla",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dalla"
+        },
+        {
+          "dialect": "Dai",
+          "form": "dohl"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "dōl-u"
+        }
+      ],
+      "english": [
+        "neck",
+        "nape of the neck"
+      ],
+      "variant_forms": [
+        "farg-in dalla"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṭulla-t",
+          "meaning": "neck"
+        }
+      ],
+      "arabic_translation": "رقبة، قفا",
+      "arabic_script": "رقبة",
+      "ipa": "/ˈdalːa/",
+      "simple_roman": "dalla",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dalú",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dalú"
+        },
+        {
+          "dialect": "M",
+          "form": "daláu"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tuli"
+        }
+      ],
+      "english": [
+        "waterskin",
+        "bucket",
+        "shaduf bag"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "dalū",
+          "meaning": "bucket"
+        }
+      ],
+      "arabic_translation": "دلو، قربة ماء",
+      "arabic_script": "دلو",
+      "ipa": "/daˈlu/",
+      "simple_roman": "dalu",
+      "categories": [
+        "water",
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dámbi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "dámbi"
+        }
+      ],
+      "english": [
+        "roof"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ṭenb",
+          "meaning": "Tigre"
+        },
+        {
+          "language": "Nilotic",
+          "form": "tímbā",
+          "meaning": "Kunama"
+        }
+      ],
+      "arabic_translation": "سقف البيت",
+      "arabic_script": "سقف",
+      "ipa": "/ˈdambi/",
+      "simple_roman": "dambi",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "damīra",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "damīra"
+        }
+      ],
+      "english": [
+        "Nile flood"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "damīra-t",
+          "meaning": "flood (Egyptian)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ⲇⲁⲙⲓⲣ̣",
+          "meaning": "Coptic"
+        }
+      ],
+      "arabic_translation": "فيضان النيل",
+      "arabic_script": "دميرة",
+      "ipa": "/daˈmiːra/",
+      "simple_roman": "damira",
+      "categories": [
+        "nature",
+        "water",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "damīra tār-re. = The flood season has come."
+    }
+  ],
+  "extraction_notes": "Extracted double entries for 'dalál' and 'dalla' due to distinct meanings and dialect groupings. Replaced Murray's specific 'naker' with more general terms like kettle-drum. Note usage of 'Sukkōt' variant for 'dākk'."
+}

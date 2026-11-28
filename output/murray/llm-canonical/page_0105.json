@@ -1,0 +1,468 @@
+{
+  "book_page_number": 57,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "gar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gar"
+        },
+        {
+          "dialect": "M",
+          "form": "ga"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲅⲁ"
+        },
+        {
+          "dialect": "Mid",
+          "form": "kat"
+        }
+      ],
+      "english": [
+        "son"
+      ],
+      "variant_forms": [
+        "gango",
+        "ga-n as",
+        "ēn-gar"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ḳūrá",
+          "meaning": "son (Bil.)"
+        },
+        {
+          "language": "Coptic",
+          "form": "ϣⲏⲣⲉ"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ṇuro",
+          "meaning": "child (Ba.)"
+        }
+      ],
+      "arabic_translation": "ibn",
+      "arabic_script": "ابن",
+      "ipa": "/ɡar/",
+      "simple_roman": "gar",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "ga",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ēn-gar mēn-ir? = Where is the brother?"
+    },
+    {
+      "headword": "gar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gar"
+        },
+        {
+          "dialect": "D",
+          "form": "nar"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲥⲁⲣ"
+        }
+      ],
+      "english": [
+        "side",
+        "bank",
+        "shore"
+      ],
+      "variant_forms": [
+        "aman-gar",
+        "esi-n gar",
+        "tin-gar"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ḳare",
+          "meaning": "shore (Ga.)"
+        },
+        {
+          "language": "Coptic",
+          "form": "ⲕⲣⲟ"
+        }
+      ],
+      "arabic_translation": "janib",
+      "arabic_script": "جانب",
+      "ipa": "/ɡar/",
+      "simple_roman": "gar",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman-gar-ir tod ag-in. = He is sitting by the river-bank."
+    },
+    {
+      "headword": "gār",
+      "pos": "num. suffix",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gār"
+        }
+      ],
+      "english": [
+        "both",
+        "together"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "ga",
+          "meaning": "piece, copy, number (Shi.)"
+        }
+      ],
+      "arabic_translation": "ma'an",
+      "arabic_script": "معاً",
+      "ipa": "/ɡaːr/",
+      "simple_roman": "gaar",
+      "categories": [
+        "grammar",
+        "number"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "on-gār tā-re. = Both of them came."
+    },
+    {
+      "headword": "gār",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gār"
+        }
+      ],
+      "english": [
+        "wind round",
+        "envelop",
+        "surround",
+        "catch"
+      ],
+      "variant_forms": [
+        "gār-ki-bū",
+        "gāre-tir"
+      ],
+      "usage_examples": [
+        "gēm gār-ed-ir-sum K. (the cloud overshadowed them)",
+        "Hasan burū-gi gār-ed-āg-in K. (Hasan lay in the girl's arms)",
+        "Ali šoŋgir-ka markisin-na gāra-takkon M. (Aly was caught when he stole the money)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḳūr",
+          "meaning": "wind"
+        }
+      ],
+      "arabic_translation": "laffa",
+      "arabic_script": "لف",
+      "ipa": "/ɡaːr/",
+      "simple_roman": "gaar",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šōr-ki gār-ōs. = Roll up the book!"
+    },
+    {
+      "headword": "gārī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gārī"
+        }
+      ],
+      "english": [
+        "beans cooked in water"
+      ],
+      "arabic_translation": "ful matbukh",
+      "arabic_script": "فول مطبوخ",
+      "ipa": "/ˈɡaː.riː/",
+      "simple_roman": "gaarii",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "garin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "garin"
+        }
+      ],
+      "english": [
+        "women's shawl"
+      ],
+      "arabic_translation": "shal",
+      "arabic_script": "شال",
+      "ipa": "/ɡaˈrin/",
+      "simple_roman": "garin",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "garīnge",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "garīnge"
+        }
+      ],
+      "english": [
+        "flute"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "garhān",
+          "meaning": "flute (Sa.)"
+        }
+      ],
+      "arabic_translation": "nay",
+      "arabic_script": "ناي",
+      "ipa": "/ɡaˈriːn.ɡe/",
+      "simple_roman": "gariinge",
+      "categories": [
+        "music",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gárri",
+      "pos": "n, adj",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gárri"
+        }
+      ],
+      "english": [
+        "abomination",
+        "accursed thing",
+        "evil",
+        "unlucky"
+      ],
+      "usage_examples": [
+        "man dobbo, man ubūrti, man gárri! imbāb-kōn inēn-gōn kálōsirel! (That bad, that cinder, that abomination! may you eat up your father and mother!)"
+      ],
+      "arabic_translation": "rijs",
+      "arabic_script": "رجس",
+      "ipa": "/ˈɡar.ri/",
+      "simple_roman": "garri",
+      "categories": [
+        "emotion",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "man gárri! = That is an abomination!"
+    },
+    {
+      "headword": "garru",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "garru"
+        }
+      ],
+      "english": [
+        "trough of a water-wheel"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian Arabic",
+          "form": "ḳarwa",
+          "meaning": "trough"
+        }
+      ],
+      "arabic_translation": "qarw",
+      "arabic_script": "قرو",
+      "simple_roman": "garru",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gās",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gās"
+        },
+        {
+          "dialect": "KD",
+          "form": "kās"
+        }
+      ],
+      "english": [
+        "draw water"
+      ],
+      "arabic_translation": "gharafa al-ma'",
+      "arabic_script": "غرف الماء",
+      "ipa": "/ɡaːs/",
+      "simple_roman": "gaas",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gās-kátti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gās-kátti"
+        },
+        {
+          "dialect": "D",
+          "form": "gos-kanti"
+        }
+      ],
+      "english": [
+        "egg"
+      ],
+      "arabic_translation": "bayda",
+      "arabic_script": "بيضة",
+      "ipa": "/ɡaːsˈkat.ti/",
+      "simple_roman": "gaas-katti",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gās-kátti-ka kal-ir. = He eats an egg."
+    },
+    {
+      "headword": "gásko",
+      "pos": "n, postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gásko"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲅⲁⲥⲕⲟ"
+        }
+      ],
+      "english": [
+        "middle",
+        "centre",
+        "between",
+        "amidst"
+      ],
+      "usage_examples": [
+        "gásko-n sarbē (middle finger)",
+        "ur-in gásko (crown of the head)",
+        "awa-n gásko (midnight)"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "a-gas-a",
+          "meaning": "middle (Ku.)"
+        }
+      ],
+      "arabic_translation": "wasat",
+      "arabic_script": "وسط",
+      "ipa": "/ˈɡas.ko/",
+      "simple_roman": "gasko",
+      "categories": [
+        "place",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sīw-in gásko. = Amid the sand."
+    },
+    {
+      "headword": "gassi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gassi"
+        },
+        {
+          "dialect": "D",
+          "form": "gasi"
+        },
+        {
+          "dialect": "M",
+          "form": "gatti"
+        },
+        {
+          "dialect": "K",
+          "form": "gisa"
+        }
+      ],
+      "english": [
+        "somewhat",
+        "something"
+      ],
+      "arabic_translation": "shay' ma",
+      "arabic_script": "شيء ما",
+      "ipa": "/ˈɡas.si/",
+      "simple_roman": "gassi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gassi wēr aigi ajji-kōn. = It has bitten a piece out of me."
+    }
+  ],
+  "extraction_notes": "The OCR correctly identified various dialectal forms for 'egg' and 'middle'. Old Nubian script in the text was transliterated from Murray's specific visual representation which corresponds to ON standards. 'garru' is clearly noted as an Arabic loanword (karwa)."
+}

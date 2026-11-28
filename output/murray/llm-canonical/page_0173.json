@@ -1,0 +1,604 @@
+{
+  "book_page_number": 125,
+  "letter_section": "M",
+  "entries": [
+    {
+      "headword": "müǧ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "müǧ"
+        },
+        {
+          "dialect": "KDM",
+          "form": "mük"
+        }
+      ],
+      "english": [
+        "shake",
+        "be agitated",
+        "pulsate",
+        "throb"
+      ],
+      "usage_examples": [
+        "íči-gi müǧu shake the milk!",
+        "esi ā-müǧ-el raging water."
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "maki",
+          "meaning": "dispute"
+        }
+      ],
+      "arabic_translation": "yartajif",
+      "arabic_script": "يرتجف",
+      "ipa": "/ˈmydʒ/",
+      "simple_roman": "muj",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "íči-gi müǧu. = Shake the milk!"
+    },
+    {
+      "headword": "mugil",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mugil"
+        },
+        {
+          "dialect": "D",
+          "form": "mudul"
+        }
+      ],
+      "english": [
+        "sever",
+        "break in two"
+      ],
+      "arabic_translation": "yaqta'",
+      "arabic_script": "يقطع",
+      "ipa": "/ˈmu.ɡil/",
+      "simple_roman": "mugil",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mugil-ir. = It will break in two."
+    },
+    {
+      "headword": "muk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "muk"
+        }
+      ],
+      "english": [
+        "reap corn",
+        "gather dates"
+      ],
+      "arabic_translation": "yahsud",
+      "arabic_script": "يحصد",
+      "ipa": "/muk/",
+      "simple_roman": "muk",
+      "categories": [
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ūnti-gi muk-re. = I am gathering dates."
+    },
+    {
+      "headword": "muk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "muk"
+        }
+      ],
+      "english": [
+        "cross",
+        "ferry over"
+      ],
+      "arabic_translation": "ya'bur",
+      "arabic_script": "يعبر",
+      "ipa": "/muk/",
+      "simple_roman": "muk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "essen-gi muk. = Cross the river."
+    },
+    {
+      "headword": "mul-ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mul-ō"
+        }
+      ],
+      "english": [
+        "mountain"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bur",
+          "meaning": "Somali"
+        },
+        {
+          "language": "Hamitic",
+          "form": "mere",
+          "meaning": "Ba."
+        }
+      ],
+      "arabic_translation": "jabal",
+      "arabic_script": "جبل",
+      "ipa": "/ˈmu.loː/",
+      "simple_roman": "muloo",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mul-ō dō-lo. = On top of the mountain."
+    },
+    {
+      "headword": "mulgam",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mulgam"
+        }
+      ],
+      "english": [
+        "pots for compounding medicine from colocynth"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'alqam",
+          "meaning": "colocynth"
+        }
+      ],
+      "arabic_translation": "alqam",
+      "arabic_script": "علقم",
+      "simple_roman": "mulgam",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "múmu-d",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "múmu-d"
+        },
+        {
+          "dialect": "M",
+          "form": "múmu-r"
+        }
+      ],
+      "english": [
+        "dumb"
+      ],
+      "variant_forms": [
+        "múmun-dār",
+        "múmut-kanē",
+        "múmr-īd",
+        "múmur-nēj",
+        "múmut-térig"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "mumo",
+          "meaning": "be confused"
+        },
+        {
+          "language": "Nilotic",
+          "form": "mim",
+          "meaning": "be silent"
+        }
+      ],
+      "arabic_translation": "abkam",
+      "arabic_script": "أبكم",
+      "ipa": "/ˈmu.mu.d/",
+      "simple_roman": "mumud",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "múmur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "múmur"
+        },
+        {
+          "dialect": "KD",
+          "form": "múmul"
+        },
+        {
+          "dialect": "KD",
+          "form": "mudul"
+        }
+      ],
+      "english": [
+        "thumb"
+      ],
+      "usage_examples": [
+        "ōi-n subā múmur great toe."
+      ],
+      "arabic_translation": "ibham",
+      "arabic_script": "إبهام",
+      "ipa": "/ˈmu.mur/",
+      "simple_roman": "mumur",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "modu-l",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ōi-n subā múmur. = The great toe."
+    },
+    {
+      "headword": "mung-ale",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kold",
+          "form": "mung-ale"
+        },
+        {
+          "dialect": "Dai",
+          "form": "mungené"
+        }
+      ],
+      "english": [
+        "beads",
+        "bracelet"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "munge",
+          "meaning": "anklets"
+        },
+        {
+          "language": "Central African",
+          "form": "niungalla",
+          "meaning": "beads"
+        }
+      ],
+      "arabic_translation": "siwar",
+      "arabic_script": "سوار",
+      "simple_roman": "mungale",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "mur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mur"
+        }
+      ],
+      "english": [
+        "measure of capacity",
+        "ardeb"
+      ],
+      "ipa": "/mur/",
+      "simple_roman": "mur",
+      "categories": [
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "root": "mōr",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mūr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mūr"
+        }
+      ],
+      "english": [
+        "tamarisk"
+      ],
+      "arabic_translation": "tarfa'",
+      "arabic_script": "طرفاء",
+      "ipa": "/muːr/",
+      "simple_roman": "muur",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mürs",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mürs"
+        },
+        {
+          "dialect": "KD",
+          "form": "mors"
+        }
+      ],
+      "english": [
+        "lie"
+      ],
+      "variant_forms": [
+        "mürsi-gir",
+        "mursāj",
+        "mürsi-kátti"
+      ],
+      "arabic_translation": "kadhib",
+      "arabic_script": "كذب",
+      "ipa": "/myrs/",
+      "simple_roman": "murs",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "murt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲙⲟⲣⲧ"
+        }
+      ],
+      "english": [
+        "warn",
+        "advise"
+      ],
+      "arabic_translation": "yansah",
+      "arabic_script": "ينصح",
+      "simple_roman": "murt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "murti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "murti"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲙⲟⲣⲧ"
+        }
+      ],
+      "english": [
+        "horse"
+      ],
+      "usage_examples": [
+        "maša-n murti a large species of ant."
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "faras",
+          "meaning": "Ar."
+        },
+        {
+          "language": "Hamitic",
+          "form": "fardo",
+          "meaning": "Somali"
+        },
+        {
+          "language": "Nilotic",
+          "form": "murta",
+          "meaning": "Kunj."
+        }
+      ],
+      "arabic_translation": "hisan",
+      "arabic_script": "حصان",
+      "ipa": "/ˈmur.ti/",
+      "simple_roman": "murti",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "murti-lo dō-lo ā-gē. = Sit on the horse."
+    },
+    {
+      "headword": "mur-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mur-ti"
+        }
+      ],
+      "english": [
+        "knot"
+      ],
+      "variant_forms": [
+        "murti-g",
+        "muttug",
+        "murti-g-ad",
+        "murtu-gid"
+      ],
+      "arabic_translation": "uqda",
+      "arabic_script": "عقدة",
+      "ipa": "/ˈmur.ti/",
+      "simple_roman": "murti",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "mōr",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mus-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mus-ē"
+        }
+      ],
+      "english": [
+        "melt"
+      ],
+      "variant_forms": [
+        "muse-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "mūth.",
+          "meaning": "melt"
+        }
+      ],
+      "arabic_translation": "yadhub",
+      "arabic_script": "يذوب",
+      "ipa": "/muˈseː/",
+      "simple_roman": "musee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "musug",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "musug"
+        },
+        {
+          "dialect": "M",
+          "form": "musūg"
+        },
+        {
+          "dialect": "KD",
+          "form": "musuk-ē"
+        }
+      ],
+      "english": [
+        "smile",
+        "grin"
+      ],
+      "variant_forms": [
+        "musūg-j",
+        "musug-jē",
+        "musuk-ije"
+      ],
+      "arabic_translation": "yabtasim",
+      "arabic_script": "يبتسم",
+      "ipa": "/ˈmu.suɡ/",
+      "simple_roman": "musug",
+      "categories": [
+        "emotion",
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "musul",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "musul"
+        }
+      ],
+      "english": [
+        "mourn",
+        "grieve deeply",
+        "be angry"
+      ],
+      "variant_forms": [
+        "musul-kanē",
+        "musl-ar",
+        "muslo"
+      ],
+      "arabic_translation": "yahzan",
+      "arabic_script": "يحزن",
+      "ipa": "/ˈmu.sul/",
+      "simple_roman": "musul",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 125 contains several polyseme entries for 'muk' and 'murti'. 'Murti' (horse) and 'mur-ti' (knot) are distinct entries in the dictionary due to differing etymologies. 'Mul-o' (mountain) is a fundamental vocabulary item. The entry for 'múmu-d' (dumb) provides extensive dialectal variations and comparative Nilotic and Sudanese linguistics."
+}

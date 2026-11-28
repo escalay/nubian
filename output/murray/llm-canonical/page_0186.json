@@ -1,0 +1,776 @@
+{
+  "book_page_number": 138,
+  "letter_section": "O",
+  "entries": [
+    {
+      "headword": "olmi-sē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "olmi-sē"
+        },
+        {
+          "dialect": "D",
+          "form": "ormosi"
+        },
+        {
+          "dialect": "D",
+          "form": "oñmise"
+        }
+      ],
+      "english": [
+        "tear"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ínba",
+          "meaning": "Amharic"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ilmo",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "دمعة",
+      "arabic_script": "دمعة",
+      "ipa": "/ˈol.mi.seː/",
+      "simple_roman": "olmisee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "olmi-sē muns-ir tē-re. = A tear fell from the eye."
+    },
+    {
+      "headword": "olow",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "olow"
+        },
+        {
+          "dialect": "K",
+          "form": "olo-g"
+        }
+      ],
+      "english": [
+        "fine",
+        "small",
+        "sifted grain"
+      ],
+      "variant_forms": [
+        "ólow-wōd"
+      ],
+      "arabic_translation": "رقيق",
+      "arabic_script": "رقيق",
+      "ipa": "/ˈo.low/",
+      "simple_roman": "olow",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā olow-wōd-a. = This is very fine grain."
+    },
+    {
+      "headword": "oltit-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "oltit-ti"
+        }
+      ],
+      "english": [
+        "part of the scalp above the forehead"
+      ],
+      "arabic_translation": "قمة الرأس",
+      "arabic_script": "قمة الرأس",
+      "ipa": "/ˈol.tit.ti/",
+      "simple_roman": "oltitti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ōm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ōm"
+        },
+        {
+          "dialect": "M",
+          "form": "ōm-ir"
+        }
+      ],
+      "english": [
+        "count"
+      ],
+      "variant_forms": [
+        "omr-īd"
+      ],
+      "arabic_translation": "عد",
+      "arabic_script": "عد",
+      "ipa": "/oːm/",
+      "simple_roman": "oom",
+      "categories": [
+        "number",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai tē-gi ōm-ir-i. = I am counting the cows."
+    },
+    {
+      "headword": "omul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "omul"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "obul"
+        }
+      ],
+      "english": [
+        "elephant"
+      ],
+      "arabic_translation": "فيل",
+      "arabic_script": "فيل",
+      "ipa": "/ˈo.mul/",
+      "simple_roman": "omul",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "on",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "on"
+        }
+      ],
+      "english": [
+        "love"
+      ],
+      "arabic_translation": "حب",
+      "arabic_script": "حب",
+      "ipa": "/on/",
+      "simple_roman": "on",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "on-",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "on-"
+        }
+      ],
+      "english": [
+        "mine"
+      ],
+      "arabic_translation": "لي",
+      "arabic_script": "لي",
+      "ipa": "/on/",
+      "simple_roman": "on",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "o-n",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "o-n"
+        }
+      ],
+      "english": [
+        "he"
+      ],
+      "arabic_translation": "هو",
+      "arabic_script": "هو",
+      "ipa": "/on/",
+      "simple_roman": "on",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "on",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "on"
+        },
+        {
+          "dialect": "KDM",
+          "form": "oni"
+        }
+      ],
+      "english": [
+        "if",
+        "when"
+      ],
+      "usage_examples": [
+        "er on tā-menkin, ai ekki bi-tukri -an"
+      ],
+      "arabic_translation": "إذا",
+      "arabic_script": "إذا",
+      "ipa": "/on/",
+      "simple_roman": "on",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "er on tā-menkin, ai ekki bi-tukri-an. = If you do not come, I will flog you."
+    },
+    {
+      "headword": "ond",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ond"
+        }
+      ],
+      "english": [
+        "excel",
+        "be better"
+      ],
+      "arabic_translation": "برز",
+      "arabic_script": "برز",
+      "ipa": "/ond/",
+      "simple_roman": "ond",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ondi",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ondi"
+        }
+      ],
+      "english": [
+        "so",
+        "therefore"
+      ],
+      "arabic_translation": "لذلك",
+      "arabic_script": "لذلك",
+      "ipa": "/ˈon.di/",
+      "simple_roman": "ondi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "óndi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "óndi"
+        }
+      ],
+      "english": [
+        "male"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "wande",
+          "meaning": "Amharic"
+        }
+      ],
+      "arabic_translation": "ذكر",
+      "arabic_script": "ذكر",
+      "ipa": "/ˈon.di/",
+      "simple_roman": "ondi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ondi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ondi"
+        }
+      ],
+      "english": [
+        "camel"
+      ],
+      "arabic_translation": "جمل",
+      "arabic_script": "جمل",
+      "ipa": "/ˈon.di/",
+      "simple_roman": "ondi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "onduakody",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "onduakody"
+        }
+      ],
+      "english": [
+        "mule"
+      ],
+      "arabic_translation": "بغل",
+      "arabic_script": "بغل",
+      "ipa": "/on.du.ˈa.ko.di/",
+      "simple_roman": "onduakody",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "onedī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "onedī"
+        }
+      ],
+      "english": [
+        "ear"
+      ],
+      "arabic_translation": "أذن",
+      "arabic_script": "أذن",
+      "ipa": "/o.ne.ˈdiː/",
+      "simple_roman": "onedii",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "on'gor-to",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "on'gor-to"
+        }
+      ],
+      "english": [
+        "friend"
+      ],
+      "arabic_translation": "صديق",
+      "arabic_script": "صديق",
+      "ipa": "/on.ˈɡor.to/",
+      "simple_roman": "ongorto",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ónnu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ónnu",
+          "plural": "ōniñil"
+        }
+      ],
+      "english": [
+        "ass",
+        "donkey"
+      ],
+      "arabic_translation": "حمار",
+      "arabic_script": "حمار",
+      "ipa": "/ˈon.nu/",
+      "simple_roman": "onnu",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "on-to",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "on-to"
+        },
+        {
+          "dialect": "Dai",
+          "form": "on-du"
+        }
+      ],
+      "english": [
+        "hand",
+        "arm"
+      ],
+      "arabic_translation": "يد",
+      "arabic_script": "يد",
+      "ipa": "/ˈon.to/",
+      "simple_roman": "onto",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oñgār",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "oñgār"
+        }
+      ],
+      "english": [
+        "both"
+      ],
+      "arabic_translation": "كلاهما",
+      "arabic_script": "كلاهما",
+      "ipa": "/oŋ.ˈɡaːr/",
+      "simple_roman": "onggaar",
+      "categories": [
+        "grammar",
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "root": "ōwu",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oñgi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "oñgi"
+        },
+        {
+          "dialect": "KD",
+          "form": "uñgu"
+        }
+      ],
+      "english": [
+        "day"
+      ],
+      "variant_forms": [
+        "inóñgi"
+      ],
+      "arabic_translation": "يوم",
+      "arabic_script": "يوم",
+      "ipa": "/ˈoŋ.ɡi/",
+      "simple_roman": "onggi",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "inóñgi ai ter-i. = Today I am here."
+    },
+    {
+      "headword": "oñgō",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "oñgō"
+        },
+        {
+          "dialect": "M",
+          "form": "orro"
+        }
+      ],
+      "english": [
+        "south"
+      ],
+      "variant_forms": [
+        "oñgō-ndi",
+        "oñgo-r",
+        "oñgō-rtōn"
+      ],
+      "arabic_translation": "جنوب",
+      "arabic_script": "جنوب",
+      "ipa": "/oŋ.ˈɡoː/",
+      "simple_roman": "onggoo",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oñgur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "oñgur"
+        }
+      ],
+      "english": [
+        "male bird"
+      ],
+      "arabic_translation": "ذكر طائر",
+      "arabic_script": "ذكر طائر",
+      "ipa": "/ˈoŋ.ɡur/",
+      "simple_roman": "onggur",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "gur",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oñgul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "oñgul"
+        }
+      ],
+      "english": [
+        "road"
+      ],
+      "arabic_translation": "طريق",
+      "arabic_script": "طريق",
+      "ipa": "/ˈoŋ.ɡul/",
+      "simple_roman": "onggul",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oñulū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "oñulū"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ongul"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "ongel"
+        }
+      ],
+      "english": [
+        "elephant"
+      ],
+      "arabic_translation": "فيل",
+      "arabic_script": "فيل",
+      "ipa": "/o.ŋu.ˈluː/",
+      "simple_roman": "onguluu",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oñ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "oñ"
+        },
+        {
+          "dialect": "K",
+          "form": "oi"
+        }
+      ],
+      "english": [
+        "weep",
+        "groan"
+      ],
+      "variant_forms": [
+        "oñi",
+        "oñmisce"
+      ],
+      "arabic_translation": "بكى",
+      "arabic_script": "بكى",
+      "ipa": "/oŋ/",
+      "simple_roman": "ongy",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oñelū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "oñelū"
+        }
+      ],
+      "english": [
+        "scrotum"
+      ],
+      "variant_forms": [
+        "oñělě-n dělū",
+        "oñel-do"
+      ],
+      "arabic_translation": "صفن",
+      "arabic_script": "صفن",
+      "ipa": "/o.ŋe.ˈluː/",
+      "simple_roman": "ongyeluu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "or",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "or"
+        },
+        {
+          "dialect": "M",
+          "form": "ūru"
+        },
+        {
+          "dialect": "KD",
+          "form": "ōrū",
+          "plural": "ōrw-ī"
+        }
+      ],
+      "english": [
+        "king",
+        "chief"
+      ],
+      "variant_forms": [
+        "or-bāb"
+      ],
+      "arabic_translation": "ملك",
+      "arabic_script": "ملك",
+      "ipa": "/or/",
+      "simple_roman": "or",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "or",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "or"
+        }
+      ],
+      "english": [
+        "low"
+      ],
+      "arabic_translation": "منخفض",
+      "arabic_script": "منخفض",
+      "ipa": "/or/",
+      "simple_roman": "or",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted terms from the letter O section (page 138), including various dialects like Dairawi and Kordofanian. IPA is focused on standard pronunciation shifts suggested by Murray's accents. Categories assigned based on definitions."
+}

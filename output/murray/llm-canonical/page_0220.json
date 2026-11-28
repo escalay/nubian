@@ -1,0 +1,482 @@
+{
+  "book_page_number": 172,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "turs-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "turs-ē"
+        }
+      ],
+      "english": [
+        "lower millstone"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "tirs",
+          "meaning": "cogged wheel"
+        }
+      ],
+      "arabic_translation": "حجر الرحى السفلي",
+      "arabic_script": "حجر الرحى السفلي",
+      "ipa": "/ˈturs.eː/",
+      "simple_roman": "tursee",
+      "categories": [
+        "tool",
+        "house",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "turs-ē we tē-gir. = Put the lower millstone on the ground."
+    },
+    {
+      "headword": "turu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "turu"
+        }
+      ],
+      "english": [
+        "water-pot"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tulu",
+          "meaning": "Hausa: water-pot"
+        },
+        {
+          "language": "Nilotic",
+          "form": "tulu",
+          "meaning": "Bagirmi: water-pot"
+        }
+      ],
+      "arabic_translation": "جرة ماء",
+      "arabic_script": "جرة ماء",
+      "ipa": "/ˈtu.ru/",
+      "simple_roman": "turu",
+      "categories": [
+        "water",
+        "tool",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "turu aman-la dī-re. = I fill the water-pot with water."
+    },
+    {
+      "headword": "turū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "turū"
+        }
+      ],
+      "english": [
+        "demon leopard",
+        "hyena"
+      ],
+      "arabic_translation": "ضبع شيطاني",
+      "arabic_script": "ضبع أو نمر شيطاني",
+      "ipa": "/tuˈruː/",
+      "simple_roman": "turuu",
+      "categories": [
+        "animal",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "túrub",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "túrub"
+        },
+        {
+          "dialect": "M",
+          "form": "tírīb"
+        }
+      ],
+      "english": [
+        "sickle for cutting dates"
+      ],
+      "variant_forms": [
+        "torbar",
+        "torb-il",
+        "tūbro"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "tib-ē",
+          "meaning": "Zaghawa: cultivation"
+        }
+      ],
+      "arabic_translation": "منجل لقطع البلح",
+      "arabic_script": "منجل البلح",
+      "ipa": "/ˈtu.rub/",
+      "simple_roman": "turub",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "túrug",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "túrug"
+        },
+        {
+          "dialect": "M",
+          "form": "tūg"
+        }
+      ],
+      "english": [
+        "wind",
+        "air"
+      ],
+      "usage_examples": [
+        "túrug dūl, kómbo gale"
+      ],
+      "arabic_translation": "هواء / ريح",
+      "arabic_script": "هواء",
+      "ipa": "/ˈtu.ruɡ/",
+      "simple_roman": "turug",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "túrug dūl dōl-li. = A big wind is coming."
+    },
+    {
+      "headword": "turum",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "turum"
+        }
+      ],
+      "english": [
+        "ostrich"
+      ],
+      "arabic_translation": "نعامة",
+      "arabic_script": "نعامة",
+      "ipa": "/tuˈrum/",
+      "simple_roman": "turum",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "turuñg-e",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "turuñg-e"
+        }
+      ],
+      "english": [
+        "haste"
+      ],
+      "usage_examples": [
+        "turuñge-ged in haste",
+        "turuñg-ir-gi tā come quickly!"
+      ],
+      "arabic_translation": "سرعة / عجلة",
+      "arabic_script": "عجلة",
+      "ipa": "/tuˈruŋ.e/",
+      "simple_roman": "turyunge",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "turuñg-ir-gi tā! = Come quickly!"
+    },
+    {
+      "headword": "tus",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tus"
+        },
+        {
+          "dialect": "M",
+          "form": "tut"
+        }
+      ],
+      "english": [
+        "fart"
+      ],
+      "variant_forms": [
+        "tus-átti"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "tuša",
+          "meaning": "Amharic: fart"
+        },
+        {
+          "language": "Hamitic",
+          "form": "tūsa",
+          "meaning": "Hausa: fart"
+        }
+      ],
+      "arabic_translation": "فساء",
+      "arabic_script": "فساء",
+      "ipa": "/tus/",
+      "simple_roman": "tus",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "túsk-o",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "túsk-o"
+        }
+      ],
+      "english": [
+        "three"
+      ],
+      "variant_forms": [
+        "tusk-úti",
+        "tusk-útti",
+        "túsko-tarē"
+      ],
+      "arabic_translation": "ثلاثة",
+      "arabic_script": "ثلاثة",
+      "ipa": "/ˈtus.ko/",
+      "simple_roman": "tusko",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tus-k",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tus-k"
+        },
+        {
+          "dialect": "M",
+          "form": "túsk-ud"
+        }
+      ],
+      "english": [
+        "cough"
+      ],
+      "variant_forms": [
+        "túsku-d"
+      ],
+      "arabic_translation": "سعال",
+      "arabic_script": "سعال",
+      "ipa": "/tusk/",
+      "simple_roman": "tusk",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tusu",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "tusu"
+        }
+      ],
+      "english": [
+        "before"
+      ],
+      "usage_examples": [
+        "only in TOVCOR O.N. before (of time)"
+      ],
+      "arabic_translation": "قبل",
+      "arabic_script": "قبل",
+      "ipa": "/ˈtu.su/",
+      "simple_roman": "tusu",
+      "categories": [
+        "time",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "tuš-u",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tuš-u"
+        },
+        {
+          "dialect": "D",
+          "form": "tuši"
+        },
+        {
+          "dialect": "M",
+          "form": "tuš-ē"
+        }
+      ],
+      "english": [
+        "easily broken",
+        "friable",
+        "plant"
+      ],
+      "variant_forms": [
+        "tuš-an"
+      ],
+      "arabic_translation": "هش",
+      "arabic_script": "قابل للتفتت",
+      "ipa": "/ˈtu.ʃu/",
+      "simple_roman": "tushu",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tūw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tūw"
+        }
+      ],
+      "english": [
+        "advance",
+        "enter"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tuw",
+          "meaning": "Bil., Kham., Qu. Agm.: enter"
+        }
+      ],
+      "arabic_translation": "تقدم / دخل",
+      "arabic_script": "تقدم",
+      "ipa": "/tuːw/",
+      "simple_roman": "tuuw",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tūw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tūw"
+        }
+      ],
+      "english": [
+        "shake out",
+        "shake loose",
+        "card",
+        "tease cotton"
+      ],
+      "arabic_translation": "حلج القطن / نفض",
+      "arabic_script": "حلج القطن",
+      "ipa": "/tuːw/",
+      "simple_roman": "tuuw",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-twe",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "-twe"
+        }
+      ],
+      "english": [
+        "on",
+        "under"
+      ],
+      "usage_examples": [
+        "kuldu-twe on the hill",
+        "ogl-twānu underlip",
+        "kūte-twānu fore-arm"
+      ],
+      "arabic_translation": "على أو تحت",
+      "arabic_script": "على / تحت",
+      "ipa": "/twe/",
+      "simple_roman": "twe",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    }
+  ],
+  "extraction_notes": "Entries collected from page 172. Note the interesting semantic shift between M and KD dialects for 'tūw'. Also, many words related to 'farting' demonstrate strong linguistic continuity across Hamitic and Nilotic language families as noted by Murray."
+}

@@ -1,0 +1,916 @@
+{
+  "page_number": 107,
+  "total_entries": 36,
+  "entries": [
+    {
+      "headword": "ğóǧar",
+      "headword_simple": "gogar",
+      "pos": "n.",
+      "english": [
+        "grinding"
+      ],
+      "verb_forms": {
+        "present": "ğóǧ-an"
+      },
+      "usage_examples": [
+        {
+          "nubian": "nógo˘ğúǧ˘ğóǧin",
+          "english": "the female slave works (on) the stone for grinding, i.e. the female slave grinds."
+        },
+        {
+          "nubian": "rahâısğ˘ğóǧran",
+          "english": "they turn the hand-mill."
+        }
+      ],
+      "arabic_translation": "طحن",
+      "arabic_script": "طحن",
+      "categories": [
+        "actions",
+        "household"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğōǧíd",
+      "headword_simple": "gogid",
+      "pos": "n.",
+      "english": [
+        "grinding"
+      ],
+      "verb_forms": {
+        "present": "ğóǧ-an"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğóǧ-an",
+      "headword_simple": "gog-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to grind",
+        "let grind"
+      ],
+      "verb_forms": {
+        "present": "ğóǧ-an"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğóǧ-bū-",
+      "headword_simple": "gog-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a ground state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íu˘ğóǧǧūn",
+          "english": "the corn is (has been) ground."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğōǧed-áǧ-",
+      "headword_simple": "goged-ag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having ground"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nógo˘máreğ˘ğōǧedáǧın",
+          "english": "the female slave has ground the millet."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğóǧk-idd(ı)",
+      "headword_simple": "gogk-idd(i)",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause to grind",
+        "allow to grind"
+      ],
+      "verb_forms": {
+        "imperative": "ğóǧkiddil"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğóǧ-katti-",
+      "headword_simple": "gog-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be ground"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ílle˘ğókkatın",
+          "english": "the wheat is ground."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğógor",
+      "headword_simple": "gogor",
+      "pos": "v.t., v.i.",
+      "english": [
+        "squeeze",
+        "compress in the hand",
+        "crumple",
+        "get squeezed",
+        "shrivel"
+      ],
+      "verb_forms": {
+        "present": "aî˘ğógórri, er˘ğógorin (-rīn, -rīn); perf. aî˘ğógórkori"
+      },
+      "arabic_translation": "عصر",
+      "arabic_script": "عصر",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğógorar",
+      "headword_simple": "gogorar",
+      "pos": "n.",
+      "english": [
+        "squeezing",
+        "crumpling"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğógor-an",
+      "headword_simple": "gogor-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to squeeze",
+        "let squeeze"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğógor-bū-",
+      "headword_simple": "gogor-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a squeezed state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘tíme˘ğógorbūn",
+          "english": "this water-melon is (these water-melons are) shrivelled."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğogoring-ır",
+      "headword_simple": "gogoring-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to squeeze",
+        "crumple",
+        "shrivel"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "másıl˘tímeğ˘ğogoringırın",
+          "english": "the sun shrivels the water-melon(s)."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğógor-tómb(ı)",
+      "headword_simple": "gogor-tomb(i)",
+      "pos": "v.t.",
+      "english": [
+        "break by squeezing"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğóǧı",
+      "headword_simple": "gogi",
+      "pos": "v.",
+      "english": [
+        "go and carry"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğók!",
+      "headword_simple": "gok!",
+      "pos": "imperat.",
+      "english": [
+        "grind!"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğók!",
+          "english": "grind! (imperat. of ğóg)"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğókk(ı)",
+      "headword_simple": "gokk(i)",
+      "pos": "v.t.",
+      "english": [
+        "chew",
+        "masticate"
+      ],
+      "verb_forms": {
+        "present": "aî˘ğókkiı; perf. aî˘ğókkıgori"
+      },
+      "ipa": "/ɟokki/",
+      "categories": [
+        "actions",
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 107
+    },
+    {
+      "headword": "ğókkı",
+      "headword_simple": "ğokki",
+      "pos": "v.",
+      "grammar_refs": [
+        "§551"
+      ],
+      "english": [
+        "chew"
+      ],
+      "verb_forms": {
+        "imperative": "ğókki!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kúsuğ˘ğókkıran",
+          "english": "they chew the meat."
+        }
+      ],
+      "arabic_translation": "يمضغ",
+      "arabic_script": "مضغ",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 107
+    },
+    {
+      "headword": "ğókkar",
+      "headword_simple": "ğokkar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2200ff."
+      ],
+      "english": [
+        "mastication"
+      ],
+      "plural_form": "ğokkíd",
+      "arabic_translation": "مضغ",
+      "arabic_script": "مضغ",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 107
+    },
+    {
+      "headword": "ğokk-an",
+      "headword_simple": "ğokk-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff."
+      ],
+      "english": [
+        "tell to chew",
+        "let chew"
+      ],
+      "arabic_translation": "يجعله يمضغ",
+      "arabic_script": "أمر بالمضغ",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 107
+    },
+    {
+      "headword": "ğókki-bū-",
+      "headword_simple": "ğókki-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a chewed state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúsu˘ğókkıbūn",
+          "english": "the meat is in a masticated condition."
+        }
+      ],
+      "arabic_translation": "مضغ سابقاً",
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 107
+    },
+    {
+      "headword": "ğókki-kattı-",
+      "headword_simple": "ğókki-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093",
+        "§5704"
+      ],
+      "english": [
+        "be chewed"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íñ˘kúsu˘déngélun, ğokkıkáttımunun",
+          "english": "this meat is tough, it cannot be chewed."
+        }
+      ],
+      "arabic_translation": "يمضغ (مبني للمجهول)",
+      "categories": [
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 107
+    },
+    {
+      "headword": "ğóm",
+      "headword_simple": "ğom",
+      "pos": "v.t., v.i.",
+      "grammar_refs": [
+        "§603",
+        "§554",
+        "§5747ff."
+      ],
+      "english": [
+        "strike",
+        "hit",
+        "beat",
+        "play (an instrument)",
+        "sound"
+      ],
+      "verb_forms": {
+        "present": "âı˘ğómrı (ind. pres.) environment: §551ff., §550ff., §540ff., §551ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344ff., §519ff., §3033ff., §5456ff., §4696dff., §5344f âı˘ğómkorı (ind. perf.) âı˘ğómsı (subj. past §554). imperfect: ğóm! ğómwεl (ğómwέl!, ğómmεl! §603, -mέ!)"
+      },
+      "compounds": [
+        {
+          "form": "kúltıgeğ˘ğómran",
+          "meaning": "instrument for hitting flies, fly-switch.",
+          "grammar_ref": "§5452-3"
+        },
+        {
+          "form": "kúrageğ˘ğómran",
+          "meaning": "instrument for hitting a ball, polo-stick, etc."
+        },
+        {
+          "form": "kúblır˘bújağ˘ğóm",
+          "meaning": "paint the boats.",
+          "grammar_ref": "§5344"
+        },
+        {
+          "form": "éñ˘kádef˘fúršageğ˘ğóm",
+          "meaning": "brush your clothes.",
+          "grammar_ref": "§4696d"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘ğómmen!",
+          "english": "don't strike him, her, it, them."
+        },
+        {
+          "nubian": "kák˘kúsınεjıjon˘ğóm",
+          "english": "knock at the door (lit. house) before you open it."
+        },
+        {
+          "nubian": "bértı˘níššıgeğ˘ğómın",
+          "english": "the goat butts, lit. ...strikes with (his) horn."
+        },
+        {
+          "nubian": "εlúmgı˘búndúkkεğ˘ğómkorı",
+          "english": "I (have) shot the crocodile."
+        },
+        {
+          "nubian": "óddı̆, kıníssε˘ğómkõ",
+          "english": "it hurts, a thorn (has) pierced it."
+        },
+        {
+          "nubian": "fıríčč˘âıgı˘ğómkõ",
+          "english": "the (a) mason wasp (has) stung me."
+        },
+        {
+          "nubian": "asáln˘kúlt˘adémgı˘ğómın",
+          "english": "bees sting."
+        },
+        {
+          "nubian": "tér˘âıgı˘agílgεğ˘ğómkó",
+          "english": "(s)he shouted me down, lit. (s)he struck me with his (her) mouth."
+        },
+        {
+          "nubian": "ğaráskı˘ğóm",
+          "english": "ring the bell."
+        },
+        {
+          "nubian": "kōrábkı˘ğómkoran",
+          "english": "they (have) uttered a shout."
+        },
+        {
+          "nubian": "tórbar˘ısískı˘ğómın",
+          "english": "the peasant whistles."
+        },
+        {
+          "nubian": "bābúr˘suffárağ˘ğómın",
+          "english": "the steamer (engine of the train) whistles."
+        },
+        {
+          "nubian": "nuggárağ˘ğómın",
+          "english": "he beats (plays) the drum."
+        },
+        {
+          "nubian": "kısírkı˘ğómın",
+          "english": "he plays the guitar."
+        }
+      ],
+      "etymology": "[RSN, §129]",
+      "arabic_translation": "يضرب، يعزف، يرن",
+      "arabic_script": "ضرب / عزف",
+      "categories": [
+        "action",
+        "music"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 107
+    },
+    {
+      "headword": "ğóm-",
+      "headword_simple": "gom-",
+      "pos": "v.t./v.i.",
+      "english": [
+        "play (on a pipe)",
+        "put (a stamp on a letter)",
+        "send (a telegram)",
+        "ring (of a bell)",
+        "sound (of a whistle or thunder)",
+        "flash (of lightning)"
+      ],
+      "verb_forms": {
+        "present": "ğómın"
+      },
+      "usage_examples": [
+        {
+          "nubian": "zummárağ˘ğómın",
+          "english": "he plays on the (a) pipe."
+        },
+        {
+          "nubian": "tábağ˘ğóm",
+          "english": "put the (a) stamp on (sc. the letter)."
+        },
+        {
+          "nubian": "tεlεgráfkı˘ğómkon",
+          "english": "(s)he (has) sent the (a) telegram."
+        },
+        {
+          "nubian": "ğárås˘ğomóskó",
+          "english": "the bell has (just) rung."
+        },
+        {
+          "nubian": "suffára˘ğomóskó",
+          "english": "the whistle has (just) sounded."
+        },
+        {
+          "nubian": "fıletfılád˘ğómın",
+          "english": "the lightning flashes."
+        },
+        {
+          "nubian": "udúdε˘ğómın",
+          "english": "the thunder sounds (it thunders)."
+        }
+      ],
+      "categories": [
+        "music",
+        "communication",
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğómar",
+      "headword_simple": "gomar",
+      "pos": "n.",
+      "english": [
+        "striking"
+      ],
+      "verb_forms": {
+        "participle": "-mår"
+      },
+      "usage_examples": [],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğomíd",
+      "headword_simple": "gomid",
+      "pos": "n.",
+      "english": [
+        "striking"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğomídk-ır-ğóm",
+      "headword_simple": "gomidk-ir-gom",
+      "pos": "v.t.",
+      "english": [
+        "strike much",
+        "strike heavily",
+        "give a sound beating to"
+      ],
+      "verb_forms": {
+        "perfect": "-ītkır-, -īttır-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "magáskı˘ğomitkırğómkori",
+          "english": "I gave (have given) the thief a good thrashing."
+        }
+      ],
+      "categories": [
+        "violence"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğomídkırğóm-bū-",
+      "headword_simple": "gomidkirgom-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a thoroughly well beaten state or condition"
+      ],
+      "verb_forms": {
+        "perfect": "-ītkır-, -īttır-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğóm-an",
+      "headword_simple": "gom-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to strike",
+        "let strike"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğom-bé",
+      "headword_simple": "gom-be",
+      "pos": "v.t.",
+      "english": [
+        "kill by striking",
+        "strike dead",
+        "beat to death"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ím˘bángağ˘ğombé",
+          "english": "kill this locust (these locusts) by hitting it (them)."
+        },
+        {
+          "nubian": "fıletfılád˘tékkı˘ğombégó",
+          "english": "the lightning (has) struck him (her, it) dead."
+        },
+        {
+          "nubian": "nugúttı˘ğombégoran",
+          "english": "they beat (have beaten) the slave to death."
+        }
+      ],
+      "categories": [
+        "violence",
+        "death"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğom-bérığ",
+      "headword_simple": "gom-berig",
+      "pos": "v.t.",
+      "english": [
+        "massacre by striking",
+        "beat to death in numbers"
+      ],
+      "verb_forms": {
+        "participle": "-bérıč"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ím˘bángağ˘ğombérıč",
+          "english": "hit and kill (all) these locusts; -bérıč implies that they are numerous."
+        }
+      ],
+      "categories": [
+        "violence",
+        "death"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğóm-bū-",
+      "headword_simple": "gom-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a struck state",
+        "be the victim of a stroke (e.g. of epilepsy)",
+        "be in a fit",
+        "be insane"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ín˘ógíg˘ğómbūn",
+          "english": "this man (a) has been struck; (b) has had a stroke; (c) is insane."
+        },
+        {
+          "nubian": "unáttıgeğ˘ğómbū-",
+          "english": "be epileptic, lit. be moonstruck."
+        }
+      ],
+      "categories": [
+        "medical",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğóm-dĕn",
+      "headword_simple": "gom-den",
+      "pos": "v.t.",
+      "english": [
+        "give (to the speaker) by striking",
+        "strike for (the speaker)"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "tεlεgráfkı˘áigı˘ğómdēŋkó",
+          "english": "(s)he (has) sent me a telegram."
+        }
+      ],
+      "categories": [
+        "communication",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğomdĕn-an",
+      "headword_simple": "gomden-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to give (to the speaker) by striking",
+        "let give (to the speaker) by striking"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "tεlεgráfkı˘áigı˘ğómdēnan",
+          "english": "tell him (her) to send me a telegram."
+        }
+      ],
+      "categories": [
+        "command",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğóm-tır",
+      "headword_simple": "gom-tir",
+      "pos": "v.t.",
+      "english": [
+        "give (to other than the speaker) by striking",
+        "strike for (other than the speaker)"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "tεlεgráfkı˘ğómtır",
+          "english": "send him (her, them) a telegram."
+        }
+      ],
+      "categories": [
+        "communication",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğómtır-an",
+      "headword_simple": "gomtir-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to give (to other than the speaker) by striking",
+        "let give (to other than the speaker) by striking"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "tεlεgráfkı˘ğómtıran",
+          "english": "tell him (her) to send him (her, them) a telegram."
+        }
+      ],
+      "categories": [
+        "command",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    },
+    {
+      "headword": "ğomr-ɛg-ág-",
+      "headword_simple": "gomr-eg-ag-",
+      "pos": "v.t.",
+      "english": [
+        "synonym for ğomedól-"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 107
+    }
+  ]
+}

@@ -1,0 +1,940 @@
+{
+  "page_number": 219,
+  "total_entries": 43,
+  "entries": [
+    {
+      "headword": "tóg",
+      "headword_simple": "tog",
+      "english": [
+        "shares of the crop",
+        "division of crop"
+      ],
+      "object_form": "-áng(l)˘, -gi˘",
+      "plural_form": "-án˘",
+      "usage_examples": [
+        {
+          "nubian": "toddáníg˘āuran˘",
+          "english": "they make (out) shares of the crop (divide the crop)"
+        }
+      ],
+      "categories": [
+        "agriculture",
+        "economy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tóg",
+      "headword_simple": "tog",
+      "pos": "v.t.",
+      "english": [
+        "heat",
+        "warm"
+      ],
+      "verb_forms": {
+        "present": "āi˘tógri˘, er˘tógin˘ (-gí˘); perf. āi˘tógkori˘ (˘tókkon); imperat. tók!, pl. tógwe! (tógwél!, § 547, -gé!)"
+      },
+      "categories": [
+        "daily life"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tóg-ar˘",
+      "headword_simple": "tog-ar",
+      "pos": "n.",
+      "english": [
+        "heating"
+      ],
+      "verb_forms": {
+        "present": "āi˘tógri˘, er˘tógin˘ (-gí˘)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ānn˘íg˘ígír˘tókkori˘",
+          "english": "I (have) warmed my hand(s § 4696a) at the fire."
+        },
+        {
+          "nubian": "kál˘orōfélgí˘tókkoran˘",
+          "english": "they heated the cold food."
+        }
+      ],
+      "categories": [
+        "daily life"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tóg-an",
+      "headword_simple": "tog-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to heat",
+        "let heat"
+      ],
+      "verb_forms": {
+        "present": "āi˘tógri˘, er˘tógin˘ (-gí˘)"
+      },
+      "categories": [
+        "daily life"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tóg-bū-",
+      "headword_simple": "tog-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a heated state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kál˘ígír˘tógbūn˘",
+          "english": "the food has been warmed at the fire."
+        },
+        {
+          "nubian": "téŋ˘kōr˘tóggū˘",
+          "english": "his (her, its) wound has been warmed."
+        }
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tog-ettā",
+      "headword_simple": "tog-etta",
+      "pos": "v.p.",
+      "english": [
+        "after heating"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kálg˘ígír˘togéttā˘",
+          "english": "after warming at the fire bring the food."
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tóg-katti-",
+      "headword_simple": "tog-katti",
+      "pos": "v.p.",
+      "english": [
+        "be heated"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kōr˘ígír-ón˘tókkattigím˘biwajji˘",
+          "english": "if the (a) wound (sore) is warmed at the fire it will get better... § 4696 d)."
+        }
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tóg",
+      "headword_simple": "tog",
+      "pos": "v.t.",
+      "english": [
+        "strike",
+        "beat"
+      ],
+      "verb_forms": {
+        "present": "āi˘tóg(l)ri˘, er˘tógi˘ (˘tógĭ˘, ˘tógí˘); fut. āi˘būt- (˘but-); perf. āi˘tógkori˘ (˘tókkon); imperat. tók!, pl. tógwe! (tógwél!, § 547, tóggé!)"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tógar˘",
+      "headword_simple": "togar",
+      "pos": "n.",
+      "english": [
+        "striking"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tógidk-ir-tóg",
+      "headword_simple": "togidk-ir-tog",
+      "pos": "v.t.",
+      "english": [
+        "strike heavily",
+        "give a sound beating to"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tógidkırtóg-bū-",
+      "headword_simple": "togidkirtog-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a heavily struck (well beaten) state or condition"
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tóg-an",
+      "headword_simple": "tog-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to strike",
+        "let strike"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tóg-bū-",
+      "headword_simple": "tog-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a struck state or condition"
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tōg(l)r-ε-dól-",
+      "headword_simple": "togr-e-dol",
+      "pos": "v.t.",
+      "english": [
+        "begin to strike"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tōg(l)r-ε-ǧū́-bū-",
+      "headword_simple": "togr-e-ju-bu",
+      "pos": "v.t. stat.",
+      "english": [
+        "start on one's way (coming) to strike"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tōg-ε-mā́-",
+      "headword_simple": "tog-e-ma",
+      "pos": "v.t.",
+      "english": [
+        "become about to strike"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tōg(l)r-ε-nóg",
+      "headword_simple": "togr-e-nog",
+      "pos": "v.t.",
+      "english": [
+        "go off to strike"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 219
+    },
+    {
+      "headword": "tōg(l)r˘ɛ-nóg-bū-",
+      "headword_simple": "toglrenogbu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546"
+      ],
+      "english": [
+        "be on one's way (going) to strike"
+      ],
+      "verb_forms": {
+        "present": "tōg(l)r˘ɛ-nóg-bū- (pl. -nóggū-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tōg(l)r˘ɛ-nog(l)r˘ɛ-ā́g-",
+          "english": "be on one's way (going) to strike (iterative form)"
+        }
+      ],
+      "arabic_translation": "يكون في طريقه للضرب",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "tōg(l)r˘ɛ-nog-ɛ-dól-",
+      "headword_simple": "toglrenogedol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178"
+      ],
+      "english": [
+        "be about to go to strike"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tōg(l)r˘ɛ-nog(l)r˘ɛ-dól-",
+          "english": "be about to go to strike (iterative form)"
+        }
+      ],
+      "arabic_translation": "على وشك الذهاب للضرب",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "tōg(l)r˘ɛ-nog-ɛ-mā́-",
+      "headword_simple": "toglrenogema",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§5697"
+      ],
+      "english": [
+        "come unable to go to strike"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tōg(l)r˘ɛ-nog(l)r˘ɛ-mā́-",
+          "english": "come unable to go to strike (§5699)"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "tōg(l)r˘ɛ-tā́",
+      "headword_simple": "toglreta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4060ff."
+      ],
+      "english": [
+        "come to strike"
+      ],
+      "arabic_translation": "يأتي ليضرب",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "tōged-ā́g-",
+      "headword_simple": "togedag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877ff."
+      ],
+      "english": [
+        "be in the state of having struck"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "tőg-kattı-",
+      "headword_simple": "tog-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be struck"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tőkkattı-",
+          "english": "be struck"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "tőggŭ-",
+      "headword_simple": "toggu",
+      "pos": "stat.",
+      "english": [
+        "be in a heated state",
+        "be in a struck state"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "< tőgbŭ-",
+          "english": "be in a heated state"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "tōgo",
+      "headword_simple": "togo",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4577",
+        "RSN §129"
+      ],
+      "english": [
+        "lower part",
+        "base",
+        "bottom"
+      ],
+      "object_form": "togóg˘",
+      "plural_form": "togŏnč(ı)˘",
+      "verb_forms": {
+        "present": "togőg-ɛd˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "én˘togóg˘gūñčınók˘",
+          "english": "watch (the ground) under you as you go"
+        }
+      ],
+      "arabic_translation": "قاع، أسفل، قاعدة",
+      "categories": [
+        "nouns",
+        "location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "tógŏr˘",
+      "headword_simple": "togor",
+      "pos": "adv.",
+      "english": [
+        "in (to) the lower part",
+        "at (to) the bottom",
+        "below",
+        "underneath",
+        "down",
+        "downwards"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tógŏr˘úskur˘",
+          "english": "put it at the bottom"
+        }
+      ],
+      "arabic_translation": "تحت، بالأسفل، إلى أسفل",
+      "categories": [
+        "adverbs",
+        "location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "˘tógŏr˘",
+      "headword_simple": "togor",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§5860",
+        "§5907",
+        "§4287",
+        "§4371"
+      ],
+      "english": [
+        "below",
+        "beneath",
+        "under"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mánd˘úskur˘",
+          "english": "put it over there"
+        },
+        {
+          "nubian": "mánın˘togóró?",
+          "english": "under that yonder?"
+        },
+        {
+          "nubian": "ām˘míssın˘tógortōn˘nókkoran-",
+          "english": "have passed from under my eye (passed out of my sight)"
+        }
+      ],
+      "arabic_translation": "تحت",
+      "categories": [
+        "postpositions",
+        "location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "tóg-an-",
+      "headword_simple": "togan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3913"
+      ],
+      "english": [
+        "move in towards the lower part",
+        "go down",
+        "come down",
+        "descend"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "togan-nóg-",
+          "english": "go down, descend"
+        }
+      ],
+      "arabic_translation": "ينزل، يهبط",
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "togám-bū-",
+      "headword_simple": "togambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3952"
+      ],
+      "english": [
+        "be in a state of downward motion",
+        "be on one's way to be descending"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "togannóg-bū-",
+      "headword_simple": "togannogbu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546"
+      ],
+      "english": [
+        "be in a state of motion (going) downwards"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "tógőg-ır",
+      "headword_simple": "togog-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3697"
+      ],
+      "english": [
+        "cause or allow to be or become the lower part",
+        "lower"
+      ],
+      "verb_forms": {
+        "present": "ā˘togőgıddı˘, er˘togogıdı˘"
+      },
+      "arabic_translation": "يخفض، يجعل الشيء في الأسفل",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 219
+    },
+    {
+      "headword": "togōgır-tólle",
+      "headword_simple": "togogir-tolle",
+      "pos": "v.t.",
+      "english": [
+        "pull downwards",
+        "pull down"
+      ],
+      "verb_forms": {
+        "present": "N. -ōkır-, -ōhır-"
+      },
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    },
+    {
+      "headword": "togōgır-úskur",
+      "headword_simple": "togogir-uskur",
+      "pos": "v.t.",
+      "english": [
+        "set in the lower part",
+        "put below"
+      ],
+      "verb_forms": {
+        "present": "N. -ōkır-, -ōhır-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âı˘togōgıruskúddı˘",
+          "english": "I set it in the lower part"
+        },
+        {
+          "nubian": "er˘togōgıruskurın˘ (-rīn˘, -ríin˘)",
+          "english": "you set it in the lower part"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    },
+    {
+      "headword": "togōgır-wár",
+      "headword_simple": "togogir-war",
+      "pos": "v.i.",
+      "english": [
+        "jump downwards",
+        "jump down"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âı˘togōgırwárrı˘",
+          "english": "I jump down"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    },
+    {
+      "headword": "tók!",
+      "headword_simple": "tok",
+      "pos": "v.t.",
+      "english": [
+        "heat"
+      ],
+      "verb_forms": {
+        "imperative": "tók!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    },
+    {
+      "headword": "tók!",
+      "headword_simple": "tok",
+      "pos": "v.t.",
+      "english": [
+        "strike"
+      ],
+      "verb_forms": {
+        "imperative": "tók!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    },
+    {
+      "headword": "tókk(ı)",
+      "headword_simple": "tokk(i)",
+      "pos": "v.i.",
+      "english": [
+        "limp",
+        "go lame"
+      ],
+      "verb_forms": {
+        "present": "âı˘tókkırı˘; N. -ıko-, -ıho- (obj. § 3682); (a) v.t. caus. cause or allow to limp; (b) v.t. render lame, lame. tókkon˘ (S. also dók-; -kō̃, -kóñ § 939; §§ 4468, 5477 ff.) adv. usually (but not invariably) used with the negative imperative (§§ 3093—4), that it commonly precedes but occasionally follows [ < *tóɖk-on (§§ 574, 4895 β) even a little, at all]. tókkos˘sókkεmεn˘ (-s-s- < -n-s- § 680) and sókkεmεn˘ don't take him (her, it, them) up (away); occasionally sókkεmεn˘tókkon˘. tókkos˘sókkεmεwwε˘ (sókkεmεw-wέ˘), tókkos˘sókkεmεndε˘ (sókkεmεn-dέ˘), sókkεmεwwε˘ (-wέ˘) and sókkεmεndε˘ (-dέ˘) don't (pl.) take him (her, it, them) up (away); occasionally sókkεmεwwε˘tókkon˘ (-mεndε˘ tók-). tókkō̃˘sándımε̃˘ (§ 979) don't be afraid. tókkon˘íng˘índotōn˘sókkεmεn˘ don't take this (that) away from here. tókkon˘tékkεm˘mérmεn˘ (-m-m- < -d-m- § 600) don't cut him (her, it, them) (a) with it (that); (b) in that way (s.v. tékkεd˘). tókkon˘énn˘ígεd˘ármεn˘ don't take hold (of him, her, it, them) with your hand(s § 4696 a). tókkon˘íñk˘uskúrmεn˘ don't put it like that. — with its verb omitted (§ 5482): íñk˘úskur, tókkon˘íñkεmεn˘ put it like this, not like that. tólle v.t. pull, haul [imit. §§ 2870 ff., 2875]. ind. pres. âı˘tóllerı˘; perf. âı˘tóllegorı˘ (N. -εko-, -εho-). part. pres. tóllel˘ (one) that pulls, etc., puller, etc., pulling, etc., obj. tollélg(ı)˘, past tóllerel˘ (one) that pulled, etc., puller, etc., pulling, etc., obj. tolle- rέlg(ı)˘, -gi˘. def. perf. âı˘tolleróskorı˘ and tólló- skorı˘. kúpkı˘tólleran˘ they tow the boat."
+      },
+      "categories": [
+        "verbs",
+        "corporal expression"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    },
+    {
+      "headword": "tókkar",
+      "headword_simple": "tokkar",
+      "pos": "n.",
+      "english": [
+        "limping"
+      ],
+      "verb_forms": {
+        "present": "âı˘tókkırı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ín˘hánu˘tókkın˘",
+          "english": "this donkey limps"
+        }
+      ],
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    },
+    {
+      "headword": "tokkíɖ",
+      "headword_simple": "tokkid",
+      "pos": "n.",
+      "english": [
+        "limping"
+      ],
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    },
+    {
+      "headword": "tókkı-bū-",
+      "headword_simple": "tokki-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a limping state or condition",
+        "be lame"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘hánu˘tókkıbūn˘",
+          "english": "this donkey is lame"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "statue verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    },
+    {
+      "headword": "tókkıg-ır",
+      "headword_simple": "tokkig-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause to limp",
+        "allow to limp",
+        "render lame",
+        "lame"
+      ],
+      "verb_forms": {
+        "present": "N. -ıkır, -ıhır"
+      },
+      "categories": [
+        "verbs",
+        "causative verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    },
+    {
+      "headword": "tókkon˘",
+      "headword_simple": "tokkon",
+      "pos": "adv.",
+      "english": [
+        "usually",
+        "even a little",
+        "at all"
+      ],
+      "verb_forms": {
+        "present": "S. also dók-; -kō̃, -kóñ § 939"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tókkos˘sókkεmεn˘",
+          "english": "don't take him away"
+        },
+        {
+          "nubian": "tókkō̃˘sándımε̃˘",
+          "english": "don't be afraid"
+        },
+        {
+          "nubian": "tókkon˘íñk˘uskúrmεn˘",
+          "english": "don't put it like that"
+        }
+      ],
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    },
+    {
+      "headword": "tólle",
+      "headword_simple": "tolle",
+      "pos": "v.t.",
+      "english": [
+        "pull",
+        "haul"
+      ],
+      "verb_forms": {
+        "present": "âı˘tóllerı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kúpkı˘tólleran˘",
+          "english": "they tow the boat"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 219
+    }
+  ]
+}

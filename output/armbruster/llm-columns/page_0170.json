@@ -1,0 +1,1123 @@
+{
+  "page_number": 170,
+  "total_entries": 47,
+  "entries": [
+    {
+      "headword": "ní",
+      "headword_simple": "ni",
+      "english": [
+        "who"
+      ],
+      "verb_forms": {
+        "present": "âi˘níri⁓"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ní˘bitabhên? and nírɛ˘bitabhên?",
+          "english": "who will cook?"
+        },
+        {
+          "nubian": "ní˘nálkon? and nírɛ˘nálkon?",
+          "english": "who saw (has seen him, her, it, them)?"
+        },
+        {
+          "nubian": "X. n˘éttāgon? and nír˘éttagô?",
+          "english": "who (has) brought him (her, it, them)?"
+        },
+        {
+          "nubian": "nírɛ˘tíddotōn˘tágomɛn?",
+          "english": "who of them did (has) not come?"
+        },
+        {
+          "nubian": "gadjɛr˘nírɛ˘mɛnsúrré?",
+          "english": "who is the winner in the lawsuit?"
+        }
+      ],
+      "categories": [
+        "pronoun",
+        "interrogative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "ní",
+      "headword_simple": "ni",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 129"
+      ],
+      "english": [
+        "drink",
+        "smoke"
+      ],
+      "verb_forms": {
+        "present": "âi˘níri⁓; fut. âi˘biníri⁓ (˘bun-); perf. âi˘nígorı⁓ (N. ˘níko-, ˘ního-). subj. past âi˘nísı˘ (-su˘). part. pres. níl (one) that drinks, drinker, drinking, obj. nílg(ı)˘; past níel˘ (one) that drank, drinker, drinking, obj. niélg(ı)˘. def. perf. âi˘niőskori⁓. def. perf. âi˘niédkori⁓ (-étk-). imerpat. ní! (occ. ní!), ní˘, pl. níwɛ! (níwé!)."
+      },
+      "etymology": "[cp. ON. nes id. GNT s.v.; RSN, § 129]",
+      "arabic_translation": "يشرب",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "níar⁓",
+      "headword_simple": "niar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "2215"
+      ],
+      "english": [
+        "drinking",
+        "drink",
+        "something to drink",
+        "beverage",
+        "draught"
+      ],
+      "object_form": "niárk(ı)˘, niár-, níark(ı)˘, níårk(ı)˘, níɛrk(ı)˘, -ki˘",
+      "plural_form": "níarı, níårı",
+      "usage_examples": [
+        {
+          "nubian": "áskarı˘tágan˘éssın˘niárkı˘tírır˘",
+          "english": "if (when) the soldiers come, give them (each) a drink of water."
+        }
+      ],
+      "categories": [
+        "beverages",
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "niíd",
+      "headword_simple": "niid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff."
+      ],
+      "english": [
+        "drinking"
+      ],
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "ní-an",
+      "headword_simple": "ni-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to drink",
+        "let drink"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "níwan⁓",
+          "english": "let them drink."
+        },
+        {
+          "nubian": "íngı˘tékkı˘tírı˘nían⁓",
+          "english": "give him (her, it) this to drink."
+        },
+        {
+          "nubian": "íngı˘tírgı˘tírıru˘níwan⁓",
+          "english": "give (each of) this to drink."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "ní-bǔ-",
+      "headword_simple": "ni-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 3933"
+      ],
+      "english": [
+        "be in a state or condition of having drunk"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tīn̆˘éssın˘níbūran⁓",
+          "english": "the cows have been watered."
+        }
+      ],
+      "categories": [
+        "static verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "nī-eg-ā́g-",
+      "headword_simple": "ni-eg-aag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4071ff."
+      ],
+      "english": [
+        "be about to drink"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gáhwan˘nīregā́kkori⁓",
+          "english": "I was just going to drink (the) coffee."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "nī-ɛ-dól-",
+      "headword_simple": "ni-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4022",
+        "§ 1178",
+        "§ 4027"
+      ],
+      "english": [
+        "be about to drink"
+      ],
+      "verb_forms": {
+        "present": "nīr-ɛ-dól- (-r⁰d-)"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "nīr-ɛ-ǧǔ-bǔ-",
+      "headword_simple": "nir-e-gu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 4069"
+      ],
+      "english": [
+        "be on the way (coming) to drink"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âi˘nīrɛǧǔburi⁓",
+          "english": "I am coming to drink."
+        }
+      ],
+      "categories": [
+        "static verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "nī-ɛ-mā́-",
+      "headword_simple": "ni-e-maa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4036",
+        "§ 4041"
+      ],
+      "english": [
+        "become unable to drink"
+      ],
+      "verb_forms": {
+        "present": "nīr-ɛ-mā́-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "nīr-ɛ-nóg",
+      "headword_simple": "nir-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4048ff."
+      ],
+      "english": [
+        "go to drink"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "nīr-ɛ-nóg-bǔ-",
+      "headword_simple": "nir-e-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 546",
+        "§ 4058"
+      ],
+      "english": [
+        "be on one's way (going) to drink"
+      ],
+      "verb_forms": {
+        "present": "-nóggū-"
+      },
+      "categories": [
+        "static verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "nīr-ɛ-tā́",
+      "headword_simple": "nir-e-taa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4060ff."
+      ],
+      "english": [
+        "come to drink"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âi˘bunīrɛtā́ri⁓ and âi˘nīrebutā́ri",
+          "english": "I shall come to drink."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 170
+    },
+    {
+      "headword": "nǐεd-ág-",
+      "headword_simple": "nied-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877ff.",
+        "§ 625"
+      ],
+      "english": [
+        "be in the condition of having drunk"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tíŋ˘gáhwan˘nǐεdágran",
+          "english": "they have drunk their coffee."
+        }
+      ],
+      "arabic_translation": "حالة ما بعد الشرب",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "nǐεt-tá",
+      "headword_simple": "niet-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4169ff.",
+        "§§ 4176-8",
+        "§ 5369b"
+      ],
+      "english": [
+        "come after drinking"
+      ],
+      "verb_forms": {
+        "imperative": "nǐέttal, nǐédgıta!, -έggı-."
+      },
+      "arabic_translation": "يأتي بعد الشرب",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "nǐεt-ta-nóg",
+      "headword_simple": "niet-ta-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4200",
+        "§ 4201",
+        "§ 5605"
+      ],
+      "english": [
+        "come and go after drinking"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šâıgı˘nıεbbıtanógri",
+          "english": "I’ll come and go as soon as I’ve drunk my tea."
+        },
+        {
+          "nubian": "šâıgı˘nıεggεkkonomıtanógr˘εkó",
+          "english": "(s)he said ‘as soon as I’ve drunk my tea I’ll come and go with you’."
+        }
+      ],
+      "arabic_translation": "يذهب ويأتي بعد الشرب",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "ní-kattı-",
+      "headword_simple": "ni-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093",
+        "§ 1939",
+        "§ 5704"
+      ],
+      "english": [
+        "be drunk",
+        "be drinkable"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "níkattımunun",
+          "english": "it’s undrinkable"
+        }
+      ],
+      "arabic_translation": "يُشرب",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "níkattar",
+      "headword_simple": "nikattar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "2213"
+      ],
+      "english": [
+        "being drunk"
+      ],
+      "arabic_translation": "شرب",
+      "categories": [
+        "Nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "níkattíd",
+      "headword_simple": "nikattid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff.",
+        "2266"
+      ],
+      "english": [
+        "being drunk"
+      ],
+      "categories": [
+        "Nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "nǐos-ág-",
+      "headword_simple": "nios-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3876",
+        "4180-4",
+        "§ 4185",
+        "§ 625"
+      ],
+      "english": [
+        "squat after drinking",
+        "remain sitting after drinking"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tíŋ˘gáhwan˘nioságran",
+          "english": "they sit (remain sitting) after drinking their coffee."
+        }
+      ],
+      "arabic_translation": "يجلس بعد أن شرب",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "nǐos-tέg",
+      "headword_simple": "nios-teg",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 714",
+        "§§ 4180-4",
+        "§ 4185-7"
+      ],
+      "english": [
+        "squat after drinking",
+        "remain sitting after drinking"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tíŋ˘táhwan˘niottέgran",
+          "english": "they sit (remain sitting) after drinking their coffee."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "nírε",
+      "headword_simple": "nire",
+      "pos": "pron.",
+      "english": [
+        "who?"
+      ],
+      "arabic_translation": "من؟",
+      "arabic_script": "من؟",
+      "categories": [
+        "Grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "nís",
+      "headword_simple": "nis",
+      "pos": "v.t.",
+      "english": [
+        "compress",
+        "press",
+        "squeeze",
+        "wring"
+      ],
+      "verb_forms": {
+        "present": "âı˘nís(l)rı; perf. âı˘nískori"
+      },
+      "arabic_translation": "عصر",
+      "ipa": "/nis/",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "nísar",
+      "headword_simple": "nisar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff."
+      ],
+      "english": [
+        "compression"
+      ],
+      "categories": [
+        "Nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "nísíd",
+      "headword_simple": "nisid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff."
+      ],
+      "english": [
+        "compression"
+      ],
+      "categories": [
+        "Nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "níz-bū-",
+      "headword_simple": "niz-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a compressed state",
+        "be in a squeezed condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sımsím˘nízbūn",
+          "english": "the sesame is (has been) compressed."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "nıšεd-ág-",
+      "headword_simple": "nished-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877ff."
+      ],
+      "english": [
+        "be in the situation of having compressed"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "nís-kattı-",
+      "headword_simple": "nis-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be compressed"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "nıs-ós",
+      "headword_simple": "nis-os",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3747ε'",
+        "§ 624",
+        "§ 625"
+      ],
+      "english": [
+        "squeeze out",
+        "cause to issue by compressing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "zέdkı˘sımsímırtōn˘assǎragen˘nısósran",
+          "english": "they squeeze out the oil from sesame with an oil-press."
+        },
+        {
+          "nubian": "nógorı˘kádεrtōn˘éssın˘nısósran",
+          "english": "the female slaves wring the water out of the cloth(s, clothes)."
+        }
+      ],
+      "arabic_translation": "يعصر ليستخرج",
+      "categories": [
+        "Verbs",
+        "Household"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "níb",
+      "headword_simple": "nib",
+      "pos": "v.t.",
+      "english": [
+        "roast",
+        "grill"
+      ],
+      "verb_forms": {
+        "present": "âı˘níb(l)rı, er˘níbın (-bī, -bí); perf. âı˘níbkori (˘nípk-)"
+      },
+      "arabic_translation": "شوى",
+      "ipa": "/nib/",
+      "categories": [
+        "Verbs",
+        "Food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 170
+    },
+    {
+      "headword": "níbar˘",
+      "headword_simple": "nibar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff."
+      ],
+      "english": [
+        "roasting"
+      ],
+      "arabic_translation": "شيّ",
+      "ipa": "niːbar",
+      "categories": [
+        "cooking",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "nibíd˘",
+      "headword_simple": "nibid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff.",
+        "§ 2268",
+        "§ 2462"
+      ],
+      "english": [
+        "roasted meat"
+      ],
+      "object_form": "-fdk(ı)˘, -ítk(ı)˘, -ítt(ı)˘",
+      "plural_form": "-ídi˘",
+      "arabic_translation": "لحم مشوي",
+      "ipa": "niːbiːd",
+      "categories": [
+        "cooking",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "níb˘an",
+      "headword_simple": "niban",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to roast",
+        "let roast"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúsun˘níbā˘",
+          "english": "let him (her) roast the meat."
+        }
+      ],
+      "arabic_translation": "يأمر بالشيّ",
+      "ipa": "niːban",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "níb˘bū-",
+      "headword_simple": "nibbu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a roasted state or condition"
+      ],
+      "arabic_translation": "مشوي",
+      "ipa": "niːbːuː",
+      "categories": [
+        "verbs",
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "níb˘kattī-",
+      "headword_simple": "nibkatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be roasted"
+      ],
+      "arabic_translation": "ينشوي",
+      "ipa": "niːbkattiː",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "nıbɛd˘āg-",
+      "headword_simple": "nibedag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877ff."
+      ],
+      "english": [
+        "be in the situation of having roasted"
+      ],
+      "arabic_translation": "يكون قد شوى",
+      "ipa": "nɪbɛdaːg",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "nıbíŋg˘ır",
+      "headword_simple": "nibingir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3688"
+      ],
+      "english": [
+        "cause or allow to roast"
+      ],
+      "arabic_translation": "يسمح بالشيّ",
+      "ipa": "nɪbiːŋgɪr",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "níbk˘ıdd(ı)",
+      "headword_simple": "nibkiddi",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3725"
+      ],
+      "english": [
+        "cause or allow to roast"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āı˘tékkı˘kúsun˘nípkıddırī˘",
+          "english": "I make (let) him (her) roast the meat."
+        }
+      ],
+      "arabic_translation": "يجعل يشوي",
+      "ipa": "niːbkɪdːi",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "nıbos˘kál",
+      "headword_simple": "niboskal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4180-4",
+        "§ 4185"
+      ],
+      "english": [
+        "eat after roasting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mahádāŋ˘gáŋgarɛn˘nıbokkállan˘",
+          "english": "they roast and eat ears of maize."
+        }
+      ],
+      "arabic_translation": "يأكل بعد الشيّ",
+      "ipa": "nɪboskal",
+      "categories": [
+        "cooking",
+        "food",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "nıbíd˘",
+      "headword_simple": "nibid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2462"
+      ],
+      "english": [
+        "mat made of palm-leaf fibre"
+      ],
+      "object_form": "nıbídk(ı)˘, -ítk(ı)˘, ítt(ı)˘",
+      "plural_form": "níb(ı)dı˘",
+      "usage_examples": [
+        {
+          "nubian": "éñčı˘níbdıh˘háurtırtōn˘áwıǧran˘",
+          "english": "(the) women make (the) mats out of palm-leaves."
+        }
+      ],
+      "etymology": "[RSN; § 129 cps. Eg. nbti (nbt basket GEG, p. 546) NEB† (opus contextum ex plexis palmis PLC s.v.); § 2088]",
+      "arabic_translation": "حصير",
+      "ipa": "nɪbiːd",
+      "categories": [
+        "household",
+        "crafts"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "níč!",
+      "headword_simple": "nic",
+      "pos": "imperat.",
+      "english": [
+        "sew"
+      ],
+      "arabic_translation": "خِط",
+      "ipa": "nitʃ",
+      "categories": [
+        "imperatives"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "níčč(ı)˘",
+      "headword_simple": "nicci",
+      "pos": "n.",
+      "english": [
+        "cloud"
+      ],
+      "arabic_translation": "غيمة",
+      "ipa": "nitʃːi",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "níǧ",
+      "headword_simple": "nig",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 323",
+        "§ 523",
+        "§ 939",
+        "§ 557",
+        "§ 639"
+      ],
+      "english": [
+        "sew"
+      ],
+      "verb_forms": {
+        "present": "āı˘níǧ(ı)rīn˘",
+        "perfect": "āı˘níǧkorīn˘",
+        "imperative": "níč!"
+      },
+      "arabic_translation": "خاط",
+      "ipa": "niːdʒ",
+      "categories": [
+        "verbs",
+        "crafts"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "níǧıl˘an-",
+      "headword_simple": "nigilan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3910α"
+      ],
+      "english": [
+        "become a tailor"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ám˘béledır˘éñ˘níǧmunun, óǧıǧ˘ānníǧın˘",
+          "english": "in our (my) country the woman doesn't sew, the man (habitually) sews."
+        }
+      ],
+      "arabic_translation": "يصبح خياطاً",
+      "ipa": "niːdʒɪlan",
+      "categories": [
+        "professions",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "níǧar˘",
+      "headword_simple": "nigar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff."
+      ],
+      "english": [
+        "sewing"
+      ],
+      "arabic_translation": "خياطة",
+      "ipa": "niːdʒar",
+      "categories": [
+        "crafts"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "níǧíd˘",
+      "headword_simple": "nigid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff."
+      ],
+      "english": [
+        "sewing"
+      ],
+      "arabic_translation": "خياطة",
+      "ipa": "niːdʒiːd",
+      "categories": [
+        "crafts"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    },
+    {
+      "headword": "níčč(ı)˘",
+      "headword_simple": "nicci",
+      "pos": "n.",
+      "english": [
+        "action of sewing",
+        "cloud",
+        "mist"
+      ],
+      "etymology": "[< *níčt(ı)˘ < *níǧt(ı)˘ §§ 526, 2325α, 2228]",
+      "arabic_translation": "خياطة / غيمة",
+      "ipa": "nitʃːi",
+      "categories": [
+        "crafts",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 170
+    }
+  ]
+}

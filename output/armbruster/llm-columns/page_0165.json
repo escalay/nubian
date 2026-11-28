@@ -1,0 +1,905 @@
+{
+  "page_number": 165,
+  "total_entries": 33,
+  "entries": [
+    {
+      "headword": "náddi",
+      "headword_simple": "naddi",
+      "pos": "adj.",
+      "english": [
+        "sour",
+        "bitter",
+        "brackish"
+      ],
+      "object_form": "-dıg˘",
+      "plural_form": "-dinč(ɩ)˘",
+      "usage_examples": [
+        {
+          "nubian": "lēmún˘déssɩ˘náddɩn˘",
+          "english": "an unripe lime is sour (unripe limes are sour)."
+        },
+        {
+          "nubian": "gállo˘náddɩn˘",
+          "english": "an unripe date is sour (unripe dates are sour)."
+        },
+        {
+          "nubian": "hál˘náddɩn˘",
+          "english": "the vinegar is sour."
+        },
+        {
+          "nubian": "íŋ˘gáhwa˘náddɩn, sukkárkı˘kōn˘",
+          "english": "this coffee is bitter, it has no sugar."
+        },
+        {
+          "nubian": "šāī˘náddɩn˘",
+          "english": "the tea is bitter."
+        },
+        {
+          "nubian": "kína˘náddɩn˘",
+          "english": "quinine is bitter."
+        },
+        {
+          "nubian": "ín˘éssɩ˘náddɩn, umbúdkırın˘",
+          "english": "this water is brackish, it's like salt."
+        }
+      ],
+      "arabic_translation": "حامض، مر",
+      "ipa": "/ˈnadːi/",
+      "categories": [
+        "tastes"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "nádd-an-",
+      "headword_simple": "nadd-an-",
+      "pos": "v.i.",
+      "english": [
+        "become sour"
+      ],
+      "verb_forms": {
+        "present": "nádd-an-"
+      },
+      "categories": [
+        "process"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "náddam-bū-",
+      "headword_simple": "naddam-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in a state of becoming sour",
+        "have become sour"
+      ],
+      "categories": [
+        "resultative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "naddıfé",
+      "headword_simple": "naddife",
+      "pos": "v.t.",
+      "english": [
+        "clean"
+      ],
+      "verb_forms": {
+        "present": "āī˘naddıférī˘",
+        "perfect": "āī˘naddıfégorī˘",
+        "imperative": "naddıfé!"
+      },
+      "compounds": [
+        {
+          "form": "-dufé",
+          "meaning": "variant stem form"
+        }
+      ],
+      "etymology": "[< imperf. stem of نظف id. + -ἑ]",
+      "arabic_translation": "نظّف",
+      "arabic_script": "نظف",
+      "categories": [
+        "cleaning"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "naddıférar˘",
+      "headword_simple": "naddiferar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2207",
+        "§§ 2256ff."
+      ],
+      "english": [
+        "cleaning"
+      ],
+      "compounds": [
+        {
+          "form": "naddıféríd˘",
+          "meaning": "cleaning"
+        }
+      ],
+      "categories": [
+        "cleaning"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "naddıfér-an",
+      "headword_simple": "naddifer-an",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "cause to clean",
+        "tell to clean",
+        "let clean"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "naddıfé-bū-",
+      "headword_simple": "naddife-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a cleaned state",
+        "be in a cleaned condition"
+      ],
+      "categories": [
+        "resultative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "nadíf˘",
+      "headword_simple": "nadif",
+      "pos": "adj.",
+      "english": [
+        "clean"
+      ],
+      "object_form": "-ífk(ı)˘",
+      "plural_form": "-ffí˘",
+      "etymology": "[< نظيف id.]",
+      "arabic_translation": "نظيف",
+      "arabic_script": "نظيف",
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "nadíf-an-",
+      "headword_simple": "nadif-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3910α"
+      ],
+      "english": [
+        "become clean"
+      ],
+      "categories": [
+        "process"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "nadífam-bū-",
+      "headword_simple": "nadifam-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§ 3949ff."
+      ],
+      "english": [
+        "be in state or condition of becoming clean",
+        "have become clean",
+        "be getting clean",
+        "have got clean"
+      ],
+      "categories": [
+        "resultative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "nadífk-ır",
+      "headword_simple": "nadifk-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3702"
+      ],
+      "english": [
+        "cause to be clean",
+        "cleanse"
+      ],
+      "verb_forms": {
+        "present": "āī˘nadífkıddī˘",
+        "perfect": "āī˘nadífkırkorī˘"
+      },
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "náfcε˘",
+      "headword_simple": "nafce",
+      "pos": "n.",
+      "english": [
+        "breath"
+      ],
+      "compounds": [
+        {
+          "form": "néfεs˘",
+          "meaning": "breath"
+        }
+      ],
+      "arabic_translation": "نفس",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "náfıs˘",
+      "headword_simple": "nafis",
+      "pos": "n.",
+      "english": [
+        "spirit",
+        "self"
+      ],
+      "compounds": [
+        {
+          "form": "néfıs˘",
+          "meaning": "spirit, self"
+        }
+      ],
+      "arabic_translation": "نفس",
+      "categories": [
+        "religious",
+        "philosophy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "nágın?",
+      "headword_simple": "nagin?",
+      "english": [
+        "what is there?"
+      ],
+      "etymology": "[i.e. nυ-ágın? < ní˘ágın? § 11]",
+      "categories": [
+        "query"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "nágıs˘",
+      "headword_simple": "nagis",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2757",
+        "5299-300"
+      ],
+      "english": [
+        "decreased",
+        "diminished",
+        "short",
+        "insufficient",
+        "incomplete",
+        "defective",
+        "light in measure, weight or amount"
+      ],
+      "object_form": "nāgísk(ı)˘, -kī˘",
+      "plural_form": "nāg(ı)sı˘",
+      "compounds": [
+        {
+          "form": "nágıs",
+          "meaning": "expresses minus, less"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "fákká˘nágısun˘",
+          "english": "the change is short"
+        },
+        {
+          "nubian": "εr˘āīgı˘dúngı˘nāgískı˘dέnkón?˘",
+          "english": "he gave (have given) me insufficient money"
+        },
+        {
+          "nubian": "X. wóggår˘rátul˘mıŋkóttı˘dábun? Y. tóskır˘kémsırε˘nágıs˘",
+          "english": "X. How many ratul are there in a wogga? Y. 2 3/4 (lit. in three a quarter deficient)."
+        },
+        {
+          "nubian": "X. să˘mukóttērré? Y. tóskır˘tóskırε˘nágısun˘",
+          "english": "X. What's the third? Y. 2 2/3 (lit. three 1/3 is deficient)."
+        },
+        {
+          "nubian": "X. sıntákkı˘tāgoran? Y. să˘tóskır˘tóskırε˘nágısır˘",
+          "english": "X. When did they come? Y. At 2 2/3 (o'clock)."
+        }
+      ],
+      "etymology": "[< ناقص id.]",
+      "arabic_translation": "ناقص",
+      "arabic_script": "ناقص",
+      "categories": [
+        "quantities",
+        "mathematics"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 165
+    },
+    {
+      "headword": "nāgisē (nāgsē, nāksē,)",
+      "headword_simple": "nagise",
+      "pos": "v.i.",
+      "english": [
+        "be decreased",
+        "be short"
+      ],
+      "verb_forms": {
+        "present": "ter˘nāgisēn. (nāgs-, -sē.., -sē.., -sē..); § 3631. ind. pres. ter˘nāgisēn. (nāgs-, -sēñ, -sẽn, -sẽn); perf. ter˘rgon. (nāgs-, nāks-, -gōn., -gón., -ékon., -kōn., -kón., -éhon., -hōn.)"
+      },
+      "arabic_translation": "ناقص",
+      "arabic_script": "ناقص",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 165
+    },
+    {
+      "headword": "nāgisēg-ır",
+      "headword_simple": "nagisegir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause to be decreased",
+        "allow to be decreased",
+        "decrease",
+        "diminish",
+        "render deficient"
+      ],
+      "verb_forms": {
+        "present": "āī˘nāgisēgiddi"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íccīn˘naksēgırkón. (-n˘n- < -g˘n-)",
+          "english": "(s)he (has) lessened (e.g. (has) given short measure of) the milk."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 165
+    },
+    {
+      "headword": "nāgisēgırĕd-āg-",
+      "headword_simple": "nagisegired-ag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having caused or allowed to be decreased"
+      ],
+      "verb_forms": {
+        "present": "nāgs-, nāks-; N. -ēhır-; §§ 3877 ff."
+      },
+      "usage_examples": [
+        {
+          "nubian": "án˘dúngın˘naksēgırĕdágran. (-g˘n- § 625)",
+          "english": "they have made (our) money less (e.g. they have paid me (us) short)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 165
+    },
+    {
+      "headword": "nāgisēgır-defĕ",
+      "headword_simple": "nagisegir-defe",
+      "pos": "v.t.",
+      "english": [
+        "pay short",
+        "pay insufficiently",
+        "pay incompletely",
+        "not pay in full"
+      ],
+      "verb_forms": {
+        "present": "nāgs-, etc.; § 4134"
+      },
+      "categories": [
+        "verbs",
+        "finance"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 165
+    },
+    {
+      "headword": "nāgisēgır-defĕ-dĕn",
+      "headword_simple": "nagisegir-defe-den",
+      "pos": "v.t.",
+      "english": [
+        "pay (to the speaker) insufficiently"
+      ],
+      "verb_forms": {
+        "present": "nāgs-, etc.; §§ 3996-7"
+      },
+      "usage_examples": [
+        {
+          "nubian": "árgı˘naksēgırdefēdĕnīrīkkó.",
+          "english": "(s)he did not pay (has not paid) us in full."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "finance"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 165
+    },
+    {
+      "headword": "nāgisēgır-defĕ-dĕnĕd-āg-",
+      "headword_simple": "nagisegir-defe-dened-ag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of being paid (to the speaker) insufficiently"
+      ],
+      "verb_forms": {
+        "present": "nāgs-, etc.; §§ 3877 ff."
+      },
+      "usage_examples": [
+        {
+          "nubian": "árgı˘naksēgırdefēdĕnīrĕdāgīrırın.",
+          "english": "(s)he has not paid us in full."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 165
+    },
+    {
+      "headword": "nāgisēgır-defĕ-tır",
+      "headword_simple": "nagisegir-defe-tir",
+      "pos": "v.t.",
+      "english": [
+        "pay (to other than the speaker) insufficiently"
+      ],
+      "verb_forms": {
+        "present": "nāgs-, etc.; §§ 3998-9"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tírgı˘naksēgırdefētīrīkkó.",
+          "english": "(s)he did not pay (has not paid) them in full."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 165
+    },
+    {
+      "headword": "nāgisēgır-defĕ-tīrĕd-āg-",
+      "headword_simple": "nagisegir-defe-tired-ag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having paid (to other than the speaker) insufficiently"
+      ],
+      "verb_forms": {
+        "present": "nāgs-, etc.; §§ 3877 ff."
+      },
+      "usage_examples": [
+        {
+          "nubian": "tírgı˘naksēgırdefētīrĕdāgīrırın.",
+          "english": "(s)he has not paid them in full."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 165
+    },
+    {
+      "headword": "nāgisĕng-ır",
+      "headword_simple": "nagiseng-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to be decreased",
+        "decrease",
+        "diminish",
+        "render deficient"
+      ],
+      "verb_forms": {
+        "present": "āī˘nāgisĕngiddi; āī˘nāgisĕngírkori."
+      },
+      "usage_examples": [
+        {
+          "nubian": "ówwit˘tamāmgır, tókkon˘n˘gırmĕn. (-t˘t- < -g˘t- § 707)",
+          "english": "(it) exactly two, don't let it be less."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 165
+    },
+    {
+      "headword": "˘náhad",
+      "headword_simple": "nahad",
+      "pos": "postp.",
+      "english": [
+        "as",
+        "like"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íg˘náhağ˘ģúgurın. (-ğ˘ģ- § 550)",
+          "english": "it burns like fire."
+        },
+        {
+          "nubian": "íg-nahağ˘ģūgrεgón",
+          "english": "it was a big fire, lit. it was hot like fire."
+        },
+        {
+          "nubian": "ter˘wél˘náhad˘úkkın.",
+          "english": "(s)he (lies) like a dog."
+        },
+        {
+          "nubian": "díbūl˘náhad˘ırískı˘kó",
+          "english": "it has dried like a corpse."
+        },
+        {
+          "nubian": "búngı˘wíl-nahad˘dóllī",
+          "english": "I want coffee like yesterday's, lit... like the day."
+        }
+      ],
+      "etymology": "[< Ar. نَحْت nature, disposition, cast of constitution]",
+      "arabic_script": "نحت",
+      "categories": [
+        "particle",
+        "comparison"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 165
+    },
+    {
+      "headword": "˘náhad˘",
+      "headword_simple": "nahad",
+      "pos": "postp.",
+      "english": [
+        "as"
+      ],
+      "verb_forms": {
+        "present": "-nahad˘, -at˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "búsın˘náhad˘úskur⸗",
+          "english": "set it as it was."
+        },
+        {
+          "nubian": "âı˘búsı-nahat˘tḗpkorı⸗",
+          "english": "I (have) remained as I was."
+        }
+      ],
+      "categories": [
+        "conjunctions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 165
+    },
+    {
+      "headword": "˘nahắd˘",
+      "headword_simple": "nahad",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§ 4322"
+      ],
+      "english": [
+        "like",
+        "as",
+        "as (epithet) as"
+      ],
+      "verb_forms": {
+        "present": "-át˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "wḗl˘nahắd˘āgúkkın⸗",
+          "english": "(s)he (it) is (keeps on) barking like a dog."
+        }
+      ],
+      "etymology": "[نحات < نَحَات nature, etc. = نَحْت]",
+      "arabic_translation": "nature",
+      "arabic_script": "نَحْت",
+      "categories": [
+        "prepositions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 165
+    },
+    {
+      "headword": "˘nahắd˘",
+      "headword_simple": "nahad",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§ 4323"
+      ],
+      "english": [
+        "as"
+      ],
+      "verb_forms": {
+        "present": "-át˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ter˘búsun˘nahắd˘úskur⸗",
+          "english": "set it as it was."
+        }
+      ],
+      "categories": [
+        "conjunctions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 165
+    },
+    {
+      "headword": "˘nahádk(ı)˘",
+      "headword_simple": "nahadk(i)",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§ 716",
+        "§ 574",
+        "§ 4324"
+      ],
+      "english": [
+        "like"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íg˘nahákkı˘ǧúgurın⸗",
+          "english": "it burns like fire."
+        }
+      ],
+      "categories": [
+        "prepositions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 165
+    },
+    {
+      "headword": "˘nahádk(ı)˘",
+      "headword_simple": "nahadk(i)",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§ 4325"
+      ],
+      "english": [
+        "as"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ár˘āgsu˘nahắttı˘tḗkkoru⸗",
+          "english": "we remained as we were (sitting)."
+        }
+      ],
+      "categories": [
+        "conjunctions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 165
+    },
+    {
+      "headword": "˘nahádk˘εd˘",
+      "headword_simple": "nahadked",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§§ 5858-60, 5889",
+        "§ 4326"
+      ],
+      "english": [
+        "like"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íg˘nahákkεǧ˘ǧúgurın⸗",
+          "english": "it burns like fire."
+        },
+        {
+          "nubian": "ášk˘élum˘nahákkeb˘bǒwwın⸗",
+          "english": "the Varanus lizard swims like a crocodile."
+        },
+        {
+          "nubian": "tér˘wḗl˘nahákkεk˘kōrắbkı˘ǧómın⸗",
+          "english": "(s)he (it) raises a loud cry like a dog."
+        },
+        {
+          "nubian": "wḗl˘nahắttε⸗",
+          "english": "it's like a dog."
+        }
+      ],
+      "categories": [
+        "prepositions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 165
+    },
+    {
+      "headword": "˘nahádked˘",
+      "headword_simple": "nahadked",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§§ 5858-60, 5889",
+        "§ 4327"
+      ],
+      "english": [
+        "as"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âı˘tḗkkı˘wḗtıssı˘nahákked˘ấukô⸗",
+          "english": "(s)he did (has done) as I told him (her)."
+        },
+        {
+          "nubian": "ar˘ékkı˘wḗtıssu˘nahákkḗ⸗",
+          "english": "it's as we told you."
+        }
+      ],
+      "categories": [
+        "conjunctions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 165
+    },
+    {
+      "headword": "nahár˘",
+      "headword_simple": "nahar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 6038, 6043",
+        "§ 4750",
+        "§ 4810"
+      ],
+      "english": [
+        "day"
+      ],
+      "object_form": "-ắrk(ı)˘, -kı˘",
+      "plural_form": "-árı˘",
+      "compounds": [
+        {
+          "form": "nahár˘mállεg˘",
+          "meaning": "all day, the whole day; every day."
+        },
+        {
+          "form": "ınnǒwwı˘nehár˘",
+          "meaning": "today."
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nehár˘mállεg˘ind˘ắɡkoran⸗",
+          "english": "they (have) sat here all day."
+        },
+        {
+          "nubian": "nahár˘mállεɡ˘ǧánɡi⸗",
+          "english": "fill it every day."
+        },
+        {
+          "nubian": "ınnǒwwı˘nehárro˘táɡoran⸗",
+          "english": "they came (have come) today."
+        },
+        {
+          "nubian": "ınnǒwwı˘nehárkı˘nókkoran⸗",
+          "english": "they went (have gone) today."
+        }
+      ],
+      "etymology": "[نهار .id < نَهَار]",
+      "arabic_translation": "daytime",
+      "arabic_script": "نَهَار",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 165
+    }
+  ]
+}

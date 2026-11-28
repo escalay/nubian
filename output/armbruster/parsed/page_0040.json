@@ -1,0 +1,855 @@
+{
+  "page_number": 40,
+  "total_entries": 43,
+  "entries": [
+    {
+      "headword": "-áu",
+      "headword_normalized": "au",
+      "pos": "n",
+      "grammar_refs": [
+        "§129",
+        "§2622"
+      ],
+      "english": [
+        "grandmother",
+        "ávus"
+      ],
+      "object_form": "-áuᵛ\n   \n   ,\n   \n    -áuᵛi\n   \n   ",
+      "plural_form": "-awí\n   \n   ,\n   \n    -áwí\n   \n   ",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[RSN, §129; cp. GBH, s.v.\n   \n    ᵛN\n   \n   , LSF, s.v.\n   \n    ávus\n   \n   ]",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    -áu\n   </b>\n   n.\n   <i>\n    grandmother\n   </i>\n   [RSN, §129; cp. GBH, s.v.\n   <b>\n    ᵛN\n   </b>\n   , LSF, s.v.\n   <i>\n    ávus\n   </i>\n   ]."
+    },
+    {
+      "headword": "ánnáu",
+      "headword_normalized": "annau",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "my grandmother"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    ánnáu\n   </b>\n   <i>\n    my grandmother.\n   </i>"
+    },
+    {
+      "headword": "ínnáu",
+      "headword_normalized": "innau",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "your grandmother"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    ínnáu\n   </b>\n   <i>\n    your grandmother.\n   </i>"
+    },
+    {
+      "headword": "tínnáu",
+      "headword_normalized": "tinnau",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "his (her) grandmother"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    tínnáu\n   </b>\n   <i>\n    his (her) grandmother.\n   </i>"
+    },
+    {
+      "headword": "antínnáu",
+      "headword_normalized": "antinnau",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "our grandmother"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    antínnáu\n   </b>\n   <i>\n    our grandmother.\n   </i>"
+    },
+    {
+      "headword": "intínnáu",
+      "headword_normalized": "intinnau",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "your (pl.) grandmother"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    intínnáu\n   </b>\n   <i>\n    your (pl.) grandmother.\n   </i>"
+    },
+    {
+      "headword": "tintínnáu",
+      "headword_normalized": "tintinnau",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "their grandmother"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    tintínnáu\n   </b>\n   <i>\n    their grandmother.\n   </i>"
+    },
+    {
+      "headword": "tínnáuᵛnállkori",
+      "headword_normalized": "tinnauᵛnallkori",
+      "pos": "",
+      "grammar_refs": [
+        "§625"
+      ],
+      "english": [
+        "I saw (have seen) his (her) grandmother"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    tínnáuᵛnállkori\n   </b>\n   (\n   <b>\n    -nᵛn- &lt; -gᵛn-\n   </b>\n   §625)"
+    },
+    {
+      "headword": "tínnáwinᵛnállkori",
+      "headword_normalized": "tinnawinᵛnallkori",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "I saw (have seen) his (her) grandmothers"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    tínnáwinᵛnállkori\n   </b>\n   <i>\n    I saw (have seen) his (her) grandmothers.\n   </i>"
+    },
+    {
+      "headword": "áu, áw, áu",
+      "headword_normalized": "au, aw, au",
+      "pos": "v.t",
+      "grammar_refs": [
+        "§129"
+      ],
+      "english": [
+        "do, perform",
+        "make, construct, form",
+        "work, act, behave",
+        "cook",
+        "don't do (make, etc.) it like that",
+        "don't behave like that"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {
+        "ind_pres": "aiᵛáuri\n   \n   (\n   \n    áuᵛri\n   \n   ),\n   \n    erᵛáwin\n   \n   (\n   \n    áuᵛin\n   \n   ;\n   \n    áuᵛi\n   \n   ,\n   \n    áuᵛi\n   \n   §939); fut.\n   \n    aiᵛbáuri\n   \n   ; perf.\n   \n    aiᵛáuᵛkori\n   \n   (N.\n   \n    áuᵛho-\n   \n   )",
+        "imperat": "áu!\n   \n   , pl.\n   \n    áuᵛwe!\n   \n   (\n   \n    áuᵛwé!\n   \n   )",
+        "part_pres": "áuᵛwil\n   \n   (\n   \n    áuᵛul\n   \n   ) (one)\n   \n    that does, etc., doer, etc., doing, etc.\n   \n   ; obj.\n   \n    áuᵛwilg(i)\n   \n   (\n   \n    áuᵛwilg(i)\n   \n   §1522)",
+        "part_past": "áuᵛwel\n   \n   (one)\n   \n    that did, etc., doer, etc., doing, etc.\n   \n   ; obj.\n   \n    áuᵛwélg(i)\n   \n   (\n   \n    áuᵛwélg(i)\n   \n   )"
+      },
+      "usage_examples": [],
+      "etymology": "[cp. ON.\n   \n    au\n   \n   ,\n   \n    auv\n   \n   id. GNT, s.v.; RSN, §129]",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áu, áw, áu\n   </b>\n   (a) v.t.\n   <i>\n    do, perform\n   </i>\n   ; (b) v.t.\n   <i>\n    make, construct, form\n   </i>\n   ; (c) v.i.\n   <i>\n    work, act, behave\n   </i>\n   ; (d) v.t.\n   <i>\n    cook\n   </i>\n   [cp. ON.\n   <b>\n    au\n   </b>\n   ,\n   <b>\n    auv\n   </b>\n   id. GNT, s.v.; RSN, §129]."
+    },
+    {
+      "headword": "míᵛngᵛáuᵛuri?",
+      "headword_normalized": "miᵛngᵛauᵛuri?",
+      "pos": "",
+      "grammar_refs": [
+        "§5469"
+      ],
+      "english": [
+        "what do I (shall I, am I to §5469) do? (asking for instructions)"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    míᵛngᵛáuᵛuri?\n   </b>\n   <i>\n    what do I (shall I, am I to §5469) do? (asking for instructions).\n   </i>"
+    },
+    {
+      "headword": "mínᵛáuᵛuri!",
+      "headword_normalized": "minᵛauᵛuri!",
+      "pos": "",
+      "grammar_refs": [
+        "§1122"
+      ],
+      "english": [
+        "what am I to do! (expressing perplexity), lit. how (míᵛne §1122) shall I act?"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    mínᵛáuᵛuri!\n   </b>\n   <i>\n    what am I to do! (expressing perplexity), lit. how (míᵛne §1122) shall I act?\n   </i>"
+    },
+    {
+      "headword": "bi-míᵛngᵛáuᵛuru?",
+      "headword_normalized": "bimiᵛngᵛauᵛuru?",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "what shall we do? (asking for information or instructions)"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    bi-míᵛngᵛáuᵛuru?\n   </b>\n   <i>\n    what shall we do? (asking for information or instructions).\n   </i>"
+    },
+    {
+      "headword": "bi-mínᵛáuᵛuru!",
+      "headword_normalized": "biminᵛauᵛuru!",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "what shall we do! (expressing perplexity)"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    bi-mínᵛáuᵛuru!\n   </b>\n   <i>\n    what shall we do! (expressing perplexity).\n   </i>"
+    },
+    {
+      "headword": "súᵛlegemᵛmíᵛngᵛáuᵛuran?",
+      "headword_normalized": "suᵛlegemᵛmiᵛngᵛauᵛuran?",
+      "pos": "",
+      "grammar_refs": [
+        "§600"
+      ],
+      "english": [
+        "what do they do with the pot?"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    súᵛlegemᵛmíᵛngᵛáuᵛuran?\n   </b>\n   (\n   <b>\n    -mᵛm- &lt; -dᵛm-\n   </b>\n   §600)\n   <i>\n    what do they do with the pot?\n   </i>"
+    },
+    {
+      "headword": "érᵛdúᵛngimᵛmínᵛáuᵛukon?",
+      "headword_normalized": "erᵛduᵛngimᵛminᵛauᵛukon?",
+      "pos": "",
+      "grammar_refs": [
+        "§601"
+      ],
+      "english": [
+        "what have you done with (about) the money?"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    érᵛdúᵛngimᵛmínᵛáuᵛukon?\n   </b>\n   (\n   <b>\n    -mᵛm- &lt; -gᵛm-\n   </b>\n   §601)\n   <i>\n    what have you done with (about) the money?\n   </i>"
+    },
+    {
+      "headword": "tókkonᵛtékᵛkegᵛáuᵛmen!",
+      "headword_normalized": "tokkonᵛtekᵛkegᵛauᵛmen!",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "don't do it in that way!",
+        "don't behave like that!"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    tókkonᵛtékᵛkegᵛáuᵛmen!\n   </b>\n   (a)\n   <i>\n    don't do it in that way!\n   </i>\n   ; (b)\n   <i>\n    don't behave like that!\n   </i>"
+    },
+    {
+      "headword": "tókkonᵛtékᵛkegᵛáuᵛmewwé!",
+      "headword_normalized": "tokkonᵛtekᵛkegᵛauᵛmewwe!",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "don't (pl.) do it in that way!",
+        "don't (pl.) behave like that!"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    tókkonᵛtékᵛkegᵛáuᵛmewwé!\n   </b>\n   (a)\n   <i>\n    don't (pl.) do it in that way!\n   </i>\n   ; (b)\n   <i>\n    don't (pl.) behave like that!\n   </i>"
+    },
+    {
+      "headword": "súᵛttᵛáuᵛukanᵛsérᵛén",
+      "headword_normalized": "suᵛttᵛauᵛukanᵛserᵛen",
+      "pos": "",
+      "grammar_refs": [
+        "§5449"
+      ],
+      "english": [
+        "it's (a) good (thing) to do it quickly"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    súᵛttᵛáuᵛukanᵛsérᵛén\n   </b>\n   (§5449)\n   <i>\n    it's (a) good (thing) to do it quickly.\n   </i>"
+    },
+    {
+      "headword": "náuᵛúᵛtkedᵛáuᵛuran",
+      "headword_normalized": "nauᵛuᵛtkedᵛauᵛuran",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "they do it (make it, work) with an adze"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    náuᵛúᵛtkedᵛáuᵛuran\n   </b>\n   <i>\n    they do it (make it, work) with an adze.\n   </i>"
+    },
+    {
+      "headword": "sandúᵛgᵛgégᵛáuᵛukon",
+      "headword_normalized": "sanduᵛgᵛgegᵛauᵛukon",
+      "pos": "",
+      "grammar_refs": [
+        "§547"
+      ],
+      "english": [
+        "he (has) made a chest"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    sandúᵛgᵛgégᵛáuᵛukon\n   </b>\n   (\n   <b>\n    -gᵛg- &lt; -gᵛw-\n   </b>\n   §547)\n   <i>\n    he (has) made a chest.\n   </i>"
+    },
+    {
+      "headword": "terᵛíᵛrigᵛáuᵛukon",
+      "headword_normalized": "terᵛiᵛrigᵛauᵛukon",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    terᵛíᵛrigᵛáuᵛukon\n   </b>\n   (s)he (has) made (the) rope =\n   <b>\n    íᵛrigᵛíᵛrkon\n   </b>\n   ."
+    },
+    {
+      "headword": "énᵛčᵛkálᵛgᵛáuᵛran",
+      "headword_normalized": "enᵛchᵛkalᵛgᵛauᵛran",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "the women make bread (prepare food)"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    énᵛčᵛkálᵛgᵛáuᵛran\n   </b>\n   <i>\n    the women make bread (prepare food).\n   </i>"
+    },
+    {
+      "headword": "énᵛkúᵛsugᵛáuᵛósᵛkon",
+      "headword_normalized": "enᵛkuᵛsugᵛauᵛosᵛkon",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "the woman has cooked the meat"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    énᵛkúᵛsugᵛáuᵛósᵛkon\n   </b>\n   <i>\n    the woman has cooked the meat.\n   </i>"
+    },
+    {
+      "headword": "áwar",
+      "headword_normalized": "awar",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áwar\n   </b>\n   (áwár; §§ 2200 ff.) and"
+    },
+    {
+      "headword": "áwid",
+      "headword_normalized": "awid",
+      "pos": "n",
+      "grammar_refs": [],
+      "english": [
+        "doing, deed, performance, action; making, construction, formation; working, behaviour; cooking"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áwid\n   </b>\n   (§§ 2256 ff.) n.\n   <i>\n    doing, deed, performance, action; making, construction, formation; working, behaviour; cooking.\n   </i>"
+    },
+    {
+      "headword": "áw-an",
+      "headword_normalized": "awan",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "tell to do, etc., let do, etc",
+        "gáli",
+        "gáli"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áw-an\n   </b>\n   (§§ 3890 ff.) v.t.\n   <i>\n    tell to do, etc., let do, etc.\n   </i>"
+    },
+    {
+      "headword": "áu-bü-",
+      "headword_normalized": "aubü",
+      "pos": "stat",
+      "grammar_refs": [],
+      "english": [
+        "be in a done (etc.) state or condition"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áu-bü-\n   </b>\n   (§ 3931 β) v.i. stat.\n   <i>\n    be in a done (etc.) state or condition.\n   </i>"
+    },
+    {
+      "headword": "áu-dën",
+      "headword_normalized": "audën",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "do (etc.) to (the speaker), do (etc.) for (the speaker)"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {
+        "ind_pres": "er-áu-dënın (áu-dënın; -nı-, -nı-); perf. er-áu-dënkon (áu-dënkon; -kõ-, -kõ-)",
+        "imperat": "áu-dën! (-dë!, -dë!, -dë!, -dë! § 945)",
+        "subjunctive": "past er-áu-dënsın (áu-dënsın; -sun-)"
+      },
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áu-dën\n   </b>\n   (§§ 3996-7) v.t.\n   <i>\n    do (etc.) to (the speaker), do (etc.) for (the speaker).\n   </i>"
+    },
+    {
+      "headword": "áur-eg-ág-",
+      "headword_normalized": "auregag",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "= áwedól-"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áur-eg-ág-\n   </b>\n   (§§ 4071 ff.) v.t. = áwedól-."
+    },
+    {
+      "headword": "áw-e-dól-",
+      "headword_normalized": "awedol",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áw-e-dól-\n   </b>\n   (áw\n   <sup>\n    o\n   </sup>\n   dól- § 1178; § 4022) and"
+    },
+    {
+      "headword": "áur-e-dól-",
+      "headword_normalized": "auredol",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "be about to do, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áur-e-dól-\n   </b>\n   (-r\n   <sup>\n    o\n   </sup>\n   dól-; § 4027) v.t.\n   <i>\n    be about to do, etc.\n   </i>"
+    },
+    {
+      "headword": "áur-e-ğú-bü-",
+      "headword_normalized": "aureğubü",
+      "pos": "stat",
+      "grammar_refs": [],
+      "english": [
+        "be on one's way (coming) to do, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áur-e-ğú-bü-\n   </b>\n   (§ 4069) v.t. stat.\n   <i>\n    be on one's way (coming) to do, etc.\n   </i>"
+    },
+    {
+      "headword": "áw-e-má-",
+      "headword_normalized": "awema",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áw-e-má-\n   </b>\n   (§ 4036) and"
+    },
+    {
+      "headword": "áur-e-má-",
+      "headword_normalized": "aurema",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "become unable to do, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áur-e-má-\n   </b>\n   (§ 4041) v.t.\n   <i>\n    become unable to do, etc.\n   </i>"
+    },
+    {
+      "headword": "áur-e-nóg-",
+      "headword_normalized": "aurenog",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "go to do, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áur-e-nóg-\n   </b>\n   (§§ 4048 ff.) v.t.\n   <i>\n    go to do, etc.\n   </i>"
+    },
+    {
+      "headword": "áur-e-nóg-bü-",
+      "headword_normalized": "aurenogbü",
+      "pos": "stat",
+      "grammar_refs": [],
+      "english": [
+        "be on one's way (going) to do, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áur-e-nóg-bü-\n   </b>\n   (-nóggü- § 546; § 4058) v.t. stat.\n   <i>\n    be on one's way (going) to do, etc.\n   </i>"
+    },
+    {
+      "headword": "áur-e-tá-",
+      "headword_normalized": "aureta",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "come to do, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áur-e-tá-\n   </b>\n   (§§ 4060 ff.) v.t.\n   <i>\n    come to do, etc.\n   </i>"
+    },
+    {
+      "headword": "áwed-ág-",
+      "headword_normalized": "awedag",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "be in the situation of having done, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áwed-ág-\n   </b>\n   (§ 3877) v.t.\n   <i>\n    be in the situation of having done, etc.\n   </i>"
+    },
+    {
+      "headword": "áu-ettá",
+      "headword_normalized": "auetta",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "bring after making, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {
+        "ind_pres": "áı-áu-ettári (-éttári); fut"
+      },
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áu-ettá\n   </b>\n   (áwéttä § 3855) v.t.\n   <i>\n    bring after making, etc.\n   </i>"
+    },
+    {
+      "headword": "áu-kárgıgır",
+      "headword_normalized": "aukargıgır",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "cook fully, finish cooking"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áu-kárgıgır\n   </b>\n   (-kággı-; N. -ıkr, -ıhr; § 4132) v.t.\n   <i>\n    cook fully, finish cooking.\n   </i>"
+    },
+    {
+      "headword": "áu-kattı-",
+      "headword_normalized": "aukattı",
+      "pos": "v.p",
+      "grammar_refs": [],
+      "english": [
+        "be done, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áu-kattı-\n   </b>\n   (N. áuha-; § 4093) v.p.\n   <i>\n    be done, etc.\n   </i>"
+    },
+    {
+      "headword": "áuos-étta",
+      "headword_normalized": "auosetta",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "bring after making"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 40,
+      "column": 3,
+      "source_screenshot": "screenshots/page_0040.png",
+      "raw_html": "<b>\n    áuos-étta\n   </b>\n   (áwos-; § 4203) v.t.\n   <i>\n    bring after making.\n   </i>"
+    }
+  ]
+}

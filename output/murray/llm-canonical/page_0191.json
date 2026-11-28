@@ -1,0 +1,372 @@
+{
+  "book_page_number": 143,
+  "letter_section": "R",
+  "entries": [
+    {
+      "headword": "-ir",
+      "pos": "v.suf",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-ir"
+        }
+      ],
+      "english": [
+        "intensive verbal suffix",
+        "causative verbal suffix"
+      ],
+      "variant_forms": [
+        "-d",
+        "-b"
+      ],
+      "usage_examples": [
+        "bāi-r send away",
+        "duk-ir lift",
+        "gen-d reconcile",
+        "ben-d pray",
+        "nor-d cut",
+        "tom-b break to pieces"
+      ],
+      "arabic_translation": "لاحقة تعبيرية أو مسببة",
+      "arabic_script": "لاحقة فعلية",
+      "simple_roman": "-ir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ir",
+      "pos": "n.suf",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-ir"
+        },
+        {
+          "dialect": "Mid",
+          "form": "-ar"
+        }
+      ],
+      "english": [
+        "noun-forming suffix",
+        "adjective-forming suffix"
+      ],
+      "usage_examples": [
+        "kās-ir turban",
+        "kab-ar food",
+        "nasī(r) long",
+        "nosō(r) long",
+        "gitti(r) difficult",
+        "pässā-r sun",
+        "ay-r neck",
+        "tu-r belly"
+      ],
+      "arabic_translation": "لاحقة للاشتقاق",
+      "arabic_script": "لاحقة اسمية",
+      "simple_roman": "-ir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ir",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "-ir"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-ir"
+        },
+        {
+          "dialect": "M",
+          "form": "-la"
+        },
+        {
+          "dialect": "Mid",
+          "form": "-ri"
+        }
+      ],
+      "english": [
+        "in",
+        "at",
+        "by"
+      ],
+      "variant_forms": [
+        "-irtōn",
+        "-rtōn (from)"
+      ],
+      "arabic_translation": "في، عند، بـ",
+      "arabic_script": "في",
+      "simple_roman": "-ir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ra",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-ra"
+        }
+      ],
+      "english": [
+        "in",
+        "at",
+        "by"
+      ],
+      "variant_forms": [
+        "-ratōn (from)"
+      ],
+      "arabic_translation": "في (بعد حرف الراء)",
+      "arabic_script": "في",
+      "simple_roman": "-ra",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "raar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "raar"
+        }
+      ],
+      "english": [
+        "spider"
+      ],
+      "usage_examples": [
+        "(Munz.) spider"
+      ],
+      "arabic_translation": "عنكبوت",
+      "arabic_script": "عنكبوت",
+      "ipa": "/ˈraː.ar/",
+      "simple_roman": "raar",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "raar",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "rai",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "rai"
+        }
+      ],
+      "english": [
+        "slowly"
+      ],
+      "variant_forms": [
+        "rai-gir"
+      ],
+      "usage_examples": [
+        "rai-gir slowly"
+      ],
+      "arabic_translation": "ببطء",
+      "arabic_script": "ببطء",
+      "ipa": "/ˈraɪ/",
+      "simple_roman": "rai",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "-rē",
+      "pos": "particle",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "-rē"
+        },
+        {
+          "dialect": "KD",
+          "form": "-lē"
+        },
+        {
+          "dialect": "D",
+          "form": "-dē"
+        }
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "usage_examples": [
+        "ted-dē for ter-rē is he?"
+      ],
+      "arabic_translation": "هل (أداة سؤال)",
+      "arabic_script": "أداة استفهام",
+      "simple_roman": "-ree",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-rē",
+      "pos": "n.suf",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "-rē"
+        }
+      ],
+      "english": [
+        "numerical suffix",
+        "ordinal suffix"
+      ],
+      "usage_examples": [
+        "toski-rē a third",
+        "kēmsi-rē a quarter"
+      ],
+      "arabic_translation": "لاحقة للاعداد الكسرية",
+      "arabic_script": "لاحقة عددية",
+      "simple_roman": "-ree",
+      "categories": [
+        "number",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ro",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "-ro"
+        }
+      ],
+      "english": [
+        "in",
+        "at",
+        "by"
+      ],
+      "usage_examples": [
+        "gir-ro-r on the road",
+        "esi-n gar-ro-r on the bank"
+      ],
+      "arabic_translation": "في (بعد حرف علة)",
+      "arabic_script": "في",
+      "simple_roman": "-ro",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-rogo",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-rogo"
+        }
+      ],
+      "english": [
+        "with",
+        "through"
+      ],
+      "arabic_translation": "مع، عبر، بواسطة",
+      "arabic_script": "مع",
+      "simple_roman": "-rogo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "logo",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "rúme",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "rúme"
+        },
+        {
+          "dialect": "KD",
+          "form": "urúme"
+        }
+      ],
+      "english": [
+        "black",
+        "blackness"
+      ],
+      "variant_forms": [
+        "misi-n rúme eyeball",
+        "búru rúme black girl"
+      ],
+      "arabic_translation": "أسود، سواد",
+      "arabic_script": "أسود",
+      "ipa": "/ˈru.mɛ/",
+      "simple_roman": "rume",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "beginner",
+      "root": "urúme",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "rüssi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "rüssi"
+        }
+      ],
+      "english": [
+        "rice"
+      ],
+      "arabic_translation": "أرز",
+      "arabic_script": "أرز",
+      "ipa": "/ˈrys.si/",
+      "simple_roman": "rüssi",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted the 'R' section. The letter R starts primarily with grammatical suffixes and postpositions. 'Rúme' (black) and 'Rüssi' (rice) are key vocabulary items. Diacritics were removed for the simple_roman field per instructions."
+}

@@ -1,0 +1,612 @@
+{
+  "book_page_number": 80,
+  "letter_section": "J",
+  "entries": [
+    {
+      "headword": "jákma-l",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jákma-l"
+        }
+      ],
+      "english": [
+        "given in exchange"
+      ],
+      "usage_examples": [
+        "kúmma jákma-l a story for yours"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šakam",
+          "meaning": "exchange gifts"
+        }
+      ],
+      "arabic_translation": "muqayad",
+      "arabic_script": "مُقايَض",
+      "ipa": "/ˈɟak.mal/",
+      "simple_roman": "jakmal",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "kúmma jákma-l. = A story for yours."
+    },
+    {
+      "headword": "jáku-d",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jáku-d"
+        }
+      ],
+      "english": [
+        "food",
+        "vegetables"
+      ],
+      "variant_forms": [
+        "jákud jöndo",
+        "jákud koddē-kirīd"
+      ],
+      "arabic_translation": "ta'am",
+      "arabic_script": "طعام",
+      "ipa": "/ˈɟa.kud/",
+      "simple_roman": "jakud",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jáku-d koddē-kirīd. = Pease-pudding."
+    },
+    {
+      "headword": "jákum",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "jákum"
+        }
+      ],
+      "english": [
+        "jawbone",
+        "cheek"
+      ],
+      "arabic_translation": "azm al-fakk",
+      "arabic_script": "عظم الفك",
+      "ipa": "/ˈɟa.kum/",
+      "simple_roman": "jakum",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jákum wekka kōn. = He has a jawbone."
+    },
+    {
+      "headword": "jāl",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jāl"
+        },
+        {
+          "dialect": "Dai",
+          "form": "dyal"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "jal-dü"
+        }
+      ],
+      "english": [
+        "talk loudly",
+        "chatter",
+        "call",
+        "cry"
+      ],
+      "variant_forms": [
+        "jāl-kátti",
+        "jal-átti",
+        "jal-dü",
+        "jālē-n kodulü"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "čol",
+          "meaning": "Dinka"
+        },
+        {
+          "language": "Nilotic",
+          "form": "čwol",
+          "meaning": "Nuer"
+        }
+      ],
+      "arabic_translation": "yasrukh",
+      "arabic_script": "يصرخ",
+      "ipa": "/ɟaːl/",
+      "simple_roman": "jaal",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "murtī jāl-ka-tti. = The horse-talker (chatterer)."
+    },
+    {
+      "headword": "jāma",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jāma"
+        }
+      ],
+      "english": [
+        "mosque",
+        "assembly"
+      ],
+      "variant_forms": [
+        "jam-ē",
+        "jamō-gir",
+        "jamā-d",
+        "jam-átti"
+      ],
+      "usage_examples": [
+        "AR. ǧām'a-t"
+      ],
+      "arabic_translation": "jami'",
+      "arabic_script": "جامع",
+      "simple_roman": "jaama",
+      "categories": [
+        "religion",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jāmīs",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jāmīs"
+        },
+        {
+          "dialect": "K",
+          "form": "gumāš"
+        }
+      ],
+      "english": [
+        "sail"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kumāš",
+          "meaning": "cloth"
+        }
+      ],
+      "arabic_translation": "shira'",
+      "arabic_script": "شراع",
+      "ipa": "/ɟaːˈmiːs/",
+      "simple_roman": "jaamiis",
+      "categories": [
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "jamkīye",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jamkīye"
+        }
+      ],
+      "english": [
+        "wages"
+      ],
+      "arabic_translation": "ujra",
+      "arabic_script": "أجرة",
+      "simple_roman": "jamkiiye",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jamūs",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "jamūs"
+        }
+      ],
+      "english": [
+        "water-buffalo"
+      ],
+      "variant_forms": [
+        "esi-n jamūs"
+      ],
+      "arabic_translation": "jamus",
+      "arabic_script": "جاموس",
+      "ipa": "/ɟaˈmuːs/",
+      "simple_roman": "jamuus",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "esi-n jamūs kōn. = It is a hippopotamus."
+    },
+    {
+      "headword": "jan",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jan"
+        },
+        {
+          "dialect": "ON",
+          "form": "δαν"
+        },
+        {
+          "dialect": "Dai",
+          "form": "dyan"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ding"
+        }
+      ],
+      "english": [
+        "buy",
+        "sell"
+      ],
+      "variant_forms": [
+        "jan-ös",
+        "jan-ar",
+        "jana-dumm",
+        "jan-tir"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "inyang",
+          "meaning": "Masai"
+        }
+      ],
+      "arabic_translation": "yashtari / yabi'",
+      "arabic_script": "يشتري / يبيع",
+      "ipa": "/ɟan/",
+      "simple_roman": "jan",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "er jan-ar. = You buy."
+    },
+    {
+      "headword": "jaŋg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "jaŋg"
+        },
+        {
+          "dialect": "K",
+          "form": "jágin"
+        }
+      ],
+      "english": [
+        "fill",
+        "press",
+        "tread"
+      ],
+      "variant_forms": [
+        "jaŋga-fī"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tyaŋ",
+          "meaning": "Dinka"
+        }
+      ],
+      "arabic_translation": "yamla'",
+      "arabic_script": "يملا",
+      "ipa": "/ɟaŋ/",
+      "simple_roman": "janyg",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jaŋga-fī. = It is full."
+    },
+    {
+      "headword": "jānnal",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jānnal"
+        },
+        {
+          "dialect": "K",
+          "form": "jáňal"
+        }
+      ],
+      "english": [
+        "taste"
+      ],
+      "arabic_translation": "yatadhawwaq",
+      "arabic_script": "يَتذوق",
+      "ipa": "/ˈɟaːn.nal/",
+      "simple_roman": "jaannal",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "jāb-nāl",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jarb",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jarb"
+        }
+      ],
+      "english": [
+        "bank of alluvium",
+        "drift"
+      ],
+      "variant_forms": [
+        "jarba-fī",
+        "jaram-bū"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ġarf"
+        }
+      ],
+      "arabic_translation": "jarf",
+      "arabic_script": "جرف",
+      "ipa": "/ɟarb/",
+      "simple_roman": "jarb",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "jarbáki",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jarbáki"
+        }
+      ],
+      "english": [
+        "lazy"
+      ],
+      "variant_forms": [
+        "jarbá-gatti"
+      ],
+      "arabic_translation": "kasul",
+      "arabic_script": "كسول",
+      "ipa": "/ɟarˈba.ki/",
+      "simple_roman": "jarbaki",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "járě",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "járě"
+        },
+        {
+          "dialect": "M",
+          "form": "jár-ē"
+        }
+      ],
+      "english": [
+        "a plant resembling Zizyphus",
+        "beer"
+      ],
+      "arabic_translation": "nabat al-sidr",
+      "arabic_script": "نبات السدر",
+      "ipa": "/ˈɟa.rɛ/",
+      "simple_roman": "jare",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jar-ē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jar-ē"
+        }
+      ],
+      "english": [
+        "vinegar"
+      ],
+      "arabic_translation": "khall",
+      "arabic_script": "خل",
+      "ipa": "/ɟaˈrɛː/",
+      "simple_roman": "jaree",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jau",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jau"
+        },
+        {
+          "dialect": "KD",
+          "form": "jau-r"
+        },
+        {
+          "dialect": "D",
+          "form": "jáwwu-r"
+        }
+      ],
+      "english": [
+        "wet",
+        "moisten"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "čau",
+          "meaning": "Dinka"
+        },
+        {
+          "language": "Hamitic",
+          "form": "jawe",
+          "meaning": "Bari rainy season"
+        }
+      ],
+      "arabic_translation": "yuballil",
+      "arabic_script": "يبلل",
+      "ipa": "/ɟaw/",
+      "simple_roman": "jau",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jáu",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jáu"
+        },
+        {
+          "dialect": "M",
+          "form": "jog-ē"
+        },
+        {
+          "dialect": "KD",
+          "form": "jū"
+        }
+      ],
+      "english": [
+        "mill",
+        "nether millstone"
+      ],
+      "variant_forms": [
+        "jáu-in tōd",
+        "jáu-in nid"
+      ],
+      "arabic_translation": "tahuna",
+      "arabic_script": "طاحونة",
+      "ipa": "/ˈɟaw/",
+      "simple_roman": "jau",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jau",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jau"
+        },
+        {
+          "dialect": "M",
+          "form": "jawo"
+        }
+      ],
+      "english": [
+        "sort of date"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ajwa-t"
+        }
+      ],
+      "arabic_translation": "ajwa",
+      "arabic_script": "عجوة",
+      "ipa": "/ɟaw/",
+      "simple_roman": "jau",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Entries extracted from page 80. Headwords in 'J' group including loanwords from Arabic ('jāma', 'jamūs') and native Nubian verbs ('jan', 'jaŋg'). Cross-references like 's. jáhom' for 'jákum' and 's. jog, jū' for 'jáu' were preserved in dialect forms or variants."
+}

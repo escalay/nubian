@@ -1,0 +1,597 @@
+{
+  "book_page_number": 27,
+  "letter_section": "B",
+  "entries": [
+    {
+      "headword": "boši",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "boši"
+        }
+      ],
+      "english": [
+        "western"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "غربي",
+      "arabic_script": "غربي",
+      "ipa": "/ˈbo.ʃi/",
+      "simple_roman": "boshi",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "bo-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bo-ti"
+        }
+      ],
+      "english": [
+        "run",
+        "jump"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ركض",
+      "arabic_script": "ركض",
+      "ipa": "/ˈbo.ti/",
+      "simple_roman": "bo-ti",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "bod",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bött",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bött"
+        }
+      ],
+      "english": [
+        "be flayed",
+        "flay"
+      ],
+      "variant_forms": [
+        "bött-ir",
+        "bötti-kir"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "böt",
+          "meaning": "Barea dialect"
+        }
+      ],
+      "arabic_translation": "سلخ",
+      "arabic_script": "سلخ",
+      "ipa": "/ˈbøtː/",
+      "simple_roman": "bott",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "böw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "böw"
+        }
+      ],
+      "english": [
+        "swim",
+        "bathe"
+      ],
+      "variant_forms": [
+        "böwe-kátti"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "banb",
+          "meaning": "Bilin, Agmedical dialects"
+        }
+      ],
+      "arabic_translation": "سبح",
+      "arabic_script": "سبح",
+      "ipa": "/bøw/",
+      "simple_roman": "bow",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman-ir böw-ir. = Swim in the water."
+    },
+    {
+      "headword": "bū",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bū"
+        },
+        {
+          "dialect": "M",
+          "form": "fī"
+        },
+        {
+          "dialect": "ON",
+          "form": "m"
+        }
+      ],
+      "english": [
+        "be",
+        "be present",
+        "lie",
+        "rest"
+      ],
+      "variant_forms": [
+        "kógor-bū",
+        "kógor-an-bū",
+        "bog-bū",
+        "bū-jūr"
+      ],
+      "usage_examples": [
+        "dūgu būl-lotōn kóči wēki inj-éssum = he took a little of the money that was with him",
+        "waiyi-būru-ā? = are ye well?"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "be",
+          "meaning": "Kafa"
+        },
+        {
+          "language": "Hamitic",
+          "form": "fāy",
+          "meaning": "Beja"
+        },
+        {
+          "language": "Nilotic",
+          "form": "bu",
+          "meaning": "Kunama"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ba",
+          "meaning": "Shilluk"
+        }
+      ],
+      "arabic_translation": "كان / وُجد",
+      "arabic_script": "كان",
+      "ipa": "/buː/",
+      "simple_roman": "buu",
+      "categories": [
+        "grammar",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōn-ir bū-re. = I am in the river."
+    },
+    {
+      "headword": "bubu",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bubu"
+        }
+      ],
+      "english": [
+        "dumb"
+      ],
+      "arabic_translation": "أخرس",
+      "arabic_script": "أخرس",
+      "ipa": "/ˈbu.bu/",
+      "simple_roman": "bubu",
+      "categories": [
+        "body",
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "múmud",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "būd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "būd"
+        }
+      ],
+      "english": [
+        "be out of place",
+        "dislocated",
+        "broken"
+      ],
+      "variant_forms": [
+        "būd-ir",
+        "būd-ur",
+        "būd-kir"
+      ],
+      "usage_examples": [
+        "anī būd-óssum = I have sprained my wrist"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "futu-kö",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "انخلع",
+      "arabic_script": "انخلع",
+      "ipa": "/buːd/",
+      "simple_roman": "buud",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "būd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "būd"
+        }
+      ],
+      "english": [
+        "open space",
+        "space in front of the house"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "buro",
+          "meaning": "Shilluk"
+        },
+        {
+          "language": "Nilotic",
+          "form": "a-buro",
+          "meaning": "Dinka"
+        }
+      ],
+      "arabic_translation": "ساحة / فناء",
+      "arabic_script": "ساحة",
+      "ipa": "/buːd/",
+      "simple_roman": "buud",
+      "categories": [
+        "house",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bud-úrti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "bud-úrti"
+        },
+        {
+          "dialect": "DM",
+          "form": "bud-ārti"
+        }
+      ],
+      "english": [
+        "joint",
+        "dislocation"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "fud",
+          "meaning": "Siwa (knee)"
+        }
+      ],
+      "arabic_translation": "مفصل",
+      "arabic_script": "مفصل",
+      "ipa": "/bud.ˈur.ti/",
+      "simple_roman": "bud-urti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "bud",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "budyi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "budyi"
+        },
+        {
+          "dialect": "Mid",
+          "form": "püšü"
+        }
+      ],
+      "english": [
+        "antelope"
+      ],
+      "arabic_translation": "ظبي",
+      "arabic_script": "ظبي",
+      "ipa": "/ˈbu.dji/",
+      "simple_roman": "budyi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "bugbuge",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bugbuge"
+        }
+      ],
+      "english": [
+        "barren salty ground"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bugibe",
+          "meaning": "Barea (mouldy)"
+        },
+        {
+          "language": "Central African",
+          "form": "bugu",
+          "meaning": "Kanuri (barren)"
+        }
+      ],
+      "arabic_translation": "سبخة",
+      "arabic_script": "سبخة",
+      "ipa": "/ˈbug.bu.ge/",
+      "simple_roman": "bugbuge",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bugbug-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bugbug-ē"
+        }
+      ],
+      "english": [
+        "large species of turtledove"
+      ],
+      "arabic_translation": "قمري",
+      "arabic_script": "قمري",
+      "simple_roman": "bugbug-ee",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "baḳbaḳ",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "bugl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "bugl"
+        },
+        {
+          "dialect": "Dai",
+          "form": "bol"
+        }
+      ],
+      "english": [
+        "wild beast",
+        "hyena"
+      ],
+      "variant_forms": [
+        "bugl uri",
+        "bugl tedýē",
+        "bugl širi"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wugeli",
+          "meaning": "Agmedical (fox)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "boḳuállō",
+          "meaning": "Kafa (wild dog)"
+        }
+      ],
+      "arabic_translation": "وحش / ضبع",
+      "arabic_script": "وحش",
+      "ipa": "/bugl/",
+      "simple_roman": "bugl",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "bugr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "bugr"
+        }
+      ],
+      "english": [
+        "rhinoceros"
+      ],
+      "arabic_translation": "وحيد القرن",
+      "arabic_script": "وحيد القرن",
+      "simple_roman": "bugr",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": true
+    },
+    {
+      "headword": "bulási",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bulási"
+        }
+      ],
+      "english": [
+        "bramble bush"
+      ],
+      "arabic_translation": "عليق",
+      "arabic_script": "عليق",
+      "simple_roman": "bulasi",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic/Semitic",
+      "is_archaic": false
+    },
+    {
+      "headword": "bullū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bullū"
+        }
+      ],
+      "english": [
+        "bark of the dôm palm"
+      ],
+      "arabic_translation": "لحاء النخيل",
+      "arabic_script": "لحاء",
+      "simple_roman": "bulluu",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bulū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "bulū"
+        }
+      ],
+      "english": [
+        "boat"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bapi",
+          "meaning": "Coptic"
+        }
+      ],
+      "arabic_translation": "قارب",
+      "arabic_script": "قارب",
+      "ipa": "/bu.ˈluː/",
+      "simple_roman": "buluu",
+      "categories": [
+        "tool",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bun-d",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "bun-d"
+        }
+      ],
+      "english": [
+        "clean cotton"
+      ],
+      "arabic_translation": "يندف القطن",
+      "arabic_script": "ندف القطن",
+      "ipa": "/bund/",
+      "simple_roman": "bun-d",
+      "categories": [
+        "agriculture",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 27. Includes several Dairawi and Midob forms. The headword 'bū' has significant grammatical importance as a stative marker. Diacritics such as the umlaut (ö) and long vowel (ū) were converted to simple phonetics for the simple_roman field."
+}

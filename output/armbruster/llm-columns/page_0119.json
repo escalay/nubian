@@ -1,0 +1,990 @@
+{
+  "page_number": 119,
+  "total_entries": 40,
+  "entries": [
+    {
+      "headword": "híǧǧ(ı)˘",
+      "headword_simple": "higgi",
+      "pos": "n.",
+      "english": [
+        "pilgrimage"
+      ],
+      "object_form": "híǧ(ǧ)ıg˘",
+      "etymology": "[< حجّ id.]",
+      "arabic_translation": "حج",
+      "arabic_script": "حجّ",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "híǧıl˘",
+      "headword_simple": "higil",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d",
+        "§1359"
+      ],
+      "english": [
+        "anklet"
+      ],
+      "object_form": "híǧílg(ı)˘, -gi˘",
+      "plural_form": "hí(ǧ(ı)l)ı˘",
+      "etymology": "[< حِجْل id. § 1359]",
+      "arabic_translation": "حجل",
+      "arabic_script": "حِجْل",
+      "categories": [
+        "jewelry",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "hıǧlíd˘",
+      "headword_simple": "higlid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b",
+        "§867",
+        "§2462"
+      ],
+      "english": [
+        "Balanites ægyptiaca, Del. (BSP, 88)"
+      ],
+      "object_form": "-ídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘, -ki˘, -ti˘",
+      "plural_form": "-ídı˘",
+      "etymology": "[< هِجْلِيج > هِجْليد id. § 867]",
+      "arabic_translation": "هجليج - هجليد",
+      "arabic_script": "هِجْلِيج",
+      "categories": [
+        "botany",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "hílıb˘",
+      "headword_simple": "hilib",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1359"
+      ],
+      "english": [
+        "anchor"
+      ],
+      "object_form": "hílíbk(ı)˘, -ípk(ı)˘, -ki˘",
+      "plural_form": "hílı(ı)bı˘",
+      "etymology": "[< هِلْب id. § 1359]",
+      "arabic_translation": "هلب",
+      "arabic_script": "هِلْب",
+      "categories": [
+        "nautical"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "híllε˘",
+      "headword_simple": "hille",
+      "pos": "n.",
+      "english": [
+        "village"
+      ],
+      "object_form": "-leg˘",
+      "plural_form": "-lenč(ı)˘",
+      "etymology": "[< حِلّة id.]",
+      "arabic_translation": "حلة - قرية",
+      "arabic_script": "حِلّة",
+      "categories": [
+        "places"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "hılwád˘",
+      "headword_simple": "hilwad",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2397",
+        "§2462"
+      ],
+      "english": [
+        "closet",
+        "store, for books, etc., adjoining mosque, used as Coran school",
+        "guest-room"
+      ],
+      "object_form": "-ádk(ı)˘, -átk(ı)˘, -átt(ı)˘, -ki˘, -ti˘",
+      "plural_form": "-ádı˘",
+      "etymology": "[< Sudan Ar. خَلْوَات id. pl. § 2397]",
+      "arabic_translation": "خلوات",
+      "arabic_script": "خَلْوَات",
+      "categories": [
+        "buildings",
+        "education"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "hınȃı˘",
+      "headword_simple": "hinai",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1393"
+      ],
+      "english": [
+        "what's-its-name",
+        "thingamy"
+      ],
+      "object_form": "-nȃıg(ı)˘, -gi˘",
+      "plural_form": "-ajínč(ı)˘",
+      "etymology": "[< Sudan Ar. هنَاية، هنَاي (§ 1393) id.]",
+      "arabic_translation": "هناي - هناية",
+      "arabic_script": "هناية، هنَاي",
+      "categories": [
+        "slang"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "hınné˘",
+      "headword_simple": "hinne",
+      "pos": "v.",
+      "english": [
+        "yearn"
+      ],
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "híŋıŋk(ı)",
+      "headword_simple": "hiningki",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2855"
+      ],
+      "english": [
+        "neigh",
+        "whinny"
+      ],
+      "verb_forms": {
+        "present": "ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘) ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘híŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. pres. ter˘hıŋıŋkın˘ (-ki˘, -kí˘). ind. prev. present term preserved in text as -ki˘, -kí˘). perf. ter˘híŋıŋkıgon˘ (-gōn˘, -gó˘, N. ıkon˘, -kō˘, -kó˘, -ıhon˘, -hō˘, -hó˘)."
+      },
+      "etymology": "[onom., as our words are; § 2855]",
+      "categories": [
+        "animals",
+        "sounds"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "hısȃb˘",
+      "headword_simple": "hisab",
+      "pos": "n.",
+      "english": [
+        "calculation",
+        "reckoning",
+        "account"
+      ],
+      "object_form": "-ábk(ı)˘, -ápk(ı)˘, -ki˘",
+      "plural_form": "-ábı˘",
+      "etymology": "[< حِساب id.]",
+      "arabic_translation": "حساب",
+      "arabic_script": "حِساب",
+      "categories": [
+        "math",
+        "commerce"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "hısέn˘",
+      "headword_simple": "hisen",
+      "pos": "n.",
+      "grammar_refs": [
+        "§956a"
+      ],
+      "english": [
+        "Husáin, a man’s name"
+      ],
+      "object_form": "-έng(ı)˘, -gi˘",
+      "etymology": "[< حُسَيْن id.]",
+      "arabic_translation": "حسين",
+      "arabic_script": "حُسَيْن",
+      "categories": [
+        "names"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "hısέnnart(ı)˘",
+      "headword_simple": "hisennarti",
+      "pos": "n.",
+      "english": [
+        "Husseinar̄ti (on map), an island about thirty-two miles above Ed-Dέbbah"
+      ],
+      "object_form": "-tıgı˘",
+      "etymology": "[Husáin’s Island]",
+      "categories": [
+        "places"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "hıssέ",
+      "headword_simple": "hisse",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3623"
+      ],
+      "english": [
+        "perceive (by sense)",
+        "feel",
+        "notice"
+      ],
+      "verb_forms": {
+        "present": "áı˘hıssérı˘ (ind.)"
+      },
+      "etymology": "[< حِسّ perception + -έ §3623]",
+      "arabic_translation": "حس - يشعر",
+      "arabic_script": "حِسّ",
+      "categories": [
+        "senses",
+        "cognition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "híss(ı)˘",
+      "headword_simple": "hissi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1370"
+      ],
+      "english": [
+        "sound",
+        "noise",
+        "voice"
+      ],
+      "object_form": "-sıgı˘",
+      "plural_form": "-sınč(ı)˘",
+      "etymology": "[< حِسّ id. §1370]",
+      "arabic_translation": "حس - صوت",
+      "arabic_script": "حِسّ",
+      "categories": [
+        "sounds"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 119
+    },
+    {
+      "headword": "hítım",
+      "headword_simple": "hitim",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1397",
+        "§ 1359"
+      ],
+      "english": [
+        "seal",
+        "signet",
+        "impression of seal"
+      ],
+      "object_form": "hitímg(ı)˘, -gi˘",
+      "plural_form": "hít(ı)mı˘",
+      "etymology": "[Sudan Ar. خِتِم = خَتْم id. § 1359]",
+      "arabic_translation": "ختم",
+      "arabic_script": "خِتِم",
+      "ipa": "/ˈhitim/",
+      "categories": [
+        "objects",
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hıtmé",
+      "headword_simple": "hitme",
+      "pos": "v.t.",
+      "english": [
+        "seal",
+        "affix one's seal to"
+      ],
+      "verb_forms": {
+        "present": "āî˘hıtmérı˘ (ind.)unct. pres. āî˘hıtmérı˘; perf. āî˘hıtmégori˘ (N. -έko-, -έho-). imperat. hıtmél!"
+      },
+      "etymology": "[< Sudan Ar. خَتَم seal + -έ § 3617]",
+      "arabic_translation": "ختم",
+      "arabic_script": "خَتَم",
+      "ipa": "/hitˈmɛ/",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hıtmérar˘",
+      "headword_simple": "hitmerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "2207",
+        "§§ 2256ff.",
+        "2260"
+      ],
+      "english": [
+        "sealing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hıtměríd",
+          "english": "sealing"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hıtmέr-an",
+      "headword_simple": "hitmer-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to seal",
+        "let seal"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hıtmέ-bŭ-",
+      "headword_simple": "hitme-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931 β"
+      ],
+      "english": [
+        "be in a sealed state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ǧawáb˘medébūn, hıtmέbūmunun˘",
+          "english": "the letter is signed, not sealed."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hıtmέ-kattı-",
+      "headword_simple": "hitme-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be sealed"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hítta",
+      "headword_simple": "hitta",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696 d"
+      ],
+      "english": [
+        "bit",
+        "morsel"
+      ],
+      "object_form": "-tag˘",
+      "plural_form": "-tanč(ı)˘",
+      "etymology": "[< حِتَّة id.]",
+      "arabic_translation": "قطعة",
+      "arabic_script": "حِتَّة",
+      "ipa": "/ˈhitta/",
+      "categories": [
+        "quantity"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "híz˘",
+      "headword_simple": "hiz",
+      "pos": "n.",
+      "english": [
+        "sound",
+        "noise",
+        "voice"
+      ],
+      "object_form": "hízk(ı)˘, hísk(ı)˘, -ki˘",
+      "plural_form": "-hízı˘",
+      "usage_examples": [
+        {
+          "nubian": "tín˘híz-taran˘",
+          "english": "it's their voices."
+        },
+        {
+          "nubian": "tén˘híz˘dúlun˘",
+          "english": "his (her) voice (its sound) is loud."
+        },
+        {
+          "nubian": "búnduŋ˘hískı˘gıǧírkori˘",
+          "english": "I heard the report of the (a) gun."
+        },
+        {
+          "nubian": "ín˘hískı˘gıǧırráŋı˘dólmunun˘",
+          "english": "I don't want to hear (a) your (pl.) voices; (b) this sound."
+        }
+      ],
+      "etymology": "[< حِسّ id. § 1370]",
+      "arabic_translation": "صوت",
+      "arabic_script": "حِسّ",
+      "ipa": "/hiːz/",
+      "categories": [
+        "sounds"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hızám˘",
+      "headword_simple": "hizam",
+      "pos": "n.",
+      "english": [
+        "belt",
+        "girth"
+      ],
+      "object_form": "-ámg(ı)˘, -gi˘",
+      "plural_form": "-ámı˘",
+      "verb_forms": {
+        "present": "āî˘hıtmérı˘"
+      },
+      "usage_examples": [],
+      "etymology": "[< حِزام id.]",
+      "arabic_translation": "حزام",
+      "arabic_script": "حِزام",
+      "ipa": "/hiˈzam/",
+      "categories": [
+        "clothing",
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "dégırn˘hızám˘",
+      "headword_simple": "degirn hizam",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 622"
+      ],
+      "english": [
+        "girth"
+      ],
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "káñ˘hızám˘",
+      "headword_simple": "kany hizam",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 632"
+      ],
+      "english": [
+        "horse-girth"
+      ],
+      "categories": [
+        "tools",
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hánun˘hızám˘",
+      "headword_simple": "hanun hizam",
+      "pos": "n.",
+      "english": [
+        "donkey-girth"
+      ],
+      "categories": [
+        "tools",
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hızzέ",
+      "headword_simple": "hizze",
+      "pos": "v.t.",
+      "english": [
+        "shake"
+      ],
+      "verb_forms": {
+        "present": "āî˘hızzέrı˘; perf. āî˘hızzέgori˘ (N. -έko-, -έho-). imperat. hızzέ!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ter˘āîgı˘hızzέgó",
+          "english": "(s)he (it) shook (has shaken) me"
+        },
+        {
+          "nubian": "έn˘tém˘bıtáŋgı˘hızzέgon˘",
+          "english": "the woman shook her child"
+        },
+        {
+          "nubian": "ter˘tarabέzah˘hızzέ˘",
+          "english": "(s)he (it) shakes the table"
+        }
+      ],
+      "etymology": "[< imperf. stem of هَزَّ يِهُزّ id. + -έ § 3623]",
+      "arabic_translation": "هز",
+      "arabic_script": "هَزَّ",
+      "ipa": "/hizˈzɛ/",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hızzέrar˘",
+      "headword_simple": "hizzerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "2207",
+        "§§ 2256ff.",
+        "2260"
+      ],
+      "english": [
+        "shaking"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hızzěríd",
+          "english": "shaking"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hızzέr-an",
+      "headword_simple": "hizzer-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to shake",
+        "let shake"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hızzέ-bŭ-",
+      "headword_simple": "hizze-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931 β"
+      ],
+      "english": [
+        "be in a shaken state or condition"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 119
+    },
+    {
+      "headword": "hizzēred˘ā́g-",
+      "headword_simple": "hizzeredag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having shaken"
+      ],
+      "verb_forms": {
+        "present": "hizzēred˘ā́gran"
+      },
+      "usage_examples": [
+        {
+          "nubian": "sandúgı˘dábūlgı˘hizzēred˘ā́gran",
+          "english": "they have shaken the contents of the box."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 119
+    },
+    {
+      "headword": "hizzéng˘ır",
+      "headword_simple": "hizzengir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to shake"
+      ],
+      "verb_forms": {
+        "present": "hizzéng˘ır"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘hizzéngırmen",
+          "english": "don't make (let) him (her) shake him (her, it, them § 5083)."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 119
+    },
+    {
+      "headword": "hizzé˘kattı-",
+      "headword_simple": "hizzekatti",
+      "pos": "v.p.",
+      "english": [
+        "be shaken"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 119
+    },
+    {
+      "headword": "hód",
+      "headword_simple": "hod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696d",
+        "§ 2462"
+      ],
+      "english": [
+        "depression made in the ground to hold water",
+        "pan or trough made in the ground for watering animals",
+        "plot, with edges raised to hold water, of irrigable ground"
+      ],
+      "object_form": "hódk(ı)˘, -hótk(ı)˘, hótt(ı)˘",
+      "plural_form": "hódı˘",
+      "etymology": "[ < حوض .id ]",
+      "arabic_translation": "حوض",
+      "arabic_script": "حوض",
+      "categories": [
+        "agriculture",
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 119
+    },
+    {
+      "headword": "hodā́r",
+      "headword_simple": "hodar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696b"
+      ],
+      "english": [
+        "green vegetables",
+        "greens"
+      ],
+      "object_form": "-ā́rk(ı)˘, -kı˘",
+      "plural_form": "-ā́rı˘",
+      "etymology": "[ < خضار .id ]",
+      "arabic_translation": "خضار",
+      "arabic_script": "خضار",
+      "categories": [
+        "food",
+        "plants"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 119
+    },
+    {
+      "headword": "hóhép!",
+      "headword_simple": "hohep",
+      "pos": "interj.",
+      "english": [
+        "yoho!",
+        "interjection used by sailors in hauling"
+      ],
+      "categories": [
+        "marine",
+        "interjection"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 119
+    },
+    {
+      "headword": "hóı˘hōí!",
+      "headword_simple": "hoihoi",
+      "pos": "interj.",
+      "english": [
+        "hullo!",
+        "hi!",
+        "yes!"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. wó˘mohámmεt! and Y. mohámmet!",
+          "english": "Muhámmad!"
+        },
+        {
+          "nubian": "Z. (answering to his name) hōí!",
+          "english": "yes!"
+        }
+      ],
+      "categories": [
+        "greeting",
+        "interjection"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 119
+    },
+    {
+      "headword": "hokmέ",
+      "headword_simple": "hokme",
+      "pos": "v.t.",
+      "english": [
+        "decide judicially",
+        "judge",
+        "try",
+        "pass judgment on",
+        "sentence",
+        "condemn",
+        "rule",
+        "govern"
+      ],
+      "verb_forms": {
+        "present": "ai˘hokmέrı˘",
+        "perfect": "ai˘hokmέ˘gori˘",
+        "imperative": "hokmél"
+      },
+      "usage_examples": [
+        {
+          "nubian": "írgı˘mínε˘hukmēríkkó?",
+          "english": "how did he decide your (pl.) case?"
+        },
+        {
+          "nubian": "ai˘mεnsúr˘érı",
+          "english": "I've won."
+        },
+        {
+          "nubian": "ai˘mεglúb˘érı",
+          "english": "I've lost."
+        },
+        {
+          "nubian": "gádı˘tékkı˘dıárkεh˘hukmégó",
+          "english": "the judge has condemned him to death."
+        },
+        {
+          "nubian": "mahkámă˘tírgı˘sıǧíngεd˘hokmērík˘kon",
+          "english": "the court has sentenced them to imprisonment."
+        }
+      ],
+      "etymology": "[ < حكم judgment + -έ § 3617]",
+      "arabic_translation": "حكم",
+      "arabic_script": "حكم",
+      "categories": [
+        "law",
+        "government"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 119
+    },
+    {
+      "headword": "hokūm˘kattı-",
+      "headword_simple": "hokumkatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4100"
+      ],
+      "english": [
+        "be decided judicially"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. dıárkεh˘hokómkattıgoná?",
+          "english": "was (s)he condemned to death?"
+        },
+        {
+          "nubian": "Y. wāran, sıǧíngέ",
+          "english": "no, to imprisonment."
+        }
+      ],
+      "categories": [
+        "law"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 119
+    },
+    {
+      "headword": "hókum",
+      "headword_simple": "hokum",
+      "pos": "n.",
+      "english": [
+        "judicial decision",
+        "judgment",
+        "sentence",
+        "condemnation",
+        "rule",
+        "government"
+      ],
+      "object_form": "hokúmg(ı)˘, hukúmg(ı)˘, hokómg(ı)˘, -gı˘",
+      "plural_form": "hók(u)mı˘, húk(u)mı˘, hókomı˘",
+      "compounds": [
+        {
+          "form": "sıǧín˘hókum",
+          "meaning": "sentence of imprisonment",
+          "grammar_ref": "§ 613"
+        },
+        {
+          "form": "díar˘hókum",
+          "meaning": "sentence of death",
+          "grammar_ref": "§ 848a"
+        }
+      ],
+      "etymology": "[ < حكم .id § 1364]",
+      "arabic_translation": "حكم",
+      "arabic_script": "حكم",
+      "categories": [
+        "law",
+        "government"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 119
+    }
+  ]
+}

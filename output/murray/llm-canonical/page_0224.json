@@ -1,0 +1,336 @@
+{
+  "book_page_number": 176,
+  "letter_section": "U",
+  "entries": [
+    {
+      "headword": "úlu-t",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "úlu-t"
+        },
+        {
+          "dialect": "D",
+          "form": "ulu-d"
+        }
+      ],
+      "english": [
+        "charcoal"
+      ],
+      "usage_examples": [
+        "bĕr-n úlut charcoal",
+        "kŭlu-n úlut coal"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ful-öti",
+          "meaning": "burning charcoal"
+        },
+        {
+          "language": "Hamitic",
+          "form": "furi-jö",
+          "meaning": "to smoke"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ka-ful-et",
+          "meaning": "fog"
+        },
+        {
+          "language": "Nilotic",
+          "form": "fōlo",
+          "meaning": "cloud"
+        }
+      ],
+      "arabic_translation": "fahm",
+      "arabic_script": "فحم",
+      "ipa": "/ˈu.lu.t/",
+      "simple_roman": "ulut",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "úlut-ka titta-go. = Make the charcoal big (lot)."
+    },
+    {
+      "headword": "úmbŭ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "úmbŭ"
+        },
+        {
+          "dialect": "M",
+          "form": "umbŭ"
+        }
+      ],
+      "english": [
+        "tree-trunk",
+        "bole"
+      ],
+      "usage_examples": [
+        "sŏrin-n úmbŭ bridge of the nose"
+      ],
+      "arabic_translation": "jidh' al-shajara",
+      "arabic_script": "جذع الشجرة",
+      "ipa": "/ˈum.bʊ/",
+      "simple_roman": "umbu",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "úmbŭ titta-ir. = The tree trunk is big."
+    },
+    {
+      "headword": "úmbud",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "úmbud"
+        },
+        {
+          "dialect": "M",
+          "form": "úmmut"
+        },
+        {
+          "dialect": "M",
+          "form": "imīd"
+        }
+      ],
+      "english": [
+        "salt",
+        "hail"
+      ],
+      "usage_examples": [
+        "úmbud-n esi salt with water or oil, eaten with bread"
+      ],
+      "arabic_translation": "milh",
+      "arabic_script": "ملح",
+      "ipa": "/ˈum.bud/",
+      "simple_roman": "umbud",
+      "categories": [
+        "food",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "úmbud-ka kab-ir síw. = Put salt in the food."
+    },
+    {
+      "headword": "umm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "umm"
+        },
+        {
+          "dialect": "Dai",
+          "form": "umm-é"
+        },
+        {
+          "dialect": "Dai",
+          "form": "um-é"
+        }
+      ],
+      "english": [
+        "scald",
+        "scorch",
+        "warm",
+        "sweat"
+      ],
+      "variant_forms": [
+        "umme (steam, smoke)"
+      ],
+      "arabic_translation": "salaqa",
+      "arabic_script": "سلق",
+      "ipa": "/um/",
+      "simple_roman": "umm",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "it-ga umm-i. = Scald/scorch the meat."
+    },
+    {
+      "headword": "ummat",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ummat"
+        }
+      ],
+      "english": [
+        "elephant"
+      ],
+      "arabic_translation": "fil",
+      "arabic_script": "فيل",
+      "ipa": "/ˈum.mat/",
+      "simple_roman": "ummat",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ummat titta-ir. = The elephant is big."
+    },
+    {
+      "headword": "úmmi",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "úmmi"
+        },
+        {
+          "dialect": "K",
+          "form": "úmmu-r"
+        },
+        {
+          "dialect": "M",
+          "form": "úmmi-l"
+        }
+      ],
+      "english": [
+        "entirely"
+      ],
+      "variant_forms": [
+        "úmmi-tuñi",
+        "úmmi-tan"
+      ],
+      "arabic_translation": "tamaman",
+      "arabic_script": "تماماً",
+      "ipa": "/ˈum.mi/",
+      "simple_roman": "ummi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "úmmi-la sīw-ga áman-na fóga-tan. = Don't you ever put sand in the water!"
+    },
+    {
+      "headword": "un",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "un"
+        }
+      ],
+      "english": [
+        "your (plural)"
+      ],
+      "usage_examples": [
+        "úffāb your father"
+      ],
+      "arabic_translation": "lakum",
+      "arabic_script": "لكم",
+      "ipa": "/un/",
+      "simple_roman": "un",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "u-r",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "úffāb un-na kir-ir. = Your father has come."
+    },
+    {
+      "headword": "ün",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ün"
+        },
+        {
+          "dialect": "KDM",
+          "form": "unátti"
+        }
+      ],
+      "english": [
+        "moon"
+      ],
+      "arabic_translation": "qamar",
+      "arabic_script": "قمر",
+      "ipa": "/yn/",
+      "simple_roman": "un",
+      "categories": [
+        "nature",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ün áman-ir átt-i. = The moon came out in the river (reflection)."
+    },
+    {
+      "headword": "ūn",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ūn"
+        }
+      ],
+      "english": [
+        "our"
+      ],
+      "variant_forms": [
+        "úffāb our father",
+        "úffābnéñga our paternal uncle",
+        "ūnañ our paternal aunt",
+        "ūnas our daughter",
+        "ūnagó our mother-in-law",
+        "ūnau our grandmother",
+        "ūnéčča(r) our father, brother or sister-in-law",
+        "ūnēmbes our maternal uncle",
+        "ūnēn our mother",
+        "ūnēnessi our maternal aunt",
+        "ūnéñga our brother",
+        "ūnéssi our sister",
+        "ūñgánedēn our daughter-in-law",
+        "uñgī our maternal uncle",
+        "ūnuw our grandfather"
+      ],
+      "arabic_translation": "lana",
+      "arabic_script": "لنا",
+      "ipa": "/uːn/",
+      "simple_roman": "uun",
+      "categories": [
+        "grammar",
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "ū",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "úffāb ūn-na kir-ir. = Our father has come."
+    }
+  ],
+  "extraction_notes": "Extracted terms beginning with U. Included complex genitive relationships for 'our' (ūn) and 'your' (un), as well as the Midob and Dairawi forms provided. Adjusted simple_roman according to instructions."
+}

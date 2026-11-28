@@ -1,0 +1,836 @@
+{
+  "page_number": 61,
+  "total_entries": 30,
+  "entries": [
+    {
+      "headword": "dā́-",
+      "headword_simple": "da",
+      "pos": "v.",
+      "english": [
+        "to bring",
+        "to be present",
+        "there is"
+      ],
+      "verb_forms": {
+        "imperative": "étta"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éssıg˘étta",
+          "english": "bring water."
+        },
+        {
+          "nubian": "mārıssóddḗr˘dān (§1786)",
+          "english": "there is very little."
+        },
+        {
+          "nubian": "dálg˘étta",
+          "english": "bring what there is."
+        },
+        {
+          "nubian": "dārɛlg˘étta",
+          "english": "bring what (the one that) there was."
+        },
+        {
+          "nubian": "níg˘índo˘dārɛlgı˘nálkoná?",
+          "english": "did you see the one that was here last year?"
+        },
+        {
+          "nubian": "ǧawábı˘bū́stan˘ıllár˘dārandḗ?",
+          "english": "are there (any) letters for the post?"
+        },
+        {
+          "nubian": "sākını˘dāmunan",
+          "english": "(a) the residents are absent; (b) there are no residents."
+        },
+        {
+          "nubian": "súgırtōm˘míng˘éttagon?",
+          "english": "what did you bring (have you brought) from the market?"
+        },
+        {
+          "nubian": "éttagorı˘dāmunan (§6118)",
+          "english": "I (have) brought nothing, lit. 'I (have) brought' doesn't exist."
+        },
+        {
+          "nubian": "míng˘ā́ıın?",
+          "english": "what are you doing?"
+        },
+        {
+          "nubian": "ā́ırı˘dāmunan",
+          "english": "I'm not doing anything."
+        },
+        {
+          "nubian": "hukálıı˘dāná?",
+          "english": "will (§5383) you eat something?"
+        },
+        {
+          "nubian": "dāŋkırın (§5057)",
+          "english": "there seems to be some."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "existence"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 61
+    },
+    {
+      "headword": "-dān",
+      "headword_simple": "dan",
+      "pos": "suffix",
+      "english": [
+        "both ... and"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "-dā̏, -dā˘",
+          "english": "alternative forms of the conjunction 'both...and'"
+        }
+      ],
+      "categories": [
+        "grammar",
+        "conjunctions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 61
+    },
+    {
+      "headword": "dā́r-an",
+      "headword_simple": "daaran",
+      "pos": "v.t.",
+      "english": [
+        "tell to be present",
+        "let be present"
+      ],
+      "verb_forms": {
+        "imperative": "dāranl (-rā!, -rá!)"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 61
+    },
+    {
+      "headword": "dā́-bŭ-",
+      "headword_simple": "daabu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state of existence",
+        "exist",
+        "be present",
+        "be situated"
+      ],
+      "verb_forms": {
+        "present": "āĭ˘dā́buri; dā́būl (participle pres.); dā́būn (3rd sing.); dā́būrán (3rd pl.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kibrídkı˘dólná?",
+          "english": "do you want matches?"
+        },
+        {
+          "nubian": "dán, án˘ǧḗbır˘dā́būn",
+          "english": "there are (i.e. I have) some, they are in my pocket."
+        },
+        {
+          "nubian": "sığíndo˘dā́bun",
+          "english": "(s)he is (spending his (her) time) in prison."
+        },
+        {
+          "nubian": "bánga˘korráñn˘agíllo˘dā́būgó",
+          "english": "the cricket was (actually) in the gecko's mouth."
+        },
+        {
+          "nubian": "ígır˘dā́bugõ",
+          "english": "it was (has been) in the fire."
+        },
+        {
+          "nubian": "ámbestonı˘dābugoran",
+          "english": "my brother's children were present."
+        },
+        {
+          "nubian": "hán˘ugū́goŋgı˘dābugõ",
+          "english": "the donkey was present during (§4666) the night also."
+        },
+        {
+          "nubian": "índo˘dābɛlgı˘dóllı",
+          "english": "I want (like) the one that was here."
+        },
+        {
+          "nubian": "índo˘dābugómunan",
+          "english": "they were not (have not been) here."
+        }
+      ],
+      "ipa": "/dāːbu/",
+      "categories": [
+        "verbs",
+        "existence"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 61
+    },
+    {
+      "headword": "dáll-dā-",
+      "headword_simple": "dall-da-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§578",
+        "§§3985-6"
+      ],
+      "english": [
+        "be present existing",
+        "be existing at hand",
+        "be existing",
+        "be in existence"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. dállăná? (dáldāná?)",
+          "english": "is there any (some, anything)?"
+        },
+        {
+          "nubian": "Y. dállămunun",
+          "english": "there is none (nothing)."
+        },
+        {
+          "nubian": "Z. dallămunun",
+          "english": "there is none (nothing)."
+        },
+        {
+          "nubian": "X. ténnɛ˘dállăná?",
+          "english": "is (are) there any more?"
+        },
+        {
+          "nubian": "Y. dállān",
+          "english": "there is (are)."
+        },
+        {
+          "nubian": "sériñ˘dallágın˘ġısíkki",
+          "english": "go and ask whether there is any barley."
+        },
+        {
+          "nubian": "(N.) ġawāb˘dallákın˘ısíkkıri",
+          "english": "I'll ask whether there's a letter (there are letters)."
+        }
+      ],
+      "arabic_translation": "موجود / حاضر",
+      "arabic_script": "موجود",
+      "categories": [
+        "existence"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dáng-ır",
+      "headword_simple": "dang-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause to exist",
+        "allow to exist"
+      ],
+      "arabic_translation": "أوجد / تسبب في وجود",
+      "categories": [
+        "existence"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dáb",
+      "headword_simple": "dab",
+      "pos": "v.i.",
+      "english": [
+        "disappear",
+        "vanish",
+        "become lost",
+        "get lost"
+      ],
+      "verb_forms": {
+        "present": "aî˘dáb(l)ri, ɛr˘dábın (-bĭ, -bí); subj. past aî˘dábsı (dápsı, -su). def. imperat. dábos! (dabós!, dabó!) §962; pl. dabóswɛ! (-bóswέ!, -bówwɛ! §724, -wέl, -bóssɛ! §687, -sɛ!) [perf. below].  Wait, perf. is listed below as aî˘dábkori (dápk-).  I shall combine these correctly below.  Actually, simple assignment is better manually here. Imperat: dáp! be off!, pl. dábwɛ! (dábwέ!)"
+      },
+      "etymology": "[cp. ON. ⲁⲁⲡⲡⲓ be lost GNT, s.v. Bed. dāb, dāb entfliehen RBW, s.v.]",
+      "arabic_translation": "اختفى / ضاع",
+      "arabic_script": "اختفى",
+      "categories": [
+        "motion",
+        "loss"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dábar",
+      "headword_simple": "dabar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "disappearance"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bálko!, bidábın",
+          "english": "mind!, it will get lost. (spoken of a small (slippery, etc.) object)"
+        }
+      ],
+      "arabic_translation": "اختفاء",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dabīd",
+      "headword_simple": "dabid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "disappearance"
+      ],
+      "arabic_translation": "اختفاء",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dabīd-an-dáb",
+      "headword_simple": "dabid-an-dab",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4161"
+      ],
+      "english": [
+        "disappear utterly",
+        "get quite lost",
+        "disappear for good"
+      ],
+      "verb_forms": {
+        "imperative": "dabıdandáp!"
+      },
+      "categories": [
+        "loss"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dáb-an",
+      "headword_simple": "dab-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to disappear",
+        "let disappear"
+      ],
+      "categories": [
+        "loss"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dáb-bū-",
+      "headword_simple": "dab-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a vanished or lost state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "míndo˘dábbūn?",
+          "english": "what has disappeared? (what is lost?)."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dab(l)r-ɛg-áġ-",
+      "headword_simple": "dab(l)r-eg-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be just going to disappear"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "έlum˘dabrɛġáġın",
+          "english": "the crocodile is just going to disappear."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dab-ɛ-dól-",
+      "headword_simple": "dab-e-dol-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§4022"
+      ],
+      "english": [
+        "be about to disappear"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wīlġı˘dabɛdólkori, ígkı˘nálmensugέ",
+          "english": "yesterday I nearly got lost because I did not see the fire (light)."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dab-ɛ-mắ-",
+      "headword_simple": "dab-e-ma-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4036"
+      ],
+      "english": [
+        "become unable to disappear"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dabɛd-áġ-",
+      "headword_simple": "dabed-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having disappeared"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dab-ǧú",
+      "headword_simple": "dab-gu",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε"
+      ],
+      "english": [
+        "go out of sight",
+        "go off"
+      ],
+      "verb_forms": {
+        "present": "aî˘dabǧúri"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 61
+    },
+    {
+      "headword": "dáb-ir (§3671)",
+      "headword_simple": "dab-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to disappear",
+        "get rid of",
+        "get through",
+        "waste",
+        "squander",
+        "lose"
+      ],
+      "verb_forms": {
+        "present": "âi˘dabíddi and dabírri, er˘dabírın (-ri, -ri); âi˘dabıringíddi (dábırın-giddi §1820), er˘dabıringírın (-ri, -ri); âi˘dabíngíddi (dabíngıd-di), er˘dabíngírın (-ri, -ri); âi˘dabıringíddi (dábırın-giddi §1820), er˘dabıringírın (-ri, -ri); âi˘dabíddi and dabírri, er˘dabírın (-ri, -ri); âi˘bıdabíddi (bud-, -írri); perf. âi˘dabírkori.; subj. past âi˘dabírsı (-íssi §683, -su)."
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dáb-ir",
+      "headword_simple": "dab-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to disappear",
+        "get rid of",
+        "get through",
+        "waste",
+        "squander",
+        "lose"
+      ],
+      "verb_forms": {
+        "present": "âi˘dabíddi and dabírri, er˘dabírın (-ri, -ri); âi˘bıdabíddi (bud-, -írri); perf. âi˘dabírkori.; subj. past âi˘dabírsı (-íssi §683, -su)."
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dáb-ir",
+      "headword_simple": "dab-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to disappear",
+        "get rid of",
+        "get through",
+        "waste",
+        "squander",
+        "lose"
+      ],
+      "verb_forms": {
+        "present": "âi˘dabíddi and dabírri, er˘dabírın (-ri, -ri); âi˘bıdabíddi (bud-, -írri); perf. âi˘dabírkori.; subj. past âi˘dabírsı (-íssi §683, -su)."
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dáb-ir",
+      "headword_simple": "dab-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to disappear",
+        "get rid of",
+        "get through",
+        "waste",
+        "squander",
+        "lose"
+      ],
+      "verb_forms": {
+        "present": "âi˘dabíddi, dabírri, er˘dabírın (-ri, -ri); fut. âi˘bıdabíddi (bud-, -írri); perf. âi˘dabírkori.; subj. past âi˘dabírsı (-íssi §683, -su)."
+      },
+      "categories": [
+        "verbs",
+        "causative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dáb-ir",
+      "headword_simple": "dab-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3671"
+      ],
+      "english": [
+        "cause or allow to disappear",
+        "get rid of",
+        "get through",
+        "waste",
+        "squander",
+        "lose"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘sábıd˘dábırmen (-d- d- < -g- d- §534; §5457)",
+          "english": "don't let the cats run away."
+        },
+        {
+          "nubian": "ténn˘én˘tén˘dúngı˘málled˘dabírın",
+          "english": "his wife squanders all his (her) money."
+        },
+        {
+          "nubian": "tókkon˘dúngıd˘dábırmen",
+          "english": "don't lose (etc.) the money."
+        },
+        {
+          "nubian": "án˘zummárad˘dabróskori (-d- d- < -g- d- §534; §1080)",
+          "english": "I have lost my pipe (flute)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dabıred-âg-",
+      "headword_simple": "dabired-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877",
+        "3883"
+      ],
+      "english": [
+        "be in the situation of having caused or allowed to disappear"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tín˘dúngıd˘dabıredágran",
+          "english": "they have lost (etc.) their money."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dabíng-ır",
+      "headword_simple": "dabing-ir",
+      "pos": "v.t. caus. and v.t.",
+      "grammar_refs": [
+        "§1799",
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to disappear",
+        "get rid of",
+        "get through",
+        "waste",
+        "squander",
+        "lose"
+      ],
+      "verb_forms": {
+        "present": "âi˘dabíngíddi (dabíngıd-di), er˘dabíngírın (-ri, -ri)"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dabíng-ır",
+      "headword_simple": "dabing-ir",
+      "pos": "v.t. caus. and v.t.",
+      "english": [
+        "cause or allow to disappear",
+        "get rid of",
+        "get through",
+        "waste",
+        "squander",
+        "lose"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘dúngıd˘dabíngírmen",
+          "english": "don't lose (etc.) the money."
+        },
+        {
+          "nubian": "sábkı˘tókkon˘dabíngírmen",
+          "english": "don't let the cat(s) run away."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dabıring-ır",
+      "headword_simple": "dabiring-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§1799",
+        "§3691"
+      ],
+      "english": [
+        "cause or allow to get rid of"
+      ],
+      "verb_forms": {
+        "present": "âi˘dabıringíddi (dábırın-giddi §1820), er˘dabıringírın (-ri, -ri)"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dabıring-ır",
+      "headword_simple": "dabiring-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to get rid of"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘tékkı˘dúngıd˘dabıringírmen",
+          "english": "don't let him (her) waste (etc.) the money."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dabos-tá",
+      "headword_simple": "dabos-ta",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§714",
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "come (back) after disappearing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ír˘nógsun˘egéttır˘jóm˘méd˘dabotáğó (-m- m- < -m- w- §603, -d- d- < -g- d- §534)",
+          "english": "soon after you (pl.) went away (s)he disappeared for one day and then returned."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dábba",
+      "headword_simple": "dabba",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1389"
+      ],
+      "english": [
+        "Debba (on map)",
+        "Ed-Débba",
+        "a station on the left bank of the Nile about 46 miles south-east of Hándag"
+      ],
+      "object_form": "-bag",
+      "usage_examples": [],
+      "arabic_translation": "the sandy hill",
+      "arabic_script": "الدَّبّة",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 61
+    },
+    {
+      "headword": "dabbúra",
+      "headword_simple": "dabbura",
+      "pos": "n.",
+      "english": [
+        "star (badge of rank)"
+      ],
+      "object_form": "-rag",
+      "plural_form": "-ranč(ı)",
+      "usage_examples": [
+        {
+          "nubian": "dabbúra˘tóskık˘kó",
+          "english": "he (it) has three stars."
+        }
+      ],
+      "etymology": "[ < Sudan Ar. دبورة id. ]",
+      "arabic_script": "دبورة",
+      "categories": [
+        "military",
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 61
+    }
+  ]
+}

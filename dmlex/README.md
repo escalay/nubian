@@ -8,8 +8,8 @@ The 500 Habbob proverbs are the only entries exported to DMLex so far. For the o
 |---|---|
 | `output/corpus/unified_corpus.json` | All five books: 14,140 source records, including the 500 proverbs. For a future word export, start here and keep each record's ID. |
 | `output/corpus/canonical_words.json` | Proposed matches *between* books: 279 groups built from 639 source records. The matcher labels 220 confirmed and 59 probable. This is neither the full dictionary nor a human-reviewed gold set. |
-| `output/proverbs/proverbs_parsed.json` | Source for the proverb export. Look up an ID here for the original script, transliteration and book page. This file is local, not tracked by Git. |
-| `output/proverbs/proverbs_dmlex.json` | Generated Nobiin–English dictionary. Also local. Its 500 entries are the same proverbs counted in the unified corpus. |
+| `output/proverbs/proverbs_parsed.json` | Source for the proverb export. Look up an ID here for the original script, transliteration and book page. |
+| `output/proverbs/proverbs_dmlex.json` | Generated Nobiin–English dictionary. Its 500 entries are the same proverbs counted in the unified corpus. |
 
 ## How a proverb becomes a dictionary entry
 
@@ -26,7 +26,7 @@ uv run dmlex/proverbs.py --check       # validate the existing file without rewr
 uv run --no-project --with jsonschema==4.26.0 python -m unittest discover -s dmlex/tests
 ```
 
-Readiness uses only Python and the tracked unified corpus. The proverb commands need the local parsed collection and Python 3.10+; `uv` supplies the pinned validator dependency. If the parsed file is absent, the full-corpus proverb test skips. If it is present, generate the export before running the tests. No command here runs OCR or requires an API key.
+Readiness uses only Python and the tracked unified corpus. The proverb commands need Python 3.10+; `uv` supplies the pinned validator dependency. No command here runs OCR or requires an API key.
 
 ## Progress and remaining decisions
 

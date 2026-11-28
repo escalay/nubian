@@ -1,0 +1,614 @@
+{
+  "book_page_number": 90,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kalíssi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kalíssi"
+        }
+      ],
+      "english": [
+        "child",
+        "donkey foal",
+        "brat"
+      ],
+      "usage_examples": [
+        "kaj-in kalíssi donkey foal",
+        "jinn-in kalíssi devil's brat"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gúláša",
+          "meaning": "child"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kalúša",
+          "meaning": "child"
+        }
+      ],
+      "arabic_translation": "طفل",
+      "arabic_script": "طفل",
+      "ipa": "/kaˈlisːi/",
+      "simple_roman": "kalissi",
+      "categories": [
+        "family",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kaj-in kalíssi ur-ir dāf-i. = The donkey's foal is in the field."
+    },
+    {
+      "headword": "káll",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "káll"
+        },
+        {
+          "dialect": "M",
+          "form": "kal"
+        }
+      ],
+      "english": [
+        "remove",
+        "push aside",
+        "sweep away"
+      ],
+      "variant_forms": [
+        "kalle-dī",
+        "es-kal-ē"
+      ],
+      "arabic_translation": "إزالة",
+      "arabic_script": "إزالة",
+      "ipa": "/ˈkalː/",
+      "simple_roman": "kall",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tarka káll! = Sweep the floor!"
+    },
+    {
+      "headword": "kallě",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kallě"
+        },
+        {
+          "dialect": "M",
+          "form": "kallē"
+        }
+      ],
+      "english": [
+        "sheep's droppings"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kilile-n",
+          "meaning": "droppings"
+        }
+      ],
+      "arabic_translation": "بعر الغنم",
+      "arabic_script": "بعر الغنم",
+      "ipa": "/ˈkalːɛ/",
+      "simple_roman": "kalle",
+      "categories": [
+        "animal",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kallě tōr-ir dīb-ē. = There are sheep droppings in the yard."
+    },
+    {
+      "headword": "kál-o",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kál-o"
+        },
+        {
+          "dialect": "K",
+          "form": "kál-um"
+        },
+        {
+          "dialect": "D",
+          "form": "kál-im"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "gal-ěno"
+        }
+      ],
+      "english": [
+        "north"
+      ],
+      "arabic_translation": "شمال",
+      "arabic_script": "شمال",
+      "ipa": "/ˈkal.o/",
+      "simple_roman": "kalo",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kál-o-lo āy kōn-ir. = I am going north."
+    },
+    {
+      "headword": "kālo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kālo"
+        }
+      ],
+      "english": [
+        "bearings of the horizontal wheel of a water-wheel"
+      ],
+      "arabic_translation": "محامل الساقية",
+      "arabic_script": "محامل الساقية",
+      "simple_roman": "kaalo",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kal-to",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kal-to"
+        }
+      ],
+      "english": [
+        "tree",
+        "Dobera glabra"
+      ],
+      "arabic_translation": "شجرة",
+      "arabic_script": "شجرة",
+      "ipa": "/ˈkal.to/",
+      "simple_roman": "kalto",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kām",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kām"
+        },
+        {
+          "dialect": "KD",
+          "form": "káml-ī",
+          "plural": "káml-ī"
+        },
+        {
+          "dialect": "M",
+          "form": "kamrī",
+          "plural": "kamrī"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kamle"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kála"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kamla"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "kamal"
+        }
+      ],
+      "english": [
+        "camel",
+        "shaduf beam",
+        "camel dung"
+      ],
+      "usage_examples": [
+        "kiye-n kām beam of a 'shadúf'",
+        "kam-karō camel-dung"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "gamal",
+          "meaning": "camel"
+        },
+        {
+          "language": "Arabic",
+          "form": "ǧamal",
+          "meaning": "camel"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kām",
+          "meaning": "camel"
+        }
+      ],
+      "arabic_translation": "جمل",
+      "arabic_script": "جمل",
+      "ipa": "/ˈkaːm/",
+      "simple_roman": "kaam",
+      "categories": [
+        "animal",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Semitic",
+      "is_archaic": false,
+      "example_sentence": "kām el-fí-ir bād-i. = The camel is running in the desert."
+    },
+    {
+      "headword": "kambur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kambur"
+        }
+      ],
+      "english": [
+        "drum"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "kábar",
+          "meaning": "drum"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kabúr",
+          "meaning": "drum"
+        }
+      ],
+      "arabic_translation": "طبل",
+      "arabic_script": "طبل",
+      "ipa": "/ˈkam.bur/",
+      "simple_roman": "kambur",
+      "categories": [
+        "music"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "kambur-ki jōm! = Beat the drum!"
+    },
+    {
+      "headword": "kām",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kām"
+        }
+      ],
+      "english": [
+        "mud-brick shelter for chickens"
+      ],
+      "arabic_translation": "قفص دجاج",
+      "arabic_script": "قفص طوب للدجاج",
+      "ipa": "/ˈkaːm/",
+      "simple_roman": "kaam",
+      "categories": [
+        "house",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kām tōr-ir bū-i. = The chicken shelter is in the yard."
+    },
+    {
+      "headword": "kame",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kame"
+        },
+        {
+          "dialect": "M",
+          "form": "kam-ē"
+        }
+      ],
+      "english": [
+        "food"
+      ],
+      "arabic_translation": "طعام",
+      "arabic_script": "طعام",
+      "ipa": "/ˈka.mɛ/",
+      "simple_roman": "kame",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "root": "kăb",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kame-ki tē-rē! = Give me the food!"
+    },
+    {
+      "headword": "kámis",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kámis"
+        },
+        {
+          "dialect": "M",
+          "form": "kámis-dib"
+        }
+      ],
+      "english": [
+        "the day before yesterday"
+      ],
+      "usage_examples": [
+        "kámiska day before yesterday (acc.)",
+        "kámis-n auel-ka day before the day before yesterday"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ams",
+          "meaning": "yesterday"
+        }
+      ],
+      "arabic_translation": "أول أمس",
+      "arabic_script": "أول أمس",
+      "ipa": "/ˈka.mis/",
+      "simple_roman": "kamis",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kámiska tarka tá-rē. = He came here the day before yesterday."
+    },
+    {
+      "headword": "-kan",
+      "pos": "gram",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "-kan"
+        }
+      ],
+      "english": [
+        "if",
+        "conditional suffix"
+      ],
+      "arabic_translation": "إذا",
+      "arabic_script": "إذا",
+      "ipa": "/kan/",
+      "simple_roman": "kan",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fāla-kī-kan, f-ušē-ri. = If he comes, I will beat it."
+    },
+    {
+      "headword": "kānari",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kānari"
+        }
+      ],
+      "english": [
+        "neighbour"
+      ],
+      "arabic_translation": "جار",
+      "arabic_script": "جار",
+      "ipa": "/ˈkaː.na.ri/",
+      "simple_roman": "kaanari",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "kā + ari",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ankānari tar-i. = My neighbour is coming."
+    },
+    {
+      "headword": "kand",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kand"
+        },
+        {
+          "dialect": "DM",
+          "form": "kant"
+        }
+      ],
+      "english": [
+        "wrap",
+        "wind",
+        "clothe oneself"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "kadana",
+          "meaning": "wrap"
+        }
+      ],
+      "arabic_translation": "يلف",
+      "arabic_script": "يلف",
+      "ipa": "/ˈkand/",
+      "simple_roman": "kand",
+      "categories": [
+        "action",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tarka kandi-re. = I clothe myself."
+    },
+    {
+      "headword": "kandi",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "kandi"
+        }
+      ],
+      "english": [
+        "above"
+      ],
+      "arabic_translation": "فوق",
+      "arabic_script": "فوق",
+      "ipa": "/ˈkan.di/",
+      "simple_roman": "kandi",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kandi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kandi"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "gonde"
+        }
+      ],
+      "english": [
+        "knife",
+        "sword"
+      ],
+      "usage_examples": [
+        "kandi dūl sword",
+        "kandi dawūr sword"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kand",
+          "meaning": "cut"
+        }
+      ],
+      "arabic_translation": "سكين",
+      "arabic_script": "سكين",
+      "ipa": "/ˈkan.di/",
+      "simple_roman": "kandi",
+      "categories": [
+        "tool",
+        "military"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kandi-ki dēn! = Give me the knife!"
+    },
+    {
+      "headword": "kan-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kan-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "kar-ē"
+        }
+      ],
+      "english": [
+        "gift to a bride"
+      ],
+      "arabic_translation": "مهر",
+      "arabic_script": "مهر",
+      "ipa": "/kaˈneː/",
+      "simple_roman": "kanee",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kan-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kan-ē"
+        }
+      ],
+      "english": [
+        "pencil with which collyrium is put on"
+      ],
+      "arabic_translation": "مرود",
+      "arabic_script": "مرود",
+      "ipa": "/kaˈneː/",
+      "simple_roman": "kanee",
+      "categories": [
+        "tool",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted multiple distinct entries for 'kām' and 'kan-ē' as they have different semantic definitions and origins. Reconciled Kordofan and Midob forms where provided. Linked 'kandi' to military/tool categories."
+}

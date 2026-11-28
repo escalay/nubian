@@ -1,0 +1,986 @@
+{
+  "page_number": 129,
+  "total_entries": 37,
+  "entries": [
+    {
+      "headword": "ısáikottēg˘...?",
+      "headword_simple": "isaikotteg",
+      "pos": "adj.",
+      "english": [
+        "how many?",
+        "how much?"
+      ],
+      "object_form": "ısáikottēg˘...?, ısáikottég...",
+      "verb_forms": {
+        "present": "ısáikottēr˘dān"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ógıg˘ısáikottēr˘tágon?",
+          "english": "and how many men came?"
+        },
+        {
+          "nubian": "ógıg˘ısáikottēr˘tágoran?",
+          "english": "and how many men (have) come?"
+        },
+        {
+          "nubian": "ter˘dúng˘ısáikottēd˘dólın?",
+          "english": "how much money does (s)he want?"
+        },
+        {
+          "nubian": "dúng˘ısáikottēr˘dān?",
+          "english": "and how much money is there?"
+        },
+        {
+          "nubian": "dúng˘ısáikottēr˘dábun?",
+          "english": "how much money is there?"
+        }
+      ],
+      "arabic_translation": "kam",
+      "arabic_script": "كم",
+      "categories": [
+        "interrogative",
+        "relative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 129
+    },
+    {
+      "headword": "ısái-r˘...?",
+      "headword_simple": "isai-r",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§§ 4450"
+      ],
+      "english": [
+        "where?",
+        "on which?",
+        "at what?",
+        "where to?",
+        "whither?",
+        "into what?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kıtáb˘ısáir˘bún?",
+          "english": "where is the book?"
+        },
+        {
+          "nubian": "sálum˘ısáir˘nókkó?",
+          "english": "where did Salum go?"
+        },
+        {
+          "nubian": "ter˘dúngıg˘ısáir˘uskursíngı˘nál?",
+          "english": "where (s)he put the money."
+        }
+      ],
+      "arabic_translation": "ayna",
+      "arabic_script": "أين",
+      "categories": [
+        "interrogative",
+        "direction",
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 129
+    },
+    {
+      "headword": "ısáiré?",
+      "headword_simple": "isairé",
+      "pos": "interrogative",
+      "grammar_refs": [
+        "§§ 4251",
+        "§ 1007"
+      ],
+      "english": [
+        "where is?",
+        "where are (sg. and pl.)?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. ısáiré?",
+          "english": "where is (s)he (it)?"
+        },
+        {
+          "nubian": "Y. índó˘",
+          "english": "(s)he (it) is here"
+        },
+        {
+          "nubian": "ir˘ısáiré?",
+          "english": "where are you (pl.)?"
+        },
+        {
+          "nubian": "esmán˘ısáiré?",
+          "english": "where's Othman?"
+        }
+      ],
+      "etymology": "[< ısáir˘ + -ré? (*-dé?) § 1007]",
+      "arabic_translation": "ayna yakun?",
+      "arabic_script": "أين يكون؟",
+      "categories": [
+        "interrogative",
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 129
+    },
+    {
+      "headword": "ısái-r-tōn˘...?",
+      "headword_simple": "isai-r-ton",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§ 939",
+        "§ 4454"
+      ],
+      "english": [
+        "from where?",
+        "whence?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sáirtōn˘tágoran?",
+          "english": "where did (have) they come from?"
+        },
+        {
+          "nubian": "ín˘ısáirtōndé?",
+          "english": "where is this from?"
+        }
+      ],
+      "arabic_translation": "min ayna",
+      "arabic_script": "من أين",
+      "categories": [
+        "interrogative",
+        "origin"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 129
+    },
+    {
+      "headword": "sándi?",
+      "headword_simple": "sandi",
+      "pos": "v.",
+      "english": [
+        "where shall I go?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sándi?",
+          "english": "where shall I go?"
+        }
+      ],
+      "categories": [
+        "interrogative",
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 129
+    },
+    {
+      "headword": "sándı",
+      "headword_simple": "sandi",
+      "pos": "v.",
+      "english": [
+        "be afraid",
+        "fear"
+      ],
+      "arabic_translation": "khafa",
+      "arabic_script": "خاف",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 129
+    },
+    {
+      "headword": "santád˘...?",
+      "headword_simple": "santad",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§ 1075",
+        "§ 469",
+        "§ 967",
+        "§ 4439"
+      ],
+      "english": [
+        "when?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kā́g˘ékk˘ısıntád˘áččıgό?",
+          "english": "when did the snake bite you?"
+        }
+      ],
+      "etymology": "[< *ısáin-tád ... ? (at the time of what?); s.v.v. ısái ... ?, § 4439]",
+      "arabic_translation": "mata",
+      "arabic_script": "متى",
+      "categories": [
+        "interrogative",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 129
+    },
+    {
+      "headword": "santág˘...?",
+      "headword_simple": "santag",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§ 469",
+        "§ 4658",
+        "§ 4679",
+        "§ 5083"
+      ],
+      "english": [
+        "when?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "santán˘nállan?",
+          "english": "when do they see him (her, it, them)?"
+        },
+        {
+          "nubian": "esmán˘álıg˘ısantán˘nálkon?",
+          "english": "when did Othman see Ali?"
+        },
+        {
+          "nubian": "santáb˘bunállı?",
+          "english": "when shall I see him (her, it, them)?"
+        },
+        {
+          "nubian": "sıntáb˘bıtáran?",
+          "english": "when will they come?"
+        },
+        {
+          "nubian": "santát˘tāhorā?",
+          "english": "when wilt thou come?"
+        },
+        {
+          "nubian": "er˘sıntám˘bókkon˘índ˘ágın?",
+          "english": "for how long will you be here? when are you here?"
+        },
+        {
+          "nubian": "er˘santám˘mόŋkon˘índ˘ágın?",
+          "english": "for how long will you be here? when are you here?"
+        }
+      ],
+      "etymology": "[< *ısáin-tá... at the coming of what? (§§ 4658, 4679); perhaps a back formation from ısantákk(ı) ... ?]",
+      "arabic_translation": "mata",
+      "arabic_script": "متى",
+      "categories": [
+        "interrogative",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 129
+    },
+    {
+      "headword": "isantág˘k(i)˘...?",
+      "headword_simple": "isantagki",
+      "pos": "adv.",
+      "english": [
+        "when?"
+      ],
+      "verb_forms": {
+        "present": "isantág˘k(i)˘...?"
+      },
+      "usage_examples": [
+        {
+          "nubian": "esmán˘álig˘isantákki˘nálkon?",
+          "english": "when did Othman see Ali?"
+        },
+        {
+          "nubian": "santákki˘nállan?",
+          "english": "when do they see (her, it, them)?"
+        },
+        {
+          "nubian": "santákki˘bunálli?",
+          "english": "when shall I see (her, it, them)?"
+        }
+      ],
+      "arabic_translation": "متى؟",
+      "ipa": "/isantagki/",
+      "categories": [
+        "Time",
+        "Interrogative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "*isɛ˘...?",
+      "headword_simple": "ise",
+      "pos": "proclitic",
+      "english": [
+        "what?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "ماذا؟",
+      "ipa": "/isɛ/",
+      "categories": [
+        "Interrogative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "is˘v.?",
+      "headword_simple": "isu",
+      "pos": "adv.",
+      "english": [
+        "where...?",
+        "whither...?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ɛr˘is˘ánin?",
+          "english": "where are you going to?"
+        },
+        {
+          "nubian": "is˘áŋkon?",
+          "english": "where did you go to?"
+        }
+      ],
+      "arabic_translation": "إلى أين؟",
+      "ipa": "/isu/",
+      "categories": [
+        "Location",
+        "Interrogative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "is˘án-?",
+      "headword_simple": "isan",
+      "pos": "v.i.",
+      "english": [
+        "go (to) where?",
+        "go to?"
+      ],
+      "verb_forms": {
+        "present": "âi˘isándi?, ɛr˘isánin?, -ní?"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ɛr˘isánin?",
+          "english": "where are you going to?"
+        },
+        {
+          "nubian": "tír˘isansáng˘âi˘uñúmmunun˘",
+          "english": "I don't know where they went (have gone) to."
+        }
+      ],
+      "arabic_translation": "يذهب إلى أين؟",
+      "ipa": "/isan/",
+      "categories": [
+        "Motion",
+        "Interrogative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "isám˘bū-?",
+      "headword_simple": "isambuu",
+      "pos": "stat.",
+      "english": [
+        "be going where?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "âi˘isámbūri?",
+          "english": "where am I going to?"
+        },
+        {
+          "nubian": "ɛr˘isámbūn?",
+          "english": "where are you going to?"
+        }
+      ],
+      "arabic_translation": "ذاهباً إلى أين؟",
+      "ipa": "/isambuː/",
+      "categories": [
+        "Motion",
+        "Interrogative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "isέ?",
+      "headword_simple": "ise",
+      "pos": "locative",
+      "english": [
+        "where are?",
+        "where?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "έr˘sέ?",
+          "english": "where are you?"
+        },
+        {
+          "nubian": "esmán˘isέ?",
+          "english": "where is Othman?"
+        },
+        {
+          "nubian": "tír˘sέ?",
+          "english": "where are they?"
+        }
+      ],
+      "arabic_translation": "أين؟",
+      "ipa": "/isɛ/",
+      "categories": [
+        "Location",
+        "Interrogative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "isís˘",
+      "headword_simple": "isis",
+      "pos": "n.",
+      "english": [
+        "whistle",
+        "whistling",
+        "piping",
+        "song"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "káwırtɛ˘isíski˘ğómin˘",
+          "english": "the birds sing"
+        }
+      ],
+      "arabic_translation": "صفير شجي",
+      "ipa": "/isis/",
+      "categories": [
+        "Sound",
+        "Birds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "isíkk(i)",
+      "headword_simple": "isikki",
+      "pos": "v.t.",
+      "english": [
+        "ask",
+        "ask of",
+        "ask for"
+      ],
+      "verb_forms": {
+        "present": "âi˘isíkkiri"
+      },
+      "arabic_translation": "يسأل",
+      "ipa": "/isikki/",
+      "categories": [
+        "Communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "isín˘",
+      "headword_simple": "isin",
+      "pos": "n.",
+      "english": [
+        "clarified butter"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "désk˘ígır˘kağğígıddam˘bádır˘ kağ˘gérán˘ after they have cooked butter they call it isín.",
+          "english": "after they have cooked (liquid) butter on the fire they call it isín."
+        }
+      ],
+      "arabic_translation": "سمن",
+      "ipa": "/isin/",
+      "categories": [
+        "Food",
+        "Cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "ísk(i)",
+      "headword_simple": "iski",
+      "pos": "v.t.",
+      "english": [
+        "be able to"
+      ],
+      "verb_forms": {
+        "present": "âi˘isíkkiri"
+      },
+      "arabic_translation": "يستطيع",
+      "ipa": "/iski/",
+      "categories": [
+        "Ability"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "iskı-kál-",
+      "headword_simple": "iskikal",
+      "pos": "compound",
+      "english": [
+        "be able to eat"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "يستطيع الأكل",
+      "ipa": "/iskikal/",
+      "categories": [
+        "Ability",
+        "Eating"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "ískıdɛ˘",
+      "headword_simple": "iskide",
+      "pos": "n.",
+      "english": [
+        "catarrh of nose or throat",
+        "cold in the head"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "زكام",
+      "ipa": "/iskidɛ/",
+      "categories": [
+        "Health",
+        "Sickness"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 129
+    },
+    {
+      "headword": "ískŏd",
+      "headword_simple": "iskod",
+      "pos": "card. num.",
+      "english": [
+        "nine"
+      ],
+      "object_form": "ıskódk(ı)˘, -ótk(ı)˘, -ótt(ı)˘",
+      "plural_form": "-ódı˘",
+      "verb_forms": {
+        "present": "ıskódun, ıskódín"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ıskódun (-dū˘, -dú˘)",
+          "english": "it's nine."
+        },
+        {
+          "nubian": "tér˘ıskódun",
+          "english": "they're nine."
+        },
+        {
+          "nubian": "ıskódín (-dī˘, -dí˘)",
+          "english": "they're nine."
+        },
+        {
+          "nubian": "rijál˘ıskód˘fadlén",
+          "english": "nine dollars remain."
+        },
+        {
+          "nubian": "sâ˘ıskódun",
+          "english": "it's nine o'clock."
+        }
+      ],
+      "ipa": "/ískɔd/",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ískón-d(ı)˘",
+      "headword_simple": "iskondi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2737a"
+      ],
+      "english": [
+        "appertaining to nine",
+        "of nine",
+        "nine's"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ískŏdín-d(ı)˘",
+      "headword_simple": "iskodindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2737b"
+      ],
+      "english": [
+        "appertaining to nine",
+        "of nine"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ískŏd-ínt(ı)˘",
+      "headword_simple": "iskodinti",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2740"
+      ],
+      "english": [
+        "ninth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ískŏdıntínd(ı)˘",
+      "headword_simple": "iskodintindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2743"
+      ],
+      "english": [
+        "appertaining to the ninth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ískŏdıre˘",
+      "headword_simple": "iskodire",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2745",
+        "§2287"
+      ],
+      "english": [
+        "ninth part",
+        "one-ninth"
+      ],
+      "object_form": "-reg˘",
+      "plural_form": "-renči˘",
+      "usage_examples": [
+        {
+          "nubian": "ıskód- 9 + -ır *(action of) making + -ε of n. ess.",
+          "english": "one of what makes into 9"
+        }
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ískŏd-kırı˘",
+      "headword_simple": "iskod-kiri",
+      "pos": "num. adj.",
+      "grammar_refs": [
+        "§1532",
+        "§2736"
+      ],
+      "english": [
+        "about nine"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ískŏŋgár˘",
+      "headword_simple": "iskongar",
+      "pos": "num.",
+      "grammar_refs": [
+        "§2758",
+        "§5261-7"
+      ],
+      "english": [
+        "the whole nine",
+        "all nine"
+      ],
+      "object_form": "-árk(ı)˘, -kı˘",
+      "usage_examples": [
+        {
+          "nubian": "ter˘ıskŏŋgárk˘ettágorandé?",
+          "english": "have they brought the whole nine?"
+        }
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ískŏd-an-",
+      "headword_simple": "iskod-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2760"
+      ],
+      "english": [
+        "become nine"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ískŏdam-bŭ-",
+      "headword_simple": "iskodam-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§2761"
+      ],
+      "english": [
+        "be in a state or condition of becoming nine"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ískŏdk-ır",
+      "headword_simple": "iskodk-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§716",
+        "§2759"
+      ],
+      "english": [
+        "make into nine"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ískŏdkır-bāg-",
+      "headword_simple": "iskodkir-baag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "divide into nine"
+      ],
+      "verb_forms": {
+        "imperative": "ıskŏdkırbák!"
+      },
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "íslam˘",
+      "headword_simple": "islam",
+      "pos": "n.",
+      "english": [
+        "yoke borne by cattle working water-wheel (kóle)"
+      ],
+      "object_form": "ıslámg(ı)˘, -gi˘",
+      "plural_form": "íslamı˘",
+      "etymology": "[< Sudan Ar. إسلام id. AESA, p. 424; an intentional mispronunciation §1307]",
+      "arabic_script": "إسلام",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ısmaíl˘",
+      "headword_simple": "ismail",
+      "pos": "n.",
+      "english": [
+        "Ismā'īl (a man's name)"
+      ],
+      "object_form": "-ílg(ı)˘, -gi˘",
+      "etymology": "[< اسمعيل]",
+      "arabic_script": "اسمعيل",
+      "categories": [
+        "names"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "íssā˘",
+      "headword_simple": "issa",
+      "pos": "adv.",
+      "english": [
+        "now"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "issáb˘bidágoran",
+          "english": "they have just come."
+        }
+      ],
+      "etymology": "[< الساعة the present time]",
+      "arabic_script": "الساعة",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "ísság-",
+      "headword_simple": "issag",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4477"
+      ],
+      "english": [
+        "now"
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 129
+    },
+    {
+      "headword": "íss(ı)",
+      "headword_simple": "issi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c",
+        "§2319"
+      ],
+      "english": [
+        "louse"
+      ],
+      "object_form": "-sıg˘",
+      "plural_form": "-sınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "íssı˘kídırtōm˘bélin",
+          "english": "lice come out of the bone(s)."
+        },
+        {
+          "nubian": "íssıŋ˘kúmbu˘nit",
+          "english": "louse-egg (nit)."
+        }
+      ],
+      "categories": [
+        "animals",
+        "insects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 129
+    }
+  ]
+}

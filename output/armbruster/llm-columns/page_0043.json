@@ -1,0 +1,824 @@
+{
+  "page_number": 43,
+  "total_entries": 32,
+  "entries": [
+    {
+      "headword": "-bānnan-tṓd˘",
+      "headword_simple": "bannan-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4812",
+        "§2462",
+        "§§778-88",
+        "§2629"
+      ],
+      "english": [
+        "father's brother's son",
+        "cousin"
+      ],
+      "object_form": "-tṓdk(ι)˘, -tṓtk(ι)˘, -tṓkk(ι)˘, -tṓtt(ι)˘",
+      "plural_form": "-bānnántonι˘",
+      "verb_forms": {
+        "imperative": "-tṓt!, -tó!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ambānnantṓd˘",
+          "english": "my father's brother's son"
+        },
+        {
+          "nubian": "ιmbānnantṓd˘",
+          "english": "your father's brother's son"
+        }
+      ],
+      "categories": [
+        "Kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 43
+    },
+    {
+      "headword": "báb˘",
+      "headword_simple": "bab",
+      "pos": "n.",
+      "english": [
+        "door"
+      ],
+      "object_form": "bábk(ι)˘, bápk(ι)˘, -ki",
+      "plural_form": "bábι˘",
+      "compounds": [
+        {
+          "form": "bábn˘ī",
+          "meaning": "handle of door"
+        },
+        {
+          "form": "bám˘kúšar˘",
+          "meaning": "key of door"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ím˘báb˘kóbbūn?",
+          "english": "this door is shut"
+        },
+        {
+          "nubian": "ím˘bám˘tórtik˘kóp",
+          "english": "shut half of this door (close this door half-way)"
+        }
+      ],
+      "etymology": "[< باب id.]",
+      "arabic_translation": "باب",
+      "arabic_script": "باب",
+      "categories": [
+        "Architecture",
+        "Home"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 43
+    },
+    {
+      "headword": "bā́m-d(ι)˘",
+      "headword_simple": "bam-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to a (the) door",
+        "(the) door's"
+      ],
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 43
+    },
+    {
+      "headword": "bābū́r˘",
+      "headword_simple": "babur",
+      "pos": "n.",
+      "english": [
+        "steamer",
+        "railway train",
+        "engine",
+        "machine",
+        "stove"
+      ],
+      "object_form": "-ū́rk(ι)˘, -ki",
+      "plural_form": "-ū́rι˘",
+      "usage_examples": [
+        {
+          "nubian": "gátir˘bābū́rk˘erğḗn.",
+          "english": "the train waits for the steamer"
+        },
+        {
+          "nubian": "bābū́rn˘kábagı˘fadlḗgoran.",
+          "english": "the steamer's barges (have) remained behind"
+        }
+      ],
+      "etymology": "[< بابور < It. vapore id.]",
+      "arabic_translation": "بابور / باخرة",
+      "arabic_script": "بابور",
+      "categories": [
+        "Technology",
+        "Transport"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 43
+    },
+    {
+      "headword": "bā́č!",
+      "headword_simple": "bac",
+      "pos": "imperat.",
+      "english": [
+        "write",
+        "divorce"
+      ],
+      "verb_forms": {
+        "imperative": "bā́č!"
+      },
+      "categories": [
+        "Communication",
+        "Legal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 43
+    },
+    {
+      "headword": "*bā́d-",
+      "headword_simple": "bad",
+      "grammar_refs": [
+        "§1350"
+      ],
+      "english": [
+        "after"
+      ],
+      "etymology": "[< بعد after §1350.]",
+      "arabic_translation": "بعد",
+      "arabic_script": "بعد",
+      "categories": [
+        "Time",
+        "Grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 43
+    },
+    {
+      "headword": "bā́dk(ι)˘",
+      "headword_simple": "badki",
+      "pos": "adv., postp., conj.",
+      "grammar_refs": [
+        "§716",
+        "§4476",
+        "§§4288, 4356",
+        "§592",
+        "§§4288, 4386",
+        "§§2943, 2953"
+      ],
+      "english": [
+        "afterwards",
+        "subsequently",
+        "later",
+        "after"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bā́dkı˘tā́goran.",
+          "english": "they came afterwards"
+        },
+        {
+          "nubian": "ášam˘bā́dkı˘tā́goran.",
+          "english": "they came after (the) dinner"
+        },
+        {
+          "nubian": "â˘nógrı˘bā́dk(ι)˘ or â˘nógrm˘bā́dk(ι)˘",
+          "english": "after I go"
+        },
+        {
+          "nubian": "â˘nógsı˘bā́dk(ι)˘ or â˘nógsm˘bā́dk(ι)˘",
+          "english": "after I went"
+        },
+        {
+          "nubian": "ar˘nógrum˘bā́ttı˘tír˘",
+          "english": "after we go give it (them) to him (her, it)"
+        },
+        {
+          "nubian": "tér˘nógsum˘bā́dk˘íng˘élkori.",
+          "english": "after (s)he (it) had gone I found this"
+        }
+      ],
+      "categories": [
+        "Time",
+        "Grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 43
+    },
+    {
+      "headword": "bā́d-ir˘",
+      "headword_simple": "bad-ir",
+      "pos": "adv., postp.",
+      "grammar_refs": [
+        "§6007",
+        "§§4288, 4376"
+      ],
+      "english": [
+        "afterwards",
+        "after"
+      ],
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 43
+    },
+    {
+      "headword": "bắdı r˘",
+      "headword_simple": "badir",
+      "pos": "postp.",
+      "english": [
+        "after"
+      ],
+      "verb_forms": {
+        "present": "nógrı ˘, nógım˘, nógru˘, nógram˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ár˘sā˘wém˘bắdı r˘bı mbéllu˘",
+          "english": "we shall start after one hour (in an hour’s time, or ...after one o’clock)."
+        },
+        {
+          "nubian": "jóm˘díñ˘bắdı r˘bı mbéllan˘",
+          "english": "they will start in five days."
+        },
+        {
+          "nubian": "gátı r˘sā˘wέm˘bắdı r˘",
+          "english": "the train is in an hour’s time (or ...after one o’clock)."
+        },
+        {
+          "nubian": "áı ˘nógrı ˘bắdı r˘",
+          "english": "after I go."
+        },
+        {
+          "nubian": "εr˘nógım˘bắdı r˘",
+          "english": "after you go."
+        },
+        {
+          "nubian": "ter˘nógım˘bắdı r˘",
+          "english": "after (s)he (it) goes."
+        },
+        {
+          "nubian": "áı ˘nógsu˘(-su˘)bắdı r˘",
+          "english": "after I went."
+        },
+        {
+          "nubian": "εr˘nógsum˘bắdı r˘ (-sum˘bắ)",
+          "english": "after you went."
+        },
+        {
+          "nubian": "áı ˘nógrm˘bắdı r˘ áu˘",
+          "english": "do (make) it after I go."
+        },
+        {
+          "nubian": "ar˘nógsum˘bắdı r˘",
+          "english": "it was after we went."
+        }
+      ],
+      "arabic_translation": "بعد",
+      "categories": [
+        "preposition",
+        "conjunction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 43
+    },
+    {
+      "headword": "bắdk-ed˘",
+      "headword_simple": "badk-ed",
+      "pos": "adv.",
+      "english": [
+        "afterwards",
+        "subsequently",
+        "later"
+      ],
+      "verb_forms": {
+        "imperative": "bắtk-, bắtt-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íngı ˘bắdkeb˘āúrı ˘",
+          "english": "I shall do this afterwards."
+        },
+        {
+          "nubian": "bắdkεn˘nókkoran˘",
+          "english": "afterwards they went (away)."
+        },
+        {
+          "nubian": "wáram˘bắdké˘",
+          "english": "no, later on."
+        }
+      ],
+      "arabic_translation": "بعد ذلك",
+      "categories": [
+        "adverb",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 43
+    },
+    {
+      "headword": "badín˘",
+      "headword_simple": "badin",
+      "pos": "n.",
+      "english": [
+        "Badin (on map), a large island opposite Kérma"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "badín˘ is said to be an Arabizing pronunciation of bádın˘.",
+          "english": "badín is said to be an Arabizing pronunciation of bádın."
+        }
+      ],
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 43
+    },
+    {
+      "headword": "bádın˘",
+      "headword_simple": "badin",
+      "pos": "n.",
+      "english": [
+        "Badin (on map), a large island opposite Kérma"
+      ],
+      "verb_forms": {
+        "participle": "bádın˘, bádı ˘, bádí˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bádınn˘árt(ı )˘",
+          "english": "the island of Bádin."
+        },
+        {
+          "nubian": "badíndo˘",
+          "english": "to (in) Bádin."
+        },
+        {
+          "nubian": "badíndo˘",
+          "english": "(s)he (it) is (they are) in Bádin."
+        }
+      ],
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 43
+    },
+    {
+      "headword": "bág",
+      "headword_simple": "bag",
+      "pos": "v.t.",
+      "english": [
+        "distribute",
+        "deal out in shares"
+      ],
+      "verb_forms": {
+        "present": "bág"
+      },
+      "arabic_translation": "وزّع",
+      "categories": [
+        "verb",
+        "social action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 43
+    },
+    {
+      "headword": "bág",
+      "headword_simple": "bag",
+      "pos": "v.t.",
+      "english": [
+        "divide",
+        "distribute"
+      ],
+      "verb_forms": {
+        "present": "ā˘bágri; pl.obj: ā˘bagıríddi, er˘bágırırın (-rin, -rīn)§3033; ind. pres. ā˘bagıríddi, er˘bágırırın (-rīn, -rīn); perf. ā˘bagırírkori (-ík-kori). ā˘dúngıb˘bıbagıríddi (-b˘b- < -g˘b- §519) I shall distribute the money. dúngıb˘bagıríkkoran they (have) distributed the money. tírgı˘dúngıb˘bágırır distribute the money to them. énčid˘dúngıb˘bagıríddan (-d˘d- < -g˘d- §534) they distribute the money to the women. bágar (-gār-; §§ 2200ff.) and bagíd (§§ 2256ff.) n. distribution. bágıd (§ 2268) n. share; with collective sg. (§ 4696d). obj. bagídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘ (§§ 716, 2462); -ki, -ti. pl. bág(ı)dı. bág-an (§§ 3890ff.) v.t. tell to distribute, etc., let distribute, etc. álid˘dúngıb˘bágan (-d˘d- < -g˘d- § 534, -b˘b- < -g˘b- § 519) let Ali distribute the money. bág-bŭ- (bággŭ- § 546; § 3931β) v.i. stat. be in a distributed (etc.) state or condition. dúngı˘bággūn the money is (has been) distributed. bagr-εg-āg- (§§ 4071ff.) v.t. = bagεdól-. bag-ε-dól- (-g°dól- § 1178; § 4022) and bagr-ε-dól- (-r°dól-; § 4027) v.t. be about to distribute, etc. bagr-ε-ǧŭ-bŭ- (§ 4069) v.t. stat. be on one's way (coming) to distribute, etc. bag-ε-má- (§ 4036) and bagr-ε-má- (§ 4041) v.t. become unable to distribute, etc. bagr-ε-nóg- (§§ 4048 ff.) v.t. go to distribute, etc. bagr-ε-nóg-bŭ- (-nóggŭ- § 546; § 4058) v.t. stat. be on one's way (going) to distribute, etc. bagr-ε-tā- (§§ 4060ff.) v.t. come to distribute, etc. baged-āg- (§ 3877) v.t. be in the situation of having distributed, etc. dúngıb˘bagedágran (-b˘b- < -g˘b- § 519) they have distributed the money. bagíng-ır (˘- § 1799; N. -ŋkır; § 3688) v.t. caus. cause or allow to distribute, etc. ā˘tékk˘íngı˘bıbágıngíddi I shall make (let) him (her) distribute this. bág-kattı- (bákkat- § 569; § 4093) v.p. be distributed, etc. bagırídd-εg-āg- (§ 4077) v.t. = bagıríddedól-."
+      },
+      "arabic_translation": "قسم / وزع",
+      "categories": [
+        "action",
+        "finance"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bág",
+      "headword_simple": "bag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§2776",
+        "RSN, §§129, 200",
+        "TOB, §143, 271",
+        "§5345",
+        "§3033"
+      ],
+      "english": [
+        "divide",
+        "distribute"
+      ],
+      "verb_forms": {
+        "present": "ā˘bágri; pl.obj: ā˘bagıríddi, er˘bágırırın (-rin, -rīn)§3033; ind. pres. ā˘bagıríddi, er˘bágırırın (-rīn, -rīn); perf. ā˘bagırírkori (-ík-kori). ā˘dúngıb˘bıbagıríddi (-b˘b- < -g˘b- §519) I shall distribute the money. dúngıb˘bagıríkkoran they (have) distributed the money. tírgı˘dúngıb˘bágırır distribute the money to them. énčid˘dúngıb˘bagıríddan (-d˘d- < -g˘d- §534) they distribute the money to the women. bágar (-gār-; §§ 2200ff.) and bagíd (§§ 2256ff.) n. distribution. bágıd (§ 2268) n. share; with collective sg. (§ 4696d). obj. bagídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘ (§§ 716, 2462); -ki, -ti. pl. bág(ı)dı. bág-an (§§ 3890ff.) v.t. tell to distribute, etc., let distribute, etc. álid˘dúngıb˘bágan (-d˘d- < -g˘d- § 534, -b˘b- < -g˘b- § 519) let Ali distribute the money. bág-bŭ- (bággŭ- § 546; § 3931β) v.i. stat. be in a distributed (etc.) state or condition. dúngı˘bággūn the money is (has been) distributed. bagr-εg-āg- (§§ 4071ff.) v.t. = bagεdól-. bag-ε-dól- (-g°dól- § 1178; § 4022) and bagr-ε-dól- (-r°dól-; § 4027) v.t. be about to distribute, etc. bagr-ε-ǧŭ-bŭ- (§ 4069) v.t. stat. be on one's way (coming) to distribute, etc. bag-ε-má- (§ 4036) and bagr-ε-má- (§ 4041) v.t. become unable to distribute, etc. bagr-ε-nóg- (§§ 4048 ff.) v.t. go to distribute, etc. bagr-ε-nóg-bŭ- (-nóggŭ- § 546; § 4058) v.t. stat. be on one's way (going) to distribute, etc. bagr-ε-tā- (§§ 4060ff.) v.t. come to distribute, etc. baged-āg- (§ 3877) v.t. be in the situation of having distributed, etc. dúngıb˘bagedágran (-b˘b- < -g˘b- § 519) they have distributed the money. bagíng-ır (˘- § 1799; N. -ŋkır; § 3688) v.t. caus. cause or allow to distribute, etc. ā˘tékk˘íngı˘bıbágıngíddi I shall make (let) him (her) distribute this. bág-kattı- (bákkat- § 569; § 4093) v.p. be distributed, etc. bagırídd-εg-āg- (§ 4077) v.t. = bagıríddedól-."
+      },
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bág",
+      "headword_simple": "bag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§2776",
+        "§5345",
+        "§3033"
+      ],
+      "english": [
+        "divide",
+        "distribute"
+      ],
+      "verb_forms": {
+        "present": "ā˘bágri; pl.obj: ā˘bagıríddi, er˘bágırırın (-rin, -rīn)§3033; ind. pres. ā˘bagıríddi, er˘bágırırın (-rīn, -rīn); perf. ā˘bagırírkori (-ík-kori). ā˘dúngıb˘bıbagıríddi (-b˘b- < -g˘b- §519) I shall distribute the money. dúngıb˘bagıríkkoran they (have) distributed the money. tírgı˘dúngıb˘bágırır distribute the money to them. énčid˘dúngıb˘bagıríddan (-d˘d- < -g˘d- §534) they distribute the money to the women. bágar (-gār-; §§ 2200ff.) and bagíd (§§ 2256ff.) n. distribution. bágıd (§ 2268) n. share; with collective sg. (§ 4696d). obj. bagídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘ (§§ 716, 2462); -ki, -ti. pl. bág(ı)dı. bág-an (§§ 3890ff.) v.t. tell to distribute, etc., let distribute, etc. álid˘dúngıb˘bágan (-d˘d- < -g˘d- § 534, -b˘b- < -g˘b- § 519) let Ali distribute the money. bág-bŭ- (bággŭ- § 546; § 3931β) v.i. stat. be in a distributed (etc.) state or condition. dúngı˘bággūn the money is (has been) distributed. bagr-εg-āg- (§§ 4071ff.) v.t. = bagεdól-. bag-ε-dól- (-g°dól- § 1178; § 4022) and bagr-ε-dól- (-r°dól-; § 4027) v.t. be about to distribute, etc. bagr-ε-ǧŭ-bŭ- (§ 4069) v.t. stat. be on one's way (coming) to distribute, etc. bag-ε-má- (§ 4036) and bagr-ε-má- (§ 4041) v.t. become unable to distribute, etc. bagr-ε-nóg- (§§ 4048 ff.) v.t. go to distribute, etc. bagr-ε-nóg-bŭ- (-nóggŭ- § 546; § 4058) v.t. stat. be on one's way (going) to distribute, etc. bagr-ε-tā- (§§ 4060ff.) v.t. come to distribute, etc. baged-āg- (§ 3877) v.t. be in the situation of having distributed, etc. dúngıb˘bagedágran (-b˘b- < -g˘b- § 519) they have distributed the money. bagíng-ır (˘- § 1799; N. -ŋkır; § 3688) v.t. caus. cause or allow to distribute, etc. ā˘tékk˘íngı˘bıbágıngíddi I shall make (let) him (her) distribute this. bág-kattı- (bákkat- § 569; § 4093) v.p. be distributed, etc. bagırídd-εg-āg- (§ 4077) v.t. = bagıríddedól-."
+      },
+      "categories": [
+        "finance",
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bágar",
+      "headword_simple": "bagar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff"
+      ],
+      "english": [
+        "distribution"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bagíd",
+      "headword_simple": "bagid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff"
+      ],
+      "english": [
+        "distribution"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bágıd",
+      "headword_simple": "bagid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2268",
+        "§4696d"
+      ],
+      "english": [
+        "share"
+      ],
+      "verb_forms": {
+        "present": "ā˘bágri; pl.obj: ā˘bagıríddi, er˘bágırırın (-rin, -rīn)§3033; ind. pres. ā˘bagıríddi, er˘bágırırın (-rīn, -rīn); perf. ā˘bagırírkori (-ík-kori). ā˘dúngıb˘bıbagıríddi (-b˘b- < -g˘b- §519) I shall distribute the money. dúngıb˘bagıríkkoran they (have) distributed the money. tírgı˘dúngıb˘bágırır distribute the money to them. énčid˘dúngıb˘bagıríddan (-d˘d- < -g˘d- §534) they distribute the money to the women. bágar (-gār-; §§ 2200ff.) and bagíd (§§ 2256ff.) n. distribution. bágıd (§ 2268) n. share; with collective sg. (§ 4696d). obj. bagídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘ (§§ 716, 2462); -ki, -ti. pl. bág(ı)dı. bág-an (§§ 3890ff.) v.t. tell to distribute, etc., let distribute, etc. álid˘dúngıb˘bágan (-d˘d- < -g˘d- § 534, -b˘b- < -g˘b- § 519) let Ali distribute the money. bág-bŭ- (bággŭ- § 546; § 3931β) v.i. stat. be in a distributed (etc.) state or condition. dúngı˘bággūn the money is (has been) distributed. bagr-εg-āg- (§§ 4071ff.) v.t. = bagεdól-. bag-ε-dól- (-g°dól- § 1178; § 4022) and bagr-ε-dól- (-r°dól-; § 4027) v.t. be about to distribute, etc. bagr-ε-ǧŭ-bŭ- (§ 4069) v.t. stat. be on one's way (coming) to distribute, etc. bag-ε-má- (§ 4036) and bagr-ε-má- (§ 4041) v.t. become unable to distribute, etc. bagr-ε-nóg- (§§ 4048 ff.) v.t. go to distribute, etc. bagr-ε-nóg-bŭ- (-nóggŭ- § 546; § 4058) v.t. stat. be on one's way (going) to distribute, etc. bagr-ε-tā- (§§ 4060ff.) v.t. come to distribute, etc. baged-āg- (§ 3877) v.t. be in the situation of having distributed, etc. dúngıb˘bagedágran (-b˘b- < -g˘b- § 519) they have distributed the money. bagíng-ır (˘- § 1799; N. -ŋkır; § 3688) v.t. caus. cause or allow to distribute, etc. ā˘tékk˘íngı˘bıbágıngíddi I shall make (let) him (her) distribute this. bág-kattı- (bákkat- § 569; § 4093) v.p. be distributed, etc. bagırídd-εg-āg- (§ 4077) v.t. = bagıríddedól-."
+      },
+      "usage_examples": [],
+      "categories": [
+        "finance",
+        "legal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bág-an",
+      "headword_simple": "bag-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff"
+      ],
+      "english": [
+        "tell to distribute",
+        "let distribute"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álid˘dúngıb˘bágan",
+          "english": "let Ali distribute the money."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bág-bŭ-",
+      "headword_simple": "bag-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a distributed state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngı˘bággūn",
+          "english": "the money is (has been) distributed."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bagr-εg-āg-",
+      "headword_simple": "bagr-eg-aag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff"
+      ],
+      "english": [
+        "be about to distribute"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bag-ε-dól-",
+      "headword_simple": "bag-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022"
+      ],
+      "english": [
+        "be about to distribute"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bagr-ε-ǧŭ-bŭ-",
+      "headword_simple": "bagr-e-ju-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way to distribute"
+      ],
+      "categories": [
+        "action",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bag-ε-má-",
+      "headword_simple": "bag-e-ma",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036"
+      ],
+      "english": [
+        "become unable to distribute"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bagr-ε-nóg-",
+      "headword_simple": "bagr-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048ff"
+      ],
+      "english": [
+        "go to distribute"
+      ],
+      "categories": [
+        "action",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bagr-ε-nóg-bŭ-",
+      "headword_simple": "bagr-e-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to distribute"
+      ],
+      "categories": [
+        "action",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bagr-ε-tā-",
+      "headword_simple": "bagr-e-taa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060ff"
+      ],
+      "english": [
+        "come to distribute"
+      ],
+      "categories": [
+        "action",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "baged-āg-",
+      "headword_simple": "baged-aag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having distributed"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngıb˘bagedágran",
+          "english": "they have distributed the money."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bagíng-ır",
+      "headword_simple": "baging-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§1799",
+        "§3688"
+      ],
+      "english": [
+        "cause to distribute",
+        "allow to distribute"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ā˘tékk˘íngı˘bıbágıngíddi",
+          "english": "I shall make (let) him (her) distribute this."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bág-kattı-",
+      "headword_simple": "bag-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§569",
+        "§4093"
+      ],
+      "english": [
+        "be distributed"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    },
+    {
+      "headword": "bagırídd-εg-āg-",
+      "headword_simple": "bagiridd-eg-aag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4077"
+      ],
+      "english": [
+        "be about to distribute (plural objects)"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 43
+    }
+  ]
+}

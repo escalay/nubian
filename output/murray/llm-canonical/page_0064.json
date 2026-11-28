@@ -1,0 +1,557 @@
+{
+  "book_page_number": 16,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "āto",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "āto"
+        }
+      ],
+      "english": [
+        "forest"
+      ],
+      "cognates": [],
+      "arabic_translation": "ghāba",
+      "arabic_script": "غابة",
+      "ipa": "/ˈaː.to/",
+      "simple_roman": "aato",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōn-ir āto kōn-id. = There is a forest in the valley."
+    },
+    {
+      "headword": "atr-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "atr-ē"
+        }
+      ],
+      "english": [
+        "stumble"
+      ],
+      "variant_forms": [
+        "atra (stumbling-block)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'athar",
+          "meaning": "trace/result"
+        }
+      ],
+      "arabic_translation": "ta'athara",
+      "arabic_script": "تعثر",
+      "simple_roman": "atree",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "att",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "att"
+        }
+      ],
+      "english": [
+        "bring"
+      ],
+      "usage_examples": [
+        "esi-gi att = bring water!"
+      ],
+      "arabic_translation": "aḥḍara",
+      "arabic_script": "أحضر",
+      "ipa": "/at/",
+      "simple_roman": "att",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "esi-gi att! = Bring water!"
+    },
+    {
+      "headword": "atti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "atti"
+        }
+      ],
+      "english": [
+        "hill"
+      ],
+      "arabic_translation": "tall",
+      "arabic_script": "تل",
+      "ipa": "/ˈat.ti/",
+      "simple_roman": "atti",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "atti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "atti"
+        },
+        {
+          "dialect": "K",
+          "form": "auti"
+        }
+      ],
+      "english": [
+        "neighbourhood",
+        "vicinity",
+        "around",
+        "near"
+      ],
+      "variant_forms": [
+        "atti-gi",
+        "āwti"
+      ],
+      "arabic_translation": "jiwār",
+      "arabic_script": "جوار",
+      "ipa": "/ˈat.ti/",
+      "simple_roman": "atti",
+      "categories": [
+        "place",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-átti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-átti"
+        }
+      ],
+      "english": [
+        "agential suffix"
+      ],
+      "usage_examples": [
+        "nēr-átti (sluggard)",
+        "kab-átti (glutton)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bil. -antā",
+          "meaning": "suffix"
+        }
+      ],
+      "arabic_translation": "lāḥiqat al-fā'il",
+      "arabic_script": "لاحقة الفاعل",
+      "simple_roman": "atti",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "átum",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "átum"
+        },
+        {
+          "dialect": "DM",
+          "form": "ádum"
+        }
+      ],
+      "english": [
+        "pollen of the date-palm"
+      ],
+      "arabic_translation": "liqāḥ al-nakhīl",
+      "arabic_script": "لقاح النخيل",
+      "ipa": "/ˈat.um/",
+      "simple_roman": "atum",
+      "categories": [
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bétti-n óndi-n átúm-tōd-ē-ki attā. = Bring a little pollen from the male tree!"
+    },
+    {
+      "headword": "au",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "au"
+        },
+        {
+          "dialect": "ON",
+          "form": "awu"
+        }
+      ],
+      "english": [
+        "boat"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. arru",
+          "meaning": "boat"
+        }
+      ],
+      "arabic_translation": "qārib",
+      "arabic_script": "قارب",
+      "simple_roman": "au",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "āu",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "āu"
+        },
+        {
+          "dialect": "M",
+          "form": "āw"
+        },
+        {
+          "dialect": "ON",
+          "form": "ar"
+        }
+      ],
+      "english": [
+        "make",
+        "do",
+        "create",
+        "bake bread",
+        "copulate"
+      ],
+      "variant_forms": [
+        "āu-r",
+        "āw-ir",
+        "āur-etti",
+        "āw-itti"
+      ],
+      "usage_examples": [
+        "bezar-ki āu = make bids",
+        "kolē-g' āg-āur-il = boy who drives the oxen of a waterwheel"
+      ],
+      "arabic_translation": "fa'ala",
+      "arabic_script": "فعل",
+      "ipa": "/ˈaː.u/",
+      "simple_roman": "aau",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "er aigi min-gi āu-dēnin? = What are you going to do for me?"
+    },
+    {
+      "headword": "auel",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "auel"
+        },
+        {
+          "dialect": "M",
+          "form": "auwel"
+        }
+      ],
+      "english": [
+        "first",
+        "before"
+      ],
+      "variant_forms": [
+        "auel-lo",
+        "auwel-añ"
+      ],
+      "arabic_translation": "awwal",
+      "arabic_script": "أول",
+      "simple_roman": "auel",
+      "categories": [
+        "number",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "auil",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "auil"
+        }
+      ],
+      "english": [
+        "surround",
+        "circumscribe"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥawal",
+          "meaning": "surround"
+        }
+      ],
+      "arabic_translation": "aḥāṭa",
+      "arabic_script": "أحاط",
+      "simple_roman": "auil",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "aul",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "aul"
+        }
+      ],
+      "english": [
+        "save"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ba. wul",
+          "meaning": "choose"
+        }
+      ],
+      "arabic_translation": "anqadha",
+      "arabic_script": "أنقذ",
+      "simple_roman": "aul",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "aur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "aur"
+        },
+        {
+          "dialect": "M",
+          "form": "áwir"
+        }
+      ],
+      "english": [
+        "wing",
+        "shoulder",
+        "branch"
+      ],
+      "variant_forms": [
+        "aur-in togo (armpit)"
+      ],
+      "arabic_translation": "janāḥ",
+      "arabic_script": "جناح",
+      "ipa": "/ˈa.uɾ/",
+      "simple_roman": "aur",
+      "categories": [
+        "body",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "áuri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "áuri"
+        },
+        {
+          "dialect": "K",
+          "form": "awri"
+        }
+      ],
+      "english": [
+        "friend",
+        "partner"
+      ],
+      "arabic_translation": "ṣadīq",
+      "arabic_script": "صديق",
+      "simple_roman": "auri",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "wēr",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "auwo",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "auwo"
+        },
+        {
+          "dialect": "M",
+          "form": "auwē-r"
+        },
+        {
+          "dialect": "ON",
+          "form": "ar"
+        }
+      ],
+      "english": [
+        "within",
+        "inside"
+      ],
+      "arabic_translation": "dākhil",
+      "arabic_script": "داخل",
+      "simple_roman": "auwo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "āre",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "aw",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "aw"
+        },
+        {
+          "dialect": "KD",
+          "form": "au"
+        },
+        {
+          "dialect": "Mid",
+          "form": "owa"
+        }
+      ],
+      "english": [
+        "grandmother"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "Ku. afā",
+          "meaning": "grandmother"
+        }
+      ],
+      "arabic_translation": "jadda",
+      "arabic_script": "جدة",
+      "ipa": "/aw/",
+      "simple_roman": "aw",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "áwa(r)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "áwa(r)"
+        }
+      ],
+      "english": [
+        "night"
+      ],
+      "variant_forms": [
+        "awákka (by night)",
+        "awar-añ (grow dark)",
+        "awā-n kawắrti (bat)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Som. 'awa",
+          "meaning": "night"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Shi. 'war",
+          "meaning": "night"
+        }
+      ],
+      "arabic_translation": "layl",
+      "arabic_script": "ليل",
+      "ipa": "/ˈa.wa/",
+      "simple_roman": "awa",
+      "categories": [
+        "time",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 16 contains several cross-referenced terms where one dialect form directs to another (e.g., KD au refers to M aw for 'grandmother'). I have grouped dialectal variations into single headword entries where they share the same meaning to improve usability. The Old Nubian forms (preceded by Coptic-like script in Murray's text) are marked as 'is_archaic: true'. Arabic loanwords identified by Murray (e.g., 'athar', 'awwal', 'ḥawal') are explicitly marked."
+}

@@ -1,0 +1,801 @@
+{
+  "book_page_number": 68,
+  "letter_section": "H",
+  "entries": [
+    {
+      "headword": "ha",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ha"
+        }
+      ],
+      "english": [
+        "or"
+      ],
+      "cognates": [],
+      "arabic_translation": "aw",
+      "arabic_script": "أو",
+      "ipa": "/ha/",
+      "simple_roman": "ha",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in ha man? = This or that?"
+    },
+    {
+      "headword": "hab",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hab"
+        },
+        {
+          "dialect": "K",
+          "form": "hābb"
+        },
+        {
+          "dialect": "K",
+          "form": "ab"
+        }
+      ],
+      "english": [
+        "carry in the arms"
+      ],
+      "cognates": [],
+      "arabic_translation": "hamala fi al-'inaq",
+      "arabic_script": "حمل في العناق",
+      "ipa": "/hab/",
+      "simple_roman": "hab",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "it-tōd hab-ri. = He is carrying the child in his arms."
+    },
+    {
+      "headword": "haba-t",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "haba-t"
+        }
+      ],
+      "english": [
+        "bud"
+      ],
+      "cognates": [],
+      "arabic_translation": "bur'um",
+      "arabic_script": "برعم",
+      "ipa": "/ˈha.bat/",
+      "simple_roman": "habat",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "habbi",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "haba-t-gu malli ketti-r. = All the buds are blooming."
+    },
+    {
+      "headword": "habbi",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "habbi"
+        }
+      ],
+      "english": [
+        "grain",
+        "seed",
+        "berry"
+      ],
+      "variant_forms": [
+        "habbēr",
+        "habbi-tōd"
+      ],
+      "arabic_translation": "habba",
+      "arabic_script": "حبة",
+      "simple_roman": "habbi",
+      "categories": [
+        "food",
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "habbu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "habbu"
+        }
+      ],
+      "english": [
+        "venereal disease"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥabba-t",
+          "meaning": "sore"
+        },
+        {
+          "language": "Hamitic",
+          "form": "habbe",
+          "meaning": "syphilis"
+        }
+      ],
+      "arabic_translation": "marad tanasuli",
+      "arabic_script": "مرض تناسلي",
+      "ipa": "/ˈhab.bu/",
+      "simple_roman": "habbu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "habīb",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "habīb"
+        }
+      ],
+      "english": [
+        "beloved"
+      ],
+      "variant_forms": [
+        "habīt-tōd"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥabīb",
+          "meaning": "beloved"
+        }
+      ],
+      "arabic_translation": "habib",
+      "arabic_script": "حبيب",
+      "ipa": "/haˈbiːb/",
+      "simple_roman": "habiib",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hábir-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "hábir-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "ábur-ē"
+        }
+      ],
+      "english": [
+        "senna",
+        "Cassia acutifolia"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṣabir",
+          "meaning": "juice of bitter plants"
+        }
+      ],
+      "arabic_translation": "sana",
+      "arabic_script": "سنا",
+      "ipa": "/ˈha.bi.reː/",
+      "simple_roman": "habiree",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hábit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "hábit"
+        },
+        {
+          "dialect": "M",
+          "form": "ábad"
+        },
+        {
+          "dialect": "K",
+          "form": "ábit"
+        }
+      ],
+      "english": [
+        "Calotropis procera plant"
+      ],
+      "arabic_translation": "'ushar",
+      "arabic_script": "عشر",
+      "ipa": "/ˈha.bit/",
+      "simple_roman": "habit",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hagē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "hagē"
+        },
+        {
+          "dialect": "D",
+          "form": "hage"
+        },
+        {
+          "dialect": "K",
+          "form": "áge"
+        }
+      ],
+      "english": [
+        "stalk"
+      ],
+      "usage_examples": [
+        "hagē-n ukki M. = head of dura",
+        "hage-n úluk D. = head of dura"
+      ],
+      "arabic_translation": "saq",
+      "arabic_script": "ساق",
+      "ipa": "/haˈgeː/",
+      "simple_roman": "hagee",
+      "categories": [
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "haj-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "haj-ē"
+        }
+      ],
+      "english": [
+        "want",
+        "wish"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "haze",
+          "meaning": "want (Tigre)"
+        }
+      ],
+      "arabic_translation": "arada",
+      "arabic_script": "أراد",
+      "ipa": "/haˈdʒeː/",
+      "simple_roman": "hajee",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "er aya haj-ri-m? = What do you want?"
+    },
+    {
+      "headword": "hal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "hal"
+        }
+      ],
+      "english": [
+        "summer"
+      ],
+      "arabic_translation": "sayf",
+      "arabic_script": "صيف",
+      "ipa": "/hal/",
+      "simple_roman": "hal",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hamar-īd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hamar-īd"
+        }
+      ],
+      "english": [
+        "leavened bread"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥamra-t",
+          "meaning": "yeast/leaven"
+        }
+      ],
+      "arabic_translation": "khubz mukhammar",
+      "arabic_script": "خبز مخمر",
+      "ipa": "/ha.maˈriːd/",
+      "simple_roman": "hamariid",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hambár-tē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "hambár-tē"
+        },
+        {
+          "dialect": "D",
+          "form": "ambár-tē"
+        }
+      ],
+      "english": [
+        "reed (Poa cynosuroides)"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "abār",
+          "meaning": "a kind of reed (Shilluk)"
+        }
+      ],
+      "arabic_translation": "halfa",
+      "arabic_script": "حلفا",
+      "ipa": "/hamˈbar.teː/",
+      "simple_roman": "hambartee",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hámbū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "hámbū"
+        },
+        {
+          "dialect": "M",
+          "form": "hambū"
+        },
+        {
+          "dialect": "K",
+          "form": "ámbū"
+        }
+      ],
+      "english": [
+        "dōm palm"
+      ],
+      "arabic_translation": "dawm",
+      "arabic_script": "دوم",
+      "ipa": "/ˈham.buː/",
+      "simple_roman": "hambuu",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hamsī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "hamsī"
+        },
+        {
+          "dialect": "K",
+          "form": "amsī"
+        }
+      ],
+      "english": [
+        "species of lizard"
+      ],
+      "arabic_translation": "suhliya",
+      "arabic_script": "سحلية",
+      "ipa": "/hamˈsiː/",
+      "simple_roman": "hamsii",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hamsīn",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "hamsīn"
+        }
+      ],
+      "english": [
+        "fifty",
+        "fifty days of south wind (April–May)"
+      ],
+      "variant_forms": [
+        "hamīsīn kawárti"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥamsīn",
+          "meaning": "fifty"
+        }
+      ],
+      "arabic_translation": "khamsin",
+      "arabic_script": "خمسين",
+      "ipa": "/hamˈsiːn/",
+      "simple_roman": "hamsiin",
+      "categories": [
+        "number",
+        "weather",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hángū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "hángū"
+        },
+        {
+          "dialect": "M",
+          "form": "haṅgū"
+        }
+      ],
+      "english": [
+        "marrow of the dōm palm"
+      ],
+      "arabic_translation": "lubb al-dawm",
+      "arabic_script": "لب الدوم",
+      "ipa": "/ˈhaŋ.guː/",
+      "simple_roman": "hanguu",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "haṅgól-ot",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "haṅgól-ot"
+        }
+      ],
+      "english": [
+        "tease by offering and snatching away"
+      ],
+      "arabic_translation": "da'aba bi-khatf al-shay'",
+      "arabic_script": "داعب بخطف الشيء",
+      "ipa": "/haŋˈgol.ot/",
+      "simple_roman": "hangolot",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hanhen",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hanhen"
+        }
+      ],
+      "english": [
+        "whinny",
+        "neigh",
+        "bray"
+      ],
+      "arabic_translation": "sahala",
+      "arabic_script": "صهل",
+      "ipa": "/hanˈhen/",
+      "simple_roman": "hanhen",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "hánū",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hansar",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "hansar"
+        }
+      ],
+      "english": [
+        "little finger"
+      ],
+      "usage_examples": [
+        "subā hansar = little finger"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥanṣar",
+          "meaning": "little finger"
+        }
+      ],
+      "arabic_translation": "khinsir",
+      "arabic_script": "خنصر",
+      "ipa": "/hanˈsar/",
+      "simple_roman": "hansar",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hánū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hánū"
+        },
+        {
+          "dialect": "K",
+          "form": "ánu"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ónnu"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "un-du"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "on-do"
+        }
+      ],
+      "english": [
+        "donkey"
+      ],
+      "variant_forms": [
+        "hánū-n für",
+        "hánū-furki"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ahīyya",
+          "meaning": "ass (Amharic)"
+        }
+      ],
+      "arabic_translation": "himar",
+      "arabic_script": "حمار",
+      "ipa": "/ˈha.nuː/",
+      "simple_roman": "hanuu",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "harm",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "harm"
+        }
+      ],
+      "english": [
+        "heaven"
+      ],
+      "arabic_translation": "sama'",
+      "arabic_script": "سماء",
+      "ipa": "/harm/",
+      "simple_roman": "harm",
+      "categories": [
+        "religion",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "haru",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "haru"
+        },
+        {
+          "dialect": "K",
+          "form": "aru"
+        }
+      ],
+      "english": [
+        "date-bearing twig"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sar",
+          "meaning": "tender branch"
+        }
+      ],
+      "arabic_translation": "ghusn al-nakhla",
+      "arabic_script": "غصن النخلة",
+      "ipa": "/ˈha.ru/",
+      "simple_roman": "haru",
+      "categories": [
+        "nature",
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "haši-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "haši-d"
+        }
+      ],
+      "english": [
+        "pie",
+        "pasty"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥašy",
+          "meaning": "stuffing"
+        }
+      ],
+      "arabic_translation": "fatira",
+      "arabic_script": "فطيرة",
+      "ipa": "/haˈʃid/",
+      "simple_roman": "hashid",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hátaba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "hátaba"
+        }
+      ],
+      "english": [
+        "threshold"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'ataba-t",
+          "meaning": "threshold"
+        }
+      ],
+      "arabic_translation": "'ataba",
+      "arabic_script": "عتبة",
+      "ipa": "/ˈha.ta.ba/",
+      "simple_roman": "hataba",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries starting with 'H'. Added comparative cognates where listed. Noted dialectal variations for words like 'donkey' (hanu) and specific plants. Mapped specialized plant terms to Modern Standard Arabic counterparts (e.g., Calotropis procera as 'ushar)."
+}

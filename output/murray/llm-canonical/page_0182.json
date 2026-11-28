@@ -1,0 +1,619 @@
+{
+  "book_page_number": 134,
+  "letter_section": "N",
+  "entries": [
+    {
+      "headword": "nun-tin",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nun-tin"
+        },
+        {
+          "dialect": "K",
+          "form": "nū-tin"
+        },
+        {
+          "dialect": "M",
+          "form": "dū-tin"
+        }
+      ],
+      "english": [
+        "each",
+        "all"
+      ],
+      "variant_forms": [
+        "wendūtin (wēr nuntin)"
+      ],
+      "arabic_translation": "kull",
+      "arabic_script": "كل",
+      "ipa": "/ˈnun.tin/",
+      "simple_roman": "nuntin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nuń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nuń"
+        }
+      ],
+      "english": [
+        "subterranean channel from well to river"
+      ],
+      "variant_forms": [
+        "nuńa-fī"
+      ],
+      "arabic_translation": "qanat taht al-ard",
+      "arabic_script": "قناة تحت الأرض",
+      "ipa": "/nuɲ/",
+      "simple_roman": "nuny",
+      "categories": [
+        "water",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nur",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nur"
+        }
+      ],
+      "english": [
+        "grind"
+      ],
+      "variant_forms": [
+        "nor-ti"
+      ],
+      "arabic_translation": "tahana",
+      "arabic_script": "طحن",
+      "ipa": "/nur/",
+      "simple_roman": "nur",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nūr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nūr"
+        },
+        {
+          "dialect": "K",
+          "form": "nūn"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲟⲩⲣⲡ"
+        }
+      ],
+      "english": [
+        "shadow",
+        "shade"
+      ],
+      "variant_forms": [
+        "nūr-kir",
+        "nū-kir",
+        "nūkir-ti",
+        "nūkiritti"
+      ],
+      "arabic_translation": "zill",
+      "arabic_script": "ظل",
+      "ipa": "/nuːr/",
+      "simple_roman": "nuur",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nurē",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "nurē"
+        }
+      ],
+      "english": [
+        "gently",
+        "softly",
+        "slowly"
+      ],
+      "arabic_translation": "bi-but'",
+      "arabic_script": "ببطء",
+      "ipa": "/nuˈreː/",
+      "simple_roman": "nuree",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "nóro",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nur-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nur-ē"
+        }
+      ],
+      "english": [
+        "white ant"
+      ],
+      "arabic_translation": "naml abyad",
+      "arabic_script": "نمل أبيض",
+      "ipa": "/nuˈreː/",
+      "simple_roman": "nuree",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "nōre",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nut",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nut"
+        },
+        {
+          "dialect": "D",
+          "form": "nuk"
+        }
+      ],
+      "english": [
+        "ear of corn"
+      ],
+      "arabic_translation": "sunbula",
+      "arabic_script": "سنبلة",
+      "ipa": "/nut/",
+      "simple_roman": "nut",
+      "categories": [
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nuttu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "nuttu"
+        }
+      ],
+      "english": [
+        "horn"
+      ],
+      "arabic_translation": "qarn",
+      "arabic_script": "قرن",
+      "ipa": "/ˈnut.tu/",
+      "simple_roman": "nuttu",
+      "categories": [
+        "animal",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "-ń"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-ń"
+        }
+      ],
+      "english": [
+        "noun-forming suffix"
+      ],
+      "variant_forms": [
+        "me-ń",
+        "widla-ń",
+        "wisla-ńi",
+        "kidiri-ń"
+      ],
+      "arabic_translation": "lahiqa",
+      "arabic_script": "لاحقة",
+      "ipa": "/ɲ/",
+      "simple_roman": "ny",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ńag",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ńag"
+        }
+      ],
+      "english": [
+        "go"
+      ],
+      "arabic_translation": "dhahaba",
+      "arabic_script": "ذهب",
+      "ipa": "/ɲag/",
+      "simple_roman": "nyag",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "nog",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ńai-r",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲡⲁⲓⲣ"
+        }
+      ],
+      "english": [
+        "bring to life"
+      ],
+      "arabic_translation": "ahya",
+      "arabic_script": "أحيا",
+      "ipa": "/ɲair/",
+      "simple_roman": "nyair",
+      "categories": [
+        "religion",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ńańis",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ńańis"
+        }
+      ],
+      "english": [
+        "green scum of the river"
+      ],
+      "arabic_translation": "tahalib al-nahr",
+      "arabic_script": "طحالب النهر",
+      "ipa": "/ˈɲa.ɲis/",
+      "simple_roman": "nyanis",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ńar",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲡⲁⲣ"
+        }
+      ],
+      "english": [
+        "save"
+      ],
+      "arabic_translation": "anqadha",
+      "arabic_script": "أنقذ",
+      "ipa": "/ɲar/",
+      "simple_roman": "nyar",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ńauīra",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲡⲁⲓⲣⲁ"
+        }
+      ],
+      "english": [
+        "tent"
+      ],
+      "arabic_translation": "khayma",
+      "arabic_script": "خيمة",
+      "ipa": "/ɲaˈuiː.ra/",
+      "simple_roman": "nyauiira",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ńei",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ńei"
+        }
+      ],
+      "english": [
+        "here"
+      ],
+      "arabic_translation": "huna",
+      "arabic_script": "هنا",
+      "ipa": "/ɲei/",
+      "simple_roman": "nyei",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ńel",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ńel"
+        }
+      ],
+      "english": [
+        "see"
+      ],
+      "arabic_translation": "ra'a",
+      "arabic_script": "رأى",
+      "ipa": "/ɲɛl/",
+      "simple_roman": "nyel",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "năl",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ńes",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲡⲉⲥ"
+        }
+      ],
+      "english": [
+        "pause",
+        "stop"
+      ],
+      "variant_forms": [],
+      "arabic_translation": "tawaqquf",
+      "arabic_script": "توقف",
+      "ipa": "/ɲɛs/",
+      "simple_roman": "nyes",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "naso",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ńisse",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲡⲓⲥⲥⲉ"
+        }
+      ],
+      "english": [
+        "holy"
+      ],
+      "arabic_translation": "muqaddas",
+      "arabic_script": "مقدس",
+      "ipa": "/ˈɲis.sɛ/",
+      "simple_roman": "nyisse",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ńo",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ńo"
+        }
+      ],
+      "english": [
+        "this"
+      ],
+      "variant_forms": [
+        "ńindi (plural)"
+      ],
+      "arabic_translation": "hadha",
+      "arabic_script": "هذا",
+      "ipa": "/ɲo/",
+      "simple_roman": "nyo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ńoe",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "ńoe"
+        }
+      ],
+      "english": [
+        "bad"
+      ],
+      "usage_examples": [
+        "utū ńoe = bad water"
+      ],
+      "arabic_translation": "sayyi'",
+      "arabic_script": "سيء",
+      "ipa": "/ɲoˈe/",
+      "simple_roman": "nyoe",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ńok",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲡⲟⲕ"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲡⲟⲕⲣ"
+        }
+      ],
+      "english": [
+        "honour",
+        "glory"
+      ],
+      "variant_forms": [
+        "ńok-kora (miracle)",
+        "ńok-o (glorious)"
+      ],
+      "arabic_translation": "majd",
+      "arabic_script": "مجد",
+      "ipa": "/ɲok/",
+      "simple_roman": "nyok",
+      "categories": [
+        "religion",
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ńon-j",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲡⲟⲛϫ"
+        }
+      ],
+      "english": [
+        "stand",
+        "be"
+      ],
+      "arabic_translation": "waqafa",
+      "arabic_script": "وقف",
+      "ipa": "/ɲonʒ/",
+      "simple_roman": "nyonj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ńur",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ńur"
+        }
+      ],
+      "english": [
+        "large"
+      ],
+      "variant_forms": [
+        "ńuar (plural)",
+        "ńur-ko (strongly)"
+      ],
+      "arabic_translation": "kabir",
+      "arabic_script": "كبير",
+      "ipa": "/ɲur/",
+      "simple_roman": "nyur",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 134. Note the phonetic shift in Murray's organization where Old Nubian words starting with ⲡ (p) are listed under the modern palatal nasal section (ń)."
+}

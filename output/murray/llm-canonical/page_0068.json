@@ -1,0 +1,603 @@
+{
+  "book_page_number": 20,
+  "letter_section": "B",
+  "entries": [
+    {
+      "headword": "baōn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "baōn"
+        }
+      ],
+      "english": [
+        "the month May 26–June 24"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "ⲡⲁⲱⲓ",
+          "meaning": ""
+        },
+        {
+          "language": "Egyptian",
+          "form": "baūna",
+          "meaning": ""
+        }
+      ],
+      "arabic_translation": "شهر بؤونة القبطي",
+      "arabic_script": "بؤونة",
+      "ipa": "/ˈba.oːn/",
+      "simple_roman": "baoon",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Coptic",
+      "is_archaic": false,
+      "example_sentence": "baōn ēni gāb-ir. = The month of Baona is in summer."
+    },
+    {
+      "headword": "bār",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bār"
+        },
+        {
+          "dialect": "M",
+          "form": "fār"
+        }
+      ],
+      "english": [
+        "choose",
+        "select",
+        "winnow",
+        "cleanse"
+      ],
+      "variant_forms": [
+        "bār-būl-ī",
+        "bāre-dī",
+        "bār-tēb-tir"
+      ],
+      "usage_examples": [
+        "bār-būl-ī the chosen.",
+        "bāre-dī winnowing fan.",
+        "nī aigi zénbi wōk-ked bār-in who convicteth me of sin?"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wari",
+          "meaning": "Hausa"
+        },
+        {
+          "language": "Central African",
+          "form": "bare",
+          "meaning": "Kanuri"
+        }
+      ],
+      "arabic_translation": "يختار / يذري",
+      "arabic_script": "يختار",
+      "ipa": "/ˈbaːr/",
+      "simple_roman": "baar",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bār-tēb-tir! = Be clean!"
+    },
+    {
+      "headword": "barak-ir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "barak-ir"
+        }
+      ],
+      "english": [
+        "ride"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "abarraka",
+          "meaning": "road (Auel)"
+        }
+      ],
+      "arabic_translation": "يركب",
+      "arabic_script": "يركب",
+      "ipa": "/baˈrak.ir/",
+      "simple_roman": "barakir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay masan-ir barak-re. = I ride the donkey."
+    },
+    {
+      "headword": "baram-būs",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "baram-būs"
+        }
+      ],
+      "english": [
+        "wild gourd"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "birma",
+          "meaning": "wild (Bedawe)"
+        }
+      ],
+      "arabic_translation": "حنظل بري",
+      "arabic_script": "شرى / حنظل",
+      "ipa": "/baˈram.buːs/",
+      "simple_roman": "barambuus",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "baras",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "baras"
+        },
+        {
+          "dialect": "M",
+          "form": "farássi"
+        }
+      ],
+      "english": [
+        "measure of corn"
+      ],
+      "arabic_translation": "مكيال للذرة",
+      "arabic_script": "كيال",
+      "ipa": "/ˈba.ras/",
+      "simple_roman": "baras",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bár-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bár-ē"
+        }
+      ],
+      "english": [
+        "interval",
+        "space",
+        "between"
+      ],
+      "usage_examples": [
+        "báré-gi between",
+        "báré-r between"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bare",
+          "meaning": "divide (Hausa)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "para",
+          "meaning": "space (Nandi)"
+        }
+      ],
+      "arabic_translation": "فراغ أو مسافة بين شيئين",
+      "arabic_script": "بين / فضاء",
+      "ipa": "/ˈbaː.reː/",
+      "simple_roman": "baree",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ī-nan bárē. = The interstices between the fingers."
+    },
+    {
+      "headword": "bárga-bárga",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bárga-bárga"
+        }
+      ],
+      "english": [
+        "striped",
+        "spotted"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "bariq",
+          "meaning": "shining"
+        }
+      ],
+      "arabic_translation": "مخطط أو منقط",
+      "arabic_script": "منقط / مخطط",
+      "ipa": "/ˈbar.ga.bar.ga/",
+      "simple_roman": "barga-barga",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "barg-ē",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "barg-ē"
+        }
+      ],
+      "english": [
+        "yellow",
+        "leprous"
+      ],
+      "usage_examples": [
+        "od bargī leprosy."
+      ],
+      "arabic_translation": "أصفر أو مصاب بالبرص",
+      "arabic_script": "أصفر / برص",
+      "ipa": "/ˈbar.geː/",
+      "simple_roman": "bargee",
+      "categories": [
+        "color",
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bárij",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bárij"
+        },
+        {
+          "dialect": "M",
+          "form": "fárij"
+        }
+      ],
+      "english": [
+        "rough",
+        "coarse"
+      ],
+      "arabic_translation": "خشن",
+      "arabic_script": "خشن",
+      "ipa": "/ˈbaː.ridʒ/",
+      "simple_roman": "barij",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "báris",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "báris"
+        }
+      ],
+      "english": [
+        "sheepskin covering the camel-saddle"
+      ],
+      "arabic_translation": "جلد الضأن الذي يغطي سرج الجمل",
+      "arabic_script": "جلد خروف للسرج",
+      "ipa": "/ˈbaː.ris/",
+      "simple_roman": "baris",
+      "categories": [
+        "animal",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "barís-k",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "barís-k"
+        },
+        {
+          "dialect": "D",
+          "form": "baris-kir"
+        }
+      ],
+      "english": [
+        "vomit"
+      ],
+      "usage_examples": [
+        "baris-kēl (M) vomit (noun).",
+        "baris-kid (D) vomit (noun)."
+      ],
+      "arabic_translation": "استفراغ أو تقيؤ",
+      "arabic_script": "يتقيأ",
+      "ipa": "/baˈris.k/",
+      "simple_roman": "barisk",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bar-j",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bar-j"
+        }
+      ],
+      "english": [
+        "rub",
+        "scratch"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wor-ju",
+          "meaning": "Bari"
+        },
+        {
+          "language": "Nilotic",
+          "form": "furo",
+          "meaning": "hoe (Shilluk)"
+        }
+      ],
+      "arabic_translation": "يحك أو يفرك",
+      "arabic_script": "يحك",
+      "ipa": "/ˈbar.dʒ/",
+      "simple_roman": "barj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bárra",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bárra"
+        }
+      ],
+      "english": [
+        "exterior",
+        "outside"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "barra",
+          "meaning": "outside"
+        }
+      ],
+      "arabic_translation": "خارج",
+      "arabic_script": "خارج",
+      "ipa": "/ˈbar.ra/",
+      "simple_roman": "barra",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "bárra-la gā-ir. = He is sitting outside."
+    },
+    {
+      "headword": "barrād",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "barrād"
+        },
+        {
+          "dialect": "KM",
+          "form": "barrāt"
+        }
+      ],
+      "english": [
+        "large earthenware vessel"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "barrāda-t",
+          "meaning": ""
+        }
+      ],
+      "arabic_translation": "إناء فخاري كبير",
+      "arabic_script": "برادة",
+      "ipa": "/barˈraːd/",
+      "simple_roman": "barraad",
+      "categories": [
+        "house",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "barri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "barri"
+        }
+      ],
+      "english": [
+        "land"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "barr",
+          "meaning": "land"
+        }
+      ],
+      "arabic_translation": "يابسة أو بر",
+      "arabic_script": "بر",
+      "ipa": "/ˈbar.ri/",
+      "simple_roman": "barri",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "barsa",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "barsa"
+        }
+      ],
+      "english": [
+        "clever"
+      ],
+      "arabic_translation": "ماهر أو ذكي",
+      "arabic_script": "ذكي",
+      "ipa": "/ˈbar.sa/",
+      "simple_roman": "barsa",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bársi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "bársi"
+        }
+      ],
+      "english": [
+        "twins"
+      ],
+      "usage_examples": [
+        "wīl-tūr-ki bársi-čī sāb-an-ōs-tár-gi kárē-tājīn-gi kal-ōs-ir-gi tōg-ōssan = yesterday evening the twins became cats and came and ate from the fish-pan and broke it."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "barsi",
+          "meaning": "term used in Upper Egypt; cf. barsā (troop)"
+        }
+      ],
+      "arabic_translation": "توأم",
+      "arabic_script": "توأم",
+      "ipa": "/ˈbar.si/",
+      "simple_roman": "barsi",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "bársi-čī werī-gi úski-sum. = she gave birth to twins."
+    },
+    {
+      "headword": "bas",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "bas"
+        },
+        {
+          "dialect": "K",
+          "form": "fása"
+        }
+      ],
+      "english": [
+        "date-stone"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "faṣa",
+          "meaning": "grapestone"
+        }
+      ],
+      "arabic_translation": "نواة التمر",
+      "arabic_script": "نواة البلح",
+      "ipa": "/bas/",
+      "simple_roman": "bas",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 20. Note the interesting ethnographic snippet regarding twins (bársi) transforming into cats at night in Nubian folklore. Several entries are loanwords from Arabic or Coptic dialects."
+}

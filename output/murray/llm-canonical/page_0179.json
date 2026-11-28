@@ -1,0 +1,541 @@
+{
+  "book_page_number": 131,
+  "letter_section": "N",
+  "entries": [
+    {
+      "headword": "nimít-tě",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "nimít-tě"
+        },
+        {
+          "dialect": "K",
+          "form": "nimét-te"
+        },
+        {
+          "dialect": "D",
+          "form": "nemét-ti"
+        }
+      ],
+      "english": [
+        "gnat"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "nimma-t",
+          "meaning": "ant"
+        }
+      ],
+      "arabic_translation": "ba'uda",
+      "arabic_script": "بعوضة",
+      "ipa": "/niˈmit.te/",
+      "simple_roman": "nimitte",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "nimitte ai-gi gobel-in. = The gnat bit me."
+    },
+    {
+      "headword": "nímně",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "nímně"
+        }
+      ],
+      "english": [
+        "antimony"
+      ],
+      "variant_forms": [
+        "nidmē"
+      ],
+      "arabic_translation": "ithmid",
+      "arabic_script": "إثمد",
+      "simple_roman": "nimne",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ninini",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ninini"
+        }
+      ],
+      "english": [
+        "flea"
+      ],
+      "arabic_translation": "burghuth",
+      "arabic_script": "برغوث",
+      "ipa": "/niˈni.ni/",
+      "simple_roman": "ninini",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nísar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "nísar"
+        },
+        {
+          "dialect": "K",
+          "form": "néser"
+        }
+      ],
+      "english": [
+        "dream"
+      ],
+      "arabic_translation": "hulm",
+      "arabic_script": "حلم",
+      "ipa": "/ˈni.sar/",
+      "simple_roman": "nisar",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nísar-ki nal-re. = I saw a dream."
+    },
+    {
+      "headword": "nis-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nis-ē"
+        }
+      ],
+      "english": [
+        "press on",
+        "throng about"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "lazz",
+          "meaning": "press on, molest"
+        }
+      ],
+      "arabic_translation": "daght",
+      "arabic_script": "ضغط",
+      "simple_roman": "nisee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "nísīd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nísīd"
+        },
+        {
+          "dialect": "M",
+          "form": "nisīdo"
+        }
+      ],
+      "english": [
+        "year before last"
+      ],
+      "variant_forms": [
+        "nísit-ki",
+        "nisetti",
+        "nisīdo",
+        "nisīda jōro"
+      ],
+      "usage_examples": [
+        "nísit-ki = the year before last",
+        "nisīda jōro = four years ago"
+      ],
+      "arabic_translation": "qabl al-am al-madi",
+      "arabic_script": "قبل العام الماضي",
+      "simple_roman": "niisid",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "niši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "niši"
+        },
+        {
+          "dialect": "Dai",
+          "form": "nuttu"
+        },
+        {
+          "dialect": "Dai",
+          "form": "dōtu"
+        }
+      ],
+      "english": [
+        "horn"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "nāž",
+          "meaning": "horn (Bil.)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ges",
+          "meaning": "horn (Som.)"
+        }
+      ],
+      "arabic_translation": "qarn",
+      "arabic_script": "قرن",
+      "ipa": "/ˈni.ʃi/",
+      "simple_roman": "nishi",
+      "categories": [
+        "animal",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nĭt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "nĭt"
+        }
+      ],
+      "english": [
+        "plait",
+        "weave"
+      ],
+      "variant_forms": [
+        "nītēt"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "latt",
+          "meaning": "bind tightly"
+        }
+      ],
+      "arabic_translation": "nasaja",
+      "arabic_script": "نسج",
+      "simple_roman": "nit",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nīyo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "nīyo"
+        }
+      ],
+      "english": [
+        "cream"
+      ],
+      "usage_examples": [
+        "su nīyi-būl = thick milk"
+      ],
+      "arabic_translation": "qishda",
+      "arabic_script": "قشدة",
+      "simple_roman": "niiyo",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nob",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nob"
+        }
+      ],
+      "english": [
+        "boil",
+        "cook in a pot"
+      ],
+      "variant_forms": [
+        "nob-il",
+        "nobe-dī"
+      ],
+      "arabic_translation": "ghala",
+      "arabic_script": "غلى",
+      "simple_roman": "nob",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nōb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nōb"
+        }
+      ],
+      "english": [
+        "Nubian",
+        "peasant",
+        "Nubian language"
+      ],
+      "usage_examples": [
+        "nōbī-n bain-id = the Nubian language",
+        "nōbī-n bań-id = the Mahass dialect"
+      ],
+      "arabic_translation": "Nubi",
+      "arabic_script": "نوبي",
+      "simple_roman": "noob",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nob-ir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nob-ir"
+        }
+      ],
+      "english": [
+        "shine",
+        "glitter"
+      ],
+      "variant_forms": [
+        "naubr-ē",
+        "nōbrě"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "labiro",
+          "meaning": "shine (Di.)"
+        }
+      ],
+      "arabic_translation": "lama'a",
+      "arabic_script": "لمع",
+      "simple_roman": "nobir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nōbro",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nōbro"
+        },
+        {
+          "dialect": "M",
+          "form": "nibare"
+        }
+      ],
+      "english": [
+        "spindle",
+        "shuttle"
+      ],
+      "arabic_translation": "mighzal",
+      "arabic_script": "مغزل",
+      "simple_roman": "noobro",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "noboj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "noboj"
+        }
+      ],
+      "english": [
+        "creep on one's belly"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "nabaj",
+          "meaning": "creep out of the egg"
+        }
+      ],
+      "arabic_translation": "zahafa",
+      "arabic_script": "زحف",
+      "simple_roman": "noboj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "nōd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "nōd"
+        }
+      ],
+      "english": [
+        "skim"
+      ],
+      "arabic_translation": "qashata",
+      "arabic_script": "قشط",
+      "simple_roman": "nood",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nodd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "nodd"
+        },
+        {
+          "dialect": "K",
+          "form": "nord"
+        }
+      ],
+      "english": [
+        "cut"
+      ],
+      "arabic_translation": "qata'a",
+      "arabic_script": "قطع",
+      "simple_roman": "nodd",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nog",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nog"
+        },
+        {
+          "dialect": "Dai",
+          "form": "nág"
+        },
+        {
+          "dialect": "M",
+          "form": "nog-ai"
+        }
+      ],
+      "english": [
+        "go",
+        "depart",
+        "precede",
+        "pass"
+      ],
+      "variant_forms": [
+        "nok-ti",
+        "nók-kir"
+      ],
+      "usage_examples": [
+        "ir-gi bi-nog-ran = they will pass before you"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "noho",
+          "meaning": "go back (Som.)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "log",
+          "meaning": "go (Di.)"
+        }
+      ],
+      "arabic_translation": "dhahaba",
+      "arabic_script": "ذهب",
+      "simple_roman": "nog",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wakti nog-os-on. = It is late."
+    }
+  ],
+  "extraction_notes": "Extracted entries for the letter N from page 131. Note that 'nōb' in Mahas is mentioned as having a derogatory connotation regarding servant girls."
+}

@@ -16,8 +16,12 @@ the source PDFs or the intermediate extraction files.
 |---|---|---|
 | 1. Explore | Read and query all 14,140 entries | git, and optionally `jq` or Python |
 | 2. Check | Run the DMLex readiness check and the tests | Python 3.10+ and [uv](https://docs.astral.sh/uv/) |
-| 3. Rebuild | Regenerate `output/corpus/` with `corpus/merger.py` | the local `output/<book>/` folders (not in git) |
+| 3. Rebuild | Regenerate `output/corpus/` with `corpus/merger.py` | nothing extra: the extraction JSON is in git |
 | 4. Extract | Re-run OCR or LLM extraction on the books | the PDFs in `books/`, API keys, Node 20.12+ |
+
+What's in git: code, docs, and all extraction output as JSON and OCR HTML (about 60 MB). What isn't:
+the book PDFs and the page images rendered from them (about 1.1 GB), because both are copies of
+copyrighted books. Level 4 regenerates the images from your own PDFs.
 
 ## 1. Explore the corpus
 
@@ -46,14 +50,13 @@ python3 dmlex/readiness.py
 uv run --no-project --with jsonschema==4.26.0 python -m unittest discover -s dmlex/tests
 ```
 
-The test that compares the full proverb export skips itself on a fresh clone, because the parsed
-proverbs (`output/proverbs/`) aren't in git.
+All tests run on a fresh clone, including the one that compares the full proverb export with
+`output/proverbs/`.
 
 ## 3. Rebuild the corpus
 
-`corpus/merger.py` reads every book's extraction output from `output/<book>/`. Those folders take
-about 1.2 GB and aren't in git, so a fresh clone can't rebuild the corpus. Either copy them from a
-machine that has them, or produce them with level 4. Then:
+`corpus/merger.py` reads every book's extraction output from `output/<book>/`. The JSON it needs is
+in git, so this works on a fresh clone with no keys and no API calls:
 
 ```bash
 python3 corpus/merger.py all

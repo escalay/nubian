@@ -1,0 +1,1033 @@
+{
+  "page_number": 105,
+  "total_entries": 48,
+  "entries": [
+    {
+      "headword": "ǧérke˘",
+      "headword_simple": "ǧerke",
+      "pos": "adv.",
+      "english": [
+        "behind the house"
+      ],
+      "verb_forms": {
+        "participle": "-b˘b- < -d˘b- §518"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ógıǧ˘kán˘ǧérké",
+          "english": "the man is behind the house."
+        },
+        {
+          "nubian": "ógıǧ˘kán˘ǧérkeb˘bún",
+          "english": "the man is (lying) behind the house."
+        }
+      ],
+      "categories": [
+        "spatial"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧérdel˘",
+      "headword_simple": "ǧerdel",
+      "pos": "n.",
+      "english": [
+        "bucket",
+        "pail"
+      ],
+      "object_form": "ǧerdélg(ı)˘, -gi",
+      "plural_form": "ǧerdelı",
+      "verb_forms": {
+        "present": "ǧerdeln˘ı́"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ǧérdello˘bókkori˘",
+          "english": "I (have) poured it into the bucket."
+        }
+      ],
+      "etymology": "[< جردل id.]",
+      "arabic_translation": "جردل",
+      "arabic_script": "جردل",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧéres",
+      "headword_simple": "ǧeres",
+      "pos": "n.",
+      "english": [
+        "bell"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ǧéres = ǧáras",
+          "english": "bell."
+        }
+      ],
+      "arabic_translation": "جرس",
+      "arabic_script": "جرس",
+      "categories": [
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧerǧé",
+      "headword_simple": "ǧerǧe",
+      "grammar_refs": [
+        "s.v. ǧū"
+      ],
+      "english": [
+        "go and wait"
+      ],
+      "verb_forms": {
+        "present": "ǧereǧ(ǧ)έ, ǧerıǧ(ǧ)έ"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧeríd˘",
+      "headword_simple": "ǧerid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696a",
+        "§2462"
+      ],
+      "english": [
+        "forearm"
+      ],
+      "object_form": "-ídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘; -ki, -ti",
+      "plural_form": "-ídi",
+      "etymology": "[Sudan Ar. خَريدة id.]",
+      "arabic_translation": "خريدة",
+      "arabic_script": "خريدة",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧeríf",
+      "headword_simple": "ǧerif",
+      "pos": "n.",
+      "english": [
+        "land along water's edge",
+        "land left bare by falling river",
+        "foreshore"
+      ],
+      "object_form": "ǧerífk(ı)˘, -ki",
+      "plural_form": "ǧér(ı)fı",
+      "etymology": "[< جرف id. §1361]",
+      "arabic_translation": "جرف",
+      "arabic_script": "جرف",
+      "categories": [
+        "geography",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧerribé",
+      "headword_simple": "ǧerribe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§5704"
+      ],
+      "english": [
+        "try",
+        "attempt",
+        "test"
+      ],
+      "verb_forms": {
+        "present": "āı˘ǧerribérı˘",
+        "perfect": "āı˘ǧerribé˘gori˘",
+        "imperative": "ǧerribé!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āı˘ǧerrubégori, āı˘éskımunun˘",
+          "english": "I (have) tried (and) I can't (do it)."
+        },
+        {
+          "nubian": "kobídkı˘bıǧerribérı˘tér˘ó́n˘kuskat˘tın˘",
+          "english": "I shall try the door, whether it can be opened."
+        },
+        {
+          "nubian": "εr˘ǧerribēgın˘élın˘",
+          "english": "if you try you (will) find him (her, it, them)."
+        }
+      ],
+      "etymology": "[< imperf. or imperat. stem of جرب id. + -έ́ §3636]",
+      "arabic_translation": "جرب",
+      "arabic_script": "جرب",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧerribérar˘",
+      "headword_simple": "ǧerriberar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff., 2207"
+      ],
+      "english": [
+        "trying"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧerriběríd˘",
+      "headword_simple": "ǧerriberid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff., 2260"
+      ],
+      "english": [
+        "trying"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧerriběr˘an",
+      "headword_simple": "ǧerriberan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff., 3899"
+      ],
+      "english": [
+        "tell to try",
+        "let try"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧerribé˘kattı˘",
+      "headword_simple": "ǧerribekatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be tried"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧerribē˘nál",
+      "headword_simple": "ǧerribenal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε'",
+        "§1871"
+      ],
+      "english": [
+        "see by trying"
+      ],
+      "verb_forms": {
+        "imperative": "ǧerribēnáll and ǧerribénal!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧerribé˘nal",
+      "headword_simple": "ǧerribenal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1964",
+        "§3783",
+        "§5705",
+        "§519"
+      ],
+      "english": [
+        "see by trying",
+        "try so as to see",
+        "try in order to see"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "guráb˘íríb˘bukálkattıgın˘ǧerrubέna˘lın˘",
+          "english": "the crow tries the rope to see whether it can (lit. will) be eaten."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧért(ı)˘",
+      "headword_simple": "ǧert",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d",
+        "§§2323ff."
+      ],
+      "english": [
+        "ornament (bracelet, necklace) worn by either sex at circumcision and marriage"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tınč(ı)˘",
+      "etymology": "[> جُرْتُك HSA, s.v. bridegroom].",
+      "arabic_translation": "جرتق",
+      "arabic_script": "جُرْتُك",
+      "categories": [
+        "culture",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ǧéruf˘",
+      "headword_simple": "ǧeruf",
+      "pos": "n.",
+      "english": [
+        "land along water's edge",
+        "land left bare by falling river",
+        "foreshore"
+      ],
+      "object_form": "ǧerúfk(ı)˘, -ki",
+      "etymology": "[< جرف id. §1361]",
+      "arabic_translation": "جرف",
+      "arabic_script": "جرف",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 105
+    },
+    {
+      "headword": "ğéruf˘",
+      "headword_simple": "ğéruf",
+      "english": [
+        "foreshore"
+      ],
+      "plural_form": "ğérufi˘",
+      "usage_examples": [
+        {
+          "nubian": "érid˘ğerúfkı˘kálin_ ",
+          "english": "the hippopotamus eats (what is growing on) the foreshore."
+        }
+      ],
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğét!",
+      "headword_simple": "ğét",
+      "pos": "verb",
+      "english": [
+        "swear"
+      ],
+      "verb_forms": {
+        "imperative": "ğét!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğétta˘",
+      "headword_simple": "ğetta",
+      "grammar_refs": [
+        "s.v. ğú"
+      ],
+      "english": [
+        "go and fetch"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğézma˘",
+      "headword_simple": "ğezma",
+      "english": [
+        "boot",
+        "shoe"
+      ],
+      "compounds": [
+        {
+          "form": "ğázma˘",
+          "meaning": "boot, shoe"
+        }
+      ],
+      "arabic_translation": "جزمة",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğezzár˘",
+      "headword_simple": "ğezzar",
+      "pos": "n.",
+      "english": [
+        "butcher"
+      ],
+      "verb_forms": {
+        "present": "-árk(ı)˘, -ki˘"
+      },
+      "categories": [
+        "professions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğír˘",
+      "headword_simple": "ğir",
+      "pos": "n.",
+      "english": [
+        "lime",
+        "calcium oxide"
+      ],
+      "verb_forms": {
+        "present": "ğírk(ı)˘, -ki˘"
+      },
+      "categories": [
+        "materials"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğír",
+      "headword_simple": "ğir",
+      "grammar_refs": [
+        "§1114"
+      ],
+      "english": [
+        "go",
+        "count"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğibál˘",
+      "headword_simple": "ğibal",
+      "pos": "n.",
+      "english": [
+        "plural of mountain"
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğibéd",
+      "headword_simple": "ğibed",
+      "pos": "v.i.",
+      "english": [
+        "proceed",
+        "come",
+        "go"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âigonon˘ğibét!",
+          "english": "come (go) with me."
+        },
+        {
+          "nubian": "âigonon˘ğibédεn˘",
+          "english": "you say (he, she says) 'come (go) with me'."
+        },
+        {
+          "nubian": "âigonon˘ğibédwε!",
+          "english": "come (pl., go pl.) with me."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğibél",
+      "headword_simple": "ğibel",
+      "grammar_refs": [
+        "§1195"
+      ],
+      "english": [
+        "go along out",
+        "come along out"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âigonon˘ğibél!",
+          "english": "come along out with me"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğíbid˘",
+      "headword_simple": "ğibid",
+      "pos": "n.",
+      "english": [
+        "platform of water-wheel bearing track round which cattle walk"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğíbid˘félegirtōn, téŋ˘kóččır˘éskedun˘",
+          "english": "the platform is (made) of beams, (and) on top of it is earth."
+        },
+        {
+          "nubian": "moís˘ğibıŋ˘kóččır˘",
+          "english": "the cattle-track is on the platform."
+        }
+      ],
+      "categories": [
+        "agriculture",
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğíbın˘",
+      "headword_simple": "ğibin",
+      "pos": "n.",
+      "english": [
+        "cheese"
+      ],
+      "verb_forms": {
+        "present": "ğibíŋ(ı)˘, -gi˘"
+      },
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğíbna˘",
+      "headword_simple": "ğibna",
+      "pos": "n.",
+      "english": [
+        "cheese"
+      ],
+      "verb_forms": {
+        "present": "-nag˘, -nȧg˘"
+      },
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğídda˘",
+      "headword_simple": "ghidda",
+      "pos": "n.",
+      "english": [
+        "body",
+        "corpse"
+      ],
+      "verb_forms": {
+        "present": "-dag˘"
+      },
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğígid˘",
+      "headword_simple": "ghigid",
+      "pos": "n.",
+      "english": [
+        "head-piece or foot-piece of frame of bedstead"
+      ],
+      "verb_forms": {
+        "present": "ğigídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘"
+      },
+      "categories": [
+        "furniture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğígıd",
+      "headword_simple": "ghigid",
+      "pos": "v.t.",
+      "english": [
+        "rub",
+        "polish",
+        "wipe"
+      ],
+      "verb_forms": {
+        "present": "âi˘ğígídri˘, εr˘ğígídın˘ (-dı̄n˘, -dín˘); perf. âi˘ğigíd-kori˘ (-ítk-)."
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 105
+    },
+    {
+      "headword": "ğıgıd-",
+      "headword_simple": "gigid-",
+      "pos": "v.t.",
+      "english": [
+        "rub",
+        "polish",
+        "wipe"
+      ],
+      "verb_forms": {
+        "present": "ğígıdın",
+        "imperative": "ğigıtl, pl. ğigidwɛl (-gídwė!, -gídde!)"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğigidar˘",
+      "headword_simple": "gigidar",
+      "pos": "n.",
+      "english": [
+        "rubbing",
+        "etc."
+      ],
+      "verb_forms": {
+        "present": "ğígıdın",
+        "imperative": "ğigıtl"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ím˘bérkı˘kınnɛ́ğ˘ğígıt",
+          "english": "polish this wood a little."
+        },
+        {
+          "nubian": "tém˘míssır˘ğígıdın",
+          "english": "(a) (s)he rubs his (her) eye(s), lit. (s)he rubs in his (her) eye; (b) (s)he wipes his (her) eye(s)."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğıgıdı́d˘",
+      "headword_simple": "gigidid",
+      "pos": "n.",
+      "english": [
+        "rubbing"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğıgıd-an˘",
+      "headword_simple": "gigid-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to rub",
+        "let rub"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğıgıd-bū-",
+      "headword_simple": "gigid-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a rubbed (etc.) state or condition"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğigıdr-ɛg-āğ-",
+      "headword_simple": "gigidr-eg-aag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having rubbed"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğigıd-ɛ-dól-",
+      "headword_simple": "gigid-e-dol-",
+      "pos": "v.t.",
+      "english": [
+        "be about to rub"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ínguk˘kınnɛ́ğ˘ğigıdɛdólli",
+          "english": "I am just going to polish these a little."
+        },
+        {
+          "nubian": "ínguk˘kınnɛ́ğ˘ğıgıdıddɛdólli",
+          "english": "I am just going to polish (each of) these a little."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğigidɛd-āğ-",
+      "headword_simple": "gigided-aag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having rubbed"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğigıd-kattı-",
+      "headword_simple": "gigid-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be rubbed"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğigılt(ı)˘",
+      "headword_simple": "gigilt(i)",
+      "pos": "n.",
+      "english": [
+        "kidney"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "án˘ğígılt˘áig˘óddın",
+          "english": "I have a pain in the kidneys."
+        }
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğigır˘",
+      "headword_simple": "gigir",
+      "pos": "n.",
+      "english": [
+        "mouse",
+        "rat"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğigırnārt(ı)˘",
+      "headword_simple": "gigirnarti(i)",
+      "pos": "n.",
+      "english": [
+        "Gigernarti (on map)",
+        "an island about 26 miles above Ed-Debba [Mouse Island]"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "geography",
+        "toponyms"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğigír-kırı˘",
+      "headword_simple": "gigir-kiri",
+      "pos": "adj.",
+      "english": [
+        "resembling the mouse or rat",
+        "mouselike",
+        "ratlike"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğíllɛ",
+      "headword_simple": "gille",
+      "pos": "v.t.",
+      "english": [
+        "think",
+        "think of",
+        "think about",
+        "remember"
+      ],
+      "verb_forms": {
+        "present": "âı˘ğílleri˘, er˘ğíllen˘ (-lē˘, -lė˘)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "er˘míngı˘ğíllɛn?",
+          "english": "what are you thinking about?; what do you remember?"
+        },
+        {
+          "nubian": "ar˘nálmɛŋkıru˘ğíllɛmunun",
+          "english": "unless we see him (her, it, them) we don't think of (can't remember § 5377) him (her, it, them), lit. if we don't see him...."
+        }
+      ],
+      "categories": [
+        "cognition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğíllɛrar˘",
+      "headword_simple": "gillerar",
+      "pos": "n.",
+      "english": [
+        "thinking",
+        "etc."
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "cognition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğillɛr-an˘",
+      "headword_simple": "giller-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to think",
+        "let think",
+        "etc."
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    },
+    {
+      "headword": "ğíllɛ-bū-",
+      "headword_simple": "gille-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a thought-of (etc.) state or condition"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 105
+    }
+  ]
+}

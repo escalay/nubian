@@ -1,0 +1,615 @@
+{
+  "book_page_number": 106,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kor",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kor"
+        }
+      ],
+      "english": [
+        "Zizyphus spina Christi",
+        "Christ's thorn jujube"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ga. kore",
+          "meaning": "thorn"
+        }
+      ],
+      "arabic_translation": "nabq",
+      "arabic_script": "نبق",
+      "ipa": "/kor/",
+      "simple_roman": "kor",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kor en kedi-r. = There is a jujube tree on the hill."
+    },
+    {
+      "headword": "kōr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kōr"
+        },
+        {
+          "dialect": "ON",
+          "form": "kop"
+        }
+      ],
+      "english": [
+        "sore",
+        "wound",
+        "ulcer",
+        "corpse",
+        "carrion"
+      ],
+      "variant_forms": [
+        "kōr-ī",
+        "kōr mili",
+        "kōr-dī",
+        "kōri-ndi",
+        "kōr-ndi"
+      ],
+      "arabic_translation": "jurḥ",
+      "arabic_script": "جرح",
+      "ipa": "/ˈkoːr/",
+      "simple_roman": "koor",
+      "categories": [
+        "body",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōr v.i. rot, decay. = The wound is decaying."
+    },
+    {
+      "headword": "kor",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kor"
+        }
+      ],
+      "english": [
+        "be folded",
+        "be doubled",
+        "be ruffled",
+        "be crumpled"
+      ],
+      "variant_forms": [
+        "kōr-ti",
+        "kūr-ti"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "Shi. gor",
+          "meaning": "angle, corner"
+        },
+        {
+          "language": "Central African",
+          "form": "Zag. kurru",
+          "meaning": "angle"
+        }
+      ],
+      "arabic_translation": "anṭawá",
+      "arabic_script": "انطوى",
+      "ipa": "/kor/",
+      "simple_roman": "kor",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tōd kor-būm. = This boy is wrapped up in himself."
+    },
+    {
+      "headword": "kor",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kor"
+        }
+      ],
+      "english": [
+        "fasten",
+        "bind together",
+        "join broken pieces"
+      ],
+      "arabic_translation": "rabaṭ",
+      "arabic_script": "ربط",
+      "ipa": "/kor/",
+      "simple_roman": "kor",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay kor-r. = I fasten it."
+    },
+    {
+      "headword": "kor",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kor"
+        },
+        {
+          "dialect": "Mid",
+          "form": "kor-ti"
+        }
+      ],
+      "english": [
+        "camel-saddle"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kūr",
+          "meaning": "camel-saddle"
+        }
+      ],
+      "arabic_translation": "kūr",
+      "arabic_script": "كور",
+      "ipa": "/kor/",
+      "simple_roman": "kor",
+      "categories": [
+        "tool",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kor en kam-ir. = The saddle is on the camel."
+    },
+    {
+      "headword": "kōrāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kōrāb"
+        },
+        {
+          "dialect": "D",
+          "form": "korrob"
+        }
+      ],
+      "english": [
+        "spider",
+        "wasp"
+      ],
+      "variant_forms": [
+        "kōrāb dūl",
+        "kōrāb kīna",
+        "korābē"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "Shi. orāp",
+          "meaning": "insect"
+        }
+      ],
+      "arabic_translation": "‘ankabūt",
+      "arabic_script": "عنكبوت",
+      "ipa": "/ˈkoː.raːb/",
+      "simple_roman": "kooraab",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōrāb kīna el-l. = See the small wasp."
+    },
+    {
+      "headword": "korán",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "korán"
+        },
+        {
+          "dialect": "DM",
+          "form": "kōrri"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kora"
+        }
+      ],
+      "english": [
+        "lizard"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "Ti. gerë",
+          "meaning": "lizard"
+        }
+      ],
+      "arabic_translation": "suḥliyyah",
+      "arabic_script": "سحلية",
+      "ipa": "/koˈran/",
+      "simple_roman": "koran",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "korán bā-n ir-ir. = The lizard runs on the wall."
+    },
+    {
+      "headword": "koráy",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "koráy"
+        }
+      ],
+      "english": [
+        "frog"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "Ti. kuīraye",
+          "meaning": "frog"
+        }
+      ],
+      "arabic_translation": "ḍifdi‘",
+      "arabic_script": "ضفدع",
+      "ipa": "/koˈraj/",
+      "simple_roman": "koray",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "koráy amán-ir siri-r. = The frog swims in the water."
+    },
+    {
+      "headword": "korč",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "korč"
+        },
+        {
+          "dialect": "M",
+          "form": "korč-āwi"
+        }
+      ],
+      "english": [
+        "big white sheep with brown spots"
+      ],
+      "arabic_translation": "kharūf abqaṭ",
+      "arabic_script": "خروف أبقط",
+      "ipa": "/kortʃ/",
+      "simple_roman": "korch",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "korč ēn ed-ir. = The spotted sheep is on the shore."
+    },
+    {
+      "headword": "kord",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "kord"
+        }
+      ],
+      "english": [
+        "see"
+      ],
+      "arabic_translation": "ra'á",
+      "arabic_script": "رأى",
+      "ipa": "/kord/",
+      "simple_roman": "kord",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tār-ga kord-i. = I saw him."
+    },
+    {
+      "headword": "kore",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kore"
+        }
+      ],
+      "english": [
+        "smallpox"
+      ],
+      "arabic_translation": "judarī",
+      "arabic_script": "جدري",
+      "ipa": "/ˈko.re/",
+      "simple_roman": "kore",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "kore en iwel-ir. = There is smallpox in the village."
+    },
+    {
+      "headword": "korē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "korē"
+        },
+        {
+          "dialect": "ON",
+          "form": "kope"
+        }
+      ],
+      "english": [
+        "feast",
+        "sacrament",
+        "feast of Bairam"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "Heb. kērāh",
+          "meaning": "banquet"
+        }
+      ],
+      "arabic_translation": "‘īd",
+      "arabic_script": "عيد",
+      "ipa": "/koˈreː/",
+      "simple_roman": "koree",
+      "categories": [
+        "religion",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "korē tār-in. = The feast has come."
+    },
+    {
+      "headword": "kōrē",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "kōrē"
+        }
+      ],
+      "english": [
+        "big"
+      ],
+      "arabic_translation": "kabīr",
+      "arabic_script": "كبير",
+      "ipa": "/ˈkoː.reː/",
+      "simple_roman": "kooree",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "u kōrē. = You are big."
+    },
+    {
+      "headword": "kōrej",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kōrej"
+        },
+        {
+          "dialect": "D",
+          "form": "kōrej"
+        },
+        {
+          "dialect": "K",
+          "form": "kārij"
+        }
+      ],
+      "english": [
+        "basket",
+        "box made of palm-leaves"
+      ],
+      "arabic_translation": "sallah",
+      "arabic_script": "سلة",
+      "ipa": "/ˈkoː.redʒ/",
+      "simple_roman": "koorej",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōrej-ga tē-ne. = Bring the basket."
+    },
+    {
+      "headword": "kōrgos",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kōrgos"
+        }
+      ],
+      "english": [
+        "yellow",
+        "saffron yellow",
+        "gamboge"
+      ],
+      "variant_forms": [
+        "kōrgos fērel"
+      ],
+      "arabic_translation": "aṣfar",
+      "arabic_script": "أصفر",
+      "ipa": "/ˈkoːr.ɡos/",
+      "simple_roman": "koorgos",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Greek",
+      "is_archaic": false,
+      "example_sentence": "gaskátti-n kōrgos. = The yolk of an egg."
+    },
+    {
+      "headword": "kori",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kori"
+        }
+      ],
+      "english": [
+        "leather"
+      ],
+      "arabic_translation": "jild",
+      "arabic_script": "جلد",
+      "ipa": "/ˈko.ri/",
+      "simple_roman": "kori",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kori en nēs-ir. = There is leather on the bed."
+    },
+    {
+      "headword": "kōris",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kōris"
+        },
+        {
+          "dialect": "KD",
+          "form": "kōrsī"
+        }
+      ],
+      "english": [
+        "shoe"
+      ],
+      "arabic_translation": "ḥidhā’",
+      "arabic_script": "حذاء",
+      "ipa": "/ˈkoː.ris/",
+      "simple_roman": "kooris",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōris-ga dīp-ne. = Put on the shoes."
+    },
+    {
+      "headword": "kor-j",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kor-j"
+        }
+      ],
+      "english": [
+        "break",
+        "split"
+      ],
+      "variant_forms": [
+        "korj-ād",
+        "korja-fī"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ba. kor",
+          "meaning": "divide"
+        }
+      ],
+      "arabic_translation": "kasara",
+      "arabic_script": "كسر",
+      "ipa": "/ˈkordʒ/",
+      "simple_roman": "korj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "korj-ād. = It is broken."
+    },
+    {
+      "headword": "kōrkī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kōrkī"
+        },
+        {
+          "dialect": "M",
+          "form": "kaka"
+        }
+      ],
+      "english": [
+        "frog"
+      ],
+      "arabic_translation": "ḍifdi‘",
+      "arabic_script": "ضفدع",
+      "ipa": "/ˈkoːr.kiː/",
+      "simple_roman": "koorkii",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kaka amán-ir siri-r. = The frog swims in the water."
+    }
+  ],
+  "extraction_notes": "Entry 12 was spelled korē in the image but OCR listed it as korō. Given Murray's typeface, I prioritized the image. Entry 18 kor-j is identified as an intensive form of an hypothetical root kor."
+}

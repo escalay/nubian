@@ -1,0 +1,481 @@
+{
+  "book_page_number": 164,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "tígid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tígid"
+        }
+      ],
+      "english": [
+        "large pincers"
+      ],
+      "cognates": [],
+      "arabic_translation": "كماشة",
+      "arabic_script": "كماشة",
+      "ipa": "/ˈti.ɡid/",
+      "simple_roman": "tigid",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tígid-ka taran. = I am bringing the large pincers."
+    },
+    {
+      "headword": "tij",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "tij"
+        }
+      ],
+      "english": [
+        "justice",
+        "just"
+      ],
+      "variant_forms": [
+        "TIÐ-KANE",
+        "TIÐ-KATTI"
+      ],
+      "cognates": [],
+      "arabic_translation": "عدل",
+      "arabic_script": "عدل",
+      "ipa": "/tidʒ/",
+      "simple_roman": "tij",
+      "categories": [
+        "religion",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "TIÐ-KATTI masi-re. = A just man is good."
+    },
+    {
+      "headword": "tiket",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tiket"
+        }
+      ],
+      "english": [
+        "stupid"
+      ],
+      "cognates": [],
+      "arabic_translation": "غبي",
+      "arabic_script": "غبي",
+      "ipa": "/ˈti.ket/",
+      "simple_roman": "tiket",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter tiket-u. = He is stupid."
+    },
+    {
+      "headword": "tilim",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "tilim"
+        }
+      ],
+      "english": [
+        "glitter"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "iltima'",
+          "meaning": "glitter"
+        }
+      ],
+      "arabic_translation": "يلمع",
+      "arabic_script": "يلمع",
+      "ipa": "/tiˈlim/",
+      "simple_roman": "tilim",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ōru tilim-ri. = The gold is glittering."
+    },
+    {
+      "headword": "till",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "till"
+        }
+      ],
+      "english": [
+        "be moist",
+        "sweat"
+      ],
+      "variant_forms": [
+        "till-átti",
+        "tíll-att-an",
+        "tillō-bū",
+        "til"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ṭell",
+          "meaning": "moist"
+        },
+        {
+          "language": "Egyptian",
+          "form": "telet",
+          "meaning": "drip"
+        }
+      ],
+      "arabic_translation": "يعرق",
+      "arabic_script": "يعرق",
+      "ipa": "/tilː/",
+      "simple_roman": "till",
+      "categories": [
+        "body",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tíll-atti-re. = I am sweating."
+    },
+    {
+      "headword": "tillé",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tillé"
+        }
+      ],
+      "english": [
+        "desert date tree",
+        "higlig tree"
+      ],
+      "cognates": [],
+      "arabic_translation": "هجليج",
+      "arabic_script": "هجليج",
+      "ipa": "/tilˈle/",
+      "simple_roman": "tillee",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tillé báss-u. = The desert date is bitter."
+    },
+    {
+      "headword": "tílli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tílli"
+        }
+      ],
+      "english": [
+        "net"
+      ],
+      "cognates": [],
+      "arabic_translation": "شبكة صيد",
+      "arabic_script": "شبكة",
+      "ipa": "/ˈtil.li/",
+      "simple_roman": "tilli",
+      "categories": [
+        "tool",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tílli-ka doro-re. = I am throwing the net."
+    },
+    {
+      "headword": "timē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "timē",
+          "plural": "timil"
+        }
+      ],
+      "english": [
+        "horns of an antelope blown as a musical instrument"
+      ],
+      "cognates": [],
+      "arabic_translation": "بوق من قرن الظبي",
+      "arabic_script": "بوق من قرن الظبي",
+      "ipa": "/tiˈmeː/",
+      "simple_roman": "timee",
+      "categories": [
+        "music",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter timē-ka ur-i. = He blew the antelope horn."
+    },
+    {
+      "headword": "tímme",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "tímme"
+        }
+      ],
+      "english": [
+        "pumpkin"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "taml-ō",
+          "meaning": "pumpkin"
+        }
+      ],
+      "arabic_translation": "يقطين",
+      "arabic_script": "يقطين",
+      "ipa": "/ˈtim.me/",
+      "simple_roman": "timme",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tímme-ka tír. = Give the pumpkin."
+    },
+    {
+      "headword": "timmit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "timmit"
+        }
+      ],
+      "english": [
+        "giraffe"
+      ],
+      "cognates": [],
+      "arabic_translation": "زرافة",
+      "arabic_script": "زرافة",
+      "ipa": "/ˈtim.mit/",
+      "simple_roman": "timmit",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay timmit-ka killa-re. = I see a giraffe."
+    },
+    {
+      "headword": "tin",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tin"
+        }
+      ],
+      "english": [
+        "his",
+        "hers"
+      ],
+      "variant_forms": [
+        "timbáb",
+        "timbáṇṇa",
+        "timbanníssi",
+        "tímbes",
+        "tembúru",
+        "tinéčča(r)",
+        "tinēn",
+        "tiníssi",
+        "tittōd",
+        "tissōd",
+        "tíwri"
+      ],
+      "cognates": [],
+      "arabic_translation": "له / لها",
+      "arabic_script": "ـه / ـها",
+      "ipa": "/tin/",
+      "simple_roman": "tin",
+      "categories": [
+        "grammar",
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "ta-r",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tin-báb dūm-u. = His father is here."
+    },
+    {
+      "headword": "tín",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tín"
+        }
+      ],
+      "english": [
+        "west",
+        "western"
+      ],
+      "variant_forms": [
+        "tín-o",
+        "tín-gar"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tieno",
+          "meaning": "west"
+        },
+        {
+          "language": "Meroitic",
+          "form": "tiṅkel",
+          "meaning": "west-border"
+        }
+      ],
+      "arabic_translation": "غرب",
+      "arabic_script": "غرب",
+      "ipa": "/tin/",
+      "simple_roman": "tin",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tin-gar nál-e. = Look to the west."
+    },
+    {
+      "headword": "tíndi-bíndi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tíndi-bíndi"
+        }
+      ],
+      "english": [
+        "incomplete",
+        "imperfect"
+      ],
+      "cognates": [],
+      "arabic_translation": "ناقص",
+      "arabic_script": "ناقص",
+      "ipa": "/ˈtin.di.ˈbin.di/",
+      "simple_roman": "tindi-bindi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ē masi-re, tíndi-bíndi-u. = This is not good, it is incomplete."
+    },
+    {
+      "headword": "tínē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tínē"
+        }
+      ],
+      "english": [
+        "sandstorm"
+      ],
+      "cognates": [],
+      "arabic_translation": "عاصفة رملية",
+      "arabic_script": "عاصفة رملية",
+      "ipa": "/ˈti.neː/",
+      "simple_roman": "tinee",
+      "categories": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tínē-n teran. = A sandstorm is coming."
+    },
+    {
+      "headword": "tiṅgel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "tiṅgel"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tigil"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tanni"
+        }
+      ],
+      "english": [
+        "ape"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "jagirá",
+          "meaning": "monkey"
+        },
+        {
+          "language": "Arabic",
+          "form": "tigl",
+          "meaning": "ape (Shuwa dialect)"
+        }
+      ],
+      "arabic_translation": "قرد",
+      "arabic_script": "سعدان",
+      "ipa": "/ˈtiŋ.ɡel/",
+      "simple_roman": "tingel",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "tiṅgel kágur-ur kōn-ir. = The ape is on the mountain."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 164. Noted the Old Nubian entry 'tij' which refers to justice/righteousness. Dialect variations for 'ape' (tiṅgel) and 'west' (tin) were treated as variant forms within those entries. The pronoun 'tin' was separated from the adjective 'tin' (west) as they represent different grammatical functions."
+}

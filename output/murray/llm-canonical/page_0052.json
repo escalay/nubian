@@ -1,0 +1,516 @@
+{
+  "book_page_number": 4,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "ā-di",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ā-di"
+        }
+      ],
+      "english": [
+        "we"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "only used of Midobis"
+      ],
+      "arabic_translation": "nahnu",
+      "arabic_script": "نحن",
+      "ipa": "/ˈaːdi/",
+      "simple_roman": "aadi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "adi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "adi"
+        },
+        {
+          "dialect": "K",
+          "form": "edi"
+        },
+        {
+          "dialect": "D",
+          "form": "ēdi"
+        }
+      ],
+      "english": [
+        "hyena"
+      ],
+      "variant_forms": [
+        "ādi",
+        "edi",
+        "ēdi"
+      ],
+      "arabic_translation": "dabu",
+      "arabic_script": "ضبع",
+      "ipa": "/ˈadi/",
+      "simple_roman": "adi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "a-r",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ádi",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ádi"
+        }
+      ],
+      "english": [
+        "see",
+        "behold"
+      ],
+      "variant_forms": [
+        "ā-di"
+      ],
+      "usage_examples": [
+        "ai ádi nógsi See! I am gone."
+      ],
+      "arabic_translation": "unzhur",
+      "arabic_script": "انظر",
+      "ipa": "/ˈadi/",
+      "simple_roman": "adi",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "adin",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "adin"
+        },
+        {
+          "dialect": "KM",
+          "form": "adīni",
+          "plural": "adīni"
+        }
+      ],
+      "english": [
+        "this",
+        "these"
+      ],
+      "arabic_translation": "hadha",
+      "arabic_script": "هذا",
+      "ipa": "/ˈadin/",
+      "simple_roman": "adin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "édi",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "adir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "adir"
+        }
+      ],
+      "english": [
+        "winter"
+      ],
+      "variant_forms": [],
+      "arabic_translation": "shitaa'",
+      "arabic_script": "شتاء",
+      "ipa": "/ˈadir/",
+      "simple_roman": "adir",
+      "categories": [
+        "time",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "adl",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "adl"
+        }
+      ],
+      "english": [
+        "stoop"
+      ],
+      "variant_forms": [
+        "adla"
+      ],
+      "arabic_translation": "inhana",
+      "arabic_script": "انحنى",
+      "ipa": "/adl/",
+      "simple_roman": "adl",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "adw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "adw"
+        }
+      ],
+      "english": [
+        "fear",
+        "be hostile"
+      ],
+      "variant_forms": [
+        "adw-ir",
+        "adúwi"
+      ],
+      "simple_roman": "adw",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "af",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "af"
+        },
+        {
+          "dialect": "KD",
+          "form": "ab"
+        }
+      ],
+      "english": [
+        "throw",
+        "rock a child in one's arms"
+      ],
+      "arabic_translation": "rama",
+      "arabic_script": "رمى",
+      "ipa": "/af/",
+      "simple_roman": "af",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "ab",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "af",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "af"
+        },
+        {
+          "dialect": "KD",
+          "form": "āb"
+        },
+        {
+          "dialect": "KD",
+          "form": "hab"
+        }
+      ],
+      "english": [
+        "catch",
+        "skim cold liquids"
+      ],
+      "arabic_translation": "amsaka",
+      "arabic_script": "أمسك",
+      "ipa": "/af/",
+      "simple_roman": "af",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "hab",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "afas-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "afas-ē"
+        }
+      ],
+      "english": [
+        "rope that binds the pots to the water-wheel"
+      ],
+      "simple_roman": "afasee",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "affa",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "anna"
+        },
+        {
+          "dialect": "ON",
+          "form": "affa"
+        }
+      ],
+      "english": [
+        "for"
+      ],
+      "ipa": "/ˈaffa/",
+      "simple_roman": "affa",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "affāki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "affāki"
+        }
+      ],
+      "english": [
+        "date-buds"
+      ],
+      "ipa": "/afˈfaːki/",
+      "simple_roman": "affaaki",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "áffi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "áffi"
+        }
+      ],
+      "english": [
+        "child",
+        "boy"
+      ],
+      "variant_forms": [
+        "áffi-tōd",
+        "áffi-an",
+        "áffi-kanē"
+      ],
+      "arabic_translation": "tifl",
+      "arabic_script": "طفل",
+      "ipa": "/ˈafːi/",
+      "simple_roman": "affi",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "afoggi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "afoggi"
+        }
+      ],
+      "english": [
+        "sailor"
+      ],
+      "ipa": "/aˈfɔɡːi/",
+      "simple_roman": "afoggi",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "afti",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "afti"
+        }
+      ],
+      "english": [
+        "near"
+      ],
+      "arabic_translation": "qareeb",
+      "arabic_script": "قريب",
+      "ipa": "/ˈafti/",
+      "simple_roman": "afti",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "ábid",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ag",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ag"
+        }
+      ],
+      "english": [
+        "paternal uncle"
+      ],
+      "usage_examples": [
+        "only in ambann-ag paternal uncle"
+      ],
+      "arabic_translation": "amm",
+      "arabic_script": "عم",
+      "simple_roman": "ag",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "ēnḡa",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "āg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "āg"
+        },
+        {
+          "dialect": "ON",
+          "form": "ak"
+        },
+        {
+          "dialect": "Dai",
+          "form": "āku"
+        }
+      ],
+      "english": [
+        "be",
+        "exist",
+        "continue",
+        "live",
+        "sit"
+      ],
+      "usage_examples": [
+        "ai āgsi kirin = where I was",
+        "mándo ged ā-tūbsi = I used to ford it there"
+      ],
+      "arabic_translation": "yakun",
+      "arabic_script": "يكون",
+      "ipa": "/aːɡ/",
+      "simple_roman": "aag",
+      "categories": [
+        "action",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "agāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "agāb"
+        },
+        {
+          "dialect": "M",
+          "form": "abāg"
+        }
+      ],
+      "english": [
+        "end",
+        "patch",
+        "remnant",
+        "heel",
+        "stem"
+      ],
+      "variant_forms": [
+        "ósi-n agāb",
+        "küb-in agāb",
+        "agāb-an"
+      ],
+      "simple_roman": "agaab",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 4. Noted two separate entries for 'af' with different meanings. 'āg' is a highly significant verb used both for 'to be/sit' and as a habitual marker in Nubian grammar. Dialect variants for 'agāb' show metathesis (agāb vs abāg)."
+}

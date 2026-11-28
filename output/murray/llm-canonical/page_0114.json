@@ -1,0 +1,783 @@
+{
+  "book_page_number": 66,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "gúgm-e",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gúgm-e"
+        },
+        {
+          "dialect": "K",
+          "form": "úgm-e"
+        }
+      ],
+      "english": [
+        "owl"
+      ],
+      "arabic_translation": "buma",
+      "arabic_script": "بومة",
+      "ipa": "/ˈɡuɡmɛ/",
+      "simple_roman": "gugme",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gúgm-e ur-lo teei. = The owl sits on the head."
+    },
+    {
+      "headword": "gul",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gul"
+        }
+      ],
+      "english": [
+        "scatter",
+        "spread",
+        "sow"
+      ],
+      "usage_examples": [
+        "ille-gi, serín-gi gul K. sow wheat, barley."
+      ],
+      "arabic_translation": "badhara",
+      "arabic_script": "بذر",
+      "ipa": "/ˈɡul/",
+      "simple_roman": "gul",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ille-gi serín-gi gul. = Sow wheat and barley."
+    },
+    {
+      "headword": "gullaroda",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gullaroda"
+        }
+      ],
+      "english": [
+        "palm-leaf"
+      ],
+      "arabic_translation": "khaws al-nakhil",
+      "arabic_script": "خوص النخيل",
+      "ipa": "/ɡullaˈrɔda/",
+      "simple_roman": "gullaroda",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gullaroda-lo tēge bī-ter-ī. = I will weave with the palm leaf."
+    },
+    {
+      "headword": "gulla",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gulla"
+        },
+        {
+          "dialect": "K",
+          "form": "gullu-d"
+        }
+      ],
+      "english": [
+        "water-jar",
+        "pitcher"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḳulla-t"
+        }
+      ],
+      "arabic_translation": "qulla",
+      "arabic_script": "قلة",
+      "ipa": "/ˈɡulla/",
+      "simple_roman": "gulla",
+      "categories": [
+        "house",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "gulla-r aman tagir. = Put water in the jar."
+    },
+    {
+      "headword": "gumba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gumba"
+        }
+      ],
+      "english": [
+        "drop (of water)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḡumba-t"
+        }
+      ],
+      "arabic_translation": "ghumba",
+      "arabic_script": "غمة",
+      "ipa": "/ˈɡumba/",
+      "simple_roman": "gumba",
+      "categories": [
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "esi-nan gumba. = A drop of water."
+    },
+    {
+      "headword": "gumé",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gumé"
+        },
+        {
+          "dialect": "D",
+          "form": "gumé-nčí",
+          "plural": "gumé-nčí"
+        },
+        {
+          "dialect": "K",
+          "form": "gumé-čí",
+          "plural": "gumé-čí"
+        }
+      ],
+      "english": [
+        "stars",
+        "third watch (2-6 a.m.)"
+      ],
+      "arabic_translation": "nujum / al-sahar",
+      "arabic_script": "نجوم / السحر",
+      "ipa": "/ɡuˈmɛ/",
+      "simple_roman": "gume",
+      "categories": [
+        "nature",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gumé-nčí wigir-in. = The stars are shining."
+    },
+    {
+      "headword": "gumur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gumur"
+        },
+        {
+          "dialect": "M",
+          "form": "gumbr"
+        }
+      ],
+      "english": [
+        "neck"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bil. kirmá"
+        }
+      ],
+      "arabic_translation": "raqaba",
+      "arabic_script": "رقبة",
+      "ipa": "/ˈɡumur/",
+      "simple_roman": "gumur",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gumur dūl. = The neck is long."
+    },
+    {
+      "headword": "gúmu-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gúmu-d"
+        }
+      ],
+      "english": [
+        "foam"
+      ],
+      "arabic_translation": "raghwa",
+      "arabic_script": "رغوة",
+      "ipa": "/ˈɡumud/",
+      "simple_roman": "gumud",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman gúmu-d-kōn. = The water has foam."
+    },
+    {
+      "headword": "guna",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "guna"
+        }
+      ],
+      "english": [
+        "hill",
+        "rock"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḳunna-t"
+        }
+      ],
+      "arabic_translation": "qimma / jabal",
+      "arabic_script": "قمة / جبل",
+      "ipa": "/ˈɡuna/",
+      "simple_roman": "guna",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "guna ur-lo togur. = Climb to the top of the hill."
+    },
+    {
+      "headword": "gúnōi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gúnōi"
+        }
+      ],
+      "english": [
+        "mallow"
+      ],
+      "arabic_translation": "mulukhiya",
+      "arabic_script": "ملوخية",
+      "ipa": "/ˈɡuːnɔj/",
+      "simple_roman": "gunooi",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gúnōi kāl. = Eat mallow."
+    },
+    {
+      "headword": "gunt",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gunt"
+        }
+      ],
+      "english": [
+        "bearings of the vertical axle of a water-wheel"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "AR. ḳunt"
+        }
+      ],
+      "arabic_translation": "qant",
+      "arabic_script": "قنت",
+      "ipa": "/ˈɡunt/",
+      "simple_roman": "gunt",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gunūg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gunūg"
+        }
+      ],
+      "english": [
+        "dried Hibiscus blossoms"
+      ],
+      "arabic_translation": "karkadeh mujaffaf",
+      "arabic_script": "كركديه مجفف",
+      "ipa": "/ɡuˈnuːɡ/",
+      "simple_roman": "gunuug",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "guṅguf-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "guṅguf-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "guf-ē"
+        }
+      ],
+      "english": [
+        "lungs"
+      ],
+      "arabic_translation": "ri'a",
+      "arabic_script": "رئة",
+      "ipa": "/ɡuŋˈɡufɛ/",
+      "simple_roman": "gungufe",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "guń",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "guń"
+        },
+        {
+          "dialect": "M",
+          "form": "goń"
+        }
+      ],
+      "english": [
+        "make",
+        "construct",
+        "weave"
+      ],
+      "arabic_translation": "sana'a / nasaja",
+      "arabic_script": "صنع / نسج",
+      "ipa": "/ˈɡuɲ/",
+      "simple_roman": "guny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "guń",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "guń"
+        },
+        {
+          "dialect": "D",
+          "form": "guń-j"
+        }
+      ],
+      "english": [
+        "look for",
+        "expect"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ba. gayu"
+        }
+      ],
+      "arabic_translation": "tawaqqa'a",
+      "arabic_script": "توقع / بحث",
+      "ipa": "/ˈɡuɲ/",
+      "simple_roman": "guny",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "guń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "guń"
+        }
+      ],
+      "english": [
+        "wag",
+        "shake",
+        "be loose in its place"
+      ],
+      "variant_forms": [
+        "guńi-kir (v.t. shake, wag, disturb)"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "Shi. gońo",
+          "meaning": "loosen"
+        }
+      ],
+      "arabic_translation": "ihtazza",
+      "arabic_script": "اهتز / تخلخل",
+      "ipa": "/ˈɡuɲ/",
+      "simple_roman": "guny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "guńi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "guńi"
+        }
+      ],
+      "english": [
+        "shield"
+      ],
+      "arabic_translation": "turs",
+      "arabic_script": "ترس",
+      "ipa": "/ˈɡuɲi/",
+      "simple_roman": "gunyi",
+      "categories": [
+        "tool",
+        "military"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "gur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gur"
+        },
+        {
+          "dialect": "KD",
+          "form": "gū"
+        }
+      ],
+      "english": [
+        "earth",
+        "world",
+        "ground"
+      ],
+      "variant_forms": [
+        "gur-do",
+        "gud-do"
+      ],
+      "arabic_translation": "ard",
+      "arabic_script": "أرض / عالم",
+      "ipa": "/ˈɡur/",
+      "simple_roman": "gur",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gur-do underground. = Under the ground."
+    },
+    {
+      "headword": "gur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gur"
+        },
+        {
+          "dialect": "M",
+          "form": "gor"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kúl"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ḳút"
+        }
+      ],
+      "english": [
+        "ox",
+        "cow"
+      ],
+      "variant_forms": [
+        "gor ondi (bull)"
+      ],
+      "arabic_translation": "thawr / baqara",
+      "arabic_script": "بقرة / ثور",
+      "ipa": "/ˈɡur/",
+      "simple_roman": "gur",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gor ondi bull. = The bull is strong."
+    },
+    {
+      "headword": "gūr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gūr"
+        },
+        {
+          "dialect": "KDM",
+          "form": "gurr"
+        }
+      ],
+      "english": [
+        "rejoice",
+        "laugh"
+      ],
+      "variant_forms": [
+        "gūr-atti (joy)",
+        "gūr-andi (glory)",
+        "gūri-ki(d) (joke)",
+        "gūre-bū (be joyous)",
+        "gūri-kir (amuse)"
+      ],
+      "usage_examples": [
+        "inna musl-ar bi-guratt-an-in John xvi. 20 your sorrow shall turn into joy"
+      ],
+      "arabic_translation": "yafrahu",
+      "arabic_script": "يفرح / يضحك",
+      "ipa": "/ˈɡuːr/",
+      "simple_roman": "guur",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "inna musl-ar bi-guratt-an-in. = Your sorrow shall turn into joy."
+    },
+    {
+      "headword": "gura",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gura"
+        }
+      ],
+      "english": [
+        "short trough of a water-wheel"
+      ],
+      "arabic_translation": "hawd al-saqiya",
+      "arabic_script": "حوض الساقية",
+      "ipa": "/ˈɡura/",
+      "simple_roman": "gura",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gūra",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gūra"
+        }
+      ],
+      "english": [
+        "forehead"
+      ],
+      "variant_forms": [
+        "gurāia (skull)",
+        "ur gurāia (bare head)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḳirā-a-t"
+        },
+        {
+          "language": "Egyptian",
+          "form": "AR. ḳūra-t"
+        }
+      ],
+      "arabic_translation": "jabha",
+      "arabic_script": "جبهة",
+      "ipa": "/ˈɡuːra/",
+      "simple_roman": "guura",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gurām",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gurām"
+        }
+      ],
+      "english": [
+        "small sore"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "waram"
+        }
+      ],
+      "arabic_translation": "waram",
+      "arabic_script": "ورم",
+      "ipa": "/ɡuˈraːm/",
+      "simple_roman": "guraam",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gǔrb",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gǔrb"
+        }
+      ],
+      "english": [
+        "mix"
+      ],
+      "variant_forms": [
+        "gǔrb-ir (v.t. mix)"
+      ],
+      "arabic_translation": "khalata",
+      "arabic_script": "خلط",
+      "ipa": "/ˈɡurb/",
+      "simple_roman": "gurb",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gurda",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gurda"
+        },
+        {
+          "dialect": "M",
+          "form": "gurid"
+        }
+      ],
+      "english": [
+        "tassel",
+        "pectoral"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ga. gurda",
+          "meaning": "belt, string round waist"
+        }
+      ],
+      "arabic_translation": "qilada",
+      "arabic_script": "شرابة / قلادة",
+      "ipa": "/ˈɡurda/",
+      "simple_roman": "gurda",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Hamitic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 66. Entries include dialect variants for several body parts (neck, forehead) and agricultural terms related to the water-wheel. Cognates show high influence from Arabic for household objects and specific mechanical parts."
+}

@@ -1,0 +1,911 @@
+{
+  "page_number": 66,
+  "total_entries": 33,
+  "entries": [
+    {
+      "headword": "dertín-d(ı)˘",
+      "headword_simple": "dertindi",
+      "pos": "adj",
+      "grammar_refs": [
+        "§2545 ff."
+      ],
+      "english": [
+        "appertaining to the fast"
+      ],
+      "categories": [
+        "religion",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "derwíš",
+      "headword_simple": "derwish",
+      "pos": "n",
+      "english": [
+        "dervish"
+      ],
+      "object_form": "-wíšk(ı)˘, -ki⁀",
+      "plural_form": "-wíšı˘",
+      "verb_forms": {
+        "present": "dɛrɛwíš˘"
+      },
+      "etymology": "[دَرْوِيش id.]",
+      "ipa": "/derwɪʃ/",
+      "categories": [
+        "people",
+        "religion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "dés˘",
+      "headword_simple": "des",
+      "pos": "n",
+      "english": [
+        "fatty part of milk",
+        "butter",
+        "vegetable oil"
+      ],
+      "object_form": "désk(ı)˘, -ki⁀",
+      "plural_form": "dési˘",
+      "usage_examples": [
+        {
+          "nubian": "símsım˘dés˘",
+          "english": "sesame oil"
+        }
+      ],
+      "etymology": "[RSN §129]",
+      "arabic_translation": "زبدة / زيت نباتي",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "désn-d(ı)˘",
+      "headword_simple": "desndi",
+      "pos": "adj",
+      "grammar_refs": [
+        "§2545 ff."
+      ],
+      "english": [
+        "appertaining to butter",
+        "of butter"
+      ],
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "desɛgíttɛl˘",
+      "headword_simple": "desegittel",
+      "pos": "adj",
+      "english": [
+        "greenish"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "desɛgíttɛl˘",
+          "english": "greenish"
+        }
+      ],
+      "categories": [
+        "colors"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "dēsɛn˘",
+      "headword_simple": "desen",
+      "pos": "v.c.",
+      "grammar_refs": [
+        "§213",
+        "§4425",
+        "§680",
+        "§5083"
+      ],
+      "english": [
+        "very",
+        "exceedingly",
+        "very much"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘dēsɛn˘sérēn⁀",
+          "english": "this (that) is very good"
+        },
+        {
+          "nubian": "ín˘dēsɛ́s˘sérēn⁀",
+          "english": "this (that) is very good"
+        },
+        {
+          "nubian": "ín˘dēsɛm˘míllin⁀",
+          "english": "this (that) is very bad"
+        },
+        {
+          "nubian": "X. ǧúgrīré?",
+          "english": "is it hot?"
+        },
+        {
+          "nubian": "Y. éjjo, désé˘",
+          "english": "yes, very"
+        },
+        {
+          "nubian": "ténn-ur˘dēsɛn˘dúlun⁀",
+          "english": "his (her, its) head is very large"
+        },
+        {
+          "nubian": "dēsɛn˘súttɛ˘tágoran⁀",
+          "english": "they came (have come) very quickly"
+        },
+        {
+          "nubian": "dēsɛn˘dóllan⁀",
+          "english": "they like (want) him (her, it, them) very much"
+        },
+        {
+          "nubian": "dēsɛm˘móndan⁀",
+          "english": "they dislike him etc. very much"
+        },
+        {
+          "nubian": "dēsɛm˘bódran⁀",
+          "english": "they run very hard"
+        }
+      ],
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "déssɛ˘",
+      "headword_simple": "desse",
+      "pos": "adj",
+      "grammar_refs": [
+        "§4696b",
+        "§939",
+        "§534"
+      ],
+      "english": [
+        "green",
+        "light blue",
+        "green vegetable",
+        "growing crop",
+        "plant",
+        "vegetation"
+      ],
+      "object_form": "-sɛg˘",
+      "plural_form": "-sɛnč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "gíd˘déssɛn⁀",
+          "english": "the grass is green"
+        },
+        {
+          "nubian": "séma˘déssɛn⁀",
+          "english": "the sky is light blue"
+        },
+        {
+          "nubian": "déssed˘dēkkómunan⁀",
+          "english": "they did not water (have not watered) the vegetables (etc.)"
+        }
+      ],
+      "etymology": "[déss-é saying 'unripe' §§2517-18]",
+      "arabic_translation": "أخضر / أزرق فاتح / خضار",
+      "categories": [
+        "colors",
+        "nature",
+        "plants"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "déss-an-",
+      "headword_simple": "dess-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become green"
+      ],
+      "categories": [
+        "colors",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "déssam-bū-",
+      "headword_simple": "dessam-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3949 ff."
+      ],
+      "english": [
+        "be in a state of becoming or having become green"
+      ],
+      "categories": [
+        "colors"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "dɛssanɛd-āg-",
+      "headword_simple": "dessaned-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in the condition of having become green"
+      ],
+      "categories": [
+        "colors"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "déssɛg-ır",
+      "headword_simple": "desseg-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3701"
+      ],
+      "english": [
+        "cause or allow to become green"
+      ],
+      "categories": [
+        "colors"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "dɛsɛgíttɛl˘",
+      "headword_simple": "desegittel",
+      "pos": "adj",
+      "grammar_refs": [
+        "§2526"
+      ],
+      "english": [
+        "greenish",
+        "light-bluish"
+      ],
+      "object_form": "-gíttélg(ı)˘, -gi⁀",
+      "plural_form": "-gíttɛlı˘",
+      "etymology": "[< *dɛsɛgírtɛl (§713) < *déssɛgır tɛl (§1010) < déssɛg˘+-ır caus. (§3665) + -t dem. (§4593) + -ɛ say (§213) + -l part. -ing (§2958), so *that saying 'make green' §2526]",
+      "categories": [
+        "colors"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "déssɛ-kırrı˘",
+      "headword_simple": "desse-kirri",
+      "pos": "adj",
+      "grammar_refs": [
+        "§2539-40"
+      ],
+      "english": [
+        "greenish",
+        "light-bluish"
+      ],
+      "categories": [
+        "colors"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "déss(ı)˘",
+      "headword_simple": "dessi",
+      "pos": "adj",
+      "english": [
+        "unripe",
+        "uncooked",
+        "raw"
+      ],
+      "object_form": "-sıg˘",
+      "plural_form": "-sinč(ı)˘",
+      "verb_forms": {
+        "present": "gállo˘, díffɛ˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "béntı˘déss(ı)˘",
+          "english": "unripe date(s)"
+        }
+      ],
+      "etymology": "[cp. ON. ⲁⲉⲥⲥⲓ green GNT, s.v.; RSN, §§129, 200]",
+      "categories": [
+        "food",
+        "qualities"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 66
+    },
+    {
+      "headword": "dessıkárğa˘",
+      "headword_simple": "dessikarğa",
+      "pos": "n.",
+      "english": [
+        "one of the sorts of date growing in Dongola, that when ripe looks unripe"
+      ],
+      "object_form": "-ğag˘",
+      "plural_form": "-ğanč(ı)˘",
+      "verb_forms": {
+        "present": "(-dεssı- + -kárğ(ı)- get ripe + -a(n) say, so *that ripening says 'unripe' § 2178)"
+      },
+      "usage_examples": [],
+      "categories": [
+        "nature",
+        "plants",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 66
+    },
+    {
+      "headword": "destúr˘",
+      "headword_simple": "destur",
+      "pos": "n.",
+      "english": [
+        "leave to go off duty",
+        "dismiss"
+      ],
+      "object_form": "-úrk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "destúrk˘áu go off duty, knock off.",
+          "english": "go off duty, knock off."
+        },
+        {
+          "nubian": "mıráslıd˘destúrk˘áuan? (-d˘d- < -g˘d- §534) tell the messenger to knock off.",
+          "english": "tell the messenger to knock off."
+        },
+        {
+          "nubian": "destúrk˘áuwan? tell them to knock off.",
+          "english": "tell them to knock off."
+        }
+      ],
+      "etymology": "[Sudan Ar. دستور > دستور id.]",
+      "arabic_translation": "دستور",
+      "arabic_script": "دستور",
+      "categories": [
+        "work"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 66
+    },
+    {
+      "headword": "déttε",
+      "headword_simple": "dette",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§2870 ff."
+      ],
+      "english": [
+        "drip",
+        "fall in drops"
+      ],
+      "verb_forms": {
+        "present": "ter˘déttεn˘ (-tẽ˘, déttέ˘ ) ; perf. ter˘déttegon˘ (N. -εkon˘, -εhon˘; -gõ˘, ˘déttegó˘)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "gálon˘tógōr˘éssı˘déttεn˘ under the water-jar the water drips.",
+          "english": "under the water-jar the water drips."
+        },
+        {
+          "nubian": "gē̃u˘kórroton˘déttεn˘ the blood drips from the wound.",
+          "english": "the blood drips from the wound."
+        },
+        {
+          "nubian": "áru˘déttεn˘",
+          "english": "(a) the rain comes down in drops (at starting); (b) the rain drizzles."
+        }
+      ],
+      "etymology": "[lit. say 'détt!' §§ 2870 ff.]",
+      "categories": [
+        "action",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 66
+    },
+    {
+      "headword": "détterar˘",
+      "headword_simple": "detterar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2211",
+        "§§2256ff.",
+        "2264"
+      ],
+      "english": [
+        "dripping",
+        "falling in drops"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éssın˘détt(εr)ar˘ and éssın˘dεtt(εr)íd˘ the dripping of (the) water.",
+          "english": "the dripping of (the) water."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 66
+    },
+    {
+      "headword": "detténg-ır",
+      "headword_simple": "detteng-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§1801",
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to drip"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ášāı˘ğúgr˘án˘tılláttıd˘detténgırın˘ (-d˘d- < -g˘d- §534) the hot weather makes me drip with perspiration, lit.... makes my sweat drip.",
+          "english": "the hot weather makes me drip with perspiration."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 66
+    },
+    {
+      "headword": "déu˘, dέu˘",
+      "headword_simple": "deu",
+      "pos": "n.",
+      "english": [
+        "bake-stone",
+        "plate of stone or metal on which bread is baked"
+      ],
+      "object_form": "dēug(ı)˘, -gi˘",
+      "plural_form": "dēuı, dέwı˘",
+      "compounds": [
+        {
+          "form": "déuŋ˘ká˘",
+          "meaning": "bake-house, kitchen"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éñčı˘kálgı˘dēuged˘áuran˘ the women make bread by means of the bake-stone.",
+          "english": "the women make bread by means of the bake-stone."
+        },
+        {
+          "nubian": "éñčı˘kálgı˘déur˘undúddan˘ the women bake bread on the bake-stone, lit. the women put bread in (sc. the fire) on the bake-stone.",
+          "english": "the women bake bread on the bake-stone."
+        }
+      ],
+      "categories": [
+        "household",
+        "cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 66
+    },
+    {
+      "headword": "déwwε!",
+      "headword_simple": "dewwe",
+      "grammar_refs": [
+        "§720"
+      ],
+      "english": [
+        "give (plural) me!"
+      ],
+      "etymology": "< dĕ́nwε!",
+      "categories": [
+        "interjection"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 66
+    },
+    {
+      "headword": "dí",
+      "headword_simple": "di",
+      "pos": "v.i.",
+      "english": [
+        "die",
+        "be extinguished",
+        "go out"
+      ],
+      "verb_forms": {
+        "present": "āı˘dírin, er˘dín (˘dīn, ˘dín˘) ; perf. ter˘dífgon˘ (-gõ˘, -gó˘)."
+      },
+      "etymology": "[cp. ON. ΔΙ, ΔΕΙ id. GNT s.v.; RSN, §§ 129, 200]",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 66
+    },
+    {
+      "headword": "di-",
+      "headword_simple": "di",
+      "pos": "v.i.",
+      "english": [
+        "die",
+        "go out (of fire or light)",
+        "be extinguished",
+        "be blunt (of a blade)"
+      ],
+      "verb_forms": {
+        "present": "díkona, -kõn, -kóñ, -díhona, -hõn, -hóñ (N.)"
+      },
+      "categories": [
+        "verbs",
+        "condition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 66
+    },
+    {
+      "headword": "díar˘",
+      "headword_simple": "diar",
+      "pos": "n.",
+      "english": [
+        "death",
+        "extinction"
+      ],
+      "verb_forms": {
+        "perfect": "ter˘díóskon",
+        "participle": "díl (pres.), díel (past)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ádun˘íged˘dígon",
+          "english": "he was killed by the enemy, lit. he died by the enemy's hand"
+        },
+        {
+          "nubian": "íg˘dióskó",
+          "english": "the fire (light) has gone out."
+        },
+        {
+          "nubian": "díel˘gabúrra˘túbbin",
+          "english": "the dead (person) lies in the grave."
+        },
+        {
+          "nubian": "wél˘díelí",
+          "english": "the dogs are dead."
+        },
+        {
+          "nubian": "ter˘diélmunun, ắñılun",
+          "english": "(s)he (it) is not dead, (s)he (it) is alive."
+        },
+        {
+          "nubian": "kándın˘ágıl˘díélun",
+          "english": "the knife’s blade is blunt."
+        },
+        {
+          "nubian": "kándı˘díélun",
+          "english": "the knife is blunt."
+        }
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 66
+    },
+    {
+      "headword": "dí-an",
+      "headword_simple": "dian",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to die",
+        "let die"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 66
+    },
+    {
+      "headword": "dí-bū-",
+      "headword_simple": "dibu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a dead state or condition",
+        "lie dead"
+      ],
+      "verb_forms": {
+        "present": "díbūl˘ (part. pres.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ánn-i˘ótked˘díbūn",
+          "english": "my hands are numbed with (the) cold."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 66
+    },
+    {
+      "headword": "dír-eg-ág-",
+      "headword_simple": "diregag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be just going out (of fire/light)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íg˘diregágín",
+          "english": "the fire (light) is just going out."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 66
+    },
+    {
+      "headword": "dǐ-ɛ-dól-",
+      "headword_simple": "diedol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4022",
+        "§1178",
+        "§4027"
+      ],
+      "english": [
+        "be about to die"
+      ],
+      "verb_forms": {
+        "present": "dír-ɛ-dól-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ánnessi˘diɛdólín",
+          "english": "my sister is at the point of death."
+        },
+        {
+          "nubian": "íg˘diɛdólkó",
+          "english": "the fire (light) nearly went out."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 66
+    },
+    {
+      "headword": "dǐng-ır",
+      "headword_simple": "dingir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause to die",
+        "allow to die"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘tékkı˘dǐngırkó",
+          "english": "this (has) led to his (her, its) death."
+        },
+        {
+          "nubian": "íkkı˘dǐngır",
+          "english": "let the fire (light) go out."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "causative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 66
+    },
+    {
+      "headword": "diráng-ır",
+      "headword_simple": "dirangir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3689"
+      ],
+      "english": [
+        "cause or allow (more than one object) to die"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘tírgı˘dirángırkó",
+          "english": "this (has) led to their death."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 66
+    },
+    {
+      "headword": "dǐos-ā́ñ",
+      "headword_simple": "diosaan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4180"
+      ],
+      "english": [
+        "having died come to life again",
+        "come to life after dying"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dǐosāñkó",
+          "english": "after dying (s)he (it) came (has come) to life again."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "spiritual"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 66
+    },
+    {
+      "headword": "díje",
+      "headword_simple": "dije",
+      "pos": "n.",
+      "english": [
+        "blood-money",
+        "compensation paid to relatives for manslaughter"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "díjed˘defégoran",
+          "english": "they (have) paid the blood-money."
+        }
+      ],
+      "etymology": "[ < دِيَّة id. ]",
+      "arabic_translation": "blood money",
+      "arabic_script": "دِيَّة",
+      "categories": [
+        "legal",
+        "money"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 66
+    },
+    {
+      "headword": "dímɛ",
+      "headword_simple": "dime",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4477"
+      ],
+      "english": [
+        "constantly",
+        "continually",
+        "always"
+      ],
+      "verb_forms": {
+        "present": "dímɛg"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dábın, dímɛ˘wúdetān",
+          "english": "(s)he (it) disappears, but (s)he (it) always comes back."
+        },
+        {
+          "nubian": "dímɛ˘dídın",
+          "english": "(s)he always abuses one."
+        }
+      ],
+      "etymology": "[ < Sudan Ar. ديما id. ]",
+      "arabic_translation": "always",
+      "arabic_script": "ديما",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 66
+    }
+  ]
+}

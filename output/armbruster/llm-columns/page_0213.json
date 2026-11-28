@@ -1,0 +1,847 @@
+{
+  "page_number": 213,
+  "total_entries": 36,
+  "entries": [
+    {
+      "headword": "˘téddé?",
+      "headword_simple": "tedde?",
+      "pos": "particle",
+      "english": [
+        "is that...?",
+        "are (they)...?"
+      ],
+      "verb_forms": {
+        "present": "tér˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "grammar",
+        "question"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 213
+    },
+    {
+      "headword": "téddo˘",
+      "headword_simple": "teddo",
+      "pos": "adv.",
+      "english": [
+        "on him (her, it)",
+        "to him (her, it)",
+        "in it",
+        "there",
+        "thither"
+      ],
+      "verb_forms": {
+        "present": "tér˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "preposition",
+        "pronoun",
+        "location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 213
+    },
+    {
+      "headword": "tég",
+      "headword_simple": "teg",
+      "pos": "v.i.",
+      "english": [
+        "squat",
+        "sit down",
+        "sit",
+        "settle",
+        "reside",
+        "live",
+        "remain",
+        "stay",
+        "wait",
+        "be in a situation",
+        "position or place",
+        "be continuously",
+        "keep position",
+        "be present",
+        "be here",
+        "be there",
+        "be"
+      ],
+      "verb_forms": {
+        "present": "āi˘tég(l)ri˘, āi˘bıtég(l)ri˘, āi˘tégosri˘, āi˘tēgóskori˘, āi˘tégsi˘, téksı˘, tég˘v, ték!, tégwe!, tégwé!, téggé!, tégos!, tégól!, tégol, tégoswe!, tégóswɛ!, -ɡówwɛ!, -wɛ́!, -ɡósse!, -sɛ́!, ték!, tég˘v, nıbıdı˘ték, āi˘tég˘ewéri, ğén˘wég˘ğólı˘dı˘tékkori, āi˘tégriá˘wála˘nógri?, āi˘ténn˘agárro˘bı˘tégri, tókkon˘ímbelmen, tégó, āi˘níŋgon˘tégri, āi˘nínnon˘tégri, āi˘fettı˘šéŋgon˘tégri, er˘fettı˘šéŋgon˘tégin, ter˘fettı˘šéŋgon˘tégin, ar˘fettı˘šéŋgon˘tégru, ır˘fettı˘šéŋgon˘tégru, tır˘fettı˘šéŋgon˘tégran, ar˘níŋgon˘tékkoru, āi˘níŋgon˘kálıŋgon˘tégri, āi˘nínnon˘kálıŋnon˘tégri, āi˘fettı˘šéŋgon˘ısíkkıŋgon˘tégri, er˘fettı˘šéŋgon˘ısíkkıŋgon˘tégin, ter˘fettı˘šéŋgon˘ısíkkıŋgon˘tégin, ar˘fettı˘šéŋgon˘ısíkkıŋgon˘tégru, ır˘fettı˘šéŋgon˘ısíkkıŋgon˘tégru, tır˘fettı˘šéŋgon˘ısíkkıŋgon˘tégran, āi˘tégkori˘, ˘tékkori˘"
+      },
+      "arabic_translation": "جلس، قعد، بقي، سكن",
+      "ipa": "/teɡ/",
+      "categories": [
+        "verbs",
+        "stative verbs",
+        "daily life"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 213
+    },
+    {
+      "headword": "tēg-an",
+      "headword_simple": "tegan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to squat",
+        "let squat"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tēg-bǎǵ",
+      "headword_simple": "tegbag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "write while squatting"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tēg(l)r-eg-ǎg-",
+      "headword_simple": "teglregag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to squat"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tēg-ε-dól-",
+      "headword_simple": "tegedol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to squat"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tēg(l)r-ε-dól-",
+          "english": "be about to squat (variant)"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tēg-ε-mǎ-",
+      "headword_simple": "tegema",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to squat"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tēg(l)r-ε-mǎ-",
+          "english": "become unable to squat (variant)"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tēgεd-ǎg-",
+      "headword_simple": "tegedag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having squatted"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tēg-īñīr",
+      "headword_simple": "tegiñir",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§3747ε'",
+        "§3783"
+      ],
+      "english": [
+        "squat waiting (for)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "-īñīr",
+          "english": "waiting for (suffix form)"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tēg-kál",
+      "headword_simple": "tegkal",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§3747ε'",
+        "§3783"
+      ],
+      "english": [
+        "squat eating"
+      ],
+      "verb_forms": {
+        "present": "tēkkál"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tēg-ní",
+      "headword_simple": "tegni",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§3747ε'",
+        "§3783"
+      ],
+      "english": [
+        "squat drinking"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tēgos-íg",
+      "headword_simple": "tegosig",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4180-4",
+        "§4185",
+        "§5601"
+      ],
+      "english": [
+        "tell after squatting",
+        "tell stories"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "táwε, tēgosıɡıdkíɡ!ru˘",
+          "english": "come (pl.), let's sit down and tell stories."
+        }
+      ],
+      "categories": [
+        "actions",
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tēgos-kál",
+      "headword_simple": "tegoskal",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§573",
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "eat after squatting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árgonon˘tēɡokkál˘",
+          "english": "sit down and eat with us."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tēgge!",
+      "headword_simple": "tegge",
+      "pos": "v.i.",
+      "english": [
+        "squat!"
+      ],
+      "verb_forms": {
+        "imperative": "tēgge!"
+      },
+      "categories": [
+        "imperative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "ték!",
+      "headword_simple": "tek",
+      "pos": "v.i.",
+      "english": [
+        "squat"
+      ],
+      "verb_forms": {
+        "imperative": "ték!"
+      },
+      "categories": [
+        "imperative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tékké˘",
+      "headword_simple": "tekke",
+      "grammar_refs": [
+        "s.v. tér˘"
+      ],
+      "english": [
+        "with it",
+        "there"
+      ],
+      "etymology": "< tékket",
+      "categories": [
+        "pronouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tékké˘",
+      "headword_simple": "tekke",
+      "grammar_refs": [
+        "s.v. tér˘"
+      ],
+      "english": [
+        "thus",
+        "so"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tékkεg˘",
+          "english": "thus, so"
+        }
+      ],
+      "categories": [
+        "adverb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "tékk(ı)˘",
+      "headword_simple": "tekki",
+      "pos": "obj.",
+      "english": [
+        "him",
+        "her",
+        "it"
+      ],
+      "object_form": "tékk(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "obj. of tér˘",
+          "english": "objective form of the third person pronoun"
+        }
+      ],
+      "categories": [
+        "pronouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "†telefōn",
+      "headword_simple": "telefon",
+      "pos": "n.",
+      "grammar_refs": [
+        "§956a"
+      ],
+      "english": [
+        "telephone"
+      ],
+      "object_form": "-óŋɡ(ı)˘, -ɡi˘",
+      "etymology": "[تلفون id.]",
+      "arabic_translation": "تلفون",
+      "arabic_script": "تلفون",
+      "categories": [
+        "objects",
+        "technology"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "teleɡrāf",
+      "headword_simple": "telegraf",
+      "pos": "n.",
+      "english": [
+        "telegraph",
+        "telegraph-office",
+        "telegram"
+      ],
+      "object_form": "-áfk(ı)˘, -ki˘",
+      "plural_form": "-áfı",
+      "compounds": [
+        {
+          "form": "teleɡrāfn˘úɡre˘",
+          "meaning": "cost of telegram"
+        },
+        {
+          "form": "teleɡrām˘bēr˘",
+          "meaning": "telegraph-pole"
+        },
+        {
+          "form": "teleɡrām˘dȧftȧr˘",
+          "meaning": "telegraph-book, book of telegram-forms"
+        },
+        {
+          "form": "teleɡrām˘mȧktȧb˘",
+          "meaning": "telegraph-office"
+        },
+        {
+          "form": "teleɡrāf˘mȧktȧb˘",
+          "meaning": "telegraph-office"
+        },
+        {
+          "form": "teleɡrām˘mırȧslı˘",
+          "meaning": "telegraph messenger"
+        },
+        {
+          "form": "teleɡrāf˘mırȧslı˘",
+          "meaning": "telegraph messenger"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "teleɡrāfkı˘ǧómkoran˘",
+          "english": "they (have) sent a telegram"
+        },
+        {
+          "nubian": "āı˘samālnār˘teleɡrāfkı˘ǧómkori˘",
+          "english": "I (have) sent a telegram to the sheikh."
+        },
+        {
+          "nubian": "teleɡrāfkes˘síkkıɡori˘",
+          "english": "I (have) inquired by telegram."
+        },
+        {
+          "nubian": "tεr˘âıɡı˘teleɡrāfkew˘wḗdēŋkon˘",
+          "english": "(s)he has let me know by telegram."
+        },
+        {
+          "nubian": "tékki˘teleɡrāfkeb˘bıwḗtıddi˘",
+          "english": "I shall let him (her) know by telegram."
+        }
+      ],
+      "etymology": "[تَلْغُراف id.]",
+      "arabic_translation": "تَلْغُراف",
+      "arabic_script": "تَلْغُراف",
+      "categories": [
+        "objects",
+        "technology",
+        "communication"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 213
+    },
+    {
+      "headword": "telegraf-wé-děn",
+      "headword_simple": "telegraf-we-den",
+      "pos": "v.t.",
+      "english": [
+        "inform (the speaker) by telegram"
+      ],
+      "verb_forms": {
+        "present": "τεllε- / tȧl(l)ȧg-"
+      },
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "telegraf-wé-tɩr",
+      "headword_simple": "telegraf-we-tir",
+      "pos": "v.t.",
+      "english": [
+        "inform (other than the speaker) by telegram"
+      ],
+      "verb_forms": {
+        "present": "τεllε- / tȧl(l)ȧg-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âi˘tékkɩ˘bitelegrafwétiddɩŋ",
+          "english": "I shall let him know by telegram."
+        },
+        {
+          "nubian": "âi˘bɩ-tékkɩ-telegrafwétiddɩŋ",
+          "english": "I shall let him know by telegram."
+        }
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "teléwε",
+      "headword_simple": "telewe",
+      "pos": "v.i.",
+      "english": [
+        "melt",
+        "become liquefied by heat"
+      ],
+      "verb_forms": {
+        "present": "ter˘teléwen˘ (-wẽ˘, -wé˘); perf. ter˘teléwegon˘ (-gõ˘, -gó˘, N. -εkon˘, -εkõ˘, -εkó˘, -εhon˘, -εhõ˘, -εhó˘)"
+      },
+      "categories": [
+        "physics",
+        "state changes"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "teléwerar",
+      "headword_simple": "telewerar",
+      "pos": "n.",
+      "english": [
+        "melting",
+        "deliquescence"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "śéma˘masíllo˘biteléwen˘",
+          "english": "the candle(s) will melt in the sun."
+        }
+      ],
+      "categories": [
+        "physics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "teléweríd",
+      "headword_simple": "telewerid",
+      "pos": "n.",
+      "english": [
+        "melting",
+        "deliquescence"
+      ],
+      "categories": [
+        "physics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "teléwε-bū-",
+      "headword_simple": "telewe-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a melted state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dés˘masíllo˘teléwebūn˘",
+          "english": "the butter has got melted in the sun."
+        }
+      ],
+      "categories": [
+        "physics"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "telēwer-εg-ág-",
+      "headword_simple": "telewer-eg-ag-",
+      "pos": "v.i.",
+      "english": [
+        "be about to melt"
+      ],
+      "categories": [
+        "physics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "teléwεg-ɩr",
+      "headword_simple": "teleweg-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause to melt",
+        "allow to melt",
+        "melt"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íğ˘déskɩ˘teléwegɩrɩn˘",
+          "english": "the fire melts the butter."
+        }
+      ],
+      "categories": [
+        "physics"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "tεlíğ",
+      "headword_simple": "telig",
+      "pos": "n.",
+      "english": [
+        "ice"
+      ],
+      "verb_forms": {
+        "participle": "-ıñ˘c."
+      },
+      "usage_examples": [
+        {
+          "nubian": "tεlíñ˘témεn˘",
+          "english": "the price of (the) ice."
+        }
+      ],
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "tεlíñ-d(ɩ)",
+      "headword_simple": "telin-d(i)",
+      "pos": "adj.",
+      "english": [
+        "appertaining to ice"
+      ],
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "tellεgráf",
+      "headword_simple": "tellegraf",
+      "pos": "n.",
+      "english": [
+        "telegraph"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "tεmám",
+      "headword_simple": "temam",
+      "pos": "n.",
+      "english": [
+        "completion"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "tεméllɩ",
+      "headword_simple": "temelli",
+      "pos": "adv.",
+      "english": [
+        "constantly",
+        "continually",
+        "always"
+      ],
+      "verb_forms": {
+        "present": "-n˘n-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tεméllɩn˘nógran˘",
+          "english": "they always go."
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "témεn",
+      "headword_simple": "temen",
+      "pos": "n.",
+      "english": [
+        "price"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tén˘témεm˘mukóttērré?",
+          "english": "what's its price?"
+        }
+      ],
+      "categories": [
+        "trade",
+        "finance"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 213
+    },
+    {
+      "headword": "tεmmé",
+      "headword_simple": "temme",
+      "pos": "v.t.",
+      "english": [
+        "complete",
+        "finish",
+        "end"
+      ],
+      "verb_forms": {
+        "present": "âi˘tεmmérɩ˘; perf. âi˘tεmmégori˘; imperat. tεmmé!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ámbεs˘mádråsår˘séna˘tóskɩt˘tεmmégon˘",
+          "english": "my brother (has) completed three years at school."
+        },
+        {
+          "nubian": "ter˘ólgon˘sénat˘temmēgómunū˘",
+          "english": "(s)he (it) hasn't completed a year yet."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 213
+    }
+  ]
+}

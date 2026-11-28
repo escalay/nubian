@@ -1,0 +1,592 @@
+{
+  "book_page_number": 185,
+  "letter_section": "W",
+  "entries": [
+    {
+      "headword": "wē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wē"
+        },
+        {
+          "dialect": "Dai",
+          "form": "uē"
+        }
+      ],
+      "english": [
+        "say",
+        "speak",
+        "think"
+      ],
+      "variant_forms": [
+        "wē-tir"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bē",
+          "meaning": "say"
+        }
+      ],
+      "arabic_translation": "qāla",
+      "arabic_script": "قال",
+      "ipa": "/ˈweː/",
+      "simple_roman": "wee",
+      "categories": [
+        "action",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wē-tir! = Answer (lit. give saying)!"
+    },
+    {
+      "headword": "wēd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wēd"
+        }
+      ],
+      "english": [
+        "drift",
+        "float with the current"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wiwi-jō"
+        },
+        {
+          "language": "Nilotic",
+          "form": "wey"
+        }
+      ],
+      "arabic_translation": "tafā ma'a al-tayyār",
+      "arabic_script": "طفا مع التيار",
+      "ipa": "/ˈweːd/",
+      "simple_roman": "weed",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "es-ir wēd-i. = It is drifting in the current."
+    },
+    {
+      "headword": "wed",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wed"
+        }
+      ],
+      "english": [
+        "spin"
+      ],
+      "variant_forms": [
+        "wed-ar",
+        "wed-ti",
+        "wed-īd"
+      ],
+      "arabic_translation": "ghazala",
+      "arabic_script": "غزل",
+      "ipa": "/ˈwed/",
+      "simple_roman": "wed",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wēd",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wēd"
+        }
+      ],
+      "english": [
+        "recommend someone"
+      ],
+      "variant_forms": [
+        "waṣy"
+      ],
+      "simple_roman": "weed",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "waṣy",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "wēg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wēg"
+        },
+        {
+          "dialect": "M",
+          "form": "wēk"
+        }
+      ],
+      "english": [
+        "drive",
+        "herd cattle"
+      ],
+      "usage_examples": [
+        "kač-ča wēk drive the donkey on!"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "waqy"
+        },
+        {
+          "language": "Semitic",
+          "form": "waqaya"
+        }
+      ],
+      "arabic_translation": "sāqa al-māshiya",
+      "arabic_script": "ساق الماشية",
+      "ipa": "/ˈweːɡ/",
+      "simple_roman": "weeg",
+      "categories": [
+        "action",
+        "agriculture",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kač-ča wēk. = Drive the donkey on!"
+    },
+    {
+      "headword": "wēgāndi-log",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wēgāndi-log"
+        }
+      ],
+      "english": [
+        "one at a time",
+        "alternately"
+      ],
+      "arabic_translation": "bi-l-tawālī",
+      "arabic_script": "بالتوالي",
+      "ipa": "/weːˈɡaːndi loɡ/",
+      "simple_roman": "weegandi-log",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "root": "wēr-gār-ndi-log",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wei",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wei"
+        }
+      ],
+      "english": [
+        "trouble",
+        "afflict"
+      ],
+      "arabic_translation": "az'aja",
+      "arabic_script": "أزعج",
+      "ipa": "/ˈwe.i/",
+      "simple_roman": "wei",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wēi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wēi"
+        },
+        {
+          "dialect": "M",
+          "form": "weiy"
+        },
+        {
+          "dialect": "D",
+          "form": "wei"
+        }
+      ],
+      "english": [
+        "grow",
+        "get well"
+      ],
+      "variant_forms": [
+        "wēyē-kir",
+        "weyē-kir"
+      ],
+      "arabic_translation": "namā",
+      "arabic_script": "نما",
+      "ipa": "/ˈweː.i/",
+      "simple_roman": "weei",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wēl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wēl"
+        },
+        {
+          "dialect": "Dai",
+          "form": "wal"
+        },
+        {
+          "dialect": "Dai",
+          "form": "boll"
+        },
+        {
+          "dialect": "Mid",
+          "form": "pewrl"
+        },
+        {
+          "dialect": "Bir",
+          "form": "meil"
+        }
+      ],
+      "english": [
+        "dog"
+      ],
+      "variant_forms": [
+        "wēl-tōd",
+        "wēlī-sīm",
+        "wēlī-sīw"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "uoll",
+          "meaning": "Canis pictus"
+        }
+      ],
+      "arabic_translation": "kalb",
+      "arabic_script": "كلب",
+      "ipa": "/ˈweːl/",
+      "simple_roman": "weel",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wēl tōd-ka bog-i. = The dog bit the child."
+    },
+    {
+      "headword": "weles",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "weles"
+        },
+        {
+          "dialect": "KDM",
+          "form": "welēs"
+        }
+      ],
+      "english": [
+        "stop",
+        "remain",
+        "dwell",
+        "leave",
+        "cease"
+      ],
+      "variant_forms": [
+        "welese-tir",
+        "welēs-an"
+      ],
+      "usage_examples": [
+        "aigi ek-kodōn welese-r-an let me stay with you.",
+        "kinēki welese-we rest awhile."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wel"
+        }
+      ],
+      "arabic_translation": "baqiya",
+      "arabic_script": "بقي",
+      "ipa": "/weˈles/",
+      "simple_roman": "weles",
+      "categories": [
+        "action",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kinēki welese-we. = Rest awhile."
+    },
+    {
+      "headword": "welil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "welil"
+        }
+      ],
+      "english": [
+        "dish",
+        "utensil"
+      ],
+      "arabic_translation": "wi'ā'",
+      "arabic_script": "وعاء",
+      "ipa": "/weˈlil/",
+      "simple_roman": "welil",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "welle",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "welle"
+        },
+        {
+          "dialect": "M",
+          "form": "wēlla-n"
+        }
+      ],
+      "english": [
+        "straight"
+      ],
+      "usage_examples": [
+        "welle nog go straight out!",
+        "wēlla-n īn nog-jū go straight out!"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wulla",
+          "meaning": "quickly, directly"
+        }
+      ],
+      "arabic_translation": "mustaqīm",
+      "arabic_script": "مستقيم",
+      "ipa": "/ˈwel.le/",
+      "simple_roman": "welle",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "welle nog! = Go straight out!"
+    },
+    {
+      "headword": "welwet-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "welwet-ti"
+        }
+      ],
+      "english": [
+        "weather",
+        "wind"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "walwala"
+        },
+        {
+          "language": "Hamitic",
+          "form": "walwal",
+          "meaning": "breeze"
+        }
+      ],
+      "arabic_translation": "taqs",
+      "arabic_script": "طقس",
+      "ipa": "/welˈwet.ti/",
+      "simple_roman": "welwetti",
+      "categories": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "welwel-ti",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wēndūtin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wēndūtin"
+        }
+      ],
+      "english": [
+        "every one",
+        "each"
+      ],
+      "arabic_translation": "kull wāḥid",
+      "arabic_script": "كل واحد",
+      "ipa": "/weːnˈduːtin/",
+      "simple_roman": "weenduutin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "wēr nūtin",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wēn",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "wēn"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "wēnu"
+        }
+      ],
+      "english": [
+        "right",
+        "right-hand"
+      ],
+      "arabic_translation": "yamīn",
+      "arabic_script": "يمين",
+      "ipa": "/ˈweːn/",
+      "simple_roman": "ween",
+      "categories": [
+        "grammar",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wēr",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wēr"
+        },
+        {
+          "dialect": "KD",
+          "form": "wēl"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲟⲩⲉⲗ"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲟⲩⲉⲣ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ber"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "bēr"
+        },
+        {
+          "dialect": "Mid",
+          "form": "pirr"
+        },
+        {
+          "dialect": "Bir",
+          "form": "meir-ti"
+        }
+      ],
+      "english": [
+        "one"
+      ],
+      "variant_forms": [
+        "wēr-an",
+        "wēr-kanē",
+        "wēr-tōd",
+        "wer-mallē"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kyel"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kēr"
+        }
+      ],
+      "arabic_translation": "wāḥid",
+      "arabic_script": "واحد",
+      "ipa": "/ˈweːr/",
+      "simple_roman": "weer",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "root": "güel",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wēr en-kir. = It is only one."
+    }
+  ],
+  "extraction_notes": "Extracted terms for numbers, actions (saying, spinning, herding), and common nouns (dog, utensil). Root relationships for 'one' (wēr) show deep connections across Nubian dialects and Nilo-Saharan/Hamitic languages."
+}

@@ -1,0 +1,553 @@
+{
+  "book_page_number": 10,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "an",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "an"
+        }
+      ],
+      "english": [
+        "our"
+      ],
+      "variant_forms": [
+        "an-tin"
+      ],
+      "usage_examples": [
+        "sometimes for an-tin"
+      ],
+      "arabic_translation": "lanā",
+      "arabic_script": "لنا",
+      "simple_roman": "an",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "antin",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "an",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "an"
+        },
+        {
+          "dialect": "Dai",
+          "form": "an"
+        },
+        {
+          "dialect": "M",
+          "form": "a"
+        }
+      ],
+      "english": [
+        "say"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "Zagh. a",
+          "meaning": "say"
+        }
+      ],
+      "arabic_translation": "qāla",
+      "arabic_script": "قال",
+      "ipa": "/an/",
+      "simple_roman": "an",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter an. = He says."
+    },
+    {
+      "headword": "an",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "an"
+        }
+      ],
+      "english": [
+        "that",
+        "in order that"
+      ],
+      "usage_examples": [
+        "zōlī-gi úruw an = to be seen of men",
+        "werī ā-wēran ēr Hana ā-kídiril term an = some say that you are John the Baptist"
+      ],
+      "arabic_translation": "likay",
+      "arabic_script": "لكي",
+      "ipa": "/an/",
+      "simple_roman": "an",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jū-bi-tāri-an = that I may go and return."
+    },
+    {
+      "headword": "anasa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "anasa"
+        }
+      ],
+      "english": [
+        "rhinoceros"
+      ],
+      "arabic_translation": "waḥīd al-qarn",
+      "arabic_script": "وحيد القرن",
+      "ipa": "/aˈna.sa/",
+      "simple_roman": "anasa",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "anát-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "anát-ti"
+        }
+      ],
+      "english": [
+        "moon"
+      ],
+      "variant_forms": [
+        "unát-ti"
+      ],
+      "arabic_translation": "qamar",
+      "arabic_script": "قمر",
+      "ipa": "/aˈnat.ti/",
+      "simple_roman": "anatti",
+      "categories": [
+        "nature",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "andi",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "andi"
+        },
+        {
+          "dialect": "M",
+          "form": "anni"
+        }
+      ],
+      "english": [
+        "mine"
+      ],
+      "arabic_translation": "lī",
+      "arabic_script": "لي",
+      "ipa": "/ˈan.di/",
+      "simple_roman": "andi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "andi",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "andi"
+        }
+      ],
+      "english": [
+        "ours"
+      ],
+      "arabic_translation": "lanā",
+      "arabic_script": "لنا",
+      "ipa": "/ˈan.di/",
+      "simple_roman": "andi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "āndi",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "āndi"
+        }
+      ],
+      "english": [
+        "thou (emphatic)",
+        "we (emphatic)"
+      ],
+      "ipa": "/ˈaːn.di/",
+      "simple_roman": "aandi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "a-nga",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "a-nga"
+        }
+      ],
+      "english": [
+        "we"
+      ],
+      "arabic_translation": "naḥnu",
+      "arabic_script": "نحن",
+      "ipa": "/aŋ.ga/",
+      "simple_roman": "a-nga",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-āni",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-āni"
+        },
+        {
+          "dialect": "KD",
+          "form": "-an"
+        }
+      ],
+      "english": [
+        "in order that",
+        "because"
+      ],
+      "variant_forms": [
+        "-ēni",
+        "-eia",
+        "-iā",
+        "-ā"
+      ],
+      "usage_examples": [
+        "ai-lin-āni, jaga-tamnan = It is I, be not afraid"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ba. anyan",
+          "meaning": ""
+        }
+      ],
+      "arabic_translation": "bisabab",
+      "arabic_script": "بسبب",
+      "ipa": "/ˈaː.ni/",
+      "simple_roman": "aani",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ken fa-samahin-āni = in order that he may pardon."
+    },
+    {
+      "headword": "anjer",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "anjer"
+        },
+        {
+          "dialect": "Dai",
+          "form": "anyer"
+        }
+      ],
+      "english": [
+        "sweat",
+        "fat"
+      ],
+      "arabic_translation": "‘araq",
+      "arabic_script": "عرق",
+      "ipa": "/ˈan.ʒer/",
+      "simple_roman": "anjer",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ank",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ANR"
+        }
+      ],
+      "english": [
+        "remember"
+      ],
+      "arabic_translation": "tadhakkara",
+      "arabic_script": "تذكر",
+      "ipa": "/ank/",
+      "simple_roman": "ank",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "an-kin",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "an-kin"
+        },
+        {
+          "dialect": "ON",
+          "form": "enkan"
+        }
+      ],
+      "english": [
+        "either... or",
+        "if"
+      ],
+      "variant_forms": [
+        "m-en-kin"
+      ],
+      "usage_examples": [
+        "Negative m-en-kin = unless"
+      ],
+      "arabic_translation": "’immā",
+      "arabic_script": "إما",
+      "ipa": "/ˈan.kin/",
+      "simple_roman": "ankin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "annési",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "annési"
+        }
+      ],
+      "english": [
+        "rain"
+      ],
+      "usage_examples": [
+        "water of the sky"
+      ],
+      "arabic_translation": "maṭar",
+      "arabic_script": "مطر",
+      "ipa": "/anˈne.si/",
+      "simple_roman": "annesi",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "root": "ar-n esi",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "antin",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "antin"
+        }
+      ],
+      "english": [
+        "our"
+      ],
+      "usage_examples": [
+        "antimbāb = our father",
+        "antissōd = our sister's son"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "nt-tin",
+          "meaning": "second pers. pl."
+        }
+      ],
+      "arabic_translation": "-nā",
+      "arabic_script": "نا",
+      "ipa": "/ˈan.tin/",
+      "simple_roman": "antin",
+      "categories": [
+        "grammar",
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ań",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ań"
+        },
+        {
+          "dialect": "KD",
+          "form": "an"
+        }
+      ],
+      "english": [
+        "go",
+        "become"
+      ],
+      "usage_examples": [
+        "duńur-ań = go blind",
+        "jágad-an = begin to melt"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Mas. agu",
+          "meaning": "become"
+        }
+      ],
+      "arabic_translation": "dhahaba",
+      "arabic_script": "ذهب",
+      "ipa": "/aɲ/",
+      "simple_roman": "any",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Suwan an = go to Aswan."
+    },
+    {
+      "headword": "ań",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ań"
+        },
+        {
+          "dialect": "KD",
+          "form": "ań-ir"
+        }
+      ],
+      "english": [
+        "take"
+      ],
+      "arabic_translation": "’akhadha",
+      "arabic_script": "أخذ",
+      "ipa": "/aɲ/",
+      "simple_roman": "any",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "aṅgal-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "aṅgal-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "aṅgalle"
+        },
+        {
+          "dialect": "M",
+          "form": "agind-ē"
+        }
+      ],
+      "english": [
+        "lupine",
+        "bean"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ankual-ay",
+          "meaning": ""
+        },
+        {
+          "language": "Central African",
+          "form": "Kan. ngalo",
+          "meaning": "bean"
+        }
+      ],
+      "arabic_translation": "turmus",
+      "arabic_script": "ترمس",
+      "ipa": "/aŋ.gaˈleː/",
+      "simple_roman": "angalee",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ]
+}

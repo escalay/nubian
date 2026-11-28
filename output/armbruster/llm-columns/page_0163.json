@@ -1,0 +1,740 @@
+{
+  "page_number": 163,
+  "total_entries": 29,
+  "entries": [
+    {
+      "headword": "múgostár-an",
+      "headword_simple": "mugostaran",
+      "pos": "v.t.",
+      "english": [
+        "tell to come away from",
+        "let come away from"
+      ],
+      "verb_forms": {
+        "present": "-ottár- or -osgıtár- or -ozgı- or -oggı-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 163
+    },
+    {
+      "headword": "mugós-tīr",
+      "headword_simple": "mugostir",
+      "pos": "v.t.",
+      "english": [
+        "by leaving (etc.) give (to other than the speaker)",
+        "leave for (other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "-óssır or -óttır or -ósgıtır or -ózgı- or -óggı-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íngı˘tírgı˘mugóttīrıᐩ",
+          "english": "leave this for them."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 163
+    },
+    {
+      "headword": "múgdo˘",
+      "headword_simple": "mugdo",
+      "pos": "n.",
+      "english": [
+        "large upright post fixed in the ground, supporting cross-beam (díū˘) of water-wheel (kóle˘)"
+      ],
+      "verb_forms": {
+        "present": ""
+      },
+      "categories": [
+        "tools",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 163
+    },
+    {
+      "headword": "múggε!",
+      "headword_simple": "mugge",
+      "pos": "imperat.",
+      "english": [
+        "leave! (plural)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "múggε!",
+          "english": "leave! (pl.)"
+        }
+      ],
+      "categories": [
+        "imperatives"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 163
+    },
+    {
+      "headword": "muhátta˘",
+      "headword_simple": "muhatta",
+      "pos": "n.",
+      "english": [
+        "station"
+      ],
+      "verb_forms": {
+        "present": ""
+      },
+      "usage_examples": [
+        {
+          "nubian": "muhátta˘",
+          "english": "station"
+        }
+      ],
+      "categories": [
+        "logistics"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 163
+    },
+    {
+      "headword": "muhótt(ı)˘...?",
+      "headword_simple": "muhotti",
+      "grammar_refs": [
+        "s.v. mín-"
+      ],
+      "english": [
+        "how much?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "muhótt(ı)˘...?, muhóttēr...?",
+          "english": "how much?"
+        }
+      ],
+      "categories": [
+        "interrogatives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 163
+    },
+    {
+      "headword": "múk!",
+      "headword_simple": "muk",
+      "pos": "imperat.",
+      "english": [
+        "leave"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "múk!",
+          "english": "leave (singular)"
+        }
+      ],
+      "categories": [
+        "imperatives"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 163
+    },
+    {
+      "headword": "mukáfa˘",
+      "headword_simple": "mukafa",
+      "pos": "n.",
+      "english": [
+        "reward",
+        "prize",
+        "gratuity",
+        "tip"
+      ],
+      "verb_forms": {
+        "present": ""
+      },
+      "categories": [
+        "money",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 163
+    },
+    {
+      "headword": "múkk(ı)",
+      "headword_simple": "mukki",
+      "pos": "v.t.",
+      "english": [
+        "cut",
+        "cut down (dates from palm)"
+      ],
+      "verb_forms": {
+        "present": "âımúkkırıᐩ"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ar˘béntım˘múkkıkoruᐩ",
+          "english": "we (have) cut down the dates"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 163
+    },
+    {
+      "headword": "múkk(ı)",
+      "headword_simple": "mukki",
+      "pos": "v.t.",
+      "english": [
+        "cross",
+        "pass (go or come) across",
+        "pass over"
+      ],
+      "verb_forms": {
+        "present": "âımúkkırıᐩ"
+      },
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 163
+    },
+    {
+      "headword": "múkkı˘",
+      "headword_simple": "mukki",
+      "pos": "v.",
+      "grammar_refs": [
+        "§519",
+        "§569",
+        "§600"
+      ],
+      "english": [
+        "cross (the river)"
+      ],
+      "verb_forms": {
+        "imperative": "múkki!"
+      },
+      "categories": [
+        "motion",
+        "transportation"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 163
+    },
+    {
+      "headword": "mùkkı˘màltıgɛb-bél",
+      "headword_simple": "mukki-maltigeb-bel",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§5605",
+        "§1871"
+      ],
+      "english": [
+        "after crossing issue on the east bank"
+      ],
+      "verb_forms": {
+        "imperative": "mùkkı˘màltıgébbel!!"
+      },
+      "categories": [
+        "motion",
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 163
+    },
+    {
+      "headword": "mùkkı˘tıŋgằrkɛb-bél",
+      "headword_simple": "mukki-tingarkeb-bel",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§5605"
+      ],
+      "english": [
+        "after crossing issue on the west bank"
+      ],
+      "verb_forms": {
+        "imperative": "mukkıtıŋgằrkébbel!"
+      },
+      "categories": [
+        "motion",
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 163
+    },
+    {
+      "headword": "mukótt(i)˘...?",
+      "headword_simple": "mukotti",
+      "pos": "interr. pron.",
+      "english": [
+        "how much?",
+        "how many?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "mukóttı˘bınógın?",
+          "english": "how many will go?"
+        },
+        {
+          "nubian": "sá˘mukóttıgi?",
+          "english": "at what time?"
+        },
+        {
+          "nubian": "mukóttıré?",
+          "english": "how much is it?; how many are they?"
+        },
+        {
+          "nubian": "sá˘mukóttıré?",
+          "english": "what’s the time?"
+        }
+      ],
+      "etymology": "(muhót- § 1029, -ti?; §§ 2663, 5141, 5147-8, 5355)",
+      "categories": [
+        "quantity",
+        "interrogative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 163
+    },
+    {
+      "headword": "mukóttırɛ˘...?",
+      "headword_simple": "mukottire",
+      "pos": "interr. pron.",
+      "english": [
+        "how much?",
+        "how many?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "kándı˘mukóttırɛ˘dán?",
+          "english": "how many knives are there?"
+        },
+        {
+          "nubian": "ógıǧ˘mukóttırɛ˘dán?",
+          "english": "how many men are there?"
+        },
+        {
+          "nubian": "ógıǧ˘muhóttırɛ˘dápkó?",
+          "english": "how many men (have) disappeared?"
+        }
+      ],
+      "etymology": "(muhó-; §§ 2664, 5144)",
+      "categories": [
+        "quantity",
+        "interrogative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 163
+    },
+    {
+      "headword": "mukóttēr˘...?",
+      "headword_simple": "mukotter",
+      "pos": "interr. pron. adj.",
+      "english": [
+        "about how much?",
+        "about how many?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "mukóttēg˘ɛttári?",
+          "english": "how much (many) shall I bring?"
+        },
+        {
+          "nubian": "kándı˘mukóttēr˘dábun?",
+          "english": "how many knives are there?"
+        },
+        {
+          "nubian": "ter˘jóm˘mukóttēg˘índ˘ákkon?",
+          "english": "how many days was (s)he (it) here? (...has (s)he (it) been here?)"
+        },
+        {
+          "nubian": "sá˘mukóttērré?",
+          "english": "what’s the time?"
+        }
+      ],
+      "etymology": "(muhót-; §§ 2684, 5141, 5147-8, 5355)",
+      "categories": [
+        "quantity",
+        "interrogative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 163
+    },
+    {
+      "headword": "mukóttērrɛ˘...?",
+      "headword_simple": "mukotterre",
+      "pos": "interr. pron. adj.",
+      "english": [
+        "how much?",
+        "how many?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ógıǧ˘mukóttẽrrɛ˘dábun?",
+          "english": "how many men are there?"
+        },
+        {
+          "nubian": "ógıǧ˘mukóttẽrrɛ˘dáburan?",
+          "english": "how many men are there?"
+        }
+      ],
+      "etymology": "(muhót-, -tẽrɛ˘...?; §§ 2685, 5144)",
+      "categories": [
+        "quantity",
+        "interrogative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 163
+    },
+    {
+      "headword": "mukótt-an-?",
+      "headword_simple": "mukottan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2665"
+      ],
+      "english": [
+        "become how much?",
+        "become how many?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ógıġ˘mukóttérre˘dápkó? (…dápko-ran?)",
+          "english": "how many men (have) disappeared? (…were (have been) lost?)"
+        },
+        {
+          "nubian": "kándı˘mukóttére˘dān?",
+          "english": "how many knives are there?"
+        },
+        {
+          "nubian": "dēn˘mukóttankó?",
+          "english": "how much has the debt become?, i.e. how much does it amount to now?"
+        }
+      ],
+      "categories": [
+        "interrogative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 163
+    },
+    {
+      "headword": "mukottér-an-?",
+      "headword_simple": "mukotteran",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2686"
+      ],
+      "english": [
+        "become how much?",
+        "become how many?"
+      ],
+      "verb_forms": {
+        "present": "muhot-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "interrogative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 163
+    },
+    {
+      "headword": "mulwád",
+      "headword_simple": "mulwad",
+      "pos": "n.",
+      "english": [
+        "Mulwad (on map), a village on the right bank of the Nile about three miles below Hándag"
+      ],
+      "object_form": "-ádk(i)˘, -átk(i)˘, -ki˘",
+      "plural_form": "-át˘",
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 163
+    },
+    {
+      "headword": "múmmud˘",
+      "headword_simple": "mummud",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2340",
+        "§2256ff.",
+        "§2462"
+      ],
+      "english": [
+        "dumb"
+      ],
+      "object_form": "mummúdk(i)˘, -útk(i)˘, -útt(i)˘, -ki˘, -ti˘",
+      "plural_form": "múmmudi˘",
+      "etymology": "[< *múmmid (§2340) < múmm- onom. of dumbness + -id˘ *making or made (§2256ff.); RSN, §§ 129, 200]",
+      "categories": [
+        "physiology"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 163
+    },
+    {
+      "headword": "mummúdkanε",
+      "headword_simple": "mummudkane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2295"
+      ],
+      "english": [
+        "dumbness"
+      ],
+      "verb_forms": {
+        "present": "-útk-;"
+      },
+      "categories": [
+        "physiology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 163
+    },
+    {
+      "headword": "múmmud-an-",
+      "headword_simple": "mummudan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become dumb"
+      ],
+      "categories": [
+        "physiology"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 163
+    },
+    {
+      "headword": "-munun˘",
+      "headword_simple": "-munun",
+      "pos": "suf.",
+      "grammar_refs": [
+        "§§947-8",
+        "1978-9",
+        "§3077",
+        "§§4252",
+        "5824-9"
+      ],
+      "english": [
+        "negative suffix",
+        "am not",
+        "are not",
+        "is not"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âi˘samílmunun˘",
+          "english": "I am not the (a) sheikh"
+        },
+        {
+          "nubian": "er˘ím˘beléndimunun˘",
+          "english": "you are not of this district"
+        },
+        {
+          "nubian": "ín˘hánuré? Y. hánumunun˘",
+          "english": "Is this the donkey? No, it is not the donkey"
+        },
+        {
+          "nubian": "kám˘halármunun˘",
+          "english": "the camel is not in the desert"
+        },
+        {
+          "nubian": "X. ní! Y. ékkεnεmunun˘",
+          "english": "Drink! Not now"
+        },
+        {
+          "nubian": "índómunun˘",
+          "english": "not here"
+        }
+      ],
+      "categories": [
+        "grammar",
+        "negation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 163
+    },
+    {
+      "headword": "-munan˘",
+      "headword_simple": "munan",
+      "pos": "suf.",
+      "grammar_refs": [
+        "§§949",
+        "1978-9"
+      ],
+      "english": [
+        "negative suffix for 3rd person plural",
+        "they are not"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kámlı˘halármunan˘",
+          "english": "the camels are not in the desert"
+        }
+      ],
+      "etymology": "[-munun is either (a) < *mεn-un < -mεn- not (§4257) + -un is, are (§4229), or more probably (b) < -m- not (§4561) + -un-un positive sign of predication repeated §4253. -munan < -mun- (on analogy of -mun-un) + -an (remains of or on analogy of -*dan §2919, -san §2947)]",
+      "categories": [
+        "grammar",
+        "negation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 163
+    },
+    {
+      "headword": "múŋŋunun˘",
+      "headword_simple": "mungngunun",
+      "pos": "stat.",
+      "english": [
+        "is not (particle/form)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "múŋŋunun˘ < múgmunun˘",
+          "english": "Variant of múgmunun (see múg)"
+        }
+      ],
+      "categories": [
+        "negation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 163
+    },
+    {
+      "headword": "muráslı˘",
+      "headword_simple": "murasli",
+      "pos": "n.",
+      "english": [
+        "messenger"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "muráslı˘ = mıráslı˘",
+          "english": "messenger (synonym mıráslı˘)"
+        }
+      ],
+      "arabic_translation": "مرسل / رسول",
+      "categories": [
+        "people",
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 163
+    },
+    {
+      "headword": "murrέ",
+      "headword_simple": "murre",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3623"
+      ],
+      "english": [
+        "stroll",
+        "walk about",
+        "go for a walk",
+        "go on tour"
+      ],
+      "verb_forms": {
+        "present": "âi˘murrέri˘",
+        "perfect": "âi˘murrégori˘",
+        "imperative": "murrέ!"
+      },
+      "etymology": "[< مر of imperfect of مرّ pass along + ε §3623]",
+      "arabic_script": "مرّ",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 163
+    },
+    {
+      "headword": "murrέrar",
+      "headword_simple": "murrerar",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2207"
+      ],
+      "english": [
+        "continued entry"
+      ],
+      "verb_forms": {
+        "present": "-rår˘"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 163
+    }
+  ]
+}

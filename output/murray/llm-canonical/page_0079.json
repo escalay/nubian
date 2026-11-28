@@ -1,0 +1,613 @@
+{
+  "book_page_number": 31,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "-dan",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-dan"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲇⲁⲛ"
+        }
+      ],
+      "english": [
+        "with",
+        "in company with"
+      ],
+      "usage_examples": [
+        "ted-dan with them."
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "tala-",
+          "meaning": "Amharic with"
+        },
+        {
+          "language": "Hamitic",
+          "form": "-ta",
+          "meaning": "Bilin with"
+        }
+      ],
+      "arabic_translation": "ma'a",
+      "arabic_script": "مع",
+      "ipa": "/dan/",
+      "simple_roman": "-dan",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ted-dan. = with them."
+    },
+    {
+      "headword": "dān",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dān"
+        }
+      ],
+      "english": [
+        "glass water-bottle"
+      ],
+      "variant_forms": [
+        "esi-n dān"
+      ],
+      "usage_examples": [
+        "esi-n dān glass water-bottle."
+      ],
+      "arabic_translation": "qārūrat mā'",
+      "arabic_script": "قارورة ماء",
+      "simple_roman": "daan",
+      "categories": [
+        "tool",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "danat-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "danat-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "dutti"
+        }
+      ],
+      "english": [
+        "a sort of gourd"
+      ],
+      "arabic_translation": "yaqṭīn",
+      "arabic_script": "يقطين",
+      "ipa": "/ˈda.nat.ti/",
+      "simple_roman": "danat-ti",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dan-j",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dan-j"
+        },
+        {
+          "dialect": "M",
+          "form": "dań"
+        }
+      ],
+      "english": [
+        "embrace",
+        "have intercourse with"
+      ],
+      "variant_forms": [
+        "deń"
+      ],
+      "arabic_translation": "yu'āniq",
+      "arabic_script": "يعانق",
+      "ipa": "/dany/",
+      "simple_roman": "dany",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dańg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dańg"
+        }
+      ],
+      "english": [
+        "abuse",
+        "speak angrily"
+      ],
+      "usage_examples": [
+        "er minnai aigi ā-dańgi-dēnin why do you abuse me?"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dek",
+          "meaning": "Masai; roar"
+        }
+      ],
+      "arabic_translation": "yashtum",
+      "arabic_script": "يشتم",
+      "ipa": "/daŋɡ/",
+      "simple_roman": "danyg",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "er minnai aigi ā-dańgi-dēnin. = why do you abuse me?"
+    },
+    {
+      "headword": "dańgo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dańgo"
+        }
+      ],
+      "english": [
+        "a fish",
+        "Cyprinus lepidotus"
+      ],
+      "arabic_translation": "samaka",
+      "arabic_script": "سمكة",
+      "ipa": "/ˈdaŋ.ɡo/",
+      "simple_roman": "danygo",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dań",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dań"
+        }
+      ],
+      "english": [
+        "force",
+        "impel",
+        "thrust back"
+      ],
+      "arabic_translation": "yujbir",
+      "arabic_script": "يجبر",
+      "ipa": "/daɲ/",
+      "simple_roman": "dany",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dār",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "dār"
+        },
+        {
+          "dialect": "D",
+          "form": "dārr"
+        }
+      ],
+      "english": [
+        "mount",
+        "climb upon"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dirra",
+          "meaning": "Hausa leap upon"
+        }
+      ],
+      "arabic_translation": "yatasallaq",
+      "arabic_script": "يتسلق",
+      "ipa": "/daːr/",
+      "simple_roman": "daar",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jōwwi-r dárri-gi ā-mer-in. = he is cutting the acacia which he has climbed upon."
+    },
+    {
+      "headword": "dar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dar"
+        }
+      ],
+      "english": [
+        "threshing-floor",
+        "heap of grain and chaff on a threshing-floor"
+      ],
+      "usage_examples": [
+        "dar-ki sil v.t. sift the grain."
+      ],
+      "arabic_translation": "baydar",
+      "arabic_script": "بيدر",
+      "simple_roman": "dar",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dār",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "dār"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲇⲁ"
+        }
+      ],
+      "english": [
+        "be",
+        "exist",
+        "lie",
+        "rest",
+        "come to a halt"
+      ],
+      "variant_forms": [
+        "dā-j"
+      ],
+      "usage_examples": [
+        "esi dā-munum K. there is no water.",
+        "affi wēr dā-būm K. a child is present."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tār",
+          "meaning": "Beja be"
+        },
+        {
+          "language": "Nilotic",
+          "form": "dūr",
+          "meaning": "Barea be"
+        }
+      ],
+      "arabic_translation": "yakūn",
+      "arabic_script": "يكون",
+      "ipa": "/daːr/",
+      "simple_roman": "daar",
+      "categories": [
+        "grammar",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "esi dā-munum. = there is no water."
+    },
+    {
+      "headword": "daragat",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "daragat"
+        }
+      ],
+      "english": [
+        "shoe"
+      ],
+      "variant_forms": [
+        "tāraka"
+      ],
+      "arabic_translation": "ḥidhā'",
+      "arabic_script": "حذاء",
+      "ipa": "/ˈda.ra.ɡat/",
+      "simple_roman": "daragat",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "darba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "darba"
+        }
+      ],
+      "english": [
+        "time (ordinal)"
+      ],
+      "usage_examples": [
+        "darba-n ūwo-ga M. twice.",
+        "darba minkeli-ga how often?"
+      ],
+      "arabic_translation": "marra",
+      "arabic_script": "مرة",
+      "simple_roman": "darba",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "darbā-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "darbā-d"
+        },
+        {
+          "dialect": "M",
+          "form": "dirbā-d"
+        },
+        {
+          "dialect": "D",
+          "form": "durmā-de"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲇⲟⲩⲣⲡⲁⲇⲉ"
+        }
+      ],
+      "english": [
+        "hen"
+      ],
+      "variant_forms": [
+        "darbā-d-n óndi",
+        "darbādí-n gowār"
+      ],
+      "arabic_translation": "dajāja",
+      "arabic_script": "دجاجة",
+      "ipa": "/darˈbaːd/",
+      "simple_roman": "darbaad",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dare",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dare"
+        },
+        {
+          "dialect": "KD",
+          "form": "nérrē"
+        }
+      ],
+      "english": [
+        "shell"
+      ],
+      "arabic_translation": "ṣadafa",
+      "arabic_script": "صدفة",
+      "ipa": "/ˈda.re/",
+      "simple_roman": "dare",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "darēb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "darēb"
+        }
+      ],
+      "english": [
+        "a sort of grass"
+      ],
+      "usage_examples": [
+        "kōg-nan darēb a sort of grass."
+      ],
+      "arabic_translation": "‘ushb",
+      "arabic_script": "عشب",
+      "ipa": "/daˈreːb/",
+      "simple_roman": "dareeb",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "darfne",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲇⲁⲣⲫⲛⲉ"
+        }
+      ],
+      "english": [
+        "titles",
+        "offerings"
+      ],
+      "arabic_translation": "alqāb / qurābīn",
+      "arabic_script": "ألقاب / قرابين",
+      "ipa": "/ˈdarf.ne/",
+      "simple_roman": "darfne",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "darira",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "darira"
+        }
+      ],
+      "english": [
+        "butterfly",
+        "moth"
+      ],
+      "arabic_translation": "farāsha",
+      "arabic_script": "فراشة",
+      "ipa": "/daˈri.ra/",
+      "simple_roman": "darira",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "daro",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "daro"
+        }
+      ],
+      "english": [
+        "fat",
+        "strong"
+      ],
+      "variant_forms": [
+        "dōro"
+      ],
+      "arabic_translation": "qawī / samīn",
+      "arabic_script": "قوي / سمين",
+      "ipa": "/ˈda.ro/",
+      "simple_roman": "daro",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dārub",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dārub"
+        }
+      ],
+      "english": [
+        "path",
+        "road"
+      ],
+      "arabic_translation": "ṭarīq",
+      "arabic_script": "طريق",
+      "simple_roman": "daarub",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "das",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "das"
+        }
+      ],
+      "english": [
+        "room",
+        "closet",
+        "privy"
+      ],
+      "usage_examples": [
+        "se-n das (for sī-n das) closet, privy."
+      ],
+      "arabic_translation": "ghurfa",
+      "arabic_script": "غرفة",
+      "ipa": "/das/",
+      "simple_roman": "das",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 31, covering the section from '-dan' to 'das'. Some Old Nubian script forms were identified and recorded. Dialect markers and comparative linguistics were used to define categories and loanword status."
+}

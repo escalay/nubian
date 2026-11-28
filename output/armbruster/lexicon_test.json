@@ -1,0 +1,3059 @@
+{
+  "metadata": {
+    "source": "Armbruster, C.H. (1965). Dongolese Nubian: A Lexicon. Cambridge University Press.",
+    "pipeline_version": "0.1.0",
+    "total_entries": 104
+  },
+  "entries": [
+    {
+      "headword": "áb — áb-bé",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": null,
+      "grammar_references": [],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [],
+      "page_number": 20,
+      "raw_text": "áb — áb-bé"
+    },
+    {
+      "headword": "áb-an",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§3890"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "tell to catch, let catch."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§3890) v.t.",
+          "english": "tell to catch, let catch.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3890"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-an\n    \n    (§3890) v.t.\n    \n     tell to catch, let catch."
+    },
+    {
+      "headword": "abed-ág-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§3877"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be in the situation of having caught."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§3877) v.t.",
+          "english": "be in the situation of having caught.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3877"
+      ],
+      "page_number": 20,
+      "raw_text": "abed-ág-\n    \n    (§3877) v.t.\n    \n     be in the situation of having caught.\n    \n    \n\n    kúlug-ábédágin (s)he has caught the stone."
+    },
+    {
+      "headword": "áb-katti-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.p.",
+      "grammar_references": [
+        "§4093"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be caught."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ápk-; §4093) v.p.",
+          "english": "be caught.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4093"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-katti-\n    \n    (ápk-; §4093) v.p.\n    \n     be caught.\n    \n    \n\n    kúr-ápkattin the ball is caught."
+    },
+    {
+      "headword": "áb",
+      "parent_headword": null,
+      "variant_forms": [
+        "=Sudan Ar. gëf",
+        "1",
+        "1"
+      ],
+      "part_of_speech": "n.",
+      "grammar_references": [
+        "§586"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {
+        "obj": "ábk(1)",
+        "pl": "ábi",
+        "gen": "ábnv"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§586"
+      ],
+      "page_number": 20,
+      "raw_text": "áb\n    \n    n. top of river-bank (=Sudan Ar. gëf).\n    \n\n    obj. ábk(1), ápk(1), -ki.\n    \n\n    gen. ábnv., ámc. (§586).\n    \n\n    pl. ábi."
+    },
+    {
+      "headword": "áb",
+      "parent_headword": null,
+      "variant_forms": [
+        "1",
+        "ábi",
+        "ápk-"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§695"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "net, catch with a net."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {
+        "perf": "ábkori"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§695"
+      ],
+      "page_number": 20,
+      "raw_text": "áb\n    \n    v.t.\n    \n     net, catch with a net.\n    \n    \n\n    pres. áb(1)ri, er-ábin (ábi),\n    \n\n    perf. ábkori (ápk-).\n    \n\n    káreg-ábi fisherman.\n    \n\n    káreš-ábekeged-ábin (-š-š- < -g-š- §695) he catches fish with a net."
+    },
+    {
+      "headword": "ábar",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": null,
+      "grammar_references": [
+        "§2200f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§2200f"
+      ],
+      "page_number": 20,
+      "raw_text": "ábar\n    \n    (ábúr; §2200ff.) and"
+    },
+    {
+      "headword": "ábíd",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "n.",
+      "grammar_references": [
+        "§2256f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "netting, catching with a net."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§2256ff.) n.",
+          "english": "netting, catching with a net.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§2256f"
+      ],
+      "page_number": 20,
+      "raw_text": "ábíd\n    \n    (§2256ff.) n.\n    \n     netting, catching with a net."
+    },
+    {
+      "headword": "ábe",
+      "parent_headword": null,
+      "variant_forms": [
+        "1"
+      ],
+      "part_of_speech": "n.",
+      "grammar_references": [
+        "§2234"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "small fishing-net."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {
+        "obj": "ábeg",
+        "pl": "áben(1)"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§2234"
+      ],
+      "page_number": 20,
+      "raw_text": "ábe\n    \n    (§2234) n.\n    \n     small fishing-net.\n    \n    \n\n    obj. ábeg.\n    \n\n    pl. áben(1)."
+    },
+    {
+      "headword": "áb-an",
+      "parent_headword": "áb",
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§3890"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "tell to net, etc., let net, etc."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§3890) v.t.",
+          "english": "tell to net, etc., let net, etc.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3890"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-an\n    \n    (§3890) v.t.\n    \n     tell to net, etc., let net, etc."
+    },
+    {
+      "headword": "áb-bü-",
+      "parent_headword": "áb",
+      "variant_forms": [
+        "etc."
+      ],
+      "part_of_speech": "stat.",
+      "grammar_references": [
+        "§3931",
+        "§4696d"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be in a netted (etc.) state or condition."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§3931) v.i. stat.",
+          "english": "be in a netted (etc.) state or condition.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3931",
+        "§4696d"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bü-\n    \n    (§3931) v.i. stat.\n    \n     be in a netted (etc.) state or condition.\n    \n    \n\n    kár-ábbün the fish is (has been, are §4696d, have been) netted."
+    },
+    {
+      "headword": "ábed-ág-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§3877"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be in the situation of having netted, etc."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§3877) v.t.",
+          "english": "be in the situation of having netted, etc.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3877"
+      ],
+      "page_number": 20,
+      "raw_text": "ábed-ág-\n    \n    (§3877) v.t.\n    \n     be in the situation of having netted, etc."
+    },
+    {
+      "headword": "áb-katti-",
+      "parent_headword": "áb",
+      "variant_forms": [
+        "are"
+      ],
+      "part_of_speech": "v.p.",
+      "grammar_references": [
+        "§4093"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be netted, etc."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ápk-; §4093) v.p.",
+          "english": "be netted, etc.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4093"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-katti-\n    \n    (ápk-; §4093) v.p.\n    \n     be netted, etc.\n    \n    \n\n    kár-ápkattin the fish is (are) netted."
+    },
+    {
+      "headword": "ábadan",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": null,
+      "grammar_references": [
+        "§956a"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§956a"
+      ],
+      "page_number": 20,
+      "raw_text": "ábadan\n    \n    (ébeden §956a) and"
+    },
+    {
+      "headword": "abadáng(1)",
+      "parent_headword": null,
+      "variant_forms": [
+        "a, with negative",
+        "b, without negative"
+      ],
+      "part_of_speech": "adv.",
+      "grammar_references": [
+        "§5998",
+        "§5083"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "ever, at all; (b, without negative) never, not at all"
+        }
+      ],
+      "etymology": "[<أبدا id.]",
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ebedén, -gi; §5998) adv. (a, with negative)",
+          "english": "ever, at all; (b, without negative) never, not at all",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§5998",
+        "§5083"
+      ],
+      "page_number": 20,
+      "raw_text": "abadáng(1)\n    \n    (ebedén, -gi; §5998) adv. (a, with negative)\n    \n     ever, at all; (b, without negative) never, not at all\n    \n    [<أبدا id.].\n    \n\n    abadángi-dámunun there isn't any at all.\n    \n\n    abadángi-nalkómunan they never saw (have never seen) him (her, it, them §5083)."
+    },
+    {
+      "headword": "abág",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "n.",
+      "grammar_references": [
+        "§4696a",
+        "§642",
+        "§591"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "buttock; (b) buttocks, posterior"
+        },
+        {
+          "sense_label": null,
+          "gloss": "hinder part, back part, rear; (d) latter part, end."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {
+        "obj": "-ágk(1)",
+        "pl": "-ág",
+        "gen": "-ágnv"
+      },
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§4696a); (c)",
+          "english": "hinder part, back part, rear; (d) latter part, end.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4696a",
+        "§642",
+        "§591"
+      ],
+      "page_number": 20,
+      "raw_text": "abág\n    \n    n. (a)\n    \n     buttock; (b) buttocks, posterior\n    \n    (§4696a); (c)\n    \n     hinder part, back part, rear; (d) latter part, end.\n    \n    \n\n    obj. -ágk(1), -ákk(1), -ki.\n    \n\n    gen. -ágnv., -án. (§642), -ám before -b- (§591).\n    \n\n    pl. -ág.\n    \n\n    únn-ábám-bókkom-bifirran they will wait till the end of the month."
+    },
+    {
+      "headword": "abágk-ed",
+      "parent_headword": null,
+      "variant_forms": [
+        "a, space",
+        "etc., s.v. -ed",
+        "to"
+      ],
+      "part_of_speech": "adv.",
+      "grammar_references": [
+        "§469",
+        "§966",
+        "§6007"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "by (etc., s.v. -ed)"
+        },
+        {
+          "sense_label": null,
+          "gloss": "hinder part, behind, at (to) the back, backwards; (b, time) afterwards."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(-ákk-; -et §469, -é §966; §6007) adv. (a, space)",
+          "english": "by (etc., s.v. -ed)",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§469",
+        "§966",
+        "§6007"
+      ],
+      "page_number": 20,
+      "raw_text": "abágk-ed\n    \n    (-ákk-; -et §469, -é §966; §6007) adv. (a, space)\n    \n     by (etc., s.v. -ed)\n    \n    the\n    \n     hinder part, behind, at (to) the back, backwards; (b, time) afterwards.\n    \n    \n\n    abágked-defégoran afterwards they paid."
+    },
+    {
+      "headword": "abágked",
+      "parent_headword": null,
+      "variant_forms": [
+        "a, space",
+        "b, time"
+      ],
+      "part_of_speech": "postp.",
+      "grammar_references": [
+        "§4380a",
+        "§4287",
+        "§624"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "behind, after; (b, time) after."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(-ákk-; -et, -é; §4380a, 5860) postp. (=prep. §4287) (a, space)",
+          "english": "behind, after; (b, time) after.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4380a",
+        "§4287",
+        "§624"
+      ],
+      "page_number": 20,
+      "raw_text": "abágked\n    \n    (-ákk-; -et, -é; §4380a, 5860) postp. (=prep. §4287) (a, space)\n    \n     behind, after; (b, time) after.\n    \n    \n\n    — follows the genitive:\n    \n\n    tínn-ábákken-nókkoran (-n-n- < -d-n- §624) they went (have gone) behind (after) them."
+    },
+    {
+      "headword": "abág-ir",
+      "parent_headword": "abág",
+      "variant_forms": [
+        "a, space",
+        "in, at, to",
+        "etc.",
+        "b, time"
+      ],
+      "part_of_speech": "adv.",
+      "grammar_references": [
+        "§6007"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "on (in, at, to) the hinder part, behind, on (etc.) the back, backwards; (b, time) afterwards."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§6007) adv. (a, space)",
+          "english": "on (in, at, to) the hinder part, behind, on (etc.) the back, backwards; (b, time) afterwards.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§6007"
+      ],
+      "page_number": 20,
+      "raw_text": "abág-ir\n    \n    (§6007) adv. (a, space)\n    \n     on (in, at, to) the hinder part, behind, on (etc.) the back, backwards; (b, time) afterwards.\n    \n    \n\n    abágir (s)he (it) is (they are) at the back (behind)."
+    },
+    {
+      "headword": "abágir",
+      "parent_headword": null,
+      "variant_forms": [
+        "on, to",
+        "b, of place and time"
+      ],
+      "part_of_speech": "postp.",
+      "grammar_references": [
+        "§§5860",
+        "§4287",
+        "§4358"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "behind, at (on, to) the back of; (b, of place and time) after, following."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§§5860, 5893) postp. (=prep. §4287) (a)",
+          "english": "behind, at (on, to) the back of; (b, of place and time) after, following.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§§5860",
+        "§4287",
+        "§4358"
+      ],
+      "page_number": 20,
+      "raw_text": "abágir\n    \n    (§§5860, 5893) postp. (=prep. §4287) (a)\n    \n     behind, at (on, to) the back of; (b, of place and time) after, following.\n    \n    \n\n    — follows the genitive (§4358):\n    \n\n    ténn-ábágir-žómkó (s)he (it) (has) struck him (her, it) behind.\n    \n\n    tírkán-ábágir they are behind the house.\n    \n\n    urtínčim-ábágir-nókkon (s)he (it) went (has gone) after the animals.\n    \n\n    únn-ábágir-bitáran they will come at the end of the month."
+    },
+    {
+      "headword": "abág-d(1)",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "adj.",
+      "grammar_references": [
+        "§§2545f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "appertaining to the buttocks, hinder, back, posterior, latter."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {
+        "obj": "-dig"
+      },
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§§2545ff.) adj.",
+          "english": "appertaining to the buttocks, hinder, back, posterior, latter.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§§2545f"
+      ],
+      "page_number": 20,
+      "raw_text": "abág-d(1)\n    \n    (§§2545ff.) adj.\n    \n     appertaining to the buttocks, hinder, back, posterior, latter.\n    \n    \n\n    obj. -dig."
+    },
+    {
+      "headword": "abág-an",
+      "parent_headword": "abág",
+      "variant_forms": [
+        "go, come",
+        "wards",
+        "wards"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§3913"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "move (go, come) to(wards) the hinder part, back(wards), retire, retreat."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§3913) v.i.",
+          "english": "move (go, come) to(wards) the hinder part, back(wards), retire, retreat.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3913"
+      ],
+      "page_number": 20,
+      "raw_text": "abág-an\n    \n    (§3913) v.i.\n    \n     move (go, come) to(wards) the hinder part, back(wards), retire, retreat."
+    },
+    {
+      "headword": "abágam-bü-",
+      "parent_headword": null,
+      "variant_forms": [
+        "wards"
+      ],
+      "part_of_speech": "stat.",
+      "grammar_references": [
+        "§3950"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be in a state of backward motion, be on one's way back(wards), be retiring."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§3950) v.i. stat.",
+          "english": "be in a state of backward motion, be on one's way back(wards), be retiring.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3950"
+      ],
+      "page_number": 20,
+      "raw_text": "abágam-bü-\n    \n    (§3950) v.i. stat.\n    \n     be in a state of backward motion, be on one's way back(wards), be retiring."
+    },
+    {
+      "headword": "abáganed-ág-",
+      "parent_headword": null,
+      "variant_forms": [
+        "come",
+        "wards"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§3965f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be in the situation of having gone (come) back(wards), etc."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§3965ff.) v.i.",
+          "english": "be in the situation of having gone (come) back(wards), etc.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3965f"
+      ],
+      "page_number": 20,
+      "raw_text": "abáganed-ág-\n    \n    (§3965ff.) v.i.\n    \n     be in the situation of having gone (come) back(wards), etc."
+    },
+    {
+      "headword": "abágan-nóg",
+      "parent_headword": null,
+      "variant_forms": [
+        "away",
+        "wards"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§§3973"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "go (away) back(wards), retire, retreat."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {
+        "imperat": "abágannók!"
+      },
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§§3973, 4150) v.i.",
+          "english": "go (away) back(wards), retire, retreat.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§§3973"
+      ],
+      "page_number": 20,
+      "raw_text": "abágan-nóg\n    \n    (§§3973, 4150) v.i.\n    \n     go (away) back(wards), retire, retreat.\n    \n    \n\n    imperat. abágannók!"
+    },
+    {
+      "headword": "abágan-nóg-bü-",
+      "parent_headword": "abágan-nóg",
+      "variant_forms": [
+        "going",
+        "wards"
+      ],
+      "part_of_speech": "stat.",
+      "grammar_references": [
+        "§546",
+        "§3974"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be in a state of motion (going) back(wards)."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(-nóggu- §546; §3974, 4153) v.i. stat.",
+          "english": "be in a state of motion (going) back(wards).",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§546",
+        "§3974"
+      ],
+      "page_number": 20,
+      "raw_text": "abágan-nóg-bü-\n    \n    (-nóggu- §546; §3974, 4153) v.i. stat.\n    \n     be in a state of motion (going) back(wards)."
+    },
+    {
+      "headword": "abágan-nog(1)r-eg-ág-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§3980"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3980"
+      ],
+      "page_number": 20,
+      "raw_text": "abágan-nog(1)r-eg-ág-\n    \n    (§3980) v.i. = abágannogdol."
+    },
+    {
+      "headword": "abágan-nog-e-dól-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": null,
+      "grammar_references": [
+        "§1178",
+        "§3979"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§1178",
+        "§3979"
+      ],
+      "page_number": 20,
+      "raw_text": "abágan-nog-e-dól-\n    \n    (-gódól- §1178; §3979) and"
+    },
+    {
+      "headword": "abágan-nog(1)r-e-dól-",
+      "parent_headword": null,
+      "variant_forms": [
+        "away",
+        "wards"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§3981"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be about to go (away) back(wards)."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(-ródól-; §3981) v.i.",
+          "english": "be about to go (away) back(wards).",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3981"
+      ],
+      "page_number": 20,
+      "raw_text": "abágan-nog(1)r-e-dól-\n    \n    (-ródól-; §3981) v.i.\n    \n     be about to go (away) back(wards)."
+    },
+    {
+      "headword": "abágan-nog-e-má-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": null,
+      "grammar_references": [
+        "§3982"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3982"
+      ],
+      "page_number": 20,
+      "raw_text": "abágan-nog-e-má-\n    \n    (§3982) and"
+    },
+    {
+      "headword": "abágan-nog(1)r-e-má-",
+      "parent_headword": null,
+      "variant_forms": [
+        "away",
+        "wards"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§3983"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "become unable to go (away) back(wards)."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(§3983) v.i.",
+          "english": "become unable to go (away) back(wards).",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3983"
+      ],
+      "page_number": 20,
+      "raw_text": "abágan-nog(1)r-e-má-\n    \n    (§3983) v.i.\n    \n     become unable to go (away) back(wards)."
+    },
+    {
+      "headword": "abágk-ir",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§3698"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "cause or allow to be behind; (b) place behind, put back."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(-ákk-; §3698) v.t. (a)",
+          "english": "cause or allow to be behind; (b) place behind, put back.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3698"
+      ],
+      "page_number": 20,
+      "raw_text": "abágk-ir\n    \n    (-ákk-; §3698) v.t. (a)\n    \n     cause or allow to be behind; (b) place behind, put back.\n    \n    \n\n    énn-ibárrotó-kinnég-ábákkirkó (s)he (has) put it (them) a little behind your mark (i.e. the mark you made)."
+    },
+    {
+      "headword": "abágkir-óčč(1)",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§4136"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "drag backwards, drag back."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(-ákk-; §4136) v.t.",
+          "english": "drag backwards, drag back.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4136"
+      ],
+      "page_number": 20,
+      "raw_text": "abágkir-óčč(1)\n    \n    (-ákk-; §4136) v.t.\n    \n     drag backwards, drag back."
+    },
+    {
+      "headword": "abágkir-óčči-katti-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.p.",
+      "grammar_references": [
+        "§4144"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be dragged backwards."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(-ákk-; N. -iha-; §4144) v.p.",
+          "english": "be dragged backwards.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4144"
+      ],
+      "page_number": 20,
+      "raw_text": "abágkir-óčči-katti-\n    \n    (-ákk-; N. -iha-; §4144) v.p.\n    \n     be dragged backwards."
+    },
+    {
+      "headword": "abágkir-tólle",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§4140"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "pull backwards, pull back."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(-ákk-; §4140) v.t.",
+          "english": "pull backwards, pull back.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4140"
+      ],
+      "page_number": 20,
+      "raw_text": "abágkir-tólle\n    \n    (-ákk-; §4140) v.t.\n    \n     pull backwards, pull back."
+    },
+    {
+      "headword": "abágkir-úskur",
+      "parent_headword": null,
+      "variant_forms": [
+        "etc. s.v. úskur"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§4141"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "put (etc. s.v. úskur) at the back, put behind."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(-ákk-; §4141) v.t.",
+          "english": "put (etc. s.v. úskur) at the back, put behind.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4141"
+      ],
+      "page_number": 20,
+      "raw_text": "abágkir-úskur\n    \n    (-ákk-; §4141) v.t.\n    \n     put (etc. s.v. úskur) at the back, put behind."
+    },
+    {
+      "headword": "abağág",
+      "parent_headword": null,
+      "variant_forms": [
+        "-áč-; -ki",
+        "on map",
+        "1"
+      ],
+      "part_of_speech": "n.",
+      "grammar_references": [
+        "§323"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "Um Agag"
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {
+        "obj": "-ágk(1)"
+      },
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(-áč-; -ki) n.",
+          "english": "Um Agag",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§323"
+      ],
+      "page_number": 20,
+      "raw_text": "abağág\n    \n    (-áč-; -ki) n.\n    \n     Um Agag\n    \n    (on map), a small island near Šabáns, about seven miles above El-Xándaq.\n    \n\n    obj. -ágk(1), -ákk(1), -ágk-, -čk- (§323), -ki."
+    },
+    {
+      "headword": "abáia",
+      "parent_headword": null,
+      "variant_forms": [
+        "ib-",
+        "1"
+      ],
+      "part_of_speech": "n.",
+      "grammar_references": [],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "cloak"
+        }
+      ],
+      "etymology": "[<عِباية id.]",
+      "possessive_paradigm": null,
+      "inflections": {
+        "obj": "-ag",
+        "pl": "-an(1)"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [],
+      "page_number": 20,
+      "raw_text": "abáia\n    \n    (ib-) n.\n    \n     cloak\n    \n    [<عِباية id.].\n    \n\n    obj. -ag.\n    \n\n    pl. -an(1)."
+    },
+    {
+      "headword": "abajó!",
+      "parent_headword": null,
+      "variant_forms": [
+        "ironically",
+        "implying I don't believe you"
+      ],
+      "part_of_speech": null,
+      "grammar_references": [
+        "§4488"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "O yes! (ironically), I dare say, possibly, etc. (implying I don't believe you)."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "apocritic sentence-word (§4488)",
+          "english": "O yes! (ironically), I dare say, possibly, etc. (implying I don't believe you).",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4488"
+      ],
+      "page_number": 20,
+      "raw_text": "abajó!\n    \n    apocritic sentence-word (§4488)\n    \n     O yes! (ironically), I dare say, possibly, etc. (implying I don't believe you).\n    \n    \n\n    X. mudfr-sándibún the governor is frightened.\n    \n\n    Y. ábajó! O yes!\n    \n\n    X. énn-ágúndur, ín-águrófélun put your hand in, this fire is cold.\n    \n\n    Y. ábajó! I dare say it is."
+    },
+    {
+      "headword": "abaláñ",
+      "parent_headword": null,
+      "variant_forms": [
+        "ع",
+        "1"
+      ],
+      "part_of_speech": "dim.",
+      "grammar_references": [
+        "§2304",
+        "§129"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "ape, Cercopithecus sp."
+        }
+      ],
+      "etymology": "[-ñ dim. §2304; R.SN, §129; cp. Sudan Ar. عمالنج (ع) abaláng id.]",
+      "possessive_paradigm": null,
+      "inflections": {
+        "obj": "-áñg(1)",
+        "pl": "-áñ"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§2304",
+        "§129"
+      ],
+      "page_number": 20,
+      "raw_text": "abaláñ\n    \n    n.\n    \n     ape, Cercopithecus sp.\n    \n    [-ñ dim. §2304; R.SN, §129; cp. Sudan Ar. عمالنج (ع) abaláng id.].\n    \n\n    obj. -áñg(1), -gi.\n    \n\n    pl. -áñ."
+    },
+    {
+      "headword": "abár",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": null,
+      "grammar_references": [],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "explanation"
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [],
+      "page_number": 20,
+      "raw_text": "abár\n    \n    \n     explanation\n    \n    = ibár."
+    },
+    {
+      "headword": "abátte",
+      "parent_headword": null,
+      "variant_forms": [
+        "on map"
+      ],
+      "part_of_speech": "n.",
+      "grammar_references": [
+        "§1532"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "Abatta"
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {
+        "obj": "abátteg"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§1532"
+      ],
+      "page_number": 20,
+      "raw_text": "abátte\n    \n    n.\n    \n     Abatta\n    \n    (on map), a village and district on the right bank of the Nile near the northern end of Árgo Island; opposite it, on the island, are another village and district of the same name.\n    \n\n    obj. abátteg, abáttég (§1532)."
+    },
+    {
+      "headword": "áb-bág-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bág",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3831f",
+        "§5345",
+        "§601"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in distributing, etc. (s.v. bág); (b) continually (habitually) distribute, etc."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-bág- §519; §3831ff.) v.t. (a)",
+          "english": "be engaged in distributing, etc. (s.v. bág); (b) continually (habitually) distribute, etc.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f",
+        "§5345",
+        "§601"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bág-\n    \n    (ág-bág- §519; §3831ff.) v.t. (a)\n    \n     be engaged in distributing, etc. (s.v. bág); (b) continually (habitually) distribute, etc.\n    \n    \n\n    — takes two objectives (§5345):\n    \n\n    tórbarim-máreg-abbagrirddan (-m-m- < -g-m- §601) they are distributing (habitually distribute) (the) millet to the peasants."
+    },
+    {
+      "headword": "áb-bág-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bág",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3831f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in dividing, etc. (s.v. bág); (b) continually (habitually) divide, etc."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-bág- §519; §3831ff.) v.t. (a)",
+          "english": "be engaged in dividing, etc. (s.v. bág); (b) continually (habitually) divide, etc.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bág-\n    \n    (ág-bág- §519; §3831ff.) v.t. (a)\n    \n     be engaged in dividing, etc. (s.v. bág); (b) continually (habitually) divide, etc."
+    },
+    {
+      "headword": "áb-bagáše-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3831f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in stepping over; (b) continually (habitually) step over."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-ba- §519; §3831ff.) v.t. (a)",
+          "english": "be engaged in stepping over; (b) continually (habitually) step over.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bagáše-\n    \n    (ág-ba- §519; §3831ff.) v.t. (a)\n    \n     be engaged in stepping over; (b) continually (habitually) step over."
+    },
+    {
+      "headword": "áb-bagitte-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bagitte-\n    \n    (ág-ba- §519; §3831ff.) v.t. = abbág-."
+    },
+    {
+      "headword": "áb-bág-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bág",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3831f",
+        "§4696a",
+        "§4647"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in writing, etc. (s.v. bág); (b) continually (habitually) write, etc."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {
+        "ind_pres": "ábbág(1)ri"
+      },
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-bág- §519; §3831ff.) v.t. (a)",
+          "english": "be engaged in writing, etc. (s.v. bág); (b) continually (habitually) write, etc.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f",
+        "§4696a",
+        "§4647"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bág-\n    \n    (ág-bág- §519; §3831ff.) v.t. (a)\n    \n     be engaged in writing, etc. (s.v. bág); (b) continually (habitually) write, etc.\n    \n    \n\n    ind. pres. ábbág(1)ri.\n    \n\n    énn-tém-missig-abbágir the woman habitually paints her eyes (§4696a; (the) women (§4647) habitually paint their eyes; sc. with antimony)."
+    },
+    {
+      "headword": "áb-bái-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3831f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in procuring on hire; (b) continually (habitually) procure on hire."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-bái- §519; §3831ff.) v.t. (a)",
+          "english": "be engaged in procuring on hire; (b) continually (habitually) procure on hire.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bái-\n    \n    (ág-bái- §519; §3831ff.) v.t. (a)\n    \n     be engaged in procuring on hire; (b) continually (habitually) procure on hire."
+    },
+    {
+      "headword": "áb-bán-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§3831f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in dancing; (b) continually (habitually) dance."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-bán- §519; §3831ff.) v.i. (a)",
+          "english": "be engaged in dancing; (b) continually (habitually) dance.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bán-\n    \n    (ág-bán- §519; §3831ff.) v.i. (a)\n    \n     be engaged in dancing; (b) continually (habitually) dance."
+    },
+    {
+      "headword": "áb-báññi-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. báññ(1",
+        "habitually"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§3831f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in speaking, etc. (s.v. báññ(1)); (b) continually (habitually) speak, etc."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-báñ- §519; §3831ff.) v.i. (a)",
+          "english": "be engaged in speaking, etc. (s.v. báññ(1)); (b) continually (habitually) speak, etc.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-báññi-\n    \n    (ág-báñ- §519; §3831ff.) v.i. (a)\n    \n     be engaged in speaking, etc. (s.v. báññ(1)); (b) continually (habitually) speak, etc."
+    },
+    {
+      "headword": "áb-bár-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bár",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3831f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in sorting, etc. (s.v. bár); (b) continually (habitually) sort, etc."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-bár- §519; §3831ff.) v.t. (a)",
+          "english": "be engaged in sorting, etc. (s.v. bár); (b) continually (habitually) sort, etc.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bár-\n    \n    (ág-bár- §519; §3831ff.) v.t. (a)\n    \n     be engaged in sorting, etc. (s.v. bár); (b) continually (habitually) sort, etc."
+    },
+    {
+      "headword": "áb-bár-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3831f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in scratching; (b) continually (habitually) scratch."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-bár- §519; §3831ff.) v.t. (a)",
+          "english": "be engaged in scratching; (b) continually (habitually) scratch.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bár-\n    \n    (ág-bár- §519; §3831ff.) v.t. (a)\n    \n     be engaged in scratching; (b) continually (habitually) scratch."
+    },
+    {
+      "headword": "áb-báriğ-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-báriğ-\n    \n    (ág-bá- §519; §3831ff.) v.t. = abbár-."
+    },
+    {
+      "headword": "áb-bárkédén",
+      "parent_headword": null,
+      "variant_forms": [
+        "the speaker",
+        "habitually",
+        "the speaker"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3839"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in congratulating (the speaker); (b) continually (habitually) congratulate (the speaker)."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-bá- §519; §3839) v.t. (a)",
+          "english": "be engaged in congratulating (the speaker); (b) continually (habitually) congratulate (the speaker).",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3839"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bárkédén\n    \n    (ág-bá- §519; §3839) v.t. (a)\n    \n     be engaged in congratulating (the speaker); (b) continually (habitually) congratulate (the speaker)."
+    },
+    {
+      "headword": "áb-bárkétir-",
+      "parent_headword": null,
+      "variant_forms": [
+        "other than the speaker",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3839"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in congratulating (other than the speaker); (b) continually (habitually) congratulate (other than the speaker)."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-bá- §519; §3839) v.t. (a)",
+          "english": "be engaged in congratulating (other than the speaker); (b) continually (habitually) congratulate (other than the speaker).",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3839"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bárkétir-\n    \n    (ág-bá- §519; §3839) v.t. (a)\n    \n     be engaged in congratulating (other than the speaker); (b) continually (habitually) congratulate (other than the speaker)."
+    },
+    {
+      "headword": "áb-baríski-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3831f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in vomiting; (b) continually (habitually) vomit."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-ba- §519; §3831ff.) v.t. (a)",
+          "english": "be engaged in vomiting; (b) continually (habitually) vomit.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-baríski-\n    \n    (ág-ba- §519; §3831ff.) v.t. (a)\n    \n     be engaged in vomiting; (b) continually (habitually) vomit."
+    },
+    {
+      "headword": "áb-bé-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bé",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3831f"
+      ],
+      "definitions": [
+        {
+          "sense_label": null,
+          "gloss": "be engaged in killing, etc. (s.v. bé); (b) continually (habitually) kill, etc."
+        }
+      ],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [
+        {
+          "nubian": "(ág-bé- §519; §3831ff.) v.t. (a)",
+          "english": "be engaged in killing, etc. (s.v. bé); (b) continually (habitually) kill, etc.",
+          "morphophonological_notes": null
+        }
+      ],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3831f"
+      ],
+      "page_number": 20,
+      "raw_text": "áb-bé-\n    \n    (ág-bé- §519; §3831ff.) v.t. (a)\n    \n     be engaged in killing, etc. (s.v. bé); (b) continually (habitually) kill, etc.\n    \n    \n\n    íkk-abbéran (a) they are putting the fire (light) out; (b) they continually (habitually) put the fire (light) out.\n   \n\n   \n\n    2"
+    },
+    {
+      "headword": "áb-bedé-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bedé-\n    \n    (ág-be- §519; §§3831ff.) v.t. be engaged in beginning, etc. =abbeté-."
+    },
+    {
+      "headword": "áb-béji-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§§3831f",
+        "§4696d"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f",
+        "§4696d"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-béji-\n    \n    (ág-bé- §519; §§3831ff.) v.i. (a) be engaged in bleating; (b) continually (habitually) bleat.\n    \n\n    bértabbéjijn the goat is (goats are (§4696d), keep(s) on) bleating."
+    },
+    {
+      "headword": "áb-bél-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bél",
+        "habitually"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§§3831f",
+        "§4696d"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f",
+        "§4696d"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bél-\n    \n    (ág-bél- §519; §§3831ff.) v.i. (a) be engaged in issuing, etc. (s.v. bél); (b) continually (habitually) issue, etc.\n    \n\n    kárabbélin the fish are (keep on) escaping (§4696d)."
+    },
+    {
+      "headword": "áb-béndig-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. béndig",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-béndig-\n    \n    (ág-bén- §519; §§3831ff.) v.t. and i. (a) be engaged in begging, etc. (s.v. béndig); (b) continually (habitually) beg, etc."
+    },
+    {
+      "headword": "áb-bér-",
+      "parent_headword": null,
+      "variant_forms": [
+        "with",
+        "habitually",
+        "with"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bér-\n    \n    (ág-bér- §519; §§3831ff.) v.i. and t. (a) be engaged in becoming sated (with); (b) continually (habitually) become sated (with)."
+    },
+    {
+      "headword": "áb-bér-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bér-\n    \n    (ág-bér- §519; §§3831ff.) v.i. (a) be sprouting; (b) continually sprout."
+    },
+    {
+      "headword": "áb-béríg-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. béríg",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-béríg-\n    \n    (ág-bé- §519; §§3831ff.) v.t. (a) be engaged in massacring, etc. (s.v. béríg); (b) continually (habitually) massacre, etc."
+    },
+    {
+      "headword": "áb-bés-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bés-\n    \n    (ág-bés- §519; §§3831ff.) v.t. (a) be engaged in combing; (b) continually (habitually) comb."
+    },
+    {
+      "headword": "áb-beté-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-beté-\n    \n    (ág-be- §519; -bedé-; §§3831ff.) v.t. (a) be engaged in beginning; (b) continually (habitually) begin."
+    },
+    {
+      "headword": "áb-béu-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. béu",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-béu-\n    \n    (ág-béu- §519; §§3831ff.) v.t. (a) be engaged in unravelling, etc. (s.v. béu); (b) continually (habitually) unravel, etc."
+    },
+    {
+      "headword": "áb-bír-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {
+        "ind_pres": "álabbífrí-",
+        "imperat": "abbífrí-"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bír-\n    \n    (ág-bír- §519; §§3831ff.) v.t. (a) be engaged in transporting; (b) continually (habitually) transport.\n    \n\n    ind. pres. álabbífrí-,\n    \n\n    imperat. abbífrí-."
+    },
+    {
+      "headword": "áb-billi-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bill(1",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-billi-\n    \n    (ág-bíl- §519; §§3831ff.) v.t. (a) be engaged in picking, etc. (s.v. bill(1)); (b) continually (habitually) pick, etc."
+    },
+    {
+      "headword": "abbíré",
+      "parent_headword": null,
+      "variant_forms": [
+        "=ás"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§3638",
+        "§6122",
+        "§6131"
+      ],
+      "definitions": [],
+      "etymology": "[<imperat. or im- perf. stem of Sudan Ar. عَمَر id. +é §3638]",
+      "possessive_paradigm": null,
+      "inflections": {
+        "ind_pres": "álabbíréri-",
+        "perf": "stem",
+        "imperat": "or"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3638",
+        "§6122",
+        "§6131"
+      ],
+      "page_number": 21,
+      "raw_text": "abbíré\n    \n    v.t. measure, ascertain the length, area or volume of (=ás) [<imperat. or im- perf. stem of Sudan Ar. عَمَر id. +é §3638].\n    \n\n    ind. pres. álabbíréri-, erabbirén- (-é-, -é-); perf. álabbírégori- (N. -éko-, -ého-).\n    \n\n    imperat. abbiré!\n    \n\n    irigókkedabbiréran they measure rope by the fathom.\n    \n\n    kádekékúgedabbiréran they measure cloth by the cubit.\n    \n\n    arítkiśágedabbiréran they measure (the) land with a (the) fathom rod.\n    \n\n    márekékélagédabbiréran they ascertain the amount of millet with a measure.\n    \n\n    irógómuhtíre-dábungabbiré- (§6122) and\n    \n\n    irigógmínkóttér-dábungabbiré- (§6131) measure how many fathoms of rope there are.\n    \n\n    arítkabbiréškoran they have measured the land."
+    },
+    {
+      "headword": "abbirérad-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": null,
+      "grammar_references": [
+        "§§2200f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§§2200f"
+      ],
+      "page_number": 21,
+      "raw_text": "abbirérad-\n    \n    (-rár-; §§2200ff., 2207) and"
+    },
+    {
+      "headword": "abbirérid-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "n.",
+      "grammar_references": [
+        "§§2256f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§§2256f"
+      ],
+      "page_number": 21,
+      "raw_text": "abbirérid-\n    \n    (§§2256ff., 2260) n. measuring, measurement."
+    },
+    {
+      "headword": "abbiré-an",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§§3890"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§§3890"
+      ],
+      "page_number": 21,
+      "raw_text": "abbiré-an\n    \n    (§§3890, 3899) v.t. tell to measure, etc., let measure, etc."
+    },
+    {
+      "headword": "abbiré-bü-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "stat.",
+      "grammar_references": [
+        "§3931f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3931f"
+      ],
+      "page_number": 21,
+      "raw_text": "abbiré-bü-\n    \n    (§3931ff.) v.i. stat. be in a measured state or condition."
+    },
+    {
+      "headword": "abbiréred-ág-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§§3877f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§§3877f"
+      ],
+      "page_number": 21,
+      "raw_text": "abbiréred-ág-\n    \n    (§§3877ff.) v.t. be in the situation of having measured."
+    },
+    {
+      "headword": "abbiré-katti-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.p.",
+      "grammar_references": [
+        "§4093"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4093"
+      ],
+      "page_number": 21,
+      "raw_text": "abbiré-katti-\n    \n    (N. -éha-; §4093) v.p. be measured."
+    },
+    {
+      "headword": "áb-bitti-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bitt(1",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bitti-\n    \n    (ág-bit- §519; §§3831ff.) v.t. (a) be engaged in picking up, etc. (s.v. bitt(1)); (b) continually (habitually) pick up, etc."
+    },
+    {
+      "headword": "áb-bóban-",
+      "parent_headword": null,
+      "variant_forms": [
+        "in process of",
+        "s.v. bóban-"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§3839"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3839"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bóban-\n    \n    (ág-bó- §519; §3839) v.i. be (in process of) becoming adolescent, etc. (s.v. bóban-)."
+    },
+    {
+      "headword": "áb-bód-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bód",
+        "habitually"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bód-\n    \n    (ág-bód- §519; §§3831ff.) v.i. (a) be engaged in running, etc. (s.v. bód), run about; (b) continually (habitually) run, etc."
+    },
+    {
+      "headword": "áb-bóg-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bóg",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bóg-\n    \n    (ág-bóg- §519; §§3831ff.) v.t. and i. (a) be engaged in pouring, etc. (s.v. bóg); (b) continually (habitually) pour, etc.\n    \n\n    éssigabbókkorí- (a) I was (engaged in) pouring the water out (away); (b) I habitually poured the water out (away).\n    \n\n    áru-marissddérabbógí- a very little rain (a) is falling, (b) continually falls.\n    \n\n    šerkkedabbógín in the east it is (keeps on) pouring (with) rain.\n    \n\n    gúkkabbógín (a) the jug is leaking; (b) the jug always leaks."
+    },
+    {
+      "headword": "áb-bógir-",
+      "parent_headword": null,
+      "variant_forms": [
+        "liquid, etc.",
+        "s.v. bógir"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3838"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3838"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bógir-\n    \n    (ág-bó- §519; §3838) v.t. and i. (a) be engaged in causing or allowing (liquid, etc.) to pour or leak, etc. (s.v. bógir); (b) continually (habitually) cause or allow to pour, etc.\n    \n\n    íngurbádéssigabbógirín and\n    \n\n    íngurbádabbógirín this water-skin is (keeps on) leaking."
+    },
+    {
+      "headword": "áb-bókki-",
+      "parent_headword": null,
+      "variant_forms": [
+        "oneself",
+        "s.v. bókk(1",
+        "habitually",
+        "oneself"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bókki-\n    \n    (ág-bók- §519; §§3831ff.) v.i. (a) be engaged in hiding (oneself) etc. (s.v. bókk(1)); (b) continually (habitually) hide (oneself), etc."
+    },
+    {
+      "headword": "áb-bókki-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bókki-\n    \n    (ág-bók- §519; §§3831ff.) v.t. (a) be engaged in unloading; (b) continually (habitually) unload."
+    },
+    {
+      "headword": "áb-bókkir-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3838"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3838"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bókkir-\n    \n    (ág-bók- §519; §3838) v.t. (a) be engaged in concealing; (b) continually (habitually) conceal."
+    },
+    {
+      "headword": "áb-bór-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bór"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bór-\n    \n    (ág-bór- §519; §§3831ff.) v.i. (a) be falling down, etc. (s.v. bór); (b) continually fall down, etc.\n    \n\n    múgdabbórín the upright post (of the water-wheel kóle) is (keeps on) falling down."
+    },
+    {
+      "headword": "áb-bórkiğ-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bórkiğ",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3838"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3838"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bórkiğ-\n    \n    (ág-bór- §519; §3838) v.t. (a) be engaged in pulling down, etc. (s.v. bórkiğ); (b) continually (habitually) pull down, etc.\n    \n\n    kággabbórkiğ'ran they are pulling the house down."
+    },
+    {
+      "headword": "áb-bórkir-",
+      "parent_headword": null,
+      "variant_forms": [
+        "engaged in",
+        "s.v. bórkir",
+        "habitually"
+      ],
+      "part_of_speech": "caus.",
+      "grammar_references": [
+        "§519",
+        "§3838"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3838"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bórkir-\n    \n    (ág-bór- §519; §3838) v.t. caus. (a) be (engaged in) causing or allowing to fall down, etc. (s.v. bórkir); (b) continually (habitually) cause or allow to fall down, etc."
+    },
+    {
+      "headword": "áb-bótti-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bótt(1"
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bótti-\n    \n    (ág-bót- §519; §§3831ff.) v.i. (a) be in process of peeling off, etc. (s.v. bótt(1)); (b) continually peel off, etc."
+    },
+    {
+      "headword": "áb-bóttigir-",
+      "parent_headword": null,
+      "variant_forms": [
+        "habitually"
+      ],
+      "part_of_speech": "caus.",
+      "grammar_references": [
+        "§519",
+        "§3838"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3838"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bóttigir-\n    \n    (ág-bót- §519; §3838) v.t. caus. (a) be causing or allowing to peel off, etc.; (b) continually (habitually) cause or allow to peel off, etc."
+    },
+    {
+      "headword": "áb-bóttir-",
+      "parent_headword": null,
+      "variant_forms": [
+        "s.v. bóttir",
+        "habitually"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3838"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3838"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bóttir-\n    \n    (ág-bót- §519; §3838) v.t. (a) be engaged in detaching, etc. (s.v. bóttir); (b) continually (habitually) detach, etc."
+    },
+    {
+      "headword": "áb-bówwi-",
+      "parent_headword": null,
+      "variant_forms": [
+        "i.",
+        "s.v. bóww(1",
+        "habitually",
+        "i."
+      ],
+      "part_of_speech": "v.i.",
+      "grammar_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§§3831f"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bówwi-\n    \n    (ág-bów- §519; §§3831ff.) v.i. (a) be engaged in bathing (i.), etc. (s.v. bóww(1)); (b) continually (habitually) bathe (i.), etc."
+    },
+    {
+      "headword": "áb-bówwiddi-",
+      "parent_headword": null,
+      "variant_forms": [
+        "t.",
+        "habitually",
+        "t."
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§519",
+        "§3838"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§519",
+        "§3838"
+      ],
+      "page_number": 21,
+      "raw_text": "áb-bówwiddi-\n    \n    (ág-bów- §519; §3838) v.t. (a) be engaged in bathing (t.); (b) continually (habitually) bathe (t.)."
+    },
+    {
+      "headword": "*áb-bú-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": null,
+      "grammar_references": [
+        "§67"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§67"
+      ],
+      "page_number": 21,
+      "raw_text": "*áb-bú-\n    \n    said not to be in use (§67)."
+    },
+    {
+      "headword": "abdallanárt(1)",
+      "parent_headword": null,
+      "variant_forms": [
+        "-ti-",
+        "on map"
+      ],
+      "part_of_speech": "n.",
+      "grammar_references": [],
+      "definitions": [],
+      "etymology": "[ábdállá's Island]",
+      "possessive_paradigm": null,
+      "inflections": {
+        "obj": "-tíg-"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [],
+      "page_number": 21,
+      "raw_text": "abdallanárt(1)\n    \n    (-ti-) n. Abdullinartí (on map), a small island three miles below Argo [ábdállá's Island].\n    \n\n    obj. -tíg-."
+    },
+    {
+      "headword": "abdé",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§3631",
+        "§6122",
+        "§6135"
+      ],
+      "definitions": [],
+      "etymology": "[عابد worshipper + é §3631]",
+      "possessive_paradigm": null,
+      "inflections": {
+        "ind_pres": "álabdéri-",
+        "perf": "álabdégori-",
+        "imperat": "abdé!"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3631",
+        "§6122",
+        "§6135"
+      ],
+      "page_number": 21,
+      "raw_text": "abdé\n    \n    v.t. (a) worship, adore, pray to; (b) ask in prayer, implore [عابد worshipper + é §3631].\n    \n\n    ind. pres. álabdéri-, perf. álabdégori- (N. -éko-).\n    \n\n    imperat. abdé!\n    \n\n    ártiglabdéran they worship God.\n    \n\n    teráninglabdén- (§6122) (s)he prays (that (s)he may be allowed) to live.\n    \n\n    teráningártiglabdén- (§6135) (s)he prays to God to let him (her) live.\n    \n\n    tíráningártiglabdéran they implore God that they may live."
+    },
+    {
+      "headword": "abdéran",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": null,
+      "grammar_references": [
+        "§§2200f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§§2200f"
+      ],
+      "page_number": 21,
+      "raw_text": "abdéran\n    \n    (-rár-; §§2200ff.) and"
+    },
+    {
+      "headword": "abdérid-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "n.",
+      "grammar_references": [
+        "§§2256f"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§§2256f"
+      ],
+      "page_number": 21,
+      "raw_text": "abdérid-\n    \n    (§§2256ff.) n. worship, adoration.\n    \n\n    ártinlabdérid- adoration of God."
+    },
+    {
+      "headword": "abdé-katti-",
+      "parent_headword": "abdé",
+      "variant_forms": [],
+      "part_of_speech": "v.p.",
+      "grammar_references": [
+        "§4093"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4093"
+      ],
+      "page_number": 21,
+      "raw_text": "abdé-katti-\n    \n    (N. -éha-; §4093) v.p. be worshipped, be adored."
+    },
+    {
+      "headword": "abdennúr",
+      "parent_headword": null,
+      "variant_forms": [
+        "1",
+        "1"
+      ],
+      "part_of_speech": "coll.",
+      "grammar_references": [
+        "§4696b"
+      ],
+      "definitions": [],
+      "etymology": "[<عبد النور id.]",
+      "possessive_paradigm": null,
+      "inflections": {
+        "obj": "-núrk(1)",
+        "pl": "-núrí-"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4696b"
+      ],
+      "page_number": 21,
+      "raw_text": "abdennúr\n    \n    n. one of the sorts of date growing in Dóngola, s.v. bént(1); with coll. sg. (§4696b) [<عبد النور id.].\n    \n\n    obj. -núrk(1), -ki-.\n    \n\n    pl. -núrí-."
+    },
+    {
+      "headword": "ábd(1)",
+      "parent_headword": null,
+      "variant_forms": [
+        "-dí-, -dí-",
+        "N. -iko-"
+      ],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§2868"
+      ],
+      "definitions": [],
+      "etymology": "[§2868]",
+      "possessive_paradigm": null,
+      "inflections": {
+        "ind_pres": "álabdírí-",
+        "perf": "álabdígori-",
+        "imperat": "ábdí!"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§2868"
+      ],
+      "page_number": 21,
+      "raw_text": "ábd(1)\n    \n    v.t. meet [§2868].\n    \n\n    ind. pres. álabdírí-, erabdin- (-dí-, -dí-); fut. álabdírí-, perf. álabdígori- (N. -iko-).\n    \n\n    imperat. ábdí!\n    \n\n    ar-tékki-gówwin-áttir-ábdigoru- we met him (her) by the well.\n    \n\n    árglabdírídan they meet us.\n    \n\n    árglabdírídan they will meet us."
+    },
+    {
+      "headword": "ábd-an",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": "v.t.",
+      "grammar_references": [
+        "§3890"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§3890"
+      ],
+      "page_number": 21,
+      "raw_text": "ábd-an\n    \n    (§3890) v.t. tell to meet, let meet."
+    },
+    {
+      "headword": "-abd(1)",
+      "parent_headword": null,
+      "variant_forms": [
+        "-add(1"
+      ],
+      "part_of_speech": "postp.",
+      "grammar_references": [
+        "§4287",
+        "§4335",
+        "§383",
+        "§814",
+        "§4647",
+        "§4336"
+      ],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [
+        "§4287",
+        "§4335",
+        "§383",
+        "§814",
+        "§4647",
+        "§4336"
+      ],
+      "page_number": 21,
+      "raw_text": "-abd(1)\n    \n    (-add(1), -di-) postp. (to meet, and so = prep. §4287) in the direction of, towards, to; suffixed to the objective (§4335); (in RN, §383 confused with ábtí-r-).\n   \n\n   \n\n    kágabdnókkoran they went (have gone) towards the house.\n    \n\n    álsúkgabdnógbúrí- I am on my way to the market.\n    \n\n    irig-ékkaddi-tólle! pull the rope to-(wards) you!\n    \n\n    kággébénn-togógaddi-digrín- (-nn-t-<-ln-t- §814) snakes (§4647) are plentiful towards the foot of the mountain.\n    \n\n    X. maíngaddi-kállí- push it (them) towards the left.\n    \n\n    Y. pushes in another direction.\n    \n\n    X. ingémmunun, maíngaddigil (§4336) not like that, towards the left!"
+    },
+    {
+      "headword": "ábe-",
+      "parent_headword": null,
+      "variant_forms": [],
+      "part_of_speech": null,
+      "grammar_references": [],
+      "definitions": [],
+      "etymology": null,
+      "possessive_paradigm": null,
+      "inflections": {},
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [],
+      "page_number": 21,
+      "raw_text": "ábe-\n    \n    small fishing-net s.v. áb."
+    },
+    {
+      "headword": "abgússi-",
+      "parent_headword": null,
+      "variant_forms": [
+        "-si-",
+        "on map"
+      ],
+      "part_of_speech": "n.",
+      "grammar_references": [],
+      "definitions": [],
+      "etymology": "[أبو قُسى]",
+      "possessive_paradigm": null,
+      "inflections": {
+        "obj": "-sig-"
+      },
+      "compounds": [],
+      "usage_examples": [],
+      "cultural_notes": null,
+      "cross_references": [],
+      "page_number": 21,
+      "raw_text": "abgússi-\n    \n    (-si-) n. Abu Gussi (on map), a small village on the left bank of the Nile, about six miles above Old Dóngola [أبو قُسى].\n    \n\n    obj. -sig-.\n   \n\n   \n\n    3\n   \n\n   \n\n    I-2"
+    }
+  ]
+}

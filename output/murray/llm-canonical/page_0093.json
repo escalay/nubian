@@ -1,0 +1,588 @@
+{
+  "book_page_number": 45,
+  "letter_section": "E",
+  "entries": [
+    {
+      "headword": "ēn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ēn"
+        },
+        {
+          "dialect": "Dai",
+          "form": "e-du",
+          "plural": "ēl-i"
+        },
+        {
+          "dialect": "Dai",
+          "form": "il-do"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "il-dū"
+        },
+        {
+          "dialect": "Karko",
+          "form": "el-do"
+        },
+        {
+          "dialect": "Mid",
+          "form": "id-di"
+        }
+      ],
+      "english": [
+        "woman"
+      ],
+      "variant_forms": [
+        "ēn-gir",
+        "ēn-jīni"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "wula",
+          "meaning": "Barea"
+        },
+        {
+          "language": "Hamitic",
+          "form": "al-t",
+          "meaning": "Siwat"
+        },
+        {
+          "language": "Hamitic",
+          "form": "lalla",
+          "meaning": "Kabyle"
+        },
+        {
+          "language": "Hamitic",
+          "form": "illi",
+          "meaning": "daughter (Tam.)"
+        }
+      ],
+      "arabic_translation": "imra’ah",
+      "arabic_script": "امرأة",
+      "ipa": "/ˈeːn/",
+      "simple_roman": "een",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ēn kōn-ir tān. = The woman went to the river."
+    },
+    {
+      "headword": "ēn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ēn"
+        },
+        {
+          "dialect": "Dai",
+          "form": "iya"
+        },
+        {
+          "dialect": "Mid",
+          "form": "iya"
+        },
+        {
+          "dialect": "K",
+          "form": "iyo"
+        },
+        {
+          "dialect": "K",
+          "form": "iyōyō"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ānen"
+        }
+      ],
+      "english": [
+        "mother"
+      ],
+      "variant_forms": [
+        "ēmbes",
+        "ēn-essi",
+        "ē-kénid",
+        "ēn-gar"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "innāt",
+          "meaning": "Amh."
+        },
+        {
+          "language": "Hamitic",
+          "form": "inā",
+          "meaning": "Bil."
+        },
+        {
+          "language": "Hamitic",
+          "form": "hoyo",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "umm",
+      "arabic_script": "أم",
+      "ipa": "/ˈeːn/",
+      "simple_roman": "een",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ēn mān-ka tē-ri. = Mother gave bread."
+    },
+    {
+      "headword": "enā",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "enā"
+        }
+      ],
+      "english": [
+        "this evening"
+      ],
+      "arabic_translation": "hadha al-masa'",
+      "arabic_script": "هذا المساء",
+      "ipa": "/eˈnaː/",
+      "simple_roman": "enaa",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "enā tō-re. = I will come this evening."
+    },
+    {
+      "headword": "enāgi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "enāgi"
+        }
+      ],
+      "english": [
+        "life"
+      ],
+      "arabic_translation": "hayah",
+      "arabic_script": "حياة",
+      "ipa": "/eˈnaːgi/",
+      "simple_roman": "enaagi",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "enāgi bē-re. = Life is good."
+    },
+    {
+      "headword": "éndel",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "éndel"
+        }
+      ],
+      "english": [
+        "now"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "andī",
+          "meaning": "Kafa"
+        }
+      ],
+      "arabic_translation": "al-an",
+      "arabic_script": "الآن",
+      "ipa": "/ˈɛndɛl/",
+      "simple_roman": "endel",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "éndel tō-re. = I am coming now."
+    },
+    {
+      "headword": "endyi-ri",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "endyi-ri"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ainya"
+        }
+      ],
+      "english": [
+        "many"
+      ],
+      "arabic_translation": "kathir",
+      "arabic_script": "كثير",
+      "ipa": "/ɛnˈdʒi.ri/",
+      "simple_roman": "enjiri",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "īd-i endyi-ri tān. = Many people came."
+    },
+    {
+      "headword": "ēnen",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ēnen"
+        }
+      ],
+      "english": [
+        "mother"
+      ],
+      "arabic_translation": "umm",
+      "arabic_script": "أم",
+      "ipa": "/ˈeːnɛn/",
+      "simple_roman": "eenen",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "ēn",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ēnen tō-re. = Mother is coming."
+    },
+    {
+      "headword": "enenu",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "enenu"
+        }
+      ],
+      "english": [
+        "shadow"
+      ],
+      "variant_forms": [
+        "nune"
+      ],
+      "usage_examples": [
+        "dī-ar-na enenu-r = in the shadow of death"
+      ],
+      "arabic_translation": "zill",
+      "arabic_script": "ظل",
+      "simple_roman": "enenu",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "ēnga(r)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ēnga(r)"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ēniki"
+        }
+      ],
+      "english": [
+        "mother's son",
+        "brother"
+      ],
+      "arabic_translation": "akh",
+      "arabic_script": "أخ",
+      "ipa": "/ˈeːŋ.ga/",
+      "simple_roman": "eenga",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "ēn",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ēnga tō-re. = The brother is coming."
+    },
+    {
+      "headword": "-ēni",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-ēni"
+        },
+        {
+          "dialect": "M",
+          "form": "-āni"
+        }
+      ],
+      "english": [
+        "in order that"
+      ],
+      "arabic_translation": "likay",
+      "arabic_script": "لكي",
+      "ipa": "/ˈeːni/",
+      "simple_roman": "eeni",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ennā",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ennā"
+        }
+      ],
+      "english": [
+        "hither"
+      ],
+      "arabic_translation": "ila huna",
+      "arabic_script": "إلى هنا",
+      "ipa": "/ɛnˈnaː/",
+      "simple_roman": "ennaa",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "en-la",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ennā tō. = Come here."
+    },
+    {
+      "headword": "en-telle",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "en-telle"
+        }
+      ],
+      "english": [
+        "needle"
+      ],
+      "arabic_translation": "ibrah",
+      "arabic_script": "إبرة",
+      "ipa": "/ɛnˈtɛlːɛ/",
+      "simple_roman": "en-telle",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "en-telle-ka tē-ri. = Give the needle."
+    },
+    {
+      "headword": "eń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "eń"
+        }
+      ],
+      "english": [
+        "be full"
+      ],
+      "variant_forms": [
+        "eńe-būl",
+        "eńe-kir"
+      ],
+      "arabic_translation": "mamlu'",
+      "arabic_script": "ممتلئ",
+      "ipa": "/ɛɲ/",
+      "simple_roman": "eny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "eńinŭ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "eńinŭ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "en'gi"
+        },
+        {
+          "dialect": "Karko",
+          "form": "eningi"
+        }
+      ],
+      "english": [
+        "nose"
+      ],
+      "variant_forms": [
+        "eńingōlū"
+      ],
+      "arabic_translation": "anf",
+      "arabic_script": "أنف",
+      "ipa": "/ɛˈɲinu/",
+      "simple_roman": "enyinu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "eńinŭ nō-re. = I see the nose."
+    },
+    {
+      "headword": "e-r",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "e-r"
+        },
+        {
+          "dialect": "M",
+          "form": "i-r"
+        },
+        {
+          "dialect": "ON",
+          "form": "ειρον"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ai"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ī-n"
+        }
+      ],
+      "english": [
+        "thou"
+      ],
+      "arabic_translation": "anta",
+      "arabic_script": "أنت",
+      "ipa": "/er/",
+      "simple_roman": "er",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "e-r tō. = You come."
+    },
+    {
+      "headword": "er",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "er"
+        },
+        {
+          "dialect": "KDM",
+          "form": "ěd"
+        }
+      ],
+      "english": [
+        "take",
+        "take in marriage"
+      ],
+      "variant_forms": [
+        "er-kanē",
+        "erkanē-kōl"
+      ],
+      "arabic_translation": "ya'khudh",
+      "arabic_script": "يأخذ",
+      "ipa": "/er/",
+      "simple_roman": "er",
+      "categories": [
+        "action",
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "er",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "er"
+        },
+        {
+          "dialect": "M",
+          "form": "or"
+        },
+        {
+          "dialect": "M",
+          "form": "ir"
+        },
+        {
+          "dialect": "K",
+          "form": "ed"
+        }
+      ],
+      "english": [
+        "urinate"
+      ],
+      "variant_forms": [
+        "er-ti",
+        "er-id",
+        "ekke",
+        "err-ē"
+      ],
+      "arabic_translation": "tabawwala",
+      "arabic_script": "تبول",
+      "ipa": "/er/",
+      "simple_roman": "er",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted semantic and grammatical variations for 'ēn' across multiple dialects including Dairawi and Midob. Noted the potential clinical/biological terms derived from 'er' (urinate) and the grammatical particles for 'thou' and 'hither'."
+}

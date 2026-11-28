@@ -1,0 +1,624 @@
+{
+  "book_page_number": 142,
+  "letter_section": "P",
+  "entries": [
+    {
+      "headword": "ōna",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ōna"
+        }
+      ],
+      "english": [
+        "mine"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "lī",
+      "arabic_script": "لي",
+      "ipa": "/ˈoː.na/",
+      "simple_roman": "oona",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "ō-",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ōndula-n",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ōndula-n"
+        }
+      ],
+      "english": [
+        "afrite",
+        "wizard"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "sāḥir",
+      "arabic_script": "ساحر",
+      "ipa": "/oːn.du.ˈlan/",
+      "simple_roman": "oondula-n",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "os",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "os"
+        },
+        {
+          "dialect": "M",
+          "form": "ōs"
+        }
+      ],
+      "english": [
+        "put out",
+        "bring out",
+        "lead out",
+        "save"
+      ],
+      "variant_forms": [
+        "os-il",
+        "os-ar"
+      ],
+      "usage_examples": [
+        "en nētt' (for nēd-ki) os = put out your tongue."
+      ],
+      "arabic_translation": "yukhrij",
+      "arabic_script": "يخرج",
+      "ipa": "/os/",
+      "simple_roman": "os",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "osi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "osi"
+        }
+      ],
+      "english": [
+        "dung of cattle and donkeys"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "rawth",
+      "arabic_script": "روث",
+      "ipa": "/ˈo.si/",
+      "simple_roman": "osi",
+      "categories": [
+        "agriculture",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ōtir",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ōtir"
+        }
+      ],
+      "english": [
+        "from",
+        "to"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "min aw ilā",
+      "arabic_script": "من أو إلى",
+      "ipa": "/ˈoː.tir/",
+      "simple_roman": "ootir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "pam",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pam"
+        }
+      ],
+      "english": [
+        "No"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "lā",
+      "arabic_script": "لا",
+      "ipa": "/pam/",
+      "simple_roman": "pam",
+      "categories": [
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pañat-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pañat-ti"
+        }
+      ],
+      "english": [
+        "lion"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "asad",
+      "arabic_script": "أسد",
+      "ipa": "/paˈɲat.ti/",
+      "simple_roman": "panyat-ti",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pāri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pāri"
+        }
+      ],
+      "english": [
+        "summer"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ṣayf",
+      "arabic_script": "صيف",
+      "ipa": "/ˈpaː.ri/",
+      "simple_roman": "paari",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pässà-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pässà-r"
+        },
+        {
+          "dialect": "M",
+          "form": "maša"
+        }
+      ],
+      "english": [
+        "sun"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "shams",
+      "arabic_script": "شمس",
+      "ipa": "/ˈpæs.sàr/",
+      "simple_roman": "passa-r",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pēdi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pēdi"
+        }
+      ],
+      "english": [
+        "slave"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "khādim",
+      "arabic_script": "خادم",
+      "ipa": "/ˈpeː.di/",
+      "simple_roman": "peedi",
+      "categories": [
+        "history"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pēl-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pēl-ē"
+        },
+        {
+          "dialect": "KDM",
+          "form": "wil"
+        }
+      ],
+      "english": [
+        "yesterday"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ams",
+      "arabic_script": "أمس",
+      "ipa": "/ˈpeː.leː/",
+      "simple_roman": "peel-ee",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pell",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pell"
+        }
+      ],
+      "english": [
+        "goat"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "māʿiz",
+      "arabic_script": "ماعز",
+      "ipa": "/pel/",
+      "simple_roman": "pell",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "per",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "per"
+        }
+      ],
+      "english": [
+        "kill"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "qatala",
+      "arabic_script": "قتل",
+      "ipa": "/per/",
+      "simple_roman": "per",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pēsi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pēsi"
+        }
+      ],
+      "english": [
+        "gazelle"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ghazāl",
+      "arabic_script": "غزال",
+      "ipa": "/ˈpeː.si/",
+      "simple_roman": "peesi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pewrl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pewrl"
+        },
+        {
+          "dialect": "KD",
+          "form": "wēl"
+        }
+      ],
+      "english": [
+        "dog"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "kalb",
+      "arabic_script": "كلب",
+      "ipa": "/pewrl/",
+      "simple_roman": "pewrl",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pīdi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pīdi"
+        },
+        {
+          "dialect": "KD",
+          "form": "misi"
+        }
+      ],
+      "english": [
+        "eye"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ʿayn",
+      "arabic_script": "عين",
+      "ipa": "/ˈpiː.di/",
+      "simple_roman": "piidi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pirr-ki",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pirr-ki"
+        },
+        {
+          "dialect": "KDM",
+          "form": "wēr"
+        }
+      ],
+      "english": [
+        "one"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "wāḥid",
+      "arabic_script": "واحد",
+      "ipa": "/ˈpir.ki/",
+      "simple_roman": "pirr-ki",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pīsi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pīsi"
+        }
+      ],
+      "english": [
+        "cat"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "qiṭṭah",
+      "arabic_script": "قطة",
+      "ipa": "/ˈpiː.si/",
+      "simple_roman": "piisi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "porńi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "porńi"
+        }
+      ],
+      "english": [
+        "horse"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ḥiṣān",
+      "arabic_script": "حصان",
+      "ipa": "/ˈpor.ɲi/",
+      "simple_roman": "pornyi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pōt",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pōt"
+        }
+      ],
+      "english": [
+        "pond"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "birak",
+      "arabic_script": "بركة",
+      "ipa": "/poːt/",
+      "simple_roman": "poot",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pukki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pukki"
+        }
+      ],
+      "english": [
+        "one learned in law and divinity"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "faqīh",
+      "arabic_script": "فقيه",
+      "ipa": "/ˈpuk.ki/",
+      "simple_roman": "pukki",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "puñudē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "puñudē"
+        }
+      ],
+      "english": [
+        "the day before yesterday"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "awwal ams",
+      "arabic_script": "أول أمس",
+      "ipa": "/pu.ˈɲu.deː/",
+      "simple_roman": "punyudee",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "pūsū-nyi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "pūsū-nyi"
+        }
+      ],
+      "english": [
+        "tiang",
+        "bastard hartebeest",
+        "antelope"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "tītal",
+      "arabic_script": "تيتل",
+      "ipa": "/puː.su.ˈɲi/",
+      "simple_roman": "puusu-nyi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 142 including the final letter 'O' and initial letter 'P' words. Several Midob entries are cross-referenced to Kenzi-Dongolawi-Mahas equivalent roots. Simplified romanization provides a standard ASCII representation."
+}

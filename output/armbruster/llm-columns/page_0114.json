@@ -1,0 +1,975 @@
+{
+  "page_number": 114,
+  "total_entries": 38,
+  "entries": [
+    {
+      "headword": "hadfjɛgır˘děn",
+      "headword_simple": "hadijegir-den",
+      "pos": "v.t.",
+      "english": [
+        "give as a present (to the speaker)"
+      ],
+      "verb_forms": {
+        "present": "-ɛkır- / -ɛhır- (N.)"
+      },
+      "categories": [
+        "social actions",
+        "giving"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hadfjɛgır˘tır",
+      "headword_simple": "hadijegir-tir",
+      "pos": "v.t.",
+      "english": [
+        "give as a present (to other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "-ɛkır- / -ɛhır- (N.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íng˘tékkı˘bıhadíjɛgırtıddi",
+          "english": "this I shall give him (her) as a present."
+        }
+      ],
+      "categories": [
+        "social actions",
+        "giving"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hádır˘",
+      "headword_simple": "hadir",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§1521"
+      ],
+      "english": [
+        "ready"
+      ],
+      "object_form": "hádırk(ı)˘, -ki˘",
+      "plural_form": "hádırı˘",
+      "etymology": "[Arabic حَاضِر id.]",
+      "arabic_translation": "جاهز",
+      "arabic_script": "حَاضِر",
+      "ipa": "/ˈhaːdir/",
+      "categories": [
+        "status"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hádır˘an",
+      "headword_simple": "hadiran",
+      "pos": "v.i.",
+      "english": [
+        "get ready",
+        "become ready"
+      ],
+      "verb_forms": {
+        "present": "-dər-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "hádıraŋkogın˘étta˘",
+          "english": "when (s)he (it) is (lit. has got) ready, bring him (her, it)."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hádıram˘bǔ˘",
+      "headword_simple": "hadirambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in a state or condition of getting or having got ready"
+      ],
+      "verb_forms": {
+        "present": "-dər-"
+      },
+      "categories": [
+        "status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hádırámbᵘ˘an",
+      "headword_simple": "hadirambuan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3964"
+      ],
+      "english": [
+        "tell to be (let be) in a state of getting or having got ready"
+      ],
+      "verb_forms": {
+        "present": "-dər-, -b(w)an",
+        "imperative": "hádırámbᵘan! (-b(w)an!, -b(w)â!, -b(w)á!)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ɛsmáŋgı˘hadərámban˘",
+          "english": "tell 'Uthman to get ready and wait (in readiness)."
+        }
+      ],
+      "categories": [
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hádıran˘ɛ˘dól˘",
+      "headword_simple": "hadiranedol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§4026"
+      ],
+      "english": [
+        "be about to get ready",
+        "be almost ready"
+      ],
+      "verb_forms": {
+        "present": "-dər-, -nᵈ-"
+      },
+      "categories": [
+        "status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hádırand˘ɛ˘dól˘",
+      "headword_simple": "hadirandedol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4034"
+      ],
+      "english": [
+        "be about to get ready",
+        "be almost ready"
+      ],
+      "verb_forms": {
+        "present": "-dər-, -dᵒd-"
+      },
+      "categories": [
+        "status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hádıranɛd˘ág˘",
+      "headword_simple": "hadiranedag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in the condition of having got ready"
+      ],
+      "verb_forms": {
+        "present": "-dər-"
+      },
+      "categories": [
+        "status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hadmέ",
+      "headword_simple": "hadme",
+      "pos": "v.i., v.t.",
+      "english": [
+        "serve",
+        "be a domestic servant"
+      ],
+      "verb_forms": {
+        "present": "âí˘hadmέrı˘",
+        "imperative": "hadmé!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âí˘hartúmır˘hadmέgorı˘",
+          "english": "I was a servant at Khartoum."
+        },
+        {
+          "nubian": "âí˘tékkı˘hadmέgorı˘",
+          "english": "I served him (her)."
+        },
+        {
+          "nubian": "âí˘ténnar˘hadmέgorı˘",
+          "english": "I (have) served in his (her) house."
+        }
+      ],
+      "etymology": "[< hadm- خادم servant or خدمة service +-έ §3615]",
+      "arabic_translation": "يخدم",
+      "arabic_script": "خادم / خدمة",
+      "categories": [
+        "servitude",
+        "labor"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hadmέrar",
+      "headword_simple": "hadmerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2207"
+      ],
+      "english": [
+        "service"
+      ],
+      "categories": [
+        "labor"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hadmĕríd˘",
+      "headword_simple": "hadmerid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff.",
+        "2260"
+      ],
+      "english": [
+        "service"
+      ],
+      "categories": [
+        "labor"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hafír˘",
+      "headword_simple": "hafir",
+      "pos": "n.",
+      "english": [
+        "Hafir (a village on the left bank of the Nile about 4 miles below Argo Island)"
+      ],
+      "object_form": "-írk(ı)˘, -ki˘",
+      "etymology": "[Arabic حفير pit]",
+      "arabic_translation": "حفير",
+      "arabic_script": "حفير",
+      "categories": [
+        "geography",
+        "toponym"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hág˘",
+      "headword_simple": "hag",
+      "pos": "n.",
+      "english": [
+        "right",
+        "justice",
+        "lawful right",
+        "due",
+        "truth",
+        "law"
+      ],
+      "object_form": "hágk(ı)˘, hákk(ı)˘, -ki˘",
+      "plural_form": "hágı˘",
+      "compounds": [
+        {
+          "form": "háŋ˘kıtáb˘",
+          "meaning": "book of the law, legal book"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gádı˘hákkɛd˘āhhokmέn˘",
+          "english": "the judge habitually decides according to justice."
+        },
+        {
+          "nubian": "âí˘áŋ˘hákkı˘dóllı˘",
+          "english": "I want my rights."
+        },
+        {
+          "nubian": "álı˘tén˘hákkı˘élkoná?",
+          "english": "did Ali get (has Ali got) his rights?"
+        },
+        {
+          "nubian": "hákkı˘báññı˘",
+          "english": "tell the truth."
+        },
+        {
+          "nubian": "gádı˘hákkı˘wέn˘",
+          "english": "the judge states the law."
+        }
+      ],
+      "etymology": "[Arabic حَقّ id. §1370]",
+      "arabic_translation": "حق",
+      "arabic_script": "حَقّ",
+      "ipa": "/hæg/",
+      "categories": [
+        "legal",
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hágɛ˘",
+      "headword_simple": "hage",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b"
+      ],
+      "english": [
+        "stalk, esp. of millet"
+      ],
+      "object_form": "-gɛg˘",
+      "plural_form": "hagénč(ı)˘",
+      "etymology": "[RSN, §129 s.v. agē]",
+      "categories": [
+        "botany",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 114
+    },
+    {
+      "headword": "hágg(i)˘",
+      "headword_simple": "haggi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1370",
+        "§534",
+        "§519"
+      ],
+      "english": [
+        "right",
+        "justice"
+      ],
+      "object_form": "hággig˘",
+      "plural_form": "hágginč(i)",
+      "usage_examples": [
+        {
+          "nubian": "āī˘án˘hággid˘dólli˘",
+          "english": "I want my right(s)."
+        },
+        {
+          "nubian": "hággib˘báññi˘",
+          "english": "tell the truth."
+        }
+      ],
+      "etymology": "[ < Ar. حَقّ id. § 1370]",
+      "arabic_translation": "حق",
+      "arabic_script": "حَقّ",
+      "categories": [
+        "law",
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 114
+    },
+    {
+      "headword": "haggánı˘",
+      "headword_simple": "haggani",
+      "pos": "adj.",
+      "english": [
+        "right",
+        "just",
+        "equitable",
+        "fair",
+        "lawful",
+        "legally due",
+        "truthful",
+        "legal"
+      ],
+      "object_form": "-nig˘",
+      "plural_form": "-ninč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘ógig˘haggánin˘",
+          "english": "this man is just."
+        }
+      ],
+      "etymology": "[ < Ar. حَقَّانِيّ id.]",
+      "arabic_translation": "حقاني",
+      "arabic_script": "حَقَّانِيّ",
+      "categories": [
+        "law",
+        "morality",
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 114
+    },
+    {
+      "headword": "hág",
+      "headword_simple": "hag",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1328",
+        "§1373",
+        "§523"
+      ],
+      "english": [
+        "pilgrimage"
+      ],
+      "object_form": "háğk(i)˘, háčk(i)˘, háčč(i)˘",
+      "usage_examples": [],
+      "etymology": "[ < Ar. حَجّ id. §§ 1328, 1373]",
+      "arabic_translation": "حج",
+      "arabic_script": "حَجّ",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 114
+    },
+    {
+      "headword": "háğ˘",
+      "headword_simple": "hag",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1372",
+        "§523"
+      ],
+      "english": [
+        "pilgrim"
+      ],
+      "object_form": "háğk(i)˘, háčk(i)˘, háčč(i)˘",
+      "plural_form": "háğı˘",
+      "usage_examples": [
+        {
+          "nubian": "tér˘háğun˘",
+          "english": "(s)he is a pilgrim."
+        }
+      ],
+      "etymology": "[ < Ar. حَاجّ id. § 1372]",
+      "arabic_translation": "حاج",
+      "arabic_script": "حَاجّ",
+      "categories": [
+        "religion",
+        "people"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 114
+    },
+    {
+      "headword": "háğă˘",
+      "headword_simple": "haga",
+      "pos": "n.",
+      "english": [
+        "object",
+        "thing",
+        "something",
+        "subject",
+        "matter"
+      ],
+      "object_form": "-ğåg˘, -ğag˘, -ğɛg˘",
+      "plural_form": "-ğånč(i)˘, -ğanč(i)˘, -ğɛnč(i)˘",
+      "etymology": "[ < Ar. حَاجة id.]",
+      "arabic_translation": "حاجة",
+      "arabic_script": "حَاجة",
+      "categories": [
+        "general"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 114
+    },
+    {
+      "headword": "háğă-kiññā˘",
+      "headword_simple": "haga-kiñña",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "devoid of anything",
+        "without anything",
+        "bare",
+        "destitute",
+        "without resources"
+      ],
+      "categories": [
+        "condition",
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 114
+    },
+    {
+      "headword": "háğăkiññır˘",
+      "headword_simple": "hagakiññir",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§ 6007"
+      ],
+      "english": [
+        "in destitution"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "saíd˘mabsúdré?",
+          "english": "Is Saʿīd content?"
+        },
+        {
+          "nubian": "wāran, tér˘háğăkiññır˘",
+          "english": "no, he is in destitution."
+        },
+        {
+          "nubian": "háğăkiññır-ágın˘",
+          "english": "he is (lives) in destitution."
+        }
+      ],
+      "categories": [
+        "condition",
+        "adverb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 114
+    },
+    {
+      "headword": "háğăkiññıg-ır",
+      "headword_simple": "hagakiññig-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§§ 3703",
+        "§ 5708"
+      ],
+      "english": [
+        "cause to be destitute",
+        "allow to be destitute",
+        "render destitute",
+        "leave destitute"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sámår˘tékkı˘háğăkiññıgírkō˘",
+          "english": "drinking (has) brought him to beggary."
+        }
+      ],
+      "categories": [
+        "action",
+        "social"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 114
+    },
+    {
+      "headword": "háğă-kō-",
+      "headword_simple": "haga-ko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 4109",
+        "§ 4115"
+      ],
+      "english": [
+        "have property",
+        "have money",
+        "be well-to-do"
+      ],
+      "verb_forms": {
+        "participle": "háğăkōl˘"
+      },
+      "categories": [
+        "status",
+        "finances"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 114
+    },
+    {
+      "headword": "háğğ(i)˘",
+      "headword_simple": "haggi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1328",
+        "§1373"
+      ],
+      "english": [
+        "pilgrimage"
+      ],
+      "object_form": "háğ(ğ)ıg˘",
+      "usage_examples": [
+        {
+          "nubian": "háğğır˘nókkoran˘",
+          "english": "they went (have gone) on the pilgrimage."
+        },
+        {
+          "nubian": "háğğır˘ágın˘",
+          "english": "(s)he is on pilgrimage."
+        }
+      ],
+      "etymology": "[ < Ar. حَجّ id. §§ 1328, 1373]",
+      "arabic_translation": "حج",
+      "arabic_script": "حَجّ",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 114
+    },
+    {
+      "headword": "hağğırέ",
+      "headword_simple": "haggire",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3645"
+      ],
+      "english": [
+        "forbid",
+        "prohibit"
+      ],
+      "etymology": "[ < a stem of Ar. حَجَرَ or تَحْجِير id. + -έ § 3645]",
+      "arabic_translation": "حجر",
+      "arabic_script": "حَجَرَ",
+      "categories": [
+        "action",
+        "law"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 114
+    },
+    {
+      "headword": "haǧǧĭrĕrar",
+      "headword_simple": "haggirerar",
+      "pos": "n.",
+      "english": [
+        "prohibition"
+      ],
+      "verb_forms": {
+        "present": "āi˘haǧǧĭrĕrĭ˘ (occ. -réri˘ ) (§1073); perf. āi˘haǧǧĭrĕ́gori˘ (N. -ĕko-, -ĕho-). imperat. haǧǧĭrĕ́! subj. past āi˘haǧǧĭrĕ́sĭ˘ (-su˘). def. imperat. haǧǧĭrĕ́rɛt!"
+      },
+      "categories": [
+        "law"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    },
+    {
+      "headword": "haǧǧĭrĕ́r-an",
+      "headword_simple": "haggirer-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to forbid",
+        "let forbid"
+      ],
+      "verb_forms": {
+        "present": "haǧǧĭrĕr-an"
+      },
+      "categories": [
+        "law"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    },
+    {
+      "headword": "haǧǧĭrĕ́-bū-",
+      "headword_simple": "haggire-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be (in a state of being) forbidden",
+        "be prohibited"
+      ],
+      "categories": [
+        "law",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    },
+    {
+      "headword": "haǧǧĭrĕrɛd-ā́g-",
+      "headword_simple": "haggirered-ag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation or attitude of having forbidden"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íngi˘gádĭ˘haǧǧĭrĕredāgĭn˘",
+          "english": "the judge has prohibited this."
+        },
+        {
+          "nubian": "hukūma˘núgudĭg˘ǧāndángi˘haǧǧĭrĕredāgĭn˘ (-ǧ-ŭǧ- < -g-ŭǧ- §551)",
+          "english": "the government has prohibited trading in slaves."
+        }
+      ],
+      "categories": [
+        "law",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    },
+    {
+      "headword": "haǧǧĭrĕ́-kattĭ-",
+      "headword_simple": "haggire-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be forbidden"
+      ],
+      "categories": [
+        "law"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    },
+    {
+      "headword": "hā́ǧĭb",
+      "headword_simple": "hagib",
+      "pos": "n.",
+      "english": [
+        "eyebrow"
+      ],
+      "verb_forms": {
+        "present": "obj. hā́ǧĭb(ĭ)˘, -ípk(ĭ)˘, -ki˘. gen. hā́ǧĭbn˘u, -ĭm˘u. pl. hā́g(ĭ)bĭ˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "míssĭn˘hā́ǧĭb",
+          "english": "eyebrow(s)."
+        }
+      ],
+      "etymology": "[ < حاجب id. ]",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    },
+    {
+      "headword": "hāǧím-d(ĭ)˘",
+      "headword_simple": "hagim-d(i)",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the eyebrow",
+        "of the eyebrow",
+        "eyebrow's"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    },
+    {
+      "headword": "hakī́m˘",
+      "headword_simple": "hakim",
+      "pos": "n.",
+      "english": [
+        "doctor"
+      ],
+      "verb_forms": {
+        "present": "obj. -ímg(ĭ)˘, -gi˘. pl. -ímĭ˘"
+      },
+      "etymology": "[ < حكيم id. ]",
+      "categories": [
+        "medical",
+        "occupations"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    },
+    {
+      "headword": "hā́kum˘",
+      "headword_simple": "hakum",
+      "pos": "n.",
+      "english": [
+        "ruler",
+        "governor"
+      ],
+      "verb_forms": {
+        "present": "obj. hā́kūmg(ĭ)˘, -gi˘. pl. hā́kumĭ˘"
+      },
+      "etymology": "[ < حاكم id. ]",
+      "categories": [
+        "social status",
+        "law"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    },
+    {
+      "headword": "hál˘",
+      "headword_simple": "hal",
+      "pos": "n.",
+      "english": [
+        "vinegar"
+      ],
+      "verb_forms": {
+        "present": "obj. hálg(ĭ)˘, -gi˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ín˘hālun˘",
+          "english": "this is vinegar."
+        }
+      ],
+      "etymology": "[ < خلّ id. ]",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    },
+    {
+      "headword": "hāl",
+      "headword_simple": "hal",
+      "pos": "n.",
+      "english": [
+        "state",
+        "condition"
+      ],
+      "verb_forms": {
+        "present": "obj. hálg(ĭ)˘, -gi˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "én˘hāl˘mĭnɛ˘bún?",
+          "english": "how are you? (Arabic: كَيْفَ حَالُكَ)"
+        },
+        {
+          "nubian": "tén˘hāl˘míŋkĭrĭrɛ? (téh˘hāl˘)",
+          "english": "how is (s)he (it)?"
+        },
+        {
+          "nubian": "Y. árton˘éh˘hálgĭ˘serɛ́gĭrĭn˘",
+          "english": "God bless you!"
+        },
+        {
+          "nubian": "X. serambéj̄ĭgomen? Y. árton˘én˘hálgĭ˘serɛ́gĭrĭn˘",
+          "english": "good morning / good morning."
+        }
+      ],
+      "etymology": "[ < حال id. ]",
+      "categories": [
+        "abstract state"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    },
+    {
+      "headword": "hála˘",
+      "headword_simple": "hala",
+      "pos": "n.",
+      "english": [
+        "desert",
+        "uninhabited country",
+        "bush",
+        "veldt"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hálar˘nókkó˘ and hál˘áŋkó˘",
+          "english": "(s)he (it) went (has gone) into the desert (etc.)."
+        },
+        {
+          "nubian": "iččĭn˘noggétta˘ (-n˘n- < -g˘n-)",
+          "english": "go along and fetch (the, some) milk."
+        }
+      ],
+      "etymology": "[ < خلاء id. ]",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 114
+    }
+  ]
+}

@@ -1,0 +1,631 @@
+{
+  "book_page_number": 82,
+  "letter_section": "J",
+  "entries": [
+    {
+      "headword": "jer",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jer"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "šer"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ser"
+        }
+      ],
+      "english": [
+        "watercourse"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "zará",
+          "meaning": "watercourse"
+        },
+        {
+          "language": "Nilotic",
+          "form": "iar-ata",
+          "meaning": "valley"
+        }
+      ],
+      "arabic_translation": "مجری مائي",
+      "arabic_script": "مجرى مائي",
+      "ipa": "/dʒɛr/",
+      "simple_roman": "jer",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jer-ka nukk-u. = Deepen the watercourse."
+    },
+    {
+      "headword": "jer",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jer"
+        },
+        {
+          "dialect": "KM",
+          "form": "jir"
+        }
+      ],
+      "english": [
+        "back",
+        "behind",
+        "across"
+      ],
+      "variant_forms": [
+        "jer-in márti",
+        "jer-in málti",
+        "jer-sellō",
+        "jer-kuruń",
+        "jer-ro",
+        "jer-ked"
+      ],
+      "usage_examples": [
+        "jer-in gísir M., jer-in kíd D. - vertebrae",
+        "jer tanna M. - behind him",
+        "Dawūd-na jer-rotōn - of the seed of David"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "jera",
+          "meaning": "back"
+        }
+      ],
+      "arabic_translation": "ظهر",
+      "arabic_script": "ظهر",
+      "ipa": "/dʒɛr/",
+      "simple_roman": "jer",
+      "categories": [
+        "body",
+        "grammar",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "esi-n jer-ro. = On the other side of the river."
+    },
+    {
+      "headword": "jer",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jer"
+        }
+      ],
+      "english": [
+        "take a handful of",
+        "take a few"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ǧarr",
+          "meaning": "abstract"
+        }
+      ],
+      "arabic_translation": "يغرف",
+      "arabic_script": "غرف",
+      "ipa": "/dʒɛr/",
+      "simple_roman": "jer",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "jer-i kabb-a. = Take a handful and pour it."
+    },
+    {
+      "headword": "jēr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jēr"
+        },
+        {
+          "dialect": "D",
+          "form": "jor"
+        }
+      ],
+      "english": [
+        "urinate"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "jar",
+          "meaning": "urinate"
+        }
+      ],
+      "arabic_translation": "يبول",
+      "arabic_script": "بال",
+      "ipa": "/dʒeːr/",
+      "simple_roman": "jeer",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ayi jēr-rē. = I am urinating."
+    },
+    {
+      "headword": "jěrě",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jěrě"
+        },
+        {
+          "dialect": "M",
+          "form": "jarō"
+        }
+      ],
+      "english": [
+        "vinegar"
+      ],
+      "arabic_translation": "خل",
+      "arabic_script": "خل",
+      "ipa": "/ˈdʒɛ.rɛ/",
+      "simple_roman": "jere",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jěrě-gā sī-gōn kajj-a. = Put vinegar on the meat."
+    },
+    {
+      "headword": "jerīd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jerīd"
+        }
+      ],
+      "english": [
+        "palm-branch",
+        "forearm"
+      ],
+      "variant_forms": [
+        "ī-n jerīd",
+        "éddi-n jerīd"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ǧerīd",
+          "meaning": "palm branch"
+        }
+      ],
+      "arabic_translation": "جريد النخل",
+      "arabic_script": "جريد",
+      "ipa": "/dʒɛˈriːd/",
+      "simple_roman": "jerid",
+      "categories": [
+        "plant",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "éddi-n jerīd. = The branch of the hand (forearm)."
+    },
+    {
+      "headword": "jerjub",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jerjub"
+        }
+      ],
+      "english": [
+        "clod of earth"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ǧurǧubb",
+          "meaning": "belly"
+        }
+      ],
+      "arabic_translation": "كتلة تراب",
+      "arabic_script": "كتلة طين",
+      "ipa": "/dʒɛrˈdʒub/",
+      "simple_roman": "jerjub",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "sibē-n jerjub wekk-a. = One clod of earth."
+    },
+    {
+      "headword": "jerti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "jerti"
+        },
+        {
+          "dialect": "M",
+          "form": "jitti"
+        },
+        {
+          "dialect": "M",
+          "form": "šiddi"
+        },
+        {
+          "dialect": "D",
+          "form": "šidde"
+        }
+      ],
+      "english": [
+        "ornaments",
+        "bracelets",
+        "necklaces"
+      ],
+      "arabic_translation": "مجوهرات",
+      "arabic_script": "حلي",
+      "ipa": "/ˈdʒɛr.ti/",
+      "simple_roman": "jerti",
+      "categories": [
+        "clothing",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id-ti jerti-ka dī-rī. = The men wear ornaments."
+    },
+    {
+      "headword": "jīb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jīb"
+        },
+        {
+          "dialect": "M",
+          "form": "jāb"
+        }
+      ],
+      "english": [
+        "pack together"
+      ],
+      "arabic_translation": "يحزم",
+      "arabic_script": "حزم",
+      "ipa": "/dʒiːb/",
+      "simple_roman": "jiib",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "jāb",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jīb-ō-ka gell-a. = Stop packing them together."
+    },
+    {
+      "headword": "jibād",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "jibād"
+        },
+        {
+          "dialect": "DM",
+          "form": "gibāt"
+        }
+      ],
+      "english": [
+        "rod of a shaduf"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian Arabic",
+          "form": "ǧibāda-t",
+          "meaning": "shaduf attachment"
+        }
+      ],
+      "arabic_translation": "عود يربط السطل بالشادوف",
+      "arabic_script": "عود الشادوف",
+      "ipa": "/dʒiˈbaːd/",
+      "simple_roman": "jibad",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jíbit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "jíbit"
+        },
+        {
+          "dialect": "KM",
+          "form": "gíbit"
+        }
+      ],
+      "english": [
+        "platform of a waterwheel"
+      ],
+      "arabic_translation": "منصة الساقية",
+      "arabic_script": "منصة الساقية",
+      "ipa": "/ˈdʒi.bit/",
+      "simple_roman": "jibit",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jíddi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jíddi"
+        },
+        {
+          "dialect": "M",
+          "form": "jǐndi"
+        }
+      ],
+      "english": [
+        "dribble",
+        "saliva"
+      ],
+      "arabic_translation": "لعاب",
+      "arabic_script": "لعاب",
+      "ipa": "/ˈdʒid.di/",
+      "simple_roman": "jiddi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jidi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jidi"
+        }
+      ],
+      "english": [
+        "white of egg"
+      ],
+      "arabic_translation": "بياض البيض",
+      "arabic_script": "بياض البيض",
+      "ipa": "/ˈdʒi.di/",
+      "simple_roman": "jidi",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jig",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jig"
+        }
+      ],
+      "english": [
+        "fasten with a slip-knot"
+      ],
+      "arabic_translation": "يربط عقدة",
+      "arabic_script": "ربط",
+      "ipa": "/dʒiɡ/",
+      "simple_roman": "jig",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jig",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jig"
+        }
+      ],
+      "english": [
+        "squeeze"
+      ],
+      "arabic_translation": "يعصر",
+      "arabic_script": "عصر",
+      "ipa": "/dʒiɡ/",
+      "simple_roman": "jig",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jīg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jīg"
+        }
+      ],
+      "english": [
+        "be on",
+        "near"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ding-ö",
+          "meaning": "sit"
+        },
+        {
+          "language": "Central African",
+          "form": "tig",
+          "meaning": "exist"
+        }
+      ],
+      "arabic_translation": "يكون على",
+      "arabic_script": "على",
+      "ipa": "/dʒiːɡ/",
+      "simple_roman": "jiig",
+      "categories": [
+        "grammar",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in tōd an ósi-gi jīg-ed-āg-in. = This boy is sitting on my knee."
+    },
+    {
+      "headword": "jigg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jigg"
+        },
+        {
+          "dialect": "M",
+          "form": "gigg"
+        }
+      ],
+      "english": [
+        "laugh"
+      ],
+      "variant_forms": [
+        "jig-j",
+        "jijj",
+        "jič"
+      ],
+      "usage_examples": [
+        "jijji-kir - make fun of"
+      ],
+      "arabic_translation": "يضحك",
+      "arabic_script": "ضحك",
+      "ipa": "/dʒiɡː/",
+      "simple_roman": "jigg",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ali-n dōro jigg. = Have the laugh over Aly."
+    },
+    {
+      "headword": "jigid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "jigid"
+        },
+        {
+          "dialect": "M",
+          "form": "jigīr"
+        }
+      ],
+      "english": [
+        "wooden pillow"
+      ],
+      "arabic_translation": "وسادة خشبية",
+      "arabic_script": "مسند خشبي",
+      "ipa": "/ˈdʒi.ɡid/",
+      "simple_roman": "jigid",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jigid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "jigid"
+        },
+        {
+          "dialect": "M",
+          "form": "jigīr"
+        }
+      ],
+      "english": [
+        "mouse"
+      ],
+      "arabic_translation": "فأر",
+      "arabic_script": "فأر",
+      "ipa": "/ˈdʒi.ɡid/",
+      "simple_roman": "jigid",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 82 includes several homonyms for 'jer' and 'jig'. Diacritics on jěrě and jǐndi have been simplified for the ROMAN output as per instructions. Multi-dialect forms (KDM) were expanded where explicit. The word 'jigg' (laugh) includes specialized intensives not found in all dialects."
+}

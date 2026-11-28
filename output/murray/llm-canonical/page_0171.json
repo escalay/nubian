@@ -1,0 +1,632 @@
+{
+  "book_page_number": 123,
+  "letter_section": "M",
+  "entries": [
+    {
+      "headword": "mīsmīs",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mīsmīs"
+        },
+        {
+          "dialect": "M",
+          "form": "mīs"
+        }
+      ],
+      "english": [
+        "drizzle"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "mejmejrinse",
+          "meaning": "drizzle"
+        }
+      ],
+      "arabic_translation": "radhadh",
+      "arabic_script": "رذاذ",
+      "ipa": "/ˈmiːs.miːs/",
+      "simple_roman": "miismiis",
+      "categories": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "mīs",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman mīsmīs-ī. = The water is drizzling."
+    },
+    {
+      "headword": "mīsor",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mīsor"
+        },
+        {
+          "dialect": "K",
+          "form": "mōsor"
+        }
+      ],
+      "english": [
+        "month of Nile flood"
+      ],
+      "variant_forms": [
+        "mōsor-n ártē — autumn shade"
+      ],
+      "arabic_translation": "Misra (Coptic month)",
+      "arabic_script": "شهر مسرى",
+      "simple_roman": "miisor",
+      "categories": [
+        "time",
+        "water",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Coptic",
+      "is_archaic": false
+    },
+    {
+      "headword": "missi-r",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "missi-r"
+        }
+      ],
+      "english": [
+        "miss",
+        "not to find",
+        "do without"
+      ],
+      "arabic_translation": "iftaqada",
+      "arabic_script": "افتقد",
+      "ipa": "/ˈmis.sir/",
+      "simple_roman": "missir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tany missi-re. = I missed him."
+    },
+    {
+      "headword": "miss-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "miss-ē"
+        }
+      ],
+      "english": [
+        "fast",
+        "fast of Ramadan"
+      ],
+      "arabic_translation": "sawm",
+      "arabic_script": "صوم",
+      "ipa": "/ˈmis.seː/",
+      "simple_roman": "missee",
+      "categories": [
+        "religion",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "missi-r",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "miši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "miši"
+        }
+      ],
+      "english": [
+        "door-post"
+      ],
+      "arabic_translation": "qa'imat al-bab",
+      "arabic_script": "قائمة الباب",
+      "ipa": "/ˈmi.ʃi/",
+      "simple_roman": "mishi",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mišíndil",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mišíndil"
+        }
+      ],
+      "english": [
+        "ugly",
+        "wicked"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "mašna'",
+          "meaning": "ugly"
+        }
+      ],
+      "arabic_translation": "qabih",
+      "arabic_script": "قبيح",
+      "ipa": "/miˈʃin.dil/",
+      "simple_roman": "mishindil",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "mišin-ndi-l",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "miššan",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲙⲓⲥⲁⲛ"
+        }
+      ],
+      "english": [
+        "all",
+        "every"
+      ],
+      "arabic_translation": "kull",
+      "arabic_script": "كل",
+      "simple_roman": "misshan",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "mitár",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mitár"
+        },
+        {
+          "dialect": "K",
+          "form": "méttar"
+        },
+        {
+          "dialect": "M",
+          "form": "mítar"
+        }
+      ],
+      "english": [
+        "well of a water-wheel"
+      ],
+      "arabic_translation": "bi'r al-saqiya",
+      "arabic_script": "بئر الساقية",
+      "simple_roman": "mitar",
+      "categories": [
+        "water",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "root": "maṭāra-t",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "miyād",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "miyād"
+        },
+        {
+          "dialect": "K",
+          "form": "miād"
+        }
+      ],
+      "english": [
+        "promise",
+        "vow"
+      ],
+      "variant_forms": [
+        "miyāt tūr — night of settling the marriage contract"
+      ],
+      "arabic_translation": "wa'd",
+      "arabic_script": "وعد",
+      "simple_roman": "miyaad",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mizán",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mizán"
+        }
+      ],
+      "english": [
+        "weighing machine",
+        "projecting bar in water-wheel"
+      ],
+      "arabic_translation": "mizan",
+      "arabic_script": "ميزان",
+      "simple_roman": "mizan",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mō"
+        },
+        {
+          "dialect": "M",
+          "form": "dimō"
+        }
+      ],
+      "english": [
+        "chameleon"
+      ],
+      "arabic_translation": "hirba'",
+      "arabic_script": "حرباء",
+      "ipa": "/ˈmɔː/",
+      "simple_roman": "moo",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mod-a",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "mod-a"
+        }
+      ],
+      "english": [
+        "new",
+        "fresh"
+      ],
+      "usage_examples": [
+        "bétti moda — new (species of) date",
+        "káde moda — new clothes",
+        "werē moda — news"
+      ],
+      "arabic_translation": "jadid",
+      "arabic_script": "جديد",
+      "ipa": "/ˈmo.da/",
+      "simple_roman": "moda",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "káde moda tī. = Give me new clothes."
+    },
+    {
+      "headword": "modu-l",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "modu-l"
+        },
+        {
+          "dialect": "KD",
+          "form": "mudu-l"
+        },
+        {
+          "dialect": "KD",
+          "form": "múmu-l"
+        },
+        {
+          "dialect": "M",
+          "form": "múmu-r"
+        }
+      ],
+      "english": [
+        "thumb"
+      ],
+      "usage_examples": [
+        "ósi-n subā mudu-l — great toe"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "abudu",
+          "meaning": "thumb"
+        },
+        {
+          "language": "Nilotic",
+          "form": "but",
+          "meaning": "thumb"
+        }
+      ],
+      "arabic_translation": "ibham",
+      "arabic_script": "إبهام",
+      "ipa": "/ˈmo.dul/",
+      "simple_roman": "modul",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mógor",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mógor"
+        }
+      ],
+      "english": [
+        "stalk of dura"
+      ],
+      "arabic_translation": "saq al-dhura",
+      "arabic_script": "ساق الذرة",
+      "ipa": "/ˈmɔ.gor/",
+      "simple_roman": "mogor",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mógor",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "mógor"
+        }
+      ],
+      "english": [
+        "young male goat"
+      ],
+      "arabic_translation": "jady",
+      "arabic_script": "جدي",
+      "ipa": "/ˈmɔ.gor/",
+      "simple_roman": "mogor",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mōj",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mōj"
+        }
+      ],
+      "english": [
+        "plait"
+      ],
+      "arabic_translation": "yadfur",
+      "arabic_script": "يضفر",
+      "ipa": "/ˈmɔːʒ/",
+      "simple_roman": "mooj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "moko",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "moko"
+        }
+      ],
+      "english": [
+        "till",
+        "until"
+      ],
+      "arabic_translation": "hatta",
+      "arabic_script": "حتى",
+      "ipa": "/ˈmɔ.kɔ/",
+      "simple_roman": "moko",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mōl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mōl"
+        }
+      ],
+      "english": [
+        "neighbourhood",
+        "vicinity",
+        "nigh",
+        "neighbouring"
+      ],
+      "variant_forms": [
+        "mōl-la — near, beside",
+        "mōl-añ — approach",
+        "mōla-kir — bring near"
+      ],
+      "arabic_translation": "jiwar",
+      "arabic_script": "جوار",
+      "ipa": "/ˈmɔːl/",
+      "simple_roman": "mool",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mol-do",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "mol-do"
+        }
+      ],
+      "english": [
+        "locust"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "moldo",
+          "meaning": "woodlouse"
+        }
+      ],
+      "arabic_translation": "jarad",
+      "arabic_script": "جراد",
+      "simple_roman": "moldo",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "molo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "molo"
+        },
+        {
+          "dialect": "M",
+          "form": "malo"
+        }
+      ],
+      "english": [
+        "trough for water-wheel"
+      ],
+      "arabic_translation": "hawd ma'",
+      "arabic_script": "حوض ماء",
+      "simple_roman": "molo",
+      "categories": [
+        "agriculture",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mōn",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mōn"
+        },
+        {
+          "dialect": "KD",
+          "form": "mōn"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲙⲟⲛ"
+        }
+      ],
+      "english": [
+        "not to like",
+        "hate",
+        "refuse"
+      ],
+      "variant_forms": [
+        "mōn-būl — disobedient",
+        "mōn-ti — disobedience",
+        "mōn-íd — hatred",
+        "iskid-mōn — sole of the foot"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "man",
+          "meaning": "despise"
+        }
+      ],
+      "arabic_translation": "yakrah",
+      "arabic_script": "يكره",
+      "ipa": "/ˈmɔːn/",
+      "simple_roman": "moon",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "m- + on",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 123. Dialects include Kenzi (K), Dongolawi (D), Mahas (M), and Old Nubian (ON). Cognates include Arabic, Coptic, and various Hamitic/Nilotic sources."
+}

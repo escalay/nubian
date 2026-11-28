@@ -1,0 +1,682 @@
+{
+  "page_number": 32,
+  "total_entries": 25,
+  "entries": [
+    {
+      "headword": "˘an-dá-",
+      "headword_simple": "an-da",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3844",
+        "§6140"
+      ],
+      "english": [
+        "suppose",
+        "think",
+        "believe"
+      ],
+      "verb_forms": {
+        "present": "âi˘...˘andári, εr˘...˘an-dán (-dâ˘, -dá˘; ˘ándān § 1933 a ) ; perf . âi˘...˘andágori (N. -áko-, -áho-). "
+      },
+      "usage_examples": [
+        {
+          "nubian": "ár˘bıtámunan˘andágoru",
+          "english": "we thought they would not come."
+        },
+        {
+          "nubian": "ár˘tír˘bıtámunan˘andágoru",
+          "english": "we thought they would not come."
+        },
+        {
+          "nubian": "ár˘tírgı˘bıtámunan˘andágoru",
+          "english": "we thought they would not come."
+        },
+        {
+          "nubian": "wέrun˘andágori",
+          "english": "I thought that it was (some)one."
+        },
+        {
+          "nubian": "ár˘tír˘íngı˘bıdólmunan˘andágoru",
+          "english": "we thought they would not like (want) this."
+        },
+        {
+          "nubian": "tír˘ár˘íngı˘bıdólmunun˘andágoran",
+          "english": "they (XX) thought they (XX) should not like (want) this (§ 5110)."
+        },
+        {
+          "nubian": "εr˘tır˘uñúddan˘andágoná?",
+          "english": "did you think they knew? (§ 6142)"
+        },
+        {
+          "nubian": "εr˘tírgı˘uñúddan˘andágoná?",
+          "english": "did you think they knew? (§ 6147)"
+        }
+      ],
+      "etymology": "[be present saying sc. to oneself]",
+      "arabic_translation": "ظنّ ، اعتقد",
+      "ipa": "/anˈda/",
+      "categories": [
+        "cognition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 32
+    },
+    {
+      "headword": "˘aw-wέ",
+      "headword_simple": "aw-we",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§976",
+        "§3845",
+        "§5582"
+      ],
+      "english": [
+        "say",
+        "say to",
+        "tell",
+        "bid"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âi˘nóg˘awwέri",
+          "english": "I say 'go'."
+        },
+        {
+          "nubian": "âi˘έkkı˘nóg˘awwέri",
+          "english": "I tell you to go."
+        },
+        {
+          "nubian": "âi˘nóg˘awwέgori",
+          "english": "I said 'go'."
+        },
+        {
+          "nubian": "âi˘nóg˘ángı˘wέgori",
+          "english": "I said 'go'."
+        },
+        {
+          "nubian": "âi˘tókkon˘âumen˘awwέri",
+          "english": "I say 'don't do it'."
+        },
+        {
+          "nubian": "âi˘tókkon˘âumen˘ángı˘wέri",
+          "english": "I say 'don't do it'."
+        }
+      ],
+      "etymology": "[˘an-pleonastic: ˘awwέri I say, saying]",
+      "arabic_translation": "قال ، أخبر ، أمر",
+      "ipa": "/awˈwɛ/",
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 32
+    },
+    {
+      "headword": "˘aw-wέ-děn",
+      "headword_simple": "aw-we-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§976",
+        "§§3845, 3996–7"
+      ],
+      "english": [
+        "say to (the speaker)",
+        "inform (the speaker)",
+        "tell (the speaker)",
+        "bid (the speaker)",
+        "instruct (the speaker)"
+      ],
+      "verb_forms": {
+        "present": "˘ā-wέ- (˘a-wέ-)",
+        "imperative": "˘awwέděn! (-dɛ̃!, -dẽ!, -dɛ̌!)"
+      },
+      "arabic_translation": "قال لي / أخبرني",
+      "categories": [
+        "speech",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 32
+    },
+    {
+      "headword": "˘aw-wέ-tīr",
+      "headword_simple": "aw-we-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3845, 3998–9"
+      ],
+      "english": [
+        "say to (other than the speaker)",
+        "inform (other than the speaker)",
+        "tell (other than the speaker)",
+        "bid (other than the speaker)",
+        "instruct (other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "˘ā-wέ- (˘a-wέ-)"
+      },
+      "arabic_translation": "قال له / أخبره",
+      "categories": [
+        "speech",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 32
+    },
+    {
+      "headword": "˘án-",
+      "headword_simple": "an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3888–9",
+        "5492–96",
+        "§211",
+        "§5493",
+        "§§3910ff."
+      ],
+      "english": [
+        "become",
+        "grow",
+        "turn",
+        "get",
+        "go",
+        "move along",
+        "go or come by (of time)",
+        "pass going or coming",
+        "elapse"
+      ],
+      "verb_forms": {
+        "present": "âı˘...-ándī (˘ándī), ɛr˘...-anín (-anĩ, -anī, -anī; ˘ánın, etc.)",
+        "perfect": "âı˘...-ankorī"
+      },
+      "usage_examples": [
+        {
+          "nubian": "núgud˘áŋkó",
+          "english": "he has become (became) a slave."
+        },
+        {
+          "nubian": "téw˘wέzin˘rátul˘ídıw˘áŋkó",
+          "english": "its weight was (is, lit. went to, has gone to, became, has become) 8 lb."
+        },
+        {
+          "nubian": "éssı˘gɛzáz˘ówwı˘búgon, gɛzáz˘zέr˘áŋkon",
+          "english": "the water was two bottles (and, but §6239), it became (has become, shrank, has shrunk, to) one bottle."
+        },
+        {
+          "nubian": "ékkɛnɛ˘šăkúškır˘anóskó",
+          "english": "now it has got like a hammer."
+        },
+        {
+          "nubian": "gú˘urúmm˘áŋkın and gú˘urúmmāŋkın",
+          "english": "when it gets dark."
+        },
+        {
+          "nubian": "bı-súg-ándī and bısúgandī",
+          "english": "I shall go to (the) market."
+        },
+        {
+          "nubian": "súg˘áŋkon and súgaŋkon",
+          "english": "(s)he (it) went (has gone) to (the) market."
+        },
+        {
+          "nubian": "âı˘súg˘andáŋgı˘dóllī",
+          "english": "I want to go to (the) market (§2963)."
+        },
+        {
+          "nubian": "másur˘áŋkoran",
+          "english": "they went (have gone) to Egypt (Cairo)."
+        },
+        {
+          "nubian": "dúŋgul˘anóskoran",
+          "english": "they have gone to Old Dongola."
+        },
+        {
+          "nubian": "kǎ˘anóskõ",
+          "english": "(s)he (it) has gone home."
+        },
+        {
+          "nubian": "ɛr˘ı˘ s˘ánın?",
+          "english": "where are you going to?"
+        },
+        {
+          "nubian": "s˘áŋkon?",
+          "english": "(a) where did you go (have you gone)?; (b) where did (s)he (it) go (has (s)he (it) gone)?; (c) what became (has become) of him (her, it)?"
+        },
+        {
+          "nubian": "s˘áŋkon!",
+          "english": "heaven knows where (s)he (it) went (has gone)!, heaven knows what became (has become) of him (her, it)!"
+        },
+        {
+          "nubian": "kınnēr˘áŋkın",
+          "english": "when it becomes a little (time), i.e. in a little time, soon."
+        },
+        {
+          "nubian": "áru˘dabósko",
+          "english": "the rain has disappeared."
+        }
+      ],
+      "etymology": "specialized use of ˘án *have a tendency (§211)",
+      "arabic_translation": "أصبح، صار، ذهب، مرّ الزمن",
+      "categories": [
+        "motion",
+        "transformation",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 32
+    },
+    {
+      "headword": "ám˘bū-",
+      "headword_simple": "ambuu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state or condition of becoming",
+        "of motion",
+        "of elapsing",
+        "be on one's way",
+        "be going"
+      ],
+      "verb_forms": {
+        "present": "ai˘...ámbūri (ámbūri; er˘...ámbūn (-bū, -būr, -bū)."
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "-an-nog-e-dól-",
+      "headword_simple": "an-nog-e-dol-",
+      "pos": "v.i.",
+      "english": [
+        "be about to go",
+        "be on the point of going",
+        "be just going to go"
+      ],
+      "verb_forms": {
+        "present": "ai˘...-annogedólli, er˘...-annogedólīn (-lī, -lír)."
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "-an-nog-e-mā-",
+      "headword_simple": "an-nog-e-maa-",
+      "pos": "v.i.",
+      "english": [
+        "become unable to go"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "tánasa˘",
+      "headword_simple": "tanasa",
+      "pos": "n.",
+      "english": [
+        "rhinoceros"
+      ],
+      "verb_forms": {
+        "present": "ai˘...-annogedólli, er˘...-annogedólīn (-lī, -lír)."
+      },
+      "usage_examples": [],
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "tánasa˘",
+      "headword_simple": "tanasa",
+      "pos": "n.",
+      "english": [
+        "rhinoceros"
+      ],
+      "verb_forms": {
+        "present": "ai˘...-annogedólli, er˘...-annogedólīn (-lī, -lír)."
+      },
+      "usage_examples": [],
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "tánasa˘",
+      "headword_simple": "tanasa",
+      "pos": "n.",
+      "english": [
+        "rhinoceros"
+      ],
+      "verb_forms": {
+        "present": "ai˘...-annogedólli, er˘...-annogedólīn (-lī, -lír)."
+      },
+      "usage_examples": [],
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "tánasa˘",
+      "headword_simple": "tanasa",
+      "pos": "n.",
+      "english": [
+        "rhinoceros"
+      ],
+      "verb_forms": {
+        "present": "ai˘...-annogedólli, er˘...-annogedólīn (-lī, -lír)."
+      },
+      "usage_examples": [],
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "tánasa˘",
+      "headword_simple": "tanasa",
+      "pos": "n.",
+      "english": [
+        "rhinoceros"
+      ],
+      "verb_forms": {
+        "present": "ai˘...-annogedólli, er˘...-annogedólīn (-lī, -lír)."
+      },
+      "usage_examples": [],
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "tánasa˘",
+      "headword_simple": "tanasa",
+      "pos": "n.",
+      "english": [
+        "rhinoceros"
+      ],
+      "object_form": "-sag˘",
+      "plural_form": "anasánč(i)˘",
+      "etymology": "[< Sudan Ar. عَنزَة id. AZA s.v., AESA s.v. rhinoceros]",
+      "arabic_translation": "خرتيت",
+      "arabic_script": "عنزة",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "ān-naddı̄fē-",
+      "headword_simple": "aan-naddiifee-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§625",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in cleaning",
+        "continually clean",
+        "habitually clean"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "ān-nadı̄fkır-",
+      "headword_simple": "aan-nadiifkir-",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§625",
+        "§3838"
+      ],
+      "english": [
+        "cleaning"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "ān-nāg(i)ségır-",
+      "headword_simple": "aan-naag(i)segir-",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§625",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in decreasing",
+        "continually decrease",
+        "habitually decrease"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "ān-nál-",
+      "headword_simple": "aan-nal-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§625",
+        "§3831ff."
+      ],
+      "english": [
+        "be engaged in seeing",
+        "continually see",
+        "habitually see"
+      ],
+      "categories": [
+        "perception"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "ān-nālē-",
+      "headword_simple": "aan-naalee-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§625",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in cursing",
+        "continually curse",
+        "habitually curse"
+      ],
+      "categories": [
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "ān-nēñ-",
+      "headword_simple": "aan-neñ-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§625",
+        "§3831ff."
+      ],
+      "english": [
+        "be in process of soaking",
+        "continually soak"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "ān-nēñgır-",
+      "headword_simple": "aan-neñgir-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§625",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in soaking",
+        "continually soak",
+        "habitually soak"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "ān-nēr-",
+      "headword_simple": "aan-neer-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§625",
+        "§3831ff."
+      ],
+      "english": [
+        "be sleeping",
+        "be asleep",
+        "continually sleep",
+        "habitually sleep"
+      ],
+      "categories": [
+        "bodily functions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "ān-neššı̄gē-",
+      "headword_simple": "aan-neššiigee-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§625",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in giving snuff to",
+        "continually give snuff to",
+        "habitually give snuff to"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "ān-nếwɛ-",
+      "headword_simple": "aan-newe-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§625",
+        "§3838"
+      ],
+      "english": [
+        "be breathing",
+        "continually breathe",
+        "habitually breathe"
+      ],
+      "categories": [
+        "bodily functions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    },
+    {
+      "headword": "ān-nı̄-",
+      "headword_simple": "aan-nii-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§625",
+        "§3831ff."
+      ],
+      "english": [
+        "be engaged in drinking",
+        "continually drink",
+        "habitually drink"
+      ],
+      "categories": [
+        "bodily functions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 32
+    }
+  ]
+}

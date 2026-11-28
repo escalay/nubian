@@ -1,0 +1,1043 @@
+{
+  "page_number": 128,
+  "total_entries": 43,
+  "entries": [
+    {
+      "headword": "rĭ",
+      "headword_simple": "ri",
+      "pos": "n.",
+      "grammar_refs": [
+        "s.v. ídŭ"
+      ],
+      "english": [
+        "men (plural marker)"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "rĭ",
+      "headword_simple": "ri",
+      "pos": "n.",
+      "grammar_refs": [
+        "s.v. ír"
+      ],
+      "english": [
+        "rope"
+      ],
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "riñ",
+      "headword_simple": "riñ",
+      "pos": "v.i., v.t.",
+      "english": [
+        "wait",
+        "remain",
+        "stay",
+        "wait for",
+        "await",
+        "expect"
+      ],
+      "verb_forms": {
+        "present": "aĭ˘ríñ(i)rĭ, er̆˘íriñin-ŏ; fut. aĭ˘bĭríñ(i)rĭ; perf. aĭ˘ríñkor-ĭ"
+      },
+      "categories": [
+        "verbs of state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñ",
+      "headword_simple": "iriñ",
+      "pos": "v.i., v.t.",
+      "english": [
+        "wait",
+        "remain",
+        "stay",
+        "wait for",
+        "await",
+        "expect"
+      ],
+      "verb_forms": {
+        "present": "aĭ˘ríñ(i)rĭ, er̆˘íriñin-ŏ; fut. aĭ˘bĭríñ(i)rĭ; perf. aĭ˘ríñkor-ĭ"
+      },
+      "usage_examples": [
+        {
+          "nubian": "índŏ˘bĭríñran-ŏ",
+          "english": "they will wait (etc.) here."
+        },
+        {
+          "nubian": "bābúrk˘ŭriñkoran-ŏ",
+          "english": "they waited for the steamer (train)."
+        },
+        {
+          "nubian": "ság˘ŭriñkoran-ŏ",
+          "english": "they (have) waited for an hour (§4666)."
+        },
+        {
+          "nubian": "tı̆r˘níg˘ŭríñ˘ran?",
+          "english": "whom are they waiting for (do they expect)?"
+        }
+      ],
+      "categories": [
+        "verbs of state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "íriñar",
+      "headword_simple": "iriñar",
+      "pos": "n.",
+      "english": [
+        "waiting"
+      ],
+      "verb_forms": {
+        "participle": "-ñār̆"
+      },
+      "usage_examples": [],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñ˘an",
+      "headword_simple": "iriñan",
+      "pos": "v.t.",
+      "english": [
+        "tell to wait (for)",
+        "let wait (for)"
+      ],
+      "verb_forms": {
+        "present": "iriñ-an"
+      },
+      "categories": [
+        "causative verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñ-bŭ-",
+      "headword_simple": "iriñ-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in an awaited (etc.) state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bābúrk˘ŭriñbūn-ŏ",
+          "english": "the steamer (train) is expected."
+        }
+      ],
+      "categories": [
+        "stative verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñ(i)r-ε-gŭ́-bŭ-",
+      "headword_simple": "iriñregubu",
+      "pos": "v.i. and t. stat.",
+      "english": [
+        "be on one’s way (coming) to wait (for)"
+      ],
+      "categories": [
+        "movement",
+        "verbs of state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñ-ε-má-",
+      "headword_simple": "iriñema",
+      "pos": "v.i. and t.",
+      "english": [
+        "become unable to wait (for)"
+      ],
+      "categories": [
+        "inchoative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñ(i)r-ε-nóg",
+      "headword_simple": "iriñrenog",
+      "pos": "v.i. and t.",
+      "english": [
+        "go to wait (for)"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñ(i)r-ε-nóg-bŭ-",
+      "headword_simple": "iriñrenogbu",
+      "pos": "v.i. and t. stat.",
+      "english": [
+        "be on one’s way (going) to wait (for)"
+      ],
+      "categories": [
+        "movement",
+        "verbs of state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñ(i)r-ε-tá",
+      "headword_simple": "iriñreta",
+      "pos": "v.i. and t.",
+      "english": [
+        "come to wait (for)"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñed˘ág-",
+      "headword_simple": "iriñedag",
+      "pos": "v.i. and t.",
+      "english": [
+        "be in the situation of waiting (for)",
+        "be engaged in waiting (for)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bābúrk˘ŭriñedágran-ŏ",
+          "english": "they are waiting for the steamer (train)."
+        }
+      ],
+      "categories": [
+        "verbs of state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñeb-bú",
+      "headword_simple": "iriñebbu",
+      "pos": "v.i., v.t.",
+      "english": [
+        "lie waiting",
+        "remain lying",
+        "wait by",
+        "remain with",
+        "stay and mind"
+      ],
+      "verb_forms": {
+        "imperative": "ıriñébbu!, ıriñéggı̆bu!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ter˘afésk˘ŭriñébbūn-ŏ (˘ıriñéggı̆būn-ŏ)",
+          "english": "(s)he stays and minds the baggage."
+        }
+      ],
+      "categories": [
+        "verbs of state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñeb-bŭ-",
+      "headword_simple": "iriñebbu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in an awaited state"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "búst˘ĭnnówwig˘ŭriñébbūn-ŏ",
+          "english": "the mail is expected today."
+        }
+      ],
+      "categories": [
+        "verbs of state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñ˘étta",
+      "headword_simple": "iriñetta",
+      "pos": "v.t.",
+      "english": [
+        "bring after awaiting",
+        "await and bring"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tírg˘ŭriñ˘étta",
+          "english": "wait for them and bring them."
+        },
+        {
+          "nubian": "tírg˘ŭriñéttarır-ŏ",
+          "english": "wait for them and bring them."
+        }
+      ],
+      "categories": [
+        "compound verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñéttar-an",
+      "headword_simple": "iriñettaran",
+      "pos": "v.t.",
+      "english": [
+        "tell to bring after awaiting",
+        "let bring after awaiting"
+      ],
+      "categories": [
+        "causative verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñed˘étta",
+      "headword_simple": "iriñedetta",
+      "pos": "v.t.",
+      "english": [
+        "bring after awaiting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tírg˘ŭriñedı̆r˘étta-ŏ",
+          "english": "wait for and bring (each of them) them."
+        }
+      ],
+      "categories": [
+        "compound verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ıriñεt-téb",
+      "headword_simple": "iriñetteb",
+      "pos": "v.i. and t.",
+      "english": [
+        "stand waiting (for)",
+        "stop waiting (for)"
+      ],
+      "verb_forms": {
+        "imperative": "ıriñéttēp!, ıriñéggītēp!"
+      },
+      "categories": [
+        "verbs of state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 128
+    },
+    {
+      "headword": "ırıñettěb-an",
+      "headword_simple": "iriñetteb-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to stand waiting (for)",
+        "let stand waiting (for)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bābúrk˘ırıñettěbran˘",
+          "english": "they are waiting for the steamer (train)."
+        },
+        {
+          "nubian": "árg˘ırıñéttēp!",
+          "english": "stay and wait for us!"
+        }
+      ],
+      "categories": [
+        "communication",
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "ırıñet-tēg",
+      "headword_simple": "iriñet-teg",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§§4169ff.",
+        "§§4176-8"
+      ],
+      "english": [
+        "squat waiting (for)",
+        "sit waiting (for)"
+      ],
+      "verb_forms": {
+        "imperative": "ırıñéttēk!, -éggıtēk!"
+      },
+      "categories": [
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "ırıñet-túrb(ı)",
+      "headword_simple": "iriñet-turbi",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§§4169ff.",
+        "§§4176-8",
+        "§520"
+      ],
+      "english": [
+        "lie down waiting (for)",
+        "lie down keeping a watch on",
+        "lie down minding"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tínn˘aféšk˘ırıñeggıtúbbıran˘",
+          "english": "they lie by their baggage and mind it."
+        }
+      ],
+      "categories": [
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "ırīñ-kattı-",
+      "headword_simple": "iriiñ-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be waited for"
+      ],
+      "categories": [
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "ırıñος-étta",
+      "headword_simple": "iriños-etta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4203",
+        "§4205"
+      ],
+      "english": [
+        "bring after awaiting"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "írıs",
+      "headword_simple": "iris",
+      "pos": "n.",
+      "english": [
+        "odour",
+        "smell"
+      ],
+      "plural_form": "ír(ı)sı˘",
+      "usage_examples": [
+        {
+          "nubian": "ırískı˘kő˘",
+          "english": "(s)he (it) emits (lit. has) a smell."
+        },
+        {
+          "nubian": "ırískı˘kőmunun˘",
+          "english": "(s)he (it) has no smell."
+        }
+      ],
+      "arabic_translation": "رائحة",
+      "categories": [
+        "sense",
+        "general"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "ırís-kıññ(ı)˘",
+      "headword_simple": "iris-kiññi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "devoid of odour",
+        "without smell"
+      ],
+      "categories": [
+        "sense"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "ırís-ko-",
+      "headword_simple": "iris-ko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4109ff.",
+        "4118"
+      ],
+      "english": [
+        "have a smell",
+        "be odoriferous"
+      ],
+      "verb_forms": {
+        "participle": "ırískōl˘ (pos.), ırískőmenıl˘ (neg.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ǵŏww˘ırískól-lēr˘dán˘",
+          "english": "there is a scented tree."
+        },
+        {
+          "nubian": "ırískō˘",
+          "english": "(s)he (it) is scented."
+        },
+        {
+          "nubian": "ırískőmunun˘",
+          "english": "(s)he (it) is not scented."
+        }
+      ],
+      "categories": [
+        "sense"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "ırısn-árt(ı)˘",
+      "headword_simple": "irisn-arti",
+      "pos": "n.",
+      "english": [
+        "Irs I. (on map), an island west of Argo Island towards its southern end"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "[?Isle of the Inheritance (إرث)].",
+          "english": "[Isle of the Inheritance]"
+        }
+      ],
+      "arabic_translation": "جزيرة إرث",
+      "arabic_script": "إرث",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "írr(ı)",
+      "headword_simple": "irri",
+      "pos": "v.i.",
+      "english": [
+        "roar"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kő˘írrın˘",
+          "english": "the lion roars."
+        }
+      ],
+      "etymology": "[onom.]",
+      "arabic_translation": "يزأر",
+      "categories": [
+        "sounds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "írtıd˘",
+      "headword_simple": "irtid",
+      "pos": "n.",
+      "english": [
+        "Ertidi (on map), a village on the left bank of the Nile just above Urdi."
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "ır-tŏn˘",
+      "headword_simple": "ir-ton",
+      "pos": "postp.",
+      "english": [
+        "from",
+        "of",
+        "since"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "ísal",
+      "headword_simple": "isal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3600"
+      ],
+      "english": [
+        "take!"
+      ],
+      "verb_forms": {
+        "imperative": "ísawe! (-wé!) (pl.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íng˘ísa˘",
+          "english": "take this (that near one)."
+        },
+        {
+          "nubian": "máng˘ísa˘",
+          "english": "take that (other, distant one)."
+        }
+      ],
+      "arabic_translation": "خذ!",
+      "categories": [
+        "imperative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "ısắı...",
+      "headword_simple": "isai",
+      "pos": "interr. pron.",
+      "grammar_refs": [
+        "§§2656",
+        "5133",
+        "5136",
+        "§1075"
+      ],
+      "english": [
+        "which?",
+        "who?",
+        "what?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tíddo˘sáıgı˘kúsri?",
+          "english": "which of them shall I open?"
+        }
+      ],
+      "etymology": "[RSN, § 129 s.v. izay]",
+      "arabic_translation": "أي؟",
+      "categories": [
+        "interrogative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 128
+    },
+    {
+      "headword": "ísái",
+      "headword_simple": "isai",
+      "grammar_refs": [
+        "§§ 5139",
+        "5854",
+        "§ 5101"
+      ],
+      "english": [
+        "which",
+        "who",
+        "what"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ógıǧ˘ısāı˘tágon?",
+          "english": "which man came (has come)?"
+        },
+        {
+          "nubian": "ógǧ˘ısāıgu˘nókkoran?",
+          "english": "which men went (have gone)?"
+        },
+        {
+          "nubian": "er˘kándı˘ısāıg˘élkó?",
+          "english": "which knife did you find (have you found)?"
+        },
+        {
+          "nubian": "ter˘sāı˘té?",
+          "english": "which is (s)he (it)?"
+        },
+        {
+          "nubian": "tém˘bélɛd˘ısāı˘té?",
+          "english": "what (which) is his (her) village?"
+        },
+        {
+          "nubian": "ısāı-te˘nokkómɛnıl?",
+          "english": "which (who) is (s)he that did not go (has not gone)?"
+        },
+        {
+          "nubian": "ısāı-te˘dúro?",
+          "english": "which is the thicker? (of two); which is the thickest? (of more than two)"
+        },
+        {
+          "nubian": "ísāigu˘téddέ˘tír?",
+          "english": "which are they?"
+        }
+      ],
+      "categories": [
+        "interrogative",
+        "pronouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 128
+    },
+    {
+      "headword": "ísáin-d(ı)˘...",
+      "headword_simple": "isain-di",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to which?",
+        "of which?"
+      ],
+      "categories": [
+        "interrogative",
+        "possessive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 128
+    },
+    {
+      "headword": "isāigún-d(ı)˘...",
+      "headword_simple": "isāigun-di",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to which (pl.)?",
+        "of which (pl.)?"
+      ],
+      "categories": [
+        "interrogative",
+        "plural"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 128
+    },
+    {
+      "headword": "ısāíg-ɛd˘...",
+      "headword_simple": "isaig-ed",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§ 469",
+        "§ 966",
+        "§§ 4464",
+        "5858-60"
+      ],
+      "english": [
+        "by which?",
+        "by what?",
+        "which way?",
+        "how?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ısāígɛb˘bıbéllan?",
+          "english": "how will they get out?"
+        },
+        {
+          "nubian": "sāígɛt˘táran?",
+          "english": "which way (how) do (will they) come?"
+        },
+        {
+          "nubian": "ısāígɛn˘nókkoran?",
+          "english": "which way did they go (have they gone)?"
+        }
+      ],
+      "categories": [
+        "interrogative",
+        "adverbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 128
+    },
+    {
+      "headword": "ısāík-ɛ˘...",
+      "headword_simple": "isaik-e",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§§ 4419",
+        "5959",
+        "§ 213"
+      ],
+      "english": [
+        "in which manner?",
+        "in what manner?",
+        "position",
+        "direction",
+        "how?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "sāík˘áukattıgon?",
+          "english": "how was it (has it been) done (made)?"
+        },
+        {
+          "nubian": "ısāíkɛ˘nókkoran?",
+          "english": "which way (in which direction, by which route) did they go (have they gone)?"
+        }
+      ],
+      "categories": [
+        "interrogative",
+        "adverbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 128
+    },
+    {
+      "headword": "ısāík-ɛg˘...",
+      "headword_simple": "isaik-eg",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§§ 4420",
+        "5986",
+        "§ 519"
+      ],
+      "english": [
+        "in which manner?",
+        "how?",
+        "in what direction?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sāíkɛb˘béllan?",
+          "english": "how do they get out?"
+        }
+      ],
+      "categories": [
+        "interrogative",
+        "adverbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 128
+    },
+    {
+      "headword": "ısāi-kırı˘...",
+      "headword_simple": "isai-kiri",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§ 2539-40"
+      ],
+      "english": [
+        "resembling which (what)?",
+        "like which (what)?"
+      ],
+      "categories": [
+        "interrogative",
+        "comparison"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 128
+    },
+    {
+      "headword": "ısāi-kott(ı)˘...",
+      "headword_simple": "isai-kotti",
+      "pos": "interr. pron.",
+      "grammar_refs": [
+        "§§ 2663",
+        "5141",
+        "5147-8",
+        "5355"
+      ],
+      "english": [
+        "how much?",
+        "how many?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ısāikottı˘dábūn?",
+          "english": "how much is there?"
+        },
+        {
+          "nubian": "ter˘ısāikottır˘έ?",
+          "english": "how much is (there of) it?"
+        },
+        {
+          "nubian": "ógıǧ˘ısāikottı˘tágon?",
+          "english": "how many men came?"
+        }
+      ],
+      "categories": [
+        "interrogative",
+        "quantity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 128
+    },
+    {
+      "headword": "ısāikottıre˘...",
+      "headword_simple": "isaikottire",
+      "grammar_refs": [
+        "§ 2664"
+      ],
+      "english": [
+        "how much?",
+        "how many?"
+      ],
+      "categories": [
+        "interrogative",
+        "quantity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 128
+    },
+    {
+      "headword": "ısāikott-ēr˘...",
+      "headword_simple": "isaikott-er",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§ 2684",
+        "5141",
+        "5147-8",
+        "5355"
+      ],
+      "english": [
+        "about how much?",
+        "about how many?"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "interrogative",
+        "quantity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 128
+    }
+  ]
+}

@@ -1,0 +1,553 @@
+{
+  "book_page_number": 61,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "gillāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gillāb"
+        },
+        {
+          "dialect": "K",
+          "form": "killāb"
+        }
+      ],
+      "english": [
+        "trap",
+        "noose for small birds"
+      ],
+      "variant_forms": [
+        "killāb"
+      ],
+      "arabic_translation": "فخ",
+      "arabic_script": "فخ",
+      "ipa": "/ɡilˈlaːb/",
+      "simple_roman": "gillab",
+      "categories": [
+        "tool",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "gill-īd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gill-īd"
+        },
+        {
+          "dialect": "Dai",
+          "form": "hilli"
+        }
+      ],
+      "english": [
+        "penis",
+        "nail",
+        "beam and counterpoise of a shaduf"
+      ],
+      "variant_forms": [
+        "gill-īt"
+      ],
+      "usage_examples": [
+        "kīye-n gillīd M. beam and counterpoise of a 'shadūf'"
+      ],
+      "arabic_translation": "قضيب، مسمار، عتلة الشادوف",
+      "arabic_script": "قضيب / مسمار",
+      "ipa": "/ɡilˈliːd/",
+      "simple_roman": "gill-iid",
+      "categories": [
+        "body",
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gilligilli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gilligilli"
+        }
+      ],
+      "english": [
+        "tickling"
+      ],
+      "variant_forms": [
+        "gilligillig’ au"
+      ],
+      "arabic_translation": "دغدغة",
+      "arabic_script": "دغدغة",
+      "ipa": "/ɡil.liˈɡil.li/",
+      "simple_roman": "gilligilli",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gilwa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gilwa"
+        },
+        {
+          "dialect": "D",
+          "form": "gilwa-d"
+        }
+      ],
+      "english": [
+        "kidneys"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kilwa-t"
+        }
+      ],
+      "arabic_translation": "كلية",
+      "arabic_script": "كلية",
+      "ipa": "/ˈɡilwa/",
+      "simple_roman": "gilwa",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gīme",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gīme"
+        }
+      ],
+      "english": [
+        "arise"
+      ],
+      "usage_examples": [
+        "esi-n gīmar Nile flood."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḳām"
+        }
+      ],
+      "arabic_translation": "قام",
+      "arabic_script": "قام",
+      "ipa": "/ˈɡiːme/",
+      "simple_roman": "giime",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gindār",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "gindār"
+        }
+      ],
+      "english": [
+        "coriander"
+      ],
+      "arabic_translation": "كزبرة",
+      "arabic_script": "كزبرة",
+      "ipa": "/ɡinˈdaːr/",
+      "simple_roman": "gindaar",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "gindar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gindar"
+        },
+        {
+          "dialect": "K",
+          "form": "gandar"
+        }
+      ],
+      "english": [
+        "yolk of egg"
+      ],
+      "arabic_translation": "صفار البيض",
+      "arabic_script": "صفار البيض",
+      "ipa": "/ˈɡindar/",
+      "simple_roman": "gindar",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gínd-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gínd-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "gíndi"
+        },
+        {
+          "dialect": "ON",
+          "form": "ṣwāṭṭe"
+        }
+      ],
+      "english": [
+        "thorn",
+        "scale"
+      ],
+      "usage_examples": [
+        "anissi-n gíndē fish-scale",
+        "gíndi-kōla a sort of date"
+      ],
+      "arabic_translation": "شوكة، قشرة السمك",
+      "arabic_script": "شوكة / قشرة",
+      "ipa": "/ˈɡinde/",
+      "simple_roman": "ginde",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gínim",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gínim"
+        }
+      ],
+      "english": [
+        "cockroach"
+      ],
+      "arabic_translation": "صرصور",
+      "arabic_script": "صرصور",
+      "ipa": "/ˈɡinim/",
+      "simple_roman": "ginim",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gir"
+        },
+        {
+          "dialect": "K",
+          "form": "gid"
+        }
+      ],
+      "english": [
+        "choke"
+      ],
+      "variant_forms": [
+        "gir-in-kir"
+      ],
+      "arabic_translation": "يغص أو يختنق",
+      "arabic_script": "يغص",
+      "ipa": "/ɡir/",
+      "simple_roman": "gir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gir"
+        },
+        {
+          "dialect": "ON",
+          "form": "ṣlī"
+        }
+      ],
+      "english": [
+        "way",
+        "road",
+        "manner",
+        "to",
+        "after",
+        "like",
+        "as",
+        "once"
+      ],
+      "variant_forms": [
+        "-girigi"
+      ],
+      "usage_examples": [
+        "adel-kir well.",
+        "digrí-girigi much.",
+        "gir wēki once."
+      ],
+      "arabic_translation": "طريق، كـ، مثل",
+      "arabic_script": "طريق / مثل",
+      "ipa": "/ɡir/",
+      "simple_roman": "gir",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "girba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "girba"
+        },
+        {
+          "dialect": "M",
+          "form": "agrūb"
+        }
+      ],
+      "english": [
+        "calf of the leg"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "urḳūb"
+        }
+      ],
+      "arabic_translation": "ربلة الساق / العرقوب",
+      "arabic_script": "عرقوب",
+      "ipa": "/ˈɡirba/",
+      "simple_roman": "girba",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "girgīd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "girgīd"
+        }
+      ],
+      "english": [
+        "charcoal",
+        "coal"
+      ],
+      "arabic_translation": "فحم",
+      "arabic_script": "فحم",
+      "ipa": "/ɡirˈɡiːd/",
+      "simple_roman": "girgiid",
+      "categories": [
+        "nature",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "girīd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "girīd"
+        }
+      ],
+      "english": [
+        "circle"
+      ],
+      "usage_examples": [
+        "jūa-girīd go and come.",
+        "fāla-girīd go away and return.",
+        "waya-girīd fly to and fro."
+      ],
+      "arabic_translation": "يدور / دائرة",
+      "arabic_script": "دائرة",
+      "ipa": "/ɡiˈriːd/",
+      "simple_roman": "giriid",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gírre",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gírre"
+        }
+      ],
+      "english": [
+        "young palm-shoot"
+      ],
+      "arabic_translation": "فسيلة نخل",
+      "arabic_script": "فسيلة",
+      "ipa": "/ˈɡir.re/",
+      "simple_roman": "girre",
+      "categories": [
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gísir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gísir"
+        }
+      ],
+      "english": [
+        "bone"
+      ],
+      "arabic_translation": "عظم",
+      "arabic_script": "عظم",
+      "ipa": "/ˈɡisir/",
+      "simple_roman": "gisir",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gitt",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gitt"
+        },
+        {
+          "dialect": "KD",
+          "form": "kītt"
+        }
+      ],
+      "english": [
+        "be silent"
+      ],
+      "variant_forms": [
+        "gitt-el",
+        "gitt-ir-īd",
+        "gitt-ed-āg",
+        "gitt-ed-tōg"
+      ],
+      "arabic_translation": "صمت",
+      "arabic_script": "صمت",
+      "ipa": "/ɡit/",
+      "simple_roman": "gitt",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gitti-r",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gitti-r"
+        },
+        {
+          "dialect": "KD",
+          "form": "giddi-r"
+        }
+      ],
+      "english": [
+        "difficult",
+        "heavy"
+      ],
+      "variant_forms": [
+        "gittir-an",
+        "gitti-kir"
+      ],
+      "arabic_translation": "صعب، ثقيل",
+      "arabic_script": "صعب / ثقيل",
+      "ipa": "/ɡitˈtir/",
+      "simple_roman": "gittir",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 61. Handled dialect abbreviations K, M, D, KM, DM, KD, Dai (Dair), and ON (Old Nubian). IPA provided using Murray's accent marks and vowel length indicators. Arabic translations reflect modern usage of the core meaning."
+}

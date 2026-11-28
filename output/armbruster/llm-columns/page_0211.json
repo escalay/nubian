@@ -1,0 +1,987 @@
+{
+  "page_number": 211,
+  "total_entries": 36,
+  "entries": [
+    {
+      "headword": "-taran˘",
+      "headword_simple": "taran",
+      "pos": "suff.",
+      "english": [
+        "this is",
+        "it is"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘tín˘tód-taran˘",
+          "english": "this is their child (= ín˘tín˘tódun˘)."
+        },
+        {
+          "nubian": "ámbes˘áskár-taran˘",
+          "english": "it's my brother the soldier."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "suffix"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 211
+    },
+    {
+      "headword": "tarāntare˘",
+      "headword_simple": "taraantare",
+      "pos": "n.",
+      "english": [
+        "thin spoke of wheel raising water in water-wheel; there are four, alternating with the four thick spokes"
+      ],
+      "object_form": "-rɛg˘",
+      "plural_form": "tarāntarénč(i)˘",
+      "verb_forms": {
+        "imperative": "tár-ɛ!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "átt(i)˘ in water-wheel (kólɛ˘)",
+          "english": "water in water-wheel"
+        },
+        {
+          "nubian": "dungúttinč(i)˘",
+          "english": "thick spokes"
+        }
+      ],
+      "categories": [
+        "agriculture",
+        "technology",
+        "parts"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 211
+    },
+    {
+      "headword": "tárɛ!",
+      "headword_simple": "tare",
+      "pos": "v.",
+      "english": [
+        "come!"
+      ],
+      "verb_forms": {
+        "imperative": "tárɛ!"
+      },
+      "usage_examples": [],
+      "categories": [
+        "imperative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 211
+    },
+    {
+      "headword": "tarhád˘",
+      "headword_simple": "tarhad",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2397",
+        "§4696d",
+        "§2462"
+      ],
+      "english": [
+        "sandal",
+        "sole"
+      ],
+      "object_form": "-ádk(i)˘, -átk(i)˘, -átt(i)˘, -ki˘, -ti˘",
+      "plural_form": "-ádi˘",
+      "etymology": "[?cp. طرّاق sole (AZN s.v. tǎraka); §2397]",
+      "arabic_translation": "sole",
+      "arabic_script": "طرّاق",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 211
+    },
+    {
+      "headword": "tárid˘",
+      "headword_simple": "tarid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1359",
+        "§2462"
+      ],
+      "english": [
+        "parcel"
+      ],
+      "object_form": "tarídk(i)˘, -ítk(i)˘, -ítt(i)˘, -ki˘, -ti˘",
+      "plural_form": "tár(i)di˘",
+      "etymology": "[< طرد id. §1359]",
+      "arabic_translation": "parcel",
+      "arabic_script": "طرد",
+      "categories": [
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 211
+    },
+    {
+      "headword": "tárif˘",
+      "headword_simple": "tarif",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1359",
+        "§586"
+      ],
+      "english": [
+        "thick rope",
+        "cable"
+      ],
+      "object_form": "tarífk(i)˘, -ki˘",
+      "plural_form": "tár(i)fi˘",
+      "verb_forms": {
+        "present": "tár- or tér-"
+      },
+      "usage_examples": [],
+      "etymology": "[< Eg. Ar. طرف id. §1359]",
+      "arabic_translation": "rope",
+      "arabic_script": "طرف",
+      "categories": [
+        "materials",
+        "maritime"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 211
+    },
+    {
+      "headword": "tarkíñ",
+      "headword_simple": "tarkin",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c",
+        "§2304"
+      ],
+      "english": [
+        "a very small fish appearing in great numbers just before the rising of the Nile",
+        "salt sauce and paste made of the tarkíñ fish"
+      ],
+      "object_form": "-íñig(i)˘, -gi˘",
+      "plural_form": "-íñi˘",
+      "categories": [
+        "fauna",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 211
+    },
+    {
+      "headword": "tartíb˘",
+      "headword_simple": "tartib",
+      "pos": "n.",
+      "english": [
+        "arrangement",
+        "disposition",
+        "order"
+      ],
+      "object_form": "-íbk(i)˘, -ípk(i)˘, -ki˘",
+      "plural_form": "-íbi˘",
+      "etymology": "[< ترتيب id.]",
+      "arabic_translation": "arrangement",
+      "arabic_script": "ترتيب",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 211
+    },
+    {
+      "headword": "tátt(i)˘",
+      "headword_simple": "tatti",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1049",
+        "§716",
+        "§2139",
+        "§2412",
+        "§614",
+        "§850",
+        "§5924a",
+        "§852"
+      ],
+      "english": [
+        "watch",
+        "spell of duty"
+      ],
+      "object_form": "-tig˘",
+      "plural_form": "-tinč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "álin˘tátti˘halás-taran˘",
+          "english": "Ali's turn of duty is ended."
+        },
+        {
+          "nubian": "tén˘tátti˘dūrōskon˘",
+          "english": "his time on duty is ended."
+        },
+        {
+          "nubian": "féğin˘tátti˘fεğín-túrtōn˘dúhur˘mónkon˘",
+          "english": "the forenoon watch is from day-break till noon; mónkon˘ used predicatively."
+        },
+        {
+          "nubian": "dúhurn˘tátti˘dvhúrrōtōn˘šārem˘móŋkon˘",
+          "english": "the (after)noon watch is from noon till dusk."
+        },
+        {
+          "nubian": "úgūn˘tátti˘šārertōn˘uguntórtim˘móŋkon˘",
+          "english": "the night-watch is from dusk till midnight."
+        }
+      ],
+      "etymology": "[< *tátt(i)˘ (§1049) < *tádk(i)˘ (§716) obj. of tád˘ (*coming, *time when now postp.) when stereotyped as nominal stem §2139]. [> Sudan Ar. تّق id. (HSA s.v. water-wheel) §2412]",
+      "arabic_translation": "watch (Sudan Arabic)",
+      "arabic_script": "تَّق",
+      "categories": [
+        "time",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 211
+    },
+    {
+      "headword": "tattúr",
+      "headword_simple": "tattur",
+      "pos": "n.",
+      "english": [
+        "colocynth",
+        "bitter apple",
+        "Citrullus colocynthis"
+      ],
+      "verb_forms": {
+        "present": "tattúr"
+      },
+      "usage_examples": [],
+      "categories": [
+        "Plants",
+        "Nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tattúr",
+      "headword_simple": "tattur",
+      "pos": "n.",
+      "english": [
+        "colocynth",
+        "bitter apple",
+        "Citrullus colocynthis, Schrad."
+      ],
+      "object_form": "-úrk(ı)˘, -ki˘",
+      "plural_form": "-úrι˘",
+      "verb_forms": {
+        "present": "tattúr"
+      },
+      "usage_examples": [],
+      "categories": [
+        "Botany",
+        "Nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tattúr",
+      "headword_simple": "tattur",
+      "pos": "n.",
+      "english": [
+        "colocynth",
+        "bitter apple",
+        "Citrullus colocynthis"
+      ],
+      "object_form": "-úrk(ı)˘, -ki˘",
+      "plural_form": "-úrι˘",
+      "verb_forms": {
+        "present": "tattúr"
+      },
+      "usage_examples": [],
+      "categories": [
+        "Nature",
+        "Botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tattúr",
+      "headword_simple": "tattur",
+      "pos": "n.",
+      "english": [
+        "colocynth",
+        "bitter apple",
+        "Citrullus colocynthis"
+      ],
+      "object_form": "-úrk(ı)˘, -ki˘",
+      "plural_form": "-úrι˘",
+      "verb_forms": {
+        "present": "tattúr"
+      },
+      "usage_examples": [],
+      "categories": [
+        "Plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tattúr",
+      "headword_simple": "tattur",
+      "pos": "n.",
+      "english": [
+        "colocynth",
+        "bitter apple",
+        "Citrullus colocynthis"
+      ],
+      "object_form": "-úrk(ı)˘, -ki˘",
+      "plural_form": "-úrι˘",
+      "verb_forms": {
+        "present": "tattúr"
+      },
+      "usage_examples": [],
+      "categories": [
+        "Nature",
+        "Agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tattúr",
+      "headword_simple": "tattur",
+      "pos": "n.",
+      "english": [
+        "colocynth",
+        "bitter apple",
+        "Citrullus colocynthis, Schrad."
+      ],
+      "object_form": "-úrk(ı)˘, -ki˘",
+      "plural_form": "-úrι˘",
+      "verb_forms": {
+        "present": "tattúr"
+      },
+      "usage_examples": [],
+      "categories": [
+        "Plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tattúr",
+      "headword_simple": "tattur",
+      "pos": "n.",
+      "english": [
+        "colocynth",
+        "bitter apple",
+        "Citrullus colocynthis, Schrad."
+      ],
+      "object_form": "-úrk(ı)˘, -ki˘",
+      "plural_form": "-úrι˘",
+      "verb_forms": {
+        "present": "tattúr"
+      },
+      "usage_examples": [],
+      "categories": [
+        "Plants",
+        "Nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tattúr",
+      "headword_simple": "tattur",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b"
+      ],
+      "english": [
+        "colocynth",
+        "bitter apple",
+        "Citrullus colocynthis, Schrad."
+      ],
+      "object_form": "-úrk(ı)˘, -ki˘",
+      "plural_form": "-úrι˘",
+      "usage_examples": [],
+      "etymology": "contains úr˘ id.",
+      "categories": [
+        "Plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "táu",
+      "headword_simple": "tau",
+      "pos": "v.",
+      "english": [
+        "come and do"
+      ],
+      "usage_examples": [],
+      "etymology": "< ta-áu",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "táwwa˘",
+      "headword_simple": "tawwa",
+      "pos": "n.",
+      "english": [
+        "frying-pan"
+      ],
+      "object_form": "-wag˘",
+      "plural_form": "-wanč(ı)˘",
+      "usage_examples": [],
+      "etymology": "< طوَّة id.",
+      "arabic_translation": "طوّة",
+      "arabic_script": "طوَّة",
+      "categories": [
+        "Kitchenware",
+        "Cooking"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tawwagεd˘-áu",
+      "headword_simple": "tawwaged-au",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4127"
+      ],
+      "english": [
+        "cook in the frying-pan",
+        "fry"
+      ],
+      "usage_examples": [],
+      "etymology": "lit. with s.v. -εd˘",
+      "categories": [
+        "Cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tawwagεd˘áu-děn",
+      "headword_simple": "tawwagedau-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4000",
+        "§707"
+      ],
+      "english": [
+        "after frying give (to the speaker)",
+        "fry for (the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúmbut˘tawwagεd˘áudēn˘",
+          "english": "fry me some eggs."
+        }
+      ],
+      "categories": [
+        "Cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tawwagεd˘áu-tır",
+      "headword_simple": "tawwagedau-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4000"
+      ],
+      "english": [
+        "after frying give (to other than the speaker)",
+        "fry for (other than the speaker)"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tawwášı",
+      "headword_simple": "tawwasi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1385"
+      ],
+      "english": [
+        "eunuch"
+      ],
+      "object_form": "-šıg˘",
+      "plural_form": "-šınč(ı)˘",
+      "usage_examples": [],
+      "etymology": "< طواشي id.",
+      "arabic_translation": "طواشي",
+      "arabic_script": "طواشي",
+      "categories": [
+        "People",
+        "Historical"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tàbbáh",
+      "headword_simple": "tabbah",
+      "pos": "n.",
+      "english": [
+        "cook"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Occupations"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tág",
+      "headword_simple": "tag",
+      "pos": "v.",
+      "english": [
+        "get covered"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tágır",
+      "headword_simple": "tagir",
+      "pos": "v.",
+      "english": [
+        "cover"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tảlábé",
+      "headword_simple": "talabe",
+      "pos": "v.t.",
+      "english": [
+        "demand"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tảl(l)ảgráf",
+      "headword_simple": "tallagraf",
+      "pos": "n.",
+      "english": [
+        "telegraph"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Technology",
+        "Communication"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tảmẩm",
+      "headword_simple": "tamam",
+      "pos": "n.",
+      "english": [
+        "completion"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tảráf",
+      "headword_simple": "taraf",
+      "pos": "n.",
+      "english": [
+        "edge"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Physical terms"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tảrıf",
+      "headword_simple": "tarif",
+      "pos": "n.",
+      "english": [
+        "thick rope"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "tàrtíb",
+      "headword_simple": "tartib",
+      "pos": "n.",
+      "english": [
+        "arrangement"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "˘té?",
+      "headword_simple": "te",
+      "pos": "deictic interrogative",
+      "grammar_refs": [
+        "§4247",
+        "§5808-16",
+        "§960"
+      ],
+      "english": [
+        "is it...?",
+        "is that...?",
+        "are (they)...?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tér˘té?",
+          "english": "is it (s)he? (is that it?)."
+        },
+        {
+          "nubian": "X. ín˘té?",
+          "english": "is this (s)he (it)?"
+        },
+        {
+          "nubian": "Y. ėjjo, ín-tànnan˘",
+          "english": "yes, it is, lit. yes, it's this."
+        },
+        {
+          "nubian": "mán˘ní˘té?",
+          "english": "who's that (over there)?"
+        },
+        {
+          "nubian": "ér˘ní˘té?",
+          "english": "who are you?"
+        },
+        {
+          "nubian": "ír˘nígu˘té?",
+          "english": "who are you (pl.)?"
+        },
+        {
+          "nubian": "tír˘nígu˘té?",
+          "english": "who are they?"
+        },
+        {
+          "nubian": "íngu˘nígu˘té?",
+          "english": "who are these?"
+        },
+        {
+          "nubian": "ín˘nín˘hánu˘té?",
+          "english": "whose donkey is this?"
+        },
+        {
+          "nubian": "tér˘ısáı˘té?",
+          "english": "which is (s)he (it)?"
+        },
+        {
+          "nubian": "jóm˘mıŋkóttēr˘té?",
+          "english": "how many days is it?"
+        },
+        {
+          "nubian": "támugıd˘halás˘té?",
+          "english": "is the war finished?, lit. the war is it finished?"
+        },
+        {
+          "nubian": "ín˘éndı˘té?",
+          "english": "is this (that) yours?"
+        }
+      ],
+      "etymology": "< ˘tér?",
+      "categories": [
+        "Grammar",
+        "Interrogatives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "-tε˘...?",
+      "headword_simple": "te",
+      "pos": "interrogative particle",
+      "grammar_refs": [
+        "§4276",
+        "§5850"
+      ],
+      "english": [
+        "is it that...?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "εr˘máktảbír-tε˘dólın?",
+          "english": "do you want him (her, it, them) in (at) the office?, lit. is it in the office (that) you want (him, etc.)?"
+        },
+        {
+          "nubian": "ér˘élgón-te˘nálın?",
+          "english": "do you still see him (her, it, them)?, lit. is it still that you see?"
+        }
+      ],
+      "etymology": "[enclitic form of ˘té?]",
+      "categories": [
+        "Grammar",
+        "Particles"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 211
+    },
+    {
+      "headword": "-tɛ...?",
+      "headword_simple": "-te",
+      "pos": "particle",
+      "english": [
+        "is...?",
+        "are...?"
+      ],
+      "verb_forms": {
+        "present": "used as sign of predication"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ír˘élgón-te˘nállu?",
+          "english": "do you (pl.) still see him (her, it, them)?"
+        },
+        {
+          "nubian": "ólgón-te˘kállan?",
+          "english": "do they still eat (it)?"
+        },
+        {
+          "nubian": "énn-ur˘ólgón-t˘óddın?",
+          "english": "does your head still ache?"
+        },
+        {
+          "nubian": "ékkéne-te˘dóllın?",
+          "english": "do you (does (s)he) want him (her, it, them) now?"
+        },
+        {
+          "nubian": "ter˘bursūdāndo˘kırāgen˘jómgn-tɛ nógın?",
+          "english": "is it on Sunday that (s)he (it) goes to Port Sudan?"
+        },
+        {
+          "nubian": "íng˘índo-t˘úskuddı˘wálla˘mánd˘óğiri?",
+          "english": "shall I put this here or carry it over there?"
+        },
+        {
+          "nubian": "íngugon-t˘árgonon˘ándandé?",
+          "english": "and these?, do they go with us?"
+        },
+        {
+          "nubian": "ní-tɛ˘mám˘bódıl?",
+          "english": "who’s that (over there) running?"
+        },
+        {
+          "nubian": "nígu-tɛ˘mám˘bódıli?",
+          "english": "who are those (over there) running?"
+        },
+        {
+          "nubian": "ısáı-tɛ˘dúl?",
+          "english": "which is the greater? (greatest?)"
+        },
+        {
+          "nubian": "ní-tɛ˘nobátšın?",
+          "english": "who is the man on duty?"
+        }
+      ],
+      "categories": [
+        "grammar",
+        "interrogative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 211
+    },
+    {
+      "headword": "tḗb",
+      "headword_simple": "teeb",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3868-71",
+        "5639-43"
+      ],
+      "english": [
+        "stand",
+        "stand still",
+        "stop",
+        "remain",
+        "stay",
+        "wait",
+        "be in a situation",
+        "be continuously",
+        "keep",
+        "remain (over)",
+        "be left",
+        "be",
+        "exist"
+      ],
+      "verb_forms": {
+        "present": "âı˘tḗb(l)ri; root: tépk- or téps- (past/perf.) or -su- (subj.) [subj. past âı˘tḗbsı (˘tḗpsı, -su˘)]"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ékken˘ólgow˘wıččír-rēd˘dólım˘bád-ket˘tekkól˘butébın˘",
+          "english": "(s)he now still needs a stick, later on (s)he will stand by himself (herself)."
+        },
+        {
+          "nubian": "urunárro˘tḗbran˘",
+          "english": "they stand on the river-bank."
+        },
+        {
+          "nubian": "âı˘wírığut˘tḗb'rı˘",
+          "english": "I am naked (lit. I stand naked)."
+        },
+        {
+          "nubian": "kúb˘éssır˘tébın˘",
+          "english": "the boat is (i.e. floats) in the water."
+        },
+        {
+          "nubian": "sā˘tébın˘",
+          "english": "the watch (clock) has stopped (is not going), lit.... stands (still)."
+        },
+        {
+          "nubian": "áru˘tēbóskó˘",
+          "english": "the rain has ceased."
+        },
+        {
+          "nubian": "bābúr˘índo˘tēpkómunun˘",
+          "english": "the steamer (train) didn't stop here."
+        },
+        {
+          "nubian": "dagíg˘árıt˘tēpkoran˘",
+          "english": "they (have) waited (stayed) twenty minutes."
+        },
+        {
+          "nubian": "másıl˘tépkım˘bērákkı˘másıl˘tóğım˘ fānúskı˘sókkeri˘",
+          "english": "if the sun has not set (lit. remains) I'll take the flag, if it has set (lit. enters) I'll take the lantern."
+        },
+        {
+          "nubian": "álı˘tés˘šámag˘gáññıná˘wála˘tébın?",
+          "english": "does عáli shave his beard or let it grow?, lit.... or does it remain?"
+        },
+        {
+          "nubian": "élgon˘ún˘ówwıkırı˘tébın˘",
+          "english": "there are still about two months left."
+        }
+      ],
+      "etymology": "[RSN, § 129] — used indifferently of animate or inanimate objects",
+      "arabic_translation": "يَقِف / يَبْقَى",
+      "arabic_script": "وقف",
+      "ipa": "/teːb/",
+      "categories": [
+        "existence",
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 211
+    }
+  ]
+}

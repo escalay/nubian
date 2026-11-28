@@ -1,0 +1,722 @@
+{
+  "page_number": 53,
+  "total_entries": 27,
+  "entries": [
+    {
+      "headword": "bír˘",
+      "headword_simple": "bir",
+      "pos": "n.",
+      "grammar_refs": [
+        "§129",
+        "§4497"
+      ],
+      "english": [
+        "bracelet, worn by women and girls, and by boys at circumcision"
+      ],
+      "object_form": "bírk(i)˘, -ki˘",
+      "plural_form": "bírı˘",
+      "etymology": "[RSN, §129; ?contains í-r˘ on the hand(s) §4497]",
+      "arabic_translation": "سوار",
+      "ipa": "/bir/",
+      "categories": [
+        "clothing",
+        "jewelry"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 53
+    },
+    {
+      "headword": "bír˘",
+      "headword_simple": "bir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4497",
+        "§551",
+        "§2200ff.",
+        "§2256ff.",
+        "§4198",
+        "§5634-5",
+        "§3890ff.",
+        "§3931β",
+        "§4647",
+        "§4022",
+        "§4027",
+        "§4036",
+        "§4041",
+        "§4048ff.",
+        "§4060ff.",
+        "§3877",
+        "§4093"
+      ],
+      "english": [
+        "transport",
+        "carry",
+        "move"
+      ],
+      "verb_forms": {
+        "present": "ai˘bírrı˘, er˘bírin˘ (-rı˘, -rín˘); fut. ai˘bibírrı˘ (bub-); perf. ai˘bírkori˘. part. pres. bírıl (one) that transports, etc., transporter, etc., transporting, etc. part. past bírel (on) that transported, etc., transporter, etc., transporting, etc."
+      },
+      "etymology": "[?contains í-r˘ on the hand(s) §4497]",
+      "arabic_translation": "نقل، حمل",
+      "ipa": "/bir/",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 53
+    },
+    {
+      "headword": "†bíra˘",
+      "headword_simple": "bira",
+      "pos": "n.",
+      "english": [
+        "(European) beer"
+      ],
+      "object_form": "-rag˘, -gi˘",
+      "etymology": "[بيرة < It. birra id.]",
+      "arabic_translation": "بيرة",
+      "arabic_script": "بيرة",
+      "ipa": "/'bi.ra/",
+      "categories": [
+        "drinks"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 53
+    },
+    {
+      "headword": "bitán˘",
+      "headword_simple": "bitan",
+      "pos": "n.",
+      "grammar_refs": [
+        "§956d"
+      ],
+      "english": [
+        "child (of any age)",
+        "offspring",
+        "male child",
+        "son",
+        "boy",
+        "young (of animals)",
+        "fruit (of plants)"
+      ],
+      "arabic_translation": "ولد، ثمرة",
+      "arabic_script": "ولد",
+      "ipa": "/bi'tan/",
+      "categories": [
+        "people",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 53
+    },
+    {
+      "headword": "bitán",
+      "headword_simple": "bitan",
+      "grammar_refs": [
+        "§4696b",
+        "§2145"
+      ],
+      "english": [
+        "seed",
+        "child",
+        "fruit"
+      ],
+      "object_form": "-áng(ı)˘, -gi˘",
+      "plural_form": "-ánı˘",
+      "verb_forms": {
+        "present": "bitánup"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tím˘bitám˘búrun˘",
+          "english": "their child is a girl."
+        },
+        {
+          "nubian": "ter˘ám˘bitánun˘",
+          "english": "he is my (our) son."
+        },
+        {
+          "nubian": "búru˘táwangal˘bitánı˘nogóskoran˘",
+          "english": "when the girls came the boys went away"
+        },
+        {
+          "nubian": "káñ˘bitán",
+          "english": "colt, foal"
+        },
+        {
+          "nubian": "ğówwım˘bitán",
+          "english": "fruit (seed) of tree."
+        },
+        {
+          "nubian": "káuırtε˘arán˘bitångı˘kálın˘",
+          "english": "the bird eats the seeds of the mustard-tree."
+        },
+        {
+          "nubian": "koín˘bitángı˘kállan˘",
+          "english": "they eat the fruit of Zizyphus spina-christi."
+        }
+      ],
+      "arabic_translation": "بذرة، ابن",
+      "arabic_script": "بطان",
+      "categories": [
+        "Nature",
+        "Family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 53
+    },
+    {
+      "headword": "bitám-buru",
+      "headword_simple": "bitam-buru",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1532",
+        "§2363"
+      ],
+      "english": [
+        "son's daughter",
+        "grand-daughter"
+      ],
+      "verb_forms": {
+        "present": "bitám-burun"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tím˘bitámburun˘",
+          "english": "she is their grand-daughter."
+        }
+      ],
+      "categories": [
+        "Family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 53
+    },
+    {
+      "headword": "bitān-tőd",
+      "headword_simple": "bitaan-töd",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2366"
+      ],
+      "english": [
+        "son's son",
+        "grandson"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘ám˘bitāntődun˘",
+          "english": "this is my (our) son's son."
+        }
+      ],
+      "categories": [
+        "Family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 53
+    },
+    {
+      "headword": "bitán-tod",
+      "headword_simple": "bitan-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2369d"
+      ],
+      "english": [
+        "male child",
+        "little boy"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘ám˘bitántodun˘",
+          "english": "this is my (our) little boy."
+        }
+      ],
+      "categories": [
+        "People",
+        "Family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 53
+    },
+    {
+      "headword": "bitán-kō-",
+      "headword_simple": "bitan-ko-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4115"
+      ],
+      "english": [
+        "bear fruit",
+        "be fructiferous"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘ğówwı˘bitángı˘kőn˘",
+          "english": "this tree has fruit (on it)."
+        },
+        {
+          "nubian": "ín˘ğówwı˘bitánkōn˘",
+          "english": "this tree has fruit (is fructiferous)"
+        }
+      ],
+      "categories": [
+        "Nature",
+        "Agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 53
+    },
+    {
+      "headword": "bı-",
+      "headword_simple": "bi-",
+      "pos": "prefix",
+      "grammar_refs": [
+        "§§2966ff."
+      ],
+      "english": [
+        "prefix forming future tense"
+      ],
+      "categories": [
+        "Grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 53
+    },
+    {
+      "headword": "bíblığ",
+      "headword_simple": "biblig",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d",
+        "§2275"
+      ],
+      "english": [
+        "thick ear-ring of solid gold or silver"
+      ],
+      "verb_forms": {
+        "present": "bíblığın"
+      },
+      "usage_examples": [],
+      "categories": [
+        "Jewelry",
+        "Clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 53
+    },
+    {
+      "headword": "bíčč(ı)",
+      "headword_simple": "bicci",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§200"
+      ],
+      "english": [
+        "wake",
+        "wake up",
+        "be awake"
+      ],
+      "verb_forms": {
+        "present": "aī˘bíččıri, er˘bíččın (-čī˘, -čí˘). future: aī˘bıbíččıri (bub-). perfect: aī˘bíččıgori (N. -ıko-, -ıho-)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "aī˘bíččıri",
+          "english": "I wake up"
+        },
+        {
+          "nubian": "aī˘bíččıgori",
+          "english": "I woke up (perfect)"
+        }
+      ],
+      "etymology": "[cp. ON. nikr id. GNT, s.v.; RSN, §200]",
+      "categories": [
+        "Daily Life",
+        "Verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 53
+    },
+    {
+      "headword": "bíččar˘",
+      "headword_simple": "biccar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff."
+      ],
+      "english": [
+        "waking",
+        "awakening"
+      ],
+      "verb_forms": {
+        "participle": "-čár˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bíččíd˘",
+      "headword_simple": "biccid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff."
+      ],
+      "english": [
+        "waking",
+        "awakening"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bíčč-ág-",
+      "headword_simple": "bicc-ag-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§ 3747ε'",
+        "3875"
+      ],
+      "english": [
+        "be awake"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bíčči-bŭ-",
+      "headword_simple": "bicci-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931α"
+      ],
+      "english": [
+        "be awake"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bíččıg-ır",
+      "headword_simple": "biccig-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3682"
+      ],
+      "english": [
+        "cause or allow to wake",
+        "wake",
+        "rouse"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bíčči-nál",
+      "headword_simple": "bicci-nal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3747ε'"
+      ],
+      "english": [
+        "see on waking"
+      ],
+      "categories": [
+        "perception"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bıdá",
+      "headword_simple": "bida",
+      "pos": "v.i.",
+      "english": [
+        "come"
+      ],
+      "verb_forms": {
+        "present": "āı˘bıdárı˘, er˘bıdán˘ (-dá-, -dá- )-dá-, -dá- ) (-dâ˘, -dá˘); fut. âı˘bıbıdárı˘ (bub-); perf. âı˘bıdágori˘ (N. -áko-, -áho-). imperat. bída!, pl. bıdáwe! (bıdáwɛ!). subj. past âı˘bıdásı˘ (-su˘)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "âıgonõ˘bída",
+          "english": "come with me"
+        },
+        {
+          "nubian": "áru˘bıdágó",
+          "english": "the rain came (has come)"
+        },
+        {
+          "nubian": "ıškártınčı˘bıdágoran˘",
+          "english": "the guests came (have come)"
+        }
+      ],
+      "etymology": "[with -dá cp. dá- be going along]",
+      "arabic_translation": "جاء",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bígıd˘",
+      "headword_simple": "bigid",
+      "pos": "n.",
+      "english": [
+        "trap",
+        "snare",
+        "noose"
+      ],
+      "object_form": "bígıdk(ı)˘, -ítk(ı)˘, -ítt(ı)˘; -ki- , -ti-",
+      "plural_form": "bíg(ı)dı˘",
+      "arabic_translation": "فخ",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bılañ˘",
+      "headword_simple": "bilan",
+      "pos": "n.",
+      "english": [
+        "rag"
+      ],
+      "object_form": "bıláñg(ı)˘, -gi˘",
+      "plural_form": "bílañı˘",
+      "etymology": "[? < بَلِيَ attrition, wear and tear + -ñ dim. § 2304]",
+      "arabic_translation": "رقعة / خرقة",
+      "arabic_script": "بلي",
+      "categories": [
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bılínč(ı)",
+      "headword_simple": "bilinci",
+      "pos": "v.i.",
+      "english": [
+        "flash continually or continuously",
+        "glitter",
+        "sparkle",
+        "gleam",
+        "shine",
+        "be bright",
+        "be brilliant"
+      ],
+      "verb_forms": {
+        "present": "ter˘bılínčın˘ (-čĩ˘, -čí˘), tır˘bılínčıran˘ (-rā˘, -rá˘); perf. ter˘bılínčígon˘ (N. -ıko-, -ıho-; -gõ˘, -gó˘)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "nóbrɛ˘masíllo˘bılínčın˘",
+          "english": "the gold glitters in the sun"
+        },
+        {
+          "nubian": "wíssı˘bılínčın˘",
+          "english": "the star glitters (...stars glitter § 4696d)"
+        },
+        {
+          "nubian": "másıl˘bılínčın˘",
+          "english": "the sun shines"
+        },
+        {
+          "nubian": "unáttı˘bılínčın˘",
+          "english": "the moon shines"
+        },
+        {
+          "nubian": "íg˘bılínčın˘",
+          "english": "the fire (light) shines (flashes)"
+        },
+        {
+          "nubian": "búru˘tónğılun, bılínčın˘",
+          "english": "the girl is beautiful, she is brilliant"
+        },
+        {
+          "nubian": "élım˘míssı˘bılínčıgó",
+          "english": "the crocodile's eye (eyes § 4696a) glittered"
+        }
+      ],
+      "etymology": "[ < √bılín- flash (§ 4499) + -č intensive (§ 4502) much § 2864]",
+      "categories": [
+        "visual"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bíllɛ˘",
+      "headword_simple": "bille",
+      "pos": "n.",
+      "english": [
+        "onion"
+      ],
+      "object_form": "-lɛg˘",
+      "plural_form": "bíllénč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "bíllɛg˘ɛwírran˘",
+          "english": "they grow onions"
+        },
+        {
+          "nubian": "bíllen˘ırísı˘",
+          "english": "the smell of the onion(s)"
+        }
+      ],
+      "arabic_translation": "بصل",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bíllɛ-kıññ(ı)˘",
+      "headword_simple": "bille-kinni",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2536-7"
+      ],
+      "english": [
+        "devoid of onions"
+      ],
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bíllen-ırís-kıññ(ı)˘",
+      "headword_simple": "billen-iris-kinni",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§ 2538"
+      ],
+      "english": [
+        "devoid of the smell of the onion"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kándı˘bíllenırískıññı-wēd˘dóllı˘",
+          "english": "I want a knife that does not smell of onions"
+        }
+      ],
+      "categories": [
+        "sensory"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bíllɛ-kırı˘",
+      "headword_simple": "bille-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§ 2539"
+      ],
+      "english": [
+        "resembling the onion"
+      ],
+      "categories": [
+        "visual"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    },
+    {
+      "headword": "bill(ı)",
+      "headword_simple": "billi",
+      "pos": "v.t.",
+      "english": [
+        "pick",
+        "pick apart",
+        "pick to pieces",
+        "tease",
+        "tease out"
+      ],
+      "verb_forms": {
+        "present": "āı˘bíllırı˘, er˘bíllın˘ (-lí˘, -lí˘); perf. āı˘bíllıgorı˘ (N. -ıko-, -ıho-)."
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 53
+    }
+  ]
+}

@@ -1,0 +1,901 @@
+{
+  "page_number": 147,
+  "total_entries": 34,
+  "entries": [
+    {
+      "headword": "šāi˘kubāia˘",
+      "headword_simple": "šāikubāia",
+      "english": [
+        "glass of tea",
+        "cup of tea"
+      ],
+      "compounds": [
+        {
+          "form": "kubāia˘šāind(i)˘",
+          "meaning": "cup of tea"
+        }
+      ],
+      "categories": [
+        "dining",
+        "drinks"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 147
+    },
+    {
+      "headword": "kúbe˘",
+      "headword_simple": "kube",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4553",
+        "§2234β",
+        "§1597",
+        "§4968",
+        "§5858-60"
+      ],
+      "english": [
+        "earthenware jar of the largest size",
+        "large jar"
+      ],
+      "object_form": "-bɛg˘",
+      "plural_form": "kubénč(i)˘, kúbenč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "kúbe˘mállen˘dógor˘dúlun˘",
+          "english": "the kúbe˘ is the largest (jar) of all."
+        },
+        {
+          "nubian": "kúbe˘dúlun, béntigon˘fugonn˘íller˘",
+          "english": "the kúbe˘ is large, it’s for dates and corn."
+        }
+      ],
+      "etymology": "[< √kúb- *vessel (§4553)+-ε of n. ess.; cp. Amh. id.; RSN §§ 129, 200 s.v. gubē; § 2234β]",
+      "categories": [
+        "household",
+        "containers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 147
+    },
+    {
+      "headword": "kúbri˘",
+      "headword_simple": "kubri",
+      "pos": "n.",
+      "english": [
+        "bridge"
+      ],
+      "object_form": "-rīg˘",
+      "plural_form": "-rinč(i)˘",
+      "usage_examples": [],
+      "arabic_script": "كُبْرِي",
+      "categories": [
+        "infrastructure"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 147
+    },
+    {
+      "headword": "kuččέg",
+      "headword_simple": "kuččeg",
+      "pos": "v.t.",
+      "english": [
+        "ride"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 147
+    },
+    {
+      "headword": "kúdde",
+      "headword_simple": "kudde",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§2870ff.",
+        "§1966",
+        "§§2200ff.",
+        "§2210",
+        "§§2256ff.",
+        "§2263"
+      ],
+      "english": [
+        "be clear",
+        "be transparent",
+        "be unclouded"
+      ],
+      "verb_forms": {
+        "present": "ter˘kúdden˘ (-dēn˘, -dén˘); part. pres. kúddel˘ (one) that is clear, etc., clear, transparent, unclouded. ólgon˘séma˘kúddélun˘ the sky is still clear. kúdderar˘ (-rār˘; §§ 2200ff., 2210) and kudderíd˘ (§§ 2256ff., 2263) n. clearness, etc. séman˘kudderíd˘ the clearness of the sky. kúdde-bū- (§ 3931α) v.i. stat. be in a clear (etc.) state or condition. éssi˘kúddebūn˘ the water is clear. kúddeg-ir (N. -ɛkır, -ɛhır; §§ 1532; 3679) v.t. caus. cause or allow to be clear, etc., render clear, etc., clarify."
+      },
+      "categories": [
+        "quality",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 147
+    },
+    {
+      "headword": "kúdde",
+      "headword_simple": "kudde",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§2870ff."
+      ],
+      "english": [
+        "get (partly or quite) burnt",
+        "get scorched"
+      ],
+      "verb_forms": {
+        "present": "āi˘kúdderi˘; perf. āi˘kúddegori˘ (N. -ɛko-, -ɛho-)."
+      },
+      "categories": [
+        "actions",
+        "fire"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 147
+    },
+    {
+      "headword": "kúddeg-ir-",
+      "headword_simple": "kuddegir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§1532",
+        "§3679"
+      ],
+      "english": [
+        "cause or allow to get burnt",
+        "burn",
+        "scorch"
+      ],
+      "verb_forms": {
+        "present": "āi˘kúddegiddi˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ér˘ǧawápki˘mín˘āukon? kuddegírkori˘",
+          "english": "what (míně lit. how) have you done with (about) the letter? — I (have) burnt it."
+        },
+        {
+          "nubian": "āi˘án˘sárbek˘kuddegírkori˘",
+          "english": "I (have) burnt (scorched) my finger(s, toe(s)"
+        },
+        {
+          "nubian": "énn-íg˘íkkɛk˘kúddegir-",
+          "english": "cauterize your hand(s, arm(s)), lit. burn your hand with fire."
+        }
+      ],
+      "categories": [
+        "actions",
+        "fire"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 147
+    },
+    {
+      "headword": "kuddegıdd-ε-dól-",
+      "headword_simple": "kuddegidde-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4033"
+      ],
+      "english": [
+        "be about to burn"
+      ],
+      "verb_forms": {
+        "present": "-dºd-"
+      },
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kuddegıdd-ε-ǧú-bǔ-",
+      "headword_simple": "kuddegidde-gu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to burn"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kuddegır-ε-mắ-",
+      "headword_simple": "kuddegire-ma",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4039"
+      ],
+      "english": [
+        "become unable to burn"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "N. -εkır-, -εhır-",
+          "english": "Northern forms"
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kuddegıdd-ε-mắ-",
+      "headword_simple": "kuddegidde-ma",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4046"
+      ],
+      "english": [
+        "become unable to burn"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kuddegıdd-ε-nóg-",
+      "headword_simple": "kuddegidde-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to burn"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kuddegıdd-ε-nóg-bǔ-",
+      "headword_simple": "kuddegidde-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to burn"
+      ],
+      "verb_forms": {
+        "present": "-nóggǔ-"
+      },
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kuddegıdd-ε-tá-",
+      "headword_simple": "kuddegidde-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060ff."
+      ],
+      "english": [
+        "come to burn"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kuddegırεd-ắg-",
+      "headword_simple": "kuddegired-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having burnt"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "N. -εkır-, -εhır-",
+          "english": "Northern forms"
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kúdd(ı)˘, -di˘",
+      "headword_simple": "kuddi",
+      "pos": "n.",
+      "english": [
+        "Kudi (on map), a village near the centre of Argo Island"
+      ],
+      "object_form": "-dig˘",
+      "categories": [
+        "Geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kudé˘",
+      "headword_simple": "kude",
+      "pos": "n.",
+      "english": [
+        "enclosure (formed by wall or fence)"
+      ],
+      "object_form": "-deg˘",
+      "plural_form": "kudénč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "úrtınčıŋ˘kudé˘",
+          "english": "goats' (sheep's) enclosure"
+        }
+      ],
+      "etymology": "[R,SN, §129]",
+      "arabic_translation": "حظيرة",
+      "categories": [
+        "Agriculture",
+        "Architecture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kudrúkka˘",
+      "headword_simple": "kudrukka",
+      "pos": "n.",
+      "english": [
+        "Kudroka (on map), a village on Argo Island, south of its centre"
+      ],
+      "object_form": "-úkkag˘, -úkkág˘ (§1532)",
+      "usage_examples": [
+        {
+          "nubian": "kudrúkkar˘âi˘nógbūri˘",
+          "english": "I am on my way to K."
+        }
+      ],
+      "categories": [
+        "Geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kúff(ı)˘",
+      "headword_simple": "kuffi",
+      "pos": "n.",
+      "english": [
+        "penis"
+      ],
+      "object_form": "-fıg˘",
+      "plural_form": "-fınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "kúffın˘dílt(ı)˘",
+          "english": "pubes about penis"
+        },
+        {
+          "nubian": "kúffın˘úr",
+          "english": "glans penis"
+        },
+        {
+          "nubian": "kúffın˘úrn˘ắgın˘",
+          "english": "prepuce"
+        }
+      ],
+      "arabic_translation": "قضيب",
+      "categories": [
+        "Anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kúffı-kıññ(ı)˘",
+      "headword_simple": "kuffi-kinni",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "without a penis"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tawwắšıgol˘lótıgon˘kússagom˘mállε˘ kúffıkıññınčı˘",
+          "english": "(referencing §939; -l˘l- < -n˘l- §581)"
+        }
+      ],
+      "categories": [
+        "Anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kuffín-d(ı)˘",
+      "headword_simple": "kuffindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to the penis"
+      ],
+      "categories": [
+        "Anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kug(u)lúg˘",
+      "headword_simple": "kugulug",
+      "pos": "n.",
+      "english": [
+        "cock"
+      ],
+      "object_form": "-úgk(ı)˘, -úkk(ı)˘, -úlg(ı)˘, -kı˘, -gı˘",
+      "plural_form": "-úgı˘, -úlı˘",
+      "usage_examples": [
+        {
+          "nubian": "kugulúŋ˘dalál˘",
+          "english": "cock's wattle"
+        }
+      ],
+      "etymology": "[onom. §2154]",
+      "arabic_translation": "ديك",
+      "categories": [
+        "Animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kugundắra˘",
+      "headword_simple": "kugundara",
+      "pos": "n.",
+      "english": [
+        "beetle",
+        "with collective sg."
+      ],
+      "object_form": "-rag˘",
+      "plural_form": "-ranč(ı)˘",
+      "etymology": "[< √kugun- *bend(s) (§4555) + -dắ be present + gerundial -r (§§3548-56) + -a˘ say (§2178), so (from its bent legs) *what says 'there are bends', i.e. *what exhibits bends]",
+      "arabic_translation": "خنفساء",
+      "categories": [
+        "Insects"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kugúnd(ı)˘",
+      "headword_simple": "kugundi",
+      "pos": "n.",
+      "english": [
+        "elbow",
+        "with collective sg."
+      ],
+      "object_form": "-dıg˘",
+      "plural_form": "-dınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘kugúnd(ı)˘ (ίŋ-k-)",
+          "english": "elbow(s)"
+        },
+        {
+          "nubian": "óssıŋ˘kugúnd(ı)˘",
+          "english": "ankle(s)"
+        }
+      ],
+      "etymology": "[< *kugúnnd(ı) (§613) + √kugun- *bend (§4555) + -nd(ı)˘ appertaining to (§§2545ff.), so *what appertains to a bend, *angular part §2301]",
+      "arabic_translation": "مرفق",
+      "categories": [
+        "Anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 147
+    },
+    {
+      "headword": "kúğ",
+      "headword_simple": "kug",
+      "pos": "v.i.",
+      "english": [
+        "be incumbent"
+      ],
+      "verb_forms": {
+        "present": "ter˘kúğĭn (-ğĭn, ˘kúğĭn); perf. ter˘kúğkon (-kúčk-, -ğk-, -čk- §323; ˘kúččon §523; -kõ, -kő, -čõ, -čő)"
+      },
+      "arabic_translation": "وجب / لزِمَ",
+      "ipa": "/kud͡ʒ/",
+      "categories": [
+        "law",
+        "ethics",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 147
+    },
+    {
+      "headword": "kúğ",
+      "headword_simple": "kug",
+      "pos": "n.",
+      "english": [
+        "(bird's) crest",
+        "comb",
+        "tuft (left on otherwise shaven head)",
+        "clitoris"
+      ],
+      "verb_forms": {
+        "present": "ter˘kúğĭn (-ğĭn, ˘kúğĭn)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "sálumir˘kúğĭn",
+          "english": "it’s Sálim’s duty (Sálim ought to do it)."
+        },
+        {
+          "nubian": "ín˘áddo˘kúğĭn",
+          "english": "this is my (our) duty (I (we) ought to do this)."
+        },
+        {
+          "nubian": "ín˘éddo˘kúčkó",
+          "english": "you ought to have done this."
+        },
+        {
+          "nubian": "dén˘níddo˘kúğĭn?",
+          "english": "who ought to pay the debt?"
+        },
+        {
+          "nubian": "ğéllĭ˘téddo˘küğĭl˘málleg˘áwĭn",
+          "english": "(s)he does all the work that (s)he ought to do."
+        }
+      ],
+      "arabic_translation": "عُرْف (طائر) ؛ بظر",
+      "ipa": "/kud͡ʒ/",
+      "categories": [
+        "anatomy",
+        "birds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 147
+    },
+    {
+      "headword": "kúğ",
+      "headword_simple": "kug",
+      "pos": "n.",
+      "english": [
+        "(bird's) crest",
+        "comb",
+        "tuft (left on otherwise shaven head)",
+        "clitoris"
+      ],
+      "verb_forms": {
+        "present": "ter˘kúğĭn (-ğĭn, ˘kúğĭn)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dúmmadeṇ˘kúğ",
+          "english": "fowl’s comb."
+        },
+        {
+          "nubian": "kugulúṇ˘kúğ",
+          "english": "cock’s comb."
+        },
+        {
+          "nubian": "burúṇ˘kúğ",
+          "english": "clitoris."
+        }
+      ],
+      "arabic_translation": "عُرْف ؛ بظر",
+      "ipa": "/kud͡ʒ/",
+      "categories": [
+        "anatomy",
+        "birds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 147
+    },
+    {
+      "headword": "kúğ",
+      "headword_simple": "kug",
+      "pos": "n.",
+      "english": [
+        "(bird's) crest",
+        "comb",
+        "tuft (left on otherwise shaven head)",
+        "clitoris"
+      ],
+      "verb_forms": {
+        "present": "ter˘kúğĭn (-ğĭn, ˘kúğĭn)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dúmmadeṇ˘kúğ",
+          "english": "fowl’s comb."
+        },
+        {
+          "nubian": "kugulúṇ˘kúğ",
+          "english": "cock’s comb."
+        },
+        {
+          "nubian": "burúṇ˘kúğ",
+          "english": "clitoris."
+        }
+      ],
+      "arabic_translation": "عُرْف ؛ بظر",
+      "ipa": "/kud͡ʒ/",
+      "categories": [
+        "anatomy",
+        "birds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 147
+    },
+    {
+      "headword": "kúğ",
+      "headword_simple": "kug",
+      "pos": "n.",
+      "english": [
+        "(bird's) crest",
+        "comb",
+        "tuft (left on otherwise shaven head)",
+        "clitoris"
+      ],
+      "verb_forms": {
+        "present": "ter˘kúğĭn (-ğĭn, ˘kúğĭn)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dúmmadeṇ˘kúğ",
+          "english": "fowl’s comb."
+        },
+        {
+          "nubian": "kugulúṇ˘kúğ",
+          "english": "cock’s comb."
+        },
+        {
+          "nubian": "burúṇ˘kúğ",
+          "english": "clitoris."
+        }
+      ],
+      "arabic_translation": "عُرْف ؛ بظر",
+      "ipa": "/kud͡ʒ/",
+      "categories": [
+        "anatomy",
+        "birds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 147
+    },
+    {
+      "headword": "kúğ",
+      "headword_simple": "kug",
+      "pos": "n.",
+      "english": [
+        "(bird's) crest",
+        "comb",
+        "tuft (left on otherwise shaven head)",
+        "clitoris"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúmmadeṇ˘kúğ",
+          "english": "fowl’s comb."
+        },
+        {
+          "nubian": "kugulúṇ˘kúğ",
+          "english": "cock’s comb."
+        },
+        {
+          "nubian": "burúṇ˘kúğ",
+          "english": "clitoris."
+        }
+      ],
+      "arabic_translation": "عُرْف ؛ بظر",
+      "ipa": "/kud͡ʒ/",
+      "categories": [
+        "anatomy",
+        "birds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 147
+    },
+    {
+      "headword": "kuğ-áğ",
+      "headword_simple": "kug-ag",
+      "pos": "v.i.",
+      "english": [
+        "squat",
+        "superimposed",
+        "squat on",
+        "sit on"
+      ],
+      "verb_forms": {
+        "imperative": "kuğák!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tér˘kúrsĭṇ˘kúččĭr˘kuğágĭn",
+          "english": "(s)he (it) sits on the (a) chair."
+        },
+        {
+          "nubian": "káwirtε˘káṇ˘kúččĭr˘kuğágĭn",
+          "english": "the bird sits (birds sit §4647) on the house-top(s)."
+        }
+      ],
+      "arabic_translation": "قرفص ؛ جثم",
+      "ipa": "/kud͡ʒ.aɡ/",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 147
+    },
+    {
+      "headword": "kuğág-an",
+      "headword_simple": "kugag-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to squat on",
+        "let squat on"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bitáṇ˘áṇgarεr˘kuğág-an",
+          "english": "let the child sit on the bedstead."
+        }
+      ],
+      "arabic_translation": "اجعله يقرفص",
+      "ipa": "/kud͡ʒ.aɡ.an/",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 147
+    },
+    {
+      "headword": "kúğ-bū-",
+      "headword_simple": "kug-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a superimposed state or condition",
+        "be upon",
+        "be on",
+        "be incumbent"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "súle˘ígĭr˘kúğğūn",
+          "english": "the pot is on the fire."
+        },
+        {
+          "nubian": "ğákud˘ígĭr˘kúğğun",
+          "english": "the stew is on the fire."
+        },
+        {
+          "nubian": "X. éssĭg˘ígĭr˘kúğur",
+          "english": "set the (some) water on the fire."
+        },
+        {
+          "nubian": "Y. kúğbūn",
+          "english": "it’s on."
+        },
+        {
+          "nubian": "ín˘téddo˘kúğbūn",
+          "english": "this is incumbent on him (her)."
+        }
+      ],
+      "arabic_translation": "كان فوق ؛ وجب",
+      "ipa": "/kud͡ʒ.buː/",
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 147
+    },
+    {
+      "headword": "kúğ-būⁿ-an",
+      "headword_simple": "kug-bu-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to be upon",
+        "let be upon"
+      ],
+      "arabic_translation": "اجعله يكون على",
+      "arabic_script": "",
+      "ipa": "/kud͡ʒ.buː.an/",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 147
+    }
+  ]
+}

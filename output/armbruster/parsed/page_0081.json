@@ -1,0 +1,860 @@
+{
+  "page_number": 81,
+  "total_entries": 42,
+  "entries": [
+    {
+      "headword": "egettigir-úskur",
+      "headword_normalized": "egettigiruskur",
+      "pos": "v.t",
+      "grammar_refs": [
+        "§4141"
+      ],
+      "english": [
+        "set",
+        "near"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {
+        "ind_pres": "āl-egettigiruskúddi, er-\n   \n   egettegirúskurin (-rí, -rí)"
+      },
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    egettigir-úskur\n   </b>\n   (N. -ikír-, -ihír-; §4141)\n   <br/>\n   v.t.\n   <i>\n    set\n   </i>\n   (etc. s.v. úskur)\n   <i>\n    near\n   </i>\n   ."
+    },
+    {
+      "headword": "egétt(ɪ)",
+      "headword_normalized": "egett(ɪ)",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "sheep"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    egétt(ɪ)\n   </b>\n   <i>\n    sheep\n   </i>\n   (obj.), s.v. éged."
+    },
+    {
+      "headword": "egi",
+      "headword_normalized": "egi",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "that, in order that",
+        "say"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    egi\n   </b>\n   <i>\n    that, in order that\n   </i>\n   , s.v. -é-\n   <i>\n    say\n   </i>\n   ."
+    },
+    {
+      "headword": "égir",
+      "headword_normalized": "egir",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "ride, ride on",
+        "say"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    égir\n   </b>\n   v.t.\n   <i>\n    ride, ride on\n   </i>\n   , s.v. -é-\n   <i>\n    say\n   </i>\n   ."
+    },
+    {
+      "headword": "egékke",
+      "headword_normalized": "egekke",
+      "pos": "v.i",
+      "grammar_refs": [
+        "§§571b",
+        "§3848"
+      ],
+      "english": [
+        "lie supine, lie on the back",
+        "be on the back",
+        "id"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {
+        "ind_pres": "āl-egékkeri; perf. āl-egék-\n   \n   kegori (N. -eko-, -eho-)"
+      },
+      "usage_examples": [],
+      "etymology": "[&lt; *e-\n   \n   gérk-é (§§571b, 2039)\n   \n    be on the back\n   \n   \n   §3848]",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    egékke\n   </b>\n   v.i.\n   <i>\n    lie supine, lie on the back\n   </i>\n   [&lt; *e-\n   <br/>\n   gérk-é (§§571b, 2039)\n   <i>\n    be on the back\n   </i>\n   <br/>\n   §3848] (understood, but apparently\n   <br/>\n   being superseded by egéčče\n   <i>\n    id.\n   </i>\n   )."
+    },
+    {
+      "headword": "egékke",
+      "headword_normalized": "egekke",
+      "pos": "v.i",
+      "grammar_refs": [
+        "§3850"
+      ],
+      "english": [
+        "ascend, come up, go up",
+        "lie supine",
+        "id"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {
+        "ind_pres": "āl-egékkeri; perf. āl-egék-\n   \n   kegori (N. -eko-, -eho-)"
+      },
+      "usage_examples": [],
+      "etymology": "[a special-\n   \n   ized use of egékke\n   \n    lie supine\n   \n   §3850]",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    egékke\n   </b>\n   v.i.\n   <i>\n    ascend, come up, go up\n   </i>\n   [a special-\n   <br/>\n   ized use of egékke\n   <i>\n    lie supine\n   </i>\n   §3850]\n   <br/>\n   (understood, but apparently being super-\n   <br/>\n   seded by egéčče\n   <i>\n    id.\n   </i>\n   )."
+    },
+    {
+      "headword": "eggwú",
+      "headword_normalized": "eggwu",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "proceed after taking"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    eggwú\n   </b>\n   <i>\n    proceed after taking\n   </i>\n   , s.v. éđ."
+    },
+    {
+      "headword": "eggwáđ",
+      "headword_normalized": "eggwađ",
+      "pos": "n",
+      "grammar_refs": [
+        "§4516",
+        "§4604",
+        "§1069",
+        "§2061"
+      ],
+      "english": [
+        "umpire, peacemaker, reconciler",
+        "different",
+        "separation",
+        "bring an umpire",
+        "peacemakers came (have come) to recon-\n    \n    cile them"
+      ],
+      "object_form": "-áđk(ɪ), -átk(ɪ), -átt(ɪ) §2462,\n   \n   -ki, -ti",
+      "plural_form": "-áđi",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[&lt; √eggw-\n   \n    different\n   \n   (§4516) + √wá*d\n   \n   \n    separation\n   \n   (§4604); -á-&gt;-á- through\n   \n   stress (§1069); -đ nominal specializa-\n   \n   tion of -*đ (§2061); so *separator of\n   \n   disputants]",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    eggwáđ\n   </b>\n   n.\n   <i>\n    umpire, peacemaker, reconciler\n   </i>\n   <br/>\n   [&lt; √eggw-\n   <i>\n    different\n   </i>\n   (§4516) + √wá*d\n   <br/>\n   <i>\n    separation\n   </i>\n   (§4604); -á-&gt;-á- through\n   <br/>\n   stress (§1069); -đ nominal specializa-\n   <br/>\n   tion of -*đ (§2061); so *separator of\n   <br/>\n   disputants]."
+    },
+    {
+      "headword": "éjje",
+      "headword_normalized": "ejje",
+      "pos": "n",
+      "grammar_refs": [],
+      "english": [
+        "neck"
+      ],
+      "object_form": "-jeg",
+      "plural_form": "-jenč(ɪ)",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[RBW, s.v. é]",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    éjje\n   </b>\n   n.\n   <i>\n    neck\n   </i>\n   , = gúmur [RBW, s.v. é]."
+    },
+    {
+      "headword": "éjjo",
+      "headword_normalized": "ejjo",
+      "pos": "",
+      "grammar_refs": [
+        "§4488"
+      ],
+      "english": [
+        "yes",
+        "be",
+        "says 'yes'",
+        "don't you know?",
+        "yes, I do",
+        "don't you know?",
+        "no"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[? contains -é-\n   \n    be\n   \n   ]",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    éjjo\n   </b>\n   (éjjo, -j\n   <sup>\n    o\n   </sup>\n   v., -jv.; §4488) apocritic\n   <br/>\n   sentence-word\n   <i>\n    yes\n   </i>\n   [? contains -é-\n   <i>\n    be\n   </i>\n   ]."
+    },
+    {
+      "headword": "ékked",
+      "headword_normalized": "ekked",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "excreta",
+        "urinate, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ékked\n   </b>\n   <i>\n    excreta\n   </i>\n   , s.v. ékk(ɪ)\n   <i>\n    urinate, etc.\n   </i>"
+    },
+    {
+      "headword": "ékkene",
+      "headword_normalized": "ekkene",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "now"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ékkene\n   </b>\n   <i>\n    now\n   </i>\n   , s.v. éř."
+    },
+    {
+      "headword": "ékk(ɪ)",
+      "headword_normalized": "ekk(ɪ)",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "you"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ékk(ɪ)\n   </b>\n   <i>\n    you\n   </i>\n   (obj.), s.v. éř."
+    },
+    {
+      "headword": "ékk(ɪ)",
+      "headword_normalized": "ekk(ɪ)",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "evacuate the bladder, urinate",
+        "evacuate from the bladder",
+        "defecate",
+        "I have passed blood\n    \n    from my bladder"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {
+        "ind_pres": "āl-ékkiri; perf. āl-ékkigori\n   \n   (N. -iko-, -iho-)"
+      },
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ékk(ɪ)\n   </b>\n   (a) v.i.\n   <i>\n    evacuate the bladder, urinate\n   </i>\n   ;\n   <br/>\n   (b) v.t.\n   <i>\n    evacuate from the bladder\n   </i>\n   ; (c) v.i.\n   <br/>\n   and t.\n   <i>\n    defecate\n   </i>\n   = úss(ɪ)."
+    },
+    {
+      "headword": "ékked",
+      "headword_normalized": "ekked",
+      "pos": "n",
+      "grammar_refs": [
+        "§4696d",
+        "§2242"
+      ],
+      "english": [
+        "excreta (human and animal)",
+        "urine",
+        "faeces, dung",
+        "urine",
+        "human excreta (of one\n    \n    person)",
+        "human excreta (of more\n    \n    than one person)",
+        "goat's excreta",
+        "donkey's excreta"
+      ],
+      "object_form": "ékkéd(ɪ), -étk(ɪ), -étt(ɪ)\n   \n   (§2462), -ki, -ti",
+      "plural_form": "ékked",
+      "genitive_form": "ékkedn-v., -enn-v.c., -en-c.\n   \n   (§2472)",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[§2242β]",
+      "page_number": 81,
+      "column": 1,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ékked\n   </b>\n   n.\n   <i>\n    excreta (human and animal)\n   </i>\n   <br/>\n   (a)\n   <i>\n    urine\n   </i>\n   ; (b)\n   <i>\n    faeces, dung\n   </i>\n   . With collective\n   <br/>\n   sg. (§4696d) [§2242β]."
+    },
+    {
+      "headword": "ékkar",
+      "headword_normalized": "ekkar",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ékkar\n   </b>\n   (-kár; §§ 2200 ff.) and"
+    },
+    {
+      "headword": "ekkíð",
+      "headword_normalized": "ekkið",
+      "pos": "n",
+      "grammar_refs": [],
+      "english": [
+        "urination, defecation"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ekkíð\n   </b>\n   (§§ 2256 ff.) n.\n   <i>\n    urination, defecation.\n   </i>"
+    },
+    {
+      "headword": "ekkir-e-nóg",
+      "headword_normalized": "ekkirenog",
+      "pos": "v.i",
+      "grammar_refs": [],
+      "english": [
+        "go to evacuate the bladder, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {
+        "ind_pres": "ákkirenógri\n   \n   "
+      },
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ekkir-e-nóg\n   </b>\n   (§ 4048) v.i.\n   <i>\n    go to evacuate the bladder, etc.\n   </i>"
+    },
+    {
+      "headword": "ekkir-e-nóg-bü",
+      "headword_normalized": "ekkirenogbü",
+      "pos": "stat",
+      "grammar_refs": [],
+      "english": [
+        "be on one's way (going) to evacuate the bladder, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ekkir-e-nóg-bü\n   </b>\n   (-nóggü- § 546; § 4058) v.i. stat.\n   <i>\n    be on one's way (going) to evacuate the bladder, etc.\n   </i>"
+    },
+    {
+      "headword": "ekked-ág",
+      "headword_normalized": "ekkedag",
+      "pos": "v.i",
+      "grammar_refs": [],
+      "english": [
+        "be in the condition of having evacuated the bladder, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ekked-ág\n   </b>\n   (§§ 3877 ff.) v.i. and t.\n   <i>\n    be in the condition of having evacuated the bladder, etc.\n   </i>"
+    },
+    {
+      "headword": "ekking-ir",
+      "headword_normalized": "ekkingir",
+      "pos": "caus",
+      "grammar_refs": [],
+      "english": [
+        "cause or allow to evacuate the bladder, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ekking-ir\n   </b>\n   (‘-’; N. -ŋkir; § 3688) v.t. caus.\n   <i>\n    cause or allow to evacuate the bladder, etc.\n   </i>"
+    },
+    {
+      "headword": "él",
+      "headword_normalized": "el",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "find",
+        "obtain, get"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {
+        "ind_pres": "áelli\n   \n   ,\n   \n    erélin\n   \n   (\n   \n    éli\n   \n   ,\n   \n    éli\n   \n   ); fut.\n   \n    ábélli\n   \n   (\n   \n    b\n    \n     u\n    \n    élli\n   \n   ); perf.\n   \n    áélkori\n   \n   ",
+        "subjunctive": "past\n   \n    áélsu\n   \n   (-su)"
+      },
+      "usage_examples": [],
+      "etymology": "[cp. ON.\n   \n    eλ\n   \n   id. GNT, s.v.]",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    él\n   </b>\n   v.t. (a)\n   <i>\n    find\n   </i>\n   ; (b)\n   <i>\n    obtain, get\n   </i>\n   [cp. ON.\n   <b>\n    eλ\n   </b>\n   id. GNT, s.v.]."
+    },
+    {
+      "headword": "erdúngigélkoná",
+      "headword_normalized": "erdungigelkona",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "did you find (etc., have you found, etc.) the money?"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    erdúngigélkoná\n   </b>\n   ?\n   <i>\n    did you find (etc., have you found, etc.) the money?\n   </i>"
+    },
+    {
+      "headword": "élar",
+      "headword_normalized": "elar",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    élar\n   </b>\n   (\n   <b>\n    élár\n   </b>\n   ; §§ 2200 ff.) and"
+    },
+    {
+      "headword": "elíd",
+      "headword_normalized": "elid",
+      "pos": "n",
+      "grammar_refs": [],
+      "english": [
+        "finding, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    elíd\n   </b>\n   (§§ 2256 ff.) n.\n   <i>\n    finding, etc.\n   </i>"
+    },
+    {
+      "headword": "ténnélardúllon",
+      "headword_normalized": "tennelardullon",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ténnélardúllon\n   </b>\n   (s)he (it) is difficult to find."
+    },
+    {
+      "headword": "el-e-má",
+      "headword_normalized": "elema",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    el-e-má\n   </b>\n   (§ 4036) and"
+    },
+    {
+      "headword": "ell-e-má",
+      "headword_normalized": "ellema",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "become unable to find, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ell-e-má\n   </b>\n   (§ 4041) v.t.\n   <i>\n    become unable to find, etc.\n   </i>"
+    },
+    {
+      "headword": "él-katti",
+      "headword_normalized": "elkatti",
+      "pos": "v.p",
+      "grammar_refs": [],
+      "english": [
+        "be found, etc"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    él-katti\n   </b>\n   (§ 4093) v.p.\n   <i>\n    be found, etc.\n   </i>"
+    },
+    {
+      "headword": "terélkátimunun",
+      "headword_normalized": "terelkatimunun",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    terélkátimunun\n   </b>\n   (s)he (it) cannot (§ 5704) be found."
+    },
+    {
+      "headword": "elos-bé",
+      "headword_normalized": "elosbe",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "kill on finding"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    elos-bé\n   </b>\n   (-obbé § 521; §§ 4180-4; -osgibé, -ozgi-, -oggi- § 4185) v.t.\n   <i>\n    kill on finding.\n   </i>"
+    },
+    {
+      "headword": "áannádugelobbéróskori",
+      "headword_normalized": "aannadugelobberoskori",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "as soon as I found my enemy I killed him"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    áannádugelobbéróskori\n   </b>\n   (RN, § 167)\n   <i>\n    as soon as I found my enemy I killed him.\n   </i>"
+    },
+    {
+      "headword": "élbá",
+      "headword_normalized": "elba",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "small receptacle"
+      ],
+      "object_form": "élbág\n   \n   , -beg",
+      "plural_form": "élbánč(i)\n   \n   , -ben-",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    élbá\n   </b>\n   (-be)\n   <i>\n    small receptacle\n   </i>\n   =\n   <b>\n    ílbe\n   </b>\n   ."
+    },
+    {
+      "headword": "élbil",
+      "headword_normalized": "elbil",
+      "pos": "n",
+      "grammar_refs": [],
+      "english": [
+        "toothless rake, leveller",
+        "erbi",
+        "ebnen"
+      ],
+      "object_form": "élbilg(i)\n   \n   ",
+      "plural_form": "élbili\n   \n   ",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    élbil\n   </b>\n   n.\n   <i>\n    toothless rake, leveller\n   </i>\n   (for levelling and smoothing plots for irrigation; smaller than\n   <b>\n    wásu\n   </b>\n   ; SNK, 376\n   <sup>\n    67\n   </sup>\n   ; &gt; Sudan Ar.\n   <b>\n    البِل\n   </b>\n   id.) [§ 2279; cp.\n   <i>\n    erbi\n   </i>"
+    },
+    {
+      "headword": "élew",
+      "headword_normalized": "elew",
+      "pos": "v.t",
+      "grammar_refs": [],
+      "english": [
+        "rinse, wash out"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {
+        "ind_pres": "áéléw\n    \n     (1)\n    \n    ri\n   \n   (\n   \n    eléuri\n   \n   ),\n   \n    erélew\n   \n   (\n   \n    -wí\n   \n   ,\n   \n    -wí\n   \n   ); perf.\n   \n    áéléwkori\n   \n   ",
+        "imperat": "élew!\n   \n   ,\n   \n    éleu!"
+      },
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    élew\n   </b>\n   (\n   <b>\n    éleu\n   </b>\n   ) v.t.\n   <i>\n    rinse, wash out.\n   </i>"
+    },
+    {
+      "headword": "tíštíbeléuri",
+      "headword_normalized": "tishtibeleuri",
+      "pos": "n",
+      "grammar_refs": [],
+      "english": [
+        "I'll rinse the basin"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    tíštíbeléuri\n   </b>\n   (-b-b- &lt; -g-b- § 519)\n   <i>\n    I'll rinse the basin.\n   </i>"
+    },
+    {
+      "headword": "sahángeléuriá",
+      "headword_normalized": "sahangeleuria",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "shall (§ 5369b) I rinse the plate?"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    sahángeléuriá\n   </b>\n   ?\n   <i>\n    shall (§ 5369b) I rinse the plate?\n   </i>"
+    },
+    {
+      "headword": "ǧerdélgéléwos",
+      "headword_normalized": "ǧerdelgelewos",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "rinse out the bucket"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    ǧerdélgéléwos\n   </b>\n   <i>\n    rinse out the bucket.\n   </i>"
+    },
+    {
+      "headword": "élgon",
+      "headword_normalized": "elgon",
+      "pos": "adv",
+      "grammar_refs": [],
+      "english": [
+        "yet, still",
+        "not yet"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    élgon\n   </b>\n   (\n   <b>\n    ólgon\n   </b>\n   q.v.; -gon, -gö, -gó § 939) adv. (a)\n   <i>\n    yet, still\n   </i>\n   ; (b)\n   <i>\n    not yet\n   </i>\n   (so"
+    },
+    {
+      "headword": "لسع",
+      "headword_normalized": "لسع",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "and one finds"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    لسع\n   </b>\n   , Amh.\n   <b>\n    ገናው\n   </b>\n   ) [stereotype of\n   <b>\n    él-gon\n   </b>\n   (§ 5730) lit.\n   <i>\n    and one finds\n   </i>\n   (§ 4473);"
+    },
+    {
+      "headword": "nokkómunan, élgoníndágran",
+      "headword_normalized": "nokkomunan, elgonindagran",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "they didn't go (haven't gone), they are still here",
+        "they didn't go, and one finds they are here"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[lit.\n   \n    they didn't go, and one finds they are here\n   \n   ]",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    nokkómunan, élgoníndágran\n   </b>\n   <i>\n    they didn't go (haven't gone), they are still here\n   </i>\n   [lit.\n   <i>\n    they didn't go, and one finds they are here\n   </i>\n   ]."
+    },
+    {
+      "headword": "élgowwárrinčín",
+      "headword_normalized": "elgowwarrinchin",
+      "pos": "",
+      "grammar_refs": [],
+      "english": [
+        "they are still far off"
+      ],
+      "object_form": "",
+      "plural_form": "",
+      "genitive_form": "",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "",
+      "page_number": 81,
+      "column": 2,
+      "source_screenshot": "screenshots/page_0081.png",
+      "raw_html": "<b>\n    élgowwárrinčín\n   </b>\n   (-w-w- &lt; -n-w- § 720)\n   <i>\n    they are still far off.\n   </i>"
+    }
+  ]
+}

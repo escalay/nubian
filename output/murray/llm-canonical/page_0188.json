@@ -1,0 +1,541 @@
+{
+  "book_page_number": 140,
+  "letter_section": "O",
+  "entries": [
+    {
+      "headword": "orōf-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "orōf-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "orok-ē"
+        }
+      ],
+      "english": [
+        "be cold"
+      ],
+      "variant_forms": [
+        "orōfē-l",
+        "orokē-l",
+        "orōfē-kir",
+        "oroke-gir"
+      ],
+      "arabic_translation": "barada",
+      "arabic_script": "برد",
+      "ipa": "/oˈɾoːfeː/",
+      "simple_roman": "oroofee",
+      "categories": [
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman orōfē-l. = The water is cold."
+    },
+    {
+      "headword": "oron",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "oron"
+        }
+      ],
+      "english": [
+        "if",
+        "when"
+      ],
+      "arabic_translation": "idha",
+      "arabic_script": "إذا",
+      "ipa": "/ˈoɾon/",
+      "simple_roman": "oron",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "órór",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "órór"
+        }
+      ],
+      "english": [
+        "a piece of grit amongst the grain"
+      ],
+      "arabic_translation": "hasah",
+      "arabic_script": "حصاة",
+      "ipa": "/ˈoɾoɾ/",
+      "simple_roman": "oror",
+      "categories": [
+        "agriculture",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ōrrē",
+      "pos": "advb",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ōrrē"
+        }
+      ],
+      "english": [
+        "before"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "hore",
+          "meaning": "before"
+        }
+      ],
+      "arabic_translation": "qabla",
+      "arabic_script": "قبل",
+      "ipa": "/ˈoːrːeː/",
+      "simple_roman": "oorree",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ōrrē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ōrrē"
+        },
+        {
+          "dialect": "KD",
+          "form": "ūrre"
+        }
+      ],
+      "english": [
+        "pod",
+        "pea"
+      ],
+      "arabic_translation": "bazila'",
+      "arabic_script": "بزيلاء",
+      "ipa": "/ˈoːrːeː/",
+      "simple_roman": "oorree",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "orro",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "orro"
+        }
+      ],
+      "english": [
+        "face"
+      ],
+      "arabic_translation": "wajh",
+      "arabic_script": "وجه",
+      "ipa": "/ˈorːo/",
+      "simple_roman": "orro",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ortī",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ortī",
+          "plural": "ortil"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "orti"
+        },
+        {
+          "dialect": "M",
+          "form": "ūrti"
+        }
+      ],
+      "english": [
+        "sheep",
+        "goat"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "oro",
+          "meaning": "goat"
+        }
+      ],
+      "arabic_translation": "kharuf",
+      "arabic_script": "خروف",
+      "ipa": "/ˈoɾtiː/",
+      "simple_roman": "ortii",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ōru",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ōru"
+        },
+        {
+          "dialect": "K",
+          "form": "ōr",
+          "plural": "ōrw-ī"
+        }
+      ],
+      "english": [
+        "king",
+        "chief"
+      ],
+      "arabic_translation": "malik",
+      "arabic_script": "ملك",
+      "ipa": "/ˈoːɾu/",
+      "simple_roman": "ooru",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "orukara",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "orukara"
+        }
+      ],
+      "english": [
+        "Satan"
+      ],
+      "arabic_translation": "shaytan",
+      "arabic_script": "شيطان",
+      "ipa": "/oɾuˈkaɾa/",
+      "simple_roman": "orukara",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ōs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ōs"
+        },
+        {
+          "dialect": "K",
+          "form": "os"
+        },
+        {
+          "dialect": "ON",
+          "form": "oc"
+        }
+      ],
+      "english": [
+        "take out",
+        "take away",
+        "put out",
+        "produce",
+        "bring out",
+        "save",
+        "spread"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "ωυ",
+          "meaning": "out"
+        }
+      ],
+      "arabic_translation": "akhraja",
+      "arabic_script": "أخرج",
+      "ipa": "/ˈoːs/",
+      "simple_roman": "oos",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ósi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ósi"
+        },
+        {
+          "dialect": "KD",
+          "form": "óssi"
+        },
+        {
+          "dialect": "M",
+          "form": "ōi"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ottī"
+        }
+      ],
+      "english": [
+        "leg",
+        "foot"
+      ],
+      "variant_forms": [
+        "ósi-n bokki",
+        "ósi-n buduūrti",
+        "ósi-n kúsu",
+        "ósi-n tonē",
+        "ósi-n tū",
+        "ósi-n koin"
+      ],
+      "arabic_translation": "rijl",
+      "arabic_script": "رجل",
+      "ipa": "/ˈosi/",
+      "simple_roman": "osi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ósi-n buduūrti wēra kōn. = He has one knee."
+    },
+    {
+      "headword": "ōsi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ōsi"
+        }
+      ],
+      "english": [
+        "donkey's dung"
+      ],
+      "arabic_translation": "rawth",
+      "arabic_script": "روث",
+      "ipa": "/ˈoːsi/",
+      "simple_roman": "oosi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ōsir",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "ōsir"
+        }
+      ],
+      "english": [
+        "young palm"
+      ],
+      "arabic_translation": "nakhlah saghirah",
+      "arabic_script": "نخلة صغيرة",
+      "ipa": "/ˈoːsiɾ/",
+      "simple_roman": "oosir",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "óskōd-a",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "óskōd-a"
+        },
+        {
+          "dialect": "K",
+          "form": "iskód-u"
+        },
+        {
+          "dialect": "D",
+          "form": "eskód-i"
+        }
+      ],
+      "english": [
+        "nine"
+      ],
+      "variant_forms": [
+        "óskōd-itti"
+      ],
+      "arabic_translation": "tis'ah",
+      "arabic_script": "تسعة",
+      "ipa": "/ˈoskoːda/",
+      "simple_roman": "oskooda",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "osma-r",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "osma-r"
+        }
+      ],
+      "english": [
+        "shoulder"
+      ],
+      "arabic_translation": "katif",
+      "arabic_script": "كتف",
+      "ipa": "/ˈosmar/",
+      "simple_roman": "osmar",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oso-ñye",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "oso-ñye"
+        }
+      ],
+      "english": [
+        "meat"
+      ],
+      "arabic_translation": "lahm",
+      "arabic_script": "لحم",
+      "ipa": "/oˈsoɲːe/",
+      "simple_roman": "osonye",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ossōn",
+      "pos": "advb",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ossōn"
+        },
+        {
+          "dialect": "D",
+          "form": "ósson"
+        }
+      ],
+      "english": [
+        "so"
+      ],
+      "arabic_translation": "hakadha",
+      "arabic_script": "هكذا",
+      "ipa": "/oˈsːoːn/",
+      "simple_roman": "ossoon",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oš",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "oš"
+        },
+        {
+          "dialect": "ON",
+          "form": "owoha"
+        }
+      ],
+      "english": [
+        "slave"
+      ],
+      "variant_forms": [
+        "oši",
+        "ošši",
+        "oša",
+        "oša-r",
+        "oš-ań",
+        "oš-kir"
+      ],
+      "arabic_translation": "abd",
+      "arabic_script": "عبد",
+      "ipa": "/ˈoʃ/",
+      "simple_roman": "osh",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    }
+  ],
+  "extraction_notes": "Page 140 covers entries from 'orōf-ē' to 'oš'. Many entries include multiple dialect variants and derivative forms. Note that 'ósi' (leg) has numerous compound body part terms listed."
+}

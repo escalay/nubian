@@ -1,0 +1,660 @@
+{
+  "book_page_number": 174,
+  "letter_section": "U",
+  "entries": [
+    {
+      "headword": "ude",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "ude"
+        }
+      ],
+      "english": [
+        "midday"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "muntasaf an-nahar",
+      "arabic_script": "منتصف النهار",
+      "ipa": "/ˈu.dɛ/",
+      "simple_roman": "ude",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "udē",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "udē"
+        }
+      ],
+      "english": [
+        "return"
+      ],
+      "variant_forms": [
+        "udē-tār"
+      ],
+      "usage_examples": [
+        "udē-tār = in return"
+      ],
+      "arabic_translation": "uda",
+      "arabic_script": "عودة",
+      "ipa": "/u.ˈdeː/",
+      "simple_roman": "udee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "widē",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "udele",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "udele"
+        }
+      ],
+      "english": [
+        "clitoris"
+      ],
+      "variant_forms": [
+        "kute-n udele"
+      ],
+      "usage_examples": [
+        "kute-n udele = clitoris"
+      ],
+      "arabic_translation": "bazr",
+      "arabic_script": "بظر",
+      "ipa": "/u.ˈdɛ.lɛ/",
+      "simple_roman": "udele",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "u-di",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "u-di"
+        }
+      ],
+      "english": [
+        "pearl millet",
+        "dukhn"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "dukhn",
+      "arabic_script": "دخن",
+      "ipa": "/ˈu.di/",
+      "simple_roman": "u-di",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "root": "íu",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "udla-n",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "udla-n"
+        },
+        {
+          "dialect": "D",
+          "form": "widlā-g"
+        }
+      ],
+      "english": [
+        "hare"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "arnab",
+      "arabic_script": "أرنب",
+      "ipa": "/ˈud.lan/",
+      "simple_roman": "udla-n",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "údub",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "údub"
+        },
+        {
+          "dialect": "M",
+          "form": "údubi"
+        }
+      ],
+      "english": [
+        "yesterday evening"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "masa' ams",
+      "arabic_script": "مساء أمس",
+      "ipa": "/ˈu.dub/",
+      "simple_roman": "udub",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "wil dib",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "udūde",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "udūde"
+        }
+      ],
+      "english": [
+        "thunder"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ra'd",
+      "arabic_script": "رعد",
+      "ipa": "/u.ˈduː.dɛ/",
+      "simple_roman": "uduude",
+      "categories": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "dūdū",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "udya-n",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "udya-n"
+        }
+      ],
+      "english": [
+        "wild pig"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "khinzir barri",
+      "arabic_script": "خنزير بري",
+      "ipa": "/ˈud.jan/",
+      "simple_roman": "udyan",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ū-e",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ū-e"
+        }
+      ],
+      "english": [
+        "cry",
+        "call out"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "sarakha",
+      "arabic_script": "صرخ",
+      "ipa": "/ˈuː.ɛ/",
+      "simple_roman": "uu-e",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "uff",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "uff"
+        }
+      ],
+      "english": [
+        "breathe",
+        "blow"
+      ],
+      "variant_forms": [
+        "uffesi",
+        "uff-idir",
+        "uff-úndur"
+      ],
+      "usage_examples": [
+        "uff-idir = inflate (M)",
+        "uff-úndur = inflate (D)"
+      ],
+      "arabic_translation": "tanaffasa",
+      "arabic_script": "تنفس",
+      "ipa": "/uf/",
+      "simple_roman": "uff",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "uffi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "uffi"
+        }
+      ],
+      "english": [
+        "hole",
+        "opening"
+      ],
+      "variant_forms": [
+        "uff-ir"
+      ],
+      "usage_examples": [
+        "intallē-n uffi = eye of a needle",
+        "sōrin-n uffi = nostril"
+      ],
+      "arabic_translation": "thuqb",
+      "arabic_script": "ثقب",
+      "ipa": "/ˈuf.fi/",
+      "simple_roman": "uffi",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ug",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ug"
+        },
+        {
+          "dialect": "KDM",
+          "form": "wūk"
+        }
+      ],
+      "english": [
+        "scream",
+        "call",
+        "bark"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "saraka",
+      "arabic_script": "صرخ",
+      "ipa": "/ug/",
+      "simple_roman": "ug",
+      "categories": [
+        "action",
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "root": "wūk",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ug",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "ug"
+        },
+        {
+          "dialect": "K",
+          "form": "úgur"
+        }
+      ],
+      "english": [
+        "period",
+        "lifetime",
+        "day of twenty-four hours"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "fatra zamaniyya",
+      "arabic_script": "فترة زمنية",
+      "ipa": "/ug/",
+      "simple_roman": "ug",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "úgur",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ūg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ūg"
+        }
+      ],
+      "english": [
+        "begin"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "yabda'",
+      "arabic_script": "يبدأ",
+      "ipa": "/uːg/",
+      "simple_roman": "uug",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ugd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ugd"
+        }
+      ],
+      "english": [
+        "labor pains",
+        "beginning of childbirth"
+      ],
+      "variant_forms": [
+        "ugud"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "alam al-makhad",
+      "arabic_script": "ألم المخاض",
+      "ipa": "/ugd/",
+      "simple_roman": "ugd",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "ugud",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ugguri",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ugguri"
+        }
+      ],
+      "english": [
+        "big"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "kabir",
+      "arabic_script": "كبير",
+      "ipa": "/ug.ˈgu.ri/",
+      "simple_roman": "ugguri",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "kōgor",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ugítti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ugítti"
+        }
+      ],
+      "english": [
+        "worm"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "duda",
+      "arabic_script": "دودة",
+      "ipa": "/u.ˈgit.ti/",
+      "simple_roman": "ugitti",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "wigít-ti",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úgme",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "úgme"
+        },
+        {
+          "dialect": "M",
+          "form": "gúgme"
+        }
+      ],
+      "english": [
+        "owl"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "buma",
+      "arabic_script": "بومة",
+      "ipa": "/ˈug.mɛ/",
+      "simple_roman": "ugme",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ugnutti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ugnutti"
+        }
+      ],
+      "english": [
+        "dream of the night"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "hulm",
+      "arabic_script": "حلم",
+      "ipa": "/ug.ˈnut.ti/",
+      "simple_roman": "ugnutti",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "úgu-n unti",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ugōr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ugōr"
+        }
+      ],
+      "english": [
+        "forget"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "nasiya",
+      "arabic_script": "نسي",
+      "ipa": "/u.ˈgoːr/",
+      "simple_roman": "ugoor",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "agōr",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ugrē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ugrē"
+        }
+      ],
+      "english": [
+        "hearth stones",
+        "boiling kettle stones"
+      ],
+      "variant_forms": [
+        "ugrē-čí"
+      ],
+      "usage_examples": [
+        "ugrē-čí three stones on which a kettle is placed to boil."
+      ],
+      "arabic_translation": "athafi",
+      "arabic_script": "أثافي",
+      "ipa": "/u.ˈgrɛː/",
+      "simple_roman": "ugree",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úgr-és",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "úgr-és"
+        },
+        {
+          "dialect": "KD",
+          "form": "ugres-ki"
+        },
+        {
+          "dialect": "M",
+          "form": "ugrés-ka"
+        }
+      ],
+      "english": [
+        "day",
+        "daylight"
+      ],
+      "variant_forms": [
+        "ugres-ki",
+        "ugrés-ka",
+        "ugres-aň"
+      ],
+      "usage_examples": [
+        "gu olgōn úgres-um = it is yet day.",
+        "úgres-in torti = midday."
+      ],
+      "arabic_translation": "nahar",
+      "arabic_script": "نهار",
+      "ipa": "/ˈug.rɛs/",
+      "simple_roman": "ugr-es",
+      "categories": [
+        "time",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "root": "úgur + ēs",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 174 covers the transition from entries starting with 'u-' to complex derivatives like 'úgr-és'. Noted many terms relate to the 24-hour cycle (day/night/midday). The term 'ug' refers to both sound (scream) and time (period), likely homophones or derived from distinct roots. Dialectal variations in Kordofanian (Kdr.) and Dairawi (Dai.) highlight regional forms for basic animals and times."
+}

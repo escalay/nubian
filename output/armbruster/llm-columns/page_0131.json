@@ -1,0 +1,997 @@
+{
+  "page_number": 131,
+  "total_entries": 44,
+  "entries": [
+    {
+      "headword": "jōmíjε˘",
+      "headword_simple": "jomije",
+      "pos": "n.",
+      "english": [
+        "daily wage"
+      ],
+      "object_form": "-jεg˘",
+      "verb_forms": {
+        "present": "-jȧ˘, -ja˘"
+      },
+      "etymology": "[< Ar. يَومِيَّة id.]",
+      "arabic_translation": "يومية",
+      "arabic_script": "يَومِيَّة",
+      "categories": [
+        "Economy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "juhúdɩ˘",
+      "headword_simple": "juhudi",
+      "pos": "n.",
+      "english": [
+        "Jew",
+        "miser",
+        "avaricious person"
+      ],
+      "object_form": "-dıg˘",
+      "plural_form": "-dınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "âıgɩ˘juhúdɩg˘εgón",
+          "english": "(s)he (has) called me a miser."
+        }
+      ],
+      "etymology": "[< Ar. يَهُودِيّ id.]",
+      "arabic_translation": "يهودي",
+      "arabic_script": "يَهُودِيّ",
+      "categories": [
+        "People",
+        "Religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "k˘",
+      "headword_simple": "k",
+      "pos": "prefix",
+      "grammar_refs": [
+        "§ 1122"
+      ],
+      "english": [
+        "house"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "k˘ (before a vowel)",
+          "english": "used before a vowel as prefix for house"
+        }
+      ],
+      "categories": [
+        "Housing & Building"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "kā˘",
+      "headword_simple": "kaa",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1676",
+        "§ 2440"
+      ],
+      "english": [
+        "house (solid building of mud, brick or stone)",
+        "home",
+        "receptacle",
+        "hole or square in the game sīga"
+      ],
+      "object_form": "kā́g˘",
+      "plural_form": "kánč(ı)˘ and kárı˘",
+      "usage_examples": [
+        {
+          "nubian": "téŋ˘kā́˘sé?",
+          "english": "where is his (her) house?"
+        },
+        {
+          "nubian": "kā́ṭ˘tubgéndıgır˘",
+          "english": "sweep the house clean."
+        },
+        {
+          "nubian": "kár˘ágın˘",
+          "english": "(s)he is at (in) the house."
+        },
+        {
+          "nubian": "kā-wérr˘ágın˘",
+          "english": "(s)he's at (in) a (some) house."
+        },
+        {
+          "nubian": "kā-wérro˘búgó",
+          "english": "(s)he (it) was at (in) some house."
+        },
+        {
+          "nubian": "kán-tūr˘ágın˘",
+          "english": "(s)he's in the house."
+        },
+        {
+          "nubian": "kā-wēn-tūr˘ágın˘",
+          "english": "(s)he's in some house."
+        },
+        {
+          "nubian": "kár˘nókkoran",
+          "english": "they went (have gone) to the house."
+        },
+        {
+          "nubian": "kāgaddı˘nókkoran",
+          "english": "they went (have gone) towards the house."
+        },
+        {
+          "nubian": "kāk˘kús",
+          "english": "open the door."
+        },
+        {
+          "nubian": "kāk˘kóp",
+          "english": "shut the door."
+        },
+        {
+          "nubian": "kāk˘kúsmengon˘ğóm",
+          "english": "knock at the door before you open it."
+        }
+      ],
+      "etymology": "[RSN, § 129, TOB, § 143, 77]",
+      "categories": [
+        "Housing & Building",
+        "Games"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "kā˘n-ágıl",
+      "headword_simple": "kaan-agıl",
+      "pos": "n.",
+      "english": [
+        "door-way of house"
+      ],
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "kān-árrε˘",
+      "headword_simple": "kaan-arre",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2150",
+        "§ 2317"
+      ],
+      "english": [
+        "neighbour",
+        "neighbour of the house"
+      ],
+      "object_form": "-árrεg˘",
+      "plural_form": "-árrεnč(ı)˘",
+      "etymology": "[-árrε neighbour < *-ágrε (§ 669) < âg squat + intensive -r many + -ε of n. act., so *numerous or frequent squattings, concrete... squatters § 2317]",
+      "categories": [
+        "Social Relations"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "kāndógo",
+      "headword_simple": "kandogo",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2363"
+      ],
+      "english": [
+        "top of house",
+        "roof"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "túrug˘mátbahn˘kandogógı˘sókkεgon",
+          "english": "the wind (has) lifted off the roof of the kitchen."
+        }
+      ],
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "†kā́n-ğazma˘",
+      "headword_simple": "kaan-gazma",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1681",
+        "§ 469 6 d"
+      ],
+      "english": [
+        "European slipper(s)"
+      ],
+      "categories": [
+        "Clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "kā́nıd",
+      "headword_simple": "kaanid",
+      "pos": "n.",
+      "english": [
+        "inmate of house",
+        "householder"
+      ],
+      "plural_form": "kā́n˘írı˘ and kā́nırı˘",
+      "usage_examples": [
+        {
+          "nubian": "kā́nır˘ágran",
+          "english": "the inmates are at home."
+        },
+        {
+          "nubian": "kā́nırı˘dámunan",
+          "english": "the inmates aren't there."
+        }
+      ],
+      "etymology": "[s.v. íd˘]",
+      "categories": [
+        "Social Relations"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "kā́ŋ˘kóčč(ı)˘",
+      "headword_simple": "kaangkocci",
+      "pos": "n.",
+      "english": [
+        "house-top",
+        "roof"
+      ],
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "kā́n˘súmbud˘",
+      "headword_simple": "kaansumbud",
+      "pos": "n.",
+      "english": [
+        "foundation(s) of house"
+      ],
+      "categories": [
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "kā́n-tu˘",
+      "headword_simple": "kaan-tu",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2363"
+      ],
+      "english": [
+        "interior of house"
+      ],
+      "object_form": "kā́n-tūg˘, kā́n˘tū́g˘",
+      "usage_examples": [
+        {
+          "nubian": "kā́n-tu˘dálun",
+          "english": "the interior of the house is large."
+        }
+      ],
+      "categories": [
+        "Housing & Building"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 131
+    },
+    {
+      "headword": "kán˘tún-d(ı)˘",
+      "headword_simple": "kantundi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the interior of the (a) house",
+        "indoor"
+      ],
+      "verb_forms": {
+        "present": "āı˘kándi"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kán-tu-wérr˘ágin",
+          "english": "(s)he's inside some house."
+        },
+        {
+          "nubian": "kán-tu-wérro˘bún",
+          "english": "(s)he (it) is inside some house."
+        }
+      ],
+      "categories": [
+        "Home",
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "ískaríŋ-kā˘",
+      "headword_simple": "iskaring-ka",
+      "grammar_refs": [
+        "§1676"
+      ],
+      "english": [
+        "guests' quarters",
+        "guest-room"
+      ],
+      "object_form": "ískarıŋ˘kág˘",
+      "usage_examples": [
+        {
+          "nubian": "ískarıŋ˘kár˘",
+          "english": "(s)he (it) is (they are) in the guest-room."
+        }
+      ],
+      "categories": [
+        "Home",
+        "Architecture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "kándíŋ-kā˘",
+      "headword_simple": "kanding-ka",
+      "english": [
+        "sheath of knife"
+      ],
+      "categories": [
+        "Tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "káñ-kā˘",
+      "headword_simple": "kany-ka",
+      "english": [
+        "stable"
+      ],
+      "categories": [
+        "Architecture",
+        "Animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "koróm˘ká˘",
+      "headword_simple": "korom-ka",
+      "english": [
+        "spider's web",
+        "cobweb"
+      ],
+      "categories": [
+        "Insects",
+        "Nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "sélléŋ-kā˘",
+      "headword_simple": "selleng-ka",
+      "english": [
+        "central hole in the game síğa"
+      ],
+      "categories": [
+        "Games"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "síwín-kā˘",
+      "headword_simple": "siwin-ka",
+      "grammar_refs": [
+        "§658"
+      ],
+      "english": [
+        "sheath of sword",
+        "scabbard"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "síwıŋ˘kár˘",
+          "english": "it's in the scabbard."
+        }
+      ],
+      "categories": [
+        "Weapons"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "súfráŋ-kā˘",
+      "headword_simple": "sufrang-ka",
+      "english": [
+        "dining-room"
+      ],
+      "etymology": "Eur.",
+      "categories": [
+        "Home",
+        "Rooms"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "úññíŋ-kā˘",
+      "headword_simple": "unnying-ka",
+      "grammar_refs": [
+        "§1676"
+      ],
+      "english": [
+        "latrine",
+        "privy"
+      ],
+      "categories": [
+        "Home",
+        "Hygiene"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "kán-d(ı)˘",
+      "headword_simple": "kandi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the (a) house",
+        "domestic"
+      ],
+      "verb_forms": {
+        "present": "āı˘kándi"
+      },
+      "categories": [
+        "Home"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "kán",
+      "headword_simple": "kan",
+      "pos": "v.i.",
+      "english": [
+        "go to the house",
+        "go home"
+      ],
+      "verb_forms": {
+        "present": "āı˘kándi, εr˘kánın (-nı̃, -ní); fut. āı˘bıkándi (˘buk-); perf. āı˘káŋkori. imperat. kán! (§952), pl. káwwε! (káwwé! §720). subj. past āı˘kánsı (˘kássı˘ §680, -su˘). def. perf. āı˘kanóskori."
+      },
+      "categories": [
+        "Motion",
+        "Home"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "kắm-bŭ-",
+      "headword_simple": "kambu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state of motion towards the house",
+        "be on one's way to the house",
+        "be going to the house"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āı˘aŋ-kámbūri and āı˘kámbūri",
+          "english": "I am on my way home."
+        },
+        {
+          "nubian": "ar˘tεŋ-kámbūru",
+          "english": "we are on our way to his (her) house."
+        },
+        {
+          "nubian": "ar˘maŋ-kámbūru",
+          "english": "we are on our way to that house."
+        }
+      ],
+      "categories": [
+        "Motion",
+        "Home"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "*kanedắg-",
+      "headword_simple": "kanedag",
+      "english": [
+        "reported not in use"
+      ],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "kábag˘",
+      "headword_simple": "kabag",
+      "pos": "n.",
+      "english": [
+        "barge"
+      ],
+      "verb_forms": {
+        "present": "kábag˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "(= sándal˘)",
+          "english": "barge, sandal"
+        }
+      ],
+      "arabic_translation": "مركب أو صندل",
+      "arabic_script": "كَبَك",
+      "categories": [
+        "Boats",
+        "Transportation"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 131
+    },
+    {
+      "headword": "kabbáši˘",
+      "headword_simple": "kabbasi",
+      "pos": "n.",
+      "english": [
+        "Kabbāšī",
+        "one of the Kabābīš"
+      ],
+      "object_form": "-šıg˘",
+      "plural_form": "-šınč(ı)˘",
+      "arabic_translation": "كباشي",
+      "arabic_script": "كَبَّاشِي",
+      "categories": [
+        "people",
+        "ethnicity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kabbāšinčín-d(ı)˘",
+      "headword_simple": "kabbasinčindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to the Kabābīš"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kábıd",
+      "headword_simple": "kabid",
+      "pos": "n.",
+      "english": [
+        "small flat circular loaf"
+      ],
+      "object_form": "kābıdk(ı)˘, -bítk(ı)˘, -bítt(ı)˘",
+      "plural_form": "káb(ı)dı˘",
+      "verb_forms": {
+        "present": "-ki˘, -ti˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "káln˘kábıd",
+          "english": "small flat circular loaf"
+        }
+      ],
+      "etymology": "[< M. kábıd id. (AZN s.v.) < M. kabíd (AZN, p. 59 fin.) = D. kalíd action of eating §2268]",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kabkáb˘",
+      "headword_simple": "kabkab",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2153",
+        "RSN, §129"
+      ],
+      "english": [
+        "fever"
+      ],
+      "object_form": "-ábk(ı)˘, -ápk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "kabkáb˘âıg˘árkó˘",
+          "english": "fever (has) seized me"
+        }
+      ],
+      "etymology": "(kapk-)",
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kabrinárt(ı)˘",
+      "headword_simple": "kabrinarti",
+      "pos": "n.",
+      "english": [
+        "Kabrinarti (on map)",
+        "a small island east of Bádın Island, 3 miles below Kérma"
+      ],
+      "object_form": "-tıg˘",
+      "categories": [
+        "geography",
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kāb-tőd˘",
+      "headword_simple": "kab-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462"
+      ],
+      "english": [
+        "Kabtot (on map)",
+        "a village on the left bank of the Nile about 4 miles below Urdi"
+      ],
+      "object_form": "-tődk(ı)˘, -tőtk(ı)˘, -tőkk(ı)˘, -tőtt(ı)˘",
+      "etymology": "kāpt-, -tőt˘, -tő˘",
+      "categories": [
+        "geography",
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "káčč(ı)",
+      "headword_simple": "kačči",
+      "pos": "v.i., v.t.",
+      "english": [
+        "play",
+        "sport",
+        "jest",
+        "joke",
+        "play at"
+      ],
+      "verb_forms": {
+        "present": "âı˘káččīrı˘",
+        "perfect": "âı˘káččıgorı˘",
+        "imperative": "káčči!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "sígak˘káččıran˘",
+          "english": "they play at síğa"
+        },
+        {
+          "nubian": "kuštḗnak˘káččıran˘",
+          "english": "they play cards"
+        },
+        {
+          "nubian": "zahárkı˘káččıran˘",
+          "english": "they play at dice"
+        },
+        {
+          "nubian": "gumárkı˘káččıru˘",
+          "english": "(a) let's gamble; (b) you (pl.) gamble"
+        }
+      ],
+      "etymology": "[< كَجَّ id. §2844]",
+      "arabic_script": "كَجَّ",
+      "categories": [
+        "recreation"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "káččar",
+      "headword_simple": "kaččar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "playing"
+      ],
+      "compounds": [
+        {
+          "form": "kaččíd",
+          "meaning": "playing"
+        }
+      ],
+      "categories": [
+        "recreation"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kaččidk-ır-káčč(ı)",
+      "headword_simple": "kaččidk-irkáčči",
+      "pos": "v.i, v.t.",
+      "grammar_refs": [
+        "§716",
+        "§§4156-60"
+      ],
+      "english": [
+        "have a great game (at)",
+        "have a really good game (at)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kaččidkırkáččıran˘",
+          "english": "they have a really good game"
+        }
+      ],
+      "categories": [
+        "recreation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "káčč-an",
+      "headword_simple": "kaččan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to play",
+        "let play"
+      ],
+      "categories": [
+        "recreation"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kaččır-ɛ-ğú-bǔ-",
+      "headword_simple": "kaččir-e-gu-bu",
+      "pos": "v.i., v.t., stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to play"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kačč-ɛ-mā́-",
+      "headword_simple": "kačč-e-maa",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to play"
+      ],
+      "compounds": [
+        {
+          "form": "kaččır-ɛ-mā́-",
+          "meaning": "become unable to play"
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kaččır-ɛ-nóg",
+      "headword_simple": "kaččir-e-nog",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to play"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kaččır-ɛ-nóg-bǔ-",
+      "headword_simple": "kaččir-e-nog-bu",
+      "pos": "v.i., v.t., stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to play"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kaččır-ɛ-tā́",
+      "headword_simple": "kaččir-e-taa",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§§4060ff."
+      ],
+      "english": [
+        "come to play"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "káčč(ı)˘",
+      "headword_simple": "kačči",
+      "pos": "obj.",
+      "english": [
+        "objective form of kāǧ horse"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "káčč(ı)˘",
+      "headword_simple": "kačči",
+      "english": [
+        "investing tissue"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 131
+    },
+    {
+      "headword": "kắdd(ı)˘",
+      "headword_simple": "kaddi",
+      "pos": "n.",
+      "english": [
+        "earthenware jar or pot of medium size, larger than súlɛ, smaller than gálo"
+      ],
+      "etymology": "[perhaps < κάδδιον small jar]",
+      "categories": [
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 131
+    }
+  ]
+}

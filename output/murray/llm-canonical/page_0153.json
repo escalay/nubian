@@ -1,0 +1,534 @@
+{
+  "book_page_number": 105,
+  "letter_section": "k",
+  "entries": [
+    {
+      "headword": "kómbo",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kómbo"
+        },
+        {
+          "dialect": "M",
+          "form": "kombō",
+          "plural": "kombō-rī"
+        }
+      ],
+      "english": [
+        "thick",
+        "strong",
+        "powerful",
+        "important"
+      ],
+      "variant_forms": [
+        "kómbo-rī",
+        "kómb-anbū"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kobo",
+          "meaning": "Somali"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kúbō",
+          "meaning": "Kafa"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kabo",
+          "meaning": "Bag."
+        }
+      ],
+      "arabic_translation": "qawī (strong)",
+      "arabic_script": "قوي",
+      "ipa": "/ˈkom.bo/",
+      "simple_roman": "kombo",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "túrug kómbo KD. = a mighty wind."
+    },
+    {
+      "headword": "komel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "komel"
+        }
+      ],
+      "english": [
+        "hatchet"
+      ],
+      "cognates": [
+        {
+          "language": "Gulfan",
+          "form": "komul",
+          "meaning": "lance"
+        }
+      ],
+      "arabic_translation": "fa's saghīra",
+      "arabic_script": "فأس صغيرة",
+      "ipa": "/ko.mel/",
+      "simple_roman": "komel",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "komel-ta kitis-ir. = I cut with the hatchet."
+    },
+    {
+      "headword": "kómis",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kómis"
+        },
+        {
+          "dialect": "M",
+          "form": "kusm"
+        }
+      ],
+      "english": [
+        "anointed",
+        "rubbed",
+        "wiped"
+      ],
+      "variant_forms": [
+        "kóms-ar",
+        "kómse-dī",
+        "kómis-būl"
+      ],
+      "arabic_translation": "mamsūḥ",
+      "arabic_script": "ممسوح",
+      "ipa": "/ˈko.mis/",
+      "simple_roman": "komis",
+      "categories": [
+        "action",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kóms-ir wipe, rub, anoint."
+    },
+    {
+      "headword": "komkom",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "komkom"
+        }
+      ],
+      "english": [
+        "Adam's apple"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥalkūm",
+          "meaning": "throat"
+        }
+      ],
+      "arabic_translation": "tuffāḥat 'ādam",
+      "arabic_script": "تفاحة آدم",
+      "ipa": "/kom.kom/",
+      "simple_roman": "komkom",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "komkom-ka dō-ir. = I felt the Adam's apple."
+    },
+    {
+      "headword": "kommor",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "kommor"
+        }
+      ],
+      "english": [
+        "saddle"
+      ],
+      "arabic_translation": "sarj",
+      "arabic_script": "سرج",
+      "ipa": "/kom.mor/",
+      "simple_roman": "kommor",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kommor-ka káǧ-ur tág-ir. = I put the saddle on the horse."
+    },
+    {
+      "headword": "komte",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "komte"
+        }
+      ],
+      "english": [
+        "giraffe"
+      ],
+      "arabic_translation": "zarāfa",
+      "arabic_script": "زرافة",
+      "ipa": "/kom.te/",
+      "simple_roman": "komte",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "komte bū-ra-n. = The giraffe is tall."
+    },
+    {
+      "headword": "komu-l",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "komu-l",
+          "plural": "kom-du"
+        },
+        {
+          "dialect": "Gulfan",
+          "form": "kobu-l"
+        }
+      ],
+      "english": [
+        "snake"
+      ],
+      "arabic_translation": "thu'bān",
+      "arabic_script": "ثعبان",
+      "ipa": "/ko.mul/",
+      "simple_roman": "komul",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "komu-l dā-r-ir. = I saw a snake."
+    },
+    {
+      "headword": "kon",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kon"
+        }
+      ],
+      "english": [
+        "speak"
+      ],
+      "arabic_translation": "takallama",
+      "arabic_script": "تكلم",
+      "ipa": "/kon/",
+      "simple_roman": "kon",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tara kon-ir. = He speaks."
+    },
+    {
+      "headword": "kon",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kon"
+        }
+      ],
+      "english": [
+        "struggle",
+        "fight"
+      ],
+      "arabic_translation": "ḥāraba",
+      "arabic_script": "حارب",
+      "ipa": "/kon/",
+      "simple_roman": "kon",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tā-gu kon-ō-n. = They fought."
+    },
+    {
+      "headword": "kondó",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kondó"
+        }
+      ],
+      "english": [
+        "No",
+        "certainly not"
+      ],
+      "arabic_translation": "lā, 'abadan",
+      "arabic_script": "لا، أبداً",
+      "ipa": "/kon.ˈdo/",
+      "simple_roman": "kondo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "er ór-n išē-r bu-jūn-ā? kondó! = Are you going to the palace? Certainly not!"
+    },
+    {
+      "headword": "kóndo-n",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kóndo-n"
+        }
+      ],
+      "english": [
+        "left side",
+        "left"
+      ],
+      "variant_forms": [
+        "kondo-kōla"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kadońe",
+          "meaning": "Bari"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kedyańe",
+          "meaning": "Masai"
+        }
+      ],
+      "arabic_translation": "yasār",
+      "arabic_script": "يسار",
+      "ipa": "/ˈkon.don/",
+      "simple_roman": "kondon",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kondo-kōla = left-handed."
+    },
+    {
+      "headword": "konnukudi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "konnukudi"
+        }
+      ],
+      "english": [
+        "earth",
+        "ground"
+      ],
+      "arabic_translation": "arḍ",
+      "arabic_script": "أرض",
+      "ipa": "/kon.nu.ku.di/",
+      "simple_roman": "konnukudi",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "konnukudi-r á-r-ir. = I sit on the ground."
+    },
+    {
+      "headword": "kóntě",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kóntě"
+        },
+        {
+          "dialect": "M",
+          "form": "kōnt-ē"
+        }
+      ],
+      "english": [
+        "big open basket for corn"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gúndō",
+          "meaning": "Kafa"
+        },
+        {
+          "language": "Hausa",
+          "form": "kinde",
+          "meaning": "basket"
+        }
+      ],
+      "arabic_translation": "salla dhura kabīra",
+      "arabic_script": "سلة ذرة كبيرة",
+      "ipa": "/ˈkon.te/",
+      "simple_roman": "konte",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kóntě-r gā-ka tág-ir. = I put the corn in the basket."
+    },
+    {
+      "headword": "koń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "koń"
+        },
+        {
+          "dialect": "D",
+          "form": "koin"
+        },
+        {
+          "dialect": "K",
+          "form": "koi"
+        },
+        {
+          "dialect": "ON",
+          "form": "κορ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "koinn"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "koń-ū"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ońe"
+        }
+      ],
+      "english": [
+        "face",
+        "upper part of the face"
+      ],
+      "variant_forms": [
+        "koń-kebe",
+        "koń-in sant-ē",
+        "koń-állī",
+        "koń-sāwo-gō",
+        "końě-tēkon"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "k'ońe",
+          "meaning": "Bari"
+        },
+        {
+          "language": "Nilotic",
+          "form": "wa-ń",
+          "meaning": "Shilluk"
+        }
+      ],
+      "arabic_translation": "wajh",
+      "arabic_script": "وجه",
+      "ipa": "/koɲ/",
+      "simple_roman": "kony",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "koń-állī DM. mirror. = A face-looker (mirror)."
+    },
+    {
+      "headword": "końań",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "końań"
+        }
+      ],
+      "english": [
+        "also",
+        "likewise"
+      ],
+      "arabic_translation": "ayḍan",
+      "arabic_script": "أيضاً",
+      "ipa": "/ko.ˈɲaɲ/",
+      "simple_roman": "konyany",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai końań nī-r-ir. = I also am coming."
+    },
+    {
+      "headword": "końi-l",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "końi-l"
+        }
+      ],
+      "english": [
+        "egg"
+      ],
+      "arabic_translation": "bayḍa",
+      "arabic_script": "بيضة",
+      "ipa": "/ko.ˈɲil/",
+      "simple_roman": "konyil",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "końi-l kab-ir. = I eat an egg."
+    }
+  ],
+  "extraction_notes": "Extracted the entry for 'koń' (face) which contains numerous dialect variations including Old Nubian and Kordofan. Merged two separate entries for 'kon' in Dairawi since they share spelling but have different meanings (speak vs struggle). Identified 'komkom' as a likely cognate or early loan from Arabic 'halqum' via Bedawi or Bilin influence as noted by Murray."
+}

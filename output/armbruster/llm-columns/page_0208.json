@@ -1,0 +1,1280 @@
+{
+  "page_number": 208,
+  "total_entries": 61,
+  "entries": [
+    {
+      "headword": "tār-ε-mắ-",
+      "headword_simple": "tarema",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4016-17",
+        "4036",
+        "4041"
+      ],
+      "english": [
+        "become unable to come"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tāremǎgoran",
+          "english": "they couldn't (were unable to) come."
+        }
+      ],
+      "categories": [
+        "verb",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tārεd-ág-",
+      "headword_simple": "taredag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3877ff."
+      ],
+      "english": [
+        "be in the situation of having come"
+      ],
+      "categories": [
+        "verb",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tắros-an",
+      "headword_simple": "tarosan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come",
+        "let come"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tāróswan! (-swã!, -swá!, -óssan!, -sã!, -sá!, -ówwan!, -wã!, -wá! §§ 687, 724)",
+          "english": "tell them to come!"
+        },
+        {
+          "nubian": "tāróswanır! (-óssa-, -ówwa-)",
+          "english": "tell (each of § 5456) them to come!"
+        }
+      ],
+      "categories": [
+        "verb",
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tāros-nóg",
+      "headword_simple": "tarosnog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§629",
+        "§§ 4180-4",
+        "§ 4185"
+      ],
+      "english": [
+        "come and go",
+        "go after coming"
+      ],
+      "verb_forms": {
+        "present": "-onnóg, -osgı-nóg, -ozgı-, -oggı-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ter˘ékkεnε˘tāronnókkon",
+          "english": "(s)he (it) has just been and gone."
+        }
+      ],
+      "categories": [
+        "verb",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "ta-sıgídd(ı)",
+      "headword_simple": "ta-sigid(i)",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3866-7"
+      ],
+      "english": [
+        "come and pray"
+      ],
+      "verb_forms": {
+        "imperative": "tasıgíddi!"
+      },
+      "categories": [
+        "verb",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tasıgídd-an",
+      "headword_simple": "tasigiddan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and pray",
+        "let come and pray"
+      ],
+      "categories": [
+        "verb",
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "ta-sóg",
+      "headword_simple": "ta-sog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3866-7"
+      ],
+      "english": [
+        "come and accompany"
+      ],
+      "verb_forms": {
+        "imperative": "tások!, tasók! (§ 1912)"
+      },
+      "categories": [
+        "verb",
+        "social"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tasóg-an",
+      "headword_simple": "tasogan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and accompany",
+        "let come and accompany"
+      ],
+      "categories": [
+        "verb",
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "ta-sókkε",
+      "headword_simple": "ta-sokke",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3866-7"
+      ],
+      "english": [
+        "come and take up"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tasókkεr-an",
+      "headword_simple": "tasokker-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and take up",
+        "let come and take up"
+      ],
+      "categories": [
+        "verb",
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "ta-šúg",
+      "headword_simple": "ta-shug",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3866-7"
+      ],
+      "english": [
+        "come and drive"
+      ],
+      "verb_forms": {
+        "imperative": "tāšúk!, tašúk! (§ 1913)"
+      },
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tašúg-an",
+      "headword_simple": "tashugan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and drive",
+        "let come and drive"
+      ],
+      "categories": [
+        "verb",
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "ta-šuglé",
+      "headword_simple": "ta-shugle",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3866-7"
+      ],
+      "english": [
+        "come and work"
+      ],
+      "verb_forms": {
+        "present": "-šog(o)lé; §3866-7"
+      },
+      "categories": [
+        "verb",
+        "work"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tašuglér-an",
+      "headword_simple": "tashugleran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and work",
+        "let come and work"
+      ],
+      "verb_forms": {
+        "present": "-šog(o)l-"
+      },
+      "categories": [
+        "verb",
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "ta-šúkk(ı)",
+      "headword_simple": "ta-shukk(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3866-7"
+      ],
+      "english": [
+        "come and wash"
+      ],
+      "verb_forms": {
+        "imperative": "tašúkki! (N. -šúki!)"
+      },
+      "categories": [
+        "verb",
+        "hygiene"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tašúkk-an",
+      "headword_simple": "tashukkan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and wash",
+        "let come and wash"
+      ],
+      "categories": [
+        "verb",
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "ta-τεbέ",
+      "headword_simple": "ta-tebe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3866-7"
+      ],
+      "english": [
+        "come and seek"
+      ],
+      "verb_forms": {
+        "imperative": "tatεbέ!"
+      },
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tatεbέr-an",
+      "headword_simple": "tateberan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and seek",
+        "let come and seek"
+      ],
+      "categories": [
+        "verb",
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "ta-tếg",
+      "headword_simple": "ta-teg",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3866-7"
+      ],
+      "english": [
+        "come and squat"
+      ],
+      "verb_forms": {
+        "imperative": "tátēk!, taték! (§ 1913)"
+      },
+      "categories": [
+        "verb",
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tatếg-an",
+      "headword_simple": "tategan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and squat",
+        "let come and squat"
+      ],
+      "categories": [
+        "verb",
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "ta-tír",
+      "headword_simple": "ta-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3866-7"
+      ],
+      "english": [
+        "come and give (to other than the speaker)"
+      ],
+      "verb_forms": {
+        "imperative": "tátır! (§ 1912), tatír! (§ 1948)"
+      },
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tatír-an",
+      "headword_simple": "tatiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and give",
+        "let come and give"
+      ],
+      "categories": [
+        "verb",
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "ta-tό",
+      "headword_simple": "ta-to",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3866-7"
+      ],
+      "english": [
+        "come and enter",
+        "come along in"
+      ],
+      "verb_forms": {
+        "imperative": "táto!, tató! (§ 1871)"
+      },
+      "categories": [
+        "verb",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "tatόr-an",
+      "headword_simple": "tatoran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and enter",
+        "let come and enter"
+      ],
+      "categories": [
+        "verb",
+        "command"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 208
+    },
+    {
+      "headword": "ta-tóɡ",
+      "headword_simple": "ta-tog",
+      "pos": "v.t.",
+      "english": [
+        "come and strike",
+        "come and beat"
+      ],
+      "verb_forms": {
+        "imperative": "tátōk!, tatók!"
+      },
+      "categories": [
+        "movement",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "tatóɡ-an",
+      "headword_simple": "tatog-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and strike",
+        "let come and strike"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "ta-tóllɛ",
+      "headword_simple": "ta-tolle",
+      "pos": "v.t.",
+      "english": [
+        "come and pull"
+      ],
+      "categories": [
+        "movement",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "tatóller-an",
+      "headword_simple": "tatoller-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and pull",
+        "let come and pull"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "ta-tómb(1)",
+      "headword_simple": "ta-tomb",
+      "pos": "v.t.",
+      "english": [
+        "come and break"
+      ],
+      "verb_forms": {
+        "imperative": "tatómbĭ!"
+      },
+      "categories": [
+        "movement",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "tatómb-an",
+      "headword_simple": "tatomb-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and break",
+        "let come and break"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "ta-túrb(1)",
+      "headword_simple": "ta-turb",
+      "pos": "v.i.",
+      "english": [
+        "come and lie down"
+      ],
+      "verb_forms": {
+        "imperative": "tatúrbĭ!"
+      },
+      "categories": [
+        "posture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "tatúrb-an",
+      "headword_simple": "taturb-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and lie down",
+        "let come and lie down"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "t-ắu",
+      "headword_simple": "t-au",
+      "pos": "v.t.",
+      "english": [
+        "come and do"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íngɩ˘tắu",
+          "english": "come and do this."
+        },
+        {
+          "nubian": "íngɩ˘tắuwé",
+          "english": "come (pl.) and do this."
+        },
+        {
+          "nubian": "kúsut˘tắu",
+          "english": "come and cook the meat."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "tắw-an",
+      "headword_simple": "taw-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and do",
+        "let come and do"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúsut˘tắwan",
+          "english": "tell him (her) to come and cook the meat."
+        }
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "ta-úll(1)",
+      "headword_simple": "ta-ull",
+      "pos": "v.t.",
+      "english": [
+        "come and kindle"
+      ],
+      "verb_forms": {
+        "imperative": "taúllĭ!"
+      },
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "taúll-an",
+      "headword_simple": "taull-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and kindle",
+        "let come and kindle"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "ta-úndur",
+      "headword_simple": "ta-undur",
+      "pos": "v.t.",
+      "english": [
+        "come and insert"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "taúndur-an",
+      "headword_simple": "taundur-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and insert",
+        "let come and insert"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "ta-úskur",
+      "headword_simple": "ta-uskur",
+      "pos": "v.t.",
+      "english": [
+        "come and set"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "taúskur-an",
+      "headword_simple": "tauskur-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and set",
+        "let come and set"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "ta-wἕ",
+      "headword_simple": "ta-we",
+      "pos": "v.t.",
+      "english": [
+        "come and say"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "tawἕr-an",
+      "headword_simple": "tawer-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and say",
+        "let come and say"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "ta-wἕdἕn",
+      "headword_simple": "ta-weden",
+      "pos": "v.t.",
+      "english": [
+        "come and tell (the speaker)"
+      ],
+      "verb_forms": {
+        "imperative": "tawἕdἕn! (-dἕ!, -dẽ!, -dἕ!, -dε!)"
+      },
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "tawἕdἕn-an",
+      "headword_simple": "taweden-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and tell (the speaker)",
+        "let come and tell"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âigɩ˘tawἕdἕnó",
+          "english": "come and tell me."
+        },
+        {
+          "nubian": "bābúr˘wándikī˘tâigɩwἕdἕnó",
+          "english": "when the steamer (train) comes in sight come and tell me."
+        }
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "ta-wɛllἕ",
+      "headword_simple": "ta-welle",
+      "pos": "v.t.",
+      "english": [
+        "come and kindle"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "tawɛllἕr-an",
+      "headword_simple": "taweller-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and kindle",
+        "let come and kindle"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "ta-wἕtɩr",
+      "headword_simple": "ta-wetir",
+      "pos": "v.t.",
+      "english": [
+        "come and tell (other than the speaker)"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "tawἕtɩr-an",
+      "headword_simple": "tawetir-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and tell (other than the speaker)",
+        "let come and tell"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tírgɩ˘tawἕtɩrɩran",
+          "english": "tell him (her) to come and tell (each) them."
+        }
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 208
+    },
+    {
+      "headword": "tába˘",
+      "headword_simple": "taba",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1258"
+      ],
+      "english": [
+        "postage-stamp"
+      ],
+      "object_form": "-bag˘",
+      "plural_form": "-banč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "tábag˘úskur˘",
+          "english": "put the stamp (sc. on the envelope)."
+        },
+        {
+          "nubian": "tábak˘kúğur˘",
+          "english": "put the stamp on (sc. the envelope)."
+        },
+        {
+          "nubian": "tábaz˘zárfir˘kúğur˘",
+          "english": "put the stamp on the envelope."
+        }
+      ],
+      "etymology": "[< Ar. طابع id. §1258]",
+      "arabic_translation": "طابع بريد",
+      "arabic_script": "طابع",
+      "categories": [
+        "communication",
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "tábag˘",
+      "headword_simple": "tabag",
+      "pos": "n.",
+      "english": [
+        "very shallow circular basket",
+        "deep tray of basket-work",
+        "tray (of any kind)"
+      ],
+      "object_form": "tabágk(ı)˘, -ákk(ı)˘, -ki˘",
+      "plural_form": "tábagı˘",
+      "usage_examples": [
+        {
+          "nubian": "tábagı˘hawírtertōn˘níčkattıran, haūırt˘awíčkattın˘ tábagi are sewn out of (a strand of) palm-leaf, the palm-leaf is plaited.",
+          "english": "tábagi are sewn out of (a strand of) palm-leaf, the palm-leaf is plaited."
+        }
+      ],
+      "etymology": "[< Ar. طبق id. (a)]",
+      "arabic_translation": "طبق",
+      "arabic_script": "طبق",
+      "categories": [
+        "household",
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "tabbáh˘",
+      "headword_simple": "tabbah",
+      "pos": "n.",
+      "english": [
+        "cook"
+      ],
+      "object_form": "-áhk(ı)˘, -áxk(ı)˘, -ki˘",
+      "plural_form": "-áhı˘, -áxı˘",
+      "etymology": "[< Ar. طبّاخ id.]",
+      "arabic_translation": "طباخ",
+      "arabic_script": "طبّاخ",
+      "categories": [
+        "people",
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "tabbáhn-d(i)˘",
+      "headword_simple": "tabbahndi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the cook",
+        "the cook's"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "tábbɛ",
+      "headword_simple": "tabbe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§2870 ff."
+      ],
+      "english": [
+        "moisten",
+        "wet"
+      ],
+      "verb_forms": {
+        "present": "âı˘tábbɛri˘; (N. -ɛko-, -ɛho-). gori (N. -ɛko-, -ɛho-). ind. pres. âı˘tábbɛri˘; perf. âı˘tábbɛ- gori (N. -ɛko-, -ɛho-). tábbɛrar˘ (-rår; §§2200 ff., 2210) and tábbɛríd˘ (§§2256 ff., 2263) n. moistening. tábbɛr-an (§§3890 ff., 3899) v.t. tell to moisten, etc., let moisten, etc. tábbɛ-bū- (§3931 β) v.i. stat. be in a moistened (etc.) state or condition. tábbɛ-kattī- (N. -ɛha-; §4093) v.p. be moistened, etc. tabhέ (tåb-, -bxέ) v.i. and t. cook [< Ar. طبخ cooking + -έ §3615]. ind. pres. âı˘tabhέri˘ (occ. -hέri- § 1073), er˘tabhέn˘ (-hέ˘, -hέ˘ §939, occ. -hέn˘, -hέ˘, -hέ˘); perf. âı˘tabhέgori˘ (N. -έko-, -έho-). imperat. tabhέ! tabhέrar˘ (tåb-, -bxέ-, -rår˘; §§2200 ff., 2207) and tabhέríd˘ (tåb-, -bxέ-; §§2256 ff., 2260) n. cooking. tabhέr-an (tåb-, -bxέ-; §§3890 ff., 3899) v.t. tell to cook, let cook. tábid˘ n. smith [RSN, §129, 200; with -id˘ cp. íd˘ man (§2141); §2270]. obj. tabídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘ §2462, -ki˘, -ti˘. gen. tábidn˘, -bın˘. pl. tábdı˘. nobrén˘tábid˘ goldsmith. dúngın˘tábid˘ silversmith. šártın˘tábid˘ blacksmith. tábla˘ n. padlock [< Ar. طبلة id.]. obj. -lag˘. pl. -lanč(ı)˘. ˘tā́d˘ (˘tắt˘, ˘tắ˘ §963) postp. (= conj. §§4287, 4328) when [<*tā́-id˘ *coming, arrival, time when, deverbal n. in -id˘ (§2257) of tā́ come]. pres. âı˘tábbɛri˘"
+      },
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "tábbɛrar˘",
+      "headword_simple": "tabberar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200 ff.",
+        "2210",
+        "§§2256 ff.",
+        "2263"
+      ],
+      "english": [
+        "moistening"
+      ],
+      "categories": [
+        "action",
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "tábbɛr-an",
+      "headword_simple": "tabberan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890 ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to moisten",
+        "let moisten"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "tábbɛ-bū-",
+      "headword_simple": "tabbebu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931 β"
+      ],
+      "english": [
+        "be in a moistened state or condition"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "tábbɛ-kattī-",
+      "headword_simple": "tabbekattii",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be moistened"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "tabhé˘",
+      "headword_simple": "tabhe",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§3615"
+      ],
+      "english": [
+        "cook",
+        "cooking"
+      ],
+      "verb_forms": {
+        "present": "âı˘tabhέri˘, er˘tabhέn˘, -hέn˘, -hέ˘, -hέ˘, -hέ˘, -hέ˘, -hέ˘, er˘tabhέn˘ (-hέ˘, -hέ˘ §939, occ. -hέn˘, -hέ˘, -hέ˘); perf. âı˘tabhέgori˘ (N. -έko-, -έho-). imperat. tabhέ! tabhέrar˘ (tåb-, -bxέ-, -rår˘; §§2200 ff., 2207) and tabhέríd˘ (tåb-, -bxέ-; §§2256 ff., 2260) n. cooking. tabhέr-an (tåb-, -bxέ-; §§3890 ff., 3899) v.t. tell to cook, let cook. tábid˘ n. smith [RSN, §129, 200; with -id˘ cp. íd˘ man (§2141); §2270]. obj. tabídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘ §2462, -ki˘, -ti˘. gen. tábidn˘, -bın˘. pl. tábdı˘. nobrén˘tábid˘ goldsmith. dúngın˘tábid˘ silversmith. šártın˘tábid˘ blacksmith. tábla˘ n. padlock [< Ar. طبلة id.]. obj. -lag˘. pl. -lanč(ı)˘. ˘tā́d˘ (˘tắt˘, ˘tắ˘ §963) postp. (= conj. §§4287, 4328) when [<*tā́-id˘ *coming, arrival, time when, deverbal n. in -id˘ (§2257) of tā́ come]. pres. âı˘tabhέri˘ (occ. -hέri- § 1073), er˘tabhέn˘ (-hέ˘, -hέ˘ §939, occ. -hέn˘, -hέ˘, -hέ˘); perf. âı˘tabhέgori˘ (N. -έko-, -έho-). imperat. tabhέ! tabhέrar˘ (tåb-, -bxέ-, -rår˘; §§2200 ff., 2207) and tabhέríd˘ (tåb-, -bxέ-; §§2256 ff., 2260) n. cooking. tabhέr-an (tåb-, -bxέ-; §§3890 ff., 3899) v.t. tell to cook, let cook. tábid˘ n. smith [RSN, §129, 200; with -id˘ cp. íd˘ man (§2141); §2270]. obj. tabídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘ §2462, -ki˘, -ti˘. gen. tábidn˘, -bın˘. pl. tábdı˘. nobrén˘tábid˘ goldsmith. dúngın˘tábid˘ silversmith. šártın˘tábid˘ blacksmith. tábla˘ n. padlock [< Ar. طبلة id.]. obj. -lag˘. pl. -lanč(ı)˘. ˘tā́d˘ (˘tắt˘, ˘tắ˘ §963) postp. (= conj. §§4287, 4328) when [<*tā́-id˘ *coming, arrival, time when, deverbal n. in -id˘ (§2257) of tā́ come]. pres. âı˘tabhέri˘ (occ. -hέri- § 1073), er˘tabhέn˘ (-hέ˘, -hέ˘ §939, occ. -hέn˘, -hέ˘, -hέ˘); perf. âı˘tabhέgori˘ (N. -έko-, -έho-). imperat. tabhέ! tabhέrar˘ (tåb-, -bxέ-, -rår˘; §§2200 ff., 2207) and tabhέríd˘ (tåb-, -bxέ-; §§2256 ff., 2260) n. cooking. tabhέr-an (tåb-, -bxέ-; §§3890 ff., 3899) v.t. tell to cook, let cook. tábid˘ n. smith [RSN, §129, 200; with -id˘ cp. íd˘ man (§2141); §2270]. obj. tabídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘ §2462, -ki˘, -ti˘. gen. tábidn˘, -bın˘. pl. tábdı˘. nobrén˘tábid˘ goldsmith. dúngın˘tábid˘ silversmith. šártın˘tábid˘ blacksmith. tábla˘ n. padlock [< Ar. طبلة id.]. obj. -lag˘. pl. -lanč(ı)˘"
+      },
+      "etymology": "[< Ar. طبخ cooking + -έ §3615]",
+      "arabic_translation": "طَبَخَ",
+      "arabic_script": "طبخ",
+      "categories": [
+        "action",
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "tábid˘",
+      "headword_simple": "tabid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2270"
+      ],
+      "english": [
+        "smith"
+      ],
+      "object_form": "tabídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘",
+      "plural_form": "tábdı˘",
+      "compounds": [
+        {
+          "form": "nobrén˘tábid˘",
+          "meaning": "goldsmith"
+        },
+        {
+          "form": "dúngın˘tábid˘",
+          "meaning": "silversmith"
+        },
+        {
+          "form": "šártın˘tábid˘",
+          "meaning": "blacksmith"
+        }
+      ],
+      "etymology": "[RSN, §129, 200; with -id˘ cp. íd˘ man (§2141); §2270]",
+      "categories": [
+        "people",
+        "profession"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "tábla˘",
+      "headword_simple": "tabla",
+      "pos": "n.",
+      "english": [
+        "padlock"
+      ],
+      "object_form": "-lag˘",
+      "plural_form": "-lanč(ı)˘",
+      "etymology": "[< Ar. طبلة id.]",
+      "arabic_translation": "طبلة (قفل)",
+      "arabic_script": "طبلة",
+      "categories": [
+        "household",
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 208
+    },
+    {
+      "headword": "˘tā́d˘",
+      "headword_simple": "taad",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§963",
+        "§§4287",
+        "4328"
+      ],
+      "english": [
+        "when"
+      ],
+      "etymology": "[< *tā́-id˘ *coming, arrival, time when, deverbal n. in -id˘ (§2257) of tā́ come]",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 208
+    }
+  ]
+}

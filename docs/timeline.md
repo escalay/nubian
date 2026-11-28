@@ -55,3 +55,5 @@ No commits. The time went to queued LLM passes, spot checks and parser fixes (pe
   rest) and this KB. See [ADR 0005](./adr/0005-dmlex-as-the-dictionary-standard.md).
 - Light restructure: the merger moved to `corpus/`, the prototype to `archive/`, `pyproject.toml`
   added, and every folder got a README.
+- API keys moved to one root `.env`; getting-started guide added. Extraction output (JSON + OCR
+  HTML) tracked in git; page images stay local.

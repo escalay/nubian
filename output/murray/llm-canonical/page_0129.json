@@ -1,0 +1,755 @@
+{
+  "book_page_number": 81,
+  "letter_section": "J",
+  "entries": [
+    {
+      "headword": "jāuji",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jāuji"
+        }
+      ],
+      "english": [
+        "talk all together",
+        "twitter"
+      ],
+      "usage_examples": [
+        "jāuji wē (for jáman-čī wē) talk all together, twitter."
+      ],
+      "arabic_translation": "يتحدث بصوت عالٍ، يغرد",
+      "arabic_script": "يتحدث بصوت عالٍ، يغرد",
+      "ipa": "/ˈjaːu.dʒi/",
+      "simple_roman": "jauji",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jāuji wē. = Talk all together."
+    },
+    {
+      "headword": "jaur",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jaur"
+        }
+      ],
+      "english": [
+        "pass through",
+        "ford"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "čoro",
+          "meaning": "Shilluk"
+        },
+        {
+          "language": "Nilotic",
+          "form": "čor",
+          "meaning": "Nuer"
+        }
+      ],
+      "arabic_translation": "يعبر، يخوض",
+      "arabic_script": "يعبر، يخوض",
+      "ipa": "/jaur/",
+      "simple_roman": "jaur",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jaur-ě",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "jaur-ě"
+        }
+      ],
+      "english": [
+        "tin",
+        "lead-foil"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ģauhar",
+          "meaning": "jewel, precious metal"
+        }
+      ],
+      "arabic_translation": "قصدير",
+      "arabic_script": "قصدير",
+      "ipa": "/ˈjau.rɛ/",
+      "simple_roman": "jaure",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jaw-e",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jaw-e"
+        },
+        {
+          "dialect": "D",
+          "form": "jăww"
+        },
+        {
+          "dialect": "ON",
+          "form": "δασ"
+        }
+      ],
+      "english": [
+        "shout",
+        "quarrel aloud",
+        "ululate",
+        "crow",
+        "neigh"
+      ],
+      "arabic_translation": "يصرخ، يزغرد، يصيح",
+      "arabic_script": "يصرخ، يزغرد، يصيح",
+      "ipa": "/ˈja.wɛ/",
+      "simple_roman": "jawe",
+      "categories": [
+        "action",
+        "emotion",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jăwwa-r",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jăwwa-r"
+        },
+        {
+          "dialect": "KD",
+          "form": "jăwwu-r"
+        },
+        {
+          "dialect": "KD",
+          "form": "jau-r"
+        }
+      ],
+      "english": [
+        "wet",
+        "soft"
+      ],
+      "variant_forms": [
+        "jaur-dīsi (half-ripe)"
+      ],
+      "arabic_translation": "مبلل، ناعم",
+      "arabic_script": "مبلل، ناعم",
+      "ipa": "/ˈja.war/",
+      "simple_roman": "jawwar",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jebay",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jebay"
+        }
+      ],
+      "english": [
+        "deliver up",
+        "hand over"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ģaby",
+          "meaning": "collect"
+        }
+      ],
+      "arabic_translation": "يسلم، يورد",
+      "arabic_script": "يسلم، يورد",
+      "ipa": "/dʒeˈbaj/",
+      "simple_roman": "jebay",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jebel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jebel"
+        }
+      ],
+      "english": [
+        "mountain",
+        "hill"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ģabal",
+          "meaning": "mountain"
+        }
+      ],
+      "arabic_translation": "جبل",
+      "arabic_script": "جبل",
+      "ipa": "/ˈdʒe.bel/",
+      "simple_roman": "jebel",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jěd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jěd"
+        },
+        {
+          "dialect": "K",
+          "form": "jőd"
+        }
+      ],
+      "english": [
+        "swear",
+        "promise on oath"
+      ],
+      "arabic_translation": "يقسم، يحلف",
+      "arabic_script": "يقسم، يحلف",
+      "ipa": "/dʒɛd/",
+      "simple_roman": "jed",
+      "categories": [
+        "action",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jěde",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jěde"
+        },
+        {
+          "dialect": "KD",
+          "form": "jáddi"
+        }
+      ],
+      "english": [
+        "natron"
+      ],
+      "arabic_translation": "نطرون",
+      "arabic_script": "نطرون",
+      "ipa": "/ˈdʒɛ.dɛ/",
+      "simple_roman": "jede",
+      "categories": [
+        "nature",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jědub",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jědub"
+        }
+      ],
+      "english": [
+        "graze",
+        "scratch"
+      ],
+      "arabic_translation": "يخدش",
+      "arabic_script": "يخدش",
+      "ipa": "/ˈdʒɛ.dub/",
+      "simple_roman": "jedub",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "an ősi jědub-būm. = My leg is scratched."
+    },
+    {
+      "headword": "jěgad",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "jěgad"
+        },
+        {
+          "dialect": "DM",
+          "form": "jeggád"
+        }
+      ],
+      "english": [
+        "thin",
+        "weak",
+        "feeble"
+      ],
+      "variant_forms": [
+        "jeggādar (fresh, tender)",
+        "jeggád-il (fresh, tender)"
+      ],
+      "arabic_translation": "نحيف، ضعيف",
+      "arabic_script": "نحيف، ضعيف",
+      "ipa": "/ˈdʒɛ.ɡad/",
+      "simple_roman": "jegad",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jěkk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jěkk"
+        },
+        {
+          "dialect": "M",
+          "form": "jak"
+        }
+      ],
+      "english": [
+        "tread on",
+        "trample"
+      ],
+      "arabic_translation": "يدوس، يطأ",
+      "arabic_script": "يدوس، يطأ",
+      "ipa": "/dʒɛk/",
+      "simple_roman": "jekk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jěkkar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jěkkar"
+        },
+        {
+          "dialect": "KDM",
+          "form": "jákkar"
+        }
+      ],
+      "english": [
+        "fish-hook"
+      ],
+      "arabic_translation": "صنارة صيد",
+      "arabic_script": "صنارة صيد",
+      "ipa": "/ˈdʒɛ.kar/",
+      "simple_roman": "jekkar",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "δελ"
+        },
+        {
+          "dialect": "ON",
+          "form": "δειλ"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "yělě"
+        }
+      ],
+      "english": [
+        "age",
+        "time"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ģil",
+          "meaning": "generation"
+        }
+      ],
+      "arabic_translation": "عمر، عصر",
+      "arabic_script": "عمر، عصر",
+      "ipa": "/dʒel/",
+      "simple_roman": "jel",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": true
+    },
+    {
+      "headword": "jěl",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jěl"
+        }
+      ],
+      "english": [
+        "work",
+        "minister"
+      ],
+      "variant_forms": [
+        "jělli (thing, work, business)",
+        "jělli-kiń (idle)",
+        "jělu-köl (busy)",
+        "jělli-kōi (busy)"
+      ],
+      "usage_examples": [
+        "malaika-rī tekki ā-jěli-san = angels ministered unto him."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "yelo",
+          "meaning": "take in hand"
+        },
+        {
+          "language": "Hamitic",
+          "form": "yel",
+          "meaning": "affair"
+        }
+      ],
+      "arabic_translation": "عمل",
+      "arabic_script": "عمل",
+      "ipa": "/dʒɛl/",
+      "simple_roman": "jel",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jelef",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jelef"
+        },
+        {
+          "dialect": "M",
+          "form": "jélew"
+        }
+      ],
+      "english": [
+        "tail"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "zanab",
+          "meaning": "Arabic"
+        }
+      ],
+      "arabic_translation": "ذيل",
+      "arabic_script": "ذيل",
+      "ipa": "/ˈdʒe.lef/",
+      "simple_roman": "jelef",
+      "categories": [
+        "body",
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jěleg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jěleg"
+        }
+      ],
+      "english": [
+        "jackal",
+        "wolf"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "tákwüla",
+          "meaning": "Amharic"
+        },
+        {
+          "language": "Hamitic",
+          "form": "dalehó",
+          "meaning": "Saho/Afar"
+        }
+      ],
+      "arabic_translation": "ابن آوى، ذئب",
+      "arabic_script": "ابن آوى، ذئب",
+      "ipa": "/ˈdʒɛ.leɡ/",
+      "simple_roman": "jeleg",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jěleu",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jěleu"
+        }
+      ],
+      "english": [
+        "wash"
+      ],
+      "variant_forms": [
+        "jělew-īd (the washing)"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "juol",
+          "meaning": "Dinka"
+        },
+        {
+          "language": "Nilotic",
+          "form": "jalo",
+          "meaning": "Kunjan"
+        }
+      ],
+      "arabic_translation": "يغسل",
+      "arabic_script": "يغسل",
+      "ipa": "/ˈdʒɛ.lɛu/",
+      "simple_roman": "jeleu",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jem",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jem"
+        },
+        {
+          "dialect": "KD",
+          "form": "jen"
+        },
+        {
+          "dialect": "ON",
+          "form": "δειλ"
+        }
+      ],
+      "english": [
+        "year"
+      ],
+      "arabic_translation": "سنة",
+      "arabic_script": "سنة",
+      "ipa": "/dʒem/",
+      "simple_roman": "jem",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jěmbi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jěmbi"
+        }
+      ],
+      "english": [
+        "side"
+      ],
+      "usage_examples": [
+        "jěmbi jěmbi-ged dogsum = he embraced and kissed him."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ģanb",
+          "meaning": "side"
+        }
+      ],
+      "arabic_translation": "جانب",
+      "arabic_script": "جانب",
+      "ipa": "/ˈdʒɛm.bi/",
+      "simple_roman": "jembi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "jen",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "jen"
+        },
+        {
+          "dialect": "M",
+          "form": "jem"
+        },
+        {
+          "dialect": "Dai",
+          "form": "šiṅ"
+        }
+      ],
+      "english": [
+        "year"
+      ],
+      "variant_forms": [
+        "jen-do (this year)",
+        "jen talin-būl (next year)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sana-t",
+          "meaning": "year"
+        }
+      ],
+      "arabic_translation": "عام",
+      "arabic_script": "عام",
+      "ipa": "/dʒen/",
+      "simple_roman": "jen",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jéndel-éssě",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jéndel-éssě"
+        },
+        {
+          "dialect": "M",
+          "form": "jénjel-ésse"
+        },
+        {
+          "dialect": "M",
+          "form": "géglandíssi"
+        },
+        {
+          "dialect": "M",
+          "form": "gérgandíssi"
+        }
+      ],
+      "english": [
+        "a sort of lizard"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "gindella",
+          "meaning": "Bongo"
+        }
+      ],
+      "arabic_translation": "سحلية",
+      "arabic_script": "سحلية",
+      "ipa": "/ˈdʒɛn.del.ˈɛ.sɛ/",
+      "simple_roman": "jendelesse",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 81, letter group J. Handled variant spellings for 'year' and the complex lizard forms. Loanwords from Arabic clearly marked."
+}

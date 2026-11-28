@@ -1,0 +1,1289 @@
+{
+  "page_number": 55,
+  "total_entries": 52,
+  "entries": [
+    {
+      "headword": "bōd-",
+      "headword_simple": "bod",
+      "pos": "root",
+      "english": [
+        "run",
+        "running"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wél˘géln˘abágır˘bōdárkon",
+          "english": "the dog, running after the gazelle, caught it."
+        }
+      ],
+      "arabic_translation": "جري",
+      "arabic_script": "جرى",
+      "categories": [
+        "motion",
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bōd-bū-",
+      "headword_simple": "bodbu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§532",
+        "§3931α"
+      ],
+      "english": [
+        "be in a running state or condition",
+        "be a fugitive"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āī˘bōdbūrī (˘bóddūrī)",
+          "english": "I am running away (I am a fugitive)."
+        },
+        {
+          "nubian": "bābúr˘bōdbūn",
+          "english": "the train is going at a good rate."
+        },
+        {
+          "nubian": "nígu-te˘mám˘bōdbuli?",
+          "english": "who are those (over there) running (away)?"
+        }
+      ],
+      "arabic_translation": "يكون في حالة جري أو هروب",
+      "arabic_script": "هارب",
+      "categories": [
+        "motion",
+        "status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bōd-dáb",
+      "headword_simple": "boddab",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "disappear by running",
+        "run out of sight"
+      ],
+      "verb_forms": {
+        "imperative": "bōddáp!"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bōd(ı)r-εg-áǧ-",
+      "headword_simple": "bodr-eg-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 4071ff."
+      ],
+      "english": [
+        "be on the point of running away"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gélı˘bōd'regágran",
+          "english": "the gazelles are on the point of running away."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bōd-ε-dól-",
+      "headword_simple": "bod-e-dol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to run"
+      ],
+      "verb_forms": {
+        "present": "bōd(ı)r-ε-dól-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bōd-ε-má-",
+      "headword_simple": "bod-e-ma",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to run"
+      ],
+      "verb_forms": {
+        "present": "bōd(ı)r-ε-má-"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bōded-áǧ-",
+      "headword_simple": "boded-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation or condition of having run"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bōd-ǧu-tá",
+      "headword_simple": "bod-gu-ta",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§550",
+        "§4147",
+        "§5369b",
+        "§5713"
+      ],
+      "english": [
+        "come after going running",
+        "run there and back"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "súgırtōm˘bōǧǧutárī",
+          "english": "I'll run to the market and back (I'll just run to the market)."
+        },
+        {
+          "nubian": "súgırtōm˘bōǧǧuta",
+          "english": "run to the market and back."
+        },
+        {
+          "nubian": "súŋ˘móŋkom˘bōǧǧuta",
+          "english": "run to the market and back."
+        }
+      ],
+      "categories": [
+        "motion",
+        "commerce"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bōd-tá",
+      "headword_simple": "bod-ta",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§706",
+        "§3747ε'"
+      ],
+      "english": [
+        "come running"
+      ],
+      "verb_forms": {
+        "imperative": "bōtta!, pl. bōttáwe! (-táwε!)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bōttágoran",
+          "english": "they came (have come) running."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bōd-tó",
+      "headword_simple": "bod-to",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§706",
+        "§3747ε'"
+      ],
+      "english": [
+        "enter running",
+        "run in"
+      ],
+      "verb_forms": {
+        "imperative": "bōtto!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "sáp˘kár˘bōttógó",
+          "english": "the cat ran (has run) into the house."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bóddŭ-",
+      "headword_simple": "boddu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§532"
+      ],
+      "english": [
+        "be running"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bóǧ",
+      "headword_simple": "bog",
+      "pos": "v.t. and v.i.",
+      "grammar_refs": [
+        "§4500",
+        "§129",
+        "§200",
+        "§547",
+        "§576",
+        "§962",
+        "§724",
+        "§687"
+      ],
+      "english": [
+        "pour",
+        "pour out",
+        "pour down",
+        "pour away",
+        "descend in a stream",
+        "leak"
+      ],
+      "verb_forms": {
+        "present": "āī˘bóǧ(ı)ri, er˘bóǧın (-gī, -gín) (ind. pres.) / bóǧıl (part. pres.) / bóǧel (part. past.) / bóksı (subj. past.) / bógos! (def. imperat.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éssıb˘bókkorī",
+          "english": "I (have) poured the water out (away)."
+        },
+        {
+          "nubian": "éssıb˘bóǧın",
+          "english": "(a) (s)he pours (out) (the) water; (b) it (the vessel) leaks (water)."
+        },
+        {
+          "nubian": "éssı˘bóǧın",
+          "english": "(the) water (a) pours down; (b) leaks."
+        }
+      ],
+      "etymology": "[< √bóǧ- out §4500; cp. ON. пок id. GNT, s.v.; RSN, §§129, 200]",
+      "arabic_translation": "يسكب أو يصب أو يرشح",
+      "arabic_script": "سكب / رشح",
+      "categories": [
+        "household",
+        "fluids"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 55
+    },
+    {
+      "headword": "bōg-",
+      "headword_simple": "bog-",
+      "pos": "v.",
+      "english": [
+        "fall (of rain or dates)",
+        "leak",
+        "pour down",
+        "descend in a stream"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "áru˘bógkon",
+          "english": "(the) rain fell (has fallen)."
+        },
+        {
+          "nubian": "áru˘bōgóskon",
+          "english": "(the) rain has fallen."
+        },
+        {
+          "nubian": "gırbăd˘bógın",
+          "english": "the water-skin leaks."
+        },
+        {
+          "nubian": "éssı˘bābúrrotōm˘bógın",
+          "english": "(the) water pours down (leaks) from the engine (etc. s.v. bābúr)."
+        },
+        {
+          "nubian": "béntı˘bókkó",
+          "english": "the dates fell (have fallen) down in quantities, sc. from the palm(s)."
+        },
+        {
+          "nubian": "ı́llε˘sı́llıkattıgın˘tabágırtōn˘árıdı r˘bógın",
+          "english": "when wheat is winnowed it descends in a stream from the tray to the ground."
+        }
+      ],
+      "categories": [
+        "Nature",
+        "Liquids"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓgar",
+      "headword_simple": "bogar",
+      "pos": "n.",
+      "english": [
+        "pouring"
+      ],
+      "plural_form": "-gắr",
+      "verb_forms": {
+        "present": "bógar"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓgíd",
+      "headword_simple": "bogid",
+      "pos": "n.",
+      "english": [
+        "pouring"
+      ],
+      "verb_forms": {
+        "present": "bṓgíd"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓg-an",
+      "headword_simple": "bog-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to pour"
+      ],
+      "categories": [
+        "Liquids",
+        "Communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓg-bū-",
+      "headword_simple": "bog-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§3931β"
+      ],
+      "english": [
+        "be in a poured out state or condition"
+      ],
+      "verb_forms": {
+        "present": "bóggū-"
+      },
+      "categories": [
+        "State",
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓg-dĕn",
+      "headword_simple": "bog-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3996-7"
+      ],
+      "english": [
+        "give to the speaker by pouring out",
+        "pour out for the speaker"
+      ],
+      "verb_forms": {
+        "imperative": "bṓgdĕn! (-dē̄!, -dĕ̄!, -dḗ!, -dĕ́!, §945)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "šāı˘toddéb˘bógdĕ",
+          "english": "pour me out a little tea."
+        }
+      ],
+      "etymology": "[-b˘b- < -g˘b- §519]",
+      "categories": [
+        "Giving",
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓg(l)r-εg-ā́g-",
+      "headword_simple": "bog(l)r-eg-aag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to pour"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "áru˘bogı rεgā́gın",
+          "english": "the rain's just going to come down."
+        }
+      ],
+      "categories": [
+        "Weather",
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓg-ε-dól-",
+      "headword_simple": "bog-e-dol-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§1178",
+        "§4022"
+      ],
+      "english": [
+        "be about to pour"
+      ],
+      "compounds": [
+        {
+          "form": "ékkεnε˘bōgεdṓlın",
+          "meaning": "now it's just going to pour (of rain)"
+        }
+      ],
+      "categories": [
+        "Weather",
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓg(l)r-ε-dól-",
+      "headword_simple": "bog(l)r-e-dol-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§4027"
+      ],
+      "english": [
+        "be about to pour"
+      ],
+      "categories": [
+        "Weather",
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓg-ε-mā́-",
+      "headword_simple": "bog-e-maa-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§4036"
+      ],
+      "english": [
+        "become unable to pour"
+      ],
+      "categories": [
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓg(l)r-ε-mā́-",
+      "headword_simple": "bog(l)r-e-maa-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§4041"
+      ],
+      "english": [
+        "become unable to pour"
+      ],
+      "categories": [
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓg-ır",
+      "headword_simple": "bog-ır",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3671"
+      ],
+      "english": [
+        "cause or allow (liquid, etc.) to pour or leak",
+        "pour",
+        "leak"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āı˘bṓgıddı",
+          "english": "I am pouring."
+        },
+        {
+          "nubian": "éssı˘bōgírkorı",
+          "english": "I (have) poured the water away."
+        },
+        {
+          "nubian": "gırbăd˘éssı˘bōgırı́n",
+          "english": "the water-skin lets the water leak."
+        },
+        {
+          "nubian": "ın-gırbăd˘bōgırı́n",
+          "english": "this water-skin leaks."
+        }
+      ],
+      "etymology": "(-b˘b- < -g˘b- §519)",
+      "categories": [
+        "Causative",
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓgırar",
+      "headword_simple": "bogırar",
+      "pos": "n.",
+      "english": [
+        "pouring",
+        "leaking"
+      ],
+      "plural_form": "-rắr",
+      "verb_forms": {
+        "present": "bṓgırar"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓgırı́d",
+      "headword_simple": "bogırıd",
+      "pos": "n.",
+      "english": [
+        "pouring",
+        "leaking"
+      ],
+      "verb_forms": {
+        "present": "bṓgırı́d"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓgk-ıdd(ı)",
+      "headword_simple": "bogk-ıdd(i)",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3725"
+      ],
+      "english": [
+        "cause or allow to pour"
+      ],
+      "verb_forms": {
+        "present": "bókk-",
+        "imperative": "bṓgkıddı!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āı˘tékk˘éssı˘bṓgkıddırı",
+          "english": "I (I'll §5369b) make (let) him (her, it) pour the water out."
+        }
+      ],
+      "etymology": "(-b˘b- < -g˘b- §519)",
+      "categories": [
+        "Causative",
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓgk-ır",
+      "headword_simple": "bogk-ır",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3683"
+      ],
+      "english": [
+        "cause or allow to pour"
+      ],
+      "verb_forms": {
+        "present": "āı˘bṓgkıddı, εr˘bṓgkırı́n"
+      },
+      "categories": [
+        "Causative",
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓg-kattı-",
+      "headword_simple": "bog-kattı-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be poured"
+      ],
+      "verb_forms": {
+        "present": "bókkat-"
+      },
+      "categories": [
+        "Passive",
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bṓg-tır",
+      "headword_simple": "bog-tır",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3998-9"
+      ],
+      "english": [
+        "give to other than the speaker by pouring out",
+        "pour out for other than the speaker"
+      ],
+      "verb_forms": {
+        "present": "bóktır-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "gáhwab˘bṓgtır",
+          "english": "pour him (her) out some coffee."
+        }
+      ],
+      "etymology": "(-b˘b- < -g˘b- §519)",
+      "categories": [
+        "Giving",
+        "Liquids"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bōg-tṓ",
+      "headword_simple": "bog-too",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε"
+      ],
+      "english": [
+        "enter pouring",
+        "pour in"
+      ],
+      "verb_forms": {
+        "present": "bōktṓ"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éssı˘wázbūl˘bōgtṓgon",
+          "english": "the boiling water (has) poured in."
+        }
+      ],
+      "categories": [
+        "Liquids",
+        "Motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 55
+    },
+    {
+      "headword": "bōg-úndur",
+      "headword_simple": "boog-undur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4132"
+      ],
+      "english": [
+        "put in by pouring",
+        "pour in"
+      ],
+      "verb_forms": {
+        "perfect": "bōgundúrkori˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éssıb˘bōgundúrkori˘",
+          "english": "I (have) poured (the) water in."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bógıǧandi˘",
+      "headword_simple": "bogigandi",
+      "grammar_refs": [
+        "s.v. ógıǧ"
+      ],
+      "english": [
+        "I shall become a man"
+      ],
+      "categories": [
+        "phrases"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bóǧǧuta!",
+      "headword_simple": "boggguta",
+      "pos": "imperat.",
+      "grammar_refs": [
+        "s.v. bōd"
+      ],
+      "english": [
+        "run there and back!"
+      ],
+      "categories": [
+        "commands"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bóǧŏ",
+      "headword_simple": "boogo",
+      "pos": "adj.",
+      "english": [
+        "broad",
+        "wide"
+      ],
+      "object_form": "bóǧóg˘",
+      "plural_form": "bóǧórı˘ and bóǧónč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "úru˘bóǧŏn˘",
+          "english": "the river is broad."
+        },
+        {
+          "nubian": "kádε˘bóǧŏn˘",
+          "english": "the cloth is broad."
+        },
+        {
+          "nubian": "sēr˘bóǧŏ-wēd˘dólın˘",
+          "english": "(s)he (it) wants a broad strap."
+        },
+        {
+          "nubian": "ógıǧ˘bóǧómunun˘",
+          "english": "the man is not broad in build."
+        }
+      ],
+      "etymology": "[< √bóğ- out (§4501) + -ō §2562]",
+      "arabic_translation": "عريض",
+      "categories": [
+        "dimension"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bóǧogıd",
+      "headword_simple": "boogogid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2247"
+      ],
+      "english": [
+        "breadth",
+        "width"
+      ],
+      "object_form": "boǧogídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘; -ki˘, -ti˘",
+      "arabic_translation": "عرض",
+      "categories": [
+        "dimension"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bóǧókanε",
+      "headword_simple": "boogokane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2295"
+      ],
+      "english": [
+        "breadth",
+        "width"
+      ],
+      "categories": [
+        "dimension"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bóǧ-an-",
+      "headword_simple": "boog-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become broad",
+        "broaden",
+        "widen"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bóǧam-bū-",
+      "headword_simple": "boogam-buu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in a broadening state or condition",
+        "be in a broadened state or condition"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bóǧóg-ır",
+      "headword_simple": "boogog-ir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3701"
+      ],
+      "english": [
+        "cause or allow to be broad",
+        "broaden",
+        "widen"
+      ],
+      "verb_forms": {
+        "present": "âı˘boǧógıddı˘, εr˘boǧógırın˘ (-rí˘, -rí˘)"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bŏk!",
+      "headword_simple": "bok",
+      "pos": "imperat.",
+      "grammar_refs": [
+        "of bōg"
+      ],
+      "english": [
+        "pour"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bókk(ı)˘",
+      "headword_simple": "bokki",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696a"
+      ],
+      "english": [
+        "thigh"
+      ],
+      "object_form": "-kıg˘",
+      "plural_form": "-kınč(ı)˘",
+      "etymology": "[§2053; RSN, §129]",
+      "arabic_translation": "فخذ",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bókk(ı)˘",
+      "headword_simple": "bokki",
+      "pos": "v.i.",
+      "english": [
+        "hide (oneself)",
+        "go into hiding"
+      ],
+      "verb_forms": {
+        "present": "âı˘bókkırı˘, εr˘bókkın˘ (-kī˘, -kí˘)",
+        "perfect": "âı˘bókkıgori˘ (N. -ıko-, -ıho-)",
+        "imperative": "bókki!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "mάren˘túr˘bókkın˘",
+          "english": "(s)he (it) hides in the (field of) millet."
+        }
+      ],
+      "etymology": "[§2053]",
+      "arabic_translation": "يختبئ",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bókkar",
+      "headword_simple": "bokkar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "hiding"
+      ],
+      "compounds": [
+        {
+          "form": "bokkíd",
+          "meaning": "hiding",
+          "grammar_ref": "§§2256ff."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bókk-an",
+      "headword_simple": "bokk-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to hide",
+        "let hide"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bókkı-bū-",
+      "headword_simple": "bokki-buu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a hidden state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ǧawáb˘kıtám˘tūr˘bokkıbúgon˘",
+          "english": "the letter was hidden in the book."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bókkıbūl",
+      "headword_simple": "bokkibuul",
+      "pos": "n.",
+      "english": [
+        "a village on the right bank of the Nile, just above Old Dongola"
+      ],
+      "object_form": "bokkıbūlg(ı)˘, -gi˘",
+      "usage_examples": [
+        {
+          "nubian": "bokkıbúllo˘",
+          "english": "at (to) B."
+        },
+        {
+          "nubian": "bokkıbúllo˘",
+          "english": "(s)he (it) is (they are) at B."
+        }
+      ],
+      "etymology": "[Hidden]",
+      "categories": [
+        "places"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bokkı-túrb(ı)",
+      "headword_simple": "bokki-turbi",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§520",
+        "§3747ε"
+      ],
+      "english": [
+        "lie hid"
+      ],
+      "verb_forms": {
+        "imperative": "bokkıtúrbi!"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bokkır-εg-āg-",
+      "headword_simple": "bokkir-eg-aag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to hide (oneself)"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bokk-ε-dól-",
+      "headword_simple": "bokk-e-dol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§4022"
+      ],
+      "english": [
+        "be about to hide (oneself)"
+      ],
+      "compounds": [
+        {
+          "form": "bokkır-ε-dól-",
+          "meaning": "be about to hide (oneself)",
+          "grammar_ref": "§4027"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bokkır-ε-ǧú-bū-",
+      "headword_simple": "bokkir-e-gu-buu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to hide (oneself)"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    },
+    {
+      "headword": "bokk-ε-mά-",
+      "headword_simple": "bokk-e-ma",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4036"
+      ],
+      "english": [
+        "become unable to hide (oneself)"
+      ],
+      "compounds": [
+        {
+          "form": "bokkır-ε-mά-",
+          "meaning": "become unable to hide (oneself)",
+          "grammar_ref": "§4041"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 55
+    }
+  ]
+}

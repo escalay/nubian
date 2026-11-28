@@ -1,0 +1,595 @@
+{
+  "book_page_number": 2,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "abā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "abā"
+        }
+      ],
+      "english": [
+        "trousseau"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥibā'",
+          "meaning": "gift"
+        }
+      ],
+      "arabic_translation": "trousseau",
+      "arabic_script": "جهاز العروس",
+      "ipa": "/aˈbaː/",
+      "simple_roman": "abaa",
+      "categories": [
+        "family",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "abā-gā dūl-re. = I bought the trousseau."
+    },
+    {
+      "headword": "ábad",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ábad"
+        },
+        {
+          "dialect": "D",
+          "form": "hábit"
+        },
+        {
+          "dialect": "K",
+          "form": "ábit"
+        }
+      ],
+      "english": [
+        "a plant (Calotropis procera)"
+      ],
+      "variant_forms": [
+        "ábad-nába",
+        "ábit-mágga"
+      ],
+      "arabic_translation": "Calotropis procera",
+      "arabic_script": "عشر",
+      "ipa": "/ˈabad/",
+      "simple_roman": "abad",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ábad būru-r dūl-li. = The calotropis grows in the desert."
+    },
+    {
+      "headword": "abad",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "abad"
+        }
+      ],
+      "english": [
+        "eternity",
+        "for ever"
+      ],
+      "variant_forms": [
+        "abad-la"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "abad",
+          "meaning": "eternity"
+        }
+      ],
+      "arabic_translation": "eternity",
+      "arabic_script": "أبد",
+      "ipa": "/aˈbad/",
+      "simple_roman": "abad",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "abad-la kōn-ir. = It stays for ever."
+    },
+    {
+      "headword": "abāg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "abāg"
+        }
+      ],
+      "english": [
+        "estate",
+        "property in land"
+      ],
+      "arabic_translation": "estate",
+      "arabic_script": "ممتلكات",
+      "ipa": "/aˈbaːg/",
+      "simple_roman": "abaag",
+      "categories": [
+        "agriculture",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "abāg-ka té-re. = I saw the estate."
+    },
+    {
+      "headword": "abāg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "abāg"
+        }
+      ],
+      "english": [
+        "posterior",
+        "backside",
+        "stern",
+        "end"
+      ],
+      "variant_forms": [
+        "abāg-log",
+        "abāg-ir",
+        "abāg-lakin",
+        "abāga-kir",
+        "abāg-an"
+      ],
+      "usage_examples": [
+        "sigir-in abāg",
+        "abāg ěl-gōn kirkummun"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "fuń-öt",
+          "meaning": "buttocks"
+        },
+        {
+          "language": "Nilotic",
+          "form": "amog",
+          "meaning": "buttocks"
+        }
+      ],
+      "arabic_translation": "backside",
+      "arabic_script": "خلفية",
+      "ipa": "/aˈbaːg/",
+      "simple_roman": "abaag",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sigir-in abāg ár-re. = I see the stern of the ship."
+    },
+    {
+      "headword": "aba-kúr-do",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "aba-kúr-do"
+        },
+        {
+          "dialect": "K",
+          "form": "aburkódro"
+        }
+      ],
+      "english": [
+        "white eagle"
+      ],
+      "arabic_translation": "white eagle",
+      "arabic_script": "عقاب أبيض",
+      "ipa": "/a.ba.ˈkur.do/",
+      "simple_roman": "aba-kur-do",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aba-kúr-do óre-r áf-fi. = The white eagle sits on the tree."
+    },
+    {
+      "headword": "abal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "abal"
+        }
+      ],
+      "english": [
+        "bud"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'abl",
+          "meaning": "bud"
+        }
+      ],
+      "arabic_translation": "bud",
+      "arabic_script": "برعم",
+      "ipa": "/aˈbal/",
+      "simple_roman": "abal",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "óf-in abal-gi dūl-re. = I saw the bud of the tree."
+    },
+    {
+      "headword": "abal",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "abal"
+        }
+      ],
+      "english": [
+        "hasten"
+      ],
+      "variant_forms": [
+        "abal-la"
+      ],
+      "arabic_translation": "hurry",
+      "arabic_script": "أسرع",
+      "ipa": "/aˈbal/",
+      "simple_roman": "abal",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "abal-la tā! = Come quickly!"
+    },
+    {
+      "headword": "abal-án",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "abal-án"
+        },
+        {
+          "dialect": "K",
+          "form": "ábál-áy"
+        }
+      ],
+      "english": [
+        "ape"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "abal-áy",
+          "meaning": "ape"
+        },
+        {
+          "language": "Nilotic",
+          "form": "gabel-ā",
+          "meaning": "ape"
+        }
+      ],
+      "arabic_translation": "monkey",
+      "arabic_script": "قرد",
+      "ipa": "/a.bal.ˈan/",
+      "simple_roman": "abal-an",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "abal-án dūl-ka té-re. = I saw a big ape."
+    },
+    {
+      "headword": "abań",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "abań"
+        }
+      ],
+      "english": [
+        "grandfather"
+      ],
+      "arabic_translation": "grandfather",
+      "arabic_script": "جد",
+      "ipa": "/aˈbaɲ/",
+      "simple_roman": "abany",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "abań ai-gi dōr-re. = Grandfather loves me."
+    },
+    {
+      "headword": "abar",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "abar"
+        },
+        {
+          "dialect": "D",
+          "form": "abāre-kir"
+        }
+      ],
+      "english": [
+        "revile",
+        "abuse"
+      ],
+      "variant_forms": [
+        "abar-kir",
+        "abāre-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "abar",
+          "meaning": "cry, weep"
+        }
+      ],
+      "arabic_translation": "revile",
+      "arabic_script": "يشتم",
+      "ipa": "/aˈbar/",
+      "simple_roman": "abar",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id-ka abar-re-kummā. = Do not revile the man."
+    },
+    {
+      "headword": "abār",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "abār"
+        }
+      ],
+      "english": [
+        "be giddy"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'abar",
+          "meaning": "inflammation of the eyes"
+        }
+      ],
+      "arabic_translation": "dizzy",
+      "arabic_script": "يدوخ",
+      "ipa": "/aˈbaːr/",
+      "simple_roman": "abaar",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai abār-re. = I am giddy."
+    },
+    {
+      "headword": "abbu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "abbu"
+        },
+        {
+          "dialect": "KD",
+          "form": "habbu"
+        }
+      ],
+      "english": [
+        "gonorrhoea",
+        "smallpox"
+      ],
+      "arabic_translation": "smallpox",
+      "arabic_script": "جدري",
+      "ipa": "/ˈab.bu/",
+      "simple_roman": "abbu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "abbu-kā kōn-ir. = He has smallpox."
+    },
+    {
+      "headword": "abdemām",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "abdemām"
+        },
+        {
+          "dialect": "M",
+          "form": "dimō"
+        }
+      ],
+      "english": [
+        "liver"
+      ],
+      "arabic_translation": "liver",
+      "arabic_script": "كبد",
+      "ipa": "/ab.de.ˈmaːm/",
+      "simple_roman": "abdemam",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "abdemām-ka té-re. = I saw the liver."
+    },
+    {
+      "headword": "ábdigēr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ábdigēr"
+        }
+      ],
+      "english": [
+        "large snake"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "abdergaga",
+          "meaning": "snake"
+        }
+      ],
+      "arabic_translation": "large snake",
+      "arabic_script": "ثعبان كبير",
+      "ipa": "/ˈab.di.geːr/",
+      "simple_roman": "abdigeer",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ábdigēr būru-r kōn-ir. = A large snake is in the desert."
+    },
+    {
+      "headword": "ábid",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ábid"
+        },
+        {
+          "dialect": "K",
+          "form": "ábidi"
+        },
+        {
+          "dialect": "D",
+          "form": "abd"
+        }
+      ],
+      "english": [
+        "side",
+        "direction",
+        "to",
+        "against"
+      ],
+      "variant_forms": [
+        "abdi",
+        "apti",
+        "atti",
+        "abdi-gi",
+        "abd-ir",
+        "ábi-r"
+      ],
+      "usage_examples": [
+        "Hirudus-k' ábidi",
+        "ai-godōn menil aig' ábid-um"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "gaba",
+          "meaning": "near"
+        }
+      ],
+      "arabic_translation": "side",
+      "arabic_script": "جانب",
+      "ipa": "/ˈa.bid/",
+      "simple_roman": "abid",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Hirudus-k' ábidi. = To Herod."
+    },
+    {
+      "headword": "abi-n",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "abi-n"
+        }
+      ],
+      "english": [
+        "father of",
+        "possessing",
+        "pertaining to"
+      ],
+      "variant_forms": [
+        "abi-n dákki",
+        "abin gummēs",
+        "abin gēs"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "abu",
+          "meaning": "father"
+        }
+      ],
+      "arabic_translation": "father of",
+      "arabic_script": "أبو",
+      "ipa": "/a.ˈbin/",
+      "simple_roman": "abi-n",
+      "categories": [
+        "family",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "abu",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "abi-n dákki ár-re. = I see the turtle (father of shield)."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 2. IPA stress follows Murray's accent marks. Loanwords identified by 'AR.' prefix in source cognates."
+}

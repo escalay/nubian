@@ -29,8 +29,8 @@ Ask before running anything that calls them. Setup from a fresh clone: `docs/get
 
 ## Gotchas
 
-- Only `output/corpus/` is tracked. `output/<book>/` stages and `books/*.pdf` are local, so losing
-  them means re-extracting.
+- `output/` is tracked as JSON and OCR HTML. Page images (`*.png`, scans of copyrighted books) and
+  `books/*.pdf` stay local and must never be committed; losing them means re-rendering from the PDFs.
 - `output/corpus/*.json` is generated. Change the merger and regenerate it, never hand-edit the JSON.
   A regenerated `unified_corpus.json` produces a diff of 100k+ lines; commit it with the code that
   caused it.

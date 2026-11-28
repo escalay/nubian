@@ -1,0 +1,623 @@
+{
+  "book_page_number": 17,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "āwe",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "āwe"
+        },
+        {
+          "dialect": "M",
+          "form": "āu"
+        }
+      ],
+      "english": [
+        "No"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "a'a",
+          "meaning": "No (Bedawi)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "wau",
+          "meaning": "No (Galla)"
+        },
+        {
+          "language": "Central African",
+          "form": "aa",
+          "meaning": "No (Zaghawa)"
+        }
+      ],
+      "arabic_translation": "la",
+      "arabic_script": "لا",
+      "ipa": "/ˈaː.wɛ/",
+      "simple_roman": "aawe",
+      "categories": [
+        "grammar",
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "āwe, ayi mon-ri. = No, I refuse."
+    },
+    {
+      "headword": "awíčče",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "awíčče"
+        }
+      ],
+      "english": [
+        "palm leaves"
+      ],
+      "arabic_translation": "sa'af al-nakhl",
+      "arabic_script": "سعف النخل",
+      "ipa": "/a.ˈwi.tʃɛ/",
+      "simple_roman": "awichche",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "āwir",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "awíčče tōg-ir. = The palm leaves are in the basket."
+    },
+    {
+      "headword": "awíd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "awíd"
+        }
+      ],
+      "english": [
+        "unroll",
+        "spread out"
+      ],
+      "arabic_translation": "nshara",
+      "arabic_script": "نشر",
+      "ipa": "/a.ˈwid/",
+      "simple_roman": "awid",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "āwir",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kámar-k' awíd. = Unroll the mat."
+    },
+    {
+      "headword": "áwi-j",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "áwi-j"
+        },
+        {
+          "dialect": "K",
+          "form": "au-ij"
+        },
+        {
+          "dialect": "K",
+          "form": "ajw-ē"
+        }
+      ],
+      "english": [
+        "weave",
+        "twist",
+        "plait"
+      ],
+      "usage_examples": [
+        "nibit-k' āg-áwij-ri I weave a mat"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "yāwid",
+          "meaning": "twist (Bedawi)"
+        }
+      ],
+      "arabic_translation": "nasaja",
+      "arabic_script": "نسج",
+      "ipa": "/ˈa.wi.dʒ/",
+      "simple_roman": "awij",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nibit-k' āg-áwij-ri. = I weave a mat."
+    },
+    {
+      "headword": "awil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "awil"
+        }
+      ],
+      "english": [
+        "thread"
+      ],
+      "arabic_translation": "khayt",
+      "arabic_script": "خيط",
+      "ipa": "/a.ˈwil/",
+      "simple_roman": "awil",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "ūl",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "awil tōr-ir. = The thread is in the hole."
+    },
+    {
+      "headword": "áwir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "áwir"
+        },
+        {
+          "dialect": "KD",
+          "form": "aur"
+        },
+        {
+          "dialect": "KD",
+          "form": "abir"
+        },
+        {
+          "dialect": "ON",
+          "form": "arp"
+        }
+      ],
+      "english": [
+        "wing",
+        "shoulder",
+        "branch"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "an-bir",
+          "meaning": "wing (Bedawi)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ober",
+          "meaning": "wing (Shilluk)"
+        }
+      ],
+      "arabic_translation": "jinah",
+      "arabic_script": "جناح",
+      "ipa": "/ˈa.wir/",
+      "simple_roman": "awir",
+      "categories": [
+        "body",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kāw-nan áwir. = The wing of the bird."
+    },
+    {
+      "headword": "āwir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "āwir"
+        }
+      ],
+      "english": [
+        "spread"
+      ],
+      "variant_forms": [
+        "awír-te",
+        "awíčče"
+      ],
+      "usage_examples": [
+        "jerīd-nan awírte-gi bārossum he plucked the fronds from the stalks"
+      ],
+      "arabic_translation": "intashara",
+      "arabic_script": "انتشر",
+      "ipa": "/ˈaː.wir/",
+      "simple_roman": "aawir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jerīd-nan awírte-gi bārossum. = He plucked the fronds from the stalks."
+    },
+    {
+      "headword": "áwo(r)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "áwo(r)"
+        },
+        {
+          "dialect": "M",
+          "form": "áwar"
+        }
+      ],
+      "english": [
+        "night"
+      ],
+      "arabic_translation": "layl",
+      "arabic_script": "ليل",
+      "ipa": "/ˈa.wɔ/",
+      "simple_roman": "awo",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "áwar-an tak-ki ká-re. = I came to him at night."
+    },
+    {
+      "headword": "āwri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "āwri"
+        },
+        {
+          "dialect": "D",
+          "form": "áuri"
+        },
+        {
+          "dialect": "M",
+          "form": "awwēr"
+        }
+      ],
+      "english": [
+        "my friend",
+        "partner"
+      ],
+      "arabic_translation": "sadiqi",
+      "arabic_script": "صديقي",
+      "ipa": "/ˈaː.wri/",
+      "simple_roman": "aawri",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "wēr",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "āwri-gi gír-re. = I saw my friend."
+    },
+    {
+      "headword": "āwti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "āwti"
+        },
+        {
+          "dialect": "K",
+          "form": "auti"
+        }
+      ],
+      "english": [
+        "neighbourhood",
+        "vicinity"
+      ],
+      "variant_forms": [
+        "āwt-índi",
+        "āwt-an"
+      ],
+      "usage_examples": [
+        "ten auti-gi around him"
+      ],
+      "arabic_translation": "jiwar",
+      "arabic_script": "جوار",
+      "ipa": "/ˈaː.wti/",
+      "simple_roman": "aawti",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ten auti-gi gír-re. = I looked around him."
+    },
+    {
+      "headword": "áwwō",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "áwwō"
+        },
+        {
+          "dialect": "M",
+          "form": "auwo"
+        }
+      ],
+      "english": [
+        "within",
+        "inside"
+      ],
+      "arabic_translation": "dakhil",
+      "arabic_script": "داخل",
+      "ipa": "/ˈa.wːoː/",
+      "simple_roman": "awwoo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nōg-an áwwō. = Inside the house."
+    },
+    {
+      "headword": "áwwu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "áwwu"
+        },
+        {
+          "dialect": "M",
+          "form": "áwwi"
+        },
+        {
+          "dialect": "M",
+          "form": "arwu"
+        }
+      ],
+      "english": [
+        "rain"
+      ],
+      "arabic_translation": "matar",
+      "arabic_script": "مطر",
+      "ipa": "/ˈa.wːu/",
+      "simple_roman": "awwu",
+      "categories": [
+        "weather",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "root": "árū",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "áwwi dú-ri. = The rain is falling."
+    },
+    {
+      "headword": "-āy",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-āy"
+        },
+        {
+          "dialect": "KDM",
+          "form": "-ē"
+        }
+      ],
+      "english": [
+        "nominal suffix"
+      ],
+      "usage_examples": [
+        "ābāl-āy K. ape",
+        "gölgöd-āy K. frog"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "-āwi",
+          "meaning": "Ethiopic suffix"
+        },
+        {
+          "language": "Hamitic",
+          "form": "-āy",
+          "meaning": "Bedawi suffix"
+        }
+      ],
+      "arabic_translation": "lahiqa ismiyya",
+      "arabic_script": "لاحقة إسمية",
+      "ipa": "/aːj/",
+      "simple_roman": "aay",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ay-ar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ay-ar"
+        }
+      ],
+      "english": [
+        "life"
+      ],
+      "arabic_translation": "hayat",
+      "arabic_script": "حياة",
+      "ipa": "/a.ˈjar/",
+      "simple_roman": "ayar",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "ań",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay-ar bá-re. = Life is good."
+    },
+    {
+      "headword": "ayi",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ayi"
+        },
+        {
+          "dialect": "K",
+          "form": "ai"
+        }
+      ],
+      "english": [
+        "I"
+      ],
+      "arabic_translation": "ana",
+      "arabic_script": "أنا",
+      "ipa": "/a.ˈji/",
+      "simple_roman": "ayi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ayi ká-re. = I came."
+    },
+    {
+      "headword": "ayi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ayi"
+        }
+      ],
+      "english": [
+        "elbow"
+      ],
+      "arabic_translation": "mifraq",
+      "arabic_script": "مرفق",
+      "ipa": "/a.ˈji/",
+      "simple_roman": "ayi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ayi-ki tē-re. = I touched the elbow."
+    },
+    {
+      "headword": "ayi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ayi"
+        },
+        {
+          "dialect": "M",
+          "form": "āi"
+        }
+      ],
+      "english": [
+        "heart"
+      ],
+      "arabic_translation": "qalb",
+      "arabic_script": "قلب",
+      "ipa": "/a.ˈji/",
+      "simple_roman": "ayi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ayi dag-ir. = The heart is beating."
+    },
+    {
+      "headword": "ayir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ayir"
+        },
+        {
+          "dialect": "M",
+          "form": "ār"
+        },
+        {
+          "dialect": "M",
+          "form": "arr"
+        }
+      ],
+      "english": [
+        "bring",
+        "lead"
+      ],
+      "arabic_translation": "ahdara",
+      "arabic_script": "أحضر",
+      "ipa": "/a.ˈjir/",
+      "simple_roman": "ayir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman-ki ayir. = Bring water."
+    },
+    {
+      "headword": "ayri",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ayri"
+        }
+      ],
+      "english": [
+        "male"
+      ],
+      "arabic_translation": "dhakar",
+      "arabic_script": "ذكر",
+      "ipa": "/a.ˈjri/",
+      "simple_roman": "ayri",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tī ayri. = A male cow (bull)."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 17. Most words relate to body parts or common actions. Note the significant overlap in pronunciation for 'ayi' (I, elbow, or heart) across different dialects."
+}

@@ -1,0 +1,539 @@
+{
+  "book_page_number": 122,
+  "letter_section": "M",
+  "entries": [
+    {
+      "headword": "min-di",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "•̑̑̑–•̑̑̑–̑̑"
+        }
+      ],
+      "english": [
+        "piece",
+        "bit",
+        "piecemeal",
+        "odds and ends"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "Amh. minámin",
+          "meaning": "odds and ends"
+        }
+      ],
+      "arabic_translation": "قطعة",
+      "arabic_script": "قطعة",
+      "ipa": "/Ɂin.di/",
+      "simple_roman": "mindi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Amharic",
+      "is_archaic": true
+    },
+    {
+      "headword": "minē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "minē"
+        },
+        {
+          "dialect": "KM",
+          "form": "minnē"
+        },
+        {
+          "dialect": "KM",
+          "form": "minna"
+        }
+      ],
+      "english": [
+        "pigeon"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "mnw-t",
+          "meaning": "pigeon"
+        }
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/ɁiɔneȐ/",
+      "simple_roman": "minee",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "minē jig-ir. = The pigeon is flying."
+    },
+    {
+      "headword": "mińmiń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "mińmiń"
+        }
+      ],
+      "english": [
+        "measles"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ba. myen",
+          "meaning": "be ill"
+        },
+        {
+          "language": "Hamitic",
+          "form": "mimin",
+          "meaning": "pain"
+        }
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/Ɂiɲ.miɲ/",
+      "simple_roman": "minyminy",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mir"
+        }
+      ],
+      "english": [
+        "lay hands on"
+      ],
+      "usage_examples": [
+        "mir-ed-ir"
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/Ɂir/",
+      "simple_roman": "mir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mġr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mġr"
+        }
+      ],
+      "english": [
+        "run"
+      ],
+      "variant_forms": [
+        "mġra-dāf",
+        "mġra-fāl",
+        "mġr-kir"
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/ɁiȐr/",
+      "simple_roman": "miir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "qbal-la mġra-kira. = Come here at once!"
+    },
+    {
+      "headword": "mġr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mġr"
+        }
+      ],
+      "english": [
+        "fail",
+        "decrease",
+        "be lacking"
+      ],
+      "variant_forms": [
+        "mġr-bšl",
+        "marwa-fġ"
+      ],
+      "usage_examples": [
+        "ekki wēr mġr-in"
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/ɁiȐr/",
+      "simple_roman": "miir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mġr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mġr"
+        }
+      ],
+      "english": [
+        "prevent",
+        "hinder",
+        "obstruct",
+        "block up"
+      ],
+      "usage_examples": [
+        "mġr-ed-ar-ki wēris-kŁmunum"
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/ɁiȐr/",
+      "simple_roman": "miir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mġr",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mġr"
+        },
+        {
+          "dialect": "ON",
+          "form": "•̑̑̑̑̕"
+        }
+      ],
+      "english": [
+        "barren",
+        "childless"
+      ],
+      "arabic_translation": "عاقر",
+      "arabic_script": "لا فلال",
+      "ipa": "/ɁiȐr/",
+      "simple_roman": "miir",
+      "categories": [
+        "family",
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mġri",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mġri"
+        },
+        {
+          "dialect": "M",
+          "form": "mġr"
+        }
+      ],
+      "english": [
+        "new"
+      ],
+      "variant_forms": [
+        "mġri-kāne",
+        "mġria-kir",
+        "mġri-ań"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Som. mir",
+          "meaning": "cleanse"
+        }
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/ɁiȐ.ri/",
+      "simple_roman": "miiri",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mirās",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mirās"
+        }
+      ],
+      "english": [
+        "inheritance"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "mġrāth",
+          "meaning": "inheritance"
+        }
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/ɁiɴaȐs/",
+      "simple_roman": "miraas",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mir-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mir-ē"
+        }
+      ],
+      "english": [
+        "inlet of the Nile",
+        "pond",
+        "pool"
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/Ɂir.eȐ/",
+      "simple_roman": "miree",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mirġ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mirġ"
+        }
+      ],
+      "english": [
+        "arrow"
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/ɁiɴiȐ/",
+      "simple_roman": "mirii",
+      "categories": [
+        "military",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "mirmēt-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mirmēt-ti"
+        }
+      ],
+      "english": [
+        "green dura, cooked, dried, and pounded"
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/Ɂir.ɁeȐt.ti/",
+      "simple_roman": "mirmetti",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mir-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "mir-ti"
+        }
+      ],
+      "english": [
+        "embankment",
+        "dam"
+      ],
+      "usage_examples": [
+        "mirti-n mŁl-la near the dam"
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/Ɂir.ti/",
+      "simple_roman": "mirti",
+      "categories": [
+        "water",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mġs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mġs"
+        },
+        {
+          "dialect": "KD",
+          "form": "mġse"
+        }
+      ],
+      "english": [
+        "sprinkle",
+        "drizzle"
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/ɁiȐs/",
+      "simple_roman": "miis",
+      "categories": [
+        "weather",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "misi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "misi"
+        },
+        {
+          "dialect": "KD",
+          "form": "missi"
+        },
+        {
+          "dialect": "M",
+          "form": "mań"
+        },
+        {
+          "dialect": "ON",
+          "form": "•̑̑̑̑"
+        },
+        {
+          "dialect": "Mid",
+          "form": "pġdi"
+        }
+      ],
+      "english": [
+        "eye"
+      ],
+      "variant_forms": [
+        "misi-kalań",
+        "misi-kātti",
+        "misi-n gede",
+        "misi-n ājin",
+        "misi-n dġlti"
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/Ɂi.si/",
+      "simple_roman": "misi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "misla-ń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "misla-ń"
+        },
+        {
+          "dialect": "M",
+          "form": "misla-ńgi"
+        },
+        {
+          "dialect": "K",
+          "form": "wisla-ńgi"
+        }
+      ],
+      "english": [
+        "snake"
+      ],
+      "arabic_translation": "الألفاء",
+      "arabic_script": "الألفاء",
+      "ipa": "/Ɂis.laŁ/",
+      "simple_roman": "mislang",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "misla-ńgi gulgul-ir. = The snake is crawling."
+    }
+  ],
+  "extraction_notes": "Extracted multiple distinct entries for the headword 'mġr' based on differing parts of speech and meanings as presented in the source. Included ON (Old Nubian) forms where provided in Murray's specific script as hints. Provided enrichment for Basic Nubian words like Eye (misi) and Snake (misla-n)."
+}

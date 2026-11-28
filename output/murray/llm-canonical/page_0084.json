@@ -1,0 +1,761 @@
+{
+  "book_page_number": 36,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "dímin",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dímin"
+        },
+        {
+          "dialect": "M",
+          "form": "dímē"
+        },
+        {
+          "dialect": "Mid",
+          "form": "timmi"
+        }
+      ],
+      "english": [
+        "ten"
+      ],
+      "variant_forms": [
+        "dímin-ti (D. tenth)",
+        "dím-itti (M. tenth)",
+        "dímn-itti (K. tenth)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tamín",
+          "meaning": "Bedawi"
+        },
+        {
+          "language": "Hamitic",
+          "form": "támmān",
+          "meaning": "Saho"
+        },
+        {
+          "language": "Hamitic",
+          "form": "tóban",
+          "meaning": "Somali"
+        },
+        {
+          "language": "Nilotic",
+          "form": "tomon",
+          "meaning": "Masai/Turkana"
+        }
+      ],
+      "arabic_translation": "ʿašara",
+      "arabic_script": "عشرة",
+      "ipa": "/ˈdiː.min/",
+      "simple_roman": "diimin",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Dímin tō-g-a kabb-i. = Let us eat ten dates."
+    },
+    {
+      "headword": "dímō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dímō"
+        },
+        {
+          "dialect": "D",
+          "form": "dímŏ"
+        }
+      ],
+      "english": [
+        "chameleon"
+      ],
+      "arabic_translation": "ḥirbāʾ",
+      "arabic_script": "حرباء",
+      "ipa": "/ˈdiː.moː/",
+      "simple_roman": "dimoo",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Dímō dōn-ir kof-i. = The chameleon is on the wall."
+    },
+    {
+      "headword": "dimō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dimō"
+        }
+      ],
+      "english": [
+        "liver"
+      ],
+      "arabic_translation": "kabid",
+      "arabic_script": "كبد",
+      "ipa": "/di.ˈmoː/",
+      "simple_roman": "dimoo",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Dimō ay-gi waǧ-i. = My liver hurts."
+    },
+    {
+      "headword": "diñ-ara",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "diñ-ara"
+        }
+      ],
+      "english": [
+        "whore"
+      ],
+      "arabic_translation": "ʿāhira",
+      "arabic_script": "عاهرة",
+      "ipa": "/diɲ.a.ra/",
+      "simple_roman": "diny-ara",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "diñg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "diñg"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲇⲓⲅ-"
+        }
+      ],
+      "english": [
+        "fight",
+        "quarrel"
+      ],
+      "variant_forms": [
+        "diñgi (war)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dung",
+          "meaning": "Barea/Bari"
+        },
+        {
+          "language": "Nilotic",
+          "form": "dung",
+          "meaning": "Masai: cut off, kill"
+        }
+      ],
+      "arabic_translation": "qitāl",
+      "arabic_script": "قتال",
+      "ipa": "/diɲɡ/",
+      "simple_roman": "dinyg",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "diñíl-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "diñíl-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "digíl-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "jigíl-ti"
+        }
+      ],
+      "english": [
+        "kidneys"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "t'onkola",
+          "meaning": "Bedawi"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ñokollome",
+          "meaning": "Bongo"
+        }
+      ],
+      "arabic_translation": "kulā",
+      "arabic_script": "كلى",
+      "ipa": "/di.ˈɲil.ti/",
+      "simple_roman": "dinyil-ti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "diñin-tē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "diñin-tē"
+        },
+        {
+          "dialect": "M",
+          "form": "digin-tē"
+        }
+      ],
+      "english": [
+        "variety of Dolichos lablab"
+      ],
+      "arabic_translation": "lūbiyā ʿafin",
+      "arabic_script": "لوبيا عفن",
+      "ipa": "/di.ˈɲin.teː/",
+      "simple_roman": "dinyin-tee",
+      "categories": [
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "diñir-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "diñir-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "šiñír-ti"
+        }
+      ],
+      "english": [
+        "hair"
+      ],
+      "arabic_translation": "šaʿr",
+      "arabic_script": "شعر",
+      "ipa": "/di.ˈɲir.ti/",
+      "simple_roman": "dinyir-ti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dir"
+        }
+      ],
+      "english": [
+        "shoe",
+        "sandal"
+      ],
+      "arabic_translation": "ḥiḏāʾ",
+      "arabic_script": "حذاء",
+      "ipa": "/dir/",
+      "simple_roman": "dir",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dirbād",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dirbād"
+        }
+      ],
+      "english": [
+        "hen"
+      ],
+      "arabic_translation": "daǧāǧa",
+      "arabic_script": "دجاجة",
+      "ipa": "/dir.ˈbaːd/",
+      "simple_roman": "dirbaad",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dirim",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dirim"
+        }
+      ],
+      "english": [
+        "hare"
+      ],
+      "arabic_translation": "ʾarnab barrī",
+      "arabic_script": "أرنب بري",
+      "ipa": "/di.rim/",
+      "simple_roman": "dirim",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dīs",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dīs"
+        }
+      ],
+      "english": [
+        "blood"
+      ],
+      "usage_examples": [
+        "ēñčī-n dīs menstruation"
+      ],
+      "arabic_translation": "dam",
+      "arabic_script": "دم",
+      "ipa": "/diːs/",
+      "simple_roman": "diis",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "disti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "disti"
+        }
+      ],
+      "english": [
+        "large saucepan",
+        "pot"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "dist"
+        },
+        {
+          "language": "Hamitic",
+          "form": "disti",
+          "meaning": "Somali/Galla"
+        },
+        {
+          "language": "Egyptian",
+          "form": "dš"
+        }
+      ],
+      "arabic_translation": "qidr",
+      "arabic_script": "قدر",
+      "ipa": "/ˈdis.ti/",
+      "simple_roman": "disti",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dit",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "dit"
+        }
+      ],
+      "english": [
+        "laugh"
+      ],
+      "arabic_translation": "ḍaḥak",
+      "arabic_script": "ضحك",
+      "ipa": "/dit/",
+      "simple_roman": "dit",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dīw",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "dīw"
+        }
+      ],
+      "english": [
+        "lintel beam",
+        "cross-beam that supports a waterwheel"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dīwa",
+          "meaning": "Bedawi: Mimosa nilotica"
+        }
+      ],
+      "arabic_translation": "ʿāriḍa",
+      "arabic_script": "عارضة",
+      "ipa": "/diːw/",
+      "simple_roman": "diiw",
+      "categories": [
+        "house",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "díwir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "díwir"
+        },
+        {
+          "dialect": "DM",
+          "form": "díwi"
+        },
+        {
+          "dialect": "DM",
+          "form": "díbir"
+        },
+        {
+          "dialect": "K",
+          "form": "tūr"
+        }
+      ],
+      "english": [
+        "evening",
+        "night"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ere",
+          "meaning": "Hausa: night"
+        },
+        {
+          "language": "Egyptian",
+          "form": "ⲉϥⲱⲣⲉ",
+          "meaning": "Coptic"
+        }
+      ],
+      "arabic_translation": "masāʾ",
+      "arabic_script": "مساء",
+      "ipa": "/ˈdi.wir/",
+      "simple_roman": "diwir",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Díwir gall-ir ay-gi dōn-a. = Wait for me in the evening."
+    },
+    {
+      "headword": "diyi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "diyi"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲇⲓⲉ"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲇⲉⲓⲉ"
+        }
+      ],
+      "english": [
+        "great",
+        "strong",
+        "many"
+      ],
+      "usage_examples": [
+        "in diy-a it has power, is effective, here"
+      ],
+      "arabic_translation": "ʿaẓīm",
+      "arabic_script": "عظيم",
+      "ipa": "/ˈdi.ji/",
+      "simple_roman": "diyi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ter diyi min i-re. = He is greater than you."
+    },
+    {
+      "headword": "do",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "do"
+        },
+        {
+          "dialect": "Dai",
+          "form": "dor"
+        }
+      ],
+      "english": [
+        "skin"
+      ],
+      "arabic_translation": "ǧild",
+      "arabic_script": "جلد",
+      "ipa": "/do/",
+      "simple_roman": "do",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-do",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "-do"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-du"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "-di"
+        }
+      ],
+      "english": [
+        "common nominal suffix",
+        "indefinite article"
+      ],
+      "usage_examples": [
+        "ku-du (stone)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "-do",
+          "meaning": "Nandi: indefinite article"
+        }
+      ],
+      "ipa": "/do/",
+      "simple_roman": "do",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "-do",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-do"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲇⲟ"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲇⲱ"
+        }
+      ],
+      "english": [
+        "in",
+        "to",
+        "till"
+      ],
+      "usage_examples": [
+        "-dotōn from"
+      ],
+      "arabic_translation": "ʾilā",
+      "arabic_script": "إلى",
+      "ipa": "/do/",
+      "simple_roman": "do",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "dō"
+        }
+      ],
+      "english": [
+        "stream"
+      ],
+      "arabic_translation": "ǧadwal",
+      "arabic_script": "جدول",
+      "ipa": "/doː/",
+      "simple_roman": "doo",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dobbo",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dobbo"
+        },
+        {
+          "dialect": "M",
+          "form": "dib"
+        }
+      ],
+      "english": [
+        "bad",
+        "evil"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "dw",
+          "meaning": "A.E."
+        },
+        {
+          "language": "Hamitic",
+          "form": "dibi",
+          "meaning": "Galla: troublesome"
+        }
+      ],
+      "arabic_translation": "sayyiʾ",
+      "arabic_script": "سيء",
+      "ipa": "/ˈdob.bo/",
+      "simple_roman": "dobbo",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ya dobbo ubŭr-ti! = O evil cinder! (a term of abuse)"
+    },
+    {
+      "headword": "doddob",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "doddob"
+        }
+      ],
+      "english": [
+        "steep bank"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ḍiḍib",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "ǧurf",
+      "arabic_script": "جرف",
+      "ipa": "/ˈdod.dob/",
+      "simple_roman": "doddob",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 36 contains a high number of body parts (kidneys, hair, liver, blood) and the number ten. Murray notes the Old Nubian (O.N.) scripts for 'fight' and 'great', which have been included. Some entries like '-do' function as suffixes or postpositions rather than independent nouns."
+}

@@ -1,0 +1,661 @@
+{
+  "book_page_number": 13,
+  "letter_section": "ǎr-i—arrāg",
+  "entries": [
+    {
+      "headword": "ǎr-i",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ǎr-i"
+        },
+        {
+          "dialect": "M",
+          "form": "ār-o"
+        }
+      ],
+      "english": [
+        "twenty",
+        "twentieth"
+      ],
+      "variant_forms": [
+        "arenti",
+        "arinti"
+      ],
+      "cognates": [
+        {
+          "language": "Dairawi",
+          "form": "tar-bu",
+          "meaning": "twenty"
+        }
+      ],
+      "arabic_translation": "عشرون",
+      "arabic_script": "عشرون",
+      "ipa": "/ˈar.i/",
+      "simple_roman": "ari",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ǎr-i kal-is. = Twenty days."
+    },
+    {
+      "headword": "ari",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ari"
+        }
+      ],
+      "english": [
+        "neighbour"
+      ],
+      "variant_forms": [
+        "kā-n ari"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "are",
+          "meaning": "neighbour (Ge'ez)"
+        }
+      ],
+      "arabic_translation": "جار",
+      "arabic_script": "جار",
+      "ipa": "/ˈa.ri/",
+      "simple_roman": "ari",
+      "categories": [
+        "family",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā-n ari-ka tōgi-r. = I met the household neighbour."
+    },
+    {
+      "headword": "arib-ō",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "arib-ō"
+        },
+        {
+          "dialect": "D",
+          "form": "ar-kir"
+        }
+      ],
+      "english": [
+        "kindle",
+        "light"
+      ],
+      "arabic_translation": "أشعل",
+      "arabic_script": "أشعل",
+      "ipa": "/aˈri.boː/",
+      "simple_roman": "arib-oo",
+      "categories": [
+        "action",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "iwwi-ka arib-ō. = Kindle the fire."
+    },
+    {
+      "headword": "ariči",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ariči"
+        },
+        {
+          "dialect": "D",
+          "form": "arinče",
+          "plural": "arinče-nčī"
+        }
+      ],
+      "english": [
+        "necklace of beads"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ϩⲣⲏⲥⲓ",
+          "meaning": "Coptic"
+        },
+        {
+          "language": "Semitic",
+          "form": "ḥaras",
+          "meaning": "Arabic"
+        }
+      ],
+      "arabic_translation": "قلادة",
+      "arabic_script": "قلادة",
+      "ipa": "/aˈri.tʃi/",
+      "simple_roman": "arichi",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ariči mān bēle? = Where is the necklace?"
+    },
+    {
+      "headword": "arid",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "arid"
+        }
+      ],
+      "english": [
+        "earth",
+        "earthquake",
+        "path"
+      ],
+      "variant_forms": [
+        "arid-in hissi",
+        "ōsi-n arid"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ard",
+          "meaning": "earth"
+        }
+      ],
+      "arabic_translation": "أرض",
+      "arabic_script": "أرض",
+      "ipa": "/ˈa.rid/",
+      "simple_roman": "arid",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "arid-in hissi dogur-i. = The earthquake was heard."
+    },
+    {
+      "headword": "arif",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "arif"
+        },
+        {
+          "dialect": "K",
+          "form": "árub"
+        }
+      ],
+      "english": [
+        "fold",
+        "bend"
+      ],
+      "variant_forms": [
+        "aríffi-kir",
+        "árub-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥaraf",
+          "meaning": "turn, bend"
+        }
+      ],
+      "arabic_translation": "طوى",
+      "arabic_script": "طوى",
+      "ipa": "/ˈa.rif/",
+      "simple_roman": "arif",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kadi-ka aríffi-kir. = Fold the cloth."
+    },
+    {
+      "headword": "arig",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "arig"
+        }
+      ],
+      "english": [
+        "side",
+        "thigh",
+        "sideways"
+      ],
+      "variant_forms": [
+        "arík-ked",
+        "argi-log"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "wark",
+          "meaning": "Arabic side/hip"
+        },
+        {
+          "language": "Semitic",
+          "form": "yarēk",
+          "meaning": "Hebrew side"
+        }
+      ],
+      "arabic_translation": "جنب",
+      "arabic_script": "جنب",
+      "ipa": "/ˈa.rig/",
+      "simple_roman": "arig",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "isai-nen arík-ked? = On which side?"
+    },
+    {
+      "headword": "árij",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "árij"
+        },
+        {
+          "dialect": "M",
+          "form": "arji"
+        },
+        {
+          "dialect": "M",
+          "form": "arč"
+        }
+      ],
+      "english": [
+        "flesh",
+        "meat",
+        "gums",
+        "passion"
+      ],
+      "variant_forms": [
+        "nid-n árij",
+        "árij tanga"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "riñ",
+          "meaning": "Dinka"
+        },
+        {
+          "language": "Nilotic",
+          "form": "riño",
+          "meaning": "Shilluk/Nuer"
+        },
+        {
+          "language": "Hamitic",
+          "form": "eñ-iriñ",
+          "meaning": "Masai"
+        }
+      ],
+      "arabic_translation": "لحم",
+      "arabic_script": "لحم",
+      "ipa": "/ˈa.ridʒ/",
+      "simple_roman": "arij",
+      "categories": [
+        "body",
+        "food",
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "árij-ka kab-i. = Eat the meat."
+    },
+    {
+      "headword": "ariñ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ariñ"
+        },
+        {
+          "dialect": "M",
+          "form": "arn"
+        },
+        {
+          "dialect": "K",
+          "form": "atiñ"
+        },
+        {
+          "dialect": "K",
+          "form": "ajiñ"
+        }
+      ],
+      "english": [
+        "sneeze"
+      ],
+      "arabic_translation": "عطس",
+      "arabic_script": "عطس",
+      "ipa": "/aˈriɲ/",
+      "simple_roman": "ariny",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ariñ-ir. = I sneeze."
+    },
+    {
+      "headword": "arj",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "arj"
+        }
+      ],
+      "english": [
+        "cook",
+        "cooked beans"
+      ],
+      "variant_forms": [
+        "arj-ō"
+      ],
+      "arabic_translation": "طبخ",
+      "arabic_script": "طبخ",
+      "ipa": "/ardʒ/",
+      "simple_roman": "arj",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "arj-ō-ka jē-r. = I brought the cooked beans."
+    },
+    {
+      "headword": "árk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "árk"
+        },
+        {
+          "dialect": "M",
+          "form": "árke"
+        }
+      ],
+      "english": [
+        "throw",
+        "throw away",
+        "shake off",
+        "destroy",
+        "take counsel",
+        "hook and line"
+      ],
+      "variant_forms": [
+        "šōr-ki árk",
+        "árke"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "rek",
+          "meaning": "Masai throw down"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ryak",
+          "meaning": "Dinka devastate"
+        }
+      ],
+      "arabic_translation": "رمى",
+      "arabic_script": "رمى",
+      "ipa": "/ark/",
+      "simple_roman": "ark",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šōr-ki árk. = Take counsel (throw lots)."
+    },
+    {
+      "headword": "arki",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "arki"
+        }
+      ],
+      "english": [
+        "mud",
+        "Nile mud"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "roķüá",
+          "meaning": "Khamir mud"
+        }
+      ],
+      "arabic_translation": "طين",
+      "arabic_script": "طين",
+      "ipa": "/ˈar.ki/",
+      "simple_roman": "arki",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "arki tōr-il-ir. = The mud is in the fields."
+    },
+    {
+      "headword": "arki",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "arki"
+        }
+      ],
+      "english": [
+        "tone"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "‘arak",
+          "meaning": "voice/tone"
+        }
+      ],
+      "arabic_translation": "نبرة",
+      "arabic_script": "نبرة",
+      "ipa": "/ˈar.ki/",
+      "simple_roman": "arki",
+      "categories": [
+        "music",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "armaj",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "armaj"
+        }
+      ],
+      "english": [
+        "stuttering",
+        "gibbering"
+      ],
+      "arabic_translation": "تمتمة",
+      "arabic_script": "تمتمة",
+      "ipa": "/arˈmadʒ/",
+      "simple_roman": "armaj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "āro",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "arō"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ari"
+        },
+        {
+          "dialect": "Mid",
+          "form": "addē"
+        }
+      ],
+      "english": [
+        "white",
+        "pure in heart",
+        "shine"
+      ],
+      "variant_forms": [
+        "kumbu-n arō",
+        "arōy-an",
+        "arōy-an-bū",
+        "ā-arō-kōl"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "αλωσ",
+          "meaning": "Coptic white"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ēra",
+          "meaning": "Bedawi white"
+        },
+        {
+          "language": "Nilotic",
+          "form": "eren-ko",
+          "meaning": "Barea white"
+        }
+      ],
+      "arabic_translation": "أبيض",
+      "arabic_script": "أبيض",
+      "ipa": "/ˈaː.ro/",
+      "simple_roman": "aaroo",
+      "categories": [
+        "color",
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "root": "ā",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "misi-n arō. = The white of the eye."
+    },
+    {
+      "headword": "arr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "arr"
+        },
+        {
+          "dialect": "M",
+          "form": "err"
+        },
+        {
+          "dialect": "ON",
+          "form": "app"
+        }
+      ],
+      "english": [
+        "bring"
+      ],
+      "arabic_translation": "أحضر",
+      "arabic_script": "أحضر",
+      "ipa": "/ar/",
+      "simple_roman": "arr",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman-ka arr-e. = Bring the water."
+    },
+    {
+      "headword": "arrāg",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "arrāg"
+        }
+      ],
+      "english": [
+        "short shirt"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "‘arāka-t",
+          "meaning": "cloth for imbibing sweat"
+        }
+      ],
+      "arabic_translation": "عراقة",
+      "arabic_script": "عراقة",
+      "ipa": "/arˈraːg/",
+      "simple_roman": "arraag",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 13. Noted dialect variants for color (āro) and numerical twentieth forms. Identified loanwords from Arabic like arid (earth) and arrāg (shirt/sweat-cloth)."
+}

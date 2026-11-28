@@ -1,0 +1,571 @@
+{
+  "book_page_number": 89,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kai",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kai"
+        },
+        {
+          "dialect": "DM",
+          "form": "ka-j"
+        }
+      ],
+      "english": [
+        "mend",
+        "repair",
+        "work in wood",
+        "work in metal"
+      ],
+      "variant_forms": [
+        "kai-in duŋgi",
+        "ka-j"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "nyeú",
+          "meaning": "metal, money"
+        },
+        {
+          "language": "Nilotic",
+          "form": "gaña",
+          "meaning": "metal, money"
+        }
+      ],
+      "arabic_translation": "يصلح",
+      "arabic_script": "أصلح",
+      "ipa": "/ˈka.i/",
+      "simple_roman": "kai",
+      "categories": [
+        "tool",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tōr-ka kai-ri. = I repair the door."
+    },
+    {
+      "headword": "kaiw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kaiw"
+        }
+      ],
+      "english": [
+        "destroy",
+        "scatter as dust"
+      ],
+      "arabic_translation": "يدمر",
+      "arabic_script": "دمر",
+      "ipa": "/ˈka.iw/",
+      "simple_roman": "kaiw",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kīd-ka kaiw-ri. = I destroy the wall."
+    },
+    {
+      "headword": "kaj",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kaj"
+        },
+        {
+          "dialect": "M",
+          "form": "kay"
+        },
+        {
+          "dialect": "Dai",
+          "form": "koj"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kudji"
+        },
+        {
+          "dialect": "Mid",
+          "form": "uči"
+        }
+      ],
+      "english": [
+        "donkey",
+        "horse"
+      ],
+      "variant_forms": [
+        "kaj-in für",
+        "kač-in gör",
+        "kač-fógor"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kyeú",
+          "meaning": "animal"
+        }
+      ],
+      "arabic_translation": "حمار",
+      "arabic_script": "حمار",
+      "ipa": "/ˈkaɟ/",
+      "simple_roman": "kaj",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kaj kerti-la. = The donkey is in the field."
+    },
+    {
+      "headword": "kak",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kak"
+        }
+      ],
+      "english": [
+        "warm oneself",
+        "be hot"
+      ],
+      "variant_forms": [
+        "kakke-gir"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "kok",
+          "meaning": "fire"
+        },
+        {
+          "language": "Semitic",
+          "form": "kėkuĭa",
+          "meaning": "dry by heat"
+        }
+      ],
+      "arabic_translation": "يستدفئ",
+      "arabic_script": "استدفأ",
+      "ipa": "/ˈkak/",
+      "simple_roman": "kak",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay iwwi-la kak-ri. = I warm myself at the fire."
+    },
+    {
+      "headword": "kāk",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kāk"
+        }
+      ],
+      "english": [
+        "snake"
+      ],
+      "arabic_translation": "ثعبان",
+      "arabic_script": "ثعبان",
+      "ipa": "/ˈkaːk/",
+      "simple_roman": "kaak",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kāk nog-ir i-m-un. = The snake went into the house."
+    },
+    {
+      "headword": "kaka",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kaka"
+        },
+        {
+          "dialect": "M",
+          "form": "körkī"
+        }
+      ],
+      "english": [
+        "frog"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "aguak",
+          "meaning": "frog"
+        }
+      ],
+      "arabic_translation": "ضفدع",
+      "arabic_script": "ضفدع",
+      "ipa": "/ˈka.ka/",
+      "simple_roman": "kaka",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kaka aman-la tūl-i. = The frog jumped in the water."
+    },
+    {
+      "headword": "kakar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kakar"
+        }
+      ],
+      "english": [
+        "stone"
+      ],
+      "arabic_translation": "حجر",
+      "arabic_script": "حجر",
+      "ipa": "/ˈka.kar/",
+      "simple_roman": "kakar",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kake",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kake"
+        }
+      ],
+      "english": [
+        "gnat"
+      ],
+      "arabic_translation": "بعوضة",
+      "arabic_script": "بعوضة",
+      "ipa": "/ˈka.ke/",
+      "simple_roman": "kake",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kákram",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kákram"
+        }
+      ],
+      "english": [
+        "jawbone"
+      ],
+      "arabic_translation": "عظم الفك",
+      "arabic_script": "عظم الفك",
+      "ipa": "/ˈkak.ram/",
+      "simple_roman": "kakram",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kal",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kal"
+        },
+        {
+          "dialect": "Birked",
+          "form": "kil"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kal"
+        }
+      ],
+      "english": [
+        "eat",
+        "bite",
+        "itch",
+        "bread",
+        "food"
+      ],
+      "variant_forms": [
+        "kal fitti",
+        "kal-gid",
+        "kal-gídir",
+        "kal-kir",
+        "kal-kátti",
+        "kal-isse"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "akal",
+          "meaning": "eat"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kal",
+          "meaning": "eat"
+        }
+      ],
+      "arabic_translation": "يأكل",
+      "arabic_script": "أكل",
+      "ipa": "/ˈkal/",
+      "simple_roman": "kal",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kal-ka kal-ar-i. = Eat the food."
+    },
+    {
+      "headword": "kalad",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kalad"
+        }
+      ],
+      "english": [
+        "last for ever"
+      ],
+      "variant_forms": [
+        "v.i. last for ever"
+      ],
+      "usage_examples": [
+        "last for ever"
+      ],
+      "arabic_translation": "يخلد",
+      "arabic_script": "خلد",
+      "simple_roman": "kalad",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "halad",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kálad",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kálad"
+        },
+        {
+          "dialect": "D",
+          "form": "kélet"
+        }
+      ],
+      "english": [
+        "fish",
+        "Cyprinus lepidotus"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "korlax",
+          "meaning": "species of fish"
+        }
+      ],
+      "arabic_translation": "سمكة",
+      "arabic_script": "سمكة",
+      "ipa": "/ˈka.lad/",
+      "simple_roman": "kalad",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kale",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kold",
+          "form": "kale"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "kal-to"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "kal-de"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kal-tü"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ka-tü"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kal-té"
+        }
+      ],
+      "english": [
+        "eye"
+      ],
+      "variant_forms": [
+        "katě-n do",
+        "katě-n dēlŭ",
+        "ar-n gal-to"
+      ],
+      "cognates": [
+        {
+          "language": "KDM",
+          "form": "nal",
+          "meaning": "see"
+        }
+      ],
+      "arabic_translation": "عين",
+      "arabic_script": "عين",
+      "ipa": "/ˈka.le/",
+      "simple_roman": "kale",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "kal (to see)",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kaltu-n do. = Eyelid."
+    },
+    {
+      "headword": "kálē",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kálē"
+        },
+        {
+          "dialect": "KD",
+          "form": "karē"
+        },
+        {
+          "dialect": "M",
+          "form": "kanē"
+        }
+      ],
+      "english": [
+        "gift for a bride"
+      ],
+      "variant_forms": [
+        "s. karē : kanē M. a gift for a bride"
+      ],
+      "arabic_translation": "هدية العروس",
+      "arabic_script": "هدية العروس",
+      "simple_roman": "kaalee",
+      "categories": [
+        "family",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Semitic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kalisse",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kalisse"
+        },
+        {
+          "dialect": "KD",
+          "form": "kāníssē"
+        }
+      ],
+      "english": [
+        "dough"
+      ],
+      "variant_forms": [
+        "k. naddi"
+      ],
+      "arabic_translation": "عجين",
+      "arabic_script": "عجين",
+      "ipa": "/kaˈlis.se/",
+      "simple_roman": "kalisse",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kalisse",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kalisse"
+        },
+        {
+          "dialect": "K",
+          "form": "kinísse"
+        }
+      ],
+      "english": [
+        "thorns"
+      ],
+      "arabic_translation": "شوك",
+      "arabic_script": "شوك",
+      "ipa": "/kaˈlis.se/",
+      "simple_roman": "kalisse",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Entries on this page include several homophones or near-homophones for 'kal' and 'kalisse'. 'Kaj' appears with significant dialect variation across Kenzi, Dongolawi, Mahas, and the Kordofan dialects. Note that 'kal' serves as both the verb for eating and the noun for food/bread in many dialects."
+}

@@ -1,0 +1,727 @@
+{
+  "book_page_number": 74,
+  "letter_section": "I",
+  "entries": [
+    {
+      "headword": "indī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "indī"
+        }
+      ],
+      "english": [
+        "my mother"
+      ],
+      "variant_forms": [
+        "indī-kégit"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "indō",
+          "meaning": "Kafa"
+        },
+        {
+          "language": "Hamitic",
+          "form": "énde",
+          "meaning": "Bedawi"
+        },
+        {
+          "language": "Nilotic",
+          "form": "addā",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "أمي",
+      "arabic_script": "أُمِّي",
+      "ipa": "/inˈdiː/",
+      "simple_roman": "indii",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "indī ğal-ir. = My mother is sitting."
+    },
+    {
+      "headword": "indo",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "indo"
+        }
+      ],
+      "english": [
+        "why?"
+      ],
+      "arabic_translation": "لماذا",
+      "arabic_script": "لِمَاذَا؟",
+      "ipa": "/ˈindo/",
+      "simple_roman": "indo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "indo",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "indo"
+        },
+        {
+          "dialect": "M",
+          "form": "índo"
+        },
+        {
+          "dialect": "ON",
+          "form": "emω"
+        },
+        {
+          "dialect": "Mid",
+          "form": "inde"
+        }
+      ],
+      "english": [
+        "here"
+      ],
+      "variant_forms": [
+        "indo-tōn"
+      ],
+      "arabic_translation": "هنا",
+      "arabic_script": "هُنَا",
+      "ipa": "/ˈindo/",
+      "simple_roman": "indo",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "root": "in, -do",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iñge",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "iñge"
+        },
+        {
+          "dialect": "KD",
+          "form": "iñgri"
+        },
+        {
+          "dialect": "M",
+          "form": "uñgir"
+        },
+        {
+          "dialect": "Dai",
+          "form": "iñgo"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "iña"
+        }
+      ],
+      "english": [
+        "sweet",
+        "fresh"
+      ],
+      "variant_forms": [
+        "iñgir-ittel",
+        "iñ-ittel"
+      ],
+      "arabic_translation": "حلو",
+      "arabic_script": "حُلْو",
+      "ipa": "/ˈiɲge/",
+      "simple_roman": "inye",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iñgeča",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "iñgeča"
+        }
+      ],
+      "english": [
+        "maternal aunt"
+      ],
+      "arabic_translation": "خالة",
+      "arabic_script": "خَالَة",
+      "ipa": "/iˈɲget͡ʃa/",
+      "simple_roman": "inyecha",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "eča(r)",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "íñgiri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "íñgiri"
+        }
+      ],
+      "english": [
+        "soot"
+      ],
+      "arabic_translation": "سخام",
+      "arabic_script": "سُخَام",
+      "ipa": "/ˈiɲgiɾi/",
+      "simple_roman": "inyiri",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "in-j",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "in-j"
+        }
+      ],
+      "english": [
+        "take (intensive)"
+      ],
+      "arabic_translation": "أخذ",
+      "arabic_script": "أَخَذَ (بِشِدَّة)",
+      "ipa": "/ind͡ʒ/",
+      "simple_roman": "inj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "ind",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "inn",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "inn"
+        }
+      ],
+      "english": [
+        "take",
+        "pick up"
+      ],
+      "usage_examples": [
+        "imperative in pl. in-an."
+      ],
+      "arabic_translation": "أخذ",
+      "arabic_script": "أَخَذَ",
+      "ipa": "/inː/",
+      "simple_roman": "inn",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "ind",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "inni",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "inni"
+        }
+      ],
+      "english": [
+        "thine"
+      ],
+      "arabic_translation": "لك",
+      "arabic_script": "لَكَ",
+      "ipa": "/ˈinːi/",
+      "simple_roman": "inni",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "i-r + -ni",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-inni",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-inni"
+        }
+      ],
+      "english": [
+        "then"
+      ],
+      "arabic_translation": "إذن",
+      "arabic_script": "إِذَنْ",
+      "ipa": "/inːi/",
+      "simple_roman": "inni",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "-n",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "in-tall-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "in-tall-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "in-tille"
+        },
+        {
+          "dialect": "KD",
+          "form": "ittille"
+        },
+        {
+          "dialect": "K",
+          "form": "entelle"
+        }
+      ],
+      "english": [
+        "needle"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "taltala",
+          "meaning": "Tigre: to sew"
+        },
+        {
+          "language": "Hamitic",
+          "form": "tartar",
+          "meaning": "Saho/Afar: needle"
+        }
+      ],
+      "arabic_translation": "إبرة",
+      "arabic_script": "إِبْرَة",
+      "ipa": "/in.talˈleː/",
+      "simple_roman": "intallee",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "inta-ñ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "inta-ñ"
+        }
+      ],
+      "english": [
+        "brother"
+      ],
+      "variant_forms": [
+        "inta-ñ terdo"
+      ],
+      "arabic_translation": "أخ",
+      "arabic_script": "أَخ",
+      "ipa": "/inˈtaɲ/",
+      "simple_roman": "intany",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "intāti",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "intāti"
+        }
+      ],
+      "english": [
+        "then"
+      ],
+      "variant_forms": [
+        "is-intāti",
+        "is-antāki"
+      ],
+      "arabic_translation": "حينئذ",
+      "arabic_script": "حِينَئِذٍ",
+      "ipa": "/inˈtaːti/",
+      "simple_roman": "intaati",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "in-tāg-ki",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-inti",
+      "pos": "null",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "-inti"
+        },
+        {
+          "dialect": "KM",
+          "form": "-itti"
+        }
+      ],
+      "english": [
+        "ordinal suffix"
+      ],
+      "usage_examples": [
+        "iskod-ínti ninth."
+      ],
+      "arabic_translation": "لاحقة ترتيبية",
+      "arabic_script": "لَاحِقَة لِلْأَعْدَاد التَّرْتِيبِيَّة",
+      "ipa": "/inti/",
+      "simple_roman": "inti",
+      "categories": [
+        "grammar",
+        "number"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "intin",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "intin"
+        }
+      ],
+      "english": [
+        "yours (plural)"
+      ],
+      "variant_forms": [
+        "intimbāb",
+        "intimbes"
+      ],
+      "arabic_translation": "لكم",
+      "arabic_script": "لَكُمْ",
+      "ipa": "/inˈtin/",
+      "simple_roman": "intin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "e-r, i-r",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iñišši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "iñišši"
+        },
+        {
+          "dialect": "D",
+          "form": "igišši"
+        },
+        {
+          "dialect": "K",
+          "form": "agišši"
+        }
+      ],
+      "english": [
+        "the first milk given by any animal",
+        "colostrum"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ungúáš",
+          "meaning": "Bil.: butter-milk"
+        }
+      ],
+      "arabic_translation": "لبأ",
+      "arabic_script": "لَبَأ",
+      "ipa": "/iˈɲiʃːi/",
+      "simple_roman": "inyishi",
+      "categories": [
+        "food",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-iñ",
+      "pos": "null",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-iñ"
+        },
+        {
+          "dialect": "M",
+          "form": "-ñ"
+        }
+      ],
+      "english": [
+        "suffix forming abstract nouns"
+      ],
+      "usage_examples": [
+        "bán-iñ speech.",
+        "fañ-iñ hunger."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "-iña",
+          "meaning": "Khamir"
+        }
+      ],
+      "arabic_translation": "لاحقة اسمية",
+      "arabic_script": "لَاحِقَة لِلْأَسْمَاء الْمُجَرَّدَة",
+      "ipa": "/iɲ/",
+      "simple_roman": "iny",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iñ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "iñ"
+        },
+        {
+          "dialect": "K",
+          "form": "eñ"
+        },
+        {
+          "dialect": "K",
+          "form": "ey"
+        }
+      ],
+      "english": [
+        "be full"
+      ],
+      "variant_forms": [
+        "iñi-kir"
+      ],
+      "arabic_translation": "شبع",
+      "arabic_script": "شَبِعَ",
+      "ipa": "/iɲ/",
+      "simple_roman": "iny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "i-r",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "i-r"
+        }
+      ],
+      "english": [
+        "ye",
+        "you (plural)"
+      ],
+      "arabic_translation": "أنتم",
+      "arabic_script": "أَنْتُمْ",
+      "ipa": "/iɾ/",
+      "simple_roman": "ir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "i-r",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "i-r"
+        },
+        {
+          "dialect": "KD",
+          "form": "e-r"
+        },
+        {
+          "dialect": "ON",
+          "form": "eιpon"
+        }
+      ],
+      "english": [
+        "thou",
+        "you (singular)"
+      ],
+      "arabic_translation": "أنت",
+      "arabic_script": "أَنْتَ",
+      "ipa": "/iɾ/",
+      "simple_roman": "ir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ir"
+        },
+        {
+          "dialect": "Mid",
+          "form": "irr"
+        }
+      ],
+      "english": [
+        "man",
+        "anyone"
+      ],
+      "variant_forms": [
+        "ir-kabī"
+      ],
+      "arabic_translation": "إنسان",
+      "arabic_script": "إِنْسَان",
+      "ipa": "/iɾ/",
+      "simple_roman": "ir",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "id",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ir"
+        }
+      ],
+      "english": [
+        "bleat",
+        "roar"
+      ],
+      "arabic_translation": "ثغا",
+      "arabic_script": "ثَغَا",
+      "ipa": "/iɾ/",
+      "simple_roman": "ir",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "irr",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ir",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ir"
+        },
+        {
+          "dialect": "Dai",
+          "form": "il"
+        },
+        {
+          "dialect": "Mid",
+          "form": "sel"
+        }
+      ],
+      "english": [
+        "ten (in compounds)"
+      ],
+      "usage_examples": [
+        "tūsko M. thirty.",
+        "il todyun Dai. thirty."
+      ],
+      "arabic_translation": "عشرة",
+      "arabic_script": "عَشَرَة (فِي الْمُرَكَّبَات)",
+      "ipa": "/iɾ/",
+      "simple_roman": "ir",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 74 contains many entries for words starting with 'i-'. Note the repetition of 'iñišši' in the source text which seems to be a redundant entry. The word 'ir' has three distinct entries covering person, animal sound, and the number ten. Murray's references to 'O.N.' (Old Nubian) such as 'emω' and 'eιpon' are kept in forms."
+}

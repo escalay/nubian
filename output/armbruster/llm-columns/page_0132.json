@@ -1,0 +1,891 @@
+{
+  "page_number": 132,
+  "total_entries": 30,
+  "entries": [
+    {
+      "headword": "káde˘",
+      "headword_simple": "kade",
+      "pos": "n.",
+      "english": [
+        "cloth",
+        "garment"
+      ],
+      "object_form": "-deg˘u",
+      "plural_form": "kadénč(ı)˘",
+      "verb_forms": {
+        "present": "káden˘níğıl˘ (-n˘n- < -g˘n- §625)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "káden˘níğıl˘ and kadénčın˘níğıl˘",
+          "english": "tailor"
+        }
+      ],
+      "categories": [
+        "clothing",
+        "textiles"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 132
+    },
+    {
+      "headword": "kúm˘káde˘",
+      "headword_simple": "kum kade",
+      "pos": "n.",
+      "english": [
+        "sail",
+        "sails"
+      ],
+      "verb_forms": {
+        "present": "kúm˘káde˘ (-m˘k- < -bn˘k- § 586)"
+      },
+      "categories": [
+        "nautical",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 132
+    },
+    {
+      "headword": "kádub˘ (-dıb)",
+      "headword_simple": "kadub",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4541",
+        "§ 568"
+      ],
+      "english": [
+        "dig the surface of",
+        "dig on the surface of",
+        "hoe up",
+        "dig",
+        "dig up",
+        "dig out"
+      ],
+      "verb_forms": {
+        "present": "aî˘kádub(ı)rı˘ (ind. pres.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "arítkı˘kádup˘",
+          "english": "dig up the ground."
+        },
+        {
+          "nubian": "ógıığ˘arítkı˘túbrogεk˘kádubın˘ (-k˘k- < -d˘k- §568)",
+          "english": "the man turns over the ground with a hoe."
+        },
+        {
+          "nubian": "nógorı˘kadúbmunan˘",
+          "english": "female slaves don't dig."
+        },
+        {
+          "nubian": "gabúrkı˘kadúbkoran˘",
+          "english": "they (have) dug the (a) grave."
+        }
+      ],
+      "etymology": "[perhaps contains √ká- *cut (§4541); > Sudan Ar. كَدَّب id. (a)]",
+      "arabic_translation": "hoeing/digging",
+      "arabic_script": "كَدَّب",
+      "categories": [
+        "agriculture",
+        "labor"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 132
+    },
+    {
+      "headword": "kádubar˘ (-dıb-, -bàr-; §§ 2200ff.)",
+      "headword_simple": "kadubar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff."
+      ],
+      "english": [
+        "digging"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 132
+    },
+    {
+      "headword": "kadubíd˘ (-dıb-; §§ 2256ff.)",
+      "headword_simple": "kadubid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff."
+      ],
+      "english": [
+        "digging"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 132
+    },
+    {
+      "headword": "kádub-an (-dıb-; §§ 3890ff.)",
+      "headword_simple": "kadub-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to dig",
+        "let dig"
+      ],
+      "categories": [
+        "labor"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 132
+    },
+    {
+      "headword": "kádub-bǔ- (-dıb-; § 3931β)",
+      "headword_simple": "kadub-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a dug state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árıd˘kádubbūn˘",
+          "english": "the soil is (has been) turned over."
+        },
+        {
+          "nubian": "kúl˘kádubbūn˘",
+          "english": "a (the) hole is (has been) dug."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 132
+    },
+    {
+      "headword": "kadubεd-áğ- (-dıb-; §§ 3877ff.)",
+      "headword_simple": "kadubed-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877ff."
+      ],
+      "english": [
+        "be in the situation of having dug"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "arídkı˘kadubεdáğın˘",
+          "english": "he has turned over the soil."
+        },
+        {
+          "nubian": "kúlgı˘kadıbedáğın˘",
+          "english": "he has dug the (a) hole."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 132
+    },
+    {
+      "headword": "kádub-kattı- (-dıb-, -upk-, -ıpk-; § 4093)",
+      "headword_simple": "kadub-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093",
+        "§ 4647",
+        "§ 580"
+      ],
+      "english": [
+        "be dug"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árıd˘kadubkattóskó˘",
+          "english": "the soil has been turned over."
+        },
+        {
+          "nubian": "kúl˘kádıpkattıgó˘",
+          "english": "the hole was (holes were § 4647) (has been, have been) dug."
+        },
+        {
+          "nubian": "kúl˘dúl-lēr˘kadupkattóskó˘ (-l-l- < -l-w- § 580)",
+          "english": "a large hole has been dug."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 132
+    },
+    {
+      "headword": "kǎğ˘",
+      "headword_simple": "kag",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2045"
+      ],
+      "english": [
+        "snake"
+      ],
+      "object_form": "kǎğk(ı)˘, kǎkk(ı)˘, -ki˘",
+      "plural_form": "kǎğı˘",
+      "usage_examples": [
+        {
+          "nubian": "éssıŋ˘kǎğ˘ and éssın-tūŋ˘kǎğ˘",
+          "english": "a Nile fish, of a dark colour, resembling an eel, Polypterus sp."
+        }
+      ],
+      "etymology": "[§ 2054] [water-snake]",
+      "categories": [
+        "animals",
+        "reptiles"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 132
+    },
+    {
+      "headword": "kǎğ-tod˘ (kǎktod˘; § 2369)",
+      "headword_simple": "kag-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2369",
+        "§ 2462"
+      ],
+      "english": [
+        "miserable snake",
+        "wretched snake"
+      ],
+      "object_form": "-tōdk(ı)˘, -tōtk(ı)˘, -tōkk(ı)˘, -tõtt(ı)˘ (§ 2462), -ki˘, -ti˘",
+      "plural_form": "káğtonı˘, kákt-",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 132
+    },
+    {
+      "headword": "kāŋ-tōd˘",
+      "headword_simple": "kaŋ-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2366",
+        "§4696d",
+        "§2462"
+      ],
+      "english": [
+        "young of snake"
+      ],
+      "object_form": "-tōdk(ı)˘, -tōtk(ı)˘, -tókk(ı)˘, -tótt(ı)˘, -ki˘, -ti˘",
+      "plural_form": "káŋtonı˘",
+      "usage_examples": [
+        {
+          "nubian": "kāŋtódun˘",
+          "english": "it's a young snake."
+        },
+        {
+          "nubian": "kāŋtōd˘belóskó˘",
+          "english": "the little snake has come (gone) out."
+        }
+      ],
+      "arabic_translation": "فرخ الثعبان",
+      "arabic_script": "فرخ الثعبان",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 132
+    },
+    {
+      "headword": "káŋ-d(ı)˘",
+      "headword_simple": "kaŋ-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§643",
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the (a) snake"
+      ],
+      "arabic_translation": "متعلق بالثعبان",
+      "arabic_script": "متعلق بالثعبان",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 132
+    },
+    {
+      "headword": "kág",
+      "headword_simple": "kag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§2054",
+        "§129",
+        "§655",
+        "§5541"
+      ],
+      "english": [
+        "carry on one",
+        "have about one's person",
+        "carry",
+        "bear",
+        "bring along",
+        "keep",
+        "observe (as a fast)"
+      ],
+      "verb_forms": {
+        "present": "âı˘kág(l)rı˘, er˘kágın˘ (-ɡı̄n˘, -ɡī˘ )”,  “perfect”: “âı˘kágkorı˘ (˘kákkorı˘)”,  “imperative”: “kák!"
+      },
+      "compounds": [
+        {
+          "form": "kágar˘",
+          "meaning": "carrying on one, etc.",
+          "grammar_ref": "§§2200ff."
+        },
+        {
+          "form": "kāɡíd˘",
+          "meaning": "carrying on one, etc.",
+          "grammar_ref": "§§2256ff."
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ár˘dúŋɡık˘kágmunun˘",
+          "english": "we haven't the (any) money on us."
+        },
+        {
+          "nubian": "áŋ˘kálɡı˘kágın˘",
+          "english": "(s)he carries (brings along) my (our) food."
+        },
+        {
+          "nubian": "âı˘dértık˘kágri˘",
+          "english": "I keep the fast."
+        },
+        {
+          "nubian": "ramadāṇ˘kágmunan˘",
+          "english": "they don't keep Ramaḍān."
+        }
+      ],
+      "etymology": "[§2054; cp. ON. κακ bring, carry GNT, s.v.; RSN, §129]",
+      "arabic_translation": "يحمل، يراقب",
+      "arabic_script": "يحمل",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 132
+    },
+    {
+      "headword": "káčč(ı)˘",
+      "headword_simple": "kacci",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d",
+        "§525",
+        "§2325",
+        "§2228",
+        "§586"
+      ],
+      "english": [
+        "investing tissue",
+        "rind",
+        "bark",
+        "skin",
+        "crust",
+        "shell",
+        "husk",
+        "pod"
+      ],
+      "object_form": "-čıɡ˘",
+      "plural_form": "-čınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "bérn˘káčč(ı)˘ and bérn-káčč(ı)˘",
+          "english": "(a) bark of trunk; (b) shaving(s)."
+        },
+        {
+          "nubian": "ɡ̌ówwıŋ˘káčč(ı)˘",
+          "english": "bark of tree."
+        },
+        {
+          "nubian": "hášam˘káčč(ı)˘",
+          "english": "shaving(s)."
+        },
+        {
+          "nubian": "káln˘káčč(ı)˘",
+          "english": "crust(s) of bread."
+        },
+        {
+          "nubian": "kúmbuŋ˘káčč(ı)˘",
+          "english": "egg-shell(s)."
+        },
+        {
+          "nubian": "úɡuŋ˘káčč(ı)˘",
+          "english": "bean-pod(s), bean-husk(s)."
+        }
+      ],
+      "etymology": "[< *káɡt(ı)˘ (§525) < kág + -t of n. act. (§2325), concrete what one carries on one §2228]",
+      "arabic_translation": "قشرة، لحاء",
+      "arabic_script": "قشرة",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 132
+    },
+    {
+      "headword": "kaɡákk(ı)",
+      "headword_simple": "kagakki",
+      "pos": "v.i.",
+      "english": [
+        "cluck"
+      ],
+      "verb_forms": {
+        "present": "ter˘kaɡákkın˘ (-kı̄n˘, -kī˘ )”,  “perfect”: “ter˘kaɡákkıɡon˘ (-ɡõn˘, -ɡón˘, N. -ıkon˘, -kõn˘, -kón˘, -ıhon˘, -hõn˘, -hó˘)"
+      },
+      "compounds": [
+        {
+          "form": "kaɡákkar˘",
+          "meaning": "clucking",
+          "grammar_ref": "§§2200ff."
+        },
+        {
+          "form": "kaɡakkíd˘",
+          "meaning": "clucking",
+          "grammar_ref": "§§2256ff."
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúrmade˘kaɡákkın, tén˘sı˘síwıɡonon˘ ābbáññı̄n˘",
+          "english": "the hen clucks, she is talking to her chickens."
+        }
+      ],
+      "etymology": "[onom.]",
+      "arabic_translation": "يقرق (صوت الدجاجة)",
+      "arabic_script": "يقرق",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 132
+    },
+    {
+      "headword": "kaɡrúss(ı)˘",
+      "headword_simple": "kagrussi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§686",
+        "§4542",
+        "§3665",
+        "§2324",
+        "§2319"
+      ],
+      "english": [
+        "irritating skin-disease",
+        "itch",
+        "mange"
+      ],
+      "object_form": "-sıɡ˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘hánu˘kaɡrússık˘kó˘",
+          "english": "this donkey has the mange."
+        }
+      ],
+      "etymology": "[< *kaɡı rúst(ı)˘ (§686) < √kág- get hot (§4542) + -ır caus. (§3665) + ús˘ evil + -t dem. (§2324), so *that evil (thing that) heats (§2319); SMN, p. 452 s.v. κακλ̄]",
+      "arabic_translation": "جرب، حكة مخرشة",
+      "arabic_script": "جرب",
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 132
+    },
+    {
+      "headword": "káɡ̆˘",
+      "headword_simple": "kaǧ",
+      "pos": "n.",
+      "english": [
+        "horse",
+        "beam (in water-wheel)"
+      ],
+      "etymology": "[RSN, §200]",
+      "arabic_translation": "حصان، عارضة في الساقية",
+      "arabic_script": "حصان",
+      "categories": [
+        "animals",
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 132
+    },
+    {
+      "headword": "kág˘",
+      "headword_simple": "kag",
+      "pos": "n.",
+      "english": [
+        "buried cross-beams",
+        "structural timber of a waterwheel",
+        "horse"
+      ],
+      "verb_forms": {
+        "present": "káğk(ı)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "on the kág˘ rests the end of the téwrɛ",
+          "english": "the end of the téwrɛ rests on the kág˘"
+        }
+      ],
+      "arabic_translation": "حصان / عارضة خشبية",
+      "categories": [
+        "anatomy",
+        "animals",
+        "agriculture",
+        "technology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    },
+    {
+      "headword": "káğ˘ıb˘bél",
+      "headword_simple": "kağıbbel",
+      "pos": "n.",
+      "english": [
+        "rainbow"
+      ],
+      "verb_forms": {
+        "present": "káğ˘ıb˘bél"
+      },
+      "usage_examples": [
+        {
+          "nubian": "lit. killer of horses",
+          "english": "lit. killer of horses"
+        }
+      ],
+      "arabic_translation": "قوس قزح",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    },
+    {
+      "headword": "káğ-tod",
+      "headword_simple": "kag-tod",
+      "pos": "n.",
+      "english": [
+        "poor horse",
+        "wretched horse"
+      ],
+      "verb_forms": {
+        "present": "káğ-tod"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kačtödun˘",
+          "english": "it’s a (wretched) horse"
+        }
+      ],
+      "arabic_translation": "حصان هزل",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    },
+    {
+      "headword": "kañ-tőd",
+      "headword_simple": "kan-töd",
+      "pos": "n.",
+      "english": [
+        "young of horse",
+        "foal",
+        "colt"
+      ],
+      "verb_forms": {
+        "present": "kañ-tőd"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kañtődun˘",
+          "english": "it's a foal (colt)"
+        }
+      ],
+      "arabic_translation": "مهر",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    },
+    {
+      "headword": "káñ-d(ı)˘",
+      "headword_simple": "kan-d",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the horse",
+        "equine"
+      ],
+      "verb_forms": {
+        "present": "káñ-d(ı)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "káñ-d(ı)˘",
+          "english": "equine"
+        }
+      ],
+      "arabic_translation": "خيلي",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    },
+    {
+      "headword": "káğbar",
+      "headword_simple": "kagbar",
+      "pos": "n.",
+      "english": [
+        "sand-column"
+      ],
+      "verb_forms": {
+        "present": "káğbar"
+      },
+      "usage_examples": [
+        {
+          "nubian": "káğbar",
+          "english": "sand-column"
+        }
+      ],
+      "arabic_translation": "عمود رملي",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    },
+    {
+      "headword": "káğğ(ı)˘",
+      "headword_simple": "kagg",
+      "pos": "v.i., v.t.",
+      "english": [
+        "ripen",
+        "testify"
+      ],
+      "verb_forms": {
+        "present": "káğğ(ı)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "káğğ(ı)˘",
+          "english": "ripen, etc., v.t. testify, etc."
+        }
+      ],
+      "arabic_translation": "ينضج / يشهد",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    },
+    {
+      "headword": "kahárt(ı)˘",
+      "headword_simple": "kaharti",
+      "pos": "adj.",
+      "english": [
+        "warm"
+      ],
+      "verb_forms": {
+        "present": "kahárt(ı)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ín˘kahártín˘",
+          "english": "this is warm."
+        },
+        {
+          "nubian": "âı˘kahárt˘érı˘",
+          "english": "I am warm."
+        },
+        {
+          "nubian": "ɛr˘éssı˘kahártıd˘dólná?",
+          "english": "do you want warm water?"
+        }
+      ],
+      "arabic_translation": "دافئ",
+      "categories": [
+        "feelings",
+        "physics"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    },
+    {
+      "headword": "kahárt-an-",
+      "headword_simple": "kahart-an-",
+      "pos": "v.i.",
+      "english": [
+        "become warm"
+      ],
+      "verb_forms": {
+        "present": "kahárt-an-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kahárt-an-",
+          "english": "become warm"
+        }
+      ],
+      "arabic_translation": "يدفأ",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    },
+    {
+      "headword": "kahártam-bū-",
+      "headword_simple": "kahartam-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state or condition of becoming warm"
+      ],
+      "verb_forms": {
+        "present": "kahártam-bū-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kahártam-bū-",
+          "english": "be in a state of becoming warm"
+        }
+      ],
+      "arabic_translation": "في حالة تدفئة",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    },
+    {
+      "headword": "kahartan-ɛ-mắ-",
+      "headword_simple": "kahartan-e-ma-",
+      "pos": "v.i.",
+      "english": [
+        "become unable to get warm"
+      ],
+      "verb_forms": {
+        "present": "kahartan-ɛ-mắ-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âı˘kahartanɛmágorı˘",
+          "english": "I couldn't get warm."
+        }
+      ],
+      "arabic_translation": "غير قادر على الدفء",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    },
+    {
+      "headword": "kahártıg-ır",
+      "headword_simple": "kahartig-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to be warm",
+        "render warm",
+        "warm"
+      ],
+      "verb_forms": {
+        "present": "kahártıg-ır"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kahártıg-ır",
+          "english": "warm something up"
+        }
+      ],
+      "arabic_translation": "يدفئ (فعل)",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 132
+    }
+  ]
+}

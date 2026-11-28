@@ -1,0 +1,537 @@
+{
+  "book_page_number": 18,
+  "letter_section": "B",
+  "entries": [
+    {
+      "headword": "ba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ba"
+        }
+      ],
+      "english": [
+        "field",
+        "irrigated plot"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "ba",
+          "meaning": "field (Barea)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "bar",
+          "meaning": "field (Suk)"
+        }
+      ],
+      "arabic_translation": "حقل",
+      "arabic_script": "حقل",
+      "ipa": "/ba/",
+      "simple_roman": "ba",
+      "categories": [
+        "agriculture",
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ba dūl ā-re. = The field is big."
+    },
+    {
+      "headword": "bā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bā"
+        }
+      ],
+      "english": [
+        "wink"
+      ],
+      "variant_forms": [
+        "bā-kīdir"
+      ],
+      "arabic_translation": "غمزة",
+      "arabic_script": "غمزة",
+      "ipa": "/baː/",
+      "simple_roman": "baa",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bā-kīdir unur. = I saw a wink."
+    },
+    {
+      "headword": "bāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bāb"
+        },
+        {
+          "dialect": "M",
+          "form": "fāb"
+        },
+        {
+          "dialect": "ON",
+          "form": "nan"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ba"
+        },
+        {
+          "dialect": "Mid",
+          "form": "abba"
+        }
+      ],
+      "english": [
+        "father"
+      ],
+      "usage_examples": [
+        "ambāb, imbāb, timbāb"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bāba",
+          "meaning": "father (Bedawi)"
+        },
+        {
+          "language": "Arabic",
+          "form": "abu",
+          "meaning": "father"
+        }
+      ],
+      "arabic_translation": "أب",
+      "arabic_script": "أب",
+      "ipa": "/baːb/",
+      "simple_roman": "baab",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ambāb gir-ir. = My father is at home."
+    },
+    {
+      "headword": "bāč",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bāč"
+        },
+        {
+          "dialect": "K",
+          "form": "bāj"
+        }
+      ],
+      "english": [
+        "write"
+      ],
+      "usage_examples": [
+        "ī-nan báčči = lines of the hand"
+      ],
+      "arabic_translation": "كتب",
+      "arabic_script": "كتب",
+      "ipa": "/baːtʃ/",
+      "simple_roman": "baach",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "bar-j",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai bāčir. = I am writing."
+    },
+    {
+      "headword": "bad",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "bad"
+        }
+      ],
+      "english": [
+        "spot",
+        "make variegated"
+      ],
+      "variant_forms": [
+        "báddi-bádda"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "barbar",
+          "meaning": "spotted (Somali)"
+        }
+      ],
+      "arabic_translation": "رقط",
+      "arabic_script": "بقع",
+      "ipa": "/bad/",
+      "simple_roman": "bad",
+      "categories": [
+        "action",
+        "color"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "báddi-bádda adj. = red flecked with black."
+    },
+    {
+      "headword": "bād",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bād"
+        }
+      ],
+      "english": [
+        "after",
+        "behind"
+      ],
+      "variant_forms": [
+        "bādi-la"
+      ],
+      "arabic_translation": "بعد",
+      "arabic_script": "بعد",
+      "simple_roman": "baad",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "bade",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bade"
+        },
+        {
+          "dialect": "Dai",
+          "form": "bude"
+        }
+      ],
+      "english": [
+        "whip",
+        "stick"
+      ],
+      "arabic_translation": "سوط",
+      "arabic_script": "سوط",
+      "ipa": "/ˈba.de/",
+      "simple_roman": "bade",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bāg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bāg"
+        },
+        {
+          "dialect": "K",
+          "form": "bag"
+        },
+        {
+          "dialect": "M",
+          "form": "fāg"
+        }
+      ],
+      "english": [
+        "divide",
+        "distribute",
+        "share",
+        "half"
+      ],
+      "variant_forms": [
+        "bagátti",
+        "bág-id",
+        "bág-di"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "fakk",
+          "meaning": "separate"
+        },
+        {
+          "language": "Hamitic",
+          "form": "fak",
+          "meaning": "divide (Saho)"
+        }
+      ],
+      "arabic_translation": "قسم",
+      "arabic_script": "قسم",
+      "ipa": "/baːɡ/",
+      "simple_roman": "baag",
+      "categories": [
+        "action",
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "er bágu! = Divide it yourself!"
+    },
+    {
+      "headword": "bāg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bāg"
+        },
+        {
+          "dialect": "M",
+          "form": "fāg"
+        }
+      ],
+      "english": [
+        "wool"
+      ],
+      "variant_forms": [
+        "ábūg"
+      ],
+      "arabic_translation": "صوف",
+      "arabic_script": "صوف",
+      "ipa": "/baːɡ/",
+      "simple_roman": "baag",
+      "categories": [
+        "animal",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bagāš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bagāš"
+        }
+      ],
+      "english": [
+        "take a long stride",
+        "stand with legs wide apart"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "fakaš",
+          "meaning": "dislocate"
+        }
+      ],
+      "arabic_translation": "باعد التخطى",
+      "arabic_script": "تباعد",
+      "ipa": "/baˈɡaːʃ/",
+      "simple_roman": "bagaash",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bagganīye",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bagganīye"
+        }
+      ],
+      "english": [
+        "sorghum beer"
+      ],
+      "arabic_translation": "نوع من بيرة الذرة",
+      "arabic_script": "مريسة",
+      "ipa": "/baɡ.ɡaˈniː.je/",
+      "simple_roman": "bagganiye",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "bágōn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bágōn"
+        },
+        {
+          "dialect": "K",
+          "form": "bógon"
+        },
+        {
+          "dialect": "M",
+          "form": "fágon"
+        }
+      ],
+      "english": [
+        "summer"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "pashon",
+          "meaning": "a Coptic month"
+        }
+      ],
+      "arabic_translation": "صيف",
+      "arabic_script": "صيف",
+      "ipa": "/ˈba.ɡoːn/",
+      "simple_roman": "bagon",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bāi",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "bāi"
+        }
+      ],
+      "english": [
+        "avoid",
+        "shun",
+        "divorce",
+        "go away"
+      ],
+      "variant_forms": [
+        "bāj"
+      ],
+      "usage_examples": [
+        "bāi-r, bāi-kir = send away, repudiate, divorce one's wife"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "baï-in",
+          "meaning": "absent (Barea)"
+        }
+      ],
+      "arabic_translation": "تجنب",
+      "arabic_script": "تجنب",
+      "ipa": "/baːi/",
+      "simple_roman": "bai",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bāi",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bāi"
+        }
+      ],
+      "english": [
+        "vow"
+      ],
+      "variant_forms": [
+        "bāi-d"
+      ],
+      "arabic_translation": "نذر",
+      "arabic_script": "نذر",
+      "ipa": "/baːi/",
+      "simple_roman": "bai",
+      "categories": [
+        "religion",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bain",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bain"
+        },
+        {
+          "dialect": "M",
+          "form": "bań"
+        },
+        {
+          "dialect": "K",
+          "form": "bayig"
+        }
+      ],
+      "english": [
+        "speak",
+        "say",
+        "tell"
+      ],
+      "variant_forms": [
+        "biybíya"
+      ],
+      "usage_examples": [
+        "Nobi-n bain-id = the Nubian language",
+        "tōd-dogō-r bain = speak against the Son"
+      ],
+      "arabic_translation": "تكلم",
+      "arabic_script": "تكلم",
+      "ipa": "/ba.in/",
+      "simple_roman": "bain",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from letter B. The word 'bāb' contains interesting plural/possessive markings in Murray's text (ambāb, imbāb). Dialect forms like 'nan' (Old Nubian) and 'ba' (Dairawi) for father indicate wide historical variation."
+}

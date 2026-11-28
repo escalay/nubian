@@ -1,0 +1,528 @@
+{
+  "book_page_number": 87,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kā"
+        },
+        {
+          "dialect": "Mid",
+          "form": "kā-r"
+        }
+      ],
+      "english": [
+        "house",
+        "dwelling",
+        "home"
+      ],
+      "variant_forms": [
+        "kā-n kob-id",
+        "kā-n dogo",
+        "dēu-n kā",
+        "úni-n kā",
+        "korāb-in kā",
+        "sōr-in kā",
+        "íw-in kā"
+      ],
+      "usage_examples": [
+        "kā-n kob-id door.",
+        "kā-či-r jū go home."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ké-tō",
+          "meaning": "house (Kafa)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gau",
+          "meaning": "house (Beja)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kā",
+          "meaning": "place (Shilluk)"
+        }
+      ],
+      "arabic_translation": "bayt",
+      "arabic_script": "بيت",
+      "ipa": "/kaː/",
+      "simple_roman": "kaa",
+      "categories": [
+        "house",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay kā-la fī-re. = I am in the house."
+    },
+    {
+      "headword": "kāb",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "kāb"
+        }
+      ],
+      "english": [
+        "bad"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "káffa",
+          "meaning": "be wicked (Amharic)"
+        },
+        {
+          "language": "Central African",
+          "form": "kobboi",
+          "meaning": "bad (Zaghawa)"
+        }
+      ],
+      "arabic_translation": "sayyi'",
+      "arabic_script": "سيء",
+      "ipa": "/kaːb/",
+      "simple_roman": "kaab",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id kāb wonna. = A bad man came."
+    },
+    {
+      "headword": "kāb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kāb"
+        },
+        {
+          "dialect": "ON",
+          "form": "KAN"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kam-ē"
+        }
+      ],
+      "english": [
+        "eat",
+        "bite",
+        "itch"
+      ],
+      "variant_forms": [
+        "kabar",
+        "kab-átti",
+        "kāb-id",
+        "kabkab",
+        "kāb-kir"
+      ],
+      "usage_examples": [
+        "jitta an aiga āga-kāb-in M. I itch."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kam",
+          "meaning": "eat (Saho)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kab-arā",
+          "meaning": "bread (Barea)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "čam",
+          "meaning": "eat (Nuer)"
+        }
+      ],
+      "arabic_translation": "ya'kul",
+      "arabic_script": "يأكل",
+      "ipa": "/kaːb/",
+      "simple_roman": "kaab",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay gaba-gi kāb-re. = I am eating bread."
+    },
+    {
+      "headword": "kaber",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kaber"
+        }
+      ],
+      "english": [
+        "cowhouse",
+        "stable"
+      ],
+      "arabic_translation": "istabl",
+      "arabic_script": "إصطبل",
+      "ipa": "/ˈka.ber/",
+      "simple_roman": "kaber",
+      "categories": [
+        "house",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ti-gu kaber-la fī-on. = The cows were in the stable."
+    },
+    {
+      "headword": "kabíte",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kabíte"
+        }
+      ],
+      "english": [
+        "quickly"
+      ],
+      "variant_forms": [
+        "kawite"
+      ],
+      "usage_examples": [
+        "kabít-an inju catch it quickly!"
+      ],
+      "arabic_translation": "bi-sur'ah",
+      "arabic_script": "بسرعة",
+      "ipa": "/kaˈbiː.te/",
+      "simple_roman": "kabite",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kabíte wonnu! = Come quickly!"
+    },
+    {
+      "headword": "kabkāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kabkāb"
+        }
+      ],
+      "english": [
+        "fever",
+        "malaria"
+      ],
+      "usage_examples": [
+        "idēn kabkāb-log ōda-fī-on M. the woman lay sick of a fever."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kibkib-ā",
+          "meaning": "shivering/cold (Khamir)"
+        },
+        {
+          "language": "Coptic",
+          "form": "kba",
+          "meaning": "cold"
+        }
+      ],
+      "arabic_translation": "humma",
+      "arabic_script": "حمى",
+      "ipa": "/kabˈkaːb/",
+      "simple_roman": "kabkaab",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter-ga kabkāb tarr-i. = He caught a fever."
+    },
+    {
+      "headword": "kab-k-ir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kab-k-ir"
+        }
+      ],
+      "english": [
+        "take away by force",
+        "extort"
+      ],
+      "variant_forms": [
+        "kabk-ar",
+        "kabk-il"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kab",
+          "meaning": "seize (Somali)"
+        }
+      ],
+      "arabic_translation": "yaslub",
+      "arabic_script": "يسلب",
+      "ipa": "/kabˈkir/",
+      "simple_roman": "kab-k-ir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter an dīn-gi kab-k-ir-re. = He takes my money by force."
+    },
+    {
+      "headword": "kabra",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kabra"
+        }
+      ],
+      "english": [
+        "beer"
+      ],
+      "arabic_translation": "marisah",
+      "arabic_script": "مريسة",
+      "ipa": "/ˈkab.ra/",
+      "simple_roman": "kabra",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kabya",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kabya"
+        }
+      ],
+      "english": [
+        "Thursday"
+      ],
+      "arabic_translation": "al-khamis",
+      "arabic_script": "الخميس",
+      "ipa": "/ˈkab.ja/",
+      "simple_roman": "kabya",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kač",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kač"
+        }
+      ],
+      "english": [
+        "donkey"
+      ],
+      "arabic_translation": "himar",
+      "arabic_script": "حمار",
+      "ipa": "/katʃ/",
+      "simple_roman": "kach",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "root": "kaj",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kač buru-re. = The donkey is fast."
+    },
+    {
+      "headword": "kačč",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kačč"
+        }
+      ],
+      "english": [
+        "play at",
+        "jest with"
+      ],
+      "arabic_translation": "yamzah",
+      "arabic_script": "يمزح",
+      "ipa": "/katʃː/",
+      "simple_roman": "kachch",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kači-kir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kači-kir"
+        }
+      ],
+      "english": [
+        "crack the joints"
+      ],
+      "arabic_translation": "taqtaqat al-mafasil",
+      "arabic_script": "طقطقة المفاصل",
+      "ipa": "/ˈka.tʃiˌkir/",
+      "simple_roman": "kachi-kir",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "kad-ji-kir",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kad",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kad"
+        }
+      ],
+      "english": [
+        "throw",
+        "sling",
+        "upset"
+      ],
+      "variant_forms": [
+        "kat"
+      ],
+      "usage_examples": [
+        "Ehmed-ki inj-ett'ā-kadí-si K. I took Ahmed and threw him down.",
+        "šalám-balúj-ki ā-kadí-sum he threw a somersault."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gad",
+          "meaning": "turn (Bilin)"
+        }
+      ],
+      "arabic_translation": "yarmi",
+      "arabic_script": "يرمي",
+      "ipa": "/kad/",
+      "simple_roman": "kad",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay kosu-gi kad-re. = I throw the ball."
+    },
+    {
+      "headword": "kad",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kad"
+        }
+      ],
+      "english": [
+        "cut",
+        "pierce"
+      ],
+      "variant_forms": [
+        "kad-ōsa-guw",
+        "kádi"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "nado",
+          "meaning": "cut (Shilluk)"
+        }
+      ],
+      "arabic_translation": "yaqta'",
+      "arabic_script": "يقطع",
+      "ipa": "/kad/",
+      "simple_roman": "kad",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kada",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kada"
+        },
+        {
+          "dialect": "KD",
+          "form": "ada"
+        }
+      ],
+      "english": [
+        "small basket"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kada-t",
+          "meaning": "basket"
+        }
+      ],
+      "arabic_translation": "sallah",
+      "arabic_script": "سلة",
+      "ipa": "/ˈka.da/",
+      "simple_roman": "kada",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted terms from page 87. Noted dialect variations for 'kada' (M: kada, KD: ada). 'kač' is cross-referenced with 'kaj'. Example sentences generated for primary nouns and verbs."
+}

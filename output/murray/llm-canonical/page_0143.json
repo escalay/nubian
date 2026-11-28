@@ -1,0 +1,468 @@
+{
+  "book_page_number": 95,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kël",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kël"
+        },
+        {
+          "dialect": "K",
+          "form": "kol"
+        },
+        {
+          "dialect": "M",
+          "form": "kul"
+        },
+        {
+          "dialect": "ON",
+          "form": "keλ"
+        }
+      ],
+      "english": [
+        "limit",
+        "end",
+        "boundary"
+      ],
+      "variant_forms": [
+        "kël-an",
+        "kël-añ",
+        "kël-ir"
+      ],
+      "usage_examples": [
+        "arid-in kël-latön M. from the end of the earth.",
+        "dül-in kël KD., dawü-n kël M. the eldest.",
+        "āhar-in kël the last."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gil",
+          "meaning": "end"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kal",
+          "meaning": "fence"
+        }
+      ],
+      "arabic_translation": "nihaya",
+      "arabic_script": "نهاية",
+      "ipa": "/kɛl/",
+      "simple_roman": "kel",
+      "categories": [
+        "place",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "arid-in kël-latön. = From the end of the earth."
+    },
+    {
+      "headword": "kël",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kël"
+        }
+      ],
+      "english": [
+        "gathering of people",
+        "gathering of animals",
+        "herd",
+        "raiding party"
+      ],
+      "usage_examples": [
+        "égedi kël herd of sheep.",
+        "kël-gonon jü accompany a raiding party."
+      ],
+      "arabic_translation": "qati'",
+      "arabic_script": "قطيع",
+      "ipa": "/kɛl/",
+      "simple_roman": "kel",
+      "categories": [
+        "action",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "égedi kël jü-ri. = I see a herd of sheep."
+    },
+    {
+      "headword": "kel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kel"
+        },
+        {
+          "dialect": "ON",
+          "form": "keλλ"
+        },
+        {
+          "dialect": "KD",
+          "form": "kel-lo"
+        },
+        {
+          "dialect": "M",
+          "form": "kel-la"
+        }
+      ],
+      "english": [
+        "quantity",
+        "amount",
+        "proportion",
+        "mass",
+        "like",
+        "as much as"
+      ],
+      "usage_examples": [
+        "dúgu kág-in kel-lo when he took the money."
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "kal",
+          "meaning": "like, as"
+        },
+        {
+          "language": "Central African",
+          "form": "kelō",
+          "meaning": "species, kind"
+        }
+      ],
+      "arabic_translation": "kammiyya",
+      "arabic_script": "كمية",
+      "ipa": "/kɛl/",
+      "simple_roman": "kel",
+      "categories": [
+        "grammar",
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai-gön šongir inni kel-ō-ka kunn-ir. = I have as much money as you."
+    },
+    {
+      "headword": "kël",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kël"
+        }
+      ],
+      "english": [
+        "shade",
+        "cover"
+      ],
+      "usage_examples": [
+        "ī-gi kël-ir-gi aigi úru look at me with your hands shading (your eyes)!"
+      ],
+      "arabic_translation": "yuzallil",
+      "arabic_script": "يظلل",
+      "ipa": "/kɛl/",
+      "simple_roman": "kel",
+      "categories": [
+        "action",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā-töd-ki kël-u! = Roof the cottage!"
+    },
+    {
+      "headword": "kel-áy",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kel-áy"
+        },
+        {
+          "dialect": "D",
+          "form": "keléi"
+        }
+      ],
+      "english": [
+        "wild goose",
+        "wild duck"
+      ],
+      "variant_forms": [
+        "keláigid"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kel-āy",
+          "meaning": "bird"
+        }
+      ],
+      "arabic_translation": "iwazz barriyy",
+      "arabic_script": "أوز بري",
+      "ipa": "/kɛlˈaj/",
+      "simple_roman": "kel-ay",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kel-áy ess-ir fē-n. = The wild goose is on the water."
+    },
+    {
+      "headword": "kélet",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kélet"
+        },
+        {
+          "dialect": "D",
+          "form": "kálad"
+        }
+      ],
+      "english": [
+        "a specific fish",
+        "Cyprinus lepidotus"
+      ],
+      "arabic_translation": "samaka",
+      "arabic_script": "سمكة",
+      "ipa": "/ˈkɛlɛt/",
+      "simple_roman": "kelet",
+      "categories": [
+        "animal",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kélet kōn-ir fē-n. = The fish is in the river."
+    },
+    {
+      "headword": "kël-ü",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kël-ü"
+        }
+      ],
+      "english": [
+        "rainbow"
+      ],
+      "arabic_translation": "qaws quzah",
+      "arabic_script": "قوس قزح",
+      "ipa": "/kɛlˈu/",
+      "simple_roman": "kel-u",
+      "categories": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kël-ü samā-r fē-n. = A rainbow is in the sky."
+    },
+    {
+      "headword": "kems-",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kems-"
+        },
+        {
+          "dialect": "K",
+          "form": "kéms-u"
+        },
+        {
+          "dialect": "D",
+          "form": "kéms-i"
+        },
+        {
+          "dialect": "M",
+          "form": "kéms-o"
+        },
+        {
+          "dialect": "ON",
+          "form": "keμco"
+        },
+        {
+          "dialect": "Dai",
+          "form": "keñu"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kñje"
+        }
+      ],
+      "english": [
+        "four"
+      ],
+      "variant_forms": [
+        "kémis-si",
+        "kémsi-rē",
+        "kems-ínti",
+        "kems-ítti",
+        "kemso-ñgar"
+      ],
+      "arabic_translation": "arba'a",
+      "arabic_script": "أربعة",
+      "ipa": "/ˈkɛmsu/",
+      "simple_roman": "kems",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kémsu kā-rī tana kunn-ir. = He has four houses."
+    },
+    {
+      "headword": "ken",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ken"
+        }
+      ],
+      "english": [
+        "in order that"
+      ],
+      "arabic_translation": "li-ajl an",
+      "arabic_script": "لأجل أن",
+      "ipa": "/kɛn/",
+      "simple_roman": "ken",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tō-ken jü-ri. = I go in order to eat."
+    },
+    {
+      "headword": "ken",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "keñ"
+        }
+      ],
+      "english": [
+        "carry",
+        "bring"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ken",
+          "meaning": "bring/carry"
+        }
+      ],
+      "arabic_translation": "yahmil",
+      "arabic_script": "يحمل",
+      "ipa": "/kɛɲ/",
+      "simple_roman": "keny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ken",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ken"
+        }
+      ],
+      "english": [
+        "lizard",
+        "monitor lizard"
+      ],
+      "variant_forms": [
+        "ken-úlum"
+      ],
+      "arabic_translation": "waral",
+      "arabic_script": "ورل",
+      "ipa": "/kɛn/",
+      "simple_roman": "ken",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ken",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ken"
+        }
+      ],
+      "english": [
+        "good"
+      ],
+      "arabic_translation": "jayyid",
+      "arabic_script": "جيد",
+      "ipa": "/kɛn/",
+      "simple_roman": "ken",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "urū-ken. = Good morning."
+    },
+    {
+      "headword": "ken-do",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ken-do"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kün-dü"
+        }
+      ],
+      "english": [
+        "navel"
+      ],
+      "arabic_translation": "surra",
+      "arabic_script": "سرة",
+      "ipa": "/ˈkɛndo/",
+      "simple_roman": "kendo",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted several homonyms for 'kël' and 'ken' across various dialects. 'Kems' remains one of the core numerals in Nubian. Old Nubian λ (lambda) and μ (mu) forms were correctly preserved in technical descriptions but simplified for 'simple_roman'."
+}

@@ -1,0 +1,1070 @@
+{
+  "page_number": 215,
+  "total_entries": 48,
+  "entries": [
+    {
+      "headword": "tēríḍ",
+      "headword_simple": "terid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "see tērar (a)"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "téri˘",
+      "headword_simple": "teri",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b"
+      ],
+      "english": [
+        "seed",
+        "semen"
+      ],
+      "object_form": "-rig˘",
+      "plural_form": "-rinč(i)˘",
+      "categories": [
+        "agriculture",
+        "biology"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tér-an",
+      "headword_simple": "ter-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to sow",
+        "let sow"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tér-bŭ-",
+      "headword_simple": "ter-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a sown state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "máre˘térbūn˘",
+          "english": "the millet is (has been) sown."
+        },
+        {
+          "nubian": "árid˘térbun˘",
+          "english": "the land is (has been) sown."
+        }
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tērr-eg-ág-",
+      "headword_simple": "terr-eg-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "see tēredól-"
+      ],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tēr-ε-dól-",
+      "headword_simple": "ter-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to sow"
+      ],
+      "verb_forms": {
+        "present": "tērr-ε-dól-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tēr-ε-mắ-",
+      "headword_simple": "ter-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to sow"
+      ],
+      "verb_forms": {
+        "present": "tērr-ε-mắ-"
+      },
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tērεd-ág-",
+      "headword_simple": "tered-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having sown"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tér-katti-",
+      "headword_simple": "ter-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be sown"
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tεrgis˘",
+      "headword_simple": "tergis",
+      "pos": "n.",
+      "english": [
+        "a village on the right bank of the Nile, about ten miles above Ed-Débbàh"
+      ],
+      "object_form": "tεrgísk(i)˘, -ki˘",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "térif˘",
+      "headword_simple": "terif",
+      "pos": "n.",
+      "english": [
+        "thick rope"
+      ],
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "térig˘",
+      "headword_simple": "terig",
+      "pos": "adj.",
+      "english": [
+        "deaf"
+      ],
+      "object_form": "tεrígk(i)˘, -íkk(i)˘, -ki˘",
+      "plural_form": "tér(i)gi˘",
+      "etymology": "[RN s.v. térrig cp. طرش be deaf]",
+      "arabic_translation": "deafness, being deaf",
+      "arabic_script": "طرش",
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "teríg-kanε˘",
+      "headword_simple": "terig-kane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2295"
+      ],
+      "english": [
+        "deafness"
+      ],
+      "object_form": "-neg˘",
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "térig-an-",
+      "headword_simple": "terig-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become deaf",
+        "grow deaf"
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "térigam-bŭ-",
+      "headword_simple": "terigam-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in a state or condition of becoming or having become deaf"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tíntimbáb˘terīgambúgon˘",
+          "english": "their father began (has begun) to grow (grew, has grown) deaf."
+        }
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tεriganεd-ág-",
+      "headword_simple": "terigane-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in the condition of having become deaf",
+        "be quite deaf"
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tertíb˘",
+      "headword_simple": "tertib",
+      "pos": "n.",
+      "english": [
+        "arrangement"
+      ],
+      "arabic_script": "ترتيب",
+      "categories": [],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tés˘sé?",
+      "headword_simple": "tes se",
+      "grammar_refs": [
+        "§683"
+      ],
+      "english": [
+        "where is (s)he (it)?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tés˘sé? < tér˘sé?",
+          "english": "where is he?"
+        }
+      ],
+      "categories": [
+        "phrases"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tεswíra˘",
+      "headword_simple": "teswira",
+      "pos": "n.",
+      "english": [
+        "picture",
+        "image"
+      ],
+      "object_form": "-rag˘",
+      "plural_form": "-ranč(i)˘",
+      "etymology": "[تصويرة id.]",
+      "arabic_translation": "picture, image",
+      "arabic_script": "تصويرة",
+      "categories": [
+        "art"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tεššắš˘",
+      "headword_simple": "tessas",
+      "pos": "n.",
+      "english": [
+        "pedlar",
+        "travelling merchant"
+      ],
+      "object_form": "-ắšk(i)˘, -ki˘",
+      "plural_form": "-ắši˘",
+      "usage_examples": [
+        {
+          "nubian": "tímbes˘tεššắšun˘",
+          "english": "his (her) brother is a pedlar."
+        }
+      ],
+      "etymology": "[تشاش id.]",
+      "arabic_translation": "pedlar",
+      "arabic_script": "تشاش",
+      "categories": [
+        "commerce",
+        "occupations"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tεššắša˘",
+      "headword_simple": "tessasa",
+      "pos": "n.",
+      "english": [
+        "place where pedlars assemble",
+        "pedlars' part of market"
+      ],
+      "object_form": "-šag˘",
+      "plural_form": "-šanč(i)˘",
+      "compounds": [
+        {
+          "form": "tεššắša˘",
+          "meaning": "pedlar (travelling merchant)"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álit˘tεššắšar˘nálkori˘",
+          "english": "I saw ʿAlī at the pedlars' place."
+        },
+        {
+          "nubian": "tímbes˘tεššắšan˘",
+          "english": "his (her) brother is a pedlar."
+        }
+      ],
+      "etymology": "[تشاشة id.]",
+      "arabic_translation": "pedlar assembly place",
+      "arabic_script": "تشاشة",
+      "categories": [
+        "commerce",
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 215
+    },
+    {
+      "headword": "tétti(l)˘, -ti˘",
+      "headword_simple": "téttil, -ti",
+      "pos": "n.",
+      "english": [
+        "Teiti (on map), a village on the left bank of the Nile, about 15 miles below Hándag"
+      ],
+      "object_form": "-tíg˘",
+      "verb_forms": {
+        "present": "tétt-an- (v.i. go to Tétti); téttam-bū- (v.i. stat. be in a state of motion towards Tétti); téttanεd-ág- (v.i. be in the situation of having gone to Tétti)"
+      },
+      "usage_examples": [],
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 215
+    },
+    {
+      "headword": "téw(l)rε",
+      "headword_simple": "tewlrε",
+      "pos": "n.",
+      "english": [
+        "oblong block forming platform in centre of which is small block containing socket wherein vertical axle turns",
+        "outer bearing in which shoreward end of horizontal axle turns"
+      ],
+      "object_form": "-rεg˘",
+      "plural_form": "-rεnč(l)˘",
+      "verb_forms": {
+        "present": "n/a"
+      },
+      "usage_examples": [],
+      "categories": [
+        "agriculture",
+        "engineering"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 215
+    },
+    {
+      "headword": "tī˘",
+      "headword_simple": "ti",
+      "pos": "n.",
+      "english": [
+        "head of cattle (bull or cow)",
+        "cow"
+      ],
+      "object_form": "-tíg˘",
+      "plural_form": "tīnč(l)˘",
+      "verb_forms": {
+        "present": "n/a"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tīnčig˘íwil˘",
+          "english": "neat-herd, cowherd."
+        },
+        {
+          "nubian": "kólen˘tīnčik˘kómunan˘",
+          "english": "they haven’t the cattle for (i.e. to turn) the water-wheel."
+        },
+        {
+          "nubian": "éssin˘tī˘, éssín-ti˘ and èssíntī˘",
+          "english": "hippopotamus, lit. water-cow."
+        },
+        {
+          "nubian": "úrun˘tī˘, urún˘tī˘ and urún-ti˘",
+          "english": "hippopotamus, lit. cow of the river."
+        }
+      ],
+      "categories": [
+        "animals",
+        "livestock"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 215
+    },
+    {
+      "headword": "tīn-tód˘",
+      "headword_simple": "tin-tod",
+      "pos": "n.",
+      "english": [
+        "young of cow",
+        "calf",
+        "heifer"
+      ],
+      "object_form": "-tódk(l)˘, -tótk(l)˘, -tókk(l)˘, -tótt(l)˘",
+      "plural_form": "tíntoni˘",
+      "verb_forms": {
+        "present": "n/a"
+      },
+      "usage_examples": [],
+      "categories": [
+        "animals",
+        "livestock"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 215
+    },
+    {
+      "headword": "tī-tod˘",
+      "headword_simple": "ti-tod",
+      "pos": "n.",
+      "english": [
+        "cow of poor quality"
+      ],
+      "object_form": "títódk(l)˘, -tōtk(l)˘, -tōkk(l)˘, -tōtt(l)˘",
+      "plural_form": "títoni˘",
+      "verb_forms": {
+        "present": "n/a"
+      },
+      "usage_examples": [
+        {
+          "nubian": "títodun˘",
+          "english": "it’s a (wretched) cow."
+        }
+      ],
+      "categories": [
+        "animals",
+        "livestock"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 215
+    },
+    {
+      "headword": "tīn-d(l)˘",
+      "headword_simple": "tin-dl",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the cow",
+        "of the cow",
+        "cow's",
+        "cattle's"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘íčči˘tíndiré?",
+          "english": "is this milk cow's?"
+        },
+        {
+          "nubian": "kúsu˘tínd(l)˘",
+          "english": "beef."
+        }
+      ],
+      "categories": [
+        "animals",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 215
+    },
+    {
+      "headword": "tīnčín-d(l)˘",
+      "headword_simple": "tinčin-dl",
+      "pos": "adj.",
+      "english": [
+        "appertaining to (the) cows",
+        "of (the) cows",
+        "cows'",
+        "cattle's"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘íčči˘tīnčíndiré?",
+          "english": "is this milk cows'?"
+        }
+      ],
+      "categories": [
+        "animals",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 215
+    },
+    {
+      "headword": "tīŋ-gir˘",
+      "headword_simple": "tiŋ-gir",
+      "pos": "n.",
+      "english": [
+        "path for cattle in an irrigated area (kólε)"
+      ],
+      "object_form": "-gírk(l)˘, -ki˘",
+      "plural_form": "-gíri˘",
+      "verb_forms": {
+        "present": "n/a"
+      },
+      "usage_examples": [],
+      "categories": [
+        "agriculture",
+        "locations"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 215
+    },
+    {
+      "headword": "tīn˘",
+      "headword_simple": "tin",
+      "pos": "n.",
+      "english": [
+        "fig"
+      ],
+      "object_form": "tīŋ(l)˘",
+      "verb_forms": {
+        "present": "n/a"
+      },
+      "usage_examples": [],
+      "categories": [
+        "botany",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 215
+    },
+    {
+      "headword": "tíbıl˘",
+      "headword_simple": "tibil",
+      "pos": "n. coll.",
+      "english": [
+        "temple (of head)",
+        "cheek"
+      ],
+      "verb_forms": {
+        "present": "tíbıl˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tíbıš",
+      "headword_simple": "tibish",
+      "pos": "n.",
+      "english": [
+        "cucumber",
+        "Cucumis dipsaccus"
+      ],
+      "object_form": "tíbíšk(ı)˘, -ki˘",
+      "plural_form": "tíb(ı)šı˘",
+      "etymology": "[< Sudan Ar. تِبش id. §1359]",
+      "arabic_translation": "تبش",
+      "arabic_script": "تِبش",
+      "categories": [
+        "botany",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tíddi",
+      "headword_simple": "tiddi",
+      "grammar_refs": [
+        "s.v. tír"
+      ],
+      "english": [
+        "I give"
+      ],
+      "arabic_translation": "أعطي",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tíddo˘",
+      "headword_simple": "tiddo",
+      "grammar_refs": [
+        "s.v. -r˘"
+      ],
+      "english": [
+        "on them"
+      ],
+      "categories": [
+        "pronouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tífıl˘",
+      "headword_simple": "tifil",
+      "pos": "n.",
+      "english": [
+        "sediment",
+        "dregs"
+      ],
+      "object_form": "tífílıg(ı)˘, -gi˘",
+      "plural_form": "tíf(ı)lı˘",
+      "etymology": "[< Eg. Ar. تَفْل id. = تَفُل §1359]",
+      "arabic_translation": "تفل / ثقل",
+      "arabic_script": "تَفْل",
+      "categories": [
+        "substances"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tıǧára˘",
+      "headword_simple": "tijara",
+      "pos": "n.",
+      "english": [
+        "trade"
+      ],
+      "object_form": "-rag˘",
+      "etymology": "[< تجارة id.]",
+      "arabic_translation": "تجارة",
+      "arabic_script": "تجارة",
+      "categories": [
+        "commerce"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tílıd˘",
+      "headword_simple": "tilid",
+      "pos": "n.",
+      "english": [
+        "third",
+        "1/3"
+      ],
+      "object_form": "tílídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘ (§2462), -ki˘, -ti˘",
+      "plural_form": "tílıdı˘",
+      "etymology": "[< Sudan Ar. tılt id. = تلت §1359]",
+      "arabic_translation": "ثلث",
+      "arabic_script": "تلت",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tílle",
+      "headword_simple": "tille",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§2870ff.",
+        "RSN, §129"
+      ],
+      "english": [
+        "sweat",
+        "perspire"
+      ],
+      "verb_forms": {
+        "present": "âı˘tílleri, εr˘tíllen (-lē˘, -lέ˘ )"
+      },
+      "compounds": [
+        {
+          "form": "tíllerar (-rår˘), tíllar (-lår˘)",
+          "meaning": "sweating, perspiration"
+        },
+        {
+          "form": "tílleríd, tıllíd",
+          "meaning": "sweating, perspiration"
+        },
+        {
+          "form": "tıllátt(ı)˘, -ti˘",
+          "meaning": "sweat, perspiration (concrete)"
+        },
+        {
+          "form": "tıllátt-an-",
+          "meaning": "get into a sweating state or condition"
+        },
+        {
+          "form": "tılláttam-bū-",
+          "meaning": "be in a sweating state or condition"
+        },
+        {
+          "form": "tílle-bū-",
+          "meaning": "be in a state of perspiration"
+        },
+        {
+          "form": "tílleg-ır",
+          "meaning": "cause or allow to sweat"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘âígı˘tíllegırın˘",
+          "english": "this makes me sweat"
+        }
+      ],
+      "arabic_translation": "عرق",
+      "categories": [
+        "activities"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "timbáb˘",
+      "headword_simple": "timbab",
+      "grammar_refs": [
+        "s.v. -báb˘"
+      ],
+      "english": [
+        "his father",
+        "her father",
+        "its father"
+      ],
+      "arabic_translation": "أبوه / أبوها",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "timbáness(ı)˘",
+      "headword_simple": "timbanessi",
+      "grammar_refs": [
+        "s.v. -báb˘"
+      ],
+      "english": [
+        "his paternal aunt",
+        "her paternal aunt"
+      ],
+      "arabic_translation": "عمته",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "timbánna",
+      "headword_simple": "timbanna",
+      "grammar_refs": [
+        "s.v. -báb˘"
+      ],
+      "english": [
+        "his paternal uncle",
+        "her paternal uncle"
+      ],
+      "arabic_translation": "عمه",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "timbénna",
+      "headword_simple": "timbenna",
+      "grammar_refs": [
+        "s.v. -bénna˘"
+      ],
+      "english": [
+        "his paternal uncle",
+        "her paternal uncle"
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "timbes˘",
+      "headword_simple": "timbes",
+      "grammar_refs": [
+        "s.v. -bes˘"
+      ],
+      "english": [
+        "his brother",
+        "her brother"
+      ],
+      "arabic_translation": "أخوه / أخوها",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tímε",
+      "headword_simple": "time",
+      "pos": "n.",
+      "english": [
+        "water-melon",
+        "Citrullus vulgaris"
+      ],
+      "object_form": "tímεg˘",
+      "plural_form": "tıménč(ı)˘",
+      "arabic_translation": "بطيخ",
+      "categories": [
+        "botany",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tımεn-ár˘",
+      "headword_simple": "timenar",
+      "pos": "n.",
+      "english": [
+        "Timinār, a village on the right bank of the Nile"
+      ],
+      "object_form": "-árk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "tımεn-ár˘sórton˘gebéllo˘máltıgé˘ (-ŋ˘g- < -dn˘g-) ",
+          "english": "Timenār is opposite Sōrtod, on the east bank."
+        }
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tímmen!",
+      "headword_simple": "timmen",
+      "grammar_refs": [
+        "s.v. tír give"
+      ],
+      "english": [
+        "don't give!"
+      ],
+      "etymology": "< tírmen!",
+      "arabic_translation": "لا تعط!",
+      "categories": [
+        "verbs",
+        "imperatives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tímmunun˘",
+      "headword_simple": "timmunun",
+      "grammar_refs": [
+        "s.v. tír give"
+      ],
+      "english": [
+        "I (etc.) do not give"
+      ],
+      "etymology": "< tírmunun˘",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    },
+    {
+      "headword": "tín˘",
+      "headword_simple": "tin",
+      "pos": "n.",
+      "english": [
+        "west",
+        "left bank of the Nile"
+      ],
+      "etymology": "(= gárıb˘)",
+      "arabic_translation": "غرب",
+      "categories": [
+        "geography",
+        "directions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 215
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "book_page_number": 121,
+  "letter_section": "M",
+  "entries": [
+    {
+      "headword": "mēu",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mēu"
+        },
+        {
+          "dialect": "KD",
+          "form": "merw"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ber-to"
+        }
+      ],
+      "english": [
+        "pregnant",
+        "weak"
+      ],
+      "variant_forms": [
+        "mēw-an",
+        "mēw-an-bū",
+        "mēw-kir",
+        "mēw-kanē"
+      ],
+      "usage_examples": [
+        "hānu aigi ejjūran-do mēu-n D."
+      ],
+      "cognates": [],
+      "arabic_translation": "حامل، ضعيف",
+      "arabic_script": "حامل / ضعيف",
+      "ipa": "/ˈmeː.u/",
+      "simple_roman": "meeu",
+      "categories": [
+        "body",
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "hānu aigi ejjūran-do mēu-n. = This ass is too weak to carry me."
+    },
+    {
+      "headword": "mi",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mi"
+        }
+      ],
+      "english": [
+        "why?",
+        "on the contrary",
+        "yet"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wayo",
+          "meaning": "why"
+        }
+      ],
+      "arabic_translation": "لماذا، بل، لكن",
+      "arabic_script": "لماذا / بل / لكن",
+      "ipa": "/mi/",
+      "simple_roman": "mi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mi tī mān? = Why is it like that?"
+    },
+    {
+      "headword": "mīd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mīd"
+        }
+      ],
+      "english": [
+        "eel"
+      ],
+      "variant_forms": [
+        "aman-mīd"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "mīd",
+          "meaning": "undulate"
+        }
+      ],
+      "arabic_translation": "أنقليس",
+      "arabic_script": "أنقليس / سمك ثعبان",
+      "ipa": "/miːd/",
+      "simple_roman": "miid",
+      "categories": [
+        "animal",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "aman-mīd kōn-ir fī-n. = The eel is in the river."
+    },
+    {
+      "headword": "midd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "midd"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲙⲓⲇⲇ"
+        }
+      ],
+      "english": [
+        "be filled"
+      ],
+      "variant_forms": [
+        "mīdda-fī",
+        "mīddi-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "malla",
+          "meaning": "be full"
+        }
+      ],
+      "arabic_translation": "يمتلئ",
+      "arabic_script": "يمتلئ",
+      "ipa": "/mid/",
+      "simple_roman": "midd",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mīdda-fī. = It is full."
+    },
+    {
+      "headword": "midd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲙⲓⲇⲇ"
+        }
+      ],
+      "english": [
+        "condemn"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "med",
+          "meaning": "curse"
+        }
+      ],
+      "arabic_translation": "يدين",
+      "arabic_script": "يدين",
+      "ipa": "/mid/",
+      "simple_roman": "midd",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "mijeri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mijeri"
+        }
+      ],
+      "english": [
+        "a bit of thread"
+      ],
+      "arabic_translation": "قطعة خيط",
+      "arabic_script": "قطعة خيط",
+      "ipa": "/miˈdʒe.ri/",
+      "simple_roman": "mijeri",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "miji",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "miji"
+        },
+        {
+          "dialect": "D",
+          "form": "mīči"
+        }
+      ],
+      "english": [
+        "hunger"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "majā'",
+          "meaning": "hunger"
+        }
+      ],
+      "arabic_translation": "جوع",
+      "arabic_script": "جوع",
+      "ipa": "/ˈmi.dʒi/",
+      "simple_roman": "miji",
+      "categories": [
+        "body",
+        "feeling"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "miji-ka an-di. = I have hunger."
+    },
+    {
+      "headword": "mijir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mijir"
+        }
+      ],
+      "english": [
+        "venomous reptile"
+      ],
+      "arabic_translation": "زاحف سام",
+      "arabic_script": "زاحف سام",
+      "ipa": "/miˈdʒir/",
+      "simple_roman": "mijir",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mīl",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mīl"
+        }
+      ],
+      "english": [
+        "turn",
+        "twist"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "mail",
+          "meaning": "inclination"
+        }
+      ],
+      "arabic_translation": "يلوي، يفتل",
+      "arabic_script": "يلوي / يفتل",
+      "ipa": "/miːl/",
+      "simple_roman": "miil",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "mīl-re! = Twist it!"
+    },
+    {
+      "headword": "mīli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mīli"
+        }
+      ],
+      "english": [
+        "a plant"
+      ],
+      "arabic_translation": "نبات",
+      "arabic_script": "نبات",
+      "ipa": "/ˈmiː.li/",
+      "simple_roman": "miili",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mīli",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mīli"
+        },
+        {
+          "dialect": "KD",
+          "form": "meli"
+        },
+        {
+          "dialect": "Dai",
+          "form": "belu"
+        },
+        {
+          "dialect": "Dai",
+          "form": "bel-d"
+        }
+      ],
+      "english": [
+        "bad",
+        "faulty"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bello",
+          "meaning": "bad"
+        },
+        {
+          "language": "Nilotic",
+          "form": "bili",
+          "meaning": "lazy"
+        }
+      ],
+      "arabic_translation": "سيئ، رديء",
+      "arabic_script": "سيئ / رديء",
+      "ipa": "/ˈmiː.li/",
+      "simple_roman": "miili",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id mīli. = A bad man."
+    },
+    {
+      "headword": "min",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "min"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲙⲓⲛⲛ"
+        },
+        {
+          "dialect": "K",
+          "form": "man"
+        },
+        {
+          "dialect": "D",
+          "form": "men"
+        },
+        {
+          "dialect": "M",
+          "form": "mi"
+        }
+      ],
+      "english": [
+        "what?",
+        "why?",
+        "who?",
+        "how?",
+        "how much?"
+      ],
+      "variant_forms": [
+        "min-dē",
+        "mīnē",
+        "min-elle",
+        "mīn-gai",
+        "mīn-nai",
+        "min-kel",
+        "min-kir",
+        "min-kellan-añ",
+        "min-kottan"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "min",
+          "meaning": "what"
+        },
+        {
+          "language": "Arabic",
+          "form": "man",
+          "meaning": "who"
+        }
+      ],
+      "arabic_translation": "ماذا / لماذا / من / كيف / كم",
+      "arabic_script": "ماذا / لماذا / من / كيف / كم",
+      "ipa": "/min/",
+      "simple_roman": "min",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "minā",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "minā"
+        }
+      ],
+      "english": [
+        "then"
+      ],
+      "arabic_translation": "ثم",
+      "arabic_script": "ثم",
+      "ipa": "/miˈnaː/",
+      "simple_roman": "minaa",
+      "categories": [
+        "time",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "min-an",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "min-an"
+        }
+      ],
+      "english": [
+        "grow less"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "minn",
+          "meaning": "diminish"
+        }
+      ],
+      "arabic_translation": "ينقص",
+      "arabic_script": "ينقص",
+      "ipa": "/min.an/",
+      "simple_roman": "min-an",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "min",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "won duluma kid bi-minan? = In how shall the darkness grow less?"
+    }
+  ],
+  "extraction_notes": "Page 121 includes a complex set of compounds for the interrogative 'min' (what/who/how). Old Nubian forms appear as Coptic-derived script in the text, transliterated here as 'ⲙⲓⲇⲇ' and 'ⲙⲓⲛⲛ'. Dialect code 'Dai.' refers to the Dairawi dialect of the Kordofan group."
+}

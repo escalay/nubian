@@ -1,0 +1,619 @@
+{
+  "book_page_number": 42,
+  "letter_section": "E",
+  "entries": [
+    {
+      "headword": "ebbi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ebbi"
+        }
+      ],
+      "english": [
+        "tail",
+        "handle"
+      ],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "ذيل، مقبض",
+      "arabic_script": "ذيل / مقبض",
+      "ipa": "/ˈebbi/",
+      "simple_roman": "ebbi",
+      "categories": [
+        "animal",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "Ebbi-ga dē. = Give the handle."
+    },
+    {
+      "headword": "ébelè",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ébelè"
+        }
+      ],
+      "english": [
+        "gonorrhoea"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "مرض السيلان",
+      "arabic_script": "مرض السيلان",
+      "simple_roman": "ebele",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "ed-bel-e",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ebeṭo",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ebeṭo"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ibtū"
+        }
+      ],
+      "english": [
+        "God",
+        "world"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ebba",
+          "meaning": "Somali"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ebbere",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "الله، العالم",
+      "arabic_script": "الله / عالم",
+      "ipa": "/eˈbetʼo/",
+      "simple_roman": "ebeto",
+      "categories": [
+        "religion",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ebet-tē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ebet-tē"
+        },
+        {
+          "dialect": "K",
+          "form": "ebét-te"
+        },
+        {
+          "dialect": "KD",
+          "form": "ewet-tē"
+        }
+      ],
+      "english": [
+        "clitoris",
+        "thin red long date"
+      ],
+      "variant_forms": [
+        "ewet-tē"
+      ],
+      "arabic_translation": "بظر، نوع من البلح الأحمر",
+      "arabic_script": "بظر / بلح",
+      "simple_roman": "ebet-tee",
+      "categories": [
+        "body",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ebije",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ebije"
+        },
+        {
+          "dialect": "M",
+          "form": "ebija-n"
+        },
+        {
+          "dialect": "M",
+          "form": "ibija"
+        }
+      ],
+      "english": [
+        "soft",
+        "gentle",
+        "light",
+        "loose",
+        "slow"
+      ],
+      "usage_examples": [
+        "ebījani mor-on M. it was tied loosely."
+      ],
+      "arabic_translation": "لطيف، ناعم، خفيف، بطيء",
+      "arabic_script": "لطيف / خفيف / بطيء",
+      "ipa": "/eˈbidʒe/",
+      "simple_roman": "ebije",
+      "categories": [
+        "emotion",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ebījani mor-on. = It was tied loosely."
+    },
+    {
+      "headword": "eblisēn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "eblisēn"
+        }
+      ],
+      "english": [
+        "fox"
+      ],
+      "variant_forms": [
+        "abu-l hoṣein"
+      ],
+      "simple_roman": "ebliseen",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "ebo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ebo"
+        },
+        {
+          "dialect": "K",
+          "form": "ōbe"
+        }
+      ],
+      "english": [
+        "trodden earth of the cow-house"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "afa",
+          "meaning": "threshold (Ge'ez)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ēfo",
+          "meaning": "floor (Bedauye)"
+        }
+      ],
+      "arabic_translation": "أرضية ممهدة في الزريبة",
+      "arabic_script": "أرضية مدوسة",
+      "simple_roman": "ebo",
+      "categories": [
+        "agriculture",
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "eča(r)",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "eča(r)"
+        },
+        {
+          "dialect": "M",
+          "form": "eččar"
+        }
+      ],
+      "english": [
+        "relation by marriage",
+        "father",
+        "brother or sister-in-law"
+      ],
+      "variant_forms": [
+        "ačē"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "صهر، نسيب",
+      "arabic_script": "نسيب / صهر",
+      "simple_roman": "echa(r)",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "ed-j-ar",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ěčče-l",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ěčče-l"
+        },
+        {
+          "dialect": "M",
+          "form": "iči"
+        }
+      ],
+      "english": [
+        "other"
+      ],
+      "arabic_translation": "آخر",
+      "arabic_script": "آخر",
+      "simple_roman": "echche-l",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ečīn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ečīn"
+        },
+        {
+          "dialect": "D",
+          "form": "ičīn"
+        }
+      ],
+      "english": [
+        "scorpion"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "gint",
+          "meaning": "Amharic"
+        }
+      ],
+      "arabic_translation": "عقرب",
+      "arabic_script": "عقرب",
+      "ipa": "/eˈtʃiːn/",
+      "simple_roman": "echiin",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "esi-n ečīn. = crab (water-scorpion)."
+    },
+    {
+      "headword": "ěd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ěd"
+        },
+        {
+          "dialect": "M",
+          "form": "er"
+        },
+        {
+          "dialect": "ON",
+          "form": "er"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ede"
+        }
+      ],
+      "english": [
+        "take",
+        "take in marriage"
+      ],
+      "variant_forms": [
+        "idēn",
+        "ěd-kir",
+        "ěd-kanē"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ad",
+          "meaning": "Bil."
+        }
+      ],
+      "arabic_translation": "يأخذ، يتزوج",
+      "arabic_script": "أخذ / تزوج",
+      "ipa": "/ˈed/",
+      "simple_roman": "ed",
+      "categories": [
+        "action",
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ed",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ed"
+        },
+        {
+          "dialect": "M",
+          "form": "er"
+        },
+        {
+          "dialect": "M",
+          "form": "or"
+        }
+      ],
+      "english": [
+        "urine"
+      ],
+      "variant_forms": [
+        "ed-mékki",
+        "ěd-k"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "id'i",
+          "meaning": "Bag."
+        }
+      ],
+      "arabic_translation": "بول",
+      "arabic_script": "بول",
+      "simple_roman": "ed",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ěddi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ěddi"
+        }
+      ],
+      "english": [
+        "hand"
+      ],
+      "variant_forms": [
+        "ěddi-n tū",
+        "ěddi-n kūrti"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "yada-t",
+          "meaning": "Arabic"
+        }
+      ],
+      "arabic_translation": "يد",
+      "arabic_script": "يد",
+      "ipa": "/ˈeddi/",
+      "simple_roman": "eddi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "eddin",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "eddin"
+        }
+      ],
+      "english": [
+        "sound the call to prayer",
+        "crow"
+      ],
+      "simple_roman": "eddin",
+      "categories": [
+        "religion",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic azzan",
+      "is_archaic": false
+    },
+    {
+      "headword": "edēb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "edēb"
+        }
+      ],
+      "english": [
+        "shin-bone"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "eḍib",
+          "meaning": "heel (Somali)"
+        }
+      ],
+      "arabic_translation": "عظمة الساق",
+      "arabic_script": "قصبة الساق",
+      "simple_roman": "edeeb",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ēdi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ēdi"
+        },
+        {
+          "dialect": "K",
+          "form": "ědi"
+        },
+        {
+          "dialect": "K",
+          "form": "ěddi"
+        },
+        {
+          "dialect": "M",
+          "form": "ā̄di"
+        }
+      ],
+      "english": [
+        "hyena"
+      ],
+      "arabic_translation": "ضبع",
+      "arabic_script": "ضبع",
+      "ipa": "/ˈeːdi/",
+      "simple_roman": "eedi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "édi",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "édi"
+        },
+        {
+          "dialect": "D",
+          "form": "idi"
+        }
+      ],
+      "english": [
+        "that",
+        "that which"
+      ],
+      "arabic_translation": "ذلك، الذي",
+      "arabic_script": "ذلك / الذي",
+      "simple_roman": "edi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "e-du",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "e-du"
+        }
+      ],
+      "english": [
+        "woman"
+      ],
+      "variant_forms": [
+        "ēl-i"
+      ],
+      "arabic_translation": "امرأة",
+      "arabic_script": "امرأة",
+      "ipa": "/ˈedu/",
+      "simple_roman": "e-du",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "edy",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "edy"
+        },
+        {
+          "dialect": "Dai",
+          "form": "idy"
+        }
+      ],
+      "english": [
+        "milk"
+      ],
+      "arabic_translation": "حليب",
+      "arabic_script": "حليب",
+      "simple_roman": "edy",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 42 including special Dairawi (Dai.) and Kordofan (Kdr.) words. Many words deal with anatomy, nature (animals), and family relations (marriage). Dialect codes like K, M, D, KD, and KDM are normalized."
+}

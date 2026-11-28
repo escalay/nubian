@@ -1,0 +1,636 @@
+{
+  "book_page_number": 46,
+  "letter_section": "E",
+  "entries": [
+    {
+      "headword": "ēr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ēr"
+        }
+      ],
+      "english": [
+        "sack",
+        "loot",
+        "steal cattle"
+      ],
+      "arabic_translation": "نَهَبَ",
+      "arabic_script": "نهب",
+      "ipa": "/eːr/",
+      "simple_roman": "eer",
+      "categories": [
+        "action",
+        "military"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ēr",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ēr"
+        }
+      ],
+      "english": [
+        "new"
+      ],
+      "variant_forms": [
+        "ēr-kir v.t. renew",
+        "ēr-kir-ar dedication"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ayer",
+          "meaning": "new"
+        }
+      ],
+      "arabic_translation": "جَديد",
+      "arabic_script": "جديد",
+      "ipa": "/eːr/",
+      "simple_roman": "eer",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "era-ń",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "era-ń"
+        }
+      ],
+      "english": [
+        "possessor"
+      ],
+      "arabic_translation": "مَالِك",
+      "arabic_script": "مالك",
+      "ipa": "/eˈraɲ/",
+      "simple_roman": "erany",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kidyan-n erań = swine-owner."
+    },
+    {
+      "headword": "erb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "erb"
+        },
+        {
+          "dialect": "KM",
+          "form": "érb-ir"
+        },
+        {
+          "dialect": "DM",
+          "form": "érb-ur"
+        }
+      ],
+      "english": [
+        "level",
+        "make smooth",
+        "sweep"
+      ],
+      "variant_forms": [
+        "erbe-di broom",
+        "érb-ir contrivance for levelling ground"
+      ],
+      "arabic_translation": "سَوَّى",
+      "arabic_script": "سوى",
+      "ipa": "/erb/",
+      "simple_roman": "erb",
+      "categories": [
+        "action",
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ěrd",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ěrd"
+        },
+        {
+          "dialect": "KD",
+          "form": "érit"
+        }
+      ],
+      "english": [
+        "hippopotamus"
+      ],
+      "arabic_translation": "فَرَس النَّهْر",
+      "arabic_script": "فرس النهر",
+      "ipa": "/erd/",
+      "simple_roman": "erd",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ér-dě",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ér-dě"
+        }
+      ],
+      "english": [
+        "millet",
+        "dukhn"
+      ],
+      "arabic_translation": "دُخْن",
+      "arabic_script": "دخن",
+      "ipa": "/ˈer.de/",
+      "simple_roman": "erde",
+      "categories": [
+        "food",
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "erdi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "erdi"
+        }
+      ],
+      "english": [
+        "knife"
+      ],
+      "arabic_translation": "سِكِّين",
+      "arabic_script": "سكين",
+      "ipa": "/ˈer.di/",
+      "simple_roman": "erdi",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "erg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "erg"
+        }
+      ],
+      "english": [
+        "follow"
+      ],
+      "variant_forms": [
+        "eregi follower, slave"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "araka",
+          "meaning": "servant"
+        },
+        {
+          "language": "Hamitic",
+          "form": "erga",
+          "meaning": ""
+        }
+      ],
+      "arabic_translation": "تَبِعَ",
+      "arabic_script": "تبع",
+      "ipa": "/erɡ/",
+      "simple_roman": "erg",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ergosar",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ergosar"
+        }
+      ],
+      "english": [
+        "bird"
+      ],
+      "arabic_translation": "طَائِر",
+      "arabic_script": "طائر",
+      "ipa": "/erˈɡo.sar/",
+      "simple_roman": "ergosar",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "éri",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "éri"
+        }
+      ],
+      "english": [
+        "No"
+      ],
+      "arabic_translation": "لا",
+      "arabic_script": "لا",
+      "ipa": "/ˈe.ri/",
+      "simple_roman": "eri",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "eri",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "eri"
+        },
+        {
+          "dialect": "Dai",
+          "form": "or-du"
+        },
+        {
+          "dialect": "Mid",
+          "form": "urri"
+        }
+      ],
+      "english": [
+        "name"
+      ],
+      "variant_forms": [
+        "eri-g' úndur to name"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "rn",
+          "meaning": "name"
+        },
+        {
+          "language": "Nilotic",
+          "form": "k'arin",
+          "meaning": "name"
+        }
+      ],
+      "arabic_translation": "اِسْم",
+      "arabic_script": "اسم",
+      "ipa": "/ˈe.ri/",
+      "simple_roman": "eri",
+      "categories": [
+        "grammar",
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "an eri Ali-g' e-ran = they call my name Aly."
+    },
+    {
+      "headword": "erid",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "erid"
+        }
+      ],
+      "english": [
+        "thirst"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "harad",
+          "meaning": "thirst"
+        }
+      ],
+      "arabic_translation": "عَطَش",
+      "arabic_script": "عطش",
+      "ipa": "/eˈrid/",
+      "simple_roman": "erid",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "esi-ged erid-dī-būm = he is dying of thirst."
+    },
+    {
+      "headword": "ěrig",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ěrig"
+        }
+      ],
+      "english": [
+        "thought",
+        "understanding",
+        "insight",
+        "meaning"
+      ],
+      "variant_forms": [
+        "ěrig-kátti intelligent"
+      ],
+      "usage_examples": [
+        "in erg-ir dā-būn-gōn while he thought of these things."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "arag",
+          "meaning": "sight"
+        }
+      ],
+      "arabic_translation": "فِكْر",
+      "arabic_script": "فكر",
+      "ipa": "/ˈe.riɡ/",
+      "simple_roman": "erig",
+      "categories": [
+        "emotion",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in id erik-ki kō-munum = this man has no sense."
+    },
+    {
+      "headword": "érin-dě",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "érin-dě"
+        },
+        {
+          "dialect": "K",
+          "form": "ér-de"
+        },
+        {
+          "dialect": "Dai",
+          "form": "endé"
+        }
+      ],
+      "english": [
+        "pillar",
+        "post",
+        "millet-stalk",
+        "millet",
+        "porridge"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "e'ernē",
+          "meaning": "grass"
+        }
+      ],
+      "arabic_translation": "عَمُود",
+      "arabic_script": "عمود",
+      "ipa": "/ˈe.rin.de/",
+      "simple_roman": "erinde",
+      "categories": [
+        "house",
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "éri-t",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "éri-t"
+        },
+        {
+          "dialect": "M",
+          "form": "ěrd"
+        }
+      ],
+      "english": [
+        "hippopotamus"
+      ],
+      "variant_forms": [
+        "érit-tū (M)"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "yaro",
+          "meaning": ""
+        }
+      ],
+      "arabic_translation": "فَرَس النَّهْر",
+      "arabic_script": "فرس النهر",
+      "ipa": "/ˈe.rit/",
+      "simple_roman": "erit",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "erń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "erń"
+        },
+        {
+          "dialect": "D",
+          "form": "ériń"
+        },
+        {
+          "dialect": "K",
+          "form": "ěrj"
+        },
+        {
+          "dialect": "ON",
+          "form": "erp"
+        }
+      ],
+      "english": [
+        "wait",
+        "expect"
+      ],
+      "variant_forms": [
+        "erń-ed-āg continue waiting for"
+      ],
+      "arabic_translation": "اِنْتَظَرَ",
+      "arabic_script": "انتظار",
+      "ipa": "/erɲ/",
+      "simple_roman": "erny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "err",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "err"
+        }
+      ],
+      "english": [
+        "pour off",
+        "pour away"
+      ],
+      "arabic_translation": "سَكَبَ",
+      "arabic_script": "سكب",
+      "ipa": "/er/",
+      "simple_roman": "err",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "īči-gi err-ös-u! = pour off the milk."
+    },
+    {
+      "headword": "errē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "errē"
+        }
+      ],
+      "english": [
+        "fish"
+      ],
+      "variant_forms": [
+        "errē-ti heron"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "rē-č",
+          "meaning": "fish"
+        }
+      ],
+      "arabic_translation": "سَمَك",
+      "arabic_script": "سمك",
+      "ipa": "/eˈreː/",
+      "simple_roman": "erree",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ers-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ers-ē"
+        }
+      ],
+      "english": [
+        "inherit"
+      ],
+      "arabic_translation": "وَرِثَ",
+      "arabic_script": "ورث",
+      "ipa": "/erˈseː/",
+      "simple_roman": "ersee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ersid-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ersid-ē"
+        }
+      ],
+      "english": [
+        "sneeze"
+      ],
+      "arabic_translation": "عَطَسَ",
+      "arabic_script": "عطس",
+      "ipa": "/erˈsi.deː/",
+      "simple_roman": "ersidee",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted multiple entries starting with 'e'. Note that the word for 'fish' (errē) is marked as a radical unused except in compounds. The hippopotamus entry appears twice with cross-references between the M and KD forms; they have been maintained as distinct headword clusters according to the source layout but with shared meanings."
+}

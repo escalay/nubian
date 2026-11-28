@@ -1,0 +1,456 @@
+{
+  "book_page_number": 135,
+  "letter_section": "Ń",
+  "entries": [
+    {
+      "headword": "ńakk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ńakk"
+        },
+        {
+          "dialect": "M",
+          "form": "nǎrk"
+        }
+      ],
+      "english": [
+        "drip"
+      ],
+      "variant_forms": [
+        "ńakk-ad",
+        "jokk-ǎd"
+      ],
+      "arabic_translation": "yaqtur",
+      "arabic_script": "يقطر",
+      "ipa": "/ˈɲakː/",
+      "simple_roman": "nyakk",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ńákku-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ńákku-d"
+        }
+      ],
+      "english": [
+        "ball"
+      ],
+      "arabic_translation": "kurah",
+      "arabic_script": "كرة",
+      "ipa": "/ˈɲákːʊd/",
+      "simple_roman": "nyakku-d",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ńáu",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ńáu"
+        },
+        {
+          "dialect": "K",
+          "form": "ńaw"
+        },
+        {
+          "dialect": "K",
+          "form": "ńau-e"
+        },
+        {
+          "dialect": "K",
+          "form": "ńáwin"
+        }
+      ],
+      "english": [
+        "mew"
+      ],
+      "variant_forms": [
+        "ńáu-ar"
+      ],
+      "arabic_translation": "muwaa'",
+      "arabic_script": "مواء",
+      "ipa": "/ˈɲaʊ/",
+      "simple_roman": "nyau",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ńel",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ńel"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ńuńgl-u"
+        }
+      ],
+      "english": [
+        "left",
+        "eastern"
+      ],
+      "arabic_translation": "shariqi / yasar",
+      "arabic_script": "شرقي / يسار",
+      "ipa": "/ˈɲɛl/",
+      "simple_roman": "nyel",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ńibis",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ńibis"
+        },
+        {
+          "dialect": "M",
+          "form": "ńimis"
+        },
+        {
+          "dialect": "KDM",
+          "form": "jabas"
+        }
+      ],
+      "english": [
+        "ophthalmia"
+      ],
+      "usage_examples": [
+        "mań-in ńibis-kōi a sufferer from ophthalmia."
+      ],
+      "arabic_translation": "ramad",
+      "arabic_script": "رمد",
+      "ipa": "/ˈɲibis/",
+      "simple_roman": "nyibis",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ńumok",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ńumok"
+        }
+      ],
+      "english": [
+        "a species of fish"
+      ],
+      "arabic_translation": "naw' min al-samak",
+      "arabic_script": "نوع من السمك",
+      "ipa": "/ˈɲumok/",
+      "simple_roman": "nyumok",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "ō"
+        }
+      ],
+      "english": [
+        "head"
+      ],
+      "variant_forms": [
+        "ō buētǔ",
+        "ō kele"
+      ],
+      "arabic_translation": "ra's",
+      "arabic_script": "رأس",
+      "ipa": "/ˈoː/",
+      "simple_roman": "oo",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "ō"
+        }
+      ],
+      "english": [
+        "heat"
+      ],
+      "arabic_translation": "hararah",
+      "arabic_script": "حرارة",
+      "ipa": "/ˈoː/",
+      "simple_roman": "oo",
+      "categories": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ō",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ō"
+        }
+      ],
+      "english": [
+        "yes"
+      ],
+      "arabic_translation": "na'am",
+      "arabic_script": "نعم",
+      "ipa": "/ˈoː/",
+      "simple_roman": "oo",
+      "categories": [
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ō",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ō"
+        },
+        {
+          "dialect": "D",
+          "form": "ō-ti"
+        }
+      ],
+      "english": [
+        "sing",
+        "song"
+      ],
+      "arabic_translation": "yughanni",
+      "arabic_script": "يغني",
+      "ipa": "/ˈoː/",
+      "simple_roman": "oo",
+      "categories": [
+        "music",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ob",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ob"
+        }
+      ],
+      "english": [
+        "way",
+        "road"
+      ],
+      "arabic_translation": "tariq",
+      "arabic_script": "طريق",
+      "ipa": "/ob/",
+      "simple_roman": "ob",
+      "categories": [
+        "place",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "óbe",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "óbe"
+        },
+        {
+          "dialect": "M",
+          "form": "ebo"
+        }
+      ],
+      "english": [
+        "trodden earth of the cowhouse"
+      ],
+      "arabic_translation": "turbat al-hazira al-madusa",
+      "arabic_script": "تربة الحظيرة المدوسة",
+      "ipa": "/ˈobɛ/",
+      "simple_roman": "obe",
+      "categories": [
+        "agriculture",
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "óbok",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "óbok"
+        }
+      ],
+      "english": [
+        "breach made in canal bank to irrigate fields"
+      ],
+      "arabic_translation": "kharq fi qanat al-ray",
+      "arabic_script": "خرق في قناة الري",
+      "ipa": "/ˈobok/",
+      "simple_roman": "obok",
+      "categories": [
+        "agriculture",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "obol",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "obol"
+        }
+      ],
+      "english": [
+        "embankment"
+      ],
+      "arabic_translation": "jisr",
+      "arabic_script": "جسر",
+      "ipa": "/ˈobol/",
+      "simple_roman": "obol",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "očil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "očil"
+        }
+      ],
+      "english": [
+        "stone attached to a rope to clear a water-wheel conduit"
+      ],
+      "arabic_translation": "hajar tanthif al-qanah",
+      "arabic_script": "حجر تنظيف القناة",
+      "ipa": "/ˈot͡ʃil/",
+      "simple_roman": "ochil",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ódd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ódd"
+        },
+        {
+          "dialect": "ON",
+          "form": "od"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ud"
+        }
+      ],
+      "english": [
+        "suffer pain",
+        "be ill"
+      ],
+      "variant_forms": [
+        "óddě",
+        "ódd-ē",
+        "óddi",
+        "ódd-il",
+        "óddi-kir"
+      ],
+      "arabic_translation": "yata'allam",
+      "arabic_script": "يتألم",
+      "ipa": "/ˈodː/",
+      "simple_roman": "odd",
+      "categories": [
+        "emotion",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from section Ń and began O. Enriched with Arabic translations and IPA. Note the cross-references for head (ō) to 'or/ur' which are more standard headwords in some dialects. Dialect codes processed: K (Kenzi), M (Mahas), D (Dongolawi), KD (Kenzi-Dongolawi), ON (Old Nubian), Dai (Dairawi), Kdr (Kordofan)."
+}

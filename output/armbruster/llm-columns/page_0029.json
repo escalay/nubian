@@ -1,0 +1,1174 @@
+{
+  "page_number": 29,
+  "total_entries": 48,
+  "entries": [
+    {
+      "headword": "ándi-kırı",
+      "headword_simple": "andi-kiri",
+      "pos": "pers. pron. adj.",
+      "grammar_refs": [
+        "§2638"
+      ],
+      "english": [
+        "resembling that appertaining to me (us)",
+        "like mine (ours)"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "andínčı-kırı",
+      "headword_simple": "andinči-kiri",
+      "pos": "pers. pron. adj.",
+      "grammar_refs": [
+        "§2638"
+      ],
+      "english": [
+        "resembling those appertaining to me (us)",
+        "like mine (ours)"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "āĭla",
+      "headword_simple": "aila",
+      "pos": "n.",
+      "english": [
+        "family",
+        "wife"
+      ],
+      "object_form": "-lag˘",
+      "plural_form": "-lanč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "ténn˘āĭla˘saím˘búrun",
+          "english": "his wife is Sa'id's daughter."
+        },
+        {
+          "nubian": "tér-ón˘dāmeŋkın, téŋ˘kák˘kókkı˘ ténn˘āĭlát˘tır˘",
+          "english": "if he is not there, knock at his door (lit. house) (and § 6239) give it (them) to his wife"
+        }
+      ],
+      "etymology": "Ar. id. < عائلة , عايلة",
+      "arabic_translation": "عائلة",
+      "arabic_script": "عائلة",
+      "categories": [
+        "family",
+        "people"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "ák!",
+      "headword_simple": "ak",
+      "pos": "v. (imperat.)",
+      "english": [
+        "squat"
+      ],
+      "verb_forms": {
+        "imperative": "ák!"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "ákaš",
+      "headword_simple": "akas",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d"
+      ],
+      "english": [
+        "ear-ring"
+      ],
+      "object_form": "akášk(ı)˘, -kı˘",
+      "plural_form": "ákašı",
+      "usage_examples": [
+        {
+          "nubian": "dúŋgın˘ákaš",
+          "english": "silver ear-ring"
+        },
+        {
+          "nubian": "nóbren˘ákaš",
+          "english": "gold ear-ring"
+        }
+      ],
+      "etymology": "cp. عكش عكشا contorta et convoluta fuit coma, FLA s.v.",
+      "categories": [
+        "jewelry",
+        "fashion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "ákıl",
+      "headword_simple": "akil",
+      "pos": "n.",
+      "english": [
+        "food"
+      ],
+      "object_form": "akílg(ı)˘, -gı˘",
+      "plural_form": "áklı˘",
+      "etymology": "Ar. أكل id. §1359",
+      "arabic_translation": "أكل",
+      "arabic_script": "أكل",
+      "categories": [
+        "household",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "ákır",
+      "headword_simple": "akir",
+      "pos": "n.",
+      "english": [
+        "Akır, a village on the left bank of the Nile, about 17 miles above Urdi"
+      ],
+      "object_form": "akírk(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "akírro",
+          "english": "at (to) Akır"
+        },
+        {
+          "nubian": "akírro",
+          "english": "(s)he (it) is (they are) at Akır"
+        }
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "āk-káččı-",
+      "headword_simple": "ak-kačči-",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§569",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in playing",
+        "continually (habitually) play"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "síg˘ag˘ākkáččıran",
+          "english": "they are playing (habitually play) siğa"
+        },
+        {
+          "nubian": "kuštínag˘ākkáččıran",
+          "english": "they are playing (habitually play) cards"
+        },
+        {
+          "nubian": "ākkáččıgoran",
+          "english": "they were (kept on) playing (used to play)"
+        }
+      ],
+      "categories": [
+        "actions",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kádub-",
+      "headword_simple": "ak-kadub-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in digging the surface of",
+        "continually (habitually) dig the surface of"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gabúrk˘ākkádubran",
+          "english": "they are digging the (a) grave"
+        }
+      ],
+      "categories": [
+        "labour",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kā́g-",
+      "headword_simple": "ak-kaag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in carrying on one",
+        "continually (habitually) carry on one"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dértıg˘ākkā́g˘ran",
+          "english": "they are keeping the fast"
+        }
+      ],
+      "categories": [
+        "actions",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kagákki-",
+      "headword_simple": "ak-kagakki-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in clucking",
+        "continually (habitually) cluck"
+      ],
+      "categories": [
+        "animals",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "āk-káğğı-",
+      "headword_simple": "ak-kaǧǧi-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569"
+      ],
+      "english": [
+        "be becoming ripe"
+      ],
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "āk-káğğı-",
+      "headword_simple": "ak-kaǧǧi-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569"
+      ],
+      "english": [
+        "be engaged in testifying"
+      ],
+      "categories": [
+        "legal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "āk-káhkıg-āū-",
+      "headword_simple": "ak-kahkig-au-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3839"
+      ],
+      "english": [
+        "be engaged in making cakes",
+        "continually (habitually) make cakes"
+      ],
+      "categories": [
+        "food",
+        "household"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kā́ı-",
+      "headword_simple": "ak-kaai-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in fashioning",
+        "continually (habitually) fashion"
+      ],
+      "categories": [
+        "crafts",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kákkɛ-",
+      "headword_simple": "ak-kakke",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in getting warm at (in)",
+        "continually get warm at (in)",
+        "habitually get warm at (in)"
+      ],
+      "verb_forms": {
+        "present": "āg-kák-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ā́˘íkk˘ākkákkɛrı˘ód˘āíg˘ārıŋ˘karámır˘",
+          "english": "I am (keep on) warming myself at the fire because I feel the cold, lit. . . . because the cold grips me (§6215)."
+        },
+        {
+          "nubian": "āı˘māslıg˘ākkákkɛrı˘ód˘āíg˘ārıŋ-ka-ram˘",
+          "english": "I am (make a practice of) warming myself in the sun because I feel the cold."
+        }
+      ],
+      "arabic_translation": "يستدفئ",
+      "arabic_script": "يستدفئ",
+      "ipa": "/aːk ˈkakke/",
+      "categories": [
+        "actions",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kákkır-",
+      "headword_simple": "ak-kakkir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in hatching",
+        "continually hatch",
+        "habitually hatch"
+      ],
+      "verb_forms": {
+        "present": "āg-kák-"
+      },
+      "arabic_translation": "يفقس",
+      "categories": [
+        "animals",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kál-",
+      "headword_simple": "ak-kal",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§569",
+        "§§3831 ff."
+      ],
+      "english": [
+        "be engaged in eating",
+        "continually eat",
+        "habitually eat"
+      ],
+      "verb_forms": {
+        "present": "āg-kál-"
+      },
+      "arabic_translation": "يأكل",
+      "categories": [
+        "daily life",
+        "eating",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kalgíddı-",
+      "headword_simple": "ak-kalgiddi",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in feeding",
+        "continually feed",
+        "habitually feed"
+      ],
+      "verb_forms": {
+        "present": "āg-kal-"
+      },
+      "arabic_translation": "يطعم",
+      "categories": [
+        "daily life",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kálgır-",
+      "headword_simple": "ak-kalgir",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in making bread",
+        "continually make bread",
+        "habitually make bread"
+      ],
+      "verb_forms": {
+        "present": "āg-kál-"
+      },
+      "arabic_translation": "يخبز العيش",
+      "categories": [
+        "daily life",
+        "cooking",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kal-ní-",
+      "headword_simple": "ak-kal-ni",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3839"
+      ],
+      "english": [
+        "be engaged in eating and drinking",
+        "continually eat and drink",
+        "habitually eat and drink"
+      ],
+      "verb_forms": {
+        "present": "āg-kal-"
+      },
+      "arabic_translation": "يأكل ويشرب",
+      "categories": [
+        "daily life",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kal-ni-baññ-ō-bán-",
+      "headword_simple": "ak-kal-ni-baññ-o-ban",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3840",
+        "§423"
+      ],
+      "english": [
+        "be engaged in eating, drinking, talking, singing and dancing",
+        "continually eat, drink, talk, sing and dance",
+        "habitually eat, drink, talk, sing and dance"
+      ],
+      "verb_forms": {
+        "present": "āg-kal-"
+      },
+      "arabic_translation": "يأكل ويشرب ويغني ويرقص",
+      "categories": [
+        "daily life",
+        "verbs",
+        "social"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kállı-",
+      "headword_simple": "ak-kalli",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§§3831 ff."
+      ],
+      "english": [
+        "be engaged in pushing",
+        "continually push",
+        "habitually push"
+      ],
+      "verb_forms": {
+        "present": "āg-kál-"
+      },
+      "arabic_translation": "يدفع",
+      "categories": [
+        "actions",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kallıfɛ́-",
+      "headword_simple": "ak-kallife",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in charging (commanding)",
+        "continually charge (command)",
+        "habitually charge (command)"
+      ],
+      "verb_forms": {
+        "present": "āg-kal-"
+      },
+      "arabic_translation": "يؤمر / يشحن",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kanısseg-áttı-",
+      "headword_simple": "ak-kanisseg-atti",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3839"
+      ],
+      "english": [
+        "be engaged in beating up dough",
+        "continually beat up dough",
+        "habitually beat up dough"
+      ],
+      "verb_forms": {
+        "present": "āg-ka-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ĕnč˘ākkānıssegáttıran˘",
+          "english": "the women are beating (habitually beat) up dough."
+        }
+      ],
+      "arabic_translation": "يعجن العجين",
+      "categories": [
+        "daily life",
+        "cooking",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kárâu-",
+      "headword_simple": "ak-karau",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be rattling",
+        "continually rattle",
+        "habitually rattle"
+      ],
+      "verb_forms": {
+        "present": "āg-ká-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ğĕrdɛl˘kám˘kōččır˘āgkárawın˘",
+          "english": "the bucket is (keeps on) clattering on the camel's back."
+        }
+      ],
+      "arabic_translation": "يقرقع",
+      "categories": [
+        "sound",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kárğı-",
+      "headword_simple": "ak-karghi",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§§3831 ff."
+      ],
+      "english": [
+        "be (in process of) becoming ripe",
+        "continually become ripe",
+        "habitually become ripe"
+      ],
+      "verb_forms": {
+        "present": "āg-kár-"
+      },
+      "arabic_translation": "ينضج",
+      "categories": [
+        "nature",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kárğı-",
+      "headword_simple": "ak-karghi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§§3831 ff."
+      ],
+      "english": [
+        "be engaged in testifying",
+        "continually testify",
+        "habitually testify",
+        "attest"
+      ],
+      "verb_forms": {
+        "present": "āg-kár-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íng˘ākkárğıran˘",
+          "english": "they are (keep on) attesting this (§5542)."
+        },
+        {
+          "nubian": "ɛsmán˘índ˘āgsíng˘ākkáğğıran˘",
+          "english": "they are (keep on) testifying that Ɛothmán was there (§5544)."
+        },
+        {
+          "nubian": "ɛsmán˘āí˘álı˘kár˘tōsíngı˘nálkor˘έg˘ākkáğğın˘",
+          "english": "Ɛothmán is (keeps on) attesting that he saw Ɛali enter the house."
+        }
+      ],
+      "arabic_translation": "يشهد",
+      "categories": [
+        "verbs",
+        "law"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 29
+    },
+    {
+      "headword": "múrsıged˘ākkáǧǧın",
+      "headword_simple": "mursiged-akkajjin",
+      "english": [
+        "(s)he is giving (habitually gives) false evidence"
+      ],
+      "verb_forms": {
+        "present": "ākkáǧǧın"
+      },
+      "usage_examples": [
+        {
+          "nubian": "múrsıged˘ākkáǧǧın",
+          "english": "(s)he is giving (habitually gives) false evidence"
+        }
+      ],
+      "categories": [
+        "Legal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kárǧıgı-",
+      "headword_simple": "ak-karjigi-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in ripening, cooking, tanning, etc.",
+        "continually (habitually) ripen, cook, tan, etc."
+      ],
+      "verb_forms": {
+        "present": "āg-kár- (-káǧǧı-; N. -ıkır-, -ıhır-)"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kárǧıgı-",
+      "headword_simple": "ak-karjigi-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in calling to witness, etc.",
+        "continually (habitually) call to witness, etc."
+      ],
+      "verb_forms": {
+        "present": "āg-kár- (-káǧǧı-; N. -ıkır-, -ıhır-)"
+      },
+      "categories": [
+        "Legal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kás-",
+      "headword_simple": "ak-kas-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§569",
+        "§3831"
+      ],
+      "english": [
+        "be engaged in drawing (water), etc.",
+        "continually (habitually) draw (water), etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nóg˘ākkásın",
+          "english": "the female slave (a) is drawing water; (b) habitually draws water"
+        }
+      ],
+      "categories": [
+        "Hydrology",
+        "Household"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kášε-",
+      "headword_simple": "ak-kashe-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in stirring",
+        "continually (habitually) stir"
+      ],
+      "categories": [
+        "Kitchen"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-káttı-",
+      "headword_simple": "ak-katti-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3831"
+      ],
+      "english": [
+        "be engaged in wrapping, etc.",
+        "continually (habitually) wrap, etc."
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "ákkεd",
+      "headword_simple": "akked",
+      "pos": "n.",
+      "english": [
+        "Akkad (on map), a village on the left bank of the Nile west of Badin Island, three miles below Kerma"
+      ],
+      "object_form": "akkétt(ı)˘",
+      "verb_forms": {
+        "present": "(-εt)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "akkétt(ı)˘",
+          "english": "Akkad (objective form)"
+        }
+      ],
+      "categories": [
+        "Toponymy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kellıfέ-",
+      "headword_simple": "ak-kellife-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569"
+      ],
+      "english": [
+        "be engaged in charging (commanding), etc."
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kérkεr-",
+      "headword_simple": "ak-kerker-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be (in process of) oscillating, etc.",
+        "continually (habitually) oscillate, etc."
+      ],
+      "categories": [
+        "Physics",
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kíddı-",
+      "headword_simple": "ak-kiddi-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3831"
+      ],
+      "english": [
+        "be (in process of) sinking, engaged in diving, etc.",
+        "continually sink, etc., dive, etc."
+      ],
+      "categories": [
+        "Action",
+        "Water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kíttε-",
+      "headword_simple": "ak-kitte-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "remain silent",
+        "continually (habitually) remain silent"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kób-",
+      "headword_simple": "ak-kob-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§569",
+        "§3831"
+      ],
+      "english": [
+        "be engaged in (in process of) shutting, etc.",
+        "continually (habitually) shut, etc."
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kód-",
+      "headword_simple": "ak-kod-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3831"
+      ],
+      "english": [
+        "be engaged in scraping, etc.",
+        "continually (habitually) scrape, etc."
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kóhıl-",
+      "headword_simple": "ak-kohil-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3831"
+      ],
+      "english": [
+        "be (engaged in) limping",
+        "continually (habitually) limp"
+      ],
+      "categories": [
+        "Action",
+        "Physical Ability"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kókkı-",
+      "headword_simple": "ak-kokki-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3831"
+      ],
+      "english": [
+        "be engaged in knocking",
+        "continually (habitually) knock"
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kómıs-",
+      "headword_simple": "ak-komis-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3831"
+      ],
+      "english": [
+        "be engaged in effacing, etc.",
+        "continually (habitually) efface, etc."
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kóróū-",
+      "headword_simple": "ak-korou-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be rattling, etc.",
+        "continually rattle, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tág˘ākkórowın",
+          "english": "the window is (keeps on) rattling (the windows are (keep on) rattling §4647)"
+        }
+      ],
+      "categories": [
+        "Action",
+        "Sound"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kórrε-",
+      "headword_simple": "ak-korre-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be snoring",
+        "continually (habitually) snore"
+      ],
+      "categories": [
+        "Action",
+        "Sleep"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kóś-",
+      "headword_simple": "ak-kos-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§569",
+        "§3831"
+      ],
+      "english": [
+        "be in process of fermenting, etc.",
+        "continually ferment, etc."
+      ],
+      "categories": [
+        "Action",
+        "Process"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    },
+    {
+      "headword": "āk-kuččέg-",
+      "headword_simple": "ak-kuccheg-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§569",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in mounting, etc.",
+        "continually (habitually) mount, etc."
+      ],
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 29
+    }
+  ]
+}

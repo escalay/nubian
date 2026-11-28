@@ -1,0 +1,832 @@
+{
+  "page_number": 58,
+  "total_entries": 33,
+  "entries": [
+    {
+      "headword": "būréɩ",
+      "headword_simple": "burei",
+      "pos": "part. past",
+      "english": [
+        "one that lay",
+        "lying"
+      ],
+      "verb_forms": {
+        "participle": "būréɩ"
+      },
+      "ipa": "/buːreː/",
+      "categories": [
+        "Verbs",
+        "Position"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 58
+    },
+    {
+      "headword": "būr-",
+      "headword_simple": "bur",
+      "grammar_refs": [
+        "§5369",
+        "§518",
+        "§§5572, 3947-8",
+        "§4647",
+        "§5531",
+        "§5372"
+      ],
+      "english": [
+        "to lie down",
+        "to be lying down"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "â˘búri˘n",
+          "english": "I’ll lie down; I’m lying down"
+        },
+        {
+          "nubian": "ógğı˘mándo˘búran",
+          "english": "the men lie over there"
+        },
+        {
+          "nubian": "ógıč˘tém˘bérıgɛb˘bũ˘",
+          "english": "the man is lying on his side"
+        },
+        {
+          "nubian": "kúb˘síwır˘búgon˘",
+          "english": "the boat lay on the sand"
+        },
+        {
+          "nubian": "sámter˘íŋkɛ˘búgon˘",
+          "english": "on Saturday it was (lay) like that (this)"
+        },
+        {
+          "nubian": "wér˘índo˘bún˘",
+          "english": "there is one (someone, lying) here"
+        },
+        {
+          "nubian": "X. šéma˘dáná? Y. éjjo, dán; dōlábır˘bún˘",
+          "english": "X. are there any candles? Y. yes, there are; they are in the cupboard"
+        },
+        {
+          "nubian": "X. kúrshis˘dáná? Y. éjjo, mándo˘bṹ˘",
+          "english": "X. is there a chair? Y. yes, it’s (it stands, lit. it lies) over there"
+        },
+        {
+          "nubian": "ın˘éssı˘zemándoton˘índo˘bṹ˘",
+          "english": "this water has been (lying) here for a long time"
+        },
+        {
+          "nubian": "mındíl˘índo˘búl˘ándín˘",
+          "english": "the handkerchief lying here is mine"
+        },
+        {
+          "nubian": "ér˘kitáb˘mándo˘búlı˘nálná?",
+          "english": "do you see the book (that is) lying over there?"
+        },
+        {
+          "nubian": "ér˘kitáb˘mándo˘bélgı˘nálkoná?",
+          "english": "did you see (have you seen) the book that was (lying) over there?"
+        },
+        {
+          "nubian": "kúšar˘índo˘bélgı˘ténn˘agárro˘wu dégır˘",
+          "english": "put the key that was (lay) here back into its place"
+        },
+        {
+          "nubian": "kánd˘índo˘bél˘sé?",
+          "english": "where is the knife that was (lay) here?"
+        },
+        {
+          "nubian": "mındíl˘índo˘būréɩ˘sé?",
+          "english": "where is the handkerchief that lay here?"
+        },
+        {
+          "nubian": "mán˘índo˘búgolgı˘ ténn˘agárro˘wu dégır˘",
+          "english": "put that (other) one that was (lay) here back into its place"
+        }
+      ],
+      "arabic_translation": "يرقد",
+      "categories": [
+        "Verbs",
+        "Position"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 58
+    },
+    {
+      "headword": "būrar",
+      "headword_simple": "burar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2207",
+        "§§2256ff.",
+        "2260"
+      ],
+      "english": [
+        "lying",
+        "being",
+        "existence"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "būrīd",
+          "english": "existence (variant form)"
+        }
+      ],
+      "arabic_translation": "الوجود، الرقود",
+      "arabic_script": "وجود",
+      "ipa": "/buːrar/",
+      "categories": [
+        "Philosophy",
+        "Status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 58
+    },
+    {
+      "headword": "bu-án",
+      "headword_simple": "buan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3898",
+        "5661",
+        "§939",
+        "§5369b"
+      ],
+      "english": [
+        "tell to lie",
+        "let lie",
+        "let be"
+      ],
+      "verb_forms": {
+        "imperative": "buán!, b(w)án!, b(w)ắ!, b(w)á!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tékk˘índo˘buán˘n",
+          "english": "let him (her, it) be here ((s)he (it) is to lie here)"
+        },
+        {
+          "nubian": "ğarásk˘índo˘bwá˘n",
+          "english": "the bell is to be here"
+        },
+        {
+          "nubian": "lámbag˘índo˘bắ˘n",
+          "english": "the lamp is to be (set) here"
+        },
+        {
+          "nubian": "X. kúrshis˘sáir˘uskúddi? Y. indo˘bá˘n",
+          "english": "X. where shall I put the chair? Y. put (leave) it here"
+        },
+        {
+          "nubian": "tókkon˘índo˘bámmen˘n",
+          "english": "don't set it here"
+        },
+        {
+          "nubian": "tírg˘índo˘búwan˘n",
+          "english": "let them lie (be) here"
+        }
+      ],
+      "arabic_translation": "أمره أن يرقد، دعه يكون",
+      "ipa": "/buːan/",
+      "categories": [
+        "Verbs",
+        "Commands"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 58
+    },
+    {
+      "headword": "bán-an",
+      "headword_simple": "banan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§5663"
+      ],
+      "english": [
+        "tell to let lie",
+        "tell to set",
+        "let put"
+      ],
+      "arabic_translation": "أمر بوضعه، أمر بتركه يرقد",
+      "ipa": "/banan/",
+      "categories": [
+        "Verbs",
+        "Commands"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 58
+    },
+    {
+      "headword": "[bán-]",
+      "headword_simple": "ban",
+      "pos": "v.t.",
+      "english": [
+        "leave",
+        "put"
+      ],
+      "verb_forms": {
+        "present": "ai˘bánandi˘, er˘bánanın˘ (-nı̃˘, -ní˘). m. ind. pres. tεr˘búdın˘ (-dı̃˘, -dí˘); perf. tεr˘búdkon˘ (bútk-, -kō̃, -kó˘). n. aˆı˘buεmákori˘ I became (have become, am) unable to lie down. bŭl-dā- (búllā- §578; §3985) v.i. be lying present, be lying at hand, be existing, be (situated) here or there. búllagın˘étta˘ if there is any (some) lying (there), bring it. búd v.i. (of limb) get dislocated [or. *come out, cp. Eth. ወፅአ exiit §2056]. ind. pres. tεr˘búdın˘ (-dı̃˘, -dí˘); perf. tεr˘búdkon˘ (bútk-, -kō̃, -kó˘). énn-i˘bıbúdın˘ your arm (shoulder, elbow, wrist, finger, thumb) will get dislocated. énn-in˘sárbε˘bıbúdın˘ your finger will get dislocated. — in the water-wheel (kólε). súlgad˘árgadεrtōm˘budóskon˘ the cogs (§4696d, i.e. of the vertical cog-wheel árgadεn˘tőd) have become disengaged from the (horizontal) cog-wheel (ár-gadεn˘gédε) (or vice versa). búdar (-dár; §§2200ff.) and budíd (§§2256ff.) n. dislocation. ím˘búdar˘ dislocation of the arm (etc.). budúrt(ı)˘ n. joint; with collective sg. (§4696a) [< *búdårt(ı) (§1175)< búdar˘ dislocation + -t dem., or. that dislocation, then that (place of) articulation §2325 β]. obj. -tıg˘. pl. -tinč(ı)˘. ín˘sárbεm˘budúrt(ı)˘ finger-joint(s). búd-bū- (búddū- §532; §3931α) v.i. stat. be in a dislocated state or condition. ténn˘ósmar˘búddūn˘ his (her, its) shoulder is dislocated. búd n. bare ground esp. round house(s) [or. *the coming out (búd), i.e. *what one comes out on to §2056]. obj. búdk(ı)˘, bútk(ı)˘, bútt(ı)˘, búkk(ı)˘ (§2462), -ki˘, -ti˘. gen. búdn˘, bún˘c. pl. búdın˘. kắm˘búd˘ bare ground round a house. ím˘mahállı˘búdun˘ this place is bare. budắε (-dắắ, -dắa §1352a) n. article for sale, merchandise; with collective sg. (§4696 d) [< بضاعة = id. بضاعة]. obj. -ắεg˘, -ắág, -ắεg˘. pl. -ắεnč(ı)˘, -ắănč(ı)˘, -ắănč(ı)˘. búddū- (§532) < búd-bū- be in a dislocated state s.v. búd. búga n. (a) Omdurman [< البقعة id. (§1389) the (sc. holy) spot, i.e. the Mahdi's tomb there]; (b, subsequently applied to) Khartoum. 41 ind. pres. aˆı˘bánandi˘, er˘bánanın˘ (-nı̃˘, -ní˘). imperative: bánan! (bánā!, báná!)."
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 58
+    },
+    {
+      "headword": "bu-ε-dól-",
+      "headword_simple": "bu-e-dol",
+      "pos": "v.i.",
+      "english": [
+        "be about to lie"
+      ],
+      "verb_forms": {
+        "present": "bu-ε-dól-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bu˘dól-",
+          "english": "be about to lie (variant)"
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 58
+    },
+    {
+      "headword": "bu-ε-mắ-",
+      "headword_simple": "bu-e-ma",
+      "pos": "v.i.",
+      "english": [
+        "become unable to lie"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ai˘buεmákori˘",
+          "english": "I became (have become, am) unable to lie down"
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 58
+    },
+    {
+      "headword": "bŭl-dā-",
+      "headword_simple": "bul-da",
+      "pos": "v.i.",
+      "english": [
+        "lying present",
+        "lying at hand",
+        "existing",
+        "situated here or there"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "búllagın˘étta˘",
+          "english": "if there is any (some) lying (there), bring it"
+        }
+      ],
+      "categories": [
+        "position"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 58
+    },
+    {
+      "headword": "búd",
+      "headword_simple": "bud",
+      "pos": "v.i.",
+      "english": [
+        "get dislocated"
+      ],
+      "verb_forms": {
+        "present": "tεr˘búdın˘ (-dı̃˘, -dí˘)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "énn-i˘bıbúdın˘",
+          "english": "your arm (shoulder, elbow, wrist, finger, thumb) will get dislocated"
+        },
+        {
+          "nubian": "énn-in˘sárbε˘bıbúdın˘",
+          "english": "your finger will get dislocated"
+        }
+      ],
+      "categories": [
+        "medical",
+        "physical"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 58
+    },
+    {
+      "headword": "búdar",
+      "headword_simple": "budar",
+      "pos": "n.",
+      "english": [
+        "dislocation"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ím˘búdar˘",
+          "english": "dislocation of the arm (etc.)"
+        }
+      ],
+      "categories": [
+        "medical"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 58
+    },
+    {
+      "headword": "budúrt(ı)˘",
+      "headword_simple": "budurti",
+      "pos": "n.",
+      "english": [
+        "joint"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tinč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ín˘sárbεm˘budúrt(ı)˘",
+          "english": "finger-joint(s)"
+        }
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 58
+    },
+    {
+      "headword": "búd-bū-",
+      "headword_simple": "bud-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a dislocated state",
+        "be in a dislocated condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ténn˘ósmar˘búddūn˘",
+          "english": "his (her, its) shoulder is dislocated"
+        }
+      ],
+      "categories": [
+        "medical",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 58
+    },
+    {
+      "headword": "búd",
+      "headword_simple": "bud",
+      "pos": "n.",
+      "english": [
+        "bare ground",
+        "ground round a house"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kắm˘búd˘",
+          "english": "bare ground round a house"
+        },
+        {
+          "nubian": "ím˘mahállı˘búdun˘",
+          "english": "this place is bare"
+        }
+      ],
+      "categories": [
+        "nature",
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 58
+    },
+    {
+      "headword": "budắε",
+      "headword_simple": "budae",
+      "pos": "n.",
+      "english": [
+        "article for sale",
+        "merchandise"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "-ắεg˘",
+          "english": "objective form"
+        }
+      ],
+      "arabic_translation": "بضاعة",
+      "arabic_script": "بضاعة",
+      "categories": [
+        "commerce"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 58
+    },
+    {
+      "headword": "búga",
+      "headword_simple": "buga",
+      "pos": "n.",
+      "english": [
+        "Omdurman",
+        "The Mahdi's tomb",
+        "Khartoum"
+      ],
+      "arabic_translation": "مدينة ام درمان / البقعة",
+      "arabic_script": "البقعة",
+      "categories": [
+        "geography",
+        "history"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 58
+    },
+    {
+      "headword": "bugán-d(ı)˘",
+      "headword_simple": "bugandi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2545 ff."
+      ],
+      "english": [
+        "appertaining to Omdurman"
+      ],
+      "categories": [
+        "adjective",
+        "toponymic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "búg-an-",
+      "headword_simple": "bug-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910β"
+      ],
+      "english": [
+        "go to Omdurman"
+      ],
+      "verb_forms": {
+        "present": "āi˘búgandi-ṇ (ind. pres.) / fut. āi˘bibúgandi-ṇ (˘bub-); perf. āi˘búgaṇkori-ṇ. sub. past āi˘búgansi- (-assı- §680, -su˘)."
+      },
+      "categories": [
+        "verb",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "búgam-bū-",
+      "headword_simple": "bugam-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3950β"
+      ],
+      "english": [
+        "be in a state of motion towards Omdurman",
+        "be on one's way to Omdurman",
+        "be going to Omdurman"
+      ],
+      "categories": [
+        "verb",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "buganɛd-āg-",
+      "headword_simple": "buganed-aag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966β"
+      ],
+      "english": [
+        "be in the situation of having gone to Omdurman"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "bugan-nog(ı)r-ɛg-āg-",
+      "headword_simple": "bugan-nogr-eg-aag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3980"
+      ],
+      "english": [
+        "be in the situation of having gone to Omdurman"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bugannogedóĺ-",
+          "english": "be about to go to Omdurman"
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "bugan-nog-ɛ-dól- / bugan-nog(ı)r-ɛ-dól-",
+      "headword_simple": "bugan-nog-e-dol / bugan-nogr-e-dol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§3979",
+        "§3981"
+      ],
+      "english": [
+        "be about to go (off) to Omdurman"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "bugan-nog-ɛ-mā́- / bugan-nog(ı)r-ɛ-mā́-",
+      "headword_simple": "bugan-nog-e-maa / bugan-nogr-e-maa",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3982",
+        "§3983"
+      ],
+      "english": [
+        "become unable to go (off) to Omdurman"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "bugbū́ga",
+      "headword_simple": "bugbuuga",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c"
+      ],
+      "english": [
+        "sand-grouse",
+        "Pterocles arenarius"
+      ],
+      "object_form": "-gag˘",
+      "plural_form": "-ganč(ı)˘",
+      "etymology": "[< bugbúg- onom. (§2153)+-a *utterance (§2050) < -án say (§919), so *(what) says 'bugbúk!' (§468); cp. بَقْبَقَ to gurgle, بَقْبَاق chatterer.]",
+      "categories": [
+        "animal",
+        "bird"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "būgdō",
+      "headword_simple": "bugdo",
+      "pos": "n.",
+      "english": [
+        "potter"
+      ],
+      "object_form": "-dog˘",
+      "plural_form": "būgdŏnč(ı)˘, bugdónč(ı)˘, búgdorı˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[cp. Sudan Ar. بُقْدَاوِي id.; §2309]",
+      "categories": [
+        "occupation"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "bugdombū́š",
+      "headword_simple": "bugdumbuush",
+      "pos": "n.",
+      "english": [
+        "Bugdumbush (on map)",
+        "ruins on the right bank of the Nile eight miles above Hándag",
+        "Potter's Monday"
+      ],
+      "object_form": "-bū́šk(ı)˘, -kí-ṇ",
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "bugdŏn-d(ı)˘",
+      "headword_simple": "bugdon-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2545 ff."
+      ],
+      "english": [
+        "appertaining to the potter",
+        "potter's"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "búgdo",
+      "headword_simple": "bugdo",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d",
+        "§1014",
+        "§§2306-8"
+      ],
+      "english": [
+        "large upright post supporting cross-beam (díu˘) of water-wheel (kóle˘)"
+      ],
+      "object_form": "-dog˘",
+      "plural_form": "-donč(ı)˘",
+      "etymology": "[> Sudan Ar. بِدْقُوق id.]",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "bū́ja˘",
+      "headword_simple": "buuja",
+      "pos": "n.",
+      "english": [
+        "paint"
+      ],
+      "object_form": "-jag˘",
+      "plural_form": "-janč(ı)˘",
+      "etymology": "[< بُويَا id.]",
+      "categories": [
+        "noun"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "būllā-",
+      "headword_simple": "buulla",
+      "grammar_refs": [
+        "s.v. bū"
+      ],
+      "english": [
+        "be lying present"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "bū́ll(ı)˘",
+      "headword_simple": "buulli",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2298",
+        "RSN, §129"
+      ],
+      "english": [
+        "small boat"
+      ],
+      "object_form": "-lıg˘",
+      "plural_form": "-lınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "búllıw˘wawíddigew˘wáwˈran-ṇ ( -ıw w-<-ıg˘w- §719, -ɛw˘w-<-ɛd˘w- §718)",
+          "english": "they row the boat with oars (§4696d)."
+        }
+      ],
+      "categories": [
+        "transport",
+        "watercraft"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "bullın-ārt(ı)˘",
+      "headword_simple": "bullin-arti",
+      "pos": "n.",
+      "english": [
+        "Bullinarti (on map)",
+        "an island to the west of the northern end of Argo Island",
+        "Small Boat Island"
+      ],
+      "object_form": "-tíg˘",
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    },
+    {
+      "headword": "bullín-d(ı)˘",
+      "headword_simple": "bullin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2545 ff."
+      ],
+      "english": [
+        "appertaining to a small boat"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 58
+    }
+  ]
+}

@@ -1,0 +1,571 @@
+{
+  "book_page_number": 25,
+  "letter_section": "B",
+  "entries": [
+    {
+      "headword": "birbīči",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "birbīči"
+        }
+      ],
+      "english": [
+        "plant with whose juice pregnant women anoint their heads, lest evil go out of them into the child"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "birbirsa",
+          "meaning": "juniper (Galla)"
+        }
+      ],
+      "arabic_translation": "nabat lil-dahn",
+      "arabic_script": "نبات للدهن",
+      "ipa": "/birˈbiːt͡ʃi/",
+      "simple_roman": "birbiichi",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "birbīči-gi pregnant women-ki tē-ir. = They anoint pregnant women with the birbichi plant."
+    },
+    {
+      "headword": "birg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "birg"
+        },
+        {
+          "dialect": "KD",
+          "form": "bīrig"
+        },
+        {
+          "dialect": "M",
+          "form": "firg"
+        },
+        {
+          "dialect": "Dai",
+          "form": "barg-il"
+        }
+      ],
+      "english": [
+        "desire",
+        "wish",
+        "demand",
+        "be in want"
+      ],
+      "usage_examples": [
+        "esi-gi bīrig-sum he asked for water."
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "bark",
+          "meaning": "Gule dialect"
+        },
+        {
+          "language": "Semitic",
+          "form": "fállaga",
+          "meaning": "Amharic"
+        }
+      ],
+      "arabic_translation": "raghba",
+      "arabic_script": "رغبة",
+      "ipa": "/birɡ/",
+      "simple_roman": "birg",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "esi-gi bīrig-sum. = He asked for water."
+    },
+    {
+      "headword": "biris",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "biris"
+        }
+      ],
+      "english": [
+        "be chipped",
+        "lack a piece"
+      ],
+      "variant_forms": [
+        "biris-bū",
+        "bāris-bū"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "filsi",
+          "meaning": "chip, chipped tooth (Bisharin)"
+        }
+      ],
+      "arabic_translation": "inthalama",
+      "arabic_script": "انثلم",
+      "ipa": "/ˈbiris/",
+      "simple_roman": "biris",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kū-ka biris-bū. = The stone is chipped."
+    },
+    {
+      "headword": "biri-t",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "biri-t"
+        }
+      ],
+      "english": [
+        "broom"
+      ],
+      "arabic_translation": "miknasa",
+      "arabic_script": "مكنسة",
+      "ipa": "/ˈbirit/",
+      "simple_roman": "birit",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "biri-t-ka tōr-ke. = Bring the broom."
+    },
+    {
+      "headword": "bir-kīye",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "bir-kīye"
+        }
+      ],
+      "english": [
+        "potter"
+      ],
+      "arabic_translation": "fakhuri",
+      "arabic_script": "فاخوري",
+      "ipa": "/birˈkiːje/",
+      "simple_roman": "bir-kiiye",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bir-kīye dā-ka fir-ir. = The potter makes a pot."
+    },
+    {
+      "headword": "birsi",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "birsi"
+        }
+      ],
+      "english": [
+        "bad",
+        "evil"
+      ],
+      "variant_forms": [
+        "birsa-kir",
+        "corrupt",
+        "render bad"
+      ],
+      "simple_roman": "birsi",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "birsi",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "birši",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "birši"
+        },
+        {
+          "dialect": "D",
+          "form": "buruš"
+        },
+        {
+          "dialect": "Kold",
+          "form": "buršu"
+        }
+      ],
+      "english": [
+        "palm-mat"
+      ],
+      "variant_forms": [
+        "buruš",
+        "buršu"
+      ],
+      "simple_roman": "birshi",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "root": "bursh",
+      "is_loanword": true,
+      "loanword_source": "Arabic/Egyptian",
+      "is_archaic": false
+    },
+    {
+      "headword": "birt",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "birt"
+        },
+        {
+          "dialect": "M",
+          "form": "fart"
+        }
+      ],
+      "english": [
+        "share",
+        "divide",
+        "distribute"
+      ],
+      "variant_forms": [
+        "birta-d",
+        "fragment"
+      ],
+      "simple_roman": "birt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "bart",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "biš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "biš"
+        }
+      ],
+      "english": [
+        "tear out",
+        "pluck out by the roots",
+        "colic"
+      ],
+      "usage_examples": [
+        "an tū aiga biš-in I have the colic."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "biš",
+          "meaning": "Kafa dialect"
+        }
+      ],
+      "arabic_translation": "yantazi'",
+      "arabic_script": "ينتزع",
+      "ipa": "/biʃ/",
+      "simple_roman": "bish",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "an tū aiga biš-in. = I have the colic (lit: my belly tears me)."
+    },
+    {
+      "headword": "biši",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "biši"
+        }
+      ],
+      "english": [
+        "throw away"
+      ],
+      "arabic_translation": "yarmi",
+      "arabic_script": "يرمي",
+      "ipa": "/ˈbiʃi/",
+      "simple_roman": "bishi",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "bīšir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bīšir"
+        },
+        {
+          "dialect": "M",
+          "form": "šiber"
+        }
+      ],
+      "english": [
+        "feather"
+      ],
+      "arabic_translation": "rish",
+      "arabic_script": "ريش",
+      "ipa": "/ˈbiːʃir/",
+      "simple_roman": "biishir",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bītānē",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "bītānē"
+        }
+      ],
+      "english": [
+        "after"
+      ],
+      "ipa": "/biːˈtaːneː/",
+      "simple_roman": "biitaanee",
+      "categories": [
+        "time",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bitt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bitt"
+        }
+      ],
+      "english": [
+        "gather",
+        "collect"
+      ],
+      "variant_forms": [
+        "déti-bitt"
+      ],
+      "arabic_translation": "yajma'",
+      "arabic_script": "يجمع",
+      "ipa": "/bitt/",
+      "simple_roman": "bitt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "biybiya",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "biybiya"
+        }
+      ],
+      "english": [
+        "rumour",
+        "crying out"
+      ],
+      "usage_examples": [
+        "biybiya-gi kad-ōs wō-sum he cried out, saying—",
+        "kársige-čí-na biybiya rumours of wars."
+      ],
+      "arabic_translation": "sha'i'a",
+      "arabic_script": "شائعة",
+      "ipa": "/bijˈbija/",
+      "simple_roman": "biybiya",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kársige-čí-na biybiya. = Rumours of wars."
+    },
+    {
+      "headword": "bōb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bōb"
+        }
+      ],
+      "english": [
+        "child",
+        "youngster"
+      ],
+      "arabic_translation": "tifl",
+      "arabic_script": "طفل",
+      "ipa": "/boːb/",
+      "simple_roman": "boob",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bōčči",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bōčči"
+        },
+        {
+          "dialect": "D",
+          "form": "békki"
+        }
+      ],
+      "english": [
+        "outside",
+        "exterior"
+      ],
+      "variant_forms": [
+        "bočči-gir",
+        "bočči-ged",
+        "bočči-r"
+      ],
+      "arabic_translation": "kharij",
+      "arabic_script": "خارج",
+      "ipa": "/ˈboːt͡ʃːi/",
+      "simple_roman": "boochchi",
+      "categories": [
+        "place",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bod",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "bod"
+        }
+      ],
+      "english": [
+        "strike",
+        "beat"
+      ],
+      "variant_forms": [
+        "budé",
+        "bade"
+      ],
+      "arabic_translation": "daraba",
+      "arabic_script": "ضرب",
+      "ipa": "/bɔd/",
+      "simple_roman": "bod",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bod",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bod"
+        }
+      ],
+      "english": [
+        "run",
+        "hasten",
+        "spring"
+      ],
+      "variant_forms": [
+        "bot-ti",
+        "bo-tār",
+        "bod-kir"
+      ],
+      "usage_examples": [
+        "nobro bod-in ā-māj-in the shuttle runs and girdles.",
+        "ten āhar-ki bod-irgi doressum he ran after and caught him up."
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "pd",
+          "meaning": "run"
+        },
+        {
+          "language": "Coptic",
+          "form": "pōt",
+          "meaning": "run"
+        }
+      ],
+      "arabic_translation": "rakada",
+      "arabic_script": "ركض",
+      "ipa": "/bɔd/",
+      "simple_roman": "bod",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ten āhar-ki bod-irgi doressum. = He ran after and caught him up."
+    }
+  ],
+  "extraction_notes": "Extracted and nested dialect variants. IPA reflects Murray's macron and accent markers. Archaic/loanword fields assigned based on comparative data in the right-hand column (e.g., Arabic 'bart' for birt, Egyptian 'bursh' for mat)."
+}

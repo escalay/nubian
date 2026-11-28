@@ -1,0 +1,1237 @@
+{
+  "page_number": 56,
+  "total_entries": 50,
+  "entries": [
+    {
+      "headword": "bokkır˘ɛ˘nóg˘",
+      "headword_simple": "bokkirenog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to hide (oneself)"
+      ],
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkır˘ɛ˘nóg˘bū˘",
+      "headword_simple": "bokkirenogbu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to hide (oneself)"
+      ],
+      "categories": [
+        "verbs",
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkır˘ɛ˘tā́˘",
+      "headword_simple": "bokkiretaa",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4060ff."
+      ],
+      "english": [
+        "come to hide (oneself)"
+      ],
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkɛd˘ā́g˘",
+      "headword_simple": "bokkedag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having hidden (oneself)"
+      ],
+      "categories": [
+        "verbs",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bókk˘ır",
+      "headword_simple": "bokkir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3672"
+      ],
+      "english": [
+        "cause or allow to become hidden",
+        "render hidden",
+        "hide",
+        "conceal"
+      ],
+      "verb_forms": {
+        "present": "āi˘bókkiddin, er˘bókkirin (-rīn, -rín)",
+        "perfect": "āi˘bokkírkorin"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘tékkı˘bókkırmen",
+          "english": "don't hide him (her, it)"
+        }
+      ],
+      "arabic_translation": "يخفي، يخبئ",
+      "ipa": "/bokːir/",
+      "categories": [
+        "verbs",
+        "confinement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bókkırar˘",
+      "headword_simple": "bokkirar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "concealment"
+      ],
+      "compounds": [
+        {
+          "form": "bokkıríd˘",
+          "meaning": "concealment"
+        }
+      ],
+      "arabic_translation": "إخفاء",
+      "ipa": "/bokːirar/",
+      "categories": [
+        "nouns",
+        "confinement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bókkır˘an",
+      "headword_simple": "bokkiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890",
+        "3904"
+      ],
+      "english": [
+        "tell to conceal",
+        "let conceal"
+      ],
+      "categories": [
+        "verbs",
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkıdd˘ɛg˘āg˘",
+      "headword_simple": "bokkiddegag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071",
+        "4078"
+      ],
+      "english": [
+        "be in the situation of having concealed"
+      ],
+      "categories": [
+        "verbs",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkır˘ɛ˘dól˘",
+      "headword_simple": "bokkiredol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4025",
+        "§4033"
+      ],
+      "english": [
+        "be about to conceal"
+      ],
+      "compounds": [
+        {
+          "form": "bokkıdd˘ɛ˘dól˘",
+          "meaning": "be about to conceal"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkıdd˘ɛ˘ǧū́˘bū˘",
+      "headword_simple": "bokkiddegubū",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to conceal"
+      ],
+      "categories": [
+        "verbs",
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkır˘ɛ˘mắ˘",
+      "headword_simple": "bokkirema",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4039",
+        "§4046"
+      ],
+      "english": [
+        "become unable to conceal"
+      ],
+      "compounds": [
+        {
+          "form": "bokkıdd˘ɛ˘mắ˘",
+          "meaning": "become unable to conceal"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "modal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkıdd˘ɛ˘nóg˘",
+      "headword_simple": "bokkiddenog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048",
+        "4057"
+      ],
+      "english": [
+        "go to conceal"
+      ],
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkıdd˘ɛ˘nóg˘bū˘",
+      "headword_simple": "bokkiddenogbu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to conceal"
+      ],
+      "categories": [
+        "verbs",
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkıdd˘ɛ˘tā́˘",
+      "headword_simple": "bokkiddetaa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060",
+        "4068"
+      ],
+      "english": [
+        "come to conceal"
+      ],
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkırɛd˘ā́g˘",
+      "headword_simple": "bokkiredag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877",
+        "3883"
+      ],
+      "english": [
+        "be in the situation of having concealed"
+      ],
+      "categories": [
+        "verbs",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkíng˘ır",
+      "headword_simple": "bokkingir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to hide (oneself)",
+        "hide",
+        "conceal"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘tékkı˘bókkıngırmen",
+          "english": "don't make (let) him (her, it) hide himself (herself, itself)."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "confinement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bókk(ı)",
+      "headword_simple": "bokki",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4500",
+        "§2853"
+      ],
+      "english": [
+        "unload",
+        "remove load from",
+        "miscarry"
+      ],
+      "verb_forms": {
+        "present": "āi˘bókkıri, er˘bókkın (-kīn, -kín)",
+        "perfect": "āi˘bókkıgori (N. -ıko-, -ıho-)",
+        "imperative": "bókkı!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kámgı˘bókkıgoran",
+          "english": "they (have) unloaded the camel."
+        },
+        {
+          "nubian": "kámlı˘bokkóskoran",
+          "english": "they have unloaded the camels."
+        },
+        {
+          "nubian": "ténnēm˘bókkıgó",
+          "english": "his wife (has) had a miscarriage."
+        }
+      ],
+      "etymology": "[< √bóg- out (§ 4500) + -k(ı) factitive § 2853]",
+      "arabic_translation": "ينزل الحمولة، يجهض",
+      "ipa": "/bokːi/",
+      "categories": [
+        "verbs",
+        "agriculture",
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bókkar˘",
+      "headword_simple": "bokkar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "unloading",
+        "miscarriage"
+      ],
+      "compounds": [
+        {
+          "form": "bokkíd˘",
+          "meaning": "unloading, miscarriage"
+        }
+      ],
+      "arabic_translation": "تفريغ الحمولة، إجهاض",
+      "ipa": "/bokːar/",
+      "categories": [
+        "nouns",
+        "agriculture",
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bókk˘an",
+      "headword_simple": "bokkan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to unload, etc.",
+        "let unload, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kámgı˘bókkıwan",
+          "english": "let them unload the camel."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bókkı˘bū˘",
+      "headword_simple": "bokkibu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§393 I β"
+      ],
+      "english": [
+        "be in an unloaded state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kám˘bókkıbūn",
+          "english": "the camel is (has been) unloaded."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 56
+    },
+    {
+      "headword": "bokkır˘eg˘ág-",
+      "headword_simple": "bokkiregag",
+      "pos": "v.t. and i.",
+      "english": [
+        "to unload"
+      ],
+      "verb_forms": {
+        "present": "bokkır˘eg˘ág-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "work"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 56
+    },
+    {
+      "headword": "bokk˘e˘dól-",
+      "headword_simple": "bokkedol",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to unload"
+      ],
+      "verb_forms": {
+        "present": "bokk˘e˘dól-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "work",
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 56
+    },
+    {
+      "headword": "bokkır˘e˘ǧú˘bŭ-",
+      "headword_simple": "bokkiregubu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to unload"
+      ],
+      "verb_forms": {
+        "present": "bokkır˘e˘ǧú˘bŭ-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "work",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 56
+    },
+    {
+      "headword": "bokk˘e˘má-",
+      "headword_simple": "bokkema",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to unload"
+      ],
+      "verb_forms": {
+        "present": "bokk˘e˘má-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "work"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 56
+    },
+    {
+      "headword": "bokkır˘e˘nóg-",
+      "headword_simple": "bokkirenog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4048 ff."
+      ],
+      "english": [
+        "go to unload"
+      ],
+      "verb_forms": {
+        "present": "bokkır˘e˘nóg-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "work",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 56
+    },
+    {
+      "headword": "bokkır˘e˘nóg˘bŭ-",
+      "headword_simple": "bokkirenogbu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to unload"
+      ],
+      "verb_forms": {
+        "present": "bokkır˘e˘nóg˘bŭ-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "work",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 56
+    },
+    {
+      "headword": "bokkır˘e˘tá-",
+      "headword_simple": "bokkireta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4060 ff."
+      ],
+      "english": [
+        "come to unload"
+      ],
+      "verb_forms": {
+        "present": "bokkır˘e˘tá-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "work",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 56
+    },
+    {
+      "headword": "bokkɛd˘ág-",
+      "headword_simple": "bokkedag",
+      "pos": "v.t. and v.i.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having unloaded",
+        "be in the condition of having miscarried"
+      ],
+      "verb_forms": {
+        "present": "bokkɛd˘ág-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "hánub˘bokkɛdágran",
+          "english": "they have unloaded the donkey."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "condition",
+        "medical"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 56
+    },
+    {
+      "headword": "bókkı˘kattı-",
+      "headword_simple": "bokkikatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be unloaded",
+        "have its load removed"
+      ],
+      "verb_forms": {
+        "present": "bókkı˘kattı-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 56
+    },
+    {
+      "headword": "˘bókkon",
+      "headword_simple": "bokkon",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§939",
+        "§4287",
+        "§4381",
+        "§4316",
+        "§592",
+        "§2473",
+        "§2943"
+      ],
+      "english": [
+        "as far as",
+        "out to",
+        "up to",
+        "down to",
+        "to",
+        "till",
+        "until",
+        "as long as"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "úrum˘bókkon˘",
+          "english": "as far as the Nile."
+        },
+        {
+          "nubian": "bɛlɛ́n˘bókkon˘",
+          "english": "as far as the village."
+        },
+        {
+          "nubian": "mándotōn˘débbam˘bókkon˘",
+          "english": "from there to Ed-Débbah."
+        },
+        {
+          "nubian": "ékkɛnertōn˘sá˘ídiwm˘bókkon˘",
+          "english": "from now till 8 o'clock."
+        },
+        {
+          "nubian": "sá˘kémız˘bókkon˘",
+          "english": "till 4 o'clock."
+        },
+        {
+          "nubian": "ékkɛnɛm˘bókkon˘nɛ́rbūgō˘",
+          "english": "(s)he (it) has been asleep up till now."
+        },
+        {
+          "nubian": "ar˘nógru˘bókkŏ˘tέp˘",
+          "english": "wait until we go."
+        },
+        {
+          "nubian": "aī˘tárı˘bókkon˘índo˘tέk˘",
+          "english": "wait (sit) here till I come."
+        },
+        {
+          "nubian": "er˘tám˘bókkon˘índo˘bıtέgrı˘",
+          "english": "I shall wait here till you come."
+        },
+        {
+          "nubian": "ar˘tásu˘bókkon˘tέkkoran˘",
+          "english": "they waited till we came."
+        },
+        {
+          "nubian": "tır˘nálkattıram˘bókkon˘gṹñči˘",
+          "english": "watch them as long as they can be seen."
+        },
+        {
+          "nubian": "ar˘náman˘nέrru˘bókkon˘kíttɛwan˘",
+          "english": "tell them to be quiet while we are asleep."
+        },
+        {
+          "nubian": "másıl˘tṓm˘bókkon˘aī˘támɛŋkırı, fān-úsk˘ıšín˘",
+          "english": "if I don't come (back) before sunset, send the lantern."
+        }
+      ],
+      "etymology": "[stereotyped noun-concretion (§4898) < *bógkon ˘ < √bóg- out (§4500) + -k adv. suff. + -on wish, so *(if you) wish out (to); GNT, s.v. παστ cft. -π˘πατοτκα = ἕως οὗ]",
+      "categories": [
+        "conjunctions",
+        "prepositions",
+        "time",
+        "distance"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 56
+    },
+    {
+      "headword": "bōlís˘",
+      "headword_simple": "bolis",
+      "pos": "n.",
+      "english": [
+        "policeman"
+      ],
+      "usage_examples": [],
+      "etymology": "[id. < Fr. police]",
+      "arabic_translation": "شرطي",
+      "arabic_script": "بُولِيس",
+      "categories": [
+        "occupations",
+        "law"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 56
+    },
+    {
+      "headword": "bōr",
+      "headword_simple": "bor",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2200ff",
+        "§2256ff"
+      ],
+      "english": [
+        "fall down",
+        "fall in",
+        "fall in ruin",
+        "collapse"
+      ],
+      "verb_forms": {
+        "present": "ter˘bōrín- (-rín, -rí-), pl. tīr˘bōrran- (-rān-, -rá-); perf. ter˘bōrkon- (-kōn-, -kó-)"
+      },
+      "arabic_translation": "سقط، انهار",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrar",
+      "headword_simple": "borar",
+      "pos": "n.",
+      "english": [
+        "falling down",
+        "collapse"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bénti˘bōrkó-",
+          "english": "the palm(s § 4696b) fell (has, have fallen) down."
+        },
+        {
+          "nubian": "bénti˘bōróskon-",
+          "english": "the palm has (palms have) fallen down."
+        },
+        {
+          "nubian": "tén˘kóle˘bōróskó-",
+          "english": "his (her) water-wheel has collapsed."
+        }
+      ],
+      "categories": [
+        "abstract noun"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōr-an",
+      "headword_simple": "bor-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff",
+        "§519",
+        "§5649"
+      ],
+      "english": [
+        "let fall down"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tén˘kóleb˘bōran!",
+          "english": "let his (her) water-wheel collapse!, i.e. may it collapse!"
+        }
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōr-bū-",
+      "headword_simple": "bor-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a fallen state",
+        "be in a fallen condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ká˘bōrbūn-",
+          "english": "the house lies in ruins."
+        },
+        {
+          "nubian": "tín˘kóle˘bōrbūn-",
+          "english": "their water-wheel lies collapsed."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrr-εg-āg-",
+      "headword_simple": "borr-eg-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4071ff"
+      ],
+      "english": [
+        "be about to fall down"
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōr-ε-dól-",
+      "headword_simple": "bor-e-dol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to fall down"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ká˘bōredólkon-",
+          "english": "the house was going to fall down."
+        }
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōred-āg-",
+      "headword_simple": "bored-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having fallen down",
+        "be in the condition of having fallen down"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrk-ιǧ",
+      "headword_simple": "bork-ig",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§2892",
+        "§323"
+      ],
+      "english": [
+        "forcibly cause to fall down",
+        "throw down",
+        "demolish"
+      ],
+      "verb_forms": {
+        "present": "âĭ˘bōrkíǧ(ι)ri-, εr˘bōrkíǧin- (-ǧí-, -ǧí-); perf. âĭ˘bōrkíǧkori- (-íčk-; -ǧk-, -čk-); imperat. bōrkíč!"
+      },
+      "arabic_translation": "هدم، أسقط بالقوة",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrkıǧar",
+      "headword_simple": "borkigar",
+      "pos": "n.",
+      "english": [
+        "demolition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "káb˘bōrkíǧran-",
+          "english": "they demolish the house."
+        },
+        {
+          "nubian": "túrug˘béntinčíb˘bōrkíǧin-",
+          "english": "the wind tears the palms down."
+        }
+      ],
+      "categories": [
+        "abstract noun"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrkıǧ-an",
+      "headword_simple": "borkig-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff"
+      ],
+      "english": [
+        "tell to demolish",
+        "let demolish"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrkıǧ(ι)r-εg-āg-",
+      "headword_simple": "borkigr-eg-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4071ff"
+      ],
+      "english": [
+        "be about to demolish"
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrkıǧ-ε-dól-",
+      "headword_simple": "borkig-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to demolish"
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrkıǧ(ι)r-ε-ǧū-bū-",
+      "headword_simple": "borkigr-e-gu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to demolish"
+      ],
+      "categories": [
+        "aspect",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrkıǧ-ε-mā-",
+      "headword_simple": "borkig-e-ma",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to demolish"
+      ],
+      "categories": [
+        "ability"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrkıǧ(ι)r-ε-nóg-",
+      "headword_simple": "borkigr-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4048ff"
+      ],
+      "english": [
+        "go to demolish"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrkıǧ(ι)r-ε-nóg-bū-",
+      "headword_simple": "borkigr-e-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4058",
+        "§546"
+      ],
+      "english": [
+        "be on one's way (going) to demolish"
+      ],
+      "categories": [
+        "aspect",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrkıǧ(ι)r-ε-tā-",
+      "headword_simple": "borkigr-e-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4060ff"
+      ],
+      "english": [
+        "come to demolish"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrkıǧεd-āg-",
+      "headword_simple": "borkiged-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having demolished"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    },
+    {
+      "headword": "bōrk-ır",
+      "headword_simple": "bork-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3683"
+      ],
+      "english": [
+        "cause or allow to fall down",
+        "fell",
+        "pull down"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 56
+    }
+  ]
+}

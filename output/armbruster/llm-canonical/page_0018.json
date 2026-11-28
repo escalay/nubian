@@ -1,0 +1,280 @@
+{
+  "book_page_number": 1,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "-á-",
+      "headword_normalized": "-a-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§939",
+        "§§3890-3906"
+      ],
+      "english": [
+        "say (to)",
+        "tell"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false
+    },
+    {
+      "headword": "-á?",
+      "headword_normalized": "-a?",
+      "pos": "part.",
+      "grammar_refs": [
+        "§§4260-6",
+        "§§5838-43",
+        "§§3050-6",
+        "§§3063",
+        "§3065",
+        "§1134",
+        "§5841",
+        "§5842",
+        "§5843"
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "táriá?",
+          "english": "shall I come?"
+        },
+        {
+          "nubian": "nálná?",
+          "english": "do you (does she/it) see?"
+        },
+        {
+          "nubian": "sándiná?",
+          "english": "are you (is she/it) afraid?"
+        },
+        {
+          "nubian": "X. tékk˘utir˘ — Y. nígi? aligá?",
+          "english": "X. give it to him. — Y. to whom? to Ali?"
+        },
+        {
+          "nubian": "kándig˘étta˘ — dúlgá?",
+          "english": "bring the knife. — the large one?"
+        },
+        {
+          "nubian": "ál˘wállasálum˘tágo?",
+          "english": "did Ali or Salim come?"
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false
+    },
+    {
+      "headword": "ā-",
+      "headword_normalized": "a-",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1066",
+        "§2374b",
+        "§§2688ff",
+        "§5170-1",
+        "§4491",
+        "§1671"
+      ],
+      "english": [
+        "heart",
+        "self"
+      ],
+      "verb_paradigm": {
+        "present": "ā˘-áb(1)˘rin˘"
+      },
+      "possessive_paradigm": {
+        "first_sg": "ánn-ā˘",
+        "second_sg": "énn-ā˘",
+        "third_sg": "ténn-ā˘ (his, her, its heart/self)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ánnan á˘-ig˘ óddigon˘",
+          "english": "I had a pain in my heart; lit. my heart hurt me."
+        },
+        {
+          "nubian": "â˘-ánn-āb˘bibḗr˘egón˘",
+          "english": "I said 'I shall kill myself'."
+        },
+        {
+          "nubian": "tér-uñurná-ár-isāir-érugi?",
+          "english": "does he know where we are?"
+        }
+      ],
+      "categories": [
+        "anatomy",
+        "reflexive"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false
+    },
+    {
+      "headword": "áñ-di(1)˘",
+      "headword_normalized": "an-di(1)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff"
+      ],
+      "english": [
+        "appertaining to the heart",
+        "cardiac"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "medical"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false
+    },
+    {
+      "headword": "ā-dūl-kó-",
+      "headword_normalized": "a-dul-ko-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4116",
+        "§939",
+        "§1708"
+      ],
+      "english": [
+        "to be proud",
+        "to be conceited",
+        "to be vain"
+      ],
+      "verb_paradigm": {
+        "present": "â˘-ādūlkóri˘, er˘ādūlkón˘ (-kṓñ, -kó˘, -kṓ §939). perf. â˘-ādūlkógori˘"
+      },
+      "categories": [
+        "trait"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "ā-sérē-kól",
+      "headword_normalized": "a-sere-kol",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2578"
+      ],
+      "english": [
+        "sincere",
+        "unassuming"
+      ],
+      "categories": [
+        "trait"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false
+    },
+    {
+      "headword": "áb",
+      "headword_normalized": "ab",
+      "pos": "v.t.",
+      "english": [
+        "catch (a thrown or falling body)"
+      ],
+      "verb_paradigm": {
+        "present": "â˘-áb(1)˘rin˘, er˘ábin˘ (ábir˘, ábíñ). perf. â˘-ábkori˘ (<-ápk-). imperat. áp!, pl. ábwē! (ábwé!)."
+      },
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false
+    },
+    {
+      "headword": "ábar-",
+      "headword_normalized": "abar-",
+      "pos": "v.",
+      "grammar_refs": [
+        "§§2200ff"
+      ],
+      "english": [
+        "catching"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "abíd",
+      "headword_normalized": "abid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff"
+      ],
+      "english": [
+        "catching"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "átt(1)˘",
+      "headword_normalized": "att(1)",
+      "pos": "n.",
+      "english": [
+        "wheel catching and raising water",
+        "vertical wheel on end of horizontal axle in water-wheel"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "átt˘un-sēn˘",
+          "english": "rope binding together the shoreward ends of all the transverse limbs of spokes of átt(1)˘"
+        }
+      ],
+      "etymology": "[<*áp-t(i)˘ ~ <*ábt(i)˘ catching, nomen actionis of áb v.t catch, §2325β]",
+      "categories": [
+        "agriculture",
+        "machinery"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false
+    },
+    {
+      "headword": "ábti-r",
+      "headword_normalized": "abti-r",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§5894",
+        "§4375",
+        "§383"
+      ],
+      "english": [
+        "at the side (of)",
+        "alongside",
+        "beside",
+        "by",
+        "near"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ter˘ánn˘ábtir˘ágin˘",
+          "english": "he squats beside me."
+        },
+        {
+          "nubian": "zḗrben˘áttir˘élkori˘",
+          "english": "I found him beside the fence."
+        }
+      ],
+      "categories": [
+        "preposition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 1 of the Dongolese Nubian Lexicon. Special attention given to the ˘ connector symbol in word forms like 'ánč(1)˘' and example phrases. The entry for interrogative -á? includes several usage dialogues involving Ali, Ahmad, and Idris."
+}

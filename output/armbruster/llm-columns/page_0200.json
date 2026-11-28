@@ -1,0 +1,1007 @@
+{
+  "page_number": 200,
+  "total_entries": 39,
+  "entries": [
+    {
+      "headword": "sút!",
+      "headword_simple": "sut",
+      "pos": "v.t.",
+      "english": [
+        "miss"
+      ],
+      "verb_forms": {
+        "imperative": "sút!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 200
+    },
+    {
+      "headword": "sútté!",
+      "headword_simple": "sutte",
+      "pos": "adv.",
+      "english": [
+        "quickly!"
+      ],
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 200
+    },
+    {
+      "headword": "suwán˘",
+      "headword_simple": "suwan",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1391",
+        "§6007",
+        "§3910β"
+      ],
+      "english": [
+        "Aswan"
+      ],
+      "object_form": "-ā́ng(ı)˘, -gi˘",
+      "verb_forms": {
+        "present": "âi˘suwánandi˘, εr˘suwánanın˘ (-ní˘, -ní˘)"
+      },
+      "compounds": [
+        {
+          "form": "suwándo˘",
+          "meaning": "at (to) Aswan"
+        },
+        {
+          "form": "suwándo˘nók!",
+          "meaning": "go to Aswan!"
+        },
+        {
+          "form": "suwán-an-",
+          "meaning": "go to Aswan.",
+          "grammar_ref": "§3910β"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "suwándo˘",
+          "english": "(s)he (it) is (they are) at Aswan"
+        }
+      ],
+      "etymology": "[< أسوان id. §1391]",
+      "arabic_translation": "أسوان",
+      "arabic_script": "أسوان",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 200
+    },
+    {
+      "headword": "šā˘",
+      "headword_simple": "shaa",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1554",
+        "§129"
+      ],
+      "english": [
+        "spear",
+        "lance",
+        "measuring-rod of one fathom"
+      ],
+      "object_form": "šā́g˘",
+      "plural_form": "šā́nč(ı)˘",
+      "compounds": [
+        {
+          "form": "šā˘ónd(ı)˘",
+          "meaning": "fathom rod"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šák˘kárrortōn˘ấuran˘",
+          "english": "they make the fathom rod from the midrib of the date-palm-branch."
+        },
+        {
+          "nubian": "árıd˘šā́ged˘ắskattın˘",
+          "english": "land is measured with a fathom rod."
+        }
+      ],
+      "etymology": "[cp. ON. ϣⲁ id. (a) GNT s.v.; ? < *šār˘ RSN, §129; cp. šā́r-t(ı)˘ iron]",
+      "categories": [
+        "tools",
+        "weapons",
+        "measurements"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 200
+    },
+    {
+      "headword": "šabánε",
+      "headword_simple": "shabane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1538"
+      ],
+      "english": [
+        "Shabana",
+        "a village on the left bank of the Nile, 7 miles above Handag"
+      ],
+      "object_form": "šabánεg˘, šabánég˘",
+      "etymology": "[< شبعانة sated]",
+      "arabic_translation": "sated",
+      "arabic_script": "شبعانة",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 200
+    },
+    {
+      "headword": "šabatúd˘",
+      "headword_simple": "shabatud",
+      "pos": "n.",
+      "english": [
+        "Shebatot",
+        "a village on the left bank of the Nile, just south of Hándag"
+      ],
+      "object_form": "-údk(ı)˘, -útk(ı)˘, -ki˘",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 200
+    },
+    {
+      "headword": "šāgū́š˘",
+      "headword_simple": "shaaguush",
+      "pos": "n.",
+      "english": [
+        "hammer",
+        "pickaxe"
+      ],
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 200
+    },
+    {
+      "headword": "šáhar˘",
+      "headword_simple": "shahar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1357",
+        "§6007"
+      ],
+      "english": [
+        "month"
+      ],
+      "object_form": "šahárk(ı)˘, -ki˘",
+      "plural_form": "šáharı˘",
+      "compounds": [
+        {
+          "form": "šahárro˘",
+          "meaning": "in the month"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šahárro˘",
+          "english": "it is in the month."
+        }
+      ],
+      "etymology": "[< شهر id. §1357]",
+      "arabic_translation": "month",
+      "arabic_script": "شهر",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 200
+    },
+    {
+      "headword": "šāhíd˘",
+      "headword_simple": "shaahid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462",
+        "§§2545ff."
+      ],
+      "english": [
+        "witness"
+      ],
+      "object_form": "šāhídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘, -ki˘, -ti˘",
+      "plural_form": "šāhídı˘",
+      "compounds": [
+        {
+          "form": "šāhín-d(ı)˘",
+          "meaning": "appertaining to the candidate/witness"
+        }
+      ],
+      "etymology": "[< شاهد id.]",
+      "arabic_translation": "witness",
+      "arabic_script": "شاهد",
+      "categories": [
+        "legal",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 200
+    },
+    {
+      "headword": "šā̂ı˘",
+      "headword_simple": "shaai",
+      "pos": "n.",
+      "grammar_refs": [
+        "§514a",
+        "§5369b",
+        "§3013",
+        "§§2545ff."
+      ],
+      "english": [
+        "tea"
+      ],
+      "object_form": "šā̂ıgı˘, -gí˘",
+      "compounds": [
+        {
+          "form": "šā̂ın-d(ı)˘",
+          "meaning": "appertaining to tea"
+        },
+        {
+          "form": "bεrrád˘šā̂ınd(ı)˘",
+          "meaning": "tea-pot"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šā̂ıgı˘dullogıraú˘",
+          "english": "make the tea strong."
+        },
+        {
+          "nubian": "šā̂ıgı˘sắ˘mıŋkóttır˘έttari?",
+          "english": "at what time shall I bring tea?"
+        },
+        {
+          "nubian": "âi˘tālábεgıri˘",
+          "english": "when I ask (for it)."
+        }
+      ],
+      "etymology": "[ < شاي id.]",
+      "arabic_translation": "tea",
+      "arabic_script": "شاي",
+      "categories": [
+        "food and drink"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 200
+    },
+    {
+      "headword": "šāígε˘",
+      "headword_simple": "shaaige",
+      "pos": "adj. and n.",
+      "grammar_refs": [
+        "§2519",
+        "§§2545ff."
+      ],
+      "english": [
+        "Shāigı",
+        "one of the Shāigīja",
+        "an Arab tribe living south of Dongola"
+      ],
+      "object_form": "-gεg˘",
+      "plural_form": "-gεnč(ı)˘",
+      "compounds": [
+        {
+          "form": "šāígén-d(ı)˘",
+          "meaning": "appertaining to the Shāigı"
+        },
+        {
+          "form": "šāígεnčín-d(ı)˘",
+          "meaning": "appertaining to the Shāigīja"
+        }
+      ],
+      "arabic_translation": "Shāigı",
+      "arabic_script": "شايقي",
+      "categories": [
+        "ethnicity",
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 200
+    },
+    {
+      "headword": "šākilē",
+      "headword_simple": "shakile",
+      "pos": "v.i. and v.t.",
+      "grammar_refs": [
+        "§3656"
+      ],
+      "english": [
+        "quarrel",
+        "quarrel with"
+      ],
+      "verb_forms": {
+        "present": "āī˘šākilērin; (N. -éko-, -ého-). ind. pres. āī˘šākilērin; perf. āī˘šākilēgorin( N. -éko-, -ého-). imperat. šākilē! āī˘tékkonon˘šākilērin and āī˘tékkī˘šākilērin I quarrel with him (her). tírgonon˘šākilēran they quarrel with them. šākilérar (-rår; §§ 2200 ff., 2207) and šākilĕrīd (§§ 2256 ff., 2260) n. quarrelling. šākilē-bū- (§ 3931 α) v.i. stat. be involved in a quarrel. āīgon˘εsmángon˘šākilēbūrun I and Osman have a quarrel. šākilēr-εg-ā́g- (§§ 4071 ff.) v.i. and t. = šākilērεdól-. šākilēr-ε-dól- (-rºd- § 1178; §§ 4016-17, 4022, 4027) v.i. and t. be about to quarrel (with). šákk(1) v.t. (a) shake (milk) in a skin; (b) shake (skin containing milk); (s.v. masád˘) [imit.]. ind. pres. āī˘šákkīrin; perf. āī˘šákkigorin (N. -iko-, -ıho-). imperat. šákki! íćčīb˘bēñīr˘šákkīran˘désk˘ósan˘égī (-b˘b- < -g˘b- § 519; § 6224) they shake the milk in the skin in order to extract the butter, lit. . . . intending to say (-an˘) ‘extract the butter’ (˘désk˘ós-). ı'ćčım˘bēñī˘šákkın˘désk˘ós'r˘égī (§ 6223) (s)he shakes the skin of milk in order to extract the butter. šákkar (-kår; §§ 2200 ff.) and šakkíd (§§ 2256 ff.) n. shaking. šákkı-bū- (§ 3931 β) v.i. stat. be in a shaken state or condition. ı'ćčı˘šákkıbūn the milk is (has been) shaken. bēñ˘šákkıbūn the skin is (has been) shaken. šákkı-kattı- (N. -ıha-; § 4093) v.p. be shaken. šakšā́g n. continuous rain, persistent rain, steady rain [< Sudan Ar. ششكاكة light continuous rain; §§ 2151, 2153; cp. Amh. ቸከቸከ፡ዛነብ id.]. obj. -ā́gk(1)˘, -ā́kk(1)˘, -ki˘. ín˘áru˘šakšā́gun this rain is persistent. ín˘árun˘šakšā́gun this is persistent rain, lit. this is the persistent (one) of rain(s) (§ 4687). šakšā́g˘arítkı˘nēññīrin the persistent rain soaks the ground. désse˘šakšā́kkı˘dólīn vegetation likes persistent rain. šakšā́g-an- (§ 3910 α) v.i. (of rain) become continuous, etc. áru˘šakšā́gaŋkó the rain became (has become) persistent. šakšā́gam-bū- (§§ 3949 ff.) v.i. stat. (of rain) be in a state of continuity, be persistent. áru˘šakšā́gambūn the rain is persistent. šākúš (šāgūš˘) n. (a) hammer [> شاكوش id.]; (b) pickaxe. 183"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āī˘tékkonon˘šākilērin",
+          "english": "I quarrel with him (her)."
+        },
+        {
+          "nubian": "āī˘tékkī˘šākilērin",
+          "english": "I quarrel with him (her)."
+        },
+        {
+          "nubian": "tírgonon˘šākilēran",
+          "english": "they quarrel with them."
+        }
+      ],
+      "etymology": "[< a stem of Sudan Ar. اشاكل iššākal quarrel with one another + -ē §3656]",
+      "arabic_translation": "يشاكل، يخاصم",
+      "arabic_script": "اشاكل",
+      "ipa": "ʃaːkileː",
+      "categories": [
+        "social interaction",
+        "conflict"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 200
+    },
+    {
+      "headword": "šākilérar",
+      "headword_simple": "shakilerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "2207"
+      ],
+      "english": [
+        "quarrelling"
+      ],
+      "categories": [
+        "quarrel"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 200
+    },
+    {
+      "headword": "šākilĕrīd",
+      "headword_simple": "shakilerid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff.",
+        "2260"
+      ],
+      "english": [
+        "quarrelling"
+      ],
+      "categories": [
+        "quarrel"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 200
+    },
+    {
+      "headword": "šākilē-bū-",
+      "headword_simple": "shakile-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931α"
+      ],
+      "english": [
+        "be involved in a quarrel"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āīgon˘εsmángon˘šākilēbūrun",
+          "english": "I and Osman have a quarrel."
+        }
+      ],
+      "categories": [
+        "social interaction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 200
+    },
+    {
+      "headword": "šākilēr-ε-dól-",
+      "headword_simple": "shakiler-e-dol",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§§ 4016-17",
+        "4022",
+        "4027"
+      ],
+      "english": [
+        "be about to quarrel (with)"
+      ],
+      "categories": [
+        "social interaction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 200
+    },
+    {
+      "headword": "šákk(1)",
+      "headword_simple": "shakk",
+      "pos": "v.t.",
+      "grammar_refs": [],
+      "english": [
+        "shake (milk) in a skin",
+        "shake (skin containing milk)"
+      ],
+      "verb_forms": {
+        "present": "āī˘šákkīrin), (ind. pres. āī˘šákkīrin; perf. āī˘šákkigorin (N. -iko-, -ıho-). imperat. šákki!"
+      },
+      "etymology": "[imit.]",
+      "ipa": "ʃakk",
+      "categories": [
+        "household activities",
+        "food processing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 200
+    },
+    {
+      "headword": "šákkı-bū-",
+      "headword_simple": "shakki-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a shaken state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ı'ćčı˘šákkıbūn",
+          "english": "the milk is (has been) shaken."
+        },
+        {
+          "nubian": "bēñ˘šákkıbūn",
+          "english": "the skin is (has been) shaken."
+        }
+      ],
+      "categories": [
+        "stative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 200
+    },
+    {
+      "headword": "šakšā́g",
+      "headword_simple": "shakshaag",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2151",
+        "2153",
+        "§ 4687"
+      ],
+      "english": [
+        "continuous rain",
+        "persistent rain",
+        "steady rain"
+      ],
+      "object_form": "-ā́gk(1)˘, -ā́kk(1)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘áru˘šakšā́gun",
+          "english": "this rain is persistent."
+        },
+        {
+          "nubian": "šakšā́g˘arítkı˘nēññīrin",
+          "english": "the persistent rain soaks the ground."
+        },
+        {
+          "nubian": "désse˘šakšā́kkı˘dólīn",
+          "english": "vegetation likes persistent rain."
+        }
+      ],
+      "etymology": "[< Sudan Ar. ششكاكة light continuous rain; §§ 2151, 2153; cp. Amh. ቸከቸከ፡ዛነብ id.]",
+      "arabic_translation": "مطر مستمر",
+      "arabic_script": "ششكاكة",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 200
+    },
+    {
+      "headword": "šākúš",
+      "headword_simple": "shakush",
+      "pos": "n.",
+      "english": [
+        "hammer",
+        "pickaxe"
+      ],
+      "plural_form": "šāgūš˘",
+      "etymology": "[> شاكوش id.]",
+      "arabic_translation": "شاكوش",
+      "arabic_script": "شاكوش",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 200
+    },
+    {
+      "headword": "šākū́š",
+      "headword_simple": "shakush",
+      "pos": "n.",
+      "english": [
+        "hammer"
+      ],
+      "object_form": "-ū́šk(ı)˘, -ki˘",
+      "plural_form": "-ū́šı˘",
+      "verb_forms": {
+        "present": "šākū́šn˘ád˘"
+      },
+      "usage_examples": [],
+      "arabic_translation": "مطرقة",
+      "arabic_script": "شاكوش",
+      "categories": [
+        "Tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šākū́šn˘ád˘",
+      "headword_simple": "shakushnad",
+      "pos": "n.",
+      "english": [
+        "handle of hammer"
+      ],
+      "categories": [
+        "Tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šākūš-kırı˘",
+      "headword_simple": "shakush-kiru",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§1701",
+        "§§2539-40"
+      ],
+      "english": [
+        "like a hammer"
+      ],
+      "categories": [
+        "Tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šánta˘",
+      "headword_simple": "shanta",
+      "pos": "n.",
+      "english": [
+        "valise"
+      ],
+      "arabic_script": "شنطة",
+      "categories": [
+        "Travel",
+        "Objects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šā́re˘",
+      "headword_simple": "share",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1538"
+      ],
+      "english": [
+        "early evening",
+        "dusk",
+        "sunset"
+      ],
+      "object_form": "šā́reg˘, šāregı˘",
+      "verb_forms": {
+        "present": "šā́ran"
+      },
+      "usage_examples": [
+        {
+          "nubian": "šā́reg˘",
+          "english": "in the early evening, at dusk."
+        },
+        {
+          "nubian": "šā́reb˘butā́ran˘",
+          "english": "they will come at dusk."
+        },
+        {
+          "nubian": "álı˘šáren˘nókkō˘",
+          "english": "ʿáli went (away) at dusk."
+        }
+      ],
+      "etymology": "[cp. MN. šare Abend KB, §100a]",
+      "arabic_translation": "مساء، غسق",
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šā́re-wiss(ı)˘",
+      "headword_simple": "share-wissi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2361"
+      ],
+      "english": [
+        "evening star"
+      ],
+      "categories": [
+        "Astronomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šā́r-an-",
+      "headword_simple": "sharan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become early evening",
+        "grow dusk"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šā́raŋkó˘",
+          "english": "(early) evening came (has come) on."
+        }
+      ],
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šarī́f˘",
+      "headword_simple": "sharif",
+      "pos": "n.",
+      "english": [
+        "nobleman",
+        "descendant of the Prophet"
+      ],
+      "object_form": "-īfk(ı)˘, -ki˘",
+      "plural_form": "-īfı˘",
+      "etymology": "[< شريف id.]",
+      "arabic_script": "شريف",
+      "categories": [
+        "People",
+        "Social Status"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šarī́fa˘",
+      "headword_simple": "sharifa",
+      "pos": "n.",
+      "english": [
+        "noblewoman",
+        "descendant of the Prophet"
+      ],
+      "object_form": "-fag˘",
+      "plural_form": "-fanč(ı)˘",
+      "etymology": "[< شريفة id.]",
+      "arabic_script": "شريفة",
+      "categories": [
+        "People",
+        "Social Status"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šárkε˘",
+      "headword_simple": "sharke",
+      "pos": "v.i.",
+      "english": [
+        "be in good bodily condition",
+        "be in good health",
+        "be well"
+      ],
+      "verb_forms": {
+        "present": "āî˘šárkεrı˘; perf. āî˘šárkεgorı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "esmā́n˘eskıtā́munun˘",
+          "english": "Osmān can't come."
+        },
+        {
+          "nubian": "ter˘šárkεmen?",
+          "english": "isn't he well?"
+        },
+        {
+          "nubian": "ód˘dıbūn˘",
+          "english": "he's ill."
+        }
+      ],
+      "categories": [
+        "Health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šárkεrar˘",
+      "headword_simple": "sharkerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2210"
+      ],
+      "english": [
+        "good condition",
+        "good health"
+      ],
+      "categories": [
+        "Health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šárkεríd˘",
+      "headword_simple": "sharkerid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff.",
+        "2263"
+      ],
+      "english": [
+        "good condition",
+        "good health"
+      ],
+      "categories": [
+        "Health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šárt(ı)˘",
+      "headword_simple": "sharti",
+      "pos": "n.",
+      "english": [
+        "iron",
+        "iron object",
+        "metal resembling iron"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tınč(ı)˘",
+      "compounds": [
+        {
+          "form": "šártı˘gέlε˘",
+          "meaning": "copper, brass"
+        },
+        {
+          "form": "šártın˘tābıd˘",
+          "meaning": "blacksmith"
+        },
+        {
+          "form": "šártık˘káıl˘",
+          "meaning": "blacksmith"
+        },
+        {
+          "form": "†šártın˘hánu˘",
+          "meaning": "bicycle, lit. ass of iron"
+        }
+      ],
+      "etymology": "[< *šār (> šā spear RSN, §129) + -t(1)˘ §2326]",
+      "categories": [
+        "Materials"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šārtín-d(ı)˘",
+      "headword_simple": "shartin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to iron",
+        "of iron"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sandū́g˘šārtíndır˘",
+          "english": "it's (they're) in the iron box."
+        }
+      ],
+      "categories": [
+        "Materials"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šawāl˘",
+      "headword_simple": "shawal",
+      "pos": "n.",
+      "english": [
+        "sack"
+      ],
+      "categories": [
+        "Objects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šábȧkȧ˘",
+      "headword_simple": "shabaka",
+      "pos": "n.",
+      "english": [
+        "net"
+      ],
+      "object_form": "-kȧg˘, -kεg˘",
+      "plural_form": "-kảnč(ı)˘, -kεnč(ı)˘",
+      "etymology": "[< شبكة id.]",
+      "arabic_script": "شبكة",
+      "categories": [
+        "Tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šántȧ˘",
+      "headword_simple": "shanta",
+      "pos": "n.",
+      "english": [
+        "valise",
+        "portmanteau",
+        "trunk",
+        "portfolio"
+      ],
+      "object_form": "-tȧg˘, -tag˘",
+      "plural_form": "-tȧnč(ı)˘, -tanč(ı)˘, -tenč(ı)˘",
+      "compounds": [
+        {
+          "form": "šántȧn˘í˘",
+          "meaning": "handle(s) of valise, etc."
+        }
+      ],
+      "etymology": "[< شنطة id.]",
+      "arabic_script": "شنطة",
+      "categories": [
+        "Travel",
+        "Objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šȧŋkȧ́l˘",
+      "headword_simple": "shankal",
+      "pos": "n.",
+      "english": [
+        "hook"
+      ],
+      "arabic_translation": "شنكل",
+      "categories": [
+        "Tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 200
+    },
+    {
+      "headword": "šȧwál˘",
+      "headword_simple": "shawal",
+      "pos": "n.",
+      "english": [
+        "sack"
+      ],
+      "object_form": "-ȧlg(ı)˘, -gi˘",
+      "plural_form": "-ȧlı˘",
+      "etymology": "[< شوال id. §1346]",
+      "arabic_script": "شوال",
+      "categories": [
+        "Objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 200
+    }
+  ]
+}

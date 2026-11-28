@@ -1,0 +1,675 @@
+{
+  "book_page_number": 72,
+  "letter_section": "I",
+  "entries": [
+    {
+      "headword": "idw-",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "idw-u"
+        },
+        {
+          "dialect": "D",
+          "form": "idw-i"
+        },
+        {
+          "dialect": "M",
+          "form": "idw-ō"
+        },
+        {
+          "dialect": "Dai",
+          "form": "édu"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "idde"
+        },
+        {
+          "dialect": "Mid",
+          "form": "iddi"
+        }
+      ],
+      "english": [
+        "eight"
+      ],
+      "variant_forms": [
+        "idw-inti (eighth)",
+        "idw-itti (eighth)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sidáhū",
+          "meaning": "three"
+        },
+        {
+          "language": "Nilotic",
+          "form": "saddé",
+          "meaning": "three"
+        }
+      ],
+      "arabic_translation": "thamāniya",
+      "arabic_script": "ثمانية",
+      "ipa": "/ˈid.wʊ/",
+      "simple_roman": "idwu",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "idw-u kōn-ir. = There are eight in the river."
+    },
+    {
+      "headword": "ie",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ie"
+        }
+      ],
+      "english": [
+        "know"
+      ],
+      "arabic_translation": "ya'rif",
+      "arabic_script": "يعرف",
+      "ipa": "/ˈi.ɛ/",
+      "simple_roman": "ie",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai ie-ri. = I know."
+    },
+    {
+      "headword": "if",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "if"
+        }
+      ],
+      "english": [
+        "feed",
+        "pasture"
+      ],
+      "arabic_translation": "yar'ā",
+      "arabic_script": "يرعى",
+      "ipa": "/if/",
+      "simple_roman": "if",
+      "categories": [
+        "agriculture",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "iw",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ig",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ig"
+        }
+      ],
+      "english": [
+        "say",
+        "speak",
+        "call"
+      ],
+      "variant_forms": [
+        "iga-tir",
+        "ig-īd"
+      ],
+      "usage_examples": [
+        "waiki-n ogjī-n ig-īd = tradition"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "ī",
+          "meaning": "say"
+        }
+      ],
+      "arabic_translation": "yaqūl",
+      "arabic_script": "يقول",
+      "ipa": "/iɡ/",
+      "simple_roman": "ig",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ig-u! = Speak!"
+    },
+    {
+      "headword": "īg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "īg"
+        },
+        {
+          "dialect": "Dai",
+          "form": "íka"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ikā"
+        }
+      ],
+      "english": [
+        "fire",
+        "anger",
+        "quarrel"
+      ],
+      "variant_forms": [
+        "īg-di",
+        "ī-di"
+      ],
+      "usage_examples": [
+        "desén īg-ir tor = fly into a rage",
+        "éleken in ig min-dē = Now, what is this quarrel?"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "og",
+          "meaning": "fire"
+        }
+      ],
+      "arabic_translation": "nār",
+      "arabic_script": "نار",
+      "ipa": "/iːɡ/",
+      "simple_roman": "ig",
+      "categories": [
+        "nature",
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "īg-ir tor. = Fly into a rage."
+    },
+    {
+      "headword": "igidd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "igidd"
+        },
+        {
+          "dialect": "K",
+          "form": "gidd"
+        }
+      ],
+      "english": [
+        "forbid",
+        "hinder"
+      ],
+      "arabic_translation": "yamna'",
+      "arabic_script": "يمنع",
+      "ipa": "/iˈɡidː/",
+      "simple_roman": "igidd",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "igidd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "igidd"
+        },
+        {
+          "dialect": "K",
+          "form": "gid"
+        }
+      ],
+      "english": [
+        "give to drink"
+      ],
+      "arabic_translation": "yasqī",
+      "arabic_script": "يسقي",
+      "ipa": "/iˈɡidː/",
+      "simple_roman": "igidd",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wēl-gi esi-gi gid-u. = Give the dog some water!"
+    },
+    {
+      "headword": "igim",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "igim"
+        }
+      ],
+      "english": [
+        "female camel"
+      ],
+      "arabic_translation": "nāqa",
+      "arabic_script": "ناقة",
+      "ipa": "/ˈi.ɡim/",
+      "simple_roman": "igim",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "igiši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "igiši"
+        }
+      ],
+      "english": [
+        "large pumpkins"
+      ],
+      "arabic_translation": "qar' kabīr",
+      "arabic_script": "قرع كبير",
+      "ipa": "/iˈɡi.ʃi/",
+      "simple_roman": "igishi",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "igišši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "igišši"
+        },
+        {
+          "dialect": "M",
+          "form": "inišši"
+        }
+      ],
+      "english": [
+        "milk of animals"
+      ],
+      "arabic_translation": "halīb",
+      "arabic_script": "حليب",
+      "ipa": "/iˈɡiʃːi/",
+      "simple_roman": "igishshi",
+      "categories": [
+        "food",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "igit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "igit"
+        }
+      ],
+      "english": [
+        "neighbourhood",
+        "vicinity"
+      ],
+      "variant_forms": [
+        "igit-ti (about, near)"
+      ],
+      "arabic_translation": "hayy",
+      "arabic_script": "حي",
+      "ipa": "/iˈɡit/",
+      "simple_roman": "igit",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "iji",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "iji"
+        },
+        {
+          "dialect": "K",
+          "form": "iči"
+        },
+        {
+          "dialect": "K",
+          "form": "idī"
+        },
+        {
+          "dialect": "K",
+          "form": "éčče-l"
+        }
+      ],
+      "english": [
+        "other"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "akī",
+          "meaning": "other"
+        }
+      ],
+      "arabic_translation": "ākhar",
+      "arabic_script": "آخر",
+      "ipa": "/ˈi.dʒi/",
+      "simple_roman": "iji",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ik-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ik-ē"
+        }
+      ],
+      "english": [
+        "pulse"
+      ],
+      "arabic_translation": "nabḍ",
+      "arabic_script": "نبض",
+      "ipa": "/iˈkeː/",
+      "simple_roman": "ikee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ikin-no",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ikin-no"
+        }
+      ],
+      "english": [
+        "where?"
+      ],
+      "arabic_translation": "ayna",
+      "arabic_script": "أين؟",
+      "ipa": "/iˈkin.no/",
+      "simple_roman": "ikin-no",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ik-ked",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ik-ked"
+        }
+      ],
+      "english": [
+        "thus"
+      ],
+      "arabic_translation": "hākadhā",
+      "arabic_script": "هكذا",
+      "ipa": "/ikˈked/",
+      "simple_roman": "ikked",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "in-ked",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ilā",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ilā"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ilā"
+        },
+        {
+          "dialect": "KD",
+          "form": "ilāh"
+        }
+      ],
+      "english": [
+        "no"
+      ],
+      "arabic_translation": "lā",
+      "arabic_script": "لا",
+      "simple_roman": "ilaa",
+      "categories": [
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "ilāsu-r",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ilāsu-r"
+        }
+      ],
+      "english": [
+        "slowly"
+      ],
+      "arabic_translation": "bibut'",
+      "arabic_script": "ببطء",
+      "ipa": "/iˈlaː.sʊr/",
+      "simple_roman": "ilaasur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "īle",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "īle"
+        }
+      ],
+      "english": [
+        "tail"
+      ],
+      "arabic_translation": "dhayl",
+      "arabic_script": "ذيل",
+      "ipa": "/ˈiːle/",
+      "simple_roman": "iile",
+      "categories": [
+        "animal",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "īli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "īli"
+        }
+      ],
+      "english": [
+        "rainy season"
+      ],
+      "arabic_translation": "kharīf",
+      "arabic_script": "خريف",
+      "ipa": "/ˈiːli/",
+      "simple_roman": "iili",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "īli",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "īli"
+        }
+      ],
+      "english": [
+        "take care!"
+      ],
+      "arabic_translation": "iḥdhar",
+      "arabic_script": "احذر",
+      "ipa": "/ˈiːli/",
+      "simple_roman": "iili",
+      "categories": [
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ille",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ille"
+        },
+        {
+          "dialect": "M",
+          "form": "illē"
+        },
+        {
+          "dialect": "ON",
+          "form": "εἶλε"
+        }
+      ],
+      "english": [
+        "wheat"
+      ],
+      "usage_examples": [
+        "ille-n selti = wheat straw",
+        "ille-nci-n gor-ar = harvest-time"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ill-áw",
+          "meaning": "wheat"
+        },
+        {
+          "language": "Coptic",
+          "form": "epi",
+          "meaning": "wheat"
+        }
+      ],
+      "arabic_translation": "qamḥ",
+      "arabic_script": "قمح",
+      "ipa": "/ˈilːe/",
+      "simple_roman": "ille",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "illi-j",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "illi-j"
+        }
+      ],
+      "english": [
+        "feel"
+      ],
+      "arabic_translation": "yash'ur",
+      "arabic_script": "يشعر",
+      "ipa": "/ˈilːidʒ/",
+      "simple_roman": "illij",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted numerical forms for 'eight' across multiple dialects including Midob and Dairawi. Noted the presence of Old Nubian (O.N.) for 'wheat'. Homonyms for 'igidd' (forbid vs. give drink) and 'īli' (season vs. interjection) were identified. Arabic loanwords like 'ilā' (no) were marked."
+}

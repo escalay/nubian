@@ -1,0 +1,664 @@
+{
+  "book_page_number": 49,
+  "letter_section": "F",
+  "entries": [
+    {
+      "headword": "fa-",
+      "pos": "prefix",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fa-"
+        },
+        {
+          "dialect": "M",
+          "form": "faya-"
+        },
+        {
+          "dialect": "K",
+          "form": "bi-"
+        },
+        {
+          "dialect": "D",
+          "form": "bu-"
+        }
+      ],
+      "english": [
+        "futural prefix",
+        "shall",
+        "will"
+      ],
+      "variant_forms": [
+        "fa-kī"
+      ],
+      "usage_examples": [
+        "ū fa šai-ga awa-tē-ru = we will make and give tea."
+      ],
+      "cognates": [],
+      "arabic_translation": "سوف (بادئة للمستقبل)",
+      "arabic_script": "سـ",
+      "ipa": "/fa/",
+      "simple_roman": "fa-",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai fa-kunn-ir. = I shall have."
+    },
+    {
+      "headword": "fāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fāb"
+        },
+        {
+          "dialect": "KD",
+          "form": "bāb"
+        }
+      ],
+      "english": [
+        "father"
+      ],
+      "usage_examples": [
+        "uffāb = your father",
+        "taffāb = his father"
+      ],
+      "cognates": [],
+      "arabic_translation": "أب",
+      "arabic_script": "أب",
+      "ipa": "/faːb/",
+      "simple_roman": "faab",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "uffāb ēn-ga nira. = Your father sees this."
+    },
+    {
+      "headword": "fač",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "fač"
+        },
+        {
+          "dialect": "D",
+          "form": "bāč"
+        }
+      ],
+      "english": [
+        "adhere",
+        "stick"
+      ],
+      "cognates": [],
+      "arabic_translation": "يلتصق",
+      "arabic_script": "التصق",
+      "ipa": "/fatʃ/",
+      "simple_roman": "fach",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fač-ir. = It sticks."
+    },
+    {
+      "headword": "fačč",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "fačč"
+        }
+      ],
+      "english": [
+        "bruise",
+        "tread on",
+        "flatten",
+        "crush"
+      ],
+      "variant_forms": [
+        "faččād",
+        "fačča-fī",
+        "fačči-būl"
+      ],
+      "cognates": [],
+      "arabic_translation": "يسحق أو يدوس",
+      "arabic_script": "يسحق",
+      "ipa": "/fatʃː/",
+      "simple_roman": "fachch",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay-ga fačč-ir. = It crushes me."
+    },
+    {
+      "headword": "fadań",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fadań"
+        },
+        {
+          "dialect": "KD",
+          "form": "bedań"
+        }
+      ],
+      "english": [
+        "be present at"
+      ],
+      "cognates": [],
+      "arabic_translation": "يحضر لـ",
+      "arabic_script": "حضر",
+      "ipa": "/faˈdaɲ/",
+      "simple_roman": "fadany",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fadań-ra. = He is present."
+    },
+    {
+      "headword": "fāg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fāg"
+        },
+        {
+          "dialect": "M",
+          "form": "fak"
+        }
+      ],
+      "english": [
+        "goat"
+      ],
+      "cognates": [],
+      "arabic_translation": "عنزة",
+      "arabic_script": "ماعز",
+      "ipa": "/faːɡ/",
+      "simple_roman": "faag",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fāg kid-ir. = The goat is coming."
+    },
+    {
+      "headword": "fāg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fāg"
+        },
+        {
+          "dialect": "KD",
+          "form": "bāg"
+        }
+      ],
+      "english": [
+        "divide",
+        "distribute"
+      ],
+      "variant_forms": [
+        "fāg-īd",
+        "fāg-atti"
+      ],
+      "cognates": [],
+      "arabic_translation": "يقسم",
+      "arabic_script": "قسم",
+      "ipa": "/faːɡ/",
+      "simple_roman": "faag",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fāg-in-a. = Divide it."
+    },
+    {
+      "headword": "fāg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fāg"
+        },
+        {
+          "dialect": "M",
+          "form": "fāk"
+        },
+        {
+          "dialect": "KD",
+          "form": "ábūg"
+        }
+      ],
+      "english": [
+        "wool",
+        "hair"
+      ],
+      "cognates": [],
+      "arabic_translation": "صوف",
+      "arabic_script": "صوف",
+      "ipa": "/faːɡ/",
+      "simple_roman": "faag",
+      "categories": [
+        "animal",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fāg-ōn sarr-ir. = The wool is good."
+    },
+    {
+      "headword": "fágon",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fágon"
+        },
+        {
+          "dialect": "D",
+          "form": "bágōn"
+        },
+        {
+          "dialect": "K",
+          "form": "bōgon"
+        }
+      ],
+      "english": [
+        "summer"
+      ],
+      "cognates": [],
+      "arabic_translation": "فصل الصيف",
+      "arabic_script": "صيف",
+      "ipa": "/ˈfa.ɡon/",
+      "simple_roman": "fagon",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fágon kidero. = Summer has come."
+    },
+    {
+      "headword": "fai",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fai"
+        },
+        {
+          "dialect": "M",
+          "form": "fē"
+        }
+      ],
+      "english": [
+        "nest"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "ⲫⲓ",
+          "meaning": "nest"
+        }
+      ],
+      "arabic_translation": "عش",
+      "arabic_script": "عش",
+      "ipa": "/faj/",
+      "simple_roman": "fai",
+      "categories": [
+        "nature",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fai gitta-kōn-ir. = There is a nest on the branch."
+    },
+    {
+      "headword": "fai",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fai"
+        },
+        {
+          "dialect": "ON",
+          "form": "παιε"
+        }
+      ],
+      "english": [
+        "write"
+      ],
+      "cognates": [],
+      "arabic_translation": "يكتب",
+      "arabic_script": "كتب",
+      "ipa": "/faj/",
+      "simple_roman": "fai",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai fai-ri. = I write."
+    },
+    {
+      "headword": "faj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "faj"
+        },
+        {
+          "dialect": "KD",
+          "form": "baj"
+        }
+      ],
+      "english": [
+        "rise",
+        "of the sun",
+        "of the stars"
+      ],
+      "cognates": [],
+      "arabic_translation": "تشرق (الشمس)",
+      "arabic_script": "أشرق",
+      "ipa": "/fadʒ/",
+      "simple_roman": "faj",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mašal faj-ir. = The sun rises."
+    },
+    {
+      "headword": "faj",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "παδ"
+        },
+        {
+          "dialect": "ON",
+          "form": "παδδ"
+        }
+      ],
+      "english": [
+        "ascertain",
+        "inquire precisely"
+      ],
+      "cognates": [],
+      "arabic_translation": "يتحقق من",
+      "arabic_script": "تحقق",
+      "ipa": "/fadʒ/",
+      "simple_roman": "faj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "pay-on-a = inquire precisely (Old Nubian context)."
+    },
+    {
+      "headword": "fāj",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fāj"
+        },
+        {
+          "dialect": "KD",
+          "form": "bāj"
+        }
+      ],
+      "english": [
+        "dismiss",
+        "repudiate"
+      ],
+      "cognates": [],
+      "arabic_translation": "يطرد أو ينبذ",
+      "arabic_script": "طرد",
+      "ipa": "/faːdʒ/",
+      "simple_roman": "faaj",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fāj-id-a. = Dismiss him."
+    },
+    {
+      "headword": "fájfāj",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "fájfāj"
+        }
+      ],
+      "english": [
+        "lungs"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bil. fiug",
+          "meaning": "blow"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Kham. fig",
+          "meaning": "blow"
+        }
+      ],
+      "arabic_translation": "الرئتان",
+      "arabic_script": "رئات",
+      "ipa": "/ˈfaj.faj/",
+      "simple_roman": "fajfaj",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fájfāj bōn-ir. = The lungs are within."
+    },
+    {
+      "headword": "fak",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "fak"
+        }
+      ],
+      "english": [
+        "baobab tree"
+      ],
+      "cognates": [],
+      "arabic_translation": "شجرة التبلدي",
+      "arabic_script": "تبلدي",
+      "ipa": "/fak/",
+      "simple_roman": "fak",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fak-ul sōn-ir. = The baobab is large."
+    },
+    {
+      "headword": "fak",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fak"
+        },
+        {
+          "dialect": "K",
+          "form": "wač"
+        }
+      ],
+      "english": [
+        "break forth",
+        "bubble out"
+      ],
+      "cognates": [],
+      "arabic_translation": "ينبثق أو يفور",
+      "arabic_script": "انبثق",
+      "ipa": "/fak/",
+      "simple_roman": "fak",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman-ka fak-ir. = Water bubbles out."
+    },
+    {
+      "headword": "fakki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fakki"
+        }
+      ],
+      "english": [
+        "separation",
+        "among",
+        "between"
+      ],
+      "variant_forms": [
+        "fakki-la"
+      ],
+      "cognates": [],
+      "arabic_translation": "بين أو فصل",
+      "arabic_script": "بين",
+      "ipa": "/ˈfak.ki/",
+      "simple_roman": "fakki",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "root": "fāg",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter-gu fakki-la. = Among them."
+    },
+    {
+      "headword": "fāl",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fāl"
+        },
+        {
+          "dialect": "KD",
+          "form": "bēl"
+        },
+        {
+          "dialect": "ON",
+          "form": "παλ"
+        }
+      ],
+      "english": [
+        "go out",
+        "depart",
+        "pass by",
+        "emerge",
+        "rise",
+        "grow",
+        "spread"
+      ],
+      "variant_forms": [
+        "fāla-kir",
+        "fāla-jū"
+      ],
+      "cognates": [],
+      "arabic_translation": "يخرج أو يرحل",
+      "arabic_script": "خرج",
+      "ipa": "/faːl/",
+      "simple_roman": "faal",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "fāla-kir-in-a. = Come forth."
+    },
+    {
+      "headword": "fal",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fal"
+        },
+        {
+          "dialect": "KD",
+          "form": "bal"
+        }
+      ],
+      "english": [
+        "break"
+      ],
+      "cognates": [],
+      "arabic_translation": "يكسر",
+      "arabic_script": "كسر",
+      "ipa": "/fal/",
+      "simple_roman": "fal",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ēn-ga fal-id-a. = Break this."
+    }
+  ],
+  "extraction_notes": "The letter 'F' in Murray's dictionary frequently shows instances where Mahas (M.) uses 'f' while Kenzi and Dongolawi (KD) use 'b'. Entries under 'f' often refer back to 'b' for additional context. Special notation for Old Nubian (ON) was included where present."
+}

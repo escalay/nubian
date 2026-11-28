@@ -1,0 +1,1193 @@
+{
+  "page_number": 54,
+  "total_entries": 56,
+  "entries": [
+    {
+      "headword": "bílli˘",
+      "headword_simple": "billi",
+      "pos": "v.t.",
+      "english": [
+        "pick the fibre apart",
+        "tease out wool"
+      ],
+      "verb_forms": {
+        "imperative": "bílli!"
+      },
+      "categories": [
+        "weaving",
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bíllar",
+      "headword_simple": "billar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2200ff"
+      ],
+      "english": [
+        "picking"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bíll-an",
+      "headword_simple": "bill-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff"
+      ],
+      "english": [
+        "tell to pick",
+        "let pick"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bílli-bū-",
+      "headword_simple": "billi-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a picked state",
+        "be teased out"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ábug˘bíllibūn",
+          "english": "the wool is (has been) teased out."
+        }
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bílled-ā́g-",
+      "headword_simple": "billed-aag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having picked"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ɛ́n˘abúkkı˘bílledā́gın",
+          "english": "the woman has teased out the wool."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bíllı-kattı-",
+      "headword_simple": "billi-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be picked"
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bínnɛ",
+      "headword_simple": "binne",
+      "pos": "n.",
+      "english": [
+        "Gharb Binna, a village on the left bank of the Nile, west of the centre of Argo Island"
+      ],
+      "object_form": "bínnɛg, bínnég",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bínnɛn-árt(ı)",
+      "headword_simple": "binnen-art(i)",
+      "pos": "n.",
+      "english": [
+        "Island of Binna, an island west of the centre of Argo Island"
+      ],
+      "object_form": "-tıg",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bınníjɛ",
+      "headword_simple": "binnije",
+      "pos": "n.",
+      "english": [
+        "a large Nile fish of light colour (Barbus bynni)"
+      ],
+      "object_form": "-jɛg",
+      "plural_form": "-jɛnč(ı)",
+      "verb_forms": {
+        "participle": "collective sg. (§4696d)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bınníjɛ",
+          "english": "Barbus bynni, Foskal"
+        }
+      ],
+      "categories": [
+        "animals",
+        "fish"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bírbɛ",
+      "headword_simple": "birbe",
+      "pos": "n.",
+      "english": [
+        "ancient temple"
+      ],
+      "object_form": "-bɛg",
+      "plural_form": "-bɛnč(ı)",
+      "etymology": "[< بربة id. < Copt. περπε der Tempel, SKG, §150]",
+      "arabic_translation": "معبد قديم",
+      "arabic_script": "بربة",
+      "categories": [
+        "buildings",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bírd(ı)",
+      "headword_simple": "bird(i)",
+      "pos": "n.",
+      "english": [
+        "broom"
+      ],
+      "object_form": "-dig",
+      "plural_form": "-dınč(ı)",
+      "categories": [
+        "household"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bırkíjɛ-mā́r",
+      "headword_simple": "birkije-maar",
+      "pos": "n.",
+      "english": [
+        "Berkia, a village on the left bank of the Nile, at the northern end of Argo Island"
+      ],
+      "object_form": "-mā́rk(ı), -ki",
+      "usage_examples": [
+        {
+          "nubian": "bırkíjɛmā́rro",
+          "english": "at (to) Berkia."
+        },
+        {
+          "nubian": "bırkíjɛmā́rro",
+          "english": "(s)he (it) is (they are) at B."
+        }
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bís!, bíss!",
+      "headword_simple": "bis!, biss!",
+      "pos": "interj.",
+      "english": [
+        "to drive away a cat"
+      ],
+      "etymology": "[onom.]",
+      "categories": [
+        "animals",
+        "interjections"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bıshırā́d",
+      "headword_simple": "bishiraad",
+      "pos": "n.",
+      "english": [
+        "good news"
+      ],
+      "object_form": "-ā́dk(ı), -ā́tk(ı), -ā́tt(ı); -ki, -ti",
+      "plural_form": "-ā́dı",
+      "etymology": "[< بشارات id. (§1313); cp. Eth. ብስራት: id.]",
+      "arabic_translation": "بشرى",
+      "arabic_script": "بشارات",
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bítt(ı)",
+      "headword_simple": "bitt(i)",
+      "pos": "v.t.",
+      "english": [
+        "pick up",
+        "gather",
+        "gather up"
+      ],
+      "verb_forms": {
+        "present": "āî˘bíttıri, ɛr˘bíttın (-tĩ, -tí); perf. āî˘bíttıgori (N. -ıko-, -ıho-). imperat. bítti! part. pres. bíttıl (one) that picks up, etc., gatherer, picking up, etc. part. past bíttɛl (one) that picked up, etc., gatherer, picking up, etc."
+      },
+      "usage_examples": [
+        {
+          "nubian": "hā́b˘mā́llɛb˘bıbíttıran",
+          "english": "they will pick up every grain."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 54
+    },
+    {
+      "headword": "bittóskori˘",
+      "headword_simple": "bittoskori",
+      "pos": "v.t.",
+      "english": [
+        "I have picked it up",
+        "I have picked them up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bittóskori˘",
+          "english": "I have picked it (them) up."
+        }
+      ],
+      "categories": [
+        "fragment",
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttar˘",
+      "headword_simple": "bittar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff."
+      ],
+      "english": [
+        "picking up"
+      ],
+      "verb_forms": {
+        "participle": "-tår˘"
+      },
+      "usage_examples": [],
+      "arabic_translation": "التقاط",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttíd˘",
+      "headword_simple": "bittid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff."
+      ],
+      "english": [
+        "picking up"
+      ],
+      "arabic_translation": "رفع / لم",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bítt˘an-",
+      "headword_simple": "bittan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to pick up",
+        "let pick up"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttı˘bū-",
+      "headword_simple": "bittibu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§ 3931β"
+      ],
+      "english": [
+        "be in a picked up state or condition"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttır˘εg˘ā́g-",
+      "headword_simple": "bittiregaag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4071ff."
+      ],
+      "english": [
+        "be about to pick up"
+      ],
+      "categories": [
+        "intentional"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bítt˘ε˘dól- / bíttır˘ε˘dól-",
+      "headword_simple": "bittidol / bittiredol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 4022",
+        "§ 4027"
+      ],
+      "english": [
+        "be about to pick up"
+      ],
+      "categories": [
+        "intentional"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttır˘ε˘ǧū́˘bū-",
+      "headword_simple": "bittirejuubu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 4069"
+      ],
+      "english": [
+        "be on one's way to pick up",
+        "coming to pick up"
+      ],
+      "categories": [
+        "movement",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bítt˘ε˘mā́- / bíttır˘ε˘mā́-",
+      "headword_simple": "bittimaa / bittiremaa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4036",
+        "§ 4041"
+      ],
+      "english": [
+        "become unable to pick up"
+      ],
+      "categories": [
+        "ability"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttır˘ε˘nóg-",
+      "headword_simple": "bittirenog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4048ff."
+      ],
+      "english": [
+        "go to pick up"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttır˘ε˘nóg˘bū-",
+      "headword_simple": "bittirenogbu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 546",
+        "§ 4058"
+      ],
+      "english": [
+        "be on one's way going to pick up"
+      ],
+      "verb_forms": {
+        "present": "-nóggū-"
+      },
+      "categories": [
+        "movement",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttır˘ε˘tā́-",
+      "headword_simple": "bittiretaa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4060ff."
+      ],
+      "english": [
+        "come to pick up"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bítted˘ā́g-",
+      "headword_simple": "bittedaag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3877"
+      ],
+      "english": [
+        "be in the situation of having picked up"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttıg˘ır-",
+      "headword_simple": "bittigir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3682"
+      ],
+      "english": [
+        "cause to pick up",
+        "allow to pick up"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttı˘kál",
+      "headword_simple": "bittikal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3747ε"
+      ],
+      "english": [
+        "eat after picking up"
+      ],
+      "categories": [
+        "sequential action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttı˘kattı-",
+      "headword_simple": "bittikatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be picked up"
+      ],
+      "categories": [
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bítt˘ōs",
+      "headword_simple": "bittos",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3747ε"
+      ],
+      "english": [
+        "take out after picking up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íw˘wárag˘mállεb˘bíttốswε˘",
+          "english": "pick (pl.) up all this (that) paper and take it out."
+        }
+      ],
+      "categories": [
+        "sequential action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bíttı˘sókkε",
+      "headword_simple": "bittisokke",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3747ε"
+      ],
+      "english": [
+        "take away after picking up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íŋ˘káššı˘mállεb˘bíttısókke˘",
+          "english": "pick up all this (that) rubbish and take it away."
+        }
+      ],
+      "categories": [
+        "sequential action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bób˘",
+      "headword_simple": "bob",
+      "pos": "n.",
+      "english": [
+        "adolescent",
+        "youth",
+        "young man or woman of (more or less) 15 to 25",
+        "iuvenis"
+      ],
+      "verb_forms": {
+        "imperative": "bóp!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ım˘bób˘ım˘búrug˘āwwérsın˘",
+          "english": "this (that) young man is wooing this (that) girl."
+        }
+      ],
+      "arabic_translation": "شاب / مراهق",
+      "categories": [
+        "people",
+        "age"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bób˘an-",
+      "headword_simple": "boban",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3910α"
+      ],
+      "english": [
+        "become adolescent",
+        "grow into a youth"
+      ],
+      "verb_forms": {
+        "present": "âı˘bóbandı˘, εr˘bóbanın˘ (-nı˘, -ní˘); fut. âı˘bíbobandı˘ (˘bub-); perf. âı˘bóbankorı˘. subj. past âı˘bóbansı˘ (-assı˘, -su˘)."
+      },
+      "categories": [
+        "development"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bóbam˘bū-",
+      "headword_simple": "bobambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§ 3949ff."
+      ],
+      "english": [
+        "be in a state of becoming or having become adolescent"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bóbanεd˘ā́g-",
+      "headword_simple": "bobanedaag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3966α"
+      ],
+      "english": [
+        "be in a condition of having become adolescent"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bóčč(ı)˘",
+      "headword_simple": "bobbi",
+      "pos": "n.",
+      "english": [
+        "exterior",
+        "outer part",
+        "outside"
+      ],
+      "object_form": "-čıg˘",
+      "plural_form": "-čınč(ı)˘",
+      "etymology": "[< *bóčt(ı)˘ < *bókt(ı)˘ < *bógt(ı)˘ < √bóg- *out (§ 4500) + -t dem. § 2228]",
+      "arabic_translation": "خارج / الطرف الخارجي",
+      "categories": [
+        "spatial"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "bóččıg˘εd",
+      "headword_simple": "bochchiged",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§ 966",
+        "§ 6007"
+      ],
+      "english": [
+        "externally",
+        "outside",
+        "out of doors"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bóččıgεd˘ā́gın˘",
+          "english": "(s)he (it) is (sits, lives, s.v. ā́g) outside (out of doors)."
+        }
+      ],
+      "arabic_translation": "خارجاً",
+      "categories": [
+        "adverb",
+        "spatial"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 54
+    },
+    {
+      "headword": "˘bóččigɛd",
+      "headword_simple": "boččiged",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§966",
+        "§5860"
+      ],
+      "english": [
+        "outside of"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "bóčči-r˘",
+      "headword_simple": "bočči-r",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§6007"
+      ],
+      "english": [
+        "on (at, to) the exterior",
+        "externally",
+        "outside",
+        "out of doors"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tɛr˘éssıb˘bóččir˘arkóskon˘",
+          "english": "(s)he has thrown the water outside."
+        }
+      ],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "˘bóččır",
+      "headword_simple": "boččır",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§5860"
+      ],
+      "english": [
+        "outside of"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tır˘kám˘bóččır",
+          "english": "they are outside the house."
+        }
+      ],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "boččín-d(ı)˘",
+      "headword_simple": "boččın-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to the exterior",
+        "outer",
+        "outside"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "(kólε˘) bóččın˘, boččínd(ı)˘",
+          "english": "shoreward, away from the river (in the water-wheel)."
+        }
+      ],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "bóčč-an-",
+      "headword_simple": "bočč-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910β"
+      ],
+      "english": [
+        "go outside",
+        "go out"
+      ],
+      "verb_forms": {
+        "present": "â˘bóččandi˘/ind. pres. â˘bóččandi˘ ; perf. â˘bóččankori˘."
+      },
+      "usage_examples": [
+        {
+          "nubian": "ér˘bıbóččanná?",
+          "english": "shall you go out?"
+        },
+        {
+          "nubian": "boččanóskoran˘",
+          "english": "they have gone out."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "bóččam-bū-",
+      "headword_simple": "boččam-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3950β"
+      ],
+      "english": [
+        "be in a state of motion towards the exterior",
+        "be on one's way (going) out",
+        "be going out"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "boččanεd-ág-",
+      "headword_simple": "boččanetag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966β"
+      ],
+      "english": [
+        "be in the situation of having gone outside"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "boččanɛdǎgran˘",
+          "english": "they have gone out."
+        }
+      ],
+      "categories": [
+        "location",
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "boččan-nogr-εg-ág-",
+      "headword_simple": "boččan-nogr-eg-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3980"
+      ],
+      "english": [
+        "be in the situation of having gone outside"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "boččan-nog-ε-dól-",
+      "headword_simple": "boččan-nog-e-dol-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§3979",
+        "§3981"
+      ],
+      "english": [
+        "be about to go outside"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "bód",
+      "headword_simple": "bod",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§583",
+        "§688"
+      ],
+      "english": [
+        "run",
+        "run off",
+        "run away",
+        "escape"
+      ],
+      "verb_forms": {
+        "present": "â˘bód(ı)ri˘, er˘bódin˘ (-dı˘, -dí˘ ) ; perf. â˘bódkori˘ (bótk-). imperat. bót!, pl. bódwε! (bōdwέ!; bóddε!)"
+      },
+      "etymology": "[cp. Eg. pd, Copt. πωτ id. RSN, §129]",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "bódar",
+      "headword_simple": "bodar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "running"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "bōdid-am-bód",
+      "headword_simple": "bodid-am-bod",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4161-3"
+      ],
+      "english": [
+        "run very fast",
+        "run right off",
+        "run right away"
+      ],
+      "verb_forms": {
+        "imperative": "bōdidambót!"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "bōdidambód-bū-",
+      "headword_simple": "bodidambod-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§532",
+        "§4166"
+      ],
+      "english": [
+        "be running very fast"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "bōdt(ı)˘",
+      "headword_simple": "bodti",
+      "pos": "n.",
+      "english": [
+        "running"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[§2325α]",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "bōd-kátt(ı)˘",
+      "headword_simple": "bod-katti",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2534",
+        "2535b"
+      ],
+      "english": [
+        "given to running",
+        "fleet",
+        "swift-footed",
+        "nimble"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "motion",
+        "description"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "bód-an",
+      "headword_simple": "bod-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to run",
+        "let run"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    },
+    {
+      "headword": "bōd-ár",
+      "headword_simple": "bod-ar",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "seize after running"
+      ],
+      "categories": [
+        "motion",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 54
+    }
+  ]
+}

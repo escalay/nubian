@@ -1,0 +1,776 @@
+{
+  "book_page_number": 146,
+  "letter_section": "S",
+  "entries": [
+    {
+      "headword": "satti",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "satti"
+        }
+      ],
+      "english": [
+        "sour"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "حامض",
+      "arabic_script": "حامض",
+      "ipa": "/ˈsat.ti/",
+      "simple_roman": "satti",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sāw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sāw"
+        }
+      ],
+      "english": [
+        "be mixed",
+        "mix",
+        "be possessed",
+        "troubled in mind",
+        "have dealings with"
+      ],
+      "variant_forms": [
+        "sáw-ir",
+        "sāw-bū",
+        "sāw-kō"
+      ],
+      "usage_examples": [
+        "sáw-ir (mix)",
+        "sāw-bū (be possessed)",
+        "ten newér-ti-r sāwos (troubled in mind)",
+        "sāw-kō (have dealings with)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šāwi",
+          "meaning": "Bedawi"
+        }
+      ],
+      "arabic_translation": "يختلط",
+      "arabic_script": "يختلط",
+      "ipa": "/ˈsaːw/",
+      "simple_roman": "saaw",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman tē-n sāw-ir. = Mix it with water."
+    },
+    {
+      "headword": "sāw",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sāw-el"
+        },
+        {
+          "dialect": "K",
+          "form": "sāw-il"
+        },
+        {
+          "dialect": "K",
+          "form": "sāu-l"
+        },
+        {
+          "dialect": "M",
+          "form": "sāw-o"
+        }
+      ],
+      "english": [
+        "ugly",
+        "hateful"
+      ],
+      "variant_forms": [
+        "sāw-el",
+        "sāw-il",
+        "sāu-l",
+        "sāw-o"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "قبيح",
+      "arabic_script": "قبيح",
+      "simple_roman": "saw",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sayid",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sayid"
+        }
+      ],
+      "english": [
+        "garnished",
+        "fortunate"
+      ],
+      "variant_forms": [
+        "sayidi-būl"
+      ],
+      "usage_examples": [
+        "sayidi-būl (garnished)"
+      ],
+      "arabic_translation": "سعيد",
+      "arabic_script": "سعيد",
+      "simple_roman": "sayid",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "say-t",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "say-t"
+        }
+      ],
+      "english": [
+        "back"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "jai",
+          "meaning": "Buduma"
+        }
+      ],
+      "arabic_translation": "ظهر",
+      "arabic_script": "ظهر",
+      "ipa": "/sajt/",
+      "simple_roman": "say-t",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sō",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sō"
+        },
+        {
+          "dialect": "KD",
+          "form": "sāi"
+        },
+        {
+          "dialect": "KD",
+          "form": "isai"
+        }
+      ],
+      "english": [
+        "where?"
+      ],
+      "variant_forms": [
+        "sāi",
+        "isai"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "أين",
+      "arabic_script": "أين",
+      "ipa": "/soː/",
+      "simple_roman": "so",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "isai i-r? = Where is he?"
+    },
+    {
+      "headword": "sebd-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sebd-ē"
+        }
+      ],
+      "english": [
+        "plant growing on the Nile bank"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "نبات ضفاف النيل",
+      "arabic_script": "نبات ضفاف النيل",
+      "ipa": "/sebˈdeː/",
+      "simple_roman": "sebdee",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sēb-e",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sēb-e"
+        },
+        {
+          "dialect": "M",
+          "form": "sēf"
+        }
+      ],
+      "english": [
+        "exhaust",
+        "suck out all at once",
+        "sniff with the nostrils",
+        "breathe with mouth wide open"
+      ],
+      "variant_forms": [
+        "sōrin-gi sēbe",
+        "ágil-gi sēbe"
+      ],
+      "usage_examples": [
+        "sōrin-gi sēbe sniff with the nostrils",
+        "ágil-gi sēbe breathe with mouth wide open"
+      ],
+      "arabic_translation": "يمتص",
+      "arabic_script": "يمتص",
+      "ipa": "/ˈseː.be/",
+      "simple_roman": "seebe",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sēdē",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sēdē"
+        }
+      ],
+      "english": [
+        "always"
+      ],
+      "variant_forms": [
+        "sēdē-gi",
+        "sēdē-ged"
+      ],
+      "usage_examples": [
+        "sēdē-gi, sēdē-ged (always)"
+      ],
+      "arabic_translation": "دائماً",
+      "arabic_script": "دائماً",
+      "ipa": "/ˈseː.deː/",
+      "simple_roman": "seedee",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "séged",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "séged"
+        },
+        {
+          "dialect": "DM",
+          "form": "séged"
+        },
+        {
+          "dialect": "D",
+          "form": "séged-rī"
+        },
+        {
+          "dialect": "M",
+          "form": "seget-tū"
+        }
+      ],
+      "english": [
+        "joint in sugar-cane",
+        "scorpion",
+        "joint in a scorpion's tail",
+        "Ursa Major"
+      ],
+      "variant_forms": [
+        "seget-tū",
+        "semā-n seget-tū"
+      ],
+      "usage_examples": [
+        "semā-n seget-tū (Ursa Major)"
+      ],
+      "arabic_translation": "عقرب",
+      "arabic_script": "عقرب",
+      "ipa": "/ˈse.ɡed/",
+      "simple_roman": "seged",
+      "categories": [
+        "animal",
+        "body",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "semā-n seget-tū nabb-i-r. = Ursa Major is in the sky."
+    },
+    {
+      "headword": "sēg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sēg"
+        },
+        {
+          "dialect": "K",
+          "form": "sēk"
+        }
+      ],
+      "english": [
+        "shake in sifting"
+      ],
+      "variant_forms": [
+        "sēk"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šeḳe",
+          "meaning": "Hausa"
+        }
+      ],
+      "arabic_translation": "ينخل",
+      "arabic_script": "ينخل",
+      "ipa": "/seːɡ/",
+      "simple_roman": "seeg",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sōi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sōi"
+        },
+        {
+          "dialect": "M",
+          "form": "sōi"
+        }
+      ],
+      "english": [
+        "sew",
+        "inherit"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "يخيط",
+      "arabic_script": "يخيط",
+      "ipa": "/soːj/",
+      "simple_roman": "soi",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sēk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sēk"
+        },
+        {
+          "dialect": "ON",
+          "form": "ιоυρ"
+        }
+      ],
+      "english": [
+        "approach",
+        "move up close to",
+        "creep",
+        "proximity"
+      ],
+      "variant_forms": [
+        "sék-ar"
+      ],
+      "usage_examples": [
+        "sék-ar proximity"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sekū-r",
+          "meaning": "Bilin"
+        }
+      ],
+      "arabic_translation": "يقترب",
+      "arabic_script": "يقترب",
+      "ipa": "/seːk/",
+      "simple_roman": "seek",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sěkk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sěkk"
+        },
+        {
+          "dialect": "M",
+          "form": "sek"
+        },
+        {
+          "dialect": "KD",
+          "form": "sěkkě"
+        },
+        {
+          "dialect": "M",
+          "form": "sěkké"
+        }
+      ],
+      "english": [
+        "sob",
+        "hiccough",
+        "hoopoe"
+      ],
+      "variant_forms": [
+        "sěkkě",
+        "sěkké",
+        "sek-ettē"
+      ],
+      "usage_examples": [
+        "sek-ettē (hoopoe)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šákūa",
+          "meaning": "Bedawi"
+        }
+      ],
+      "arabic_translation": "شهيق",
+      "arabic_script": "شهيق",
+      "ipa": "/ˈsɛkk/",
+      "simple_roman": "sekk",
+      "categories": [
+        "action",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "sel"
+        },
+        {
+          "dialect": "Dai",
+          "form": "hil"
+        }
+      ],
+      "english": [
+        "ten"
+      ],
+      "variant_forms": [
+        "sel dasi"
+      ],
+      "usage_examples": [
+        "sel dasi (thirteen)"
+      ],
+      "arabic_translation": "عشرة",
+      "arabic_script": "عشرة",
+      "ipa": "/sel/",
+      "simple_roman": "sel",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sel",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sel"
+        }
+      ],
+      "english": [
+        "reverse a water-wheel"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "abāg-lakin ā-sel-in he reverses the wheel"
+      ],
+      "arabic_translation": "قلب الساقية",
+      "arabic_script": "قلب الساقية",
+      "ipa": "/sel/",
+      "simple_roman": "sel",
+      "categories": [
+        "agriculture",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sell",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sell"
+        }
+      ],
+      "english": [
+        "sweat"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "يعرق",
+      "arabic_script": "يعرق",
+      "ipa": "/sell/",
+      "simple_roman": "sell",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sělle",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "sělle"
+        }
+      ],
+      "english": [
+        "middle",
+        "amid",
+        "between",
+        "middle finger",
+        "second watch of the night"
+      ],
+      "variant_forms": [
+        "sellē-r",
+        "sělle-n šārbě",
+        "sělle-n subā",
+        "sělle-nni",
+        "sělle-ndi",
+        "sělle šōb"
+      ],
+      "usage_examples": [
+        "sellē-r amid, between",
+        "sělle-nni middle finger",
+        "sělle šōb (10 p.m.-2 a.m.)"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "čill",
+          "meaning": "Dinka"
+        }
+      ],
+      "arabic_translation": "وسط",
+      "arabic_script": "وسط",
+      "ipa": "/ˈsɛl.lɛ/",
+      "simple_roman": "selle",
+      "categories": [
+        "grammar",
+        "time",
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sělle-r i-r. = He is in the middle."
+    },
+    {
+      "headword": "selóčě",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "selóčě"
+        },
+        {
+          "dialect": "M",
+          "form": "salatyē"
+        }
+      ],
+      "english": [
+        "lance"
+      ],
+      "variant_forms": [
+        "salatyē"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "رمح",
+      "arabic_script": "رمح",
+      "ipa": "/seˈlot͡ʃɛ/",
+      "simple_roman": "seloche",
+      "categories": [
+        "tool",
+        "military"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "sōlū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "sōlū"
+        },
+        {
+          "dialect": "Dai",
+          "form": "hilli"
+        }
+      ],
+      "english": [
+        "phallus"
+      ],
+      "variant_forms": [
+        "hilli"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "قضيب",
+      "arabic_script": "قضيب",
+      "ipa": "/ˈsoː.luː/",
+      "simple_roman": "solu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sēm",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sēm"
+        }
+      ],
+      "english": [
+        "garlic"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ثوم",
+      "arabic_script": "ثوم",
+      "simple_roman": "seem",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries for the letter S from page 146. Included numeric word 'sel' (ten) and various terms for 'middle'. Loanwords from Arabic like 'sayid' and 'sēm' are highlighted. Old Nubian cognates for 'sēk' were recorded from the script block."
+}

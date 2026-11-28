@@ -1,0 +1,976 @@
+{
+  "page_number": 142,
+  "total_entries": 41,
+  "entries": [
+    {
+      "headword": "kób-",
+      "headword_simple": "kob",
+      "grammar_refs": [
+        "§3789",
+        "§1890",
+        "§962",
+        "§724",
+        "§687",
+        "§5369b",
+        "§5083",
+        "§569",
+        "§5456"
+      ],
+      "english": [
+        "to shut",
+        "to pay (a debt)",
+        "to shut up (confine)"
+      ],
+      "verb_forms": {
+        "perfect": "kópkori",
+        "imperative": "kóbos! (kobós! kobó!), pl. kobóswε! (-bóswél, -bównε! -wé!, -bóssε!, -sél!)"
+      },
+      "arabic_translation": "يغلق",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 142
+    },
+    {
+      "headword": "kóbar",
+      "headword_simple": "kobar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "shutting"
+      ],
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 142
+    },
+    {
+      "headword": "kobíd",
+      "headword_simple": "kobid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "shutting"
+      ],
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 142
+    },
+    {
+      "headword": "kóbıd",
+      "headword_simple": "kobid",
+      "pos": "n.",
+      "english": [
+        "door"
+      ],
+      "verb_forms": {
+        "present": "shall I shut it?"
+      },
+      "usage_examples": [
+        {
+          "nubian": "míssıŋ˘kóbıd",
+          "english": "eyelid"
+        },
+        {
+          "nubian": "kobídn˘í",
+          "english": "door-handle"
+        }
+      ],
+      "arabic_translation": "bab",
+      "arabic_script": "باب",
+      "categories": [
+        "infrastructure",
+        "household"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 142
+    },
+    {
+      "headword": "kób-an",
+      "headword_simple": "koban",
+      "pos": "v.t.",
+      "english": [
+        "tell to shut",
+        "let shut"
+      ],
+      "verb_forms": {
+        "present": "kóbã"
+      },
+      "usage_examples": [
+        {
+          "nubian": "álıs˘sandúkkı˘kóbã",
+          "english": "tell 'Ali to shut the box"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 142
+    },
+    {
+      "headword": "kób-bŭ-",
+      "headword_simple": "kobbu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a shut state or condition",
+        "shut",
+        "closed",
+        "captive",
+        "prisoner"
+      ],
+      "verb_forms": {
+        "participle": "pres. kóbbŭl˘, past kóbbεl˘ / kóbbūrεl˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kā˘kóbbūn",
+          "english": "the house is closed; the door is shut"
+        },
+        {
+          "nubian": "tắga˘kóbbūgõ",
+          "english": "the window was (had been) shut"
+        },
+        {
+          "nubian": "kā˘kobbúmunun",
+          "english": "the house (door) is not closed"
+        },
+        {
+          "nubian": "úrtınčı˘máŋ˘kắr˘kóbbūran",
+          "english": "the goats (sheep) are (being kept) shut up in that house"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 142
+    },
+    {
+      "headword": "kób-bᵘ-an",
+      "headword_simple": "kobbuan",
+      "pos": "v.t.",
+      "english": [
+        "have, or let be, in a shut state or condition"
+      ],
+      "verb_forms": {
+        "imperative": "kóbbᵘan! (-b(w)an!, -b(w)ã!, -b(w)á!)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kobíttı˘kóbban",
+          "english": "let the door be (left, kept) shut"
+        },
+        {
+          "nubian": "sắbkı˘kóbbá",
+          "english": "let the cat be shut up (in)"
+        },
+        {
+          "nubian": "sắbık˘kóbbūwanır",
+          "english": "let (each of) the cats be shut up (in)"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 142
+    },
+    {
+      "headword": "kob(ı)r-εg-āg-",
+      "headword_simple": "kobregag",
+      "pos": "v.t. and i.",
+      "english": [
+        "meaning same as kobedól-"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 142
+    },
+    {
+      "headword": "kob-ɛ-dól-",
+      "headword_simple": "kobedol",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§1178",
+        "§4022"
+      ],
+      "english": [
+        "be about to shut"
+      ],
+      "verb_forms": {
+        "present": "-bᵒd-"
+      },
+      "arabic_translation": "على وشك الإغلاق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kob(ˡ)r-ɛ-dól-",
+      "headword_simple": "kobredol",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§4027"
+      ],
+      "english": [
+        "be about to shut"
+      ],
+      "verb_forms": {
+        "present": "-rᵒd-"
+      },
+      "arabic_translation": "على وشك الإغلاق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kob(ˡ)r-ɛ-ǧū-bū-",
+      "headword_simple": "kobreǧjubu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to shut"
+      ],
+      "verb_forms": {
+        "present": "kob(ˡ)r-ɛ-ǧū-bū-"
+      },
+      "arabic_translation": "في طريقه ليغلق (قادماً)",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kob-ɛ-mắ-",
+      "headword_simple": "kobema",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036"
+      ],
+      "english": [
+        "become unable to shut"
+      ],
+      "arabic_translation": "يصبح عاجزاً عن الإغلاق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kob(ˡ)r-ɛ-mắ-",
+      "headword_simple": "kobrema",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4041"
+      ],
+      "english": [
+        "become unable to shut"
+      ],
+      "arabic_translation": "يصبح عاجزاً عن الإغلاق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kob(ˡ)r-ɛ-nóg",
+      "headword_simple": "kobrenog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048 ff."
+      ],
+      "english": [
+        "go to shut"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tāgánčık˘kobırıddɛnogóskoran̮",
+          "english": "they have gone to shut (each of § 5456) the windows."
+        }
+      ],
+      "arabic_translation": "يذهب ليغلق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kob(ˡ)r-ɛ-nóg-bū-",
+      "headword_simple": "kobrenogbu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to shut"
+      ],
+      "verb_forms": {
+        "present": "-nóggū-"
+      },
+      "arabic_translation": "في طريقه ليغلق (ذاهباً)",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kob(ˡ)r-ɛ-tắ",
+      "headword_simple": "kobreta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060 ff."
+      ],
+      "english": [
+        "come to shut"
+      ],
+      "arabic_translation": "يأتي ليغلق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kobɛd-ắg-",
+      "headword_simple": "kobedag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877 ff."
+      ],
+      "english": [
+        "be in the situation of having shut"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "māmūr˘sıǧín-tūr˘kobɛdırāgım˘māg-mɛndann̮íllar̮",
+          "english": "the mavmūr has shut (each of) them up in prison, that they should not steal."
+        },
+        {
+          "nubian": "māgasık˘kobɛdāğırırın̮",
+          "english": "he has imprisoned (each of) the thieves."
+        }
+      ],
+      "arabic_translation": "في وضعية الإغلاق بعد الفعل",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kobíng-ır",
+      "headword_simple": "kobingir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to shut"
+      ],
+      "arabic_translation": "يجعل أو يسمح بالإغلاق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kób-kattı-",
+      "headword_simple": "kobkatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be shut"
+      ],
+      "verb_forms": {
+        "present": "kópk-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bāp˘kópkattımunun̮",
+          "english": "the door is not (cannot be § 5704) shut."
+        }
+      ],
+      "arabic_translation": "يُغلق / مستور",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kobkáttı-bū-",
+      "headword_simple": "kobkattibu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4105"
+      ],
+      "english": [
+        "be in a shut state or condition"
+      ],
+      "verb_forms": {
+        "present": "kopk-"
+      },
+      "arabic_translation": "في حالة المغلق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kob-múǧ",
+      "headword_simple": "kobmuǧ",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "leave after shutting",
+        "leave shut"
+      ],
+      "verb_forms": {
+        "imperative": "kobmúk!"
+      },
+      "arabic_translation": "يتركه مغلقاً",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kobmuǧíŋǧ-ır",
+      "headword_simple": "kobmuǧingir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§4212"
+      ],
+      "english": [
+        "cause or allow to leave after shutting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ɛnnúrkı˘kobídkı˘kobmuǧíŋǧır̮",
+          "english": "make En-Nūr leave the gate (door) shut."
+        }
+      ],
+      "arabic_translation": "يأمر بأن يُترك مغلقاً",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kobos-ǧūñčı-nál",
+      "headword_simple": "kobosǧjunčinal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§548",
+        "§4203",
+        "§4205"
+      ],
+      "english": [
+        "look at carefully after shutting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kobídkı˘kobogǧūñčınal̮",
+          "english": "when you have closed the door look at it carefully."
+        }
+      ],
+      "arabic_translation": "ينظر بدقة بعد الإغلاق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kobos-káll(ı)",
+      "headword_simple": "koboskalli",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§573",
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "push after shutting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kobídkı˘kobokkállı̮",
+          "english": "press against the door after shutting it."
+        }
+      ],
+      "arabic_translation": "يدفع بعد الإغلاق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kobos-kallı-nál",
+      "headword_simple": "koboskallinal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4203",
+        "§4205"
+      ],
+      "english": [
+        "see (try) by pushing after shutting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kobídkı˘kobokkállınal̮",
+          "english": "see by pressing the door after shutting it (sc. whether it is properly shut)."
+        }
+      ],
+      "arabic_translation": "يفحص بالدفع بعد الإغلاق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kobos-óǧı",
+      "headword_simple": "kobosogi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "convey after shutting"
+      ],
+      "arabic_translation": "ينقل بعد الإغلاق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kobos-mand-óǧı",
+      "headword_simple": "kobosmandogi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§609",
+        "§5605"
+      ],
+      "english": [
+        "carry over there after shutting"
+      ],
+      "arabic_translation": "يحمله إلى هناك بعد الإغلاق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kob-úndur",
+      "headword_simple": "kobundur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3769"
+      ],
+      "english": [
+        "put in after shutting"
+      ],
+      "arabic_translation": "يضعه في الداخل بعد الإغلاق",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kóbbe!",
+      "headword_simple": "kobbe",
+      "pos": "s.v. kób",
+      "grammar_refs": [
+        "§517"
+      ],
+      "english": [
+        "shut! (plural)"
+      ],
+      "verb_forms": {
+        "imperative": "kóbbe!"
+      },
+      "arabic_translation": "أغلقوا!",
+      "categories": [
+        "verb",
+        "imperative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kobódd(ı)̮, -di̮",
+      "headword_simple": "koboddi",
+      "pos": "n.",
+      "english": [
+        "Kabodi (on map), a village on the right bank of the Nile, about 6 miles below Kérma"
+      ],
+      "object_form": "-dıg̮",
+      "arabic_translation": "كابودي (قرية)",
+      "categories": [
+        "geographic",
+        "noun"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 142
+    },
+    {
+      "headword": "kóčč(i)˘",
+      "headword_simple": "kochchi",
+      "pos": "n.",
+      "english": [
+        "uppermost part",
+        "summit",
+        "top",
+        "upper surface"
+      ],
+      "verb_forms": {
+        "present": "ílben˘kóččim˘mérkori"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ílben˘kóččim˘mérkori",
+          "english": "I (have) cut the top of the tin."
+        }
+      ],
+      "arabic_translation": "قِمّة، رأس، سطح علوي",
+      "arabic_script": "قمة",
+      "categories": [
+        "topography",
+        "geometry"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 142
+    },
+    {
+      "headword": "kóččig-εd˘",
+      "headword_simple": "kochchig-ed",
+      "pos": "adv.",
+      "english": [
+        "on the top",
+        "along the top",
+        "at the top",
+        "by the top"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 142
+    },
+    {
+      "headword": "koččigέd-dā-",
+      "headword_simple": "kochchiged-da-",
+      "pos": "v.i.",
+      "english": [
+        "be proceeding on the top"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ar˘gadím˘koččigeddágoru",
+          "english": "we were walking on the rails"
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 142
+    },
+    {
+      "headword": "koččigέd-ğū-bū",
+      "headword_simple": "kochchiged-ghu-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state of motion on the top"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 142
+    },
+    {
+      "headword": "koččίgεn-nóg",
+      "headword_simple": "kochchigen-nog",
+      "pos": "v.i.",
+      "english": [
+        "go on the top"
+      ],
+      "verb_forms": {
+        "imperative": "koččίgεnnók!"
+      },
+      "usage_examples": [],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 142
+    },
+    {
+      "headword": "koččίgεn-nóg-bū-",
+      "headword_simple": "kochchigen-nog-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state of motion (going) on the top"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 142
+    },
+    {
+      "headword": "koččίgεt-tā́",
+      "headword_simple": "kochchiget-taa",
+      "pos": "v.i.",
+      "english": [
+        "come on the top"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 142
+    },
+    {
+      "headword": "kóčči-r˘",
+      "headword_simple": "kochchi-r",
+      "pos": "adv.",
+      "english": [
+        "on the top",
+        "in the top",
+        "at the top",
+        "to the top"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "kóččir˘",
+          "english": "(s)he (it) is (they are) on (the) top."
+        }
+      ],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 142
+    },
+    {
+      "headword": "˘kóččir˘",
+      "headword_simple": "kochchir",
+      "pos": "postp.",
+      "english": [
+        "on top of",
+        "on"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘íŋguŋ˘kóččir˘ténn˘uskúr-mεn",
+          "english": "don't put any more on top of these."
+        },
+        {
+          "nubian": "aféškι˘kám˘kóččir˘kuğúrkoran",
+          "english": "they (have) put the baggage on the camel."
+        },
+        {
+          "nubian": "gókka˘káŋ˘kóččir˘",
+          "english": "the pigeon is on (top of) the house."
+        },
+        {
+          "nubian": "téŋ˘kóččir˘úsuri",
+          "english": "I laugh at him (her, it)."
+        }
+      ],
+      "categories": [
+        "preposition"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 142
+    },
+    {
+      "headword": "kóččēr",
+      "headword_simple": "kochcheer",
+      "pos": "indef. pron.",
+      "english": [
+        "some",
+        "a certain quantity",
+        "a certain number"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "urtínčirtōŋ˘kóččēr˘dabóskon",
+          "english": "some of the goats (sheep) have disappeared."
+        },
+        {
+          "nubian": "koččέg˘élkori, koččέg˘elkómunun",
+          "english": "some I found, some I didn't (some I have found, some I haven't)."
+        }
+      ],
+      "categories": [
+        "quantity"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 142
+    },
+    {
+      "headword": "koččērā́ŋkιn˘",
+      "headword_simple": "kochcheeraankin",
+      "pos": "adv.",
+      "english": [
+        "sometimes"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "tírgι˘koččērā́ŋkιn˘nálli",
+          "english": "I sometimes see them."
+        },
+        {
+          "nubian": "éssι˘koččērā́ŋkιn˘dā́n, koččērā́ŋkιn˘dā́munun",
+          "english": "sometimes there is water, sometimes there isn't."
+        },
+        {
+          "nubian": "šētā́ŋ˘koččērā́ŋkιŋgon˘dúlanιŋ˘koččē-rā́ŋkιŋgon˘kíññanιn",
+          "english": "the fiend sometimes grows large and sometimes grows small."
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 142
+    }
+  ]
+}

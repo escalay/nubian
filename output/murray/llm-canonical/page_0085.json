@@ -1,0 +1,842 @@
+{
+  "book_page_number": 37,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "dodyi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "dodyi"
+        },
+        {
+          "dialect": "M",
+          "form": "nasi"
+        }
+      ],
+      "english": [
+        "long"
+      ],
+      "arabic_translation": "طويل",
+      "arabic_script": "طويل",
+      "ipa": "/ˈdod.ji/",
+      "simple_roman": "dodyi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dodyi ēn gess. = The path is long."
+    },
+    {
+      "headword": "-dog",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-dog"
+        },
+        {
+          "dialect": "M",
+          "form": "-dogo"
+        }
+      ],
+      "english": [
+        "by",
+        "at"
+      ],
+      "arabic_translation": "بجانب، في",
+      "arabic_script": "بـ / عند",
+      "ipa": "/dog/",
+      "simple_roman": "dog",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dog",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dog"
+        },
+        {
+          "dialect": "M",
+          "form": "dau"
+        }
+      ],
+      "english": [
+        "kiss"
+      ],
+      "variant_forms": [
+        "dog-ē"
+      ],
+      "usage_examples": [
+        "jémbi jémbi-ged dog-sum he embraced and kissed him.",
+        "dog-ē s. a kiss."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ɖungó",
+          "meaning": "kiss (Galla)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "šánō",
+          "meaning": "kiss (Kuna)"
+        }
+      ],
+      "arabic_translation": "قبل",
+      "arabic_script": "قبلة",
+      "ipa": "/dok/",
+      "simple_roman": "dog",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jémbi jémbi-ged dog-sum. = He embraced and kissed him."
+    },
+    {
+      "headword": "dog",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dog"
+        },
+        {
+          "dialect": "ON",
+          "form": "ʒor"
+        }
+      ],
+      "english": [
+        "sit on",
+        "ride"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dogu",
+          "meaning": "bear, carry (Barea)"
+        }
+      ],
+      "arabic_translation": "ركب",
+      "arabic_script": "يركب",
+      "ipa": "/dok/",
+      "simple_roman": "dog",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōg-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dōg-ē"
+        },
+        {
+          "dialect": "KD",
+          "form": "dogi"
+        }
+      ],
+      "english": [
+        "turtle-dove"
+      ],
+      "arabic_translation": "قمري",
+      "arabic_script": "يمامة",
+      "ipa": "/ˈdoː.ɡeː/",
+      "simple_roman": "doogee",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōgin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dōgin"
+        },
+        {
+          "dialect": "KD",
+          "form": "tōgin"
+        },
+        {
+          "dialect": "KD",
+          "form": "jōgin"
+        }
+      ],
+      "english": [
+        "thigh",
+        "hip"
+      ],
+      "arabic_translation": "فخذ",
+      "arabic_script": "فخذ",
+      "ipa": "/ˈdoː.ɡin/",
+      "simple_roman": "doogin",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dogir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "dogir"
+        },
+        {
+          "dialect": "ON",
+          "form": "ʒorir"
+        }
+      ],
+      "english": [
+        "sorcerer",
+        "mesmerist"
+      ],
+      "arabic_translation": "ساحر",
+      "arabic_script": "ساحر",
+      "ipa": "/ˈdo.ɡir/",
+      "simple_roman": "dogir",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "dogir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dogir"
+        },
+        {
+          "dialect": "K",
+          "form": "dōnir"
+        },
+        {
+          "dialect": "K",
+          "form": "doyir"
+        }
+      ],
+      "english": [
+        "ram"
+      ],
+      "arabic_translation": "كبش",
+      "arabic_script": "كبش",
+      "ipa": "/ˈdo.ɡir/",
+      "simple_roman": "dogir",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dogo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dogo"
+        },
+        {
+          "dialect": "M",
+          "form": "doño"
+        }
+      ],
+      "english": [
+        "top",
+        "summit",
+        "roof"
+      ],
+      "variant_forms": [
+        "dogō-r"
+      ],
+      "usage_examples": [
+        "dogo-ndina tōd Son of the Most High.",
+        "dogō-r postpos. upon."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dāg",
+          "meaning": "upon (Dembea)"
+        }
+      ],
+      "arabic_translation": "قمة",
+      "arabic_script": "قمة / سقف",
+      "ipa": "/ˈdo.ɡo/",
+      "simple_roman": "dogo",
+      "categories": [
+        "place",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ka-na dogo-r. = On top of the house."
+    },
+    {
+      "headword": "dogo",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dogo"
+        },
+        {
+          "dialect": "M",
+          "form": "logo"
+        }
+      ],
+      "english": [
+        "at",
+        "on",
+        "through",
+        "on account of"
+      ],
+      "ipa": "/ˈdo.ɡo/",
+      "simple_roman": "dogo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dogō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dogō"
+        }
+      ],
+      "english": [
+        "thin long whitish date"
+      ],
+      "usage_examples": [
+        "fenti dogō-na a thin long whitish date."
+      ],
+      "ipa": "/doˈɡoː/",
+      "simple_roman": "dogoo",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dogor",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dogor"
+        }
+      ],
+      "english": [
+        "bad"
+      ],
+      "arabic_translation": "سيء",
+      "arabic_script": "سيء",
+      "ipa": "/ˈdo.ɡor/",
+      "simple_roman": "dogor",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "doh",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "doh"
+        }
+      ],
+      "english": [
+        "herd"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zūḥ",
+          "meaning": "drive together"
+        }
+      ],
+      "arabic_translation": "قطيع",
+      "arabic_script": "قطيع",
+      "simple_roman": "doh",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dohi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dohi"
+        },
+        {
+          "dialect": "M",
+          "form": "dōha"
+        }
+      ],
+      "english": [
+        "generous"
+      ],
+      "arabic_translation": "كريم",
+      "arabic_script": "كريم",
+      "ipa": "/ˈdo.hi/",
+      "simple_roman": "dohi",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōi",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dōi"
+        },
+        {
+          "dialect": "M",
+          "form": "dōn"
+        }
+      ],
+      "english": [
+        "bring up",
+        "educate"
+      ],
+      "arabic_translation": "ربى",
+      "arabic_script": "يربي",
+      "ipa": "/doːi̯/",
+      "simple_roman": "dooi",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "doin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "doin"
+        },
+        {
+          "dialect": "M",
+          "form": "doñin"
+        }
+      ],
+      "english": [
+        "hip"
+      ],
+      "arabic_translation": "ورك",
+      "arabic_script": "ورك",
+      "ipa": "/doi̯n/",
+      "simple_roman": "doin",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dokk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dokk"
+        }
+      ],
+      "english": [
+        "water (of the eyes)"
+      ],
+      "arabic_translation": "دمعت العين",
+      "arabic_script": "تدمع",
+      "ipa": "/dokː/",
+      "simple_roman": "dokk",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dokk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dokk"
+        }
+      ],
+      "english": [
+        "stick",
+        "adhere"
+      ],
+      "arabic_translation": "التصق",
+      "arabic_script": "يلتصق",
+      "ipa": "/dokː/",
+      "simple_roman": "dokk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dokna",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dokna"
+        }
+      ],
+      "english": [
+        "small red variety of date"
+      ],
+      "ipa": "/ˈdok.na/",
+      "simple_roman": "dokna",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōkol",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "dōkol"
+        }
+      ],
+      "english": [
+        "bone"
+      ],
+      "usage_examples": [
+        "dōkol koidū collar-bone."
+      ],
+      "arabic_translation": "ترقوة",
+      "arabic_script": "ترقوة",
+      "ipa": "/ˈdoː.kol/",
+      "simple_roman": "dookol",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōl",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dōl"
+        }
+      ],
+      "english": [
+        "be deep"
+      ],
+      "variant_forms": [
+        "dōli",
+        "dōlli",
+        "dulli"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dili",
+          "meaning": "hole (Barea)"
+        }
+      ],
+      "arabic_translation": "عمق",
+      "arabic_script": "عميق",
+      "ipa": "/doːl/",
+      "simple_roman": "dool",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dol",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "dol"
+        },
+        {
+          "dialect": "ON",
+          "form": "ʒoll"
+        }
+      ],
+      "english": [
+        "love",
+        "like",
+        "desire"
+      ],
+      "variant_forms": [
+        "dolida",
+        "dol-ti"
+      ],
+      "usage_examples": [
+        "dol-ti s. love, amusement : sexual intercourse."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dōn",
+          "meaning": "love (Somali)"
+        }
+      ],
+      "arabic_translation": "حب",
+      "arabic_script": "يحب / يرغب",
+      "ipa": "/dol/",
+      "simple_roman": "dol",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dol",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kargo",
+          "form": "dol"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "dōl-ū"
+        },
+        {
+          "dialect": "Dai",
+          "form": "dohl"
+        }
+      ],
+      "english": [
+        "neck"
+      ],
+      "variant_forms": [
+        "dōle-dū"
+      ],
+      "arabic_translation": "رقبة",
+      "arabic_script": "رقبة",
+      "ipa": "/dol/",
+      "simple_roman": "dol",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōl",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dōl"
+        }
+      ],
+      "english": [
+        "gather"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "dōre",
+          "meaning": "gather (Kanuri)"
+        }
+      ],
+      "arabic_translation": "جمع",
+      "arabic_script": "يجمع",
+      "ipa": "/doːl/",
+      "simple_roman": "dool",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dolg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dolg"
+        }
+      ],
+      "english": [
+        "chatter",
+        "converse"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zalaq",
+          "meaning": "chatter"
+        }
+      ],
+      "arabic_translation": "ثرثر",
+      "arabic_script": "يثرثر",
+      "simple_roman": "dolg",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dolol",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dolol"
+        },
+        {
+          "dialect": "D",
+          "form": "donar"
+        },
+        {
+          "dialect": "D",
+          "form": "donal"
+        }
+      ],
+      "english": [
+        "thousand"
+      ],
+      "arabic_translation": "ألف",
+      "arabic_script": "ألف",
+      "ipa": "/ˈdo.lol/",
+      "simple_roman": "dolol",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dōna",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dōna"
+        },
+        {
+          "dialect": "D",
+          "form": "dona"
+        }
+      ],
+      "english": [
+        "good (of horses)"
+      ],
+      "ipa": "/ˈdoː.na/",
+      "simple_roman": "doona",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "donosi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kargo",
+          "form": "donosi"
+        }
+      ],
+      "english": [
+        "hand"
+      ],
+      "arabic_translation": "يد",
+      "arabic_script": "يد",
+      "ipa": "/ˈdo.no.si/",
+      "simple_roman": "donosi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 37. Note that many entries use dialect-specific variations (e.g., Mahas vs. Kenzi). Comparative cognates from Galla, Somali, and Arabic were noted as provided in the right column of the original text."
+}

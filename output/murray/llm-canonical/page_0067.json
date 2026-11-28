@@ -1,0 +1,649 @@
+{
+  "book_page_number": 19,
+  "letter_section": "B",
+  "entries": [
+    {
+      "headword": "baj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "baj"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "bakr"
+        }
+      ],
+      "english": [
+        "rise (of the heavenly bodies)"
+      ],
+      "variant_forms": [
+        "másil-báj-ē"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "baa",
+          "meaning": "in Galla"
+        }
+      ],
+      "arabic_translation": "sharuqa",
+      "arabic_script": "شرق",
+      "ipa": "/bad͡ʒ/",
+      "simple_roman": "baj",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "másil-báj-ē sunrise. = The rising of the sun."
+    },
+    {
+      "headword": "bāj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bāj"
+        },
+        {
+          "dialect": "D",
+          "form": "bāj"
+        }
+      ],
+      "english": [
+        "fail",
+        "leak",
+        "go away",
+        "be finished",
+        "completed",
+        "dismiss",
+        "repudiate"
+      ],
+      "usage_examples": [
+        "úgros toskítti-r bi-báj-kir-rin the third day I am perfected.",
+        "duńa-na báj-ar the end of the world."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "faḍḍ",
+          "meaning": "drip, be annihilated"
+        },
+        {
+          "language": "Semitic",
+          "form": "badbad",
+          "meaning": "in Ge'ez"
+        }
+      ],
+      "arabic_translation": "intahā",
+      "arabic_script": "انتهى",
+      "ipa": "/baːd͡ʒ/",
+      "simple_roman": "baaj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "duńa-na báj-ar. = The end of the world."
+    },
+    {
+      "headword": "bāj",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bāj"
+        },
+        {
+          "dialect": "KD",
+          "form": "bāč"
+        }
+      ],
+      "english": [
+        "write",
+        "paint",
+        "dye",
+        "scourge"
+      ],
+      "usage_examples": [
+        "ama Yesu bāj-ōs . . . but Jesus he scourged."
+      ],
+      "arabic_translation": "kataba",
+      "arabic_script": "كتب",
+      "ipa": "/baːd͡ʒ/",
+      "simple_roman": "baaj",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "bar-j",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ama Yesu bāj-ōs. = but Jesus he scourged."
+    },
+    {
+      "headword": "bāj",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bāj"
+        },
+        {
+          "dialect": "D",
+          "form": "bāč"
+        }
+      ],
+      "english": [
+        "join",
+        "unite oneself to"
+      ],
+      "arabic_translation": "ittaḥada",
+      "arabic_script": "اتحد",
+      "ipa": "/baːd͡ʒ/",
+      "simple_roman": "baaj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bak",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "bak"
+        }
+      ],
+      "english": [
+        "forget"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bōng-it",
+          "meaning": "forgetfulness in Bari"
+        }
+      ],
+      "arabic_translation": "nasiya",
+      "arabic_script": "نسي",
+      "ipa": "/bak/",
+      "simple_roman": "bak",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bákki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bákki"
+        }
+      ],
+      "english": [
+        "forked branch",
+        "branch"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "birki-ta",
+          "meaning": "fork of a path in Hausa"
+        }
+      ],
+      "arabic_translation": "farʿ",
+      "arabic_script": "فرع",
+      "ipa": "/ˈbak.ki/",
+      "simple_roman": "bakki",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bal",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bal"
+        },
+        {
+          "dialect": "M",
+          "form": "fal"
+        }
+      ],
+      "english": [
+        "break"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "balle",
+          "meaning": "break (of a bone) in Hausa"
+        }
+      ],
+      "arabic_translation": "kasara",
+      "arabic_script": "كسر",
+      "ipa": "/bal/",
+      "simple_roman": "bal",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "balai",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "balai"
+        },
+        {
+          "dialect": "D",
+          "form": "bilań"
+        }
+      ],
+      "english": [
+        "rags",
+        "worn-out clothes"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "bāly",
+          "meaning": "worn out"
+        }
+      ],
+      "arabic_translation": "baliya",
+      "arabic_script": "بالية",
+      "ipa": "/baˈlaɪ/",
+      "simple_roman": "balai",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "bál-ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "bál-ō"
+        }
+      ],
+      "english": [
+        "marriage-feast",
+        "festivity"
+      ],
+      "variant_forms": [
+        "bál-egirós-kōl",
+        "bál-egós-oi"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bali",
+          "meaning": "New Year's Feast in Galla"
+        },
+        {
+          "language": "Semitic",
+          "form": "bāl",
+          "meaning": "husband in Amharic"
+        }
+      ],
+      "arabic_translation": "walīmah",
+      "arabic_script": "وليمة",
+      "ipa": "/ˈbal.oː/",
+      "simple_roman": "bal-oo",
+      "categories": [
+        "family",
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bámber",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "bámber"
+        }
+      ],
+      "english": [
+        "bench",
+        "stool"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "manbare",
+          "meaning": "seat/bench in Ge'ez"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kánker",
+          "meaning": "in Bedawi"
+        }
+      ],
+      "arabic_translation": "miqʿad",
+      "arabic_script": "مقعد",
+      "ipa": "/ˈbam.ber/",
+      "simple_roman": "bamber",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ban",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ban"
+        },
+        {
+          "dialect": "KD",
+          "form": "bān"
+        }
+      ],
+      "english": [
+        "dance"
+      ],
+      "variant_forms": [
+        "bán-ti",
+        "bátí"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "bul",
+          "meaning": "dance in Nuer"
+        }
+      ],
+      "arabic_translation": "raqaṣa",
+      "arabic_script": "رقص",
+      "ipa": "/ban/",
+      "simple_roman": "ban",
+      "categories": [
+        "action",
+        "music"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "band",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "band"
+        },
+        {
+          "dialect": "M",
+          "form": "find"
+        }
+      ],
+      "english": [
+        "dig",
+        "excavate",
+        "make a grave",
+        "incise for bleeding"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bádo",
+          "meaning": "furrow in Bedawi"
+        }
+      ],
+      "arabic_translation": "ḥafara",
+      "arabic_script": "حفر",
+      "ipa": "/band/",
+      "simple_roman": "band",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bánda",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bánda"
+        }
+      ],
+      "english": [
+        "fish-eating bird"
+      ],
+      "arabic_translation": "ṭāʾir ṣāʾid al-samak",
+      "arabic_script": "طائر صائد السمك",
+      "ipa": "/ˈban.da/",
+      "simple_roman": "banda",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bánsal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bánsal"
+        }
+      ],
+      "english": [
+        "middle finger"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "banṣar",
+          "meaning": "ring finger"
+        }
+      ],
+      "arabic_translation": "banṣar",
+      "arabic_script": "بنصر",
+      "ipa": "/ˈban.sal/",
+      "simple_roman": "bansal",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "subā bánsal. = The middle finger."
+    },
+    {
+      "headword": "bāń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bāń"
+        },
+        {
+          "dialect": "M",
+          "form": "bōń"
+        }
+      ],
+      "english": [
+        "bleat",
+        "low"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "bińi",
+          "meaning": "goat in Bagirmi"
+        }
+      ],
+      "arabic_translation": "thaḡā",
+      "arabic_script": "ثغا",
+      "ipa": "/baːɲ/",
+      "simple_roman": "baany",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bań",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "bań"
+        }
+      ],
+      "english": [
+        "old"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "bongo",
+          "meaning": "old in Bagirmi"
+        }
+      ],
+      "arabic_translation": "qadīm",
+      "arabic_script": "قديم",
+      "ipa": "/baɲ/",
+      "simple_roman": "baany",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "bań utti. = old man."
+    },
+    {
+      "headword": "báńga",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "báńga"
+        },
+        {
+          "dialect": "K",
+          "form": "mágga"
+        }
+      ],
+      "english": [
+        "locust"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "bańo",
+          "meaning": "in Shilluk"
+        }
+      ],
+      "arabic_translation": "jarād",
+      "arabic_script": "جراد",
+      "ipa": "/ˈbaɲ.ga/",
+      "simple_roman": "baanyga",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bań",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "bań"
+        },
+        {
+          "dialect": "K",
+          "form": "bain"
+        }
+      ],
+      "english": [
+        "speak",
+        "say"
+      ],
+      "variant_forms": [
+        "bań-átti",
+        "bań-id"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wanī",
+          "meaning": "say in Saho"
+        },
+        {
+          "language": "Nilotic",
+          "form": "bēnā",
+          "meaning": "in Barea"
+        }
+      ],
+      "arabic_translation": "takallama",
+      "arabic_script": "تكلم",
+      "ipa": "/baɲ/",
+      "simple_roman": "baany",
+      "categories": [
+        "action",
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries for 'baj' through 'bań' (entries 1-18 of Murray p.19). Most common words are 'bań' (say) and 'bal' (break). Note that 'bāj' has multiple distinct meanings (rising, writing, joining) which Murray lists as separate entries but share common phonology."
+}

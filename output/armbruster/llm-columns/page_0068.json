@@ -1,0 +1,1150 @@
+{
+  "page_number": 68,
+  "total_entries": 47,
+  "entries": [
+    {
+      "headword": "dı̆gı̆ríd",
+      "headword_simple": "digirid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "falling"
+      ],
+      "verb_forms": {
+        "present": "dı̆gı̆rídi"
+      },
+      "ipa": "/diɡirid/",
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆gı̆r-an",
+      "headword_simple": "digiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "let fall"
+      ],
+      "ipa": "/diɡiran/",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆gı̆r-bū-",
+      "headword_simple": "digirbu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§1522",
+        "§3931α"
+      ],
+      "english": [
+        "be in a fallen state or condition",
+        "be prostrate",
+        "lie fallen"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ǧówwı˘dı̆gı̆rbūn",
+          "english": "the tree lies fallen."
+        },
+        {
+          "nubian": "semafór˘dı̆gı̆rbúgon, ımbelóskon",
+          "english": "the signal was down and has gone up."
+        }
+      ],
+      "ipa": "/diɡirbuː/",
+      "categories": [
+        "posture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆gı̆rr-εg-áǧ-",
+      "headword_simple": "digirregag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be nearly falling down"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kárı˘dı̆gı̆rregákkoran",
+          "english": "the houses were very nearly falling down."
+        }
+      ],
+      "ipa": "/diɡirregadʒ/",
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆g(ı)r-ε-dól-",
+      "headword_simple": "digredol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to fall"
+      ],
+      "ipa": "/diɡredol/",
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆gı̆r-fáttε",
+      "headword_simple": "digirfatte",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3783"
+      ],
+      "english": [
+        "fall in a fit"
+      ],
+      "ipa": "/diɡirfatte/",
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆gı̆r-fatfád-ko-",
+      "headword_simple": "digirfatfadko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3783"
+      ],
+      "english": [
+        "fall in a fit"
+      ],
+      "ipa": "/diɡirfatfadko/",
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆gı̆r-gúšš(ı)",
+      "headword_simple": "digirgussi",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "break by falling"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ter˘sahángı˘dı̆gı̆rgúššıgó",
+          "english": "(s)he fell and broke (has fallen and broken) the (a) plate."
+        },
+        {
+          "nubian": "ter˘dı̆gı̆rsahángı˘gúššıgó",
+          "english": "(s)he fell and broke (has fallen and broken) the (a) plate."
+        },
+        {
+          "nubian": "dógortōn˘dı̆gı̆rgúššígon",
+          "english": "it fell from above and broke (it has fallen from above and broken)."
+        }
+      ],
+      "ipa": "/diɡirɡuʃʃi/",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆gı̆rk-ídd(ı)",
+      "headword_simple": "digirkiddi",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3725"
+      ],
+      "english": [
+        "cause to fall",
+        "make fall"
+      ],
+      "verb_forms": {
+        "present": "âı˘dı̆gı̆rkíddıri; (N. -ıko-, -ıho-). ind. pres. âı˘dı̆gı̆rkíddıri; perf. âı˘dı̆gı̆rkíddıgori (N. -iko-, -iho-). imperative dı̆gı̆rkíddı!"
+      },
+      "ipa": "/diɡirkiddi/",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆gı̆rk-ır",
+      "headword_simple": "digirkir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3683"
+      ],
+      "english": [
+        "cause or allow to fall",
+        "drop",
+        "throw down"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âı˘tékk˘árıdır˘dı̆gı̆rkírkori",
+          "english": "I (have) made (let) him (her, it) fall to the ground."
+        },
+        {
+          "nubian": "X. tókkon˘dı̆gı̆rkírmen",
+          "english": "don't drop it (him, her, them)."
+        },
+        {
+          "nubian": "Y. bıdı̆gı̆rkírmunun",
+          "english": "I shan't (§5364)."
+        }
+      ],
+      "ipa": "/diɡirkir/",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆g(ı)rıŋ-ır",
+      "headword_simple": "digringir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "drop",
+        "let fall"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘dı̆gı̆rıŋírmen",
+          "english": "don't drop it (etc.)."
+        }
+      ],
+      "ipa": "/diɡriŋir/",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆gı̆r-tó",
+      "headword_simple": "digirto",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "enter by falling",
+        "fall in"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bértı˘ǧówwır˘dı̆gı̆rtógon",
+          "english": "the she-goat fell (has fallen) into the well."
+        },
+        {
+          "nubian": "úrur˘dı̆gı̆rtōróskoran",
+          "english": "they have fallen into the river."
+        }
+      ],
+      "ipa": "/diɡirto/",
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆gı̆r-tō-dí",
+      "headword_simple": "digirtodi",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3766"
+      ],
+      "english": [
+        "die after falling in",
+        "fall in and die"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bértı˘ǧówwır˘dı̆gı̆rtōdígon",
+          "english": "the she-goat was (has been) killed by falling into the well."
+        }
+      ],
+      "ipa": "/diɡirtodiː/",
+      "categories": [
+        "death"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆gı̆r-tómb(ı)",
+      "headword_simple": "digirtombi",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "break by falling"
+      ],
+      "ipa": "/diɡirtombi/",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dı̆grı̆˘",
+      "headword_simple": "digri",
+      "pos": "adj.",
+      "english": [
+        "great in quantity or number",
+        "abundant",
+        "plentiful",
+        "numerous"
+      ],
+      "object_form": "dı̆gríg˘",
+      "plural_form": "dı̆grínč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "tín˘dúngı˘dı̆grín",
+          "english": "their money is plentiful."
+        }
+      ],
+      "etymology": "[perhaps contains dı́g get bound; -rĩ §2564; cp. ON. *ⲁⲓⲧ- viel sein ZNG, s.v.]",
+      "ipa": "/diɡri/",
+      "categories": [
+        "quantity"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrí",
+      "headword_simple": "digri",
+      "pos": "adj.",
+      "english": [
+        "plentiful",
+        "much",
+        "many",
+        "numerous"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tín˘dúngı˘dígr˘ɛgón (and N. tín˘dúngı˘dígrı˘ɛkó)",
+          "english": "their money was plentiful."
+        },
+        {
+          "nubian": "árid˘dıgrí˘dán",
+          "english": "there is much land."
+        },
+        {
+          "nubian": "dárbı˘dıgrínčı (§116i)",
+          "english": "the paths are many."
+        },
+        {
+          "nubian": "kúltı˘dıgrín (§4696c)",
+          "english": "the flies are numerous."
+        }
+      ],
+      "arabic_translation": "kathīr",
+      "arabic_script": "كثير",
+      "ipa": "/diɡriː/",
+      "categories": [
+        "quantitative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dıgríg",
+      "headword_simple": "digrig",
+      "pos": "adv.",
+      "english": [
+        "much",
+        "exceedingly",
+        "very"
+      ],
+      "verb_forms": {
+        "present": "(-gi; §4667)"
+      },
+      "usage_examples": [],
+      "arabic_translation": "jiddan / kathiran",
+      "arabic_script": "جداً / كثيراً",
+      "ipa": "/diɡriɡ/",
+      "categories": [
+        "adverb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "márra˘dıgríg",
+      "headword_simple": "marra digrig",
+      "pos": "adv.",
+      "english": [
+        "many times",
+        "often"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "temporal",
+        "adverb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dígri-an-, dígri-an-, dígr-an-",
+      "headword_simple": "digrian",
+      "pos": "v.i.",
+      "english": [
+        "become much",
+        "increase"
+      ],
+      "verb_forms": {
+        "present": "(-rian-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "áru˘bókkın˘kág˘dıgránın (§4696d)",
+          "english": "when the rain pours (the) snakes become numerous."
+        }
+      ],
+      "arabic_translation": "zada / takathara",
+      "arabic_script": "زاد / تكاثر",
+      "ipa": "/diɡrian/",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dıgríam-bū-, dıgrıámbū-, dıgrámbū-",
+      "headword_simple": "digriambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in an increasing or increased state or condition"
+      ],
+      "verb_forms": {
+        "present": "(-riám-)"
+      },
+      "categories": [
+        "stative verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dıgraned-ā́g-",
+      "headword_simple": "digranedag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966a"
+      ],
+      "english": [
+        "be in the condition of having become abundant"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dıgran-ímbɛl-",
+      "headword_simple": "digran imbel",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4152"
+      ],
+      "english": [
+        "rise having become abundant",
+        "rise in a great quantity"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gutár˘dıgranımbélkó",
+          "english": "the dust rose (has risen) in a great quantity."
+        }
+      ],
+      "categories": [
+        "verb",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dıgran-ímbɛl-bū-",
+      "headword_simple": "digran imbel bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4153"
+      ],
+      "english": [
+        "be in a state or condition of rising in a great quantity"
+      ],
+      "verb_forms": {
+        "present": "(-imbélbū-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "gutár˘dıgranımbélbūn",
+          "english": "the dust is rising (has risen) in a great quantity."
+        }
+      ],
+      "categories": [
+        "stative verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dıgríg-ır",
+      "headword_simple": "digrigir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3701"
+      ],
+      "english": [
+        "cause or allow to be or become abundant",
+        "make much",
+        "increase"
+      ],
+      "verb_forms": {
+        "present": "âı˘dıgrígıddı, ɛr˘dıgrígırı"
+      },
+      "usage_examples": [],
+      "categories": [
+        "causative verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrígı r",
+      "headword_simple": "digrigir",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4466",
+        "§§4467, 5981"
+      ],
+      "english": [
+        "much",
+        "increasingly",
+        "exceedingly",
+        "very",
+        "often"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. hándaŋ˘háwa˘sérén. Y. éjjo, dıgrígı r",
+          "english": "The climate of Handag is good. Yes, very."
+        },
+        {
+          "nubian": "tıntımbáb˘dıgrígı r˘dúlun",
+          "english": "their father is very old."
+        },
+        {
+          "nubian": "âı˘téddotōn˘dıgrígı rgı˘mabsúd˘ɛrı (§1399)",
+          "english": "I am exceedingly pleased with him (her, it)."
+        }
+      ],
+      "categories": [
+        "adverb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrígı r-",
+      "headword_simple": "digrigir",
+      "pos": "stat.",
+      "grammar_refs": [
+        "§4989"
+      ],
+      "english": [
+        "a great deal",
+        "much",
+        "exceedingly",
+        "very"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ká˘dıgrígırdúlun",
+          "english": "the house is very large."
+        },
+        {
+          "nubian": "éssı˘dıgrígırorófélun",
+          "english": "the water is very cold."
+        },
+        {
+          "nubian": "dıgrígırsɛré-wēd˘dóllı (§534)",
+          "english": "I want a very good one."
+        }
+      ],
+      "categories": [
+        "composition prefix"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrígı r-ābbáńńı -",
+      "headword_simple": "digrigir abbanni",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§519",
+        "§4142"
+      ],
+      "english": [
+        "be engaged in speaking a great deal",
+        "talk excessively"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ɛsmán˘dıgrígırābbáńńın",
+          "english": "Osman (a) is speaking at great length; (b) always talks so much."
+        }
+      ],
+      "categories": [
+        "verb",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrígı r-ābbṓg-",
+      "headword_simple": "digrigir abbog",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§519",
+        "§4142"
+      ],
+      "english": [
+        "be engaged in pouring a great deal"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-ággerjé-",
+      "headword_simple": "digrigir-aggerje",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in reading a great deal"
+      ],
+      "verb_forms": {
+        "present": "-ıkır-, -ıhır-; -gerέ-"
+      },
+      "usage_examples": [],
+      "arabic_translation": "يستمر في القراءة بكثرة",
+      "arabic_script": "يستمر في القراءة بكثرة",
+      "categories": [
+        "verb",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-ākkál-",
+      "headword_simple": "digrigir-aakkal",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in eating a great deal"
+      ],
+      "verb_forms": {
+        "present": "-ıkır-, -ıhır-; -āgkál-"
+      },
+      "usage_examples": [],
+      "arabic_translation": "يستمر في الأكل بكثرة",
+      "arabic_script": "يستمر في الأكل بكثرة",
+      "categories": [
+        "verb",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-ākkórrε-",
+      "headword_simple": "digrigir-aakkorre",
+      "pos": "v.i.",
+      "english": [
+        "be snoring a great deal"
+      ],
+      "verb_forms": {
+        "present": "-ıkır-, -ıhır-; -āgkór-"
+      },
+      "usage_examples": [],
+      "arabic_translation": "يغط بكثرة",
+      "arabic_script": "يغط بكثرة",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-ānnóg-",
+      "headword_simple": "digrigir-aannog",
+      "pos": "v.i.",
+      "english": [
+        "be engaged in going often"
+      ],
+      "verb_forms": {
+        "present": "-ıkır-, -ıhır-; -āgnóg-"
+      },
+      "usage_examples": [],
+      "arabic_translation": "يذهب كثيرا",
+      "arabic_script": "يذهب كثيرا",
+      "categories": [
+        "verb",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-āssándı-",
+      "headword_simple": "digrigir-aassandi",
+      "pos": "v.i. and t.",
+      "english": [
+        "be much afraid of"
+      ],
+      "verb_forms": {
+        "present": "-ıkır-, -ıhır-; -āksán-, -āgsan-"
+      },
+      "usage_examples": [],
+      "arabic_translation": "يخاف جدا",
+      "arabic_script": "يخاف جدا",
+      "categories": [
+        "verb",
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-āssándıgır-",
+      "headword_simple": "digrigir-aassandigir",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in frightening a great deal"
+      ],
+      "verb_forms": {
+        "present": "-ıkır-, -ıhır-, -dıkır-; -āksán-, -āgsán-"
+      },
+      "usage_examples": [],
+      "arabic_translation": "يخيف جدا",
+      "arabic_script": "يخيف جدا",
+      "categories": [
+        "verb",
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-bāññ(ı)",
+      "headword_simple": "digrigir-baanni",
+      "pos": "v.i.",
+      "english": [
+        "speak a great deal",
+        "talk much",
+        "talk excessively"
+      ],
+      "verb_forms": {
+        "present": "-ıkır-, -ıhır-"
+      },
+      "usage_examples": [],
+      "arabic_translation": "يتحدث بكثرة",
+      "arabic_script": "يتحدث بكثرة",
+      "categories": [
+        "verb",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-bārıkέ",
+      "headword_simple": "digrigir-baarike",
+      "pos": "v.i.",
+      "english": [
+        "bestow many blessings"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éddo˘dıgrıgırbārıkēr⸗enə",
+          "english": "I thank you very much."
+        },
+        {
+          "nubian": "íddo˘dıgrıgırbārıkέr⸗enə",
+          "english": "I thank you (pl.) very much."
+        }
+      ],
+      "arabic_translation": "يبارك كثيرا",
+      "arabic_script": "يبارك كثيرا",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-bőg",
+      "headword_simple": "digrigir-boog",
+      "pos": "v.t. and i.",
+      "english": [
+        "pour a great deal",
+        "pour very heavily"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "Wílg˘áru˘áddo˘dıgrıgırbőkkonə",
+          "english": "yesterday the rain came down very heavily on me (us)."
+        }
+      ],
+      "arabic_translation": "يصب بغزارة",
+      "arabic_script": "يصب بغزارة",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-dól-",
+      "headword_simple": "digrigir-dol",
+      "pos": "v.t.",
+      "english": [
+        "love much"
+      ],
+      "verb_forms": {
+        "present": "aī˘dıgrıgırdóllinə, er˘dıgrıgırdólinə (-lĩn, -lín)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "aī˘dıgrıgırdóllinə",
+          "english": "I love (much)"
+        },
+        {
+          "nubian": "er˘dıgrıgırdólinə",
+          "english": "You love (much)"
+        }
+      ],
+      "arabic_translation": "يحب كثيرا",
+      "arabic_script": "يحب كثيرا",
+      "categories": [
+        "verb",
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgırεd-āg-",
+      "headword_simple": "digrigired-aag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having caused or allowed to be much"
+      ],
+      "verb_forms": {
+        "present": "-ıkır-, -ıhır-"
+      },
+      "usage_examples": [],
+      "arabic_translation": "يكون في حالة التسبب في الكثير",
+      "arabic_script": "يكون في حالة التسبب في الكثير",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-έl",
+      "headword_simple": "digrigir-el",
+      "pos": "v.t.",
+      "english": [
+        "find in a large quantity"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "يجد كميات كبيرة",
+      "arabic_script": "يجد كميات كبيرة",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-έl-kattı-",
+      "headword_simple": "digrigir-el-katti",
+      "pos": "v.p.",
+      "english": [
+        "be found in a large quantity"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "يوجد بكميات كبيرة",
+      "arabic_script": "يوجد بكميات كبيرة",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-eskı-nóg-",
+      "headword_simple": "digrigir-eski-nog",
+      "pos": "v.i.",
+      "english": [
+        "be able to go much (far, often)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dárıg˘dıgrıgıreskınógmununə",
+          "english": "the tortoise can't walk much."
+        },
+        {
+          "nubian": "eskınógın, bōdkáttınə",
+          "english": "it can walk, it goes at a good pace, lit....it is apt to run."
+        }
+      ],
+      "arabic_translation": "يكون قادرا على المشي كثيرا",
+      "arabic_script": "يكون قادرا على المشي كثيرا",
+      "categories": [
+        "verb",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-εttά",
+      "headword_simple": "digrigir-etta",
+      "pos": "v.t.",
+      "english": [
+        "bring much",
+        "bring many",
+        "bring often"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "يجلب الكثير",
+      "arabic_script": "يجلب الكثير",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-gεrjέ",
+      "headword_simple": "digrigir-gerje",
+      "pos": "v.t.",
+      "english": [
+        "read much",
+        "recite much"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gorángı˘dıgrıgırgεrjέranə",
+          "english": "they read (recite) the Coran a great deal."
+        }
+      ],
+      "arabic_translation": "يقرأ كثيرا",
+      "arabic_script": "يقرأ كثيرا",
+      "categories": [
+        "verb",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-gεrjērεd-āg-",
+      "headword_simple": "digrigir-gerjered-aag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having read (recited) much"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "يكون قد قرأ الكثير",
+      "arabic_script": "يكون قد قرأ الكثير",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-gεrjέ-kattı-",
+      "headword_simple": "digrigir-gerje-katti",
+      "pos": "v.p.",
+      "english": [
+        "be much read",
+        "be much recited"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "يُقرأ بكثرة",
+      "arabic_script": "يُقرأ بكثرة",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    },
+    {
+      "headword": "dıgrıgır-hőng(ı)",
+      "headword_simple": "digrigir-hoongi",
+      "pos": "v.i.",
+      "english": [
+        "bray much"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "ينهق كثيرا",
+      "arabic_script": "ينهق كثيرا",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 68
+    }
+  ]
+}

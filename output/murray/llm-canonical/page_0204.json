@@ -1,0 +1,737 @@
+{
+  "book_page_number": 156,
+  "letter_section": "Š",
+  "entries": [
+    {
+      "headword": "šilb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šilb"
+        }
+      ],
+      "english": [
+        "palm-leaf scoop for cleaning the well of a water-wheel"
+      ],
+      "variant_forms": [
+        "šilbe-dī"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian Arabic",
+          "form": "šilb",
+          "meaning": "small casting net"
+        }
+      ],
+      "arabic_translation": "مغرفة من ليف النخيل لتنظيف الساقية",
+      "arabic_script": "مغرفة ليف",
+      "ipa": "/ʃilb/",
+      "simple_roman": "shilb",
+      "categories": [
+        "tool",
+        "agriculture",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "šilbe-dī taw-ka šilbi-re. = Clean the well with the palm-leaf scoop."
+    },
+    {
+      "headword": "šili",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šili"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "šile"
+        }
+      ],
+      "english": [
+        "winter"
+      ],
+      "arabic_translation": "شتاء",
+      "arabic_script": "شتاء",
+      "ipa": "/ˈʃi.li/",
+      "simple_roman": "shili",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šili-ra bardi-re. = It is cold in winter."
+    },
+    {
+      "headword": "šillél",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šillél"
+        }
+      ],
+      "english": [
+        "beautiful"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ǧalīl",
+          "meaning": "glorious"
+        }
+      ],
+      "arabic_translation": "جميل",
+      "arabic_script": "جميل",
+      "ipa": "/ʃilˈlel/",
+      "simple_roman": "shillel",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "id šillél we. = A beautiful person."
+    },
+    {
+      "headword": "šíllíng",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šíllíng"
+        }
+      ],
+      "english": [
+        "bell"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šillíń",
+          "meaning": "to ring"
+        }
+      ],
+      "arabic_translation": "جرس",
+      "arabic_script": "جرس",
+      "ipa": "/ˈʃil.liŋ/",
+      "simple_roman": "shilling",
+      "categories": [
+        "tool",
+        "music"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šíllíng-ka jukke. = Ring the bell."
+    },
+    {
+      "headword": "šimil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šimil"
+        }
+      ],
+      "english": [
+        "horns"
+      ],
+      "variant_forms": [
+        "timil"
+      ],
+      "arabic_translation": "قرون",
+      "arabic_script": "قرون",
+      "ipa": "/ˈʃi.mil/",
+      "simple_roman": "shimil",
+      "categories": [
+        "animal",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šin",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šin"
+        }
+      ],
+      "english": [
+        "think"
+      ],
+      "arabic_translation": "يفكر",
+      "arabic_script": "فكر",
+      "ipa": "/ʃin/",
+      "simple_roman": "shin",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šin-re. = I think."
+    },
+    {
+      "headword": "šiń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šiń"
+        },
+        {
+          "dialect": "Dai",
+          "form": "sini"
+        }
+      ],
+      "english": [
+        "year"
+      ],
+      "arabic_translation": "سنة",
+      "arabic_script": "سنة",
+      "ipa": "/ʃiɲ/",
+      "simple_roman": "shiny",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šińír-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šińír-ti"
+        },
+        {
+          "dialect": "D",
+          "form": "šigír-ti"
+        }
+      ],
+      "english": [
+        "hair"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "šeguír",
+          "meaning": "hair"
+        },
+        {
+          "language": "Hamitic",
+          "form": "tagúr",
+          "meaning": "hair"
+        }
+      ],
+      "arabic_translation": "شعر",
+      "arabic_script": "شعر",
+      "ipa": "/ʃiˈɲir.ti/",
+      "simple_roman": "shinyir-ti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šińír-ti gūm-re. = Long hair."
+    },
+    {
+      "headword": "šińel",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šińel"
+        }
+      ],
+      "english": [
+        "left-handed"
+      ],
+      "arabic_translation": "أعسر",
+      "arabic_script": "أيسر",
+      "ipa": "/ʃiˈɲel/",
+      "simple_roman": "shinyel",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "oši-ńel",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šīr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "šīr"
+        },
+        {
+          "dialect": "K",
+          "form": "sīr"
+        },
+        {
+          "dialect": "KDM",
+          "form": "šīr"
+        }
+      ],
+      "english": [
+        "hair",
+        "to plait the hair",
+        "to haul in a line"
+      ],
+      "variant_forms": [
+        "šír-ē",
+        "šír-íd"
+      ],
+      "arabic_translation": "شعر / يضفر الشعر",
+      "arabic_script": "شعر / يضفر",
+      "ipa": "/ʃiːr/",
+      "simple_roman": "shiir",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šīr-íd tegg-i-re. = She is plaiting hair."
+    },
+    {
+      "headword": "širi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "širi"
+        }
+      ],
+      "english": [
+        "dirty"
+      ],
+      "arabic_translation": "وسخ",
+      "arabic_script": "قذر",
+      "ipa": "/ˈʃi.ri/",
+      "simple_roman": "shiri",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bōl širi. = A dirty dog (hyena)."
+    },
+    {
+      "headword": "širi-ń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "širi-ń"
+        }
+      ],
+      "english": [
+        "morning"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šarri",
+          "meaning": "day after tomorrow"
+        }
+      ],
+      "arabic_translation": "الصباح",
+      "arabic_script": "صباح",
+      "ipa": "/ˈʃi.riɲ/",
+      "simple_roman": "shiri-ny",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "širk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "širk"
+        }
+      ],
+      "english": [
+        "be locked"
+      ],
+      "usage_examples": [
+        "širkē-bū be locked"
+      ],
+      "arabic_translation": "يقفل",
+      "arabic_script": "مقفل",
+      "ipa": "/ʃirk/",
+      "simple_roman": "shirk",
+      "categories": [
+        "house",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic (?)",
+      "is_archaic": false
+    },
+    {
+      "headword": "širta-kofē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "širta-kofē"
+        },
+        {
+          "dialect": "K",
+          "form": "šúrti-kobē"
+        }
+      ],
+      "english": [
+        "slipknot",
+        "noose"
+      ],
+      "arabic_translation": "عقدة منزلقة",
+      "arabic_script": "عقدة",
+      "ipa": "/ʃir.ta.koˈfeː/",
+      "simple_roman": "shirta-kofee",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šišwa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šišwa"
+        }
+      ],
+      "english": [
+        "massage"
+      ],
+      "arabic_translation": "تدليك",
+      "arabic_script": "تدليك",
+      "ipa": "/ˈʃiʃ.wa/",
+      "simple_roman": "shishwa",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šō"
+        },
+        {
+          "dialect": "KD",
+          "form": "šōr"
+        },
+        {
+          "dialect": "KD",
+          "form": "sōr"
+        }
+      ],
+      "english": [
+        "writing",
+        "book"
+      ],
+      "arabic_translation": "كتاب أو كتابة",
+      "arabic_script": "كتابة / كتاب",
+      "ipa": "/ʃoː/",
+      "simple_roman": "shoo",
+      "categories": [
+        "religion",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šōalē",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šōalē"
+        },
+        {
+          "dialect": "M",
+          "form": "šōli"
+        },
+        {
+          "dialect": "M",
+          "form": "šōr"
+        }
+      ],
+      "english": [
+        "one-eyed",
+        "squinting"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥawil",
+          "meaning": "squinting"
+        }
+      ],
+      "arabic_translation": "أعور أو أحول",
+      "arabic_script": "أعور",
+      "ipa": "/ʃoː.aˈleː/",
+      "simple_roman": "shooalee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "šob",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šob"
+        },
+        {
+          "dialect": "Gulfan",
+          "form": "sap"
+        },
+        {
+          "dialect": "Koldagi",
+          "form": "sāb"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "šo"
+        }
+      ],
+      "english": [
+        "giraffe"
+      ],
+      "arabic_translation": "زرافة",
+      "arabic_script": "زرافة",
+      "ipa": "/ʃob/",
+      "simple_roman": "shob",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šōb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "šōb"
+        },
+        {
+          "dialect": "KM",
+          "form": "šōba"
+        },
+        {
+          "dialect": "KM",
+          "form": "šōbē"
+        }
+      ],
+      "english": [
+        "time",
+        "while",
+        "period"
+      ],
+      "usage_examples": [
+        "sellē šōb the middle watch",
+        "šōb-iddo long ago"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "sop",
+          "meaning": "time"
+        }
+      ],
+      "arabic_translation": "وقت أو فترة",
+      "arabic_script": "فترة",
+      "ipa": "/ʃoːb/",
+      "simple_roman": "shoob",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ali šōba dī-os-on. = Ali has been dead sometime."
+    },
+    {
+      "headword": "šogór-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šogór-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "šau-árti"
+        },
+        {
+          "dialect": "M",
+          "form": "šōr-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "sew-árti"
+        }
+      ],
+      "english": [
+        "soul",
+        "spirit",
+        "life"
+      ],
+      "cognates": [
+        {
+          "language": "Ancient Egyptian",
+          "form": "swḥ",
+          "meaning": "breath, soul"
+        }
+      ],
+      "arabic_translation": "روح أو حياة",
+      "arabic_script": "روح",
+      "ipa": "/ʃoˈɡor.ti/",
+      "simple_roman": "shogor-ti",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "root": "šog",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šōir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šōir"
+        },
+        {
+          "dialect": "M",
+          "form": "šōwir"
+        }
+      ],
+      "english": [
+        "woven basket",
+        "plate"
+      ],
+      "arabic_translation": "سلة أو طبق منسوج",
+      "arabic_script": "سلة",
+      "ipa": "/ˈʃoː.ir/",
+      "simple_roman": "shooir",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šōk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šōk"
+        },
+        {
+          "dialect": "D",
+          "form": "sōkk"
+        }
+      ],
+      "english": [
+        "pound coffee"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zak'",
+          "meaning": ""
+        }
+      ],
+      "arabic_translation": "يدق القهوة",
+      "arabic_script": "يدق البن",
+      "ipa": "/ʃoːk/",
+      "simple_roman": "shook",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šokki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šokki"
+        }
+      ],
+      "english": [
+        "necklace"
+      ],
+      "arabic_translation": "قلادة",
+      "arabic_script": "عقد",
+      "ipa": "/ˈʃok.ki/",
+      "simple_roman": "shokki",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted terms from the letter 'Š' section. Note the multiple dialectal variants for words like 'hair' (šińír-ti vs šīr) and 'soul' (šogór-ti). Several entries show connections to Kordofan Nubian dialects (Kdr, Dai)."
+}

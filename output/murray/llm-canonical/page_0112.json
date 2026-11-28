@@ -1,0 +1,610 @@
+{
+  "book_page_number": 64,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "gorj",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gorj"
+        },
+        {
+          "dialect": "M",
+          "form": "gorj"
+        },
+        {
+          "dialect": "K",
+          "form": "góŕj-u"
+        },
+        {
+          "dialect": "D",
+          "form": "góŕj-i"
+        },
+        {
+          "dialect": "M",
+          "form": "góŕj-o"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kūárš-u"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kwarše"
+        },
+        {
+          "dialect": "Mid",
+          "form": "korči"
+        }
+      ],
+      "english": [
+        "six"
+      ],
+      "variant_forms": [
+        "gorj-ínti (D.) sixth",
+        "gorj-ítti (KM) sixth"
+      ],
+      "arabic_translation": "sitta",
+      "arabic_script": "ستة",
+      "ipa": "/ˈɡɔrdʒ/",
+      "simple_roman": "gorj",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay gorj-re. = I (have) six."
+    },
+    {
+      "headword": "gorman",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gorman",
+          "plural": "gormaná-ī"
+        },
+        {
+          "dialect": "D",
+          "form": "gorban"
+        },
+        {
+          "dialect": "K",
+          "form": "gorbar"
+        }
+      ],
+      "english": [
+        "testicle"
+      ],
+      "arabic_translation": "khisya",
+      "arabic_script": "خصية",
+      "ipa": "/ˈɡɔrman/",
+      "simple_roman": "gorman",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "görti-r",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "görti-r"
+        }
+      ],
+      "english": [
+        "old",
+        "elder",
+        "sheikh"
+      ],
+      "variant_forms": [
+        "gört-ań v.i. grow old"
+      ],
+      "arabic_translation": "qadim / shaykh",
+      "arabic_script": "قديم",
+      "ipa": "/ˈɡørtir/",
+      "simple_roman": "gorti-r",
+      "categories": [
+        "house",
+        "human"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gos",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gos"
+        }
+      ],
+      "english": [
+        "beg"
+      ],
+      "variant_forms": [
+        "gos-kátti (M.) beggar",
+        "ā-gos-tōd (K.) beggar"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "godo",
+          "meaning": "Bag."
+        },
+        {
+          "language": "Central African",
+          "form": "gōdē",
+          "meaning": "Kan."
+        }
+      ],
+      "arabic_translation": "yas'al",
+      "arabic_script": "يسأل",
+      "ipa": "/ɡɔs/",
+      "simple_roman": "gos",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gös",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gös"
+        }
+      ],
+      "english": [
+        "throat",
+        "larynx",
+        "Adam's apple"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gos",
+          "meaning": "Mas."
+        },
+        {
+          "language": "Nilotic",
+          "form": "koso",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "hanjara",
+      "arabic_script": "حنجرة",
+      "ipa": "/ɡøs/",
+      "simple_roman": "gos",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gös sówi-būm. = My throat is dry."
+    },
+    {
+      "headword": "goš-e",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "goš-e"
+        }
+      ],
+      "english": [
+        "find"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "gas-a",
+          "meaning": "Bag."
+        }
+      ],
+      "arabic_translation": "yajid",
+      "arabic_script": "يجد",
+      "ipa": "/ˈɡɔʃɛ/",
+      "simple_roman": "goshe",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "göš-ko",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "göš-ko"
+        },
+        {
+          "dialect": "DM",
+          "form": "guš-ko"
+        }
+      ],
+      "english": [
+        "one-eyed"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gs half",
+          "meaning": "A.E."
+        },
+        {
+          "language": "Coptic",
+          "form": "σος",
+          "meaning": "half"
+        }
+      ],
+      "arabic_translation": "a'war",
+      "arabic_script": "أعور",
+      "ipa": "/ˈɡøʃkɔ/",
+      "simple_roman": "gosh-ko",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gotti",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gotti"
+        }
+      ],
+      "english": [
+        "large water-pot"
+      ],
+      "arabic_translation": "jarra kabira",
+      "arabic_script": "جرة كبيرة",
+      "ipa": "/ˈɡɔtti/",
+      "simple_roman": "gotti",
+      "categories": [
+        "tool",
+        "house",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gōw",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gōw"
+        },
+        {
+          "dialect": "KDM",
+          "form": "guw"
+        },
+        {
+          "dialect": "ON",
+          "form": "γορεια"
+        }
+      ],
+      "english": [
+        "spring",
+        "well"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ġubb",
+          "meaning": "deep well"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gof",
+          "meaning": "dry well (Somali)"
+        }
+      ],
+      "arabic_translation": "bi'r",
+      "arabic_script": "بئر",
+      "ipa": "/ɡoːw/",
+      "simple_roman": "goow",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gowan",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gowan"
+        },
+        {
+          "dialect": "K",
+          "form": "gawan"
+        }
+      ],
+      "english": [
+        "straightway",
+        "at once"
+      ],
+      "variant_forms": [
+        "gawan"
+      ],
+      "usage_examples": [
+        "gowan straightway, at once."
+      ],
+      "simple_roman": "gowan",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "kuwām?",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gowār",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gowār"
+        }
+      ],
+      "english": [
+        "earthenware dish",
+        "potsherd"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gebár",
+          "meaning": "Bil."
+        },
+        {
+          "language": "Semitic",
+          "form": "gabatá",
+          "meaning": "Amharic Ge'ez wooden dish"
+        }
+      ],
+      "arabic_translation": "ma'un",
+      "arabic_script": "ماعون",
+      "ipa": "/ɡɔˈwaːr/",
+      "simple_roman": "gowaar",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "darbādí-n gowār. = Hens' drinking-saucer."
+    },
+    {
+      "headword": "gōwi",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gōwi"
+        }
+      ],
+      "english": [
+        "bracelet"
+      ],
+      "variant_forms": [
+        "gōwi bojō-čī heavy bracelets",
+        "gōwi esē-čī light bracelets"
+      ],
+      "arabic_translation": "siwar",
+      "arabic_script": "سوار",
+      "ipa": "/ˈɡoːwi/",
+      "simple_roman": "goowi",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gowir",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gowir"
+        }
+      ],
+      "english": [
+        "shore-mud"
+      ],
+      "arabic_translation": "tami",
+      "arabic_script": "طمي",
+      "ipa": "/ˈɡɔwir/",
+      "simple_roman": "gowir",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gówwa",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gówwa"
+        },
+        {
+          "dialect": "KM",
+          "form": "góww-ē"
+        },
+        {
+          "dialect": "KM",
+          "form": "gaw-ē"
+        }
+      ],
+      "english": [
+        "reed",
+        "rod",
+        "fishing-rod"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "gau",
+          "meaning": "high grass (Dinka)"
+        }
+      ],
+      "arabic_translation": "qasab",
+      "arabic_script": "قصب",
+      "ipa": "/ˈɡɔwwa/",
+      "simple_roman": "gowwa",
+      "categories": [
+        "nature",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gu",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gu"
+        }
+      ],
+      "english": [
+        "house"
+      ],
+      "usage_examples": [
+        "gu šambe house"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gau",
+          "meaning": "house (Bedou)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gaf-ā",
+          "meaning": "shelter"
+        }
+      ],
+      "arabic_translation": "bayt",
+      "arabic_script": "بيت",
+      "ipa": "/ɡu/",
+      "simple_roman": "gu",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gu",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gu"
+        }
+      ],
+      "english": [
+        "stick",
+        "rod"
+      ],
+      "arabic_translation": "asa",
+      "arabic_script": "عصا",
+      "ipa": "/ɡu/",
+      "simple_roman": "gu",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-gū",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-gū"
+        },
+        {
+          "dialect": "M",
+          "form": "-gūi"
+        },
+        {
+          "dialect": "ON",
+          "form": "-γορ"
+        }
+      ],
+      "english": [
+        "plural termination"
+      ],
+      "usage_examples": [
+        "tī-gū cows.",
+        "angarē-gū bedsteads.",
+        "winji-gūi stars."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "-kā",
+          "meaning": "Qu."
+        },
+        {
+          "language": "Nilotic",
+          "form": "-ka",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "لاحقة الجمع",
+      "ipa": "/ɡuː/",
+      "simple_roman": "guu",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "The etymology note for gorj indicates it is likely a compound of güer (one) and dij (five). The entry for 'gu' across dialects represents two distinct roots: one referring to shelter/house in Mahas and another referring to a stick/rod in Dongolawi (linked to gówwa)."
+}

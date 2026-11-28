@@ -1,0 +1,758 @@
+{
+  "book_page_number": 148,
+  "letter_section": "s",
+  "entries": [
+    {
+      "headword": "si",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "si"
+        },
+        {
+          "dialect": "M",
+          "form": "hi"
+        }
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "variant_forms": [
+        "sī-r",
+        "siddo",
+        "siddotōn",
+        "sik-kir",
+        "sittāki"
+      ],
+      "cognates": [],
+      "arabic_translation": "أداة استفهام",
+      "arabic_script": "أداة استفهام",
+      "ipa": "/si/",
+      "simple_roman": "si",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sī-r ir tēre? = Where are you going?"
+    },
+    {
+      "headword": "sī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "sī"
+        }
+      ],
+      "english": [
+        "darkness"
+      ],
+      "cognates": [],
+      "arabic_translation": "ظلام",
+      "arabic_script": "ظلام",
+      "ipa": "/siː/",
+      "simple_roman": "sii",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sī dōl-on. = It is very dark."
+    },
+    {
+      "headword": "sī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sī"
+        }
+      ],
+      "english": [
+        "dung",
+        "filth"
+      ],
+      "variant_forms": [
+        "sīy-atti",
+        "sī-el",
+        "sī-n kīd",
+        "sī-č",
+        "sī-g"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "sin'i",
+          "meaning": "latrine"
+        }
+      ],
+      "arabic_translation": "روث",
+      "arabic_script": "روث",
+      "ipa": "/siː/",
+      "simple_roman": "sii",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sīy-atti! = Filthy!"
+    },
+    {
+      "headword": "siāl-siāl",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "siāl-siāl"
+        }
+      ],
+      "english": [
+        "striped"
+      ],
+      "cognates": [],
+      "arabic_translation": "مخطط",
+      "arabic_script": "مخطط",
+      "ipa": "/siˈaːl.siˈaːl/",
+      "simple_roman": "siaal-siaal",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "siāl-siāl kā-n dōl-on. = The striped house is big."
+    },
+    {
+      "headword": "sīb",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sīb"
+        },
+        {
+          "dialect": "M",
+          "form": "sīw"
+        }
+      ],
+      "english": [
+        "be benumbed"
+      ],
+      "usage_examples": [
+        "an ósi sīb-būm my leg is asleep."
+      ],
+      "cognates": [],
+      "arabic_translation": "تخدر",
+      "arabic_script": "خدر",
+      "ipa": "/siːb/",
+      "simple_roman": "siib",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "an ósi sīb-būm. = My leg is asleep."
+    },
+    {
+      "headword": "siba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "siba"
+        },
+        {
+          "dialect": "KDM",
+          "form": "sibé"
+        }
+      ],
+      "english": [
+        "mud",
+        "liquid filth"
+      ],
+      "variant_forms": [
+        "sibē-jōndo"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sibá",
+          "meaning": "mud"
+        }
+      ],
+      "arabic_translation": "طين",
+      "arabic_script": "طين",
+      "ipa": "/ˈsi.ba/",
+      "simple_roman": "siba",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "siba wēn-ir kōn. = There is mud in the field."
+    },
+    {
+      "headword": "siballa",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "siballa"
+        }
+      ],
+      "english": [
+        "on account of",
+        "for"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sabab",
+          "meaning": "cause"
+        }
+      ],
+      "arabic_translation": "بسبب",
+      "arabic_script": "بسبب",
+      "ipa": "/siˈbal.la/",
+      "simple_roman": "siballa",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "sibab",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ter siballa tōre. = He came on account of him."
+    },
+    {
+      "headword": "sibel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sibel"
+        }
+      ],
+      "english": [
+        "lime"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zibl",
+          "meaning": "manure"
+        }
+      ],
+      "arabic_translation": "جير",
+      "arabic_script": "كلس",
+      "ipa": "/siˈbel/",
+      "simple_roman": "sibel",
+      "categories": [
+        "nature",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "sibel ka-r dāre. = There is lime on the wall."
+    },
+    {
+      "headword": "síbir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "síbir"
+        },
+        {
+          "dialect": "M",
+          "form": "šíbir"
+        }
+      ],
+      "english": [
+        "feather"
+      ],
+      "cognates": [],
+      "arabic_translation": "ريشة",
+      "arabic_script": "ريشة",
+      "ipa": "/ˈsi.bir/",
+      "simple_roman": "sibir",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kaw-n síbir dōle. = The bird's feather is big."
+    },
+    {
+      "headword": "sibsib-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sibsib-ē"
+        }
+      ],
+      "english": [
+        "butterfly"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zabzaba-t",
+          "meaning": "vibrating thing"
+        }
+      ],
+      "arabic_translation": "فراشة",
+      "arabic_script": "فراشة",
+      "ipa": "/ˈsib.siˈbeː/",
+      "simple_roman": "sibsib-ee",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sibsibē ur-r kir-re. = The butterfly is flying."
+    },
+    {
+      "headword": "sīd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sīd"
+        },
+        {
+          "dialect": "KD",
+          "form": "sīd-ē"
+        }
+      ],
+      "english": [
+        "increase"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zīd",
+          "meaning": "increase"
+        }
+      ],
+      "arabic_translation": "يزداد",
+      "arabic_script": "زاد",
+      "ipa": "/siːd/",
+      "simple_roman": "siid",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "esi sīd-ēl. = The river is rising (increasing)."
+    },
+    {
+      "headword": "sīd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "sīd"
+        }
+      ],
+      "english": [
+        "be angry with",
+        "detest"
+      ],
+      "variant_forms": [
+        "sīne-kir"
+      ],
+      "cognates": [],
+      "arabic_translation": "يغضب من",
+      "arabic_script": "غضب",
+      "ipa": "/siːd/",
+      "simple_roman": "siid",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai ik sīde. = I am angry with you."
+    },
+    {
+      "headword": "siffi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "siffi"
+        }
+      ],
+      "english": [
+        "nations",
+        "Gentiles"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "sb'i",
+          "meaning": "rebel/enemy"
+        }
+      ],
+      "arabic_translation": "أمم",
+      "arabic_script": "أمم",
+      "ipa": "/ˈsif.fi/",
+      "simple_roman": "siffi",
+      "categories": [
+        "society"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "siffi gūl-lo. = Among the nations."
+    },
+    {
+      "headword": "sīga",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "sīga"
+        }
+      ],
+      "english": [
+        "ornaments",
+        "trinkets"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṣīḡat",
+          "meaning": "formula/jewelry type"
+        }
+      ],
+      "arabic_translation": "حلي",
+      "arabic_script": "صيغة",
+      "ipa": "/ˈsiː.ga/",
+      "simple_roman": "siiga",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "sīga dōle. = The jewelry is beautiful."
+    },
+    {
+      "headword": "sigō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "sigō"
+        },
+        {
+          "dialect": "D",
+          "form": "sigēri"
+        }
+      ],
+      "english": [
+        "musical instrument"
+      ],
+      "cognates": [],
+      "arabic_translation": "آلة موسيقية",
+      "arabic_script": "آلة موسيقية",
+      "ipa": "/siˈgoː/",
+      "simple_roman": "sigo",
+      "categories": [
+        "music"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter sigō kaš-re. = He plays the instrument."
+    },
+    {
+      "headword": "sígir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sígir"
+        },
+        {
+          "dialect": "M",
+          "form": "síggir"
+        }
+      ],
+      "english": [
+        "ship"
+      ],
+      "variant_forms": [
+        "sígri-n sāri",
+        "sígri-n áli"
+      ],
+      "cognates": [],
+      "arabic_translation": "سفينة",
+      "arabic_script": "سفينة",
+      "ipa": "/ˈsi.gir/",
+      "simple_roman": "sigir",
+      "categories": [
+        "water",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sígir aman-ir tēre. = The ship goes on the water."
+    },
+    {
+      "headword": "sīj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sīj"
+        },
+        {
+          "dialect": "D",
+          "form": "sīj"
+        }
+      ],
+      "english": [
+        "stink"
+      ],
+      "cognates": [],
+      "arabic_translation": "ينتن",
+      "arabic_script": "أنتن",
+      "ipa": "/siːdʒ/",
+      "simple_roman": "siij",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "sī",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in sī sīje. = This dung stinks."
+    },
+    {
+      "headword": "sik",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sik"
+        },
+        {
+          "dialect": "KD",
+          "form": "suk"
+        }
+      ],
+      "english": [
+        "snuff",
+        "chew tobacco"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "sínḳan",
+          "meaning": "snuff"
+        }
+      ],
+      "arabic_translation": "يتعاطى التبغ",
+      "arabic_script": "تعاطى السعوط",
+      "ipa": "/sik/",
+      "simple_roman": "sik",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter tabba sik-re. = He chews tobacco."
+    },
+    {
+      "headword": "sīl",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sīl"
+        },
+        {
+          "dialect": "K",
+          "form": "sīr"
+        }
+      ],
+      "english": [
+        "leak"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sīl",
+          "meaning": "flow"
+        }
+      ],
+      "arabic_translation": "يسيل",
+      "arabic_script": "سال",
+      "ipa": "/siːl/",
+      "simple_roman": "siil",
+      "categories": [
+        "water",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "aman sī-r-re. = The water is leaking."
+    },
+    {
+      "headword": "silam",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "silam"
+        },
+        {
+          "dialect": "M",
+          "form": "selam"
+        }
+      ],
+      "english": [
+        "dish",
+        "platter"
+      ],
+      "cognates": [],
+      "arabic_translation": "طبق",
+      "arabic_script": "صحن",
+      "ipa": "/siˈlam/",
+      "simple_roman": "silam",
+      "categories": [
+        "house",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "silam-na kā-ya. = Put it in the dish."
+    },
+    {
+      "headword": "sil-dū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "sil-dū"
+        }
+      ],
+      "english": [
+        "earth"
+      ],
+      "variant_forms": [
+        "sildē-n ose"
+      ],
+      "cognates": [],
+      "arabic_translation": "تربة",
+      "arabic_script": "أرض",
+      "ipa": "/silˈduː/",
+      "simple_roman": "sil-duu",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sil-dū dōl-on. = The earth is large."
+    },
+    {
+      "headword": "silel",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "silel"
+        }
+      ],
+      "english": [
+        "bless",
+        "pray"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "schl",
+          "meaning": "pray"
+        },
+        {
+          "language": "Arabic",
+          "form": "ṣally",
+          "meaning": "pray"
+        }
+      ],
+      "arabic_translation": "يبارك",
+      "arabic_script": "صلى",
+      "ipa": "/siˈlel/",
+      "simple_roman": "silel",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ter-ga silele. = Bless him."
+    },
+    {
+      "headword": "sīll",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "sīll"
+        }
+      ],
+      "english": [
+        "sift corn by throwing it into the air"
+      ],
+      "variant_forms": [
+        "sīl-ti",
+        "sítti"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṣall",
+          "meaning": "purify"
+        }
+      ],
+      "arabic_translation": "يغربل القمح",
+      "arabic_script": "غربل",
+      "ipa": "/siːlː/",
+      "simple_roman": "siill",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "mare sīll-e. = Sift the corn."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 148 covering the 'si-' section. Noted variants for 'si' interrogative particle and the agricultural term 'sīll'. Some entries are Old Nubian (ON) or Kordofan (Kdr) specific."
+}

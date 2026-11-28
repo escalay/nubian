@@ -1,0 +1,885 @@
+{
+  "page_number": 62,
+  "total_entries": 32,
+  "entries": [
+    {
+      "headword": "†dabbús˘",
+      "headword_simple": "dabbus",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c"
+      ],
+      "english": [
+        "pin"
+      ],
+      "object_form": "-úsk(ı)˘, -ki⊓",
+      "plural_form": "-úsı˘",
+      "etymology": "[< دبوس Ar. id.]",
+      "arabic_translation": "دبوس",
+      "arabic_script": "دبوس",
+      "categories": [
+        "household objects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 62
+    },
+    {
+      "headword": "-dabíss(ı)˘",
+      "headword_simple": "dabissi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2622",
+        "2629a"
+      ],
+      "english": [
+        "cousin",
+        "father's brother's son",
+        "father's brother's daughter"
+      ],
+      "object_form": "-sıg˘",
+      "plural_form": "-sınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "andabíss(ı)˘",
+          "english": "my father’s brother’s child"
+        },
+        {
+          "nubian": "ındabíss(ı)˘",
+          "english": "your father’s brother’s child"
+        },
+        {
+          "nubian": "tındabíss(ı)˘",
+          "english": "his (her) father’s brother’s child"
+        },
+        {
+          "nubian": "antındabíss(ı)˘",
+          "english": "our father’s brother’s child"
+        },
+        {
+          "nubian": "ıntındabíss(ı)˘",
+          "english": "your (pl.) father’s brother’s child"
+        },
+        {
+          "nubian": "tıntındabíss(ı)˘",
+          "english": "their father’s brother’s child"
+        }
+      ],
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 62
+    },
+    {
+      "headword": "dábja˘",
+      "headword_simple": "dabja",
+      "pos": "n.",
+      "english": [
+        "leathern bag (esp. to carry grain)"
+      ],
+      "object_form": "-jag˘",
+      "plural_form": "-janč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "máron˘dábja˘",
+          "english": "the bag of (for) sorghum"
+        },
+        {
+          "nubian": "íllen˘dábja˘",
+          "english": "the bag of (for) wheat"
+        },
+        {
+          "nubian": "símsım˘dábja˘ (-m˘d- < -mn˘d- §817)",
+          "english": "the bag of (for) sesame"
+        }
+      ],
+      "etymology": "[< Sudan Ar. ضبية id.]",
+      "arabic_translation": "ضبية",
+      "arabic_script": "ضبية",
+      "categories": [
+        "containers",
+        "household objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 62
+    },
+    {
+      "headword": "dádd(ı)˘ and dád(ı)˘",
+      "headword_simple": "daddi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c"
+      ],
+      "english": [
+        "pan",
+        "dish",
+        "bowl or similar vessel"
+      ],
+      "object_form": "-dıg˘",
+      "plural_form": "-dınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "úmbun˘dád(ı)˘",
+          "english": "salt-bowl, of pottery, about a foot in diameter, stands on a stool in the kitchen"
+        },
+        {
+          "nubian": "†ubúrtın˘dád(ı)˘",
+          "english": "ash-tray (not native)"
+        }
+      ],
+      "etymology": "[RSN, §129, SMN, p. 451]",
+      "categories": [
+        "containers",
+        "household objects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 62
+    },
+    {
+      "headword": "dáftar˘",
+      "headword_simple": "daftar",
+      "pos": "n.",
+      "english": [
+        "note-book"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dáftar˘",
+          "english": "dáftár˘"
+        }
+      ],
+      "categories": [
+        "stationery"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 62
+    },
+    {
+      "headword": "dagíga˘",
+      "headword_simple": "dagiga",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696c"
+      ],
+      "english": [
+        "minute"
+      ],
+      "object_form": "-gag˘",
+      "plural_form": "-ganč(ı)˘",
+      "etymology": "[< دقيقة id.]",
+      "arabic_translation": "دقيقة",
+      "arabic_script": "دقيقة",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 62
+    },
+    {
+      "headword": "dáğı˘",
+      "headword_simple": "dagi",
+      "pos": "v.i.",
+      "english": [
+        "walk about",
+        "walk to and fro",
+        "ramble",
+        "roam",
+        "wander"
+      ],
+      "verb_forms": {
+        "present": "aȋ˘dáğırı⊓; perf. aȋ˘dáğıgorı⊓ (N. -ıko-, -ıho-). imperat. dáğı!"
+      },
+      "etymology": "[< -dá- be going along + -ğ iterative §2887]",
+      "categories": [
+        "movement",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 62
+    },
+    {
+      "headword": "dáğεt-tá",
+      "headword_simple": "daget-ta",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4169ff."
+      ],
+      "english": [
+        "come (back) after walking about, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "aȋ˘dáğεttágorı⊓",
+          "english": "I (have) arrived after wandering about"
+        }
+      ],
+      "categories": [
+        "movement",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 62
+    },
+    {
+      "headword": "dáğı-",
+      "headword_simple": "dagi",
+      "pos": "v.i.",
+      "english": [
+        "be present",
+        "be at hand",
+        "exist",
+        "be"
+      ],
+      "verb_forms": {
+        "present": "aȋ˘dáğırı⊓; perf. aȋ˘dáğıgorı⊓ (N. -ıko-, -ıho-)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "X. éssı˘dáná?",
+          "english": "is there (any) water?"
+        },
+        {
+          "nubian": "Y. éssı˘dáğıñ⊓",
+          "english": "yes, there is, lit. water is present."
+        },
+        {
+          "nubian": "kál˘dáğımunun⊓",
+          "english": "there’s no food (bread)."
+        },
+        {
+          "nubian": "íngon˘dáğıñ⊓",
+          "english": "that, too, exists."
+        }
+      ],
+      "etymology": "[< -dá- be present + -ğ §2887]",
+      "categories": [
+        "existence",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 62
+    },
+    {
+      "headword": "dáhal˘",
+      "headword_simple": "dahal",
+      "pos": "n., adj.",
+      "grammar_refs": [
+        "§4717"
+      ],
+      "english": [
+        "evil spirit possessing a person or object",
+        "madness",
+        "mad person or animal",
+        "mad"
+      ],
+      "object_form": "dahálg(ı)˘, -gi⊓",
+      "plural_form": "dáhalı˘",
+      "etymology": "[< διαβολ- of διάβολος, ON. διαβολοc, §2393]",
+      "categories": [
+        "spirituality",
+        "conditions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 62
+    },
+    {
+      "headword": "dahál",
+      "headword_simple": "dahal",
+      "grammar_refs": [
+        "§4672"
+      ],
+      "english": [
+        "mad person",
+        "mad animal",
+        "mad"
+      ],
+      "verb_forms": {
+        "present": "dahálkon (kón, kón)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ter˘dahálgı˘kón",
+          "english": "(s)he (it) is mad (δαιμόνιον ἔχει Luke vii. 33)."
+        },
+        {
+          "nubian": "dahálgı˘kóran and dahál˘kóran",
+          "english": "they are mad."
+        },
+        {
+          "nubian": "ín˘dáhalun",
+          "english": "this (that) is a mad person (animal) (this one is mad)."
+        },
+        {
+          "nubian": "én˘dáhál-lēn˘nálkori",
+          "english": "I saw (have seen) a madwoman."
+        },
+        {
+          "nubian": "wél˘dahál-lēb˘bégoran",
+          "english": "they (have) killed a mad dog."
+        }
+      ],
+      "arabic_translation": "مجنون",
+      "categories": [
+        "mental health",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 62
+    },
+    {
+      "headword": "dáhal-an-",
+      "headword_simple": "dahalan",
+      "pos": "v.i.",
+      "english": [
+        "go mad"
+      ],
+      "verb_forms": {
+        "perfect": "dáhalankó"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dáhalankó",
+          "english": "(s)he (it) went (has gone) mad."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 62
+    },
+    {
+      "headword": "dahalan-ε-dól-",
+      "headword_simple": "dahalan-e-dol",
+      "pos": "v.i.",
+      "english": [
+        "be about to go mad"
+      ],
+      "verb_forms": {
+        "present": "dahalanεdólın"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dahalanεdólın",
+          "english": "(s)he (it) will very soon go mad."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "future/aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 62
+    },
+    {
+      "headword": "dahál-kō-",
+      "headword_simple": "dahal-ko",
+      "pos": "v.i.",
+      "english": [
+        "be mad",
+        "madperson"
+      ],
+      "verb_forms": {
+        "present": "dahálkon (-kón, -álkó, -ko), dahálkōran (pl.)"
+      },
+      "categories": [
+        "verbs",
+        "mental health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 62
+    },
+    {
+      "headword": "dalál",
+      "headword_simple": "dalal",
+      "pos": "n.",
+      "english": [
+        "wattle (of cock)"
+      ],
+      "object_form": "-álg(ı)˘, -gi˘",
+      "plural_form": "-ālı˘",
+      "verb_forms": {
+        "participle": "dahálkōl (dahalkόl)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kuglúŋ˘dalál",
+          "english": "cock’s wattle(s)."
+        }
+      ],
+      "arabic_translation": "دلاية الديك",
+      "arabic_script": "دَلَال",
+      "categories": [
+        "anatomy",
+        "animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 62
+    },
+    {
+      "headword": "dǎllā-",
+      "headword_simple": "dalla",
+      "grammar_refs": [
+        "§578"
+      ],
+      "english": [
+        "be present",
+        "existing"
+      ],
+      "verb_forms": {
+        "present": "dá- be present"
+      },
+      "usage_examples": [
+        {
+          "nubian": "én˘dahalkól-lēn˘nálkori",
+          "english": "I saw (have seen) a madwoman."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 62
+    },
+    {
+      "headword": "dálu",
+      "headword_simple": "dalu",
+      "pos": "n.",
+      "english": [
+        "bucket of skin",
+        "final channel in a water-wheel receiving water from a smaller trough"
+      ],
+      "object_form": "dálug˘",
+      "plural_form": "dalúnč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "éssıg˘gówırtōn˘dálugεs˘sókkεran",
+          "english": "they lift water from the well by means of a bucket."
+        }
+      ],
+      "arabic_translation": "دلو",
+      "arabic_script": "دَلُو",
+      "categories": [
+        "tools",
+        "water management",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 62
+    },
+    {
+      "headword": "dámbo",
+      "headword_simple": "dambo",
+      "pos": "n.",
+      "english": [
+        "village on the left bank of the Nile, about three miles above Hándag"
+      ],
+      "object_form": "-bog˘",
+      "usage_examples": [],
+      "categories": [
+        "geography",
+        "placenames"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 62
+    },
+    {
+      "headword": "-dān˘",
+      "headword_simple": "dan",
+      "pos": "postposition",
+      "english": [
+        "both... and"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álı-dān˘εsmán-dān˘nókkoran",
+          "english": "Ali and Othman went (have gone)."
+        },
+        {
+          "nubian": "ánda˘árgo˘dān˘úrdı˘dām˘bárrεr",
+          "english": "my (our) home is between Argo and El-Ordi."
+        },
+        {
+          "nubian": "kám-dān˘hánu-dāw˘wél-dān˘dabóskoran",
+          "english": "the camel, donkey and dog have disappeared."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "conjunctions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 62
+    },
+    {
+      "headword": "dáp!",
+      "headword_simple": "dap",
+      "pos": "imperat.",
+      "english": [
+        "disappear"
+      ],
+      "verb_forms": {
+        "imperative": "dáp!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dáp!",
+          "english": "disappear!"
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "dár",
+      "headword_simple": "dar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 5858-60"
+      ],
+      "english": [
+        "(inhabited) district",
+        "(inhabited) country"
+      ],
+      "object_form": "dárk(ı)˘, -kı˘",
+      "plural_form": "dárı˘",
+      "usage_examples": [
+        {
+          "nubian": "árabın˘dárró˘",
+          "english": "(s)he (it) is (they are) in the Arabs' country"
+        }
+      ],
+      "etymology": "[< دار dwelling-place]",
+      "arabic_translation": "ديار / دار",
+      "arabic_script": "دار",
+      "categories": [
+        "geography",
+        "settlement"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "dára˘",
+      "headword_simple": "dara",
+      "pos": "n.",
+      "english": [
+        "screen",
+        "shelter",
+        "esp. that erected, against the wind, round the trough (sáblo˘) of the water-wheel (kóle˘)"
+      ],
+      "object_form": "dárag˘",
+      "plural_form": "daránč(ı)˘",
+      "etymology": "[cp. دروة id. (§ 1339), درء projecting part § 2411]",
+      "arabic_script": "دروة / درء",
+      "categories": [
+        "architecture",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "dárıb˘",
+      "headword_simple": "darib",
+      "pos": "n.",
+      "english": [
+        "path",
+        "road"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dárıb˘",
+          "english": "path, road"
+        }
+      ],
+      "categories": [
+        "transportation"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "dárıg",
+      "headword_simple": "darig",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696d",
+        "§ 1122",
+        "§§ 6085",
+        "§ 652"
+      ],
+      "english": [
+        "freshwater turtle",
+        "terrestrial turtle",
+        "tortoise"
+      ],
+      "object_form": "darígk(ı)˘, -íkk(ı)˘, -kı˘",
+      "plural_form": "dárıgı˘",
+      "usage_examples": [
+        {
+          "nubian": "dárıg˘úrun˘túgon˘hálagond˘élkattın˘",
+          "english": "the turtle is found both in the river and in the desert"
+        },
+        {
+          "nubian": "ám˘béledır˘dárın˘kúsu˘kálkattın˘",
+          "english": "in my (our) country the flesh of the turtle is eaten"
+        },
+        {
+          "nubian": "túššı˘dárıg˘",
+          "english": "a shrub, Bergia suffruticosa, Fenzl."
+        }
+      ],
+      "etymology": "[cp. Sudan Ar. دريقة dim. of درقة id.; shield]",
+      "arabic_script": "دريقة / درقة",
+      "categories": [
+        "animals",
+        "reptiles"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "darín-d(ı)˘",
+      "headword_simple": "darindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the turtle"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "darímd(ı)˘",
+      "headword_simple": "darimdi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the path"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "dárr(ı)",
+      "headword_simple": "darri",
+      "pos": "v.i.",
+      "english": [
+        "ascend",
+        "go or come up",
+        "climb"
+      ],
+      "verb_forms": {
+        "present": "aı˘dárrırı˘, εr˘dárrın˘ (-rı̃˘, -rı́˘/); N. -ıko-, -ıho- ) / perf. aı˘dárrıgorı˘ / imperat. dárrı!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "sáp˘tarabézar˘dárrın˘",
+          "english": "the cat gets up on to the table"
+        },
+        {
+          "nubian": "mán˘ǧébεln˘dógor˘dárrıgoru˘",
+          "english": "we (you pl.) (have) climbed on to the top of that mountain"
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "dárrar˘",
+      "headword_simple": "darrar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200 ff.",
+        "§§ 2256 ff."
+      ],
+      "english": [
+        "ascent"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "darríd˘",
+          "english": "ascent"
+        }
+      ],
+      "categories": [
+        "noun"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "darr-ām-mér-",
+      "headword_simple": "darrammer",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 601",
+        "§ 4198",
+        "§ 5582"
+      ],
+      "english": [
+        "be engaged in cutting after ascending",
+        "continually cut after ascending"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ǧówwır˘darrāmmérkoran˘",
+          "english": "they used after climbing the trees to cut them"
+        },
+        {
+          "nubian": "ǧówwır˘dárrıg˘āmmérkoran˘",
+          "english": "they used after climbing the trees to cut them"
+        }
+      ],
+      "categories": [
+        "verb",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "dárr-an",
+      "headword_simple": "darran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff."
+      ],
+      "english": [
+        "tell to ascend",
+        "let ascend"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "dárrı-bǔ-",
+      "headword_simple": "darribu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931α"
+      ],
+      "english": [
+        "be in an ascending state or condition",
+        "be on the way up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "béntır˘dárrıbūn˘",
+          "english": "he is on his way up the date-palm"
+        }
+      ],
+      "categories": [
+        "status",
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 62
+    },
+    {
+      "headword": "darrır-εg-ā́g-",
+      "headword_simple": "darrir-eg-aag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 4071 ff."
+      ],
+      "english": [
+        "climb up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "darrır-εg-ā́g-",
+          "english": "v.i. = darredól-"
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 62
+    }
+  ]
+}

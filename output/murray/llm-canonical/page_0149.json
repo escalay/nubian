@@ -1,0 +1,542 @@
+{
+  "book_page_number": 101,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kittani",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kittani"
+        }
+      ],
+      "english": [
+        "beetles",
+        "spiders"
+      ],
+      "variant_forms": [
+        "kittani-čī"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kitān",
+          "meaning": "bug"
+        }
+      ],
+      "arabic_translation": "khunāfis",
+      "arabic_script": "خنافس",
+      "ipa": "/ˈkit.ta.ni/",
+      "simple_roman": "kittani",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kittani-čī gā-n-ir. = There are beetles in the house."
+    },
+    {
+      "headword": "kitte",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kitte"
+        }
+      ],
+      "english": [
+        "simply",
+        "plainly",
+        "without reason"
+      ],
+      "variant_forms": [
+        "kitte-n"
+      ],
+      "arabic_translation": "bibasāṭah",
+      "arabic_script": "ببساطة",
+      "ipa": "/ˈkit.te/",
+      "simple_roman": "kitte",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter kitte-n gousi. = He said it without reason."
+    },
+    {
+      "headword": "kitt-ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kitt-ō"
+        }
+      ],
+      "english": [
+        "grass"
+      ],
+      "arabic_translation": "‘ushb",
+      "arabic_script": "عشب",
+      "ipa": "/ˈkit.toː/",
+      "simple_roman": "kittoo",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kitt-ō kōl-ir bu-n. = The grass is in the field."
+    },
+    {
+      "headword": "kitti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kitti"
+        }
+      ],
+      "english": [
+        "clothes"
+      ],
+      "arabic_translation": "malābis",
+      "arabic_script": "ملابس",
+      "ipa": "/ˈkit.ti/",
+      "simple_roman": "kitti",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "root": "kid",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kīy",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kīy"
+        },
+        {
+          "dialect": "KM",
+          "form": "kīye"
+        },
+        {
+          "dialect": "D",
+          "form": "kiyo"
+        }
+      ],
+      "english": [
+        "lift water with a shaduf"
+      ],
+      "variant_forms": [
+        "kīye",
+        "kiyo"
+      ],
+      "arabic_translation": "yarfa‘ al-mā’ bi-al-shādūf",
+      "arabic_script": "يرفع الماء بالشادوف",
+      "ipa": "/ˈkiːj/",
+      "simple_roman": "kiiy",
+      "categories": [
+        "agriculture",
+        "water",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kīye-r aman dīb-ir. = Lift the water to the farm."
+    },
+    {
+      "headword": "kīy",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kīy"
+        }
+      ],
+      "english": [
+        "take hold of",
+        "govern",
+        "direct",
+        "guide"
+      ],
+      "variant_forms": [
+        "ā-kīy-el",
+        "kīye-tir",
+        "kīy-ejjū",
+        "kīy-ettār"
+      ],
+      "usage_examples": [
+        "ā-kīy-el governor",
+        "kīye-tir betray, hand over to",
+        "kīy-ejjū guide away",
+        "kīy-ettār guide to"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "geï",
+          "meaning": "make use of"
+        },
+        {
+          "language": "Somali",
+          "form": "gei",
+          "meaning": "take to, lead"
+        }
+      ],
+      "arabic_translation": "yurshid",
+      "arabic_script": "يرشد",
+      "ipa": "/ˈkiːj/",
+      "simple_roman": "kiiy",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter dúgur-ki ī-rtōn kīy-ed. = taking hold of the blind man by the hand."
+    },
+    {
+      "headword": "kizb-ī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kizb-ī"
+        }
+      ],
+      "english": [
+        "brazen vessels"
+      ],
+      "arabic_translation": "aw‘iyah nuḥāsiyyah",
+      "arabic_script": "أوعية نحاسية",
+      "ipa": "/ˈkiz.bi/",
+      "simple_roman": "kizbi",
+      "categories": [
+        "religion",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "root": "kīsib",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kō",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kō"
+        },
+        {
+          "dialect": "M",
+          "form": "kun"
+        },
+        {
+          "dialect": "ON",
+          "form": "RO"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kual"
+        }
+      ],
+      "english": [
+        "have",
+        "own",
+        "possess"
+      ],
+      "variant_forms": [
+        "kōi",
+        "kōl",
+        "-ko"
+      ],
+      "usage_examples": [
+        "ai tōg-kōri I have broken",
+        "ámbū-kōl having dom-palms"
+      ],
+      "arabic_translation": "yamlik",
+      "arabic_script": "يملك",
+      "ipa": "/ˈkoː/",
+      "simple_roman": "koo",
+      "categories": [
+        "grammar",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ar imbāb dogō-r dúgu kō-run-gi, dēčirōsu! = give us the money we are owed by your father!"
+    },
+    {
+      "headword": "kō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kō"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kua"
+        }
+      ],
+      "english": [
+        "lion"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kor",
+          "meaning": "lion"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kwaru",
+          "meaning": "leopard"
+        }
+      ],
+      "arabic_translation": "asad",
+      "arabic_script": "أسد",
+      "ipa": "/ˈkoː/",
+      "simple_roman": "koo",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kō bel-ir bu-n. = The lion is in the mountain."
+    },
+    {
+      "headword": "kō",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kō"
+        },
+        {
+          "dialect": "KD",
+          "form": "kō-l"
+        },
+        {
+          "dialect": "KD",
+          "form": "kō-tōd"
+        }
+      ],
+      "english": [
+        "alone"
+      ],
+      "variant_forms": [
+        "kōi",
+        "kō-l",
+        "kō-tōd"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "keli",
+          "meaning": "alone"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gele-ń",
+          "meaning": "alone"
+        }
+      ],
+      "arabic_translation": "waḥdahu",
+      "arabic_script": "وحده",
+      "ipa": "/ˈkoː/",
+      "simple_roman": "koo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kōal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kōal"
+        }
+      ],
+      "english": [
+        "beginning",
+        "commencement"
+      ],
+      "variant_forms": [
+        "koyal"
+      ],
+      "arabic_translation": "bidāyah",
+      "arabic_script": "بداية",
+      "ipa": "/ˈkoː.al/",
+      "simple_roman": "kooal",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kob",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kob"
+        },
+        {
+          "dialect": "M",
+          "form": "kof"
+        }
+      ],
+      "english": [
+        "cost",
+        "be worth"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kufa",
+          "meaning": "be rich"
+        },
+        {
+          "language": "Arabic",
+          "form": "kafy",
+          "meaning": "sufficiency"
+        }
+      ],
+      "arabic_translation": "yukallif",
+      "arabic_script": "يكلف",
+      "ipa": "/kob/",
+      "simple_roman": "kob",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in dúgu kobin-ā in tī? = will this money buy this cow?"
+    },
+    {
+      "headword": "kōb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kōb"
+        },
+        {
+          "dialect": "M",
+          "form": "kōf"
+        }
+      ],
+      "english": [
+        "shut",
+        "close"
+      ],
+      "variant_forms": [
+        "kōbe-di",
+        "kōbi-ndi",
+        "kōb-id",
+        "kōb-ō"
+      ],
+      "usage_examples": [
+        "kōbe-di cork, stopper",
+        "kōb-id bolt, bar, door",
+        "kōb-ō finishing move in the game of hilli"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kofa",
+          "meaning": "door"
+        },
+        {
+          "language": "Hamitic",
+          "form": "koba",
+          "meaning": "to patch"
+        }
+      ],
+      "arabic_translation": "yughliq",
+      "arabic_script": "يغلق",
+      "ipa": "/koːb/",
+      "simple_roman": "koob",
+      "categories": [
+        "action",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gusē-g’ kōb-u! = shut the corn-bin!"
+    },
+    {
+      "headword": "koban",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "koban"
+        },
+        {
+          "dialect": "DM",
+          "form": "komán"
+        },
+        {
+          "dialect": "Dai",
+          "form": "koba-ń"
+        }
+      ],
+      "english": [
+        "shirt"
+      ],
+      "variant_forms": [
+        "komán",
+        "koba-ń",
+        "šeban-auwi"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "gaban",
+          "meaning": "garment"
+        },
+        {
+          "language": "Nilotic",
+          "form": "oban",
+          "meaning": "garment"
+        }
+      ],
+      "arabic_translation": "qamīṣ",
+      "arabic_script": "قميص",
+      "ipa": "/ˈko.ban/",
+      "simple_roman": "koban",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "koban fóg-ir dōu. = The shirt is on the chair."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 101. Note that 'kō' appears as three distinct entries in Murray: a verb (possess), a noun (lion), and an adjective (alone). The verb 'kīy' also appears twice with distinct meanings: a technical agricultural term and a general verb for guiding/taking hold."
+}

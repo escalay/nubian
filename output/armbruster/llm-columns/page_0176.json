@@ -1,0 +1,792 @@
+{
+  "page_number": 176,
+  "total_entries": 30,
+  "entries": [
+    {
+      "headword": "oččı-gūšš(ı)",
+      "headword_simple": "oččı-gušš(ı)",
+      "pos": "v.t./v.i.",
+      "english": [
+        "break by dragging",
+        "break (get broken) by dragging"
+      ],
+      "verb_forms": {
+        "present": "oččı-gūšš-ı-..."
+      },
+      "usage_examples": [
+        {
+          "nubian": "kúpk˘oččıgūššıgoran",
+          "english": "by dragging the boat they broke (have broken) it."
+        },
+        {
+          "nubian": "kúb˘oččıgūššıgó",
+          "english": "the boat (has) dragged (i.e. scraped the bottom) and broke(n) (i.e. started a leak)."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 176
+    },
+    {
+      "headword": "óččı-kattı-",
+      "headword_simple": "očči-kattı",
+      "pos": "v.p.",
+      "english": [
+        "be dragged"
+      ],
+      "verb_forms": {
+        "present": "óččıkattın"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ír˘óččıkattın",
+          "english": "the rope is dragged."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 176
+    },
+    {
+      "headword": "-od˘",
+      "headword_simple": "od",
+      "pos": "n.",
+      "english": [
+        "father-in-law",
+        "brother-in-law"
+      ],
+      "verb_forms": {
+        "imperative": "voc. -ot!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ánod˘",
+          "english": "my father-in-law"
+        },
+        {
+          "nubian": "ínod˘",
+          "english": "your father-in-law"
+        },
+        {
+          "nubian": "tínod˘",
+          "english": "his (her) father-in-law"
+        },
+        {
+          "nubian": "ántınod˘",
+          "english": "our father-in-law"
+        },
+        {
+          "nubian": "íntınod˘",
+          "english": "your (pl.) father-in-law"
+        },
+        {
+          "nubian": "tíntınod˘",
+          "english": "their father-in-law"
+        }
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 176
+    },
+    {
+      "headword": "ód",
+      "headword_simple": "od",
+      "pos": "n.",
+      "english": [
+        "cold",
+        "cold weather"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "innóww˘ódun",
+          "english": "today is cold"
+        },
+        {
+          "nubian": "ód˘dámunun",
+          "english": "it's not cold, lit. there is not (any) cold."
+        },
+        {
+          "nubian": "âıg˘ód˘ā́rın",
+          "english": "I am cold, lit. the cold seizes me."
+        },
+        {
+          "nubian": "X. ékk˘ód˘ā́rná?",
+          "english": "are you cold?"
+        },
+        {
+          "nubian": "Y. âıg˘ód˘ā́rmunun˘âı˘kahárt˘érı",
+          "english": "I'm not cold, I'm warm."
+        }
+      ],
+      "categories": [
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 176
+    },
+    {
+      "headword": "ód-an-",
+      "headword_simple": "od-an",
+      "pos": "v.i.",
+      "english": [
+        "become cold (weather)",
+        "turn cold"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "innówwig˘odanóskó",
+          "english": "today it has turned cold."
+        }
+      ],
+      "categories": [
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 176
+    },
+    {
+      "headword": "ódam-bū-",
+      "headword_simple": "odam-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state of turning or having turned cold (weather)"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 176
+    },
+    {
+      "headword": "óda˘",
+      "headword_simple": "oda",
+      "pos": "n.",
+      "english": [
+        "room",
+        "apartment"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "غرفة",
+      "arabic_script": "أوضة",
+      "categories": [
+        "household",
+        "human environment"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 176
+    },
+    {
+      "headword": "ódd(ı)",
+      "headword_simple": "oddı",
+      "pos": "v.i./v.t.",
+      "english": [
+        "feel pain",
+        "fall ill",
+        "become diseased",
+        "feel (have the sensation of) pain",
+        "be ill",
+        "be diseased",
+        "become painful to",
+        "hurt",
+        "be painful to"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 176
+    },
+    {
+      "headword": "ódd-",
+      "headword_simple": "odd",
+      "pos": "v.i.",
+      "english": [
+        "feel pain",
+        "to be ill",
+        "to be diseased",
+        "to hurt",
+        "to be the cause of pain",
+        "to be painful"
+      ],
+      "verb_forms": {
+        "present": "aī˘óddiri˘; fut. aī˘bóddiri˘; perf. aī˘óddigori˘ (N. -ıko-, -ıho-). part. pres. óddīl (a) (one) that feels pain, etc., sick person, ill, diseased; (b) (one) that hurts, cause of pain, painful. obj. oddílg(ı)˘; past óddεl (a) (one) that felt pain, etc., sick person, ill, diseased; (b) (one) that hurt, cause of pain, painful. obj. oddεlg(ı)˘."
+      },
+      "categories": [
+        "health",
+        "feelings"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 176
+    },
+    {
+      "headword": "*óddar˘",
+      "headword_simple": "oddar",
+      "grammar_refs": [
+        "§2214"
+      ],
+      "english": [
+        "reported not used"
+      ],
+      "categories": [
+        "linguistics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 176
+    },
+    {
+      "headword": "ódde˘",
+      "headword_simple": "odde",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2234γ"
+      ],
+      "english": [
+        "pain",
+        "illness",
+        "disease"
+      ],
+      "object_form": "-dεg˘",
+      "plural_form": "-dεnč(ι)˘",
+      "categories": [
+        "health"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 176
+    },
+    {
+      "headword": "ódde-kō-",
+      "headword_simple": "odde-ko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4109"
+      ],
+      "english": [
+        "have a pain",
+        "suffer pain"
+      ],
+      "verb_forms": {
+        "present": "ind. pres. aī˘óddekōri˘. part. pres. óddekōl (one) that has a pain or pains, (one) suffering pain(s)."
+      },
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 176
+    },
+    {
+      "headword": "oddíd˘",
+      "headword_simple": "oddid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "feeling pain",
+        "falling ill",
+        "being in pain",
+        "becoming painful",
+        "painfulness"
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 176
+    },
+    {
+      "headword": "oddı-bέјјı",
+      "headword_simple": "oddı-bejјı",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε′"
+      ],
+      "english": [
+        "start the morning in pain",
+        "be unwell upon waking"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "aī˘oddıbέјјıgori˘",
+          "english": "I awoke this morning unwell."
+        }
+      ],
+      "categories": [
+        "health",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 176
+    },
+    {
+      "headword": "óddı-bū-",
+      "headword_simple": "oddı-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a state or condition of pain",
+        "be in a state of illness",
+        "be in a diseased state or condition"
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 176
+    },
+    {
+      "headword": "óddıg-ır",
+      "headword_simple": "oddıg-ır",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3682"
+      ],
+      "english": [
+        "cause to feel pain",
+        "allow to feel pain",
+        "make ill",
+        "render diseased",
+        "hurt"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "úrk˘óddıgırın˘",
+          "english": "(s)he (it) gives one a headache."
+        }
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 176
+    },
+    {
+      "headword": "óg˘",
+      "headword_simple": "og",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4576"
+      ],
+      "english": [
+        "bosom",
+        "breast",
+        "upper front of body",
+        "fathom measured between tips of middle fingers of laterally extended arms"
+      ],
+      "object_form": "ógk(ι)˘, ókk(ι)˘, -ki˘",
+      "plural_form": "ógι˘",
+      "usage_examples": [
+        {
+          "nubian": "óg˘gέr˘kέu˘tóskın˘",
+          "english": "one fathom is three cubits."
+        },
+        {
+          "nubian": "ánn˘ók˘kέu˘tóskın˘",
+          "english": "my fathom (sc. the one I make by extending my arms) is three cubits."
+        },
+        {
+          "nubian": "óg˘mıŋkóttēr˘dábūn?",
+          "english": "how many fathoms are there?"
+        },
+        {
+          "nubian": "bέrk˘ókkεd˘ásran˘",
+          "english": "they measure timber by the fathom."
+        }
+      ],
+      "etymology": "[§4576; RSN, §129]",
+      "categories": [
+        "anatomy",
+        "measurement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 176
+    },
+    {
+      "headword": "óŋ-d(ι)˘",
+      "headword_simple": "oŋ-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§643",
+        "§§2545ff.",
+        "§1554"
+      ],
+      "english": [
+        "appertaining to the bosom"
+      ],
+      "compounds": [
+        {
+          "form": "šă˘ónd(ı)˘",
+          "meaning": "fathom rod"
+        }
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 176
+    },
+    {
+      "headword": "ógığ˘",
+      "headword_simple": "ogıg",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4576",
+        "§2275",
+        "§523",
+        "§323",
+        "§632"
+      ],
+      "english": [
+        "man (vir)",
+        "husband",
+        "measure of about 5 1/2 feet"
+      ],
+      "object_form": "ogığk(ι)˘, -íčk(ι)˘, -íčč(ι)˘, -ğk-, -čk-, -ki˘, -či˘",
+      "etymology": "[< √óg- *be above (§4576) + -ı- euph. + -ğ˘ intensive §2275; cp. ON. ουιδ id. GNT s.v.; RSN, §129]",
+      "arabic_translation": "rājil",
+      "arabic_script": "راجل",
+      "categories": [
+        "people",
+        "measurement",
+        "relationships"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 176
+    },
+    {
+      "headword": "ógıǧ",
+      "headword_simple": "ogig",
+      "grammar_refs": [
+        "§§ 1663-6"
+      ],
+      "english": [
+        "man",
+        "husband"
+      ],
+      "plural_form": "óg(ı)ǧı˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ánn˘ogıǧ",
+          "english": "my husband"
+        },
+        {
+          "nubian": "énn˘ogıǧ",
+          "english": "your husband"
+        },
+        {
+          "nubian": "ténn˘ogıǧ",
+          "english": "her husband"
+        },
+        {
+          "nubian": "ánn˘ogıñ˘tınến",
+          "english": "my husband’s mother"
+        },
+        {
+          "nubian": "ín˘énn˘ógıǧ˘dióskon",
+          "english": "this woman’s husband has died."
+        },
+        {
+          "nubian": "tínn˘ógǧı",
+          "english": "their husbands."
+        },
+        {
+          "nubian": "ógıñ˘dúru",
+          "english": "old man."
+        },
+        {
+          "nubian": "gǒww˘ógıǧ˘díǧun",
+          "english": "the well is five men (deep), i.e. about 27.5 feet."
+        }
+      ],
+      "arabic_translation": "رجل، زوج",
+      "arabic_script": "رجل",
+      "categories": [
+        "man",
+        "family",
+        "kinship"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 176
+    },
+    {
+      "headword": "ogĩñ-d(ı)˘",
+      "headword_simple": "ogĩñ-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to a man",
+        "of a man's"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ín˘kád˘ogĩñdın",
+          "english": "this garment is a man’s."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 176
+    },
+    {
+      "headword": "ogĩñdı-kırı˘",
+      "headword_simple": "ogĩñdi-kiri",
+      "pos": "adj.",
+      "english": [
+        "resembling that of a man",
+        "like a man’s"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "comparison"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 176
+    },
+    {
+      "headword": "ogǧín-d(ı)˘",
+      "headword_simple": "oggin-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to men",
+        "of the men’s"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "grammar",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 176
+    },
+    {
+      "headword": "ogǧíndı-kırı˘",
+      "headword_simple": "oggindi-kiri",
+      "pos": "adj.",
+      "english": [
+        "like the men’s"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "comparison"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 176
+    },
+    {
+      "headword": "ogıč-čṓd",
+      "headword_simple": "ogic-cod",
+      "pos": "n.",
+      "english": [
+        "male child up to about four years of age"
+      ],
+      "object_form": "-čṓdk(ı)˘, -čốtk(ı)˘, -čốkk(ı)˘, -čốtt(ı)˘",
+      "plural_form": "ogıččonı˘",
+      "verb_forms": {},
+      "arabic_translation": "طفل ذكر",
+      "categories": [
+        "family",
+        "age",
+        "man"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 176
+    },
+    {
+      "headword": "ogíččod",
+      "headword_simple": "ogiccod",
+      "pos": "n.",
+      "english": [
+        "little boy",
+        "male child up to about four years of age"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ogíččódun",
+          "english": "it’s a little boy."
+        },
+        {
+          "nubian": "ín˘ánn˘ogíččódũ",
+          "english": "this is my (our) little boy."
+        },
+        {
+          "nubian": "ín˘tínn˘ogíččódũ",
+          "english": "this is their little boy."
+        }
+      ],
+      "categories": [
+        "family",
+        "age",
+        "man"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 176
+    },
+    {
+      "headword": "ógıǧ-an-",
+      "headword_simple": "ogig-an",
+      "pos": "v.i.",
+      "english": [
+        "become a man",
+        "grow up",
+        "become manly",
+        "become brave"
+      ],
+      "verb_forms": {
+        "present": "âı˘ógıǧandı˘, ɛr˘ógıǧannı˘ (-nǐ˘, -ní˘); fut. âı˘bógıǧandı˘; perf. âı˘ógıǧaŋkorı˘; subj. past âı˘ógıǧansı˘ (-assı˘ § 680, -su˘)."
+      },
+      "categories": [
+        "man",
+        "growth",
+        "behavior"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 176
+    },
+    {
+      "headword": "ógıǧam-bū-",
+      "headword_simple": "ogigam-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a growing up or grown up (man’s) state",
+        "be grown up",
+        "be a grown man"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "man",
+        "growth",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 176
+    },
+    {
+      "headword": "ógıñ",
+      "headword_simple": "ogin",
+      "pos": "gen.",
+      "english": [
+        "of a man"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 176
+    },
+    {
+      "headword": "-ogo˘",
+      "headword_simple": "ogo",
+      "pos": "n.",
+      "english": [
+        "mother-in-law",
+        "wife’s mother",
+        "husband’s mother",
+        "sister-in-law",
+        "wife’s sister",
+        "husband’s sister",
+        "brother’s wife"
+      ],
+      "object_form": "-ogog˘",
+      "plural_form": "-ogorı˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ánnogo˘",
+          "english": "my mother-in-law, etc."
+        },
+        {
+          "nubian": "ínnogo˘",
+          "english": "your mother-in-law, etc."
+        }
+      ],
+      "etymology": "[ < √óg- *be above § 4576 + -o § 2306]",
+      "arabic_translation": "حماة، زوجة أخ، أخت زوج",
+      "arabic_script": "حماة",
+      "categories": [
+        "family",
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 176
+    }
+  ]
+}

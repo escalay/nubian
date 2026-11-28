@@ -1,0 +1,557 @@
+{
+  "book_page_number": 117,
+  "letter_section": "M",
+  "entries": [
+    {
+      "headword": "maj",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "maj"
+        }
+      ],
+      "english": [
+        "bind",
+        "gird oneself"
+      ],
+      "variant_forms": [
+        "ā-maje-dī"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "mač",
+          "meaning": "bind"
+        }
+      ],
+      "arabic_translation": "ربط",
+      "arabic_script": "رَبَطَ",
+      "ipa": "/mad͡ʒ/",
+      "simple_roman": "maj",
+      "categories": [
+        "action",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay majir. = I bind."
+    },
+    {
+      "headword": "mākāda",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "mākāda"
+        },
+        {
+          "dialect": "D",
+          "form": "mākādda"
+        }
+      ],
+      "english": [
+        "maize"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "makāde",
+          "meaning": "Abyssinia"
+        },
+        {
+          "language": "Nilotic",
+          "form": "makāda",
+          "meaning": "Abyssinia"
+        }
+      ],
+      "arabic_translation": "ذرة",
+      "arabic_script": "ذرة",
+      "ipa": "/maːˈkaːda/",
+      "simple_roman": "maakaada",
+      "categories": [
+        "food",
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Hamitic",
+      "is_archaic": false,
+      "example_sentence": "mākāda kalle. = The maize is ripe."
+    },
+    {
+      "headword": "makat-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "makat-ti"
+        }
+      ],
+      "english": [
+        "water-melon"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "maḳāt",
+          "meaning": "melon-patch"
+        }
+      ],
+      "arabic_translation": "بطيخ",
+      "arabic_script": "بِطِّيخ",
+      "ipa": "/maˈkatti/",
+      "simple_roman": "makatti",
+      "categories": [
+        "food",
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "makatti tīg-ir. = The water-melon is in the field."
+    },
+    {
+      "headword": "makit",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲙⲁⲕⲓⲧ"
+        }
+      ],
+      "english": [
+        "fear"
+      ],
+      "arabic_translation": "خوف",
+      "arabic_script": "خَوْف",
+      "ipa": "/maˈkit/",
+      "simple_roman": "makit",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "makit kōn. = He has fear."
+    },
+    {
+      "headword": "mall-ē",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mall-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "madl-ē"
+        }
+      ],
+      "english": [
+        "each",
+        "all"
+      ],
+      "usage_examples": [
+        "mallē-n auel-lo K. in front of every one.",
+        "malla-ña M. all together.",
+        "mallēr-an K., mallēr-añ M. be all . . . thus"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "málla",
+          "meaning": "all"
+        }
+      ],
+      "arabic_translation": "كل",
+      "arabic_script": "كُلّ",
+      "ipa": "/malˈleː/",
+      "simple_roman": "mallee",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ar indo mallēr-andu. = We are all here."
+    },
+    {
+      "headword": "málti",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "málti"
+        },
+        {
+          "dialect": "M",
+          "form": "málto"
+        },
+        {
+          "dialect": "M",
+          "form": "mátto"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲙⲁⲧ̑ⲟ"
+        }
+      ],
+      "english": [
+        "east"
+      ],
+      "variant_forms": [
+        "mått-okki"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "balte",
+          "meaning": "morning (Kan.)"
+        }
+      ],
+      "arabic_translation": "شرق",
+      "arabic_script": "شَرْق",
+      "ipa": "/ˈmalti/",
+      "simple_roman": "malti",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "málti tō-ir. = It is in the east."
+    },
+    {
+      "headword": "mál-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mál-ti"
+        }
+      ],
+      "english": [
+        "small canal"
+      ],
+      "arabic_translation": "قناة صغيرة",
+      "arabic_script": "قناة صغيرة",
+      "ipa": "/ˈmalti/",
+      "simple_roman": "malti",
+      "categories": [
+        "water",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman mál-ti gūr-ir. = Water goes in the canal."
+    },
+    {
+      "headword": "mam",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "mam"
+        },
+        {
+          "dialect": "Mid",
+          "form": "pam"
+        }
+      ],
+      "english": [
+        "no"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "mme",
+          "meaning": "no (Mas.)"
+        }
+      ],
+      "arabic_translation": "لا",
+      "arabic_script": "لَا",
+      "ipa": "/mam/",
+      "simple_roman": "mam",
+      "categories": [
+        "grammar",
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mam, ay nog-ir-min. = No, I am not going."
+    },
+    {
+      "headword": "māmē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "māmē"
+        },
+        {
+          "dialect": "M",
+          "form": "māmē"
+        }
+      ],
+      "english": [
+        "root"
+      ],
+      "arabic_translation": "جذر",
+      "arabic_script": "جِذْر",
+      "ipa": "/maːˈmeː/",
+      "simple_roman": "maamee",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "māmē bō-ir. = The root is deep."
+    },
+    {
+      "headword": "man",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "man"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲙⲁⲛ"
+        }
+      ],
+      "english": [
+        "that",
+        "that over there"
+      ],
+      "variant_forms": [
+        "mándo",
+        "man-dō",
+        "man-dotōn"
+      ],
+      "arabic_translation": "ذلك",
+      "arabic_script": "ذٰلِكَ",
+      "ipa": "/man/",
+      "simple_roman": "man",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "man id kid-ir. = That man is coming."
+    },
+    {
+      "headword": "māng",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "māng"
+        },
+        {
+          "dialect": "K",
+          "form": "bāng"
+        }
+      ],
+      "english": [
+        "bleat",
+        "bellow"
+      ],
+      "arabic_translation": "ثغاء",
+      "arabic_script": "ثُغَاء",
+      "ipa": "/maːŋ/",
+      "simple_roman": "maang",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "te māng-ir. = The cow bellows."
+    },
+    {
+      "headword": "mángir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mángir"
+        }
+      ],
+      "english": [
+        "allow"
+      ],
+      "usage_examples": [
+        "aiga noge mángir let me go!",
+        "aiga noge mángir-an do ye let me go!"
+      ],
+      "arabic_translation": "سمح",
+      "arabic_script": "سَمَحَ",
+      "ipa": "/ˈmaŋgir/",
+      "simple_roman": "mangir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aiga noge mángir! = Let me go!"
+    },
+    {
+      "headword": "manissē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "manissē"
+        },
+        {
+          "dialect": "D",
+          "form": "manissē"
+        },
+        {
+          "dialect": "K",
+          "form": "magisē"
+        }
+      ],
+      "english": [
+        "sweet scented grass"
+      ],
+      "arabic_translation": "عشب عطري",
+      "arabic_script": "عشب عطري",
+      "ipa": "/maˈniseː/",
+      "simple_roman": "manissee",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "manissē kōn-ir. = There is scented grass here."
+    },
+    {
+      "headword": "mań",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mań"
+        },
+        {
+          "dialect": "KD",
+          "form": "misi"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲙⲁλ"
+        }
+      ],
+      "english": [
+        "eye"
+      ],
+      "variant_forms": [
+        "mań-in nīni",
+        "mań-in kitti",
+        "mań-in sińirti",
+        "mań-in kūl",
+        "mań-in nulū",
+        "mań-issi",
+        "mań-gátti",
+        "mań-jabas-kō",
+        "mań-wē-kō",
+        "mań-in kāba"
+      ],
+      "arabic_translation": "عين",
+      "arabic_script": "عَيْن",
+      "ipa": "/māɲ/",
+      "simple_roman": "many",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mań tū kōn-ir. = The eye has a center."
+    },
+    {
+      "headword": "mar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "mar"
+        }
+      ],
+      "english": [
+        "village"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "myer",
+          "meaning": "villages (Shi.)"
+        }
+      ],
+      "arabic_translation": "قرية",
+      "arabic_script": "قَرْيَة",
+      "ipa": "/mar/",
+      "simple_roman": "mar",
+      "categories": [
+        "place",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mar gō-ir. = The village is large."
+    },
+    {
+      "headword": "m-ār",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "m-ār"
+        }
+      ],
+      "english": [
+        "miss",
+        "not to find"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "mār",
+          "meaning": "miss (Di.)"
+        }
+      ],
+      "arabic_translation": "أخطأ",
+      "arabic_script": "أخطأ الهدف",
+      "ipa": "/maːr/",
+      "simple_roman": "maar",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "ār",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay gī m-ārir. = I miss you."
+    }
+  ],
+  "extraction_notes": "Extracted multiple complex compound variants for 'eye' (mań) and dialectal variants for 'each' (mallē). Noted 'm-ār' is a negative root construction (m- negative + ār to find)."
+}

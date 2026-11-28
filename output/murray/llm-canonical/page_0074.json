@@ -1,0 +1,671 @@
+{
+  "book_page_number": 26,
+  "letter_section": "B",
+  "entries": [
+    {
+      "headword": "bōdar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bōdar"
+        }
+      ],
+      "english": [
+        "young man"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "shābb",
+      "arabic_script": "شاب",
+      "ipa": "/ˈboːdar/",
+      "simple_roman": "boodar",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "boēr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "boēr"
+        },
+        {
+          "dialect": "K",
+          "form": "bēr"
+        }
+      ],
+      "english": [
+        "be full",
+        "contented"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "shabʿān",
+      "arabic_script": "شبعان",
+      "ipa": "/boˈeːr/",
+      "simple_roman": "boeer",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "bēr",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bōg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bōg"
+        },
+        {
+          "dialect": "M",
+          "form": "fog"
+        },
+        {
+          "dialect": "ON",
+          "form": "пѡк"
+        }
+      ],
+      "english": [
+        "pour out",
+        "flow",
+        "run out",
+        "fall"
+      ],
+      "variant_forms": [
+        "bōg-bu",
+        "bōg-tir"
+      ],
+      "usage_examples": [
+        "bōg-bu be poured out.",
+        "bōg-tir pour out."
+      ],
+      "arabic_translation": "yaskub",
+      "arabic_script": "يسكب",
+      "ipa": "/boːɡ/",
+      "simple_roman": "boog",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bōgon",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bōgon"
+        },
+        {
+          "dialect": "D",
+          "form": "bágōn"
+        }
+      ],
+      "english": [
+        "summer"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ṣayf",
+      "arabic_script": "صيف",
+      "ipa": "/ˈboːɡon/",
+      "simple_roman": "boogon",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bojé",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bojé"
+        },
+        {
+          "dialect": "M",
+          "form": "begē"
+        }
+      ],
+      "english": [
+        "clay dish"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ṣaḥn fukhārī",
+      "arabic_script": "صحن فخاري",
+      "ipa": "/boˈd͡ʒe/",
+      "simple_roman": "boje",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "boj-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "boj-ē"
+        }
+      ],
+      "english": [
+        "jacket",
+        "upper garment"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "sutra",
+      "arabic_script": "سترة",
+      "ipa": "/boˈd͡ʒeː/",
+      "simple_roman": "boje",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "boji",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "boji"
+        },
+        {
+          "dialect": "M",
+          "form": "mékki"
+        }
+      ],
+      "english": [
+        "desert",
+        "wilderness",
+        "outside"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ṣaḥrāʾ",
+      "arabic_script": "صحراء",
+      "ipa": "/ˈbod͡ʒi/",
+      "simple_roman": "boji",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bojō",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bojō"
+        },
+        {
+          "dialect": "M",
+          "form": "fiči-r"
+        },
+        {
+          "dialect": "D",
+          "form": "bojo"
+        },
+        {
+          "dialect": "K",
+          "form": "bojo"
+        }
+      ],
+      "english": [
+        "broad",
+        "wide",
+        "flat",
+        "even",
+        "table"
+      ],
+      "variant_forms": [
+        "bojō-kanē",
+        "bojō-tōd"
+      ],
+      "usage_examples": [
+        "bojō-tōd (of hair) cut flat, short.",
+        "bojo (of bracelets) broad, heavy."
+      ],
+      "arabic_translation": "ʿarīḍ",
+      "arabic_script": "عريض",
+      "ipa": "/ˈbo.d͡ʒoː/",
+      "simple_roman": "bojo",
+      "categories": [
+        "house",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bōjō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bōjō"
+        },
+        {
+          "dialect": "M",
+          "form": "bōjo"
+        },
+        {
+          "dialect": "K",
+          "form": "boji"
+        }
+      ],
+      "english": [
+        "drawers",
+        "underpants"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "sirwāl",
+      "arabic_script": "سروال",
+      "ipa": "/ˈboː.d͡ʒoː/",
+      "simple_roman": "boojo",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bōk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "bōk"
+        }
+      ],
+      "english": [
+        "be secret",
+        "hide"
+      ],
+      "variant_forms": [
+        "bōk-kir",
+        "bōkē-r",
+        "bōke-ged"
+      ],
+      "usage_examples": [
+        "bōk-kir v.t. conceal.",
+        "bōkē-r, bōke-ged in secrecy."
+      ],
+      "arabic_translation": "yakhtabiʾ",
+      "arabic_script": "يختبئ",
+      "ipa": "/boːk/",
+      "simple_roman": "book",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bōk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bōk"
+        },
+        {
+          "dialect": "M",
+          "form": "fōk"
+        }
+      ],
+      "english": [
+        "miscarry",
+        "perish"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "affi bok-óssum the child miscarried."
+      ],
+      "arabic_translation": "yajhaḍ",
+      "arabic_script": "يجهض",
+      "ipa": "/boːk/",
+      "simple_roman": "book",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bokk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bokk"
+        },
+        {
+          "dialect": "M",
+          "form": "fokk"
+        }
+      ],
+      "english": [
+        "take down",
+        "unload"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "anzala",
+      "arabic_script": "أنزل",
+      "ipa": "/bokː/",
+      "simple_roman": "bokk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bokki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bokki"
+        },
+        {
+          "dialect": "M",
+          "form": "fōkki"
+        }
+      ],
+      "english": [
+        "thigh",
+        "hip"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "fakhdh",
+      "arabic_script": "فخذ",
+      "ipa": "/ˈbokki/",
+      "simple_roman": "bokki",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bōko-n",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bōko-n"
+        },
+        {
+          "dialect": "K",
+          "form": "bok-kodōn"
+        },
+        {
+          "dialect": "K",
+          "form": "moko"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲡⲱⲕⲱⲁ"
+        }
+      ],
+      "english": [
+        "until"
+      ],
+      "variant_forms": [
+        "bok-kodōn"
+      ],
+      "usage_examples": [
+        "istan bōkon since when?",
+        "Duńgulá-r jūn bōkon as far as Dongola."
+      ],
+      "arabic_translation": "ḥattā",
+      "arabic_script": "حتى",
+      "ipa": "/ˈboːkon/",
+      "simple_roman": "bookon",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bol",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bol"
+        },
+        {
+          "dialect": "K",
+          "form": "bēl"
+        }
+      ],
+      "english": [
+        "go away",
+        "depart"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "yarḥal",
+      "arabic_script": "يرحل",
+      "ipa": "/bol/",
+      "simple_roman": "bol",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bōlōsōn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bōlōsōn"
+        }
+      ],
+      "english": [
+        "heron"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "balashūn",
+      "arabic_script": "بلشون",
+      "ipa": "/boːloːsoːn/",
+      "simple_roman": "boloson",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "bo-ndi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bo-ndi"
+        },
+        {
+          "dialect": "KM",
+          "form": "tuddu"
+        }
+      ],
+      "english": [
+        "partition wall"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "ḥāʾiṭ fāṣil",
+      "arabic_script": "حائط فاصل",
+      "ipa": "/ˈbondi/",
+      "simple_roman": "bondi",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "root": "bōk",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bōń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bōń"
+        },
+        {
+          "dialect": "K",
+          "form": "bāń"
+        }
+      ],
+      "english": [
+        "bleat"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "thughāʾ",
+      "arabic_script": "ثغاء",
+      "ipa": "/boːɲ/",
+      "simple_roman": "boony",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bońóssi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bońóssi"
+        },
+        {
+          "dialect": "M",
+          "form": "fońóssi"
+        }
+      ],
+      "english": [
+        "blossoms"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "azhār",
+      "arabic_script": "أزهار",
+      "ipa": "/boˈɲos.si/",
+      "simple_roman": "boonyossi",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bor",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bor"
+        },
+        {
+          "dialect": "Dai",
+          "form": "bor-du"
+        }
+      ],
+      "english": [
+        "fall down",
+        "be ruined"
+      ],
+      "variant_forms": [
+        "bor-šūgur",
+        "bor-kir"
+      ],
+      "usage_examples": [
+        "bor-šūgur fall in ruins.",
+        "bor-kir v.t. pull down, fell."
+      ],
+      "arabic_translation": "yasquṭ",
+      "arabic_script": "يسقط",
+      "ipa": "/bor/",
+      "simple_roman": "bor",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 26. Handled Old Nubian (ON) and Dairawi (Dai) forms. Normalized romanization of 'ń' as 'ny'. Mapped English definitions accurately from the text without dialect markings."
+}

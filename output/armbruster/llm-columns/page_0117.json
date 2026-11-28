@@ -1,0 +1,936 @@
+{
+  "page_number": 117,
+  "total_entries": 39,
+  "entries": [
+    {
+      "headword": "harbé",
+      "headword_simple": "harbe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 1397",
+        "§ 3615"
+      ],
+      "english": [
+        "ruin",
+        "destroy",
+        "spoil"
+      ],
+      "verb_forms": {
+        "present": "ai˘harbéri˘ (ind. pres.)/harbéll˘ (part. pres.)/harbérel˘ (part. past.)/harbégori (perf.)"
+      },
+      "etymology": "[< Ar. خرب devastation + -é § 3615]",
+      "arabic_translation": "خرب",
+      "arabic_script": "خرب",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "harbérar",
+      "headword_simple": "harberar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "2207"
+      ],
+      "english": [
+        "ruining",
+        "destruction"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "harběríd˘",
+      "headword_simple": "harberid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff.",
+        "2260"
+      ],
+      "english": [
+        "ruining",
+        "destruction"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "harbēr-ε-dól-",
+      "headword_simple": "harber-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§§ 4016-17",
+        "4022",
+        "4027"
+      ],
+      "english": [
+        "be about to ruin"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "harbēr-ε-má-",
+      "headword_simple": "harber-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4016-17",
+        "4036",
+        "4041"
+      ],
+      "english": [
+        "become unable to ruin"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "harbé-kattı-",
+      "headword_simple": "harbe-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093",
+        "§ 4101"
+      ],
+      "english": [
+        "be ruined"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "hárr(ı)",
+      "headword_simple": "harri",
+      "pos": "v.i.",
+      "english": [
+        "growl (of dog)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wél˘hárrın",
+          "english": "the dog growls."
+        },
+        {
+          "nubian": "wél˘hárrıgón",
+          "english": "the dog growled."
+        }
+      ],
+      "categories": [
+        "animal sounds"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "hartíd",
+      "headword_simple": "hartid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2408"
+      ],
+      "english": [
+        "rhinoceros"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< Ar. خرتيت id.]",
+      "arabic_translation": "خرتيت",
+      "arabic_script": "خرتيت",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "hartūm",
+      "headword_simple": "hartum",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1389"
+      ],
+      "english": [
+        "Khartoum, capital of the Sudan"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "hartūmır˘ágran",
+          "english": "they live in Khartoum."
+        },
+        {
+          "nubian": "hartūm˘háwa",
+          "english": "the climate of Khartoum."
+        }
+      ],
+      "etymology": "[< Ar. الْخرْطُوم in § 1389]",
+      "arabic_script": "الخرطوم",
+      "categories": [
+        "places"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "hásab",
+      "headword_simple": "hasab",
+      "pos": "n.",
+      "english": [
+        "care",
+        "attention"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘án˘hásabır",
+          "english": "this (one) is in my (our) care."
+        },
+        {
+          "nubian": "ártın˘hásabır!",
+          "english": "good-bye!, lit. (may you be) in God’s care!, reply to hérro! s.v. hér˘."
+        }
+      ],
+      "etymology": "[< Ar. حسب consideration, esteem]",
+      "arabic_script": "حسب",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "hásɛd",
+      "headword_simple": "hased",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1358",
+        "§ 2462",
+        "§ 1522"
+      ],
+      "english": [
+        "stumps of crop remaining after harvest",
+        "stubble"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< Ar. حصد reaping § 1358]",
+      "arabic_script": "حصد",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "hásen",
+      "headword_simple": "hasen",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 956a"
+      ],
+      "english": [
+        "Hasan, a man's name"
+      ],
+      "etymology": "[< Ar. حسن id.]",
+      "arabic_script": "حسن",
+      "categories": [
+        "names"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 117
+    },
+    {
+      "headword": "hāsıbé",
+      "headword_simple": "hasibe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3647"
+      ],
+      "english": [
+        "calculate",
+        "reckon",
+        "count"
+      ],
+      "verb_forms": {
+        "present": "āî˘hāsıbérî’̩ (ind. pres.)/āî˘hāsıbé-gori’̩ (ind. perf.) (N. -έko-, -έho-). imperat. hāsıbé!"
+      },
+      "etymology": "[< imperat. or imperf. stem of حاسب settle accounts with + -έ §3647]",
+      "categories": [
+        "mathematics"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hāsıbérar",
+      "headword_simple": "hasiberar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2207"
+      ],
+      "english": [
+        "calculation"
+      ],
+      "categories": [
+        "mathematics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hāsıběríd",
+      "headword_simple": "hasiberid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff.",
+        "2260"
+      ],
+      "english": [
+        "calculation"
+      ],
+      "categories": [
+        "mathematics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hāsıběr-an",
+      "headword_simple": "hasiber-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to calculate",
+        "let calculate"
+      ],
+      "categories": [
+        "mathematics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hāsıbēret-tá",
+      "headword_simple": "hasiberet-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§5723",
+        "§5713"
+      ],
+      "english": [
+        "come after counting",
+        "go and count"
+      ],
+      "verb_forms": {
+        "imperative": "hāsıbērétta!"
+      },
+      "categories": [
+        "mathematics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hāsıbēr-εttá",
+      "headword_simple": "hasiber-etta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§5723"
+      ],
+      "english": [
+        "bring after counting"
+      ],
+      "verb_forms": {
+        "imperative": "hāsıbērétta!"
+      },
+      "categories": [
+        "mathematics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hāsıbé-kattı-",
+      "headword_simple": "hasibe-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be calculated"
+      ],
+      "categories": [
+        "mathematics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hāsıbē-nál",
+      "headword_simple": "hasibe-nal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε",
+        "§1871"
+      ],
+      "english": [
+        "see by counting",
+        "see the number or amount of"
+      ],
+      "verb_forms": {
+        "imperative": "hāsıbēnál! and hāsıbénal!"
+      },
+      "categories": [
+        "mathematics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hāsıbé-nal",
+      "headword_simple": "hasibe-nal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1964",
+        "§3783"
+      ],
+      "english": [
+        "see by calculating",
+        "calculate by looking at"
+      ],
+      "categories": [
+        "mathematics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "has(ı)lé",
+      "headword_simple": "hasile",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3631",
+        "§942",
+        "§1073"
+      ],
+      "english": [
+        "happen",
+        "occur"
+      ],
+      "verb_forms": {
+        "present": "has(ı)lén (sg. 3) (-lέ, -lέ §942, occ. -lέν, -lέ, -lέ §1073); perf. sg. 3 has(ı)légon (-gõ, -gó, N. -έko, -έkõ, -έkó, -έho, -έhõ, -έhó)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "míndo˘haslégó?",
+          "english": "what (has) happened?"
+        }
+      ],
+      "etymology": "[< حاصل result + -έ §3631]",
+      "categories": [
+        "general"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hasré-bǔ-",
+      "headword_simple": "hasre-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α",
+        "§550"
+      ],
+      "english": [
+        "be in the state or condition of losing (in a transaction)",
+        "be a loser",
+        "suffer a loss"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ín˘teméngεg˘ǧántıkkan, hasrébūran’ (-ǧ-ǧ- < -d-ǧ- §550)",
+          "english": "if they sell (it) at that price they are out of pocket."
+        }
+      ],
+      "etymology": "[*hasré- (xas-) < خسر loss + -έ §3615]",
+      "categories": [
+        "business"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hášab",
+      "headword_simple": "hashab",
+      "pos": "n.",
+      "english": [
+        "wood",
+        "timber"
+      ],
+      "verb_forms": {
+        "present": "āî˘hāsıbérî’, āî˘hāsıbégori (N. -έko-, -έho-). imperat. hāsıbé! dúngıh˘hāsıbégoran’ they (have) counted the money. kumbúncıh˘hāsıbégori’ I (have) counted the eggs."
+      },
+      "usage_examples": [],
+      "etymology": "[< خشب id.]",
+      "categories": [
+        "nature",
+        "materials"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hášma˘",
+      "headword_simple": "hashma",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2411",
+        "§986"
+      ],
+      "english": [
+        "fibre (from bark) of date-palm"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[app. < هشة a n.un. of هشم crushing, bruising §2411]",
+      "categories": [
+        "nature",
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hatíb˘",
+      "headword_simple": "hatib",
+      "pos": "n.",
+      "english": [
+        "betrothed",
+        "accepted suitor",
+        "bridegroom elect",
+        "bride elect"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< خطيب bridegroom]",
+      "categories": [
+        "social",
+        "marriage"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 117
+    },
+    {
+      "headword": "hā́tım",
+      "headword_simple": "haatim",
+      "pos": "n.",
+      "english": [
+        "seal",
+        "signet-ring"
+      ],
+      "object_form": "hā́timg(ι)˘, -gi˘",
+      "plural_form": "hā́t(ι)mı˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "خاتم",
+      "arabic_script": "خاتم",
+      "ipa": "/ˈhaːtɪm/",
+      "categories": [
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "hattā́na",
+      "headword_simple": "haattaana",
+      "pos": "n.",
+      "english": [
+        "Hetani (on map)",
+        "a village on the left bank of the Nile about thirty-two miles above Ed-Débbah"
+      ],
+      "object_form": "-nag˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "hattā́nan˘ágaba",
+          "english": "the desert (east) of H."
+        }
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "há́u(ι)rtε",
+      "headword_simple": "hauirte",
+      "pos": "n.",
+      "english": [
+        "palm-frond"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "há́wa",
+      "headword_simple": "hawa",
+      "pos": "n.",
+      "english": [
+        "air",
+        "atmosphere",
+        "weather",
+        "climate",
+        "air in motion",
+        "wind"
+      ],
+      "object_form": "háwag˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "هواء",
+      "arabic_script": "هواء",
+      "ipa": "/ˈhaːwa/",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "hawán-d(ι)",
+      "headword_simple": "hawandi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the air",
+        "of the air"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "háwa-kıññ(ι)",
+      "headword_simple": "hawa-kiññi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "devoid of air",
+        "stuffy"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ká˘háwakıññıñ˘kóbbūñ.",
+          "english": "the house is stuffy, it’s shut up."
+        }
+      ],
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "hawā́ğε",
+      "headword_simple": "hawaage",
+      "pos": "n.",
+      "english": [
+        "(non-Moslem) gentleman",
+        "commercial gentleman",
+        "shop-keeper",
+        "merchant"
+      ],
+      "object_form": "-ğεg˘",
+      "plural_form": "-ğεnč(ι)˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[ < خواجة ,خواجا id.]",
+      "arabic_script": "خواجة ,خواجا",
+      "categories": [
+        "people",
+        "profession"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "hā́wιrtε",
+      "headword_simple": "haawirte",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b"
+      ],
+      "english": [
+        "palm-frond",
+        "palm-branch (of date-palm) frond",
+        "(of dōm-palm) fan-shaped leaf"
+      ],
+      "object_form": "-tεg˘",
+      "plural_form": "-tεnč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "béntıñ˘há́urtε",
+          "english": "frond(s) of date-palm, branch(es) of date-palm."
+        },
+        {
+          "nubian": "há́mbuñ˘há́urtε",
+          "english": "leaf (leaves) of dōm-palm."
+        },
+        {
+          "nubian": "há́urtε˘béntıgon˘há́mbugonn˘úlugun",
+          "english": "há́urtε is the leaf of the date-palm and of the dōm-palm."
+        }
+      ],
+      "etymology": "[< h- prob. dem. (§2165) + áwır branch + -tε (§2335); doublet of káwırtε bird]",
+      "categories": [
+        "nature",
+        "plants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "hawwā́d",
+      "headword_simple": "hawwaad",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462"
+      ],
+      "english": [
+        "fisherman"
+      ],
+      "object_form": "-ádk(ı)˘, -átk(ı)˘, -átt(ı)˘, -ki˘, -ti˘",
+      "plural_form": "-ádı˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ámbες˘hawwā́dun",
+          "english": "my brother is a fisherman."
+        }
+      ],
+      "etymology": "[< حوّات id.]",
+      "arabic_script": "حوّات",
+      "categories": [
+        "profession"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "hέ!",
+      "headword_simple": "he!",
+      "pos": "interj.",
+      "english": [
+        "calling attention",
+        "hey!",
+        "hi!",
+        "hullo!"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "hέ! índo˘tál",
+          "english": "hi! come here!"
+        },
+        {
+          "nubian": "hέ˘nógıl!",
+          "english": "hullo (you) walking (there)!"
+        },
+        {
+          "nubian": "hέ˘hánu!",
+          "english": "hi! (you) donkey!"
+        }
+      ],
+      "categories": [
+        "interjections"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "hé́bır",
+      "headword_simple": "hebir",
+      "pos": "n.",
+      "english": [
+        "ink"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "hέ́d",
+      "headword_simple": "heed",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462"
+      ],
+      "english": [
+        "menses"
+      ],
+      "object_form": "hέ́dk(ı)˘, hέ́tk(ı)˘, hέ́tt(ı)˘, -ki˘, -ti˘",
+      "plural_form": "hέ́dı˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "tén˘hέ́dun",
+          "english": "she has (lit. she is §4719) her menses."
+        },
+        {
+          "nubian": "ín˘έn˘hέ́dun",
+          "english": "this woman has her menses."
+        }
+      ],
+      "etymology": "[< حيض id.]",
+      "arabic_script": "حيض",
+      "categories": [
+        "biology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 117
+    },
+    {
+      "headword": "hέ́ğ",
+      "headword_simple": "heegh",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1328",
+        "§523"
+      ],
+      "english": [
+        "pilgrimage"
+      ],
+      "object_form": "hέ́ğk(ı)˘, hέ́čk(ı)˘, hέ́čč(ı)˘, -ki˘, -či˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "social",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 117
+    }
+  ]
+}

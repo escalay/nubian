@@ -1,0 +1,773 @@
+{
+  "book_page_number": 40,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "dulg-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dulg-ē"
+        }
+      ],
+      "english": [
+        "that part of the scalp that can be moved at will"
+      ],
+      "variant_forms": [
+        "ur-in dulg-ē"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "dálga",
+          "meaning": "dewlap"
+        }
+      ],
+      "arabic_translation": "scalp",
+      "arabic_script": "فروة الرأس",
+      "ipa": "/dulˈgeː/",
+      "simple_roman": "dulgee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dulg-ē ur-in kōn-ir. = The movable scalp is on the head."
+    },
+    {
+      "headword": "dúlla",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dúlla"
+        }
+      ],
+      "english": [
+        "lance"
+      ],
+      "variant_forms": [
+        "dalla"
+      ],
+      "arabic_translation": "lance",
+      "arabic_script": "رمح",
+      "ipa": "/ˈdulːa/",
+      "simple_roman": "dulla",
+      "categories": [
+        "military",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dulle",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dulle"
+        }
+      ],
+      "english": [
+        "smoke"
+      ],
+      "arabic_translation": "smoke",
+      "arabic_script": "دخان",
+      "ipa": "/ˈdulːe/",
+      "simple_roman": "dulle",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dulli",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dulli"
+        }
+      ],
+      "english": [
+        "deep"
+      ],
+      "arabic_translation": "deep",
+      "arabic_script": "عميق",
+      "ipa": "/ˈdulːi/",
+      "simple_roman": "dulli",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dullo-r",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dullo-r"
+        },
+        {
+          "dialect": "ON",
+          "form": "τολλ"
+        }
+      ],
+      "english": [
+        "difficult",
+        "heavy",
+        "simple",
+        "quiet",
+        "patient",
+        "harmless"
+      ],
+      "usage_examples": [
+        "Matt. x. 16: minē nawitē dull-an-we"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "dulluk",
+          "meaning": "be difficult"
+        }
+      ],
+      "arabic_translation": "patient, heavy",
+      "arabic_script": "ثقيل صبور",
+      "ipa": "/ˈdulːor/",
+      "simple_roman": "dullor",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "minē nawitē dull-an-we. = Be ye meek as doves."
+    },
+    {
+      "headword": "dum",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "dum"
+        }
+      ],
+      "english": [
+        "suddenly"
+      ],
+      "arabic_translation": "suddenly",
+      "arabic_script": "فجأة",
+      "ipa": "/dum/",
+      "simple_roman": "dum",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "dúma",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dúma"
+        }
+      ],
+      "english": [
+        "on account of",
+        "for"
+      ],
+      "usage_examples": [
+        "bétti-čí Ali-nan dúma-r tēbran = the palm-trees are here for Aly."
+      ],
+      "arabic_translation": "on account of",
+      "arabic_script": "بسبب",
+      "ipa": "/ˈduma/",
+      "simple_roman": "duma",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dumm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dumm"
+        },
+        {
+          "dialect": "ON",
+          "form": "dumm"
+        }
+      ],
+      "english": [
+        "take",
+        "seize",
+        "catch"
+      ],
+      "variant_forms": [
+        "dumm-ir"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dam",
+          "meaning": "take"
+        },
+        {
+          "language": "Nilotic",
+          "form": "dam",
+          "meaning": "seize"
+        }
+      ],
+      "arabic_translation": "take",
+      "arabic_script": "أخذ",
+      "ipa": "/dumː/",
+      "simple_roman": "dumm",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aiga nalu dumm-in. = I am overcome by sleep."
+    },
+    {
+      "headword": "duñ",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "duñ"
+        }
+      ],
+      "english": [
+        "blind"
+      ],
+      "arabic_translation": "blind",
+      "arabic_script": "أعمى",
+      "ipa": "/duɲ/",
+      "simple_roman": "duny",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "duñg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "duñg"
+        }
+      ],
+      "english": [
+        "wither"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "danik",
+          "meaning": "pine away"
+        }
+      ],
+      "arabic_translation": "wither",
+      "arabic_script": "ذبل",
+      "ipa": "/duŋ/",
+      "simple_roman": "duny",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "duñgi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "duñgi"
+        },
+        {
+          "dialect": "K",
+          "form": "dúgu"
+        },
+        {
+          "dialect": "M",
+          "form": "šoñgi-r"
+        }
+      ],
+      "english": [
+        "money"
+      ],
+      "arabic_translation": "money",
+      "arabic_script": "مال",
+      "ipa": "/ˈduŋi/",
+      "simple_roman": "dungi",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "duñgússi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "duñgússi"
+        }
+      ],
+      "english": [
+        "breasts",
+        "paps"
+      ],
+      "arabic_translation": "breasts",
+      "arabic_script": "أثداء",
+      "ipa": "/duŋˈusːi/",
+      "simple_roman": "dungussi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "dūg",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "duñur",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "duñur"
+        },
+        {
+          "dialect": "K",
+          "form": "dúgur"
+        },
+        {
+          "dialect": "M",
+          "form": "duñ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tun-du"
+        }
+      ],
+      "english": [
+        "blind"
+      ],
+      "variant_forms": [
+        "duñr-an",
+        "duñr-añ",
+        "duñg-ij",
+        "wīssi-dúgur",
+        "ússi-duñ"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dógo",
+          "meaning": "blind"
+        }
+      ],
+      "arabic_translation": "blind",
+      "arabic_script": "أعمى",
+      "ipa": "/ˈduɲur/",
+      "simple_roman": "dunyur",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dúñus",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "dúñus"
+        },
+        {
+          "dialect": "K",
+          "form": "dúgus"
+        }
+      ],
+      "english": [
+        "entrails",
+        "intestines",
+        "wooden pegs to fasten dukul"
+      ],
+      "variant_forms": [
+        "dūsi"
+      ],
+      "usage_examples": [
+        "bāb-in duñus = wooden pegs"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "angas",
+          "meaning": "gule?"
+        }
+      ],
+      "arabic_translation": "intestines",
+      "arabic_script": "أمعاء",
+      "ipa": "/ˈduɲus/",
+      "simple_roman": "dunyus",
+      "categories": [
+        "body",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dūñ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "dūñ"
+        },
+        {
+          "dialect": "M",
+          "form": "dūwin"
+        }
+      ],
+      "english": [
+        "hare"
+      ],
+      "arabic_translation": "hare",
+      "arabic_script": "أرنب",
+      "ipa": "/duːɲ/",
+      "simple_roman": "duuny",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "duña",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "duña"
+        },
+        {
+          "dialect": "Mid",
+          "form": "duña"
+        }
+      ],
+      "english": [
+        "world"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "dunyā",
+          "meaning": "world"
+        }
+      ],
+      "arabic_translation": "world",
+      "arabic_script": "دنيا",
+      "ipa": "/ˈduɲa/",
+      "simple_roman": "dunya",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dur",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dur"
+        }
+      ],
+      "english": [
+        "help"
+      ],
+      "arabic_translation": "help",
+      "arabic_script": "يساعد",
+      "ipa": "/dur/",
+      "simple_roman": "dur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aigi dur help me! = Help me!"
+    },
+    {
+      "headword": "dūr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dūr"
+        },
+        {
+          "dialect": "M",
+          "form": "dūw"
+        }
+      ],
+      "english": [
+        "arrive",
+        "reach",
+        "catch"
+      ],
+      "arabic_translation": "arrive",
+      "arabic_script": "يصل",
+      "ipa": "/duːr/",
+      "simple_roman": "duur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dūre",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dūre"
+        }
+      ],
+      "english": [
+        "thousand"
+      ],
+      "arabic_translation": "thousand",
+      "arabic_script": "ألف",
+      "ipa": "/ˈduːre/",
+      "simple_roman": "duure",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "durmadē",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "durmadē"
+        }
+      ],
+      "english": [
+        "hen",
+        "turkey"
+      ],
+      "variant_forms": [
+        "durmadē malti"
+      ],
+      "arabic_translation": "hen",
+      "arabic_script": "دجاجة",
+      "ipa": "/durmaˈdeː/",
+      "simple_roman": "durmadee",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "durō",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "durō"
+        }
+      ],
+      "english": [
+        "thick"
+      ],
+      "arabic_translation": "thick",
+      "arabic_script": "سميك",
+      "ipa": "/duˈroː/",
+      "simple_roman": "duroo",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "duru",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "duru"
+        }
+      ],
+      "english": [
+        "old",
+        "aged"
+      ],
+      "arabic_translation": "aged",
+      "arabic_script": "مسن",
+      "ipa": "/ˈduru/",
+      "simple_roman": "duru",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "durum",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "durum"
+        }
+      ],
+      "english": [
+        "boil",
+        "pimple"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "dulum",
+          "meaning": "boil"
+        }
+      ],
+      "arabic_translation": "pimple",
+      "arabic_script": "بثرة",
+      "ipa": "/ˈdurum/",
+      "simple_roman": "durum",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "dūse",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dūse"
+        }
+      ],
+      "english": [
+        "oil"
+      ],
+      "usage_examples": [
+        "duse tū = the Mount of Olives"
+      ],
+      "arabic_translation": "oil",
+      "arabic_script": "زيت",
+      "ipa": "/ˈduːse/",
+      "simple_roman": "duuse",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dus-k",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dus-k"
+        }
+      ],
+      "english": [
+        "gnash",
+        "chew"
+      ],
+      "arabic_translation": "chew",
+      "arabic_script": "مضغ",
+      "ipa": "/dusk/",
+      "simple_roman": "dusk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "duš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "duš"
+        }
+      ],
+      "english": [
+        "be soaked",
+        "sodden"
+      ],
+      "arabic_translation": "soaked",
+      "arabic_script": "مبتل",
+      "ipa": "/duʃ/",
+      "simple_roman": "dush",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted all entries from page 40. Simplified romanization handled special characters like macron and tilde-n as requested. Added MSA translations for everyday concepts. Identified loanwords like 'duña' from Arabic 'dunya'."
+}

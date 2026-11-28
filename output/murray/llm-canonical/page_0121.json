@@ -1,0 +1,569 @@
+{
+  "book_page_number": 73,
+  "letter_section": "I",
+  "entries": [
+    {
+      "headword": "íil-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "íil-ti"
+        }
+      ],
+      "english": [
+        "dura in course of preparation for merisa"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "dhurrah mukhammadah",
+      "arabic_script": "ذرة مخمرة",
+      "ipa": "/ˈiːlti/",
+      "simple_roman": "iil-ti",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "root": "ílle",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "íil-ti kōn-ir. = There is prepared dura."
+    },
+    {
+      "headword": "-íl-tön",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-íl-tön"
+        },
+        {
+          "dialect": "KD",
+          "form": "-ír-tön"
+        }
+      ],
+      "english": [
+        "from"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "min",
+      "arabic_script": "من",
+      "ipa": "/ˈiltøn/",
+      "simple_roman": "il-tön",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "-l",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kār-tön ímbol-ir. = He rises from the house."
+    },
+    {
+      "headword": "ílü",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "ílü"
+        }
+      ],
+      "english": [
+        "body"
+      ],
+      "variant_forms": [
+        "íle bilde — illness",
+        "íl-uwa — fever",
+        "íneńgatū — soul (lit. eye of the body)"
+      ],
+      "usage_examples": [
+        "ílü kwajū body"
+      ],
+      "cognates": [],
+      "arabic_translation": "jasad",
+      "arabic_script": "جسد",
+      "ipa": "/ˈilʉ/",
+      "simple_roman": "ilu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ílü kwajū dōr-ir. = The body is large."
+    },
+    {
+      "headword": "imanni",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "imanni"
+        }
+      ],
+      "english": [
+        "youth"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "man",
+          "meaning": "son"
+        }
+      ],
+      "arabic_translation": "shabab",
+      "arabic_script": "شباب",
+      "ipa": "/iˈmanni/",
+      "simple_roman": "imanni",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "imanni bäl-ir. = Youth is good."
+    },
+    {
+      "headword": "ímbel",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ímbel"
+        },
+        {
+          "dialect": "KD",
+          "form": "ímbol"
+        }
+      ],
+      "english": [
+        "stand up",
+        "rise",
+        "rise again"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "jāma-rtön ímbol-ös kār tor-össum"
+      ],
+      "cognates": [],
+      "arabic_translation": "nahada",
+      "arabic_script": "نهض",
+      "ipa": "/ˈimbɛl/",
+      "simple_roman": "imbel",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "ind-běl",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jāma-rtön ímbol-ös kār tor-össum. = He rose up from the mosque and entered the house."
+    },
+    {
+      "headword": "imel",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "imel"
+        },
+        {
+          "dialect": "KDM",
+          "form": "ímil"
+        },
+        {
+          "dialect": "Mid",
+          "form": "immil"
+        }
+      ],
+      "english": [
+        "hundred"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "mi'at",
+      "arabic_script": "مائة",
+      "ipa": "/iˈmɛl/",
+      "simple_roman": "imel",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "imel ed-ir. = It costs a hundred."
+    },
+    {
+      "headword": "imíd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "imíd"
+        },
+        {
+          "dialect": "M",
+          "form": "ímmít"
+        },
+        {
+          "dialect": "KD",
+          "form": "ummut"
+        },
+        {
+          "dialect": "KD",
+          "form": "úmbud"
+        }
+      ],
+      "english": [
+        "salt",
+        "hail"
+      ],
+      "variant_forms": [
+        "imīn-nulu — white salt"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "hmyt",
+          "meaning": "Egyptian"
+        },
+        {
+          "language": "Coptic",
+          "form": "γεωρξ",
+          "meaning": "salt"
+        },
+        {
+          "language": "Central African",
+          "form": "manda",
+          "meaning": "Kanuri salt"
+        }
+      ],
+      "arabic_translation": "milh",
+      "arabic_script": "ملح",
+      "ipa": "/iˈmiːd/",
+      "simple_roman": "imid",
+      "categories": [
+        "food",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "imíd dē-r kōn-ir. = Salt is in the food."
+    },
+    {
+      "headword": "-in",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-in"
+        }
+      ],
+      "english": [
+        "is"
+      ],
+      "variant_forms": [
+        "immun — is not"
+      ],
+      "usage_examples": [
+        "immun (for in-mun) is not"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "-in",
+          "meaning": "be"
+        }
+      ],
+      "arabic_translation": "yakun",
+      "arabic_script": "يكون",
+      "ipa": "/in/",
+      "simple_roman": "in",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mā-in? = What is it?"
+    },
+    {
+      "headword": "-in",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-in"
+        }
+      ],
+      "english": [
+        "genitive suffix"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "mudāf ilayh",
+      "arabic_script": "مضاف إليه",
+      "ipa": "/in/",
+      "simple_roman": "in",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "-n",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id-in kār. = The man's house."
+    },
+    {
+      "headword": "in",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "in"
+        },
+        {
+          "dialect": "KDM",
+          "form": "en"
+        }
+      ],
+      "english": [
+        "thy",
+        "your"
+      ],
+      "variant_forms": [
+        "imbāb — thy father",
+        "imbáńna — thy paternal uncle",
+        "imbáńnessi — thy paternal aunt",
+        "ímbes — thy brother",
+        "inań — thy paternal aunt (Mahas)",
+        "inéčča(r) — thy relative-in-law",
+        "inén — thy mother",
+        "inéńga(r) — thy brother",
+        "inéssi — thy sister",
+        "ińganedēn — thy son's wife",
+        "ińga(r) — thy son",
+        "ińgī — thy maternal uncle",
+        "inogó — thy mother-in-law",
+        "inau — thy grandmother"
+      ],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "laka",
+      "arabic_script": "لك",
+      "ipa": "/in/",
+      "simple_roman": "in",
+      "categories": [
+        "grammar",
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "ir",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "inén mō-ir. = Thy mother is coming."
+    },
+    {
+      "headword": "in",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "in"
+        },
+        {
+          "dialect": "ON",
+          "form": "ew"
+        }
+      ],
+      "english": [
+        "this"
+      ],
+      "variant_forms": [
+        "in-awo — to-day",
+        "in-óńgu — to-day (Kenzi)",
+        "in-úńgu — to-day (Dongola)",
+        "indo — here",
+        "indotön — hence",
+        "in-gir — thus",
+        "in-ke(d) — so"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "in",
+          "meaning": "this"
+        },
+        {
+          "language": "Nilotic",
+          "form": "inā",
+          "meaning": "this"
+        }
+      ],
+      "arabic_translation": "hadha",
+      "arabic_script": "هذا",
+      "ipa": "/in/",
+      "simple_roman": "in",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in gū bä-ir. = These are good."
+    },
+    {
+      "headword": "īn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "īn"
+        }
+      ],
+      "english": [
+        "right",
+        "right side"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "yamin",
+      "arabic_script": "يمين",
+      "ipa": "/iːn/",
+      "simple_roman": "iin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "íyin",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "īn-gir tē-ir. = He stands on the right side."
+    },
+    {
+      "headword": "ī-n",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ī-n"
+        }
+      ],
+      "english": [
+        "thou"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "anta",
+      "arabic_script": "أنت",
+      "ipa": "/iːn/",
+      "simple_roman": "iin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "i-r",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ī-n mō-ir. = Thou art coming."
+    },
+    {
+      "headword": "ind",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ind"
+        },
+        {
+          "dialect": "M",
+          "form": "inn"
+        }
+      ],
+      "english": [
+        "take",
+        "pick up"
+      ],
+      "variant_forms": [
+        "in-j — intensive form",
+        "in-g — intensive form"
+      ],
+      "usage_examples": [
+        "kúlu-gi inj cast lots",
+        "dērti-gi inj keep the fast (Ramadan)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "nid",
+          "meaning": "Bilin"
+        },
+        {
+          "language": "Nilotic",
+          "form": "hind",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "akhadha",
+      "arabic_script": "أخذ",
+      "ipa": "/ind/",
+      "simple_roman": "ind",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kúlu-gi inj. = Cast lots."
+    },
+    {
+      "headword": "indi",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "indi"
+        }
+      ],
+      "english": [
+        "yours"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "lakum",
+      "arabic_script": "لك",
+      "ipa": "/ˈindi/",
+      "simple_roman": "indi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "ir",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kār indi. = The house is yours."
+    }
+  ],
+  "extraction_notes": "Extracted from page 73 of Murray (1923). Grouped possessive and locative derivatives under the primary 'in' (thy) and 'in' (this) headwords as per the author's structural logic. Note that 'γεωρξ' in the Comparative column appears to be a transcription error in the original text or OCR for a Coptic word related to salt."
+}

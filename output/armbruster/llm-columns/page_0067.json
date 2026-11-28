@@ -1,0 +1,739 @@
+{
+  "page_number": 67,
+  "total_entries": 28,
+  "entries": [
+    {
+      "headword": "dímen˘",
+      "headword_simple": "dimen",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§939",
+        "§4477",
+        "§1325"
+      ],
+      "english": [
+        "constantly",
+        "continually",
+        "always"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "Y. sinták?",
+          "english": "when?"
+        },
+        {
+          "nubian": "X. dímegi",
+          "english": "always."
+        }
+      ],
+      "etymology": "[< Ar. دائماً id. § 1325]",
+      "arabic_translation": "دائماً",
+      "arabic_script": "دائماً",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 67
+    },
+    {
+      "headword": "dís˘",
+      "headword_simple": "dis",
+      "pos": "n.",
+      "grammar_refs": [
+        "§469b"
+      ],
+      "english": [
+        "reed, Cyperus sp.",
+        "sedge"
+      ],
+      "object_form": "dísk(ı)˘, -kı˘",
+      "plural_form": "dísı˘",
+      "usage_examples": [
+        {
+          "nubian": "dís˘éssın˘túr˘ımbélın, téddotōm˘ bāččın˘galámɡı˘mérran",
+          "english": "the reed grows in the water; from it they cut the pen for writing."
+        },
+        {
+          "nubian": "dísırtōn˘ɡálamım˘mérran",
+          "english": "they cut pens from the reeds."
+        },
+        {
+          "nubian": "ɡálamıd˘dísırtōm˘mérran",
+          "english": "they cut pens from the reeds."
+        }
+      ],
+      "etymology": "[< Ar. ديس id.]",
+      "arabic_translation": "ديس",
+      "arabic_script": "ديس",
+      "categories": [
+        "flora"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 67
+    },
+    {
+      "headword": "díu˘",
+      "headword_simple": "diu",
+      "pos": "n.",
+      "english": [
+        "horizontal beam",
+        "lintel",
+        "cross-beam",
+        "bar or rod from which heddles swing"
+      ],
+      "object_form": "díug˘, díwɡ(ı)˘",
+      "plural_form": "dfunč(ı)˘, díwinč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "kóle˘",
+          "english": "in water-wheel"
+        },
+        {
+          "nubian": "úmbu˘",
+          "english": "palm-trunk"
+        },
+        {
+          "nubian": "múɡdonč(ı)˘",
+          "english": "posts"
+        },
+        {
+          "nubian": "dfun˘úbbur˘",
+          "english": "a socket underneath in the center of the beam"
+        },
+        {
+          "nubian": "míššın˘úr˘",
+          "english": "the vertical axle"
+        }
+      ],
+      "etymology": "Sudan Ar. ديو id. Sudan Ar. معلاق id.",
+      "arabic_translation": "ديو",
+      "arabic_script": "ديو",
+      "categories": [
+        "architecture",
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 67
+    },
+    {
+      "headword": "-d(ı)˘",
+      "headword_simple": "-di",
+      "pos": "adj. in.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "adjectival suffix"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 67
+    },
+    {
+      "headword": "díb˘",
+      "headword_simple": "dib",
+      "pos": "n.",
+      "english": [
+        "castle",
+        "fortress (now ruined)"
+      ],
+      "object_form": "díbk(ı)˘ (dípk(ı)˘), -kı˘",
+      "plural_form": "díbı˘",
+      "verb_forms": {
+        "present": "dím-d(ı)˘ (§§2545 ff.) adj. appertaining to the (a) castle, etc."
+      },
+      "usage_examples": [
+        {
+          "nubian": "wad-nımérın˘díbır",
+          "english": "at the castle of Wad Nimtri (ruins about ten miles above Urdi)."
+        }
+      ],
+      "etymology": "[cp. ON. ⲁⲙⲙⲓ town, village GNT, s.v.]",
+      "categories": [
+        "places",
+        "architecture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 67
+    },
+    {
+      "headword": "díč˘",
+      "headword_simple": "dic",
+      "pos": "num.",
+      "grammar_refs": [
+        "§469"
+      ],
+      "english": [
+        "five (pausal form)"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 67
+    },
+    {
+      "headword": "díd",
+      "headword_simple": "did",
+      "pos": "v.t.",
+      "english": [
+        "revile",
+        "abuse",
+        "scold"
+      ],
+      "verb_forms": {
+        "present": "āı˘díd(ı)rı˘",
+        "perfect": "āı˘díd-korı˘ (dítk-)",
+        "imperative": "dít!"
+      },
+      "compounds": [
+        {
+          "form": "dídar",
+          "meaning": "reviling, etc."
+        },
+        {
+          "form": "dıdíd",
+          "meaning": "reviling, etc.",
+          "grammar_ref": "§§2256ff."
+        },
+        {
+          "form": "dídt(ı)˘",
+          "meaning": "reviling, etc. (= dídar)"
+        },
+        {
+          "form": "díd-an",
+          "meaning": "tell to revile, let revile, etc.",
+          "grammar_ref": "§§3890ff."
+        },
+        {
+          "form": "díd-bū-",
+          "meaning": "be in a reviled state or condition",
+          "grammar_ref": "§3931β"
+        },
+        {
+          "form": "dıd-ɛ-dól-",
+          "meaning": "be about to revile, etc.",
+          "grammar_ref": "§4022"
+        },
+        {
+          "form": "dıdɛd-āɡ-",
+          "meaning": "be in the situation of having reviled, etc.",
+          "grammar_ref": "§3877"
+        },
+        {
+          "form": "díd-kattı-",
+          "meaning": "be reviled, etc.",
+          "grammar_ref": "§4093"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āīɡı˘dıdedáɡın˘",
+          "english": "(s)he has reviled me."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 67
+    },
+    {
+      "headword": "diffɛ",
+      "headword_simple": "diffe",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b",
+        "§2234β",
+        "§§469²",
+        "2412"
+      ],
+      "english": [
+        "unripe date(s) at summit of palm"
+      ],
+      "object_form": "-fɛg˘",
+      "plural_form": "-fɛnč(i)˘",
+      "etymology": "[< díff- *summit + -ε quality of n. ess., so *what is the summit §2234β]",
+      "arabic_translation": "دفيك",
+      "arabic_script": "دفيك",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 67
+    },
+    {
+      "headword": "díg",
+      "headword_simple": "dig",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4341",
+        "§6204",
+        "§4347",
+        "§5538",
+        "§2781"
+      ],
+      "english": [
+        "get bound",
+        "get tied",
+        "get tied up",
+        "get bound by a bet",
+        "bind oneself by a bet",
+        "bet",
+        "wager",
+        "have a bet or wager"
+      ],
+      "verb_forms": {
+        "present": "aî˘dígrin˘; perf. aî˘dígkori˘ (˘díkkori˘). imperat. dîkl"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ógĭǧ˘dígın˘",
+          "english": "the man gets bound."
+        },
+        {
+          "nubian": "ógĭǧ˘díkkó˘",
+          "english": "the man got (has been) bound."
+        },
+        {
+          "nubian": "tárĭd˘dıgóskon˘",
+          "english": "the parcel has been tied up."
+        },
+        {
+          "nubian": "gĭd˘dıgóskó˘",
+          "english": "the grass has been tied up (...tied into a bundle)."
+        },
+        {
+          "nubian": "ter˘grĭš˘dımínged˘díkkon˘",
+          "english": "(s)he (has) bet ten piastres."
+        },
+        {
+          "nubian": "aî˘nélsıged˘ékkonom˘bıdígri˘",
+          "english": "I'll bet you I saw him (her, it, them)."
+        }
+      ],
+      "etymology": "[cogn. dég cover one's loins, dúg become clouded, tág get covered §2781]",
+      "categories": [
+        "law",
+        "social activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 67
+    },
+    {
+      "headword": "dígar˘",
+      "headword_simple": "digar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "getting bound",
+        "betting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dígíd",
+          "english": "getting bound, etc.; betting."
+        }
+      ],
+      "categories": [
+        "social activity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 67
+    },
+    {
+      "headword": "díg-an",
+      "headword_simple": "digan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff."
+      ],
+      "english": [
+        "tell to bet",
+        "let bet"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 67
+    },
+    {
+      "headword": "díg-bŭ-",
+      "headword_simple": "dig-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§3931β"
+      ],
+      "english": [
+        "be in a bound state or condition",
+        "be the subject of a bet"
+      ],
+      "verb_forms": {
+        "present": "aî˘dígbŭri˘ (˘díggŭri˘)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "fānűs˘díggūn˘",
+          "english": "the lantern is (has been) tied on (up)."
+        }
+      ],
+      "categories": [
+        "social activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 67
+    },
+    {
+      "headword": "díg-ır",
+      "headword_simple": "dig-ir",
+      "pos": "v.t.",
+      "english": [
+        "tie",
+        "tie up",
+        "tie on",
+        "bind",
+        "fasten",
+        "tether"
+      ],
+      "verb_forms": {
+        "present": "āî˘dıgírrı˘ (˘dıgírrı˘, §1803), ɛr˘díg(ı)rı˘n˘ (-rī˘ -rí˘); perf. āî˘dıgírkorı˘. imperat. dígır!, pl. dıgírwɛ! (˘˘, §˘). part. pres. díg(ı)rı˘l˘; part. past díg(ı)rɛ˘l˘. def. imperat. dıgrós! (-ró! §962) tie it (etc.) up!; pl. dıgróswɛ! (-róswɛ!, -rówwɛ! §724, -wέ!, -róssɛ! §687, -sέ!)."
+      },
+      "arabic_translation": "ربط",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "díg-ır (§§3671, 3710) examples",
+      "headword_simple": "dig-ir examples",
+      "english": [
+        "various uses of the root 'tie'"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bértı˘wígın˘díggūngé˘",
+          "english": "the goat bleats because it is tied up."
+        },
+        {
+          "nubian": "úln˘áxırro˘ğákar˘dígbūn˘",
+          "english": "the hook is fastened to the end of the line."
+        },
+        {
+          "nubian": "ín˘gírıš˘dımínged˘díggun˘",
+          "english": "ten piastres have been wagered about this."
+        },
+        {
+          "nubian": "írıd˘dígır˘",
+          "english": "tie the rope."
+        },
+        {
+          "nubian": "írıged˘dígır˘",
+          "english": "tie it (him, her, them) with (the) rope."
+        },
+        {
+          "nubian": "úlgɛd˘dígır˘",
+          "english": "tie it (them) with thread."
+        },
+        {
+          "nubian": "káčkı˘dıgírkorı˘",
+          "english": "I (have) tethered the horse."
+        }
+      ],
+      "categories": [
+        "grammar examples"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dígırar˘",
+      "headword_simple": "digirar",
+      "pos": "n.",
+      "english": [
+        "tying"
+      ],
+      "verb_forms": {
+        "participle": "dígıríd˘ (§§2256ff., 2265)"
+      },
+      "usage_examples": [],
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dígır-an˘",
+      "headword_simple": "digir-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to tie",
+        "let tie"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dıgírr-ɛg-ắğ-",
+      "headword_simple": "digirr-eg-aag-",
+      "pos": "v.t.",
+      "english": [
+        "be about to tie"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dıg(ı)r-ɛ-dól-",
+      "headword_simple": "dig(i)r-e-dol-",
+      "pos": "v.t.",
+      "english": [
+        "be about to tie"
+      ],
+      "verb_forms": {
+        "participle": "dıgírr-ɛ-dól-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dıgírr-ɛ-ğű-bǔ-",
+      "headword_simple": "digirr-e-guu-bu-",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on one's way (coming) to tie"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dıg(ı)r-ɛ-mắ-",
+      "headword_simple": "dig(i)r-e-maa-",
+      "pos": "v.t.",
+      "english": [
+        "become unable to tie"
+      ],
+      "verb_forms": {
+        "participle": "dıgírr-ɛ-mắ-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dıgírr-ɛ-nóg-",
+      "headword_simple": "digirr-e-nog-",
+      "pos": "v.t.",
+      "english": [
+        "go to tie"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dıgírr-ɛ-nóg-bǔ-",
+      "headword_simple": "digirr-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on one's way (going) to tie"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dıgírr-ɛ-tắ-",
+      "headword_simple": "digirr-e-taa-",
+      "pos": "v.t.",
+      "english": [
+        "come to tie"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dıgıred-ắğ-",
+      "headword_simple": "digired-aag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having tied"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dıgír-kattı-",
+      "headword_simple": "digir-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be tied"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "díggǔ-",
+      "headword_simple": "diggu-",
+      "pos": "stat.",
+      "english": [
+        "be in a bound (etc.) state"
+      ],
+      "verb_forms": {
+        "present": "state s.v. díğ"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dígır",
+      "headword_simple": "digir",
+      "pos": "v.i.",
+      "english": [
+        "fall",
+        "fall down",
+        "drop"
+      ],
+      "verb_forms": {
+        "present": "āî˘dıgírrı˘ (dıgírrı˘), ɛr˘díg(ı)rı˘n˘ (-rī˘, -rí˘); perf. āî˘dıgírkorı˘. part. pres. díg(ı)rı˘l˘; part. past díg(ı)rɛ˘l˘. def. perf. āî˘dıg(ı)róskorı˘."
+      },
+      "usage_examples": [
+        {
+          "nubian": "béntı˘dıgírkó˘",
+          "english": "the dates fell (have fallen), sc. from the palm(s) = béntı˘bốgkó˘."
+        },
+        {
+          "nubian": "árıdı˘dıgírkoran˘",
+          "english": "they fell (have fallen) to (on) the ground."
+        }
+      ],
+      "arabic_translation": "سقط",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    },
+    {
+      "headword": "dígırar˘",
+      "headword_simple": "digirar",
+      "pos": "n.",
+      "english": [
+        "falling"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 67
+    }
+  ]
+}

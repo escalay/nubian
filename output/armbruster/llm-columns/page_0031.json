@@ -1,0 +1,916 @@
+{
+  "page_number": 31,
+  "total_entries": 36,
+  "entries": [
+    {
+      "headword": "amínt-",
+      "headword_simple": "amint",
+      "grammar_refs": [
+        "§§ 5089-90",
+        "§ 5091",
+        "§ 5094"
+      ],
+      "english": [
+        "to show"
+      ],
+      "verb_forms": {
+        "present": "ái˘amíntiri, er˘amíntin (-tín, -tín்); fut. ái˘bamíntiri; perf. ái˘amíntigori (N. -iko-, -ıho-). imperative amínti! subjunctive past ái˘amíntisı (-su). definite perfect ái˘amíntóskori."
+      },
+      "arabic_translation": "يري، يعرض",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "amíntar",
+      "headword_simple": "amintar",
+      "pos": "n.",
+      "english": [
+        "showing",
+        "demonstration"
+      ],
+      "verb_forms": {
+        "present": "ái˘amíntiri"
+      },
+      "usage_examples": [
+        {
+          "nubian": "samílgı˘ǧawắbk˘amíntigori",
+          "english": "I showed (have shown) the letter to the sheikh."
+        },
+        {
+          "nubian": "áig˘amíntigómunan",
+          "english": "they didn't show (haven't shown) me (him, her, it, them, §§ 5089-90)."
+        },
+        {
+          "nubian": "dúngıg˘amíntigoran",
+          "english": "they showed (have shown) (me, you, him, her, us, you (pl.), them) the money (§ 5091)."
+        },
+        {
+          "nubian": "kắg˘amíntigómunan",
+          "english": "they didn't show (haven't shown) (me, you, him, her, us, you (pl.), them) the house."
+        },
+        {
+          "nubian": "ái˘bamíntímunun",
+          "english": "I shall not show him (her, it, them, to you, him, her, it, you (pl.), them, § 5094)."
+        }
+      ],
+      "arabic_translation": "عرض، إظهار",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "amínt-an",
+      "headword_simple": "amint-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3890"
+      ],
+      "english": [
+        "tell to show",
+        "let show"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "amíntir-ɛg-ắg-",
+      "headword_simple": "amintir-eg-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4071 ff."
+      ],
+      "english": [
+        "to show"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "amínt-ɛ-dól-",
+      "headword_simple": "amint-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 4022",
+        "§ 4027"
+      ],
+      "english": [
+        "be about to show"
+      ],
+      "verb_forms": {
+        "present": "amínt-ɛ-dól- (-tºd-); amíntir-ɛ-dól- (-rºd-)"
+      },
+      "usage_examples": [],
+      "categories": [
+        "intent / aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "amínt-ɛ-ǧǔ-bǔ-",
+      "headword_simple": "amint-e-gu-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 4069"
+      ],
+      "english": [
+        "be on one's way (coming) to show"
+      ],
+      "categories": [
+        "directional / aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "amínt-ɛ-mắ-",
+      "headword_simple": "amint-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4036",
+        "§ 4041"
+      ],
+      "english": [
+        "become unable to show"
+      ],
+      "categories": [
+        "disability / aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "amíntir-ɛ-nóg-",
+      "headword_simple": "amintir-e-nog-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4048 ff."
+      ],
+      "english": [
+        "go to show"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "amíntir-ɛ-nóg-bǔ-",
+      "headword_simple": "amintir-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 546",
+        "§ 4058"
+      ],
+      "english": [
+        "be on one's way (going) to show"
+      ],
+      "categories": [
+        "motion / aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "amíntir-ɛ-tắ-",
+      "headword_simple": "amintir-e-ta-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4060 ff."
+      ],
+      "english": [
+        "come to show"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "amínti-kattī-",
+      "headword_simple": "aminti-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be shown"
+      ],
+      "categories": [
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "ām-mắg-",
+      "headword_simple": "ammag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 601",
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in stealing (from)",
+        "continually (habitually) steal (from)"
+      ],
+      "categories": [
+        "crimes",
+        "aspect / habitual"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "ām-mắgır-",
+      "headword_simple": "ammagir-",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 601",
+        "§ 3838",
+        "§§ 4666, 4760, 4695"
+      ],
+      "english": [
+        "be engaged in causing or allowing to be tired",
+        "continually (habitually) cause or allow to be tired"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "jóm dıgríg árg˘āmmắgırkó",
+          "english": "(s)he (it) was (has been) annoying us for many days."
+        }
+      ],
+      "categories": [
+        "causative",
+        "feelings"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "ām-máltan-",
+      "headword_simple": "ammaltan-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 601",
+        "§ 3838"
+      ],
+      "english": [
+        "be (in process of) becoming (part of) the right bank",
+        "continually become (part of) the right bank"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árt˘āmmáltanın",
+          "english": "the island is (keeps on) becoming part of the right bank (of the Nile)."
+        }
+      ],
+      "categories": [
+        "geography / nile"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "ām-mɛdέ-",
+      "headword_simple": "ammede-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 601",
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in signing",
+        "continually (habitually) sign"
+      ],
+      "categories": [
+        "bureaucracy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "ām-mέr-",
+      "headword_simple": "ammer-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§ 601",
+        "§§ 3831 ff."
+      ],
+      "english": [
+        "be engaged in cutting",
+        "continually (habitually) cut"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "súlu˘mɛrkúpk˘āmmέrın",
+          "english": "the shoemaker is cutting (habitually cuts) out shoes."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "ām-mέrelan-",
+      "headword_simple": "ammerelan-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 601",
+        "§ 3839"
+      ],
+      "english": [
+        "be (in process of) curdling",
+        "continually curdle"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íčč˘āmmέrelanın",
+          "english": "the milk is (keeps on) curdling."
+        }
+      ],
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 31
+    },
+    {
+      "headword": "ām-mír-",
+      "headword_simple": "ammir",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in hindering",
+        "continually hinder",
+        "habitually hinder"
+      ],
+      "verb_forms": {
+        "present": "āg-mír-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ām-míllan-",
+      "headword_simple": "ammillan",
+      "pos": "v.i.",
+      "english": [
+        "be becoming bad",
+        "continually become bad",
+        "habitually become bad"
+      ],
+      "verb_forms": {
+        "present": "āg-míl-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ām-mísir-",
+      "headword_simple": "ammisir",
+      "pos": "v.t.",
+      "english": [
+        "be missing",
+        "continually miss",
+        "habitually miss"
+      ],
+      "verb_forms": {
+        "present": "āg-mí-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ām-mísse-",
+      "headword_simple": "ammisse",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in sprinkling",
+        "continually sprinkle",
+        "habitually sprinkle"
+      ],
+      "verb_forms": {
+        "present": "āg-mís-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ām-món-",
+      "headword_simple": "ammon",
+      "pos": "v.t. and i.",
+      "english": [
+        "be engaged in hating",
+        "be engaged in refusing",
+        "continually refuse",
+        "habitually refuse"
+      ],
+      "verb_forms": {
+        "present": "āg-món-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ām-mór-",
+      "headword_simple": "ammor",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in tying",
+        "continually tie",
+        "habitually tie"
+      ],
+      "verb_forms": {
+        "present": "āg-mór-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ām-múg-",
+      "headword_simple": "ammug",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in leaving",
+        "continually leave",
+        "habitually leave"
+      ],
+      "verb_forms": {
+        "present": "āg-múg-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ām-múkkı-",
+      "headword_simple": "ammukki",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in cutting",
+        "continually cut",
+        "habitually cut"
+      ],
+      "verb_forms": {
+        "present": "āg-múk-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ām-múkkı-",
+      "headword_simple": "ammukki",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in crossing",
+        "continually cross",
+        "habitually cross"
+      ],
+      "verb_forms": {
+        "present": "āg-múk-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ām-murré-",
+      "headword_simple": "ammurre",
+      "pos": "v.i.",
+      "english": [
+        "be engaged in strolling",
+        "continually stroll",
+        "habitually stroll"
+      ],
+      "verb_forms": {
+        "present": "āg-mur-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ár˘āmmurréɡoru˘",
+          "english": "we were (have been) taking a walk; we used to go for walks."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ām-múruɡ-",
+      "headword_simple": "ammurug",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in cutting off",
+        "continually cut off",
+        "habitually cut off"
+      ],
+      "verb_forms": {
+        "present": "āg-múr-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ām-múttı-",
+      "headword_simple": "ammutti",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in reaping",
+        "continually reap",
+        "habitually reap"
+      ],
+      "verb_forms": {
+        "present": "āg-mút-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tín˘díltỉk˘kỉsórkɛd˘āmmúttin˘",
+          "english": "(s)he is cutting (habitually cuts) their hair with scissors."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "amrós˘",
+      "headword_simple": "amros",
+      "pos": "n.",
+      "english": [
+        "rainbow"
+      ],
+      "verb_forms": {
+        "present": "ām-múr-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "amuntóɡo˘",
+      "headword_simple": "amuntogo",
+      "pos": "n.",
+      "english": [
+        "a village on the right bank of the Nile, 16 miles above El-Xándaq (Hándaɡ˘)"
+      ],
+      "object_form": "-toɡóɡ˘",
+      "usage_examples": [
+        {
+          "nubian": "amuntóɡor˘",
+          "english": "at (to) Amentego."
+        },
+        {
+          "nubian": "amuntóɡon˘",
+          "english": "(s)he (it) is (they are) at Amentego."
+        }
+      ],
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "ámur˘",
+      "headword_simple": "amur",
+      "pos": "n.",
+      "english": [
+        "order",
+        "command"
+      ],
+      "object_form": "amúrk(ı)˘, -ki˘",
+      "plural_form": "awámir˘",
+      "verb_forms": {
+        "present": "ām-múr-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ámur˘bélkon˘",
+          "english": "the (an) order came (has come) out (was, has been, issued)."
+        },
+        {
+          "nubian": "amúrk˘ōsóskona?",
+          "english": "has (s)he issued the (an) order?"
+        },
+        {
+          "nubian": "tér˘amúrkı˘déŋkó˘",
+          "english": "(s)he gave (has given) me the (an) order."
+        }
+      ],
+      "arabic_translation": "أمر",
+      "arabic_script": "أَمْر",
+      "categories": [
+        "governance"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "án˘",
+      "headword_simple": "an",
+      "grammar_refs": [
+        "§2604"
+      ],
+      "english": [
+        "of me",
+        "my"
+      ],
+      "categories": [
+        "grammar",
+        "pronouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "án˘",
+      "headword_simple": "an",
+      "grammar_refs": [
+        "§2604"
+      ],
+      "english": [
+        "of us",
+        "our"
+      ],
+      "categories": [
+        "grammar",
+        "pronouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "án",
+      "headword_simple": "an",
+      "pos": "v.t.",
+      "english": [
+        "say",
+        "say to",
+        "tell",
+        "bid",
+        "let",
+        "allow"
+      ],
+      "verb_forms": {
+        "present": "ām-múr-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs",
+        "communication"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 31
+    },
+    {
+      "headword": "án˘",
+      "headword_simple": "an",
+      "pos": "v.",
+      "grammar_refs": [
+        "§211",
+        "§601",
+        "§680",
+        "§3890ff",
+        "§5644ff",
+        "§939",
+        "§962",
+        "§724",
+        "§687",
+        "§5659",
+        "§5369b",
+        "§4664",
+        "§5649-53",
+        "§566",
+        "§567",
+        "§5654"
+      ],
+      "english": [
+        "say",
+        "tell",
+        "constituting the verbal part of a verb-complex",
+        "forming the jussive mood (let)"
+      ],
+      "verb_forms": {
+        "present": "aî...ándi, εr...ánin (ánĩ, ání῀ ) [subj. past aî...ánsi (cássi §680, -su)]"
+      },
+      "compounds": [
+        {
+          "form": "tókkon˘...-ámmen!",
+          "meaning": "negative imperative: don't say (that)...!"
+        },
+        {
+          "form": "-ános!",
+          "meaning": "definite imperative"
+        },
+        {
+          "form": "nógan!",
+          "meaning": "jussive mood: let him/her go! / tell him/her to go!"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álim˘mudír˘ékkí˘dólín˘an",
+          "english": "tell áli that the manager wants him (lit. say to áli 'the manager wants you')"
+        },
+        {
+          "nubian": "tékk˘éssí˘gúgrí˘dígrín˘an",
+          "english": "tell him (her) (that) the hot water is (too) much"
+        },
+        {
+          "nubian": "marískír˘ándiá?",
+          "english": "shall I tell him (her) to make less?"
+        },
+        {
+          "nubian": "tókkon˘tāgomunan˘ámmen!",
+          "english": "don't say they didn't (haven't) come!"
+        },
+        {
+          "nubian": "aî˘tékkí˘bínógandi",
+          "english": "I shall tell him (her) to go"
+        },
+        {
+          "nubian": "εr˘bíwḗmunun",
+          "english": "you will not tell him (her)"
+        },
+        {
+          "nubian": "aî˘tírgí˘nógandi",
+          "english": "I tell them to go"
+        },
+        {
+          "nubian": "tāgorandé?",
+          "english": "have they come?"
+        },
+        {
+          "nubian": "síkkandí",
+          "english": "I'll send to inquire (lit. I will tell someone to ask)"
+        },
+        {
+          "nubian": "sālúmgí˘nógan!",
+          "english": "tell Sālim to go!, let Sālim go!"
+        },
+        {
+          "nubian": "áli˘tán˘tā˘sālúmgí˘áigí˘wḗdēnan",
+          "english": "let Sālim tell me when áli comes"
+        },
+        {
+          "nubian": "tékk˘áigí˘wḗdēnanó!",
+          "english": "let him (her) tell me!"
+        },
+        {
+          "nubian": "áigí˘nógan!",
+          "english": "let me go!"
+        },
+        {
+          "nubian": "áigí˘ng˘áwan",
+          "english": "let me do this (see that I do this)"
+        },
+        {
+          "nubian": "álíj˘já˘kíttεraj˘já˘nógan!",
+          "english": "let áli either be silent or go away!"
+        },
+        {
+          "nubian": "sámíl˘nógan-ḗ",
+          "english": "the sheikh says (s)he (it) is to go"
+        },
+        {
+          "nubian": "tòkkon-nógmenan!",
+          "english": "tell him (her) not to go!, let him (her) not go!"
+        }
+      ],
+      "etymology": "[specialized use of án *have a tendency (§211)]",
+      "arabic_translation": "يقول، يخبر، لـ (أسلوب الأمر)",
+      "ipa": "/an/",
+      "categories": [
+        "Communication",
+        "Grammar",
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 31
+    }
+  ]
+}

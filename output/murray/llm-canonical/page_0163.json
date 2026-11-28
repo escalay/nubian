@@ -1,0 +1,641 @@
+{
+  "book_page_number": 115,
+  "letter_section": "L",
+  "entries": [
+    {
+      "headword": "-l",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "-λ"
+        }
+      ],
+      "english": [
+        "nominative suffix"
+      ],
+      "usage_examples": [
+        "κΟΤΕΙΝΟΤ-λ the egg",
+        "ΔΟΤ-λ the boat"
+      ],
+      "arabic_translation": "علامة الرفع",
+      "arabic_script": "علامة الرفع",
+      "ipa": "/l/",
+      "simple_roman": "l",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "-l",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-la"
+        },
+        {
+          "dialect": "KD",
+          "form": "-r"
+        },
+        {
+          "dialect": "KD",
+          "form": "-ro"
+        },
+        {
+          "dialect": "ON",
+          "form": "-λα"
+        },
+        {
+          "dialect": "ON",
+          "form": "-λο"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-r"
+        },
+        {
+          "dialect": "Mid",
+          "form": "-ri"
+        }
+      ],
+      "english": [
+        "to",
+        "at",
+        "in"
+      ],
+      "variant_forms": [
+        "-la-tōn (from)",
+        "-la-kin (for, to, after)"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "l-",
+          "meaning": "Ge'ez"
+        },
+        {
+          "language": "Hamitic",
+          "form": "r",
+          "meaning": "Ancient Egyptian"
+        },
+        {
+          "language": "Nilotic",
+          "form": "-li",
+          "meaning": "Barea"
+        }
+      ],
+      "arabic_translation": "إلى، في، عند",
+      "arabic_script": "إلى، في، عند",
+      "ipa": "/la/",
+      "simple_roman": "la",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay gē-la jē-re. = I go to the house."
+    },
+    {
+      "headword": "labi",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "labi"
+        }
+      ],
+      "english": [
+        "doubtless",
+        "certainly"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "Almkv. doubtless"
+      ],
+      "arabic_translation": "بلا شك",
+      "arabic_script": "بلا شك",
+      "simple_roman": "labi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "lā budd",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "lag",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "lag"
+        }
+      ],
+      "english": [
+        "speak",
+        "talk"
+      ],
+      "usage_examples": [
+        "AR. laġw"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "laġw",
+          "meaning": "babble, nonsense"
+        }
+      ],
+      "arabic_translation": "يتحدث",
+      "arabic_script": "تحدث",
+      "ipa": "/laɡ/",
+      "simple_roman": "lag",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "lagaj-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "lagaj-ē"
+        }
+      ],
+      "english": [
+        "cry aloud",
+        "roar",
+        "contention"
+      ],
+      "variant_forms": [
+        "lagaj (s. contention)"
+      ],
+      "arabic_translation": "يصيح",
+      "arabic_script": "لغط",
+      "ipa": "/laˈɡadʒeː/",
+      "simple_roman": "lagaj-ee",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "lákin",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "lákin"
+        }
+      ],
+      "english": [
+        "than",
+        "more than",
+        "for"
+      ],
+      "variant_forms": [
+        "lékin"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "-nkīn",
+          "meaning": "Kunama"
+        }
+      ],
+      "arabic_translation": "أكثر من، لأجل",
+      "arabic_script": "أكثر من، لـ",
+      "ipa": "/ˈlaːkin/",
+      "simple_roman": "lakin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "laš",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "laš"
+        }
+      ],
+      "english": [
+        "a large whiskered fish"
+      ],
+      "variant_forms": [
+        "laš-kō"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "leinggi",
+          "meaning": "Coptic scaled fish"
+        }
+      ],
+      "arabic_translation": "سمكة كبيرة ذات شارب",
+      "arabic_script": "سمكة",
+      "ipa": "/laʃ/",
+      "simple_roman": "lash",
+      "categories": [
+        "animal",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-lē",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-lē"
+        },
+        {
+          "dialect": "M",
+          "form": "-rē"
+        }
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "arabic_translation": "هل",
+      "arabic_script": "هل (أداة سؤال)",
+      "ipa": "/leː/",
+      "simple_roman": "lee",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "lebde",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "lebde"
+        },
+        {
+          "dialect": "K",
+          "form": "left-ē"
+        }
+      ],
+      "english": [
+        "return"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "lafat",
+          "meaning": "to turn"
+        }
+      ],
+      "arabic_translation": "يعود",
+      "arabic_script": "رجع",
+      "ipa": "/ˈlebde/",
+      "simple_roman": "lebde",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "ledin",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ledin"
+        }
+      ],
+      "english": [
+        "for"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ladan",
+          "meaning": "at, near, for"
+        }
+      ],
+      "arabic_translation": "لأجل، من عند",
+      "arabic_script": "من لدن",
+      "ipa": "/ˈledin/",
+      "simple_roman": "ledin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "lehda",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "lehda"
+        }
+      ],
+      "english": [
+        "time",
+        "hour"
+      ],
+      "variant_forms": [
+        "lehday-en (straightway, lit. 'it is the hour')"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "el ahd",
+          "meaning": "the time"
+        }
+      ],
+      "arabic_translation": "وقت، ساعة",
+      "arabic_script": "وقت",
+      "ipa": "/ˈlehda/",
+      "simple_roman": "lehda",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "les",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "les"
+        }
+      ],
+      "english": [
+        "wet"
+      ],
+      "variant_forms": [
+        "les-añ (grow wet)",
+        "lesig (wet)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "lathik",
+          "meaning": "wet, sticky"
+        }
+      ],
+      "arabic_translation": "مبلل",
+      "arabic_script": "رطب",
+      "ipa": "/les/",
+      "simple_roman": "les",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "libbi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "libbi"
+        }
+      ],
+      "english": [
+        "corn",
+        "grain of corn"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "lubb",
+          "meaning": "kernel, core"
+        },
+        {
+          "language": "Nilotic",
+          "form": "lob",
+          "meaning": "Dinka"
+        }
+      ],
+      "arabic_translation": "لب، ذرة، حبوب",
+      "arabic_script": "لب",
+      "ipa": "/ˈlibbi/",
+      "simple_roman": "libbi",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "lil",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "lil"
+        }
+      ],
+      "english": [
+        "mourn",
+        "make an uproar"
+      ],
+      "variant_forms": [
+        "lil-ar (s. mourning, lamentation)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "lal, lil",
+          "meaning": "Beja mourning"
+        }
+      ],
+      "arabic_translation": "ينتحب، يولول",
+      "arabic_script": "نواح",
+      "ipa": "/lil/",
+      "simple_roman": "lil",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "lim",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "lim"
+        }
+      ],
+      "english": [
+        "why?"
+      ],
+      "arabic_translation": "لماذا؟",
+      "arabic_script": "لماذا",
+      "ipa": "/lim/",
+      "simple_roman": "lim",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "lin",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "lin"
+        }
+      ],
+      "english": [
+        "it is"
+      ],
+      "arabic_translation": "إنه يكون",
+      "arabic_script": "يكون",
+      "ipa": "/lin/",
+      "simple_roman": "lin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "-l + -in",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-lo",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "-lo"
+        }
+      ],
+      "english": [
+        "in",
+        "at",
+        "to"
+      ],
+      "arabic_translation": "في، إلى",
+      "arabic_script": "في",
+      "ipa": "/lo/",
+      "simple_roman": "lo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-logo",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-logo"
+        },
+        {
+          "dialect": "M",
+          "form": "-log"
+        },
+        {
+          "dialect": "ON",
+          "form": "-λογο"
+        }
+      ],
+      "english": [
+        "by means of",
+        "with"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "loko",
+          "meaning": "Shilluk beside"
+        }
+      ],
+      "arabic_translation": "بواسطة، مع",
+      "arabic_script": "بـ، بواسطة",
+      "ipa": "/ˈloɡo/",
+      "simple_roman": "logo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "luf",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "luf"
+        }
+      ],
+      "english": [
+        "throw"
+      ],
+      "usage_examples": [
+        "HAM. Som. lif quoit"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "lif",
+          "meaning": "Somali quoit"
+        }
+      ],
+      "arabic_translation": "يرمي",
+      "arabic_script": "رمى",
+      "ipa": "/luf/",
+      "simple_roman": "luf",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 115. Note that '-l^1' is a multifaceted postposition with dialectal variations across Kenzi, Mahas, Dongolawi, and Old Nubian. Several entries such as 'labi', 'lag', and 'lehda' show clear Arabic influences common in Kenzi. Many conjunctives and interrogative particles were identified in Mahas."
+}

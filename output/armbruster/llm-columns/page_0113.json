@@ -1,0 +1,826 @@
+{
+  "page_number": 113,
+  "total_entries": 28,
+  "entries": [
+    {
+      "headword": "ğúrud˘",
+      "headword_simple": "gurud",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462"
+      ],
+      "english": [
+        "saliva"
+      ],
+      "object_form": "ğurúdk(ι)˘, -útk(ι)˘, -útt(ι)˘, -ki˘, -ti˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/ˈɡuːrud/",
+      "categories": [
+        "Body parts"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 113
+    },
+    {
+      "headword": "ğúrum",
+      "headword_simple": "gurum",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 6214",
+        "§ 551",
+        "§ 550",
+        "§ 4696 a"
+      ],
+      "english": [
+        "knead (i.e. disintegrate by kneading)",
+        "work with the hand",
+        "squeeze",
+        "crumble or crush in the hand",
+        "not used of kneading dough"
+      ],
+      "verb_forms": {
+        "present": "âi˘ğurúm(í)ri˘, εr˘ğúrumin˘ (-mí˘, -míṇ˘ )"
+      },
+      "compounds": [
+        {
+          "form": "ğúrumar˘",
+          "meaning": "kneading and",
+          "grammar_ref": "§§ 2200 ff."
+        },
+        {
+          "form": "ğurumíd˘",
+          "meaning": "kneading, etc.",
+          "grammar_ref": "§§ 2256 ff."
+        },
+        {
+          "form": "ğúrum-an",
+          "meaning": "tell to knead, etc., let knead, etc.",
+          "grammar_ref": "§§ 3890 ff."
+        },
+        {
+          "form": "ğúrum-bū-",
+          "meaning": "be in a kneaded (etc.) state or condition.",
+          "grammar_ref": "§ 3931 β"
+        },
+        {
+          "form": "ğurumεd-áğ-",
+          "meaning": "be in the situation of having kneaded, etc.",
+          "grammar_ref": "§§ 3877 ff."
+        },
+        {
+          "form": "ğurúm-katti-",
+          "meaning": "be kneaded, etc.",
+          "grammar_ref": "§ 4093"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kanísse˘ğurumkáttimunun, áttikattın, ğákkattın",
+          "english": "dough is not disintegrated by kneading, it is mixed by beating up, mixed by kneading."
+        },
+        {
+          "nubian": "ε̄́ṇč˘ágwağ˘ğurúmran˘íččir˘noptóṇ-karam",
+          "english": "(the) women knead (a mass of) soft dates that they may melt (s.v. nob-tó) into the milk."
+        },
+        {
+          "nubian": "ε̄́n˘umbúdk˘éssın˘túr˘tεnn˘ígεğ˘ğúrumin",
+          "english": "the woman crushes the salt in the water with her hand."
+        },
+        {
+          "nubian": "ágwa˘ğurúmbūn",
+          "english": "the lump of soft dates is (i.e. has been) kneaded."
+        }
+      ],
+      "ipa": "/ˈɡuːrum/",
+      "categories": [
+        "Actions",
+        "Cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 113
+    },
+    {
+      "headword": "ğwír",
+      "headword_simple": "gwir",
+      "english": [
+        "go and count, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğwír = ğu-ír s.v. ğú",
+          "english": "go and count, etc."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 113
+    },
+    {
+      "headword": "ğwúndur",
+      "headword_simple": "gwundur",
+      "english": [
+        "go and insert, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğwúndur = ğúndur s.v. ğú",
+          "english": "go and insert, etc."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 113
+    },
+    {
+      "headword": "háb",
+      "headword_simple": "hab",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1393",
+        "§4696 b",
+        "§821",
+        "§517",
+        "§808"
+      ],
+      "english": [
+        "grain, corn",
+        "bead"
+      ],
+      "object_form": "hábk(ι)˘, hápk(ι)˘, -ki˘",
+      "plural_form": "hábi",
+      "usage_examples": [
+        {
+          "nubian": "ín˘símsım˘hábun",
+          "english": "this is (a) grain of sesame."
+        },
+        {
+          "nubian": "símsım˘háb˘bέg˘élkori",
+          "english": "I (have) found a grain of sesame."
+        },
+        {
+          "nubian": "fílfil˘hápk˘úndur",
+          "english": "put a pepper-corn (some pepper-corns) in."
+        }
+      ],
+      "etymology": "[< حب id.]",
+      "arabic_script": "حب",
+      "ipa": "/hab/",
+      "categories": [
+        "Agriculture",
+        "Objects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 113
+    },
+    {
+      "headword": "hábar",
+      "headword_simple": "habar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1397",
+        "§5369 b"
+      ],
+      "english": [
+        "news",
+        "information"
+      ],
+      "object_form": "habárk(ι)˘, hábark(ι)˘, -ki˘",
+      "plural_form": "hábarι",
+      "compounds": [
+        {
+          "form": "habárkı-dε̌n",
+          "meaning": "give news to, inform, let know, tell (the speaker).",
+          "grammar_ref": "§5568"
+        },
+        {
+          "form": "habárkı-tır",
+          "meaning": "give news to, inform, let know, tell (other than the speaker).",
+          "grammar_ref": "§5569"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âigι˘habárkι˘dέndan",
+          "english": "they inform me."
+        },
+        {
+          "nubian": "âigι˘habárkι˘bıdέndan",
+          "english": "they will inform me."
+        },
+        {
+          "nubian": "ékkι˘habárkι˘tíddi",
+          "english": "I'll let you know."
+        },
+        {
+          "nubian": "ékkι˘habárkι˘bıtíddi",
+          "english": "I shall let you know."
+        },
+        {
+          "nubian": "âigι˘habárkıdε̌ndan",
+          "english": "they inform me."
+        },
+        {
+          "nubian": "âigı˘bıhabárkıdε̄nıṇ",
+          "english": "(s)he will inform me."
+        }
+      ],
+      "etymology": "[< خبر id.]",
+      "arabic_translation": "خبر",
+      "arabic_script": "خبر",
+      "ipa": "/ˈhabar/",
+      "categories": [
+        "Communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 113
+    },
+    {
+      "headword": "hábǎšĭ˘",
+      "headword_simple": "habaši",
+      "pos": "n.",
+      "english": [
+        "Abyssinian"
+      ],
+      "object_form": "-šĭg˘",
+      "plural_form": "habǎšínč(ĭ)˘",
+      "etymology": "[< حبشي id.]",
+      "arabic_translation": "حبشي",
+      "arabic_script": "حبشي",
+      "ipa": "/ˈhábǎʃǐ/",
+      "categories": [
+        "people",
+        "nationality"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 113
+    },
+    {
+      "headword": "hábba˘",
+      "headword_simple": "habba",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b",
+        "§821",
+        "§808"
+      ],
+      "english": [
+        "grain",
+        "corn",
+        "bead"
+      ],
+      "object_form": "-bag˘",
+      "plural_form": "-banč(ĭ)˘",
+      "usage_examples": [
+        {
+          "nubian": "máren˘hábba˘",
+          "english": "grain(s) of millet"
+        },
+        {
+          "nubian": "símsim˘hábba˘",
+          "english": "grain(s) of sesame"
+        },
+        {
+          "nubian": "fílfíl˘hábba˘",
+          "english": "peppercorn(s)"
+        },
+        {
+          "nubian": "dáwan˘hábba˘",
+          "english": "pill(s)"
+        }
+      ],
+      "etymology": "[< حبة id.]",
+      "arabic_translation": "حبة",
+      "arabic_script": "حبة",
+      "categories": [
+        "nature",
+        "agriculture",
+        "jewelry"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 113
+    },
+    {
+      "headword": "hábbu˘",
+      "headword_simple": "habbu",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d"
+      ],
+      "english": [
+        "syphilis",
+        "syphilitic sore"
+      ],
+      "object_form": "-bug˘",
+      "plural_form": "hábbunč(ĭ)˘",
+      "usage_examples": [
+        {
+          "nubian": "hább˘ádd˘imbelóskon˘",
+          "english": "I have contracted syphilis, lit. syphilis has risen on me"
+        },
+        {
+          "nubian": "N. hább˘āíd˘imbelóskó˘",
+          "english": "I have contracted syphilis, lit. syphilis has risen on me"
+        }
+      ],
+      "etymology": "[< حبه pimple]",
+      "arabic_translation": "حبة (بمعنى دمل)",
+      "arabic_script": "حبه",
+      "categories": [
+        "medical",
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 113
+    },
+    {
+      "headword": "habír˘",
+      "headword_simple": "habir",
+      "pos": "n.",
+      "english": [
+        "guide"
+      ],
+      "object_form": "-írk(ĭ)˘, -ki˘",
+      "plural_form": "-íri˘",
+      "etymology": "[< خبير id.]",
+      "arabic_translation": "خبير",
+      "arabic_script": "خبير",
+      "categories": [
+        "people",
+        "travel"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 113
+    },
+    {
+      "headword": "hábid˘",
+      "headword_simple": "habid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b",
+        "§2462"
+      ],
+      "english": [
+        "Calotropis procera",
+        "a shrub"
+      ],
+      "object_form": "habídk(ĭ)˘, -ítk(ĭ)˘, -ítt(ĭ)˘, -ki˘, -ti˘",
+      "verb_forms": {
+        "present": "hábinn˘v., inn˘v.c., -in˘c."
+      },
+      "usage_examples": [
+        {
+          "nubian": "hábin˘óllir˘bún˘",
+          "english": "(s)he (it) is (lies) in the shade of the C. procera."
+        }
+      ],
+      "arabic_translation": "عشر",
+      "categories": [
+        "nature",
+        "plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 113
+    },
+    {
+      "headword": "haddám˘",
+      "headword_simple": "haddam",
+      "pos": "n.",
+      "english": [
+        "servant"
+      ],
+      "object_form": "-ámg(ĭ)˘, -gi˘",
+      "plural_form": "-ámi˘",
+      "verb_forms": {
+        "present": "haddám-an- (§3910α) v.i. become a servant; haddāman-ā́g- (§3926) v.i. having become a servant, reside"
+      },
+      "usage_examples": [
+        {
+          "nubian": "hakímgonon˘haddāmanágın˘",
+          "english": "he’s the doctor’s servant, lit. having become a servant he lives with the doctor."
+        }
+      ],
+      "etymology": "[< خدّام id.]",
+      "arabic_translation": "خادم / خدّام",
+      "arabic_script": "خدام",
+      "categories": [
+        "people",
+        "occupations"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 113
+    },
+    {
+      "headword": "haddĭré˘",
+      "headword_simple": "haddire",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3635",
+        "§2200ff",
+        "§2207",
+        "§2256ff",
+        "§2260",
+        "§3890ff",
+        "§3899"
+      ],
+      "english": [
+        "make ready",
+        "prepare"
+      ],
+      "verb_forms": {
+        "present": "ai˘haddĭrérĭ˘ ; perform perfect: ai˘haddĭré-gori˘ (N. -ëko-, -ëho-). imperative: haddĭré! definite imperative: haddĭrérōs!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "hammámgĭ˘haddĭrégó˘",
+          "english": "he (has) got the bath ready."
+        },
+        {
+          "nubian": "āīúńguh˘haddĭrériddĭ˘",
+          "english": "I prepare each of these."
+        },
+        {
+          "nubian": "terúńguh˘haddĭrérirĭn˘",
+          "english": "(s)he prepares (each of) these."
+        }
+      ],
+      "etymology": "[< imperat. or imperf. stem of حضر id. +-έ §3635]",
+      "arabic_translation": "يجهّز / يحضّر",
+      "arabic_script": "حضر",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 113
+    },
+    {
+      "headword": "haddırēr˘eg˘ág-",
+      "headword_simple": "haddirēregag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4071 ff."
+      ],
+      "english": [
+        "be about to make ready"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hammámgı˘haddıréran",
+          "english": "let him prepare the bath; they prepare the bath."
+        }
+      ],
+      "categories": [
+        "actions",
+        "preparation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "haddırēr˘ε˘dól-",
+      "headword_simple": "haddireredol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§§ 4016-17",
+        "4022",
+        "4027"
+      ],
+      "english": [
+        "be about to make ready"
+      ],
+      "categories": [
+        "actions",
+        "preparation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "haddırēr˘ε˘ǧú˘bŭ-",
+      "headword_simple": "haddirereǧubu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 4069"
+      ],
+      "english": [
+        "be on one's way (coming) to make ready"
+      ],
+      "categories": [
+        "actions",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "haddırēr˘ε˘mā-",
+      "headword_simple": "haddirerema-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4016-17",
+        "4036",
+        "4041"
+      ],
+      "english": [
+        "become unable to make ready"
+      ],
+      "categories": [
+        "actions",
+        "failure"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "haddırēr˘ε˘nóg",
+      "headword_simple": "haddirerenog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4048 ff."
+      ],
+      "english": [
+        "go to make ready"
+      ],
+      "categories": [
+        "actions",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "haddırēr˘ε˘nóg˘bŭ-",
+      "headword_simple": "haddirerenogbu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 546",
+        "§ 4058"
+      ],
+      "english": [
+        "be on one's way (going) to make ready"
+      ],
+      "categories": [
+        "actions",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "haddırēr˘ε˘tā",
+      "headword_simple": "haddirereta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4060 ff."
+      ],
+      "english": [
+        "come to make ready"
+      ],
+      "categories": [
+        "actions",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "haddırēred˘ág-",
+      "headword_simple": "haddireredag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877 ff."
+      ],
+      "english": [
+        "be in the situation of having made ready"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kálgı˘haddırēredágran",
+          "english": "they have prepared (the) food."
+        }
+      ],
+      "categories": [
+        "actions",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "haddırég˘ır",
+      "headword_simple": "haddirégir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3693"
+      ],
+      "english": [
+        "cause to be ready",
+        "allow to be ready",
+        "make ready",
+        "prepare"
+      ],
+      "verb_forms": {
+        "present": "aı˘haddırégiddı"
+      },
+      "usage_examples": [
+        {
+          "nubian": "hammámgı˘haddırégır",
+          "english": "get the bath ready."
+        },
+        {
+          "nubian": "haddırērōskori",
+          "english": "I have got it ready."
+        }
+      ],
+      "categories": [
+        "actions",
+        "causative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "haddırégır˘an",
+      "headword_simple": "haddirégiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff.",
+        "3904"
+      ],
+      "english": [
+        "tell to make ready",
+        "let make ready"
+      ],
+      "categories": [
+        "actions",
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "haddırēgıred˘ág-",
+      "headword_simple": "haddirēgiredag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877 ff."
+      ],
+      "english": [
+        "have got ready"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúbkı˘sáfarn˘íllår˘haddırēgıredág-koran",
+          "english": "they had got the boat ready for the journey."
+        }
+      ],
+      "categories": [
+        "actions",
+        "resultative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "haddırē˘kattı-",
+      "headword_simple": "haddirekatti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be made ready"
+      ],
+      "categories": [
+        "actions",
+        "passive"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "hadíje",
+      "headword_simple": "hadije",
+      "pos": "n.",
+      "english": [
+        "present",
+        "gift"
+      ],
+      "verb_forms": {
+        "present": ""
+      },
+      "usage_examples": [],
+      "etymology": "[هدية id.]",
+      "categories": [
+        "objects",
+        "social"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "hadíjeg˘ır",
+      "headword_simple": "hadijegir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3697"
+      ],
+      "english": [
+        "cause or allow to be a present",
+        "make a present of"
+      ],
+      "categories": [
+        "actions",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    },
+    {
+      "headword": "hadíjegır",
+      "headword_simple": "hadijegir",
+      "pos": "adv.",
+      "english": [
+        "as a present",
+        "gratis"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íngı˘tékkı˘hadíjegır˘bitíddi",
+          "english": "this I shall give him (her) as a present."
+        },
+        {
+          "nubian": "íngı˘tékkı˘hadíjegırgı˘bitíddi",
+          "english": "this I shall give him (her) as a present."
+        }
+      ],
+      "categories": [
+        "adverbs",
+        "finance"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 113
+    }
+  ]
+}

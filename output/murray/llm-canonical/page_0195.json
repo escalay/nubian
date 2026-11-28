@@ -1,0 +1,635 @@
+{
+  "book_page_number": 147,
+  "letter_section": "S",
+  "entries": [
+    {
+      "headword": "senād",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "senād"
+        },
+        {
+          "dialect": "KD",
+          "form": "sinād"
+        },
+        {
+          "dialect": "D",
+          "form": "sinād-in kúlu"
+        },
+        {
+          "dialect": "M",
+          "form": "senād-in kit"
+        }
+      ],
+      "english": [
+        "steel",
+        "flint"
+      ],
+      "variant_forms": [
+        "sinād-in kúlu",
+        "senād-in kit"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zinād",
+          "meaning": "flint and steel"
+        }
+      ],
+      "arabic_translation": "ṣulb",
+      "arabic_script": "صلب",
+      "ipa": "/sɛˈnaːd/",
+      "simple_roman": "senad",
+      "categories": [
+        "tool",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "senād-in kit-lo ay iga-g tōn-i. = I start a fire with flint stones."
+    },
+    {
+      "headword": "sende",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "sende"
+        }
+      ],
+      "english": [
+        "tomorrow",
+        "day after tomorrow"
+      ],
+      "variant_forms": [
+        "in sende-rē",
+        "sendi tuna anuddē"
+      ],
+      "arabic_translation": "ghadan",
+      "arabic_script": "غداً",
+      "ipa": "/ˈsɛn.dɛ/",
+      "simple_roman": "sende",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay sende-rē kadi-g ju-re. = I will go tomorrow."
+    },
+    {
+      "headword": "senn",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "senn"
+        }
+      ],
+      "english": [
+        "bless",
+        "pray"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "sn",
+          "meaning": "adore"
+        },
+        {
+          "language": "Arabic",
+          "form": "ṣally",
+          "meaning": "pray"
+        }
+      ],
+      "arabic_translation": "yuṣalli / yubārik",
+      "arabic_script": "يصلي / يبارك",
+      "ipa": "/sɛn/",
+      "simple_roman": "senn",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "seno",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "seno"
+        }
+      ],
+      "english": [
+        "fat",
+        "grease"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sunya",
+          "meaning": "fat"
+        }
+      ],
+      "arabic_translation": "duhn",
+      "arabic_script": "دهن",
+      "ipa": "/ˈsɛ.nɔ/",
+      "simple_roman": "seno",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "senta",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "senta"
+        },
+        {
+          "dialect": "M",
+          "form": "šandi"
+        },
+        {
+          "dialect": "D",
+          "form": "sēnte"
+        }
+      ],
+      "english": [
+        "ostrich"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "siday",
+          "meaning": "ostrich"
+        }
+      ],
+      "arabic_translation": "na'āma",
+      "arabic_script": "نعامة",
+      "ipa": "/ˈsɛn.ta/",
+      "simple_roman": "senta",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "senta tō-r bur-rē. = The ostrich runs in the desert."
+    },
+    {
+      "headword": "seń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "seń"
+        }
+      ],
+      "english": [
+        "placenta"
+      ],
+      "usage_examples": [
+        "seń andi Argo-n árti-r kuń-būm my placenta is buried on Argo I."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṣiyā'a-t",
+          "meaning": "placenta"
+        }
+      ],
+      "arabic_translation": "mashīma",
+      "arabic_script": "مشيمة",
+      "ipa": "/sɛɲ/",
+      "simple_roman": "seny",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "seń andi áni-r kuń-būm. = My placenta is buried there."
+    },
+    {
+      "headword": "seńa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "seńa"
+        }
+      ],
+      "english": [
+        "difficulty"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sina",
+          "meaning": "trouble"
+        }
+      ],
+      "arabic_translation": "ṣu'ūba",
+      "arabic_script": "صعوبة",
+      "ipa": "/ˈsɛ.ɲa/",
+      "simple_roman": "senya",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ser",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ser"
+        }
+      ],
+      "english": [
+        "shoe-string",
+        "latchet"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṣarr",
+          "meaning": "tie up"
+        }
+      ],
+      "arabic_translation": "qīṭān al-ḥidhā'",
+      "arabic_script": "قيطان الحذاء",
+      "ipa": "/sɛr/",
+      "simple_roman": "ser",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "serō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "serō"
+        }
+      ],
+      "english": [
+        "enclosure",
+        "zariba"
+      ],
+      "arabic_translation": "zarība",
+      "arabic_script": "زريبة",
+      "ipa": "/sɛˈrɔː/",
+      "simple_roman": "seroo",
+      "categories": [
+        "agriculture",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sérō",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sérō"
+        },
+        {
+          "dialect": "KD",
+          "form": "serei"
+        }
+      ],
+      "english": [
+        "good",
+        "fine",
+        "well",
+        "virtue",
+        "goodness"
+      ],
+      "variant_forms": [
+        "serey-an",
+        "serō-kir",
+        "serō-gid",
+        "serō-kanē",
+        "serō-m"
+      ],
+      "usage_examples": [
+        "er serō-g' dān-a? Are you well?",
+        "serō-m All right!"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "saraya",
+          "meaning": "be well"
+        }
+      ],
+      "arabic_translation": "jayyid",
+      "arabic_script": "جيد",
+      "ipa": "/ˈsɛ.rɔː/",
+      "simple_roman": "seroo",
+      "categories": [
+        "emotion",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "er serō-g dān-a? = Are you well?"
+    },
+    {
+      "headword": "seriń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "seriń"
+        },
+        {
+          "dialect": "K",
+          "form": "sérin"
+        },
+        {
+          "dialect": "M",
+          "form": "serín"
+        }
+      ],
+      "english": [
+        "barley",
+        "date type"
+      ],
+      "variant_forms": [
+        "serin jau"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "sernāye",
+          "meaning": "wheat/barley"
+        },
+        {
+          "language": "Hamitic",
+          "form": "sarén",
+          "meaning": "barley"
+        }
+      ],
+      "arabic_translation": "sha'īr",
+      "arabic_script": "شعير",
+      "ipa": "/sɛˈriɲ/",
+      "simple_roman": "seriny",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sersar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sersar"
+        }
+      ],
+      "english": [
+        "gristle",
+        "cartilage"
+      ],
+      "arabic_translation": "ghuḍrūf",
+      "arabic_script": "غضروف",
+      "ipa": "/sɛrˈsar/",
+      "simple_roman": "sersar",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "seu-g",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "seu-g"
+        },
+        {
+          "dialect": "D",
+          "form": "séuge"
+        }
+      ],
+      "english": [
+        "breathe"
+      ],
+      "arabic_translation": "yatanaffas",
+      "arabic_script": "يتنفس",
+      "ipa": "/ˈsɛʊg/",
+      "simple_roman": "seug",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "sēw",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sew",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sew"
+        },
+        {
+          "dialect": "K",
+          "form": "sēi"
+        },
+        {
+          "dialect": "KD",
+          "form": "nēw"
+        },
+        {
+          "dialect": "ON",
+          "form": "cer"
+        }
+      ],
+      "english": [
+        "inherit"
+      ],
+      "arabic_translation": "yarith",
+      "arabic_script": "يرث",
+      "ipa": "/sɛw/",
+      "simple_roman": "sew",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sēw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sēw"
+        },
+        {
+          "dialect": "KD",
+          "form": "nēw"
+        }
+      ],
+      "english": [
+        "breathe",
+        "inhale deeply",
+        "soul",
+        "spirit"
+      ],
+      "variant_forms": [
+        "sēw-erti",
+        "sēw-arti",
+        "sew-árti",
+        "sēw-ud"
+      ],
+      "arabic_translation": "nafas / rūḥ",
+      "arabic_script": "نفس / روح",
+      "ipa": "/sɛːw/",
+      "simple_roman": "seew",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay sēw-erti an-ne. = I have a soul."
+    },
+    {
+      "headword": "sewa",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sewa"
+        }
+      ],
+      "english": [
+        "righteous",
+        "just",
+        "level"
+      ],
+      "variant_forms": [
+        "sewa-gir"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "iswā",
+          "meaning": "equalize, level"
+        }
+      ],
+      "arabic_translation": "‘ādil / mustawin",
+      "arabic_script": "عادل / مستو",
+      "ipa": "/ˈsɛ.wa/",
+      "simple_roman": "sewa",
+      "categories": [
+        "religion",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sew-oi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sew-oi"
+        }
+      ],
+      "english": [
+        "liar"
+      ],
+      "arabic_translation": "kādhib",
+      "arabic_script": "كاذب",
+      "ipa": "/sɛˈwɔɪ/",
+      "simple_roman": "sewoi",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "sey-ē",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sey-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sey-ē"
+        }
+      ],
+      "english": [
+        "deceive",
+        "hoard money or cattle",
+        "deceit"
+      ],
+      "variant_forms": [
+        "sey-ad"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zawy",
+          "meaning": "keep secret?"
+        }
+      ],
+      "arabic_translation": "khada‘a / iddakhara",
+      "arabic_script": "خدع / ادخر",
+      "ipa": "/sɛˈjeː/",
+      "simple_roman": "seyee",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Entries enriched with dialect data (Kenzi, Mahas, Dongolawi, etc.). Root relations between 'sew' (inherit), 'sēw' (breathe), and 'sey-ē' (deceive) are mapped. Loanwords mainly from Arabic equivalents like zinad, siya'a, iswa."
+}

@@ -1,0 +1,676 @@
+{
+  "book_page_number": 180,
+  "letter_section": "U",
+  "entries": [
+    {
+      "headword": "úru",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "úru"
+        },
+        {
+          "dialect": "KD",
+          "form": "or"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲟⲩⲣⲟ"
+        }
+      ],
+      "english": [
+        "king"
+      ],
+      "variant_forms": [
+        "ur-bāb",
+        "ur-an",
+        "ur-añ"
+      ],
+      "usage_examples": [
+        "ur-bāb D. king and father.",
+        "ur-an KD., ur-añ M. became king."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ⲟⲩⲣⲟ",
+          "meaning": "king"
+        },
+        {
+          "language": "Nilotic",
+          "form": "wor",
+          "meaning": "kings"
+        },
+        {
+          "language": "Meroitic",
+          "form": "aur",
+          "meaning": "king"
+        }
+      ],
+      "arabic_translation": "ملك",
+      "arabic_script": "ملك",
+      "ipa": "/ˈu.ru/",
+      "simple_roman": "uru",
+      "categories": [
+        "religion",
+        "military"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Uru we kire-n. = A king has come."
+    },
+    {
+      "headword": "uru",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "uru"
+        },
+        {
+          "dialect": "M",
+          "form": "urw"
+        },
+        {
+          "dialect": "M",
+          "form": "uw"
+        }
+      ],
+      "english": [
+        "thread",
+        "string"
+      ],
+      "variant_forms": [
+        "urw",
+        "uw"
+      ],
+      "arabic_translation": "خيط",
+      "arabic_script": "خيط",
+      "ipa": "/ˈu.ru/",
+      "simple_roman": "uru",
+      "categories": [
+        "tool",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "uru",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "uru"
+        },
+        {
+          "dialect": "Dai",
+          "form": "iri"
+        }
+      ],
+      "english": [
+        "Nile",
+        "river"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ⲓⲁⲣⲱ",
+          "meaning": "river (Coptic)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "uar",
+          "meaning": "river"
+        }
+      ],
+      "arabic_translation": "نهر",
+      "arabic_script": "نهر",
+      "ipa": "/ˈu.ru/",
+      "simple_roman": "uru",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Uru dō-r kalla kō-n. = The river has many fish."
+    },
+    {
+      "headword": "úru",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "úru"
+        }
+      ],
+      "english": [
+        "look",
+        "see",
+        "keep watch",
+        "expect"
+      ],
+      "variant_forms": [
+        "úrw-ed-āg-ir"
+      ],
+      "arabic_translation": "شاهد",
+      "arabic_script": "نظر",
+      "ipa": "/ˈu.ru/",
+      "simple_roman": "uru",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ay uru-re. = I see."
+    },
+    {
+      "headword": "urudd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "urudd"
+        }
+      ],
+      "english": [
+        "return",
+        "render back"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "radd",
+          "meaning": "return"
+        }
+      ],
+      "arabic_translation": "أعاد",
+      "arabic_script": "رد",
+      "ipa": "/uˈrudː/",
+      "simple_roman": "urudd",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "uruga",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "uruga"
+        }
+      ],
+      "english": [
+        "spot",
+        "rag",
+        "tatter"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ruk'a-t",
+          "meaning": "patch/rag"
+        }
+      ],
+      "arabic_translation": "رقعة",
+      "arabic_script": "رقعة",
+      "ipa": "/uˈru.ɡa/",
+      "simple_roman": "uruga",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "úruj",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "úruj"
+        },
+        {
+          "dialect": "M",
+          "form": "urj"
+        }
+      ],
+      "english": [
+        "Acacia gummifera"
+      ],
+      "arabic_translation": "صمغ السنط",
+      "arabic_script": "قرد",
+      "ipa": "/ˈu.ruʒ/",
+      "simple_roman": "uruj",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urum",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "urum"
+        }
+      ],
+      "english": [
+        "excess"
+      ],
+      "usage_examples": [
+        "kabkar-kōn widē urum-gōn = extortion and excess."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ram'",
+          "meaning": "exceed in number"
+        }
+      ],
+      "arabic_translation": "إسراف",
+      "arabic_script": "زيادة",
+      "ipa": "/uˈrum/",
+      "simple_roman": "urum",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "uru-m",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "uru-m"
+        },
+        {
+          "dialect": "KD",
+          "form": "urū-me"
+        },
+        {
+          "dialect": "Dai",
+          "form": "uri"
+        }
+      ],
+      "english": [
+        "black",
+        "dark",
+        "soot",
+        "indigo"
+      ],
+      "variant_forms": [
+        "urum-an",
+        "urmū-d",
+        "urumé-kir"
+      ],
+      "usage_examples": [
+        "gū olgōn urumē-n D. it is still dark.",
+        "urum-an D., urum-añ M. grow dark."
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "sur",
+          "meaning": "black"
+        }
+      ],
+      "arabic_translation": "أسود",
+      "arabic_script": "أسود",
+      "ipa": "/uˈrum/",
+      "simple_roman": "urum",
+      "categories": [
+        "color",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "root": "huru",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Tōt urūme-n. = The boy is black."
+    },
+    {
+      "headword": "urumi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "urumi"
+        },
+        {
+          "dialect": "K",
+          "form": "nérum"
+        }
+      ],
+      "english": [
+        "vegetable marrow"
+      ],
+      "arabic_translation": "كوسة",
+      "arabic_script": "كوسة",
+      "ipa": "/uˈru.mi/",
+      "simple_roman": "urumi",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ur-úsk-el",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ur-úsk-el"
+        },
+        {
+          "dialect": "M",
+          "form": "unn-usk-ar"
+        }
+      ],
+      "english": [
+        "midwife"
+      ],
+      "arabic_translation": "قابلة",
+      "arabic_script": "داية",
+      "ipa": "/urˈus.kel/",
+      "simple_roman": "uruskel",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "usk",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "urwa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "urwa"
+        },
+        {
+          "dialect": "K",
+          "form": "irwa"
+        }
+      ],
+      "english": [
+        "dura-straw"
+      ],
+      "arabic_translation": "قش الذرة",
+      "arabic_script": "قش",
+      "ipa": "/ˈur.wa/",
+      "simple_roman": "urwa",
+      "categories": [
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "us",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "us"
+        },
+        {
+          "dialect": "KD",
+          "form": "uss"
+        },
+        {
+          "dialect": "KD",
+          "form": "ōs"
+        }
+      ],
+      "english": [
+        "ease oneself"
+      ],
+      "variant_forms": [
+        "uñi",
+        "kuk-is"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "hš",
+          "meaning": "defecate (A.E.)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "us",
+          "meaning": "dung (Somali)"
+        }
+      ],
+      "arabic_translation": "تغوط",
+      "arabic_script": "تغوط",
+      "ipa": "/us/",
+      "simple_roman": "us",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ūs",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ūs"
+        },
+        {
+          "dialect": "KDM",
+          "form": "ūz"
+        }
+      ],
+      "english": [
+        "hateful",
+        "bad",
+        "defective"
+      ],
+      "variant_forms": [
+        "ūz-an"
+      ],
+      "usage_examples": [
+        "unnē ūs-kui = evil thoughts.",
+        "ūz-an D. grow bad, deteriorate."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "w's-t",
+          "meaning": "bad (A.E.)"
+        }
+      ],
+      "arabic_translation": "قبيح",
+      "arabic_script": "سيء",
+      "ipa": "/ˈuːs/",
+      "simple_roman": "uus",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ai ūz wōka aw-is. = I made a mistake (bad deed)."
+    },
+    {
+      "headword": "usand",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "usand"
+        },
+        {
+          "dialect": "K",
+          "form": "usār"
+        },
+        {
+          "dialect": "K",
+          "form": "usand-il"
+        }
+      ],
+      "english": [
+        "fear",
+        "anxious",
+        "timid"
+      ],
+      "variant_forms": [
+        "usand-īd",
+        "usand-āy"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "snd",
+          "meaning": "fear (A.E.)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "chat",
+          "meaning": "timid (Coptic)"
+        }
+      ],
+      "arabic_translation": "خوف",
+      "arabic_script": "خوف",
+      "ipa": "/uˈsand/",
+      "simple_roman": "usand",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ūsi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ūsi"
+        },
+        {
+          "dialect": "D",
+          "form": "ūssi"
+        }
+      ],
+      "english": [
+        "horned viper"
+      ],
+      "arabic_translation": "أفعى القرون",
+      "arabic_script": "أفعى",
+      "ipa": "/ˈuː.si/",
+      "simple_roman": "uusi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ūsk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ūsk"
+        }
+      ],
+      "english": [
+        "bear",
+        "bring forth",
+        "beget"
+      ],
+      "variant_forms": [
+        "úsk-el",
+        "úsk-ar"
+      ],
+      "arabic_translation": "أنجب",
+      "arabic_script": "ولد",
+      "ipa": "/ˈuːsk/",
+      "simple_roman": "uusk",
+      "categories": [
+        "family",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "úsk-ur",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "úsk-ur"
+        }
+      ],
+      "english": [
+        "put",
+        "place"
+      ],
+      "arabic_translation": "وضع",
+      "arabic_script": "وضع",
+      "ipa": "/ˈus.kur/",
+      "simple_roman": "uskur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "The page contains multiple homonyms for 'uru' (king, thread, river, see). The entry for 'midwife' (ur-usk-el) is a compound derived from 'usk' (to bear). Several loanwords from Arabic are identified by Murray's comparative notes (urudd, uruga, urum/excess)."
+}

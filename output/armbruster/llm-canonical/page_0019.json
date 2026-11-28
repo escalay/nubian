@@ -1,0 +1,539 @@
+{
+  "book_page_number": 2,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "áb˘an",
+      "headword_normalized": "aban",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890"
+      ],
+      "english": [
+        "tell to catch",
+        "let catch"
+      ],
+      "categories": [
+        "behavior"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "abed˘ág-",
+      "headword_normalized": "abedag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having caught"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúlug˘ábédágin",
+          "english": "(s)he has caught the stone."
+        }
+      ],
+      "categories": [
+        "situation"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "áb˘kattu-",
+      "headword_normalized": "abkattu",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be caught"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúr˘ápkattin",
+          "english": "the ball is caught."
+        }
+      ],
+      "categories": [
+        "physical state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "áb",
+      "headword_normalized": "ab",
+      "pos": "n.",
+      "english": [
+        "top of river-bank"
+      ],
+      "verb_paradigm": {
+        "present": "áb(1)ri˘, er˘ábin (ábi)˘, ábí˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "nature",
+        "geography"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Sudanese Arabic"
+    },
+    {
+      "headword": "áb",
+      "headword_normalized": "ab",
+      "pos": "v.t.",
+      "english": [
+        "net",
+        "catch with a net"
+      ],
+      "verb_paradigm": {
+        "present": "áb(1)ri˘, er˘ábin (ábi)˘, ábí˘"
+      },
+      "categories": [
+        "fishing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "ábar",
+      "headword_normalized": "abar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2200ff."
+      ],
+      "english": [
+        "netting",
+        "catching with a net"
+      ],
+      "categories": [
+        "fishing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "ábe",
+      "headword_normalized": "abe",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2234"
+      ],
+      "english": [
+        "small fishing-net"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kár˘ábbün",
+          "english": "the fish is (has been) netted."
+        }
+      ],
+      "categories": [
+        "fishing",
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "ábadan",
+      "headword_normalized": "abadan",
+      "pos": "adv.",
+      "english": [
+        "ever",
+        "at all",
+        "never",
+        "not at all"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "abadángi-dámunun",
+          "english": "there isn't any at all."
+        },
+        {
+          "nubian": "abadángi-nalkómunan",
+          "english": "they never saw (have never seen) him."
+        }
+      ],
+      "categories": [
+        "time",
+        "negation"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic"
+    },
+    {
+      "headword": "abág",
+      "headword_normalized": "abag",
+      "pos": "n.",
+      "english": [
+        "buttock",
+        "buttocks",
+        "posterior",
+        "hinder part",
+        "back part",
+        "rear",
+        "latter part",
+        "end"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "únn˘ábám˘bókkom˘bifírran",
+          "english": "they will wait till the end of the month."
+        }
+      ],
+      "categories": [
+        "anatomy",
+        "orientation"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "abágk˘ed",
+      "headword_normalized": "abagked",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§6007"
+      ],
+      "english": [
+        "by the hinder part",
+        "behind",
+        "at the back",
+        "backwards",
+        "afterwards"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "abágked-defégoran",
+          "english": "afterwards they paid."
+        }
+      ],
+      "categories": [
+        "direction",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "abágked",
+      "headword_normalized": "abagked",
+      "pos": "postpos.",
+      "grammar_refs": [
+        "§4380a",
+        "§5860"
+      ],
+      "english": [
+        "behind",
+        "after"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tínn˘ábákken˘nókkoran",
+          "english": "they went (have gone) behind (after) them."
+        }
+      ],
+      "categories": [
+        "preposition",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "abág˘ir",
+      "headword_normalized": "abagir",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§6007"
+      ],
+      "english": [
+        "on the hinder part",
+        "behind",
+        "on the back",
+        "backwards",
+        "afterwards"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "abágir",
+          "english": "(s)he (it) is (they are) at the back (behind)."
+        }
+      ],
+      "categories": [
+        "direction",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "abág˘ir",
+      "headword_normalized": "abagir",
+      "pos": "postpos.",
+      "grammar_refs": [
+        "§5860",
+        "§5893"
+      ],
+      "english": [
+        "behind",
+        "at the back of",
+        "after",
+        "following"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ténn˘ábágir˘žómkó",
+          "english": "(s)he (it) (has) struck him (her, it) behind."
+        },
+        {
+          "nubian": "urtínēn-abágir-nókkon",
+          "english": "(s)he (it) went (has gone) after the animals."
+        }
+      ],
+      "categories": [
+        "preposition",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "abág˘d(1)",
+      "headword_normalized": "abagd",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2545ff."
+      ],
+      "english": [
+        "appertaining to the buttocks",
+        "hinder",
+        "back",
+        "posterior",
+        "latter"
+      ],
+      "categories": [
+        "orientation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false
+    },
+    {
+      "headword": "abág˘an",
+      "headword_normalized": "abagan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3913"
+      ],
+      "english": [
+        "move to the hinder part",
+        "backwards",
+        "retire",
+        "retreat"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "abágan˘nóg",
+      "headword_normalized": "abagannog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3973",
+        "§4150"
+      ],
+      "english": [
+        "go away backwards",
+        "retire",
+        "retreat"
+      ],
+      "verb_paradigm": {
+        "imperative": "abágannók!"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "abágk˘ir",
+      "headword_normalized": "abagkir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§6007"
+      ],
+      "english": [
+        "cause or allow to be behind",
+        "place behind",
+        "put back"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "énn˘ibárrot˘kínnég˘abákkirkō",
+          "english": "(s)he (has) put it (them) a little behind your mark."
+        }
+      ],
+      "categories": [
+        "orientation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false
+    },
+    {
+      "headword": "abaǧāǧ",
+      "headword_normalized": "abagag",
+      "pos": "n.",
+      "english": [
+        "Um Agag",
+        "island near Sabane"
+      ],
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false
+    },
+    {
+      "headword": "abáīa",
+      "headword_normalized": "abaia",
+      "pos": "n.",
+      "english": [
+        "cloak"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic"
+    },
+    {
+      "headword": "ábajó!",
+      "headword_normalized": "abajo",
+      "pos": "interj.",
+      "grammar_refs": [
+        "§4488"
+      ],
+      "english": [
+        "yes!",
+        "ironically yes",
+        "I dare say",
+        "possibly",
+        "yes indeed"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "Y. ábajó!",
+          "english": "Y. O yes!"
+        },
+        {
+          "nubian": "Y. ábajó! I dare say it is.",
+          "english": "Y. I dare say it is."
+        }
+      ],
+      "categories": [
+        "particle",
+        "speech act"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false
+    },
+    {
+      "headword": "abaláñ",
+      "headword_normalized": "abalan",
+      "pos": "n.",
+      "english": [
+        "ape",
+        "Cercopithecus sp."
+      ],
+      "usage_examples": [],
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Sudanese Arabic"
+    },
+    {
+      "headword": "āb˘bág-",
+      "headword_normalized": "abbag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in distributing",
+        "continually distribute",
+        "habitually distribute"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tórbari-m-māreg˘ābbāgíriddan",
+          "english": "they are distributing (habitually distribute) the millet to the peasants."
+        }
+      ],
+      "categories": [
+        "behavior"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false
+    },
+    {
+      "headword": "āb˘bāññī-",
+      "headword_normalized": "abbanni",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in speaking",
+        "continually speak",
+        "habitually speak"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false
+    },
+    {
+      "headword": "āb˘bé-",
+      "headword_normalized": "abbe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in killing",
+        "continually kill",
+        "habitually kill"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íkk˘ābbēran",
+          "english": "they are putting the fire (light) out."
+        }
+      ],
+      "categories": [
+        "behavior"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false
+    }
+  ],
+  "extraction_notes": "Extracted habitual verb prefixes (āb˘-) as distinct entries when given their own definitions. Preserved superscript (1) and the ˘ morpheme juncture connector as per visual reference. Note that Armbruster uses (1) both as a phone indicator and as a reference marker."
+}

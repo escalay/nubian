@@ -1,0 +1,643 @@
+{
+  "book_page_number": 88,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kad-ar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kad-ar"
+        }
+      ],
+      "english": [
+        "flint"
+      ],
+      "variant_forms": [
+        "kači-kir",
+        "kotti-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kaḍāw",
+          "meaning": "strike"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kāḍa",
+          "meaning": "strike"
+        }
+      ],
+      "arabic_translation": "صوان",
+      "arabic_script": "صوان",
+      "ipa": "/kad.ar/",
+      "simple_roman": "kadar",
+      "categories": [
+        "nature",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kadar-ki ed-re. = I took the flint."
+    },
+    {
+      "headword": "kadd-ū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kadd-ū"
+        }
+      ],
+      "english": [
+        "cheeks",
+        "temples"
+      ],
+      "variant_forms": [
+        "ḥadd"
+      ],
+      "usage_examples": [
+        "AR. ḥadd."
+      ],
+      "arabic_translation": "خدود",
+      "arabic_script": "خدود",
+      "simple_roman": "kadduu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "ḥadd",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "káde",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "káde"
+        },
+        {
+          "dialect": "M",
+          "form": "kitti"
+        },
+        {
+          "dialect": "ON",
+          "form": "κΙΤΤΑ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "keto"
+        }
+      ],
+      "english": [
+        "clothes",
+        "linen",
+        "cotton dress"
+      ],
+      "variant_forms": [
+        "kīd",
+        "keto-no",
+        "keto-kol"
+      ],
+      "usage_examples": [
+        "kūb-in kitti sail"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "katay",
+          "meaning": "clothe oneself"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kute",
+          "meaning": "clothes"
+        }
+      ],
+      "arabic_translation": "ملابس",
+      "arabic_script": "ملابس",
+      "ipa": "/ˈka.de/",
+      "simple_roman": "kade",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "káde-ki tag-re. = I wore the clothes."
+    },
+    {
+      "headword": "káderōg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "káderōg"
+        }
+      ],
+      "english": [
+        "wild pig"
+      ],
+      "usage_examples": [
+        "SUD. AR. kadrūn."
+      ],
+      "arabic_translation": "خنزير بري",
+      "arabic_script": "خنزير بري",
+      "simple_roman": "kaderoog",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Sudanese Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kádib",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kádib"
+        }
+      ],
+      "english": [
+        "make little furrows for seed with a hoe"
+      ],
+      "arabic_translation": "يخدد",
+      "arabic_script": "يخدد",
+      "ipa": "/ˈka.dib/",
+      "simple_roman": "kadib",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kadīs",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kadīs"
+        }
+      ],
+      "english": [
+        "cat"
+      ],
+      "arabic_translation": "قط",
+      "arabic_script": "قط",
+      "simple_roman": "kadiis",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Sudanese Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kadmé",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kadmé"
+        }
+      ],
+      "english": [
+        "ear-ring"
+      ],
+      "arabic_translation": "قرط",
+      "arabic_script": "قرط",
+      "ipa": "/kad.me/",
+      "simple_roman": "kadme",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kae",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kae"
+        }
+      ],
+      "english": [
+        "come out"
+      ],
+      "arabic_translation": "يخرج",
+      "arabic_script": "يخرج",
+      "ipa": "/ka.e/",
+      "simple_roman": "kae",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kag",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kag"
+        },
+        {
+          "dialect": "K",
+          "form": "gag"
+        },
+        {
+          "dialect": "Mid",
+          "form": "kak-ir"
+        }
+      ],
+      "english": [
+        "burst",
+        "break out",
+        "bud off",
+        "split"
+      ],
+      "variant_forms": [
+        "kak-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kagu"
+        },
+        {
+          "language": "Hamitic",
+          "form": "čage"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kāgo"
+        }
+      ],
+      "arabic_translation": "ينفجر",
+      "arabic_script": "ينفجر",
+      "ipa": "/kaɡ/",
+      "simple_roman": "kag",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kag",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kag"
+        },
+        {
+          "dialect": "K",
+          "form": "kaga"
+        },
+        {
+          "dialect": "ON",
+          "form": "κΑΡΙ"
+        }
+      ],
+      "english": [
+        "first-born"
+      ],
+      "variant_forms": [
+        "tōd-in kag",
+        "tōd kaga"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kay",
+          "meaning": "bear for the first time"
+        }
+      ],
+      "arabic_translation": "بكر",
+      "arabic_script": "بكر",
+      "ipa": "/kaɡ/",
+      "simple_roman": "kag",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kāg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kāg"
+        },
+        {
+          "dialect": "KD",
+          "form": "kāk"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kungi"
+        },
+        {
+          "dialect": "Birḳed",
+          "form": "kuñgu"
+        }
+      ],
+      "english": [
+        "snake",
+        "horned viper",
+        "eel"
+      ],
+      "variant_forms": [
+        "kāg dūñur",
+        "esi-n kāg",
+        "káré-n kāk"
+      ],
+      "arabic_translation": "ثعبان",
+      "arabic_script": "ثعبان",
+      "ipa": "/kaːɡ/",
+      "simple_roman": "kaag",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kāg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kāg"
+        },
+        {
+          "dialect": "ON",
+          "form": "κΑΡ"
+        }
+      ],
+      "english": [
+        "keep",
+        "hold",
+        "bring",
+        "carry"
+      ],
+      "variant_forms": [
+        "kāg-tir",
+        "kāga-tir",
+        "sōka-kāg"
+      ],
+      "usage_examples": [
+        "dērti-gi kāg keep the fast (Ramadan)."
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kwāgo"
+        }
+      ],
+      "arabic_translation": "يمسك",
+      "arabic_script": "يمسك",
+      "ipa": "/kaːɡ/",
+      "simple_roman": "kaag",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kaga-l",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kaga-l"
+        }
+      ],
+      "english": [
+        "sharp"
+      ],
+      "variant_forms": [
+        "kagali-kanē"
+      ],
+      "arabic_translation": "حاد",
+      "arabic_script": "حاد",
+      "ipa": "/ka.ɡal/",
+      "simple_roman": "kagal",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kagar-tē",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kagar-tē"
+        }
+      ],
+      "english": [
+        "warm"
+      ],
+      "variant_forms": [
+        "kagartē-n",
+        "kagartē-kir"
+      ],
+      "arabic_translation": "دافئ",
+      "arabic_script": "دافئ",
+      "ipa": "/ka.ɡar.teː/",
+      "simple_roman": "kagartee",
+      "categories": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kāg-e",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kāg-e"
+        },
+        {
+          "dialect": "D",
+          "form": "kāy-ē"
+        }
+      ],
+      "english": [
+        "thick cakes of bread"
+      ],
+      "arabic_translation": "خبز",
+      "arabic_script": "خبز",
+      "ipa": "/ˈkaː.ɡe/",
+      "simple_roman": "kaage",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kagia-l",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kagia-l"
+        }
+      ],
+      "english": [
+        "bandy-legged"
+      ],
+      "arabic_translation": "أفحج",
+      "arabic_script": "أفحج",
+      "ipa": "/ka.ɡi.al/",
+      "simple_roman": "kagial",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kāgir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kāgir"
+        }
+      ],
+      "english": [
+        "talk in one's sleep"
+      ],
+      "usage_examples": [
+        "ūgū-n ūt-ir ai ā-kāgīr-si I talked in my sleep."
+      ],
+      "arabic_translation": "يهذي أثناء النوم",
+      "arabic_script": "يهذي",
+      "ipa": "/ˈkaː.ɡir/",
+      "simple_roman": "kaagir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kagrússi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kagrússi"
+        }
+      ],
+      "english": [
+        "itch",
+        "mange",
+        "spreading sore"
+      ],
+      "arabic_translation": "حكة",
+      "arabic_script": "حكة",
+      "ipa": "/kaɡˈrus.si/",
+      "simple_roman": "kagrussi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kahār-te",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kahār-te"
+        }
+      ],
+      "english": [
+        "warm"
+      ],
+      "variant_forms": [
+        "kahārt-an",
+        "kahārte-kir"
+      ],
+      "arabic_translation": "دافئ",
+      "arabic_script": "دافئ",
+      "ipa": "/ka.haːr.te/",
+      "simple_roman": "kahaarte",
+      "categories": [
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kai",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kai"
+        }
+      ],
+      "english": [
+        "return",
+        "turn round"
+      ],
+      "variant_forms": [
+        "kai-tār"
+      ],
+      "arabic_translation": "يعود",
+      "arabic_script": "يعود",
+      "ipa": "/kai/",
+      "simple_roman": "kai",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    }
+  ],
+  "extraction_notes": "Extracted multiple entries for 'kag' and 'kāg' as they represent distinct semantic meanings (first-born vs snake vs to carry) and have different dialectal distributions. Used 'Dai.' for Dairawi, 'Kdr.' for Kordofan, and 'ON' for Old Nubian as per instructions."
+}

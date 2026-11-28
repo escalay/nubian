@@ -1,0 +1,873 @@
+{
+  "page_number": 168,
+  "total_entries": 31,
+  "entries": [
+    {
+      "headword": "nedmé-bū-",
+      "headword_simple": "nedme-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state of regret",
+        "regret"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āī˘nedmέburi˘",
+          "english": "I am sorry."
+        }
+      ],
+      "categories": [
+        "emotions",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 168
+    },
+    {
+      "headword": "nedmég-ır",
+      "headword_simple": "nedmeg-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3681"
+      ],
+      "english": [
+        "cause or allow to regret",
+        "render sorry",
+        "distress",
+        "grieve"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘āīgı˘nedmégırın˘",
+          "english": "this distresses me."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 168
+    },
+    {
+      "headword": "nedmĕ-kattı-",
+      "headword_simple": "nedme-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be regretted"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 168
+    },
+    {
+      "headword": "nedmĕ-káttı-bū-",
+      "headword_simple": "nedme-katti-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§4105, 4108"
+      ],
+      "english": [
+        "be in a regretted state or condition"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 168
+    },
+    {
+      "headword": "nɛfέ",
+      "headword_simple": "nefe",
+      "pos": "v.i.",
+      "english": [
+        "be useful"
+      ],
+      "verb_forms": {
+        "present": "āī˘nɛfέri˘; part. nɛfέl˘ (one) that is useful, useful, obj. nɛfέlg(ı)˘, -gi˘; neg. part. pres. nɛfέmɛnıl˘ (one) that is not useful, useless, obj. nɛfέmɛnílg(ı)˘, -gi˘; past part. nɛfέrɛl˘ (one) that was useful, useful, obj. nɛfέrέlg(ı)˘, -gi˘; perf. āī˘nɛfέgori˘ (N. -έko-, -έho-). imperat. nɛfέ!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ím˘míndo˘bınɛfέn?",
+          "english": "what will be the use of this?"
+        },
+        {
+          "nubian": "tollíd˘nɛfέmunun, kálli! kallíd˘nɛfέn˘",
+          "english": "pulling is useless; push! pushing is of use (has some value, effect)."
+        }
+      ],
+      "etymology": "[ < نفع utility + -έ §3620]",
+      "arabic_script": "نفع",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 168
+    },
+    {
+      "headword": "nɛfέrar˘",
+      "headword_simple": "neferar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200 ff., 2207",
+        "§§2256, 2260"
+      ],
+      "english": [
+        "being useful",
+        "usefulness",
+        "utility",
+        "use"
+      ],
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 168
+    },
+    {
+      "headword": "nɛfέ-bū-",
+      "headword_simple": "nefe-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a useful state or condition"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 168
+    },
+    {
+      "headword": "nɛfέng-ır",
+      "headword_simple": "nefeng-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to be useful"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 168
+    },
+    {
+      "headword": "nέfɛs˘",
+      "headword_simple": "nefes",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1327"
+      ],
+      "english": [
+        "breath"
+      ],
+      "object_form": "nɛfέsk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "wárrırtōm˘bōdɛdǎgran, nɛfέskı˘ kōmunan˘",
+          "english": "they have run from a long way off, they are out of breath."
+        }
+      ],
+      "etymology": "[ < نَفَس id.]",
+      "arabic_translation": "نفس",
+      "arabic_script": "نَفَس",
+      "categories": [
+        "body",
+        "nouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 168
+    },
+    {
+      "headword": "nέfıs˘",
+      "headword_simple": "nefis",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1327",
+        "§1359",
+        "§§2688–9, 2692, 5170",
+        "§6148",
+        "§518",
+        "§624",
+        "§718",
+        "§5083",
+        "§534"
+      ],
+      "english": [
+        "spirit",
+        "soul",
+        "self",
+        "person"
+      ],
+      "object_form": "nɛfísk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "εsmán˘tέn-nɛfískı˘dúlgırın˘",
+          "english": "Othman is conceited (vain)."
+        },
+        {
+          "nubian": "āī˘án-nɛfískı˘sέrēn˘εwέgori˘",
+          "english": "I said to myself 'good!' lit. ... 'it is good'"
+        },
+        {
+          "nubian": "án-nɛfískı˘bέttari˘ and án-nɛfískɛb˘bέttari˘",
+          "english": "I'll bring it (them) myself."
+        },
+        {
+          "nubian": "āī˘án-nɛfískɛn˘nókkori˘",
+          "english": "I went (have been) myself."
+        },
+        {
+          "nubian": "án-nɛfískɛw˘wētíkkoru˘",
+          "english": "we told him (her, them) ourselves."
+        },
+        {
+          "nubian": "āī˘án-nɛfískɛb˘bústar˘undúrkori˘",
+          "english": "I (have) put it (them) into the post myself."
+        },
+        {
+          "nubian": "έn-nɛfískɛd˘āúkoná?",
+          "english": "did you do (have you done) it yourself?"
+        },
+        {
+          "nubian": "tımbáb˘tέn-nɛfískı˘bέgō˘",
+          "english": "his (her) father (has) killed himself."
+        },
+        {
+          "nubian": "bennáŋkolε˘nέfıs˘ówwıd˘dólın˘",
+          "english": "the cotton gin needs two persons (sc. to work it)."
+        }
+      ],
+      "etymology": "[ < نَفْس id.]",
+      "arabic_translation": "نفس",
+      "arabic_script": "نَفْس",
+      "categories": [
+        "people",
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 168
+    },
+    {
+      "headword": "nέfıs˘",
+      "headword_simple": "nefis",
+      "grammar_refs": [
+        "§534"
+      ],
+      "english": [
+        "person"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘ğέllı˘nέfıs˘tóskıd˘dólın˘",
+          "english": "this work needs three persons."
+        },
+        {
+          "nubian": "ín˘ğέllı˘nέfıs˘dıgríd˘dólın˘",
+          "english": "this work needs many persons."
+        }
+      ],
+      "categories": [
+        "human"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 168
+    },
+    {
+      "headword": "nεfıs˘dúl-ko",
+      "headword_simple": "nefisdul-ko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4120a",
+        "§939"
+      ],
+      "english": [
+        "be proud",
+        "conceited",
+        "vain"
+      ],
+      "verb_forms": {
+        "participle": "nεfıs˘dúlkōl"
+      },
+      "categories": [
+        "personality"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 168
+    },
+    {
+      "headword": "nεhár",
+      "headword_simple": "nehar",
+      "pos": "n.",
+      "english": [
+        "day"
+      ],
+      "arabic_translation": "نهار",
+      "arabic_script": "نَهَار",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 168
+    },
+    {
+      "headword": "˘nεhéd˘dé?",
+      "headword_simple": "nehed-de",
+      "pos": "interr. sign of predication",
+      "grammar_refs": [
+        "§§4246",
+        "5801",
+        "§716"
+      ],
+      "english": [
+        "who are...?",
+        "who is...?",
+        "who (pl.) are...?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. ér˘nεhéddé?",
+          "english": "who are you?"
+        },
+        {
+          "nubian": "Y. āı˘ennúr-tará˘",
+          "english": "I'm En-Nûr."
+        },
+        {
+          "nubian": "X. ín˘nεhéddé?",
+          "english": "who is this?"
+        },
+        {
+          "nubian": "Y. ín˘álı-taran˘",
+          "english": "this is Ali."
+        },
+        {
+          "nubian": "X. tén˘tírtı˘nεhéddé?",
+          "english": "who is his (her, its) owner?"
+        },
+        {
+          "nubian": "Y. alíndın˘",
+          "english": "(s)he (it) is Ali's (...belongs to Ali)."
+        },
+        {
+          "nubian": "ír˘nεhéddé?",
+          "english": "who are you (pl.)?"
+        },
+        {
+          "nubian": "X. tır˘nεhéddé?",
+          "english": "who are they?"
+        },
+        {
+          "nubian": "Y. mohámmātton˘áhmātton˘",
+          "english": "Mohammad and Ahmad."
+        }
+      ],
+      "etymology": "[˘nεhéd- < نحْت carving, shaping, nature, constitution (a doublet of ˘náhad˘); -dé? are...?, is...?, are (pl.)...? (s.v. -rε?)]",
+      "categories": [
+        "grammar",
+        "question"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 168
+    },
+    {
+      "headword": "nέjj(ı)",
+      "headword_simple": "neji",
+      "pos": "v.i.",
+      "english": [
+        "swell"
+      ],
+      "verb_forms": {
+        "present": "ter˘nέjjın (-jĩ˘, -jí˘) ; perf. ter˘nέjjıgon˘ (-gõ˘, -gó˘; N. -ıkon˘, -kõ˘, -kó˘, -ıhon˘, -hõ˘, -hó˘)"
+      },
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 168
+    },
+    {
+      "headword": "nέjjı-bū˘",
+      "headword_simple": "nejji-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a swollen state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tέnn˘óssı˘nέjjıbūn˘",
+          "english": "his (her, its) leg (foot) is (legs, feet §4696a) swollen."
+        }
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 168
+    },
+    {
+      "headword": "nέjjεd-ág-",
+      "headword_simple": "nejjed-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the condition of having (become) swollen"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tén-tu˘nέjjεdágın˘",
+          "english": "his (her, its) stomach is distended."
+        }
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 168
+    },
+    {
+      "headword": "nέjjıg˘ır",
+      "headword_simple": "nejigir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3682",
+        "§625"
+      ],
+      "english": [
+        "cause or allow to swell",
+        "render swollen"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "án-tūn˘nέjjıgırın˘",
+          "english": "it distends my stomach."
+        }
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 168
+    },
+    {
+      "headword": "nέkk(ı)...?",
+      "headword_simple": "nek(i)...?",
+      "grammar_refs": [
+        "§1125"
+      ],
+      "english": [
+        "who...you?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nέkk˘úngı˘tíkkó?",
+          "english": "who gave (has given) you this?"
+        }
+      ],
+      "categories": [
+        "grammar",
+        "question"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 168
+    },
+    {
+      "headword": "nέl˘",
+      "headword_simple": "nel",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696a",
+        "§809"
+      ],
+      "english": [
+        "tooth",
+        "ivory"
+      ],
+      "verb_forms": {
+        "present": "nélg(ı)˘, -gı˘ (obj. form)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tén˘nél˘tóngílũ˘",
+          "english": "his (her, its) teeth are beautiful."
+        }
+      ],
+      "etymology": "[RSN, §129s.v. nid]",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 168
+    },
+    {
+      "headword": "fíl-nél",
+      "headword_simple": "fil-nel",
+      "pos": "n.",
+      "english": [
+        "ivory"
+      ],
+      "object_form": "filnélg(ı)˘, -gi˘",
+      "verb_forms": {
+        "present": "âı˘nérrı˘, εr˘nérın (-rı˘, -rí˘)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ín˘néllotónun",
+          "english": "(a) this is from the tooth (teeth); (b) this is made of ivory."
+        }
+      ],
+      "ipa": "fílnεl",
+      "categories": [
+        "materials",
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 168
+    },
+    {
+      "headword": "néln-d(ı)˘",
+      "headword_simple": "neln-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§807",
+        "§§2545 ff."
+      ],
+      "english": [
+        "tooth's",
+        "dental"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 168
+    },
+    {
+      "headword": "némed",
+      "headword_simple": "nemed",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1014",
+        "§2462"
+      ],
+      "english": [
+        "cream",
+        "rheum of the eye",
+        "mucous discharge of the eye"
+      ],
+      "object_form": "nεmédk(ı)˘, -étk(ı)˘, -étt(ı)˘, -ki˘, -ti˘",
+      "usage_examples": [
+        {
+          "nubian": "íččin˘némed",
+          "english": "cream of milk"
+        },
+        {
+          "nubian": "míssin˘némed",
+          "english": "rheum of the eye, mucous discharge of the eye"
+        }
+      ],
+      "etymology": "nébed",
+      "categories": [
+        "food",
+        "medical"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 168
+    },
+    {
+      "headword": "néñ",
+      "headword_simple": "neñ",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§2200 ff.",
+        "§§2256 ff."
+      ],
+      "english": [
+        "lie in liquid",
+        "stand in liquid",
+        "soak",
+        "become saturated"
+      ],
+      "verb_forms": {
+        "present": "âı˘néñ(ı)rı˘"
+      },
+      "compounds": [
+        {
+          "form": "néñar",
+          "meaning": "soaking"
+        },
+        {
+          "form": "néñíd",
+          "meaning": "soaking"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğúrte˘néñın",
+          "english": "the pods (§4696b) of Acacia arabica soak."
+        },
+        {
+          "nubian": "ğúrt˘éssír˘néñın and ğúrt˘éssín˘tūr˘néñın",
+          "english": "the pods of Acacia arabica soak in (the) water."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 168
+    },
+    {
+      "headword": "néñ-bū-",
+      "headword_simple": "neñ-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a soaking or soaked state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "áğın˘néñbūn",
+          "english": "the hide is (has been) saturated."
+        },
+        {
+          "nubian": "tér˘éssín˘tūr˘néñbun",
+          "english": "the seed is soaking (has been soaked) in (the) water."
+        },
+        {
+          "nubian": "tábbεbūran, nēñbúmunan",
+          "english": "they’re wet, but not wet through."
+        },
+        {
+          "nubian": "X. εr˘nēñbúgomen? Y. wāran, âı˘nēñbúgómunun",
+          "english": "X. weren’t you soaked? Y. no, I wasn’t (§5365)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 168
+    },
+    {
+      "headword": "nēñed-āg-",
+      "headword_simple": "neñed-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3877 ff."
+      ],
+      "english": [
+        "be in the condition of having lain in liquid"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 168
+    },
+    {
+      "headword": "nēñg-ır",
+      "headword_simple": "neñg-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to lie in liquid",
+        "soak",
+        "steep",
+        "saturate"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğúrten˘néñgıddan",
+          "english": "they soak the pods of Acacia arabica."
+        }
+      ],
+      "etymology": "N. néñkır; §3683",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 168
+    },
+    {
+      "headword": "nēñgıred-āg-",
+      "headword_simple": "neñgired-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877 ff."
+      ],
+      "english": [
+        "be in the situation of having caused or allowed to lie in liquid"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ağíngı˘nēñgıredāgri",
+          "english": "I have soaked the hide."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 168
+    },
+    {
+      "headword": "nér",
+      "headword_simple": "ner",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3805"
+      ],
+      "english": [
+        "sleep",
+        "fall asleep",
+        "go to sleep"
+      ],
+      "verb_forms": {
+        "present": "âı˘nérrı˘, εr˘nérın (-rı˘, -rí˘)"
+      },
+      "compounds": [
+        {
+          "form": "nérar",
+          "meaning": "sleeping"
+        },
+        {
+          "form": "néríd",
+          "meaning": "falling asleep"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘ténne˘nérmen",
+          "english": "don’t go to sleep again (i.e. don’t fall asleep again)."
+        }
+      ],
+      "etymology": "[RSN, §§ 129, 200]",
+      "categories": [
+        "verbs",
+        "daily life"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 168
+    },
+    {
+      "headword": "nér-kātt(ı)˘",
+      "headword_simple": "ner-katti",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2534-5"
+      ],
+      "english": [
+        "addicted to sleeping",
+        "lazy"
+      ],
+      "categories": [
+        "personality"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 168
+    },
+    {
+      "headword": "nér-bū-",
+      "headword_simple": "ner-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be asleep"
+      ],
+      "verb_forms": {
+        "present": "âı˘nérbūri˘, εr˘nérbūn"
+      },
+      "usage_examples": [
+        {
+          "nubian": "X. εr˘sáır˘egó? Y. âı˘nérbūgori",
+          "english": "X. where were you? Y. I was (have been) asleep."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 168
+    }
+  ]
+}

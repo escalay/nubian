@@ -1,0 +1,489 @@
+{
+  "book_page_number": 183,
+  "letter_section": "W",
+  "entries": [
+    {
+      "headword": "wak",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wak"
+        }
+      ],
+      "english": [
+        "leave",
+        "put away",
+        "divorce",
+        "forgive"
+      ],
+      "usage_examples": [
+        "wak-ōsar-gi weris-sum = he was minded to put her away.",
+        "wake-tir, wake-kir = forgive.",
+        "wake-bū = be forgiven."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "fakk",
+          "meaning": "set at liberty"
+        }
+      ],
+      "arabic_translation": "يترك، يسامح، يطلق",
+      "arabic_script": "ترك / سامح",
+      "ipa": "/wak/",
+      "simple_roman": "wak",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "waki-tirgi ai tenn-ī-gi. = I forgive him."
+    },
+    {
+      "headword": "wakti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wakti"
+        },
+        {
+          "dialect": "K",
+          "form": "watti"
+        }
+      ],
+      "english": [
+        "time"
+      ],
+      "variant_forms": [
+        "watti"
+      ],
+      "simple_roman": "wakti",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "wal",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wal"
+        }
+      ],
+      "english": [
+        "wag the tail"
+      ],
+      "arabic_translation": "هز الذيل",
+      "arabic_script": "هز الذيل",
+      "simple_roman": "wal",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "wal"
+        },
+        {
+          "dialect": "K",
+          "form": "wěl"
+        }
+      ],
+      "english": [
+        "dog"
+      ],
+      "arabic_translation": "كلب",
+      "arabic_script": "كلب",
+      "ipa": "/wal/",
+      "simple_roman": "wal",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wal",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wal"
+        }
+      ],
+      "english": [
+        "boil",
+        "be cooked",
+        "seethe"
+      ],
+      "variant_forms": [
+        "walli-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "walala",
+          "meaning": "boil"
+        },
+        {
+          "language": "Nilotic",
+          "form": "walo",
+          "meaning": "boil, bubble"
+        },
+        {
+          "language": "Semitic",
+          "form": "falla",
+          "meaning": "boil"
+        }
+      ],
+      "arabic_translation": "يغلي، ينضج",
+      "arabic_script": "غلى",
+      "ipa": "/wal/",
+      "simple_roman": "wal",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wāl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wāl"
+        },
+        {
+          "dialect": "K",
+          "form": "wāl"
+        }
+      ],
+      "english": [
+        "cow",
+        "calf",
+        "heifer"
+      ],
+      "variant_forms": [
+        "wāl-tōd"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wěl",
+          "meaning": "cow (Somali)"
+        }
+      ],
+      "arabic_translation": "بقرة / عجل",
+      "arabic_script": "بقرة",
+      "ipa": "/waːl/",
+      "simple_roman": "waal",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wal-dū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "wal-dū"
+        }
+      ],
+      "english": [
+        "hip"
+      ],
+      "arabic_translation": "ورك",
+      "arabic_script": "ورك",
+      "simple_roman": "wal-duu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "wall",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wall"
+        },
+        {
+          "dialect": "M",
+          "form": "ull"
+        }
+      ],
+      "english": [
+        "burn",
+        "blaze"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "wala'",
+          "meaning": "kindle"
+        }
+      ],
+      "arabic_translation": "يحترق أو يشتعل",
+      "arabic_script": "يحترق",
+      "simple_roman": "wall",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wallo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wallo"
+        },
+        {
+          "dialect": "Dai",
+          "form": "uil"
+        }
+      ],
+      "english": [
+        "tomorrow"
+      ],
+      "variant_forms": [
+        "wallo-gā-ga",
+        "wallo-kel-la",
+        "wallo-kiddo"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bárri",
+          "meaning": "tomorrow (Somali)"
+        }
+      ],
+      "arabic_translation": "غداً",
+      "arabic_script": "غدا",
+      "simple_roman": "wallo",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wan",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wan"
+        }
+      ],
+      "english": [
+        "cause",
+        "do"
+      ],
+      "usage_examples": [
+        "zōl-ī-gi b-ar-wan-din = I will make you fishers of men.",
+        "kub-ir tōw-wan-sum = he constrained him to enter the boat.",
+        "mumd-ī-gi ā-bain-wan-sum = he made the dumb to speak."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "fal",
+          "meaning": "do (Somali)"
+        }
+      ],
+      "arabic_translation": "يسبب أو يفعل",
+      "arabic_script": "يفعل",
+      "simple_roman": "wan",
+      "categories": [
+        "action",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wan-d",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wan-d"
+        },
+        {
+          "dialect": "M",
+          "form": "wadd"
+        }
+      ],
+      "english": [
+        "dig"
+      ],
+      "arabic_translation": "يحفر",
+      "arabic_script": "حفر",
+      "simple_roman": "wan-d",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wān-d",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "wān-d"
+        },
+        {
+          "dialect": "K",
+          "form": "wār"
+        }
+      ],
+      "english": [
+        "appear",
+        "show oneself",
+        "open",
+        "blossom"
+      ],
+      "variant_forms": [
+        "wāndi-kir"
+      ],
+      "simple_roman": "waan-d",
+      "categories": [
+        "action",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-wangal",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "-wangal"
+        }
+      ],
+      "english": [
+        "while"
+      ],
+      "simple_roman": "wangal",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wār",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "wār"
+        },
+        {
+          "dialect": "D",
+          "form": "wǎrr"
+        }
+      ],
+      "english": [
+        "leap",
+        "jump",
+        "hop",
+        "skip",
+        "gallop"
+      ],
+      "variant_forms": [
+        "war-č",
+        "war-j",
+        "wár-ij",
+        "war-běl"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wareír",
+          "meaning": "start with fright"
+        }
+      ],
+      "arabic_translation": "يقفز",
+      "arabic_script": "قفز",
+      "ipa": "/waːr/",
+      "simple_roman": "waar",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "war",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "war"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "war"
+        }
+      ],
+      "english": [
+        "Friday"
+      ],
+      "arabic_translation": "يوم الجمعة",
+      "arabic_script": "الجمعة",
+      "simple_roman": "war",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 183. Note multiple entries for 'wal' and 'wan' with distinct meanings (dog, boil, wag / do, dig). Dialects include Kenzi (K), Mahas (M), Dongolawi (D), Dairawi (Dai), and Kordofan (Kdr)."
+}

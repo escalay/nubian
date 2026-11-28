@@ -1,0 +1,805 @@
+{
+  "book_page_number": 50,
+  "letter_section": "F",
+  "entries": [
+    {
+      "headword": "fala",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fala"
+        },
+        {
+          "dialect": "Mid",
+          "form": "pālo"
+        }
+      ],
+      "english": [
+        "outside"
+      ],
+      "usage_examples": [
+        "fala (M. postpos. pālo Mid. outside)"
+      ],
+      "arabic_translation": "khārij",
+      "arabic_script": "خارج",
+      "ipa": "/ˈfa.la/",
+      "simple_roman": "fala",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "beginner",
+      "root": "fāl",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Tar fala kōn-ir. = He is outside."
+    },
+    {
+      "headword": "fāla",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fāla"
+        }
+      ],
+      "english": [
+        "large clay vessel"
+      ],
+      "arabic_translation": "wi'ā' fakhārī kabīr",
+      "arabic_script": "وعاء فخاري كبير",
+      "ipa": "/ˈfaː.la/",
+      "simple_roman": "faala",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Fāla aman-kōn ekke-ir. = A large clay vessel is for water."
+    },
+    {
+      "headword": "fala(g)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fala(g)"
+        }
+      ],
+      "english": [
+        "palm of the hand",
+        "hand-print"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "Amh. fálag",
+          "meaning": "spoor"
+        }
+      ],
+      "arabic_translation": "kaff al-yad",
+      "arabic_script": "كف اليد",
+      "ipa": "/ˈfa.lag/",
+      "simple_roman": "falag",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Falag-ir tar-ti gir-ir. = He takes with the palm of the hand."
+    },
+    {
+      "headword": "fal-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fal-ē"
+        },
+        {
+          "dialect": "KD",
+          "form": "bel-ē"
+        },
+        {
+          "dialect": "KD",
+          "form": "bil-ē"
+        }
+      ],
+      "english": [
+        "desert"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "Shi. fāl",
+          "meaning": "desert"
+        },
+        {
+          "language": "Arabic",
+          "form": "fall",
+          "meaning": "waste land"
+        }
+      ],
+      "arabic_translation": "ṣaḥrā'",
+      "arabic_script": "صحراء",
+      "ipa": "/faˈleː/",
+      "simple_roman": "falee",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Fal-ē kage-ir ū-ir. = The desert is big."
+    },
+    {
+      "headword": "fā-mini",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fā-mini"
+        },
+        {
+          "dialect": "M",
+          "form": "dūe-fāmini"
+        },
+        {
+          "dialect": "M",
+          "form": "dēfān"
+        }
+      ],
+      "english": [
+        "till",
+        "until"
+      ],
+      "arabic_translation": "ḥattā",
+      "arabic_script": "حتى",
+      "ipa": "/faːˈmi.ni/",
+      "simple_roman": "faamini",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "fāl-mini",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ika fa-mini dīl-ir. = (I) wait until you come."
+    },
+    {
+      "headword": "fann",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲫⲁⲛⲛ"
+        }
+      ],
+      "english": [
+        "be troubled"
+      ],
+      "arabic_translation": "yaḍṭaribu",
+      "arabic_script": "يضطرب",
+      "ipa": "/fan/",
+      "simple_roman": "fann",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "faña",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "faña"
+        }
+      ],
+      "english": [
+        "step",
+        "stride"
+      ],
+      "arabic_translation": "khuṭwa",
+      "arabic_script": "خطوة",
+      "ipa": "/ˈfa.ɲa/",
+      "simple_roman": "fanya",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "fal",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Faña weka gōr-ir. = He made a step."
+    },
+    {
+      "headword": "fañ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fañ"
+        },
+        {
+          "dialect": "M",
+          "form": "feñ"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲫⲁⲛⳝ"
+        }
+      ],
+      "english": [
+        "suffer hunger"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "fany",
+          "meaning": "perish"
+        }
+      ],
+      "arabic_translation": "yajū'u",
+      "arabic_script": "يجوع",
+      "ipa": "/faɲ/",
+      "simple_roman": "fany",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "far",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "far"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲫⲁⲣ"
+        }
+      ],
+      "english": [
+        "write"
+      ],
+      "variant_forms": [
+        "far-ti s. writing, inscription"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Som. far",
+          "meaning": "writing"
+        }
+      ],
+      "arabic_translation": "yaktubu",
+      "arabic_script": "يكتب",
+      "ipa": "/far/",
+      "simple_roman": "far",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Kitab-vei far-ir. = He writes a book."
+    },
+    {
+      "headword": "fār",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fār"
+        },
+        {
+          "dialect": "KD",
+          "form": "bār"
+        }
+      ],
+      "english": [
+        "sift",
+        "choose"
+      ],
+      "variant_forms": [
+        "fāra-fī be sifted"
+      ],
+      "arabic_translation": "yankhulu",
+      "arabic_script": "ينخل",
+      "ipa": "/faːr/",
+      "simple_roman": "faar",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fār",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fār"
+        }
+      ],
+      "english": [
+        "be old",
+        "ancient",
+        "old"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "Ge'ez baley",
+          "meaning": "old"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Som. bali",
+          "meaning": "old"
+        }
+      ],
+      "arabic_translation": "qadīm",
+      "arabic_script": "قديم",
+      "ipa": "/faːr/",
+      "simple_roman": "faar",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Indo fār-ir. = This is old."
+    },
+    {
+      "headword": "fara",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fara"
+        }
+      ],
+      "english": [
+        "large tree"
+      ],
+      "arabic_translation": "shajara kabīra",
+      "arabic_script": "شجرة كبيرة",
+      "ipa": "/ˈfa.ra/",
+      "simple_roman": "fara",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fara-j",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fara-j"
+        },
+        {
+          "dialect": "M",
+          "form": "farra-j"
+        }
+      ],
+      "english": [
+        "fart loudly"
+      ],
+      "arabic_translation": "yaḍriṭ",
+      "arabic_script": "يضرط بصوت عال",
+      "ipa": "/faˈradʒ/",
+      "simple_roman": "faraj",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "faran-ē-b",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "faran-ē-b"
+        }
+      ],
+      "english": [
+        "trap for hyenas",
+        "trap for foxes"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "farnā",
+          "meaning": "kill"
+        }
+      ],
+      "arabic_translation": "fakh",
+      "arabic_script": "فخ",
+      "ipa": "/fa.raˈneːb/",
+      "simple_roman": "faraneeb",
+      "categories": [
+        "tool",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "farañ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "farañ"
+        },
+        {
+          "dialect": "M",
+          "form": "fareñ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "gwaran"
+        },
+        {
+          "dialect": "Dai",
+          "form": "korañ"
+        },
+        {
+          "dialect": "Mid",
+          "form": "guarañ"
+        }
+      ],
+      "english": [
+        "sword",
+        "lance"
+      ],
+      "variant_forms": [
+        "semā-nan farañ light fleecy clouds"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Som. woran",
+          "meaning": "spear"
+        }
+      ],
+      "arabic_translation": "sayf",
+      "arabic_script": "سيف",
+      "ipa": "/faˈraɲ/",
+      "simple_roman": "farany",
+      "categories": [
+        "military",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "farássi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "farássi"
+        },
+        {
+          "dialect": "K",
+          "form": "baras"
+        }
+      ],
+      "english": [
+        "measure of corn",
+        "vessel for corn"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "faraṣ",
+          "meaning": "measure"
+        }
+      ],
+      "arabic_translation": "mikyal",
+      "arabic_script": "مكيال",
+      "ipa": "/faˈras.si/",
+      "simple_roman": "farassi",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "farg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "farg"
+        }
+      ],
+      "english": [
+        "nape of the neck"
+      ],
+      "usage_examples": [
+        "farg-in dalla nape of the neck"
+      ],
+      "arabic_translation": "qafā",
+      "arabic_script": "قفا",
+      "ipa": "/farg/",
+      "simple_roman": "farg",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fárig",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "fárig"
+        }
+      ],
+      "english": [
+        "depression",
+        "cultivated depression"
+      ],
+      "arabic_translation": "munkhafaḍ",
+      "arabic_script": "منخفض",
+      "ipa": "/ˈfa.rig/",
+      "simple_roman": "farig",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fárij",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fárij"
+        },
+        {
+          "dialect": "K",
+          "form": "bārij"
+        }
+      ],
+      "english": [
+        "rough",
+        "coarse"
+      ],
+      "arabic_translation": "khashin",
+      "arabic_script": "خشن",
+      "ipa": "/ˈfa.ridʒ/",
+      "simple_roman": "farij",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "farju",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "farju"
+        }
+      ],
+      "english": [
+        "rent",
+        "tear in clothes"
+      ],
+      "arabic_translation": "shaqq",
+      "arabic_script": "شق في الثوب",
+      "ipa": "/ˈfar.dʒu/",
+      "simple_roman": "farju",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "root": "bar-j",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "farki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "farki"
+        },
+        {
+          "dialect": "M",
+          "form": "fárig"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲫⲁⲣⲕ"
+        }
+      ],
+      "english": [
+        "valley",
+        "depression",
+        "well of a waterwheel"
+      ],
+      "variant_forms": [
+        "farki duñi depression without outlet"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. ferik",
+          "meaning": "dig a well"
+        },
+        {
+          "language": "Arabic",
+          "form": "birka-t",
+          "meaning": "pool"
+        }
+      ],
+      "arabic_translation": "wādī",
+      "arabic_script": "وادي",
+      "ipa": "/ˈfar.ki/",
+      "simple_roman": "farki",
+      "categories": [
+        "nature",
+        "water",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "farń",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "farń"
+        },
+        {
+          "dialect": "D",
+          "form": "farin"
+        },
+        {
+          "dialect": "Mid",
+          "form": "porúi"
+        }
+      ],
+      "english": [
+        "mount",
+        "surmount",
+        "horse"
+      ],
+      "arabic_translation": "yarkabu",
+      "arabic_script": "يركب",
+      "ipa": "/farn/",
+      "simple_roman": "farn",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "farrači",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "farrači"
+        },
+        {
+          "dialect": "M",
+          "form": "ferri"
+        },
+        {
+          "dialect": "D",
+          "form": "bĕrri"
+        }
+      ],
+      "english": [
+        "fish",
+        "Tilapia nilotica"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ba. barata",
+          "meaning": "species of fish"
+        }
+      ],
+      "arabic_translation": "samak",
+      "arabic_script": "سمك",
+      "ipa": "/farˈra.tʃi/",
+      "simple_roman": "farrachi",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Farrači kōn-ir. = There is a fish."
+    },
+    {
+      "headword": "fárre",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fárre"
+        }
+      ],
+      "english": [
+        "field"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Suk bar",
+          "meaning": "field"
+        }
+      ],
+      "arabic_translation": "ḥaql",
+      "arabic_script": "حقل",
+      "ipa": "/ˈfar.re/",
+      "simple_roman": "farre",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Fárre būre-ir. = The field is green."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 50. Several entries show Dialect variation between M (Mahas) and KD (Kenzi-Dongolawi), specifically the common f/b sound shift. Old Nubian forms have been transliterated from Murray's Greek/Coptic-based script notation."
+}

@@ -1,0 +1,530 @@
+{
+  "book_page_number": 23,
+  "letter_section": "B",
+  "entries": [
+    {
+      "headword": "bē-r",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bē-r"
+        }
+      ],
+      "english": [
+        "kill"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "for bē-ir"
+      ],
+      "cognates": [],
+      "arabic_translation": "قتل",
+      "arabic_script": "قتل",
+      "ipa": "/ˈbeːr/",
+      "simple_roman": "beer",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay bē-r-ir. = I kill."
+    },
+    {
+      "headword": "bēr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bēr"
+        },
+        {
+          "dialect": "K",
+          "form": "berr"
+        },
+        {
+          "dialect": "M",
+          "form": "fēi"
+        }
+      ],
+      "english": [
+        "grow",
+        "increase"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bēr",
+          "meaning": "sow, cultivate"
+        }
+      ],
+      "arabic_translation": "نمى",
+      "arabic_script": "نمو",
+      "ipa": "/ˈbeːr/",
+      "simple_roman": "beer",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "teekki bēr-ir. = It is growing."
+    },
+    {
+      "headword": "bēr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bēr"
+        },
+        {
+          "dialect": "K",
+          "form": "boēr"
+        }
+      ],
+      "english": [
+        "be content",
+        "be rich",
+        "be satisfied"
+      ],
+      "variant_forms": [
+        "bēr-bū",
+        "bēr-ar",
+        "bēr-īd"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bar",
+          "meaning": "prosperity"
+        }
+      ],
+      "arabic_translation": "اغتنى",
+      "arabic_script": "غنى",
+      "ipa": "/ˈbeːr/",
+      "simple_roman": "beer",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay bēr-ar-kōn. = I have riches."
+    },
+    {
+      "headword": "bēra(g)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bēra(g)"
+        }
+      ],
+      "english": [
+        "rainbow"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "bairak",
+          "meaning": "flag"
+        }
+      ],
+      "arabic_translation": "قوس قزح",
+      "arabic_script": "قوس قزح",
+      "ipa": "/ˈbeːraɡ/",
+      "simple_roman": "beerag",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "bērag sema-r nál-ir. = A rainbow is seen in the sky."
+    },
+    {
+      "headword": "berberi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "berberi"
+        }
+      ],
+      "english": [
+        "Nubian",
+        "barbari"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "barbar",
+          "meaning": "young man"
+        },
+        {
+          "language": "Meroitic",
+          "form": "br",
+          "meaning": "man"
+        }
+      ],
+      "arabic_translation": "نوبي",
+      "arabic_script": "نوبي",
+      "ipa": "/berˈberi/",
+      "simple_roman": "berberi",
+      "categories": [
+        "family",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay berberi-ā. = I am Nubian."
+    },
+    {
+      "headword": "bereš",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bereš"
+        },
+        {
+          "dialect": "M",
+          "form": "ferš"
+        }
+      ],
+      "english": [
+        "bed"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "farš",
+          "meaning": "carpet/bed"
+        }
+      ],
+      "arabic_translation": "سرير",
+      "arabic_script": "سرير",
+      "ipa": "/ˈbereʃ/",
+      "simple_roman": "beresh",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "bereš-ir nēr-ir. = He is sleeping on the bed."
+    },
+    {
+      "headword": "bēri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bēri"
+        }
+      ],
+      "english": [
+        "summit",
+        "top",
+        "pinnacle",
+        "battlement"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "jāma-n bēri-n dogō-r",
+        "bēričī-ged ekki bi-tersē-ran"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "filya",
+          "meaning": "top"
+        }
+      ],
+      "arabic_translation": "قمة",
+      "arabic_script": "قمة",
+      "ipa": "/ˈbeːri/",
+      "simple_roman": "beeri",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jāma-n bēri-n dogō-r. = On the pinnacle of the temple."
+    },
+    {
+      "headword": "bēri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bēri"
+        },
+        {
+          "dialect": "M",
+          "form": "fili"
+        }
+      ],
+      "english": [
+        "side",
+        "haunch",
+        "hip",
+        "wing",
+        "angle",
+        "corner"
+      ],
+      "variant_forms": [
+        "bēri-n kid",
+        "bērbēri",
+        "bēri-gir",
+        "bēri-gid"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "biye",
+          "meaning": "side"
+        }
+      ],
+      "arabic_translation": "جانب",
+      "arabic_script": "جانب",
+      "ipa": "/ˈbeːri/",
+      "simple_roman": "beeri",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bēri-n kid. = A rib (side bone)."
+    },
+    {
+      "headword": "berjō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "berjō"
+        }
+      ],
+      "english": [
+        "chicken-pox"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "French",
+          "form": "variole",
+          "meaning": "smallpox"
+        }
+      ],
+      "arabic_translation": "جدري الماء",
+      "arabic_script": "جدري الماء",
+      "ipa": "/berˈjoː/",
+      "simple_roman": "berjoo",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "French",
+      "is_archaic": false,
+      "example_sentence": "berjō tenn-i kōn-ir. = He has chicken-pox."
+    },
+    {
+      "headword": "ber-n udu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ber-n udu"
+        }
+      ],
+      "english": [
+        "frog"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "ضفدع",
+      "arabic_script": "ضفدع",
+      "ipa": "/bern ˈudu/",
+      "simple_roman": "bern udu",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "root": "udu",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ber-n udu aman-ir ā-ir. = The frog is in the water."
+    },
+    {
+      "headword": "bérri",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bérri"
+        }
+      ],
+      "english": [
+        "indeed",
+        "really"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "ai bérri nálsi"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "barr",
+          "meaning": "be truthful"
+        }
+      ],
+      "arabic_translation": "حقا",
+      "arabic_script": "حقا",
+      "ipa": "/ˈberri/",
+      "simple_roman": "berri",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ai bérri nálsi. = Indeed I saw it!"
+    },
+    {
+      "headword": "bérri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bérri"
+        },
+        {
+          "dialect": "M",
+          "form": "ferri"
+        }
+      ],
+      "english": [
+        "fish",
+        "Tilapia nilotica"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "سمكة",
+      "arabic_script": "سمكة",
+      "ipa": "/ˈberri/",
+      "simple_roman": "berri",
+      "categories": [
+        "animal",
+        "nature",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bérri kōn-ir bi-nāyy-ar. = The fish is swimming in the river."
+    },
+    {
+      "headword": "bérris",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bérris"
+        },
+        {
+          "dialect": "KM",
+          "form": "bāris"
+        }
+      ],
+      "english": [
+        "sheepskin"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "جلد الغنم",
+      "arabic_script": "جلد الغنم",
+      "ipa": "/ˈberris/",
+      "simple_roman": "berris",
+      "categories": [
+        "animal",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "root": "baris",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bāris bā-r āgg-ir. = He sits on the sheepskin."
+    },
+    {
+      "headword": "be-rti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "be-rti"
+        },
+        {
+          "dialect": "M",
+          "form": "mē-ṅ"
+        }
+      ],
+      "english": [
+        "goat"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "ماعز",
+      "arabic_script": "ماعز",
+      "ipa": "/beˈrti/",
+      "simple_roman": "berti",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "root": "be",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "be-rti gē-r ā-ir. = The goat is outside."
+    }
+  ],
+  "extraction_notes": "Extracted dialect variations for 'goat' (be-rti/mē-ṅ) and 'fish' (bérri/ferri) based on Murray's specific annotations. 'bēri' appears twice as separate entries with distinct meanings (topography vs. anatomy). Loanword sources identified for 'bereš', 'berjō', and 'bérri' (indeed)."
+}

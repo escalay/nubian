@@ -1,0 +1,568 @@
+{
+  "book_page_number": 11,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "aŋgar-ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "aŋgar-ō"
+        }
+      ],
+      "english": [
+        "bedstead"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "aŋgar-e",
+          "meaning": "sleep?"
+        }
+      ],
+      "arabic_translation": "sarir",
+      "arabic_script": "سرير",
+      "ipa": "/aŋ.ɡarˈoː/",
+      "simple_roman": "anggar-oo",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Hamitic (Beja)",
+      "is_archaic": false,
+      "example_sentence": "aŋgar-ō taw-ir fī-re. = The bedstead is inside the room."
+    },
+    {
+      "headword": "aŋgi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "aŋgi"
+        }
+      ],
+      "english": [
+        "garden",
+        "enclosure",
+        "pen",
+        "field",
+        "fence"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ingí",
+          "meaning": "field/enclosure"
+        }
+      ],
+      "arabic_translation": "hadiqa",
+      "arabic_script": "حديقة",
+      "ipa": "/ˈaŋ.ɡi/",
+      "simple_roman": "anggi",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay aŋgi-la nalkir. = I see the garden."
+    },
+    {
+      "headword": "aŋis",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "aŋis"
+        },
+        {
+          "dialect": "K",
+          "form": "agis"
+        },
+        {
+          "dialect": "D",
+          "form": "aŋes"
+        }
+      ],
+      "english": [
+        "waken",
+        "arouse",
+        "sharpen"
+      ],
+      "variant_forms": [
+        "aŋise-ndi (M.)",
+        "ágse-dī (K.)",
+        "aŋissir (M.)",
+        "agis-sir (K.)"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "nhsy",
+          "meaning": "to wake up"
+        },
+        {
+          "language": "Coptic",
+          "form": "nefse",
+          "meaning": "to wake up"
+        }
+      ],
+      "arabic_translation": "ayqaza",
+      "arabic_script": "أيقظ",
+      "ipa": "/ˈaŋ.is/",
+      "simple_roman": "angis",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tara aŋis-ir. = Wake him up."
+    },
+    {
+      "headword": "aŋissi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "aŋissi"
+        }
+      ],
+      "english": [
+        "fish"
+      ],
+      "variant_forms": [
+        "aŋissi-kāri (heron)",
+        "aŋissi-mań (corn on the foot)"
+      ],
+      "arabic_translation": "samaka",
+      "arabic_script": "سمكة",
+      "ipa": "/aŋˈis.si/",
+      "simple_roman": "angissi",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay aŋissi-kā kal-ir. = I eat fish."
+    },
+    {
+      "headword": "ań",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "ań"
+        },
+        {
+          "dialect": "KD",
+          "form": "ai"
+        },
+        {
+          "dialect": "KD",
+          "form": "ain"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲛ"
+        }
+      ],
+      "english": [
+        "live",
+        "grow"
+      ],
+      "variant_forms": [
+        "ań-bū (remain alive)",
+        "ań-kir (bring to life)"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "'nh",
+          "meaning": "live"
+        },
+        {
+          "language": "Arabic",
+          "form": "hayy",
+          "meaning": "living"
+        }
+      ],
+      "arabic_translation": "asha",
+      "arabic_script": "عاش",
+      "ipa": "/aɲ/",
+      "simple_roman": "any",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tar ańa-fī. = He is still alive."
+    },
+    {
+      "headword": "ań",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ań"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ańa"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ańa"
+        }
+      ],
+      "english": [
+        "paternal aunt"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "ańa",
+          "meaning": "aunt"
+        }
+      ],
+      "arabic_translation": "amma",
+      "arabic_script": "عمة",
+      "ipa": "/aɲ/",
+      "simple_roman": "any",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ań-ka nalk-i? = Did you see the aunt?"
+    },
+    {
+      "headword": "ańe-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ańe-r"
+        }
+      ],
+      "english": [
+        "fat"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sunya",
+          "meaning": "fat"
+        }
+      ],
+      "arabic_translation": "duhn",
+      "arabic_script": "دهن",
+      "ipa": "/aˈɲer/",
+      "simple_roman": "anye-r",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ańe-r dulle fī-re. = There is much fat."
+    },
+    {
+      "headword": "apti",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "apti"
+        }
+      ],
+      "english": [
+        "near"
+      ],
+      "arabic_translation": "qarib",
+      "arabic_script": "قريب",
+      "ipa": "/ˈap.ti/",
+      "simple_roman": "apti",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tar apti-ir fī-re. = He is near."
+    },
+    {
+      "headword": "a-r",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "a-r"
+        },
+        {
+          "dialect": "M",
+          "form": "ū"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ā"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ai"
+        }
+      ],
+      "english": [
+        "we"
+      ],
+      "arabic_translation": "nahnu",
+      "arabic_script": "نحن",
+      "ipa": "/ar/",
+      "simple_roman": "a-r",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "a-r killa tān-ir. = We are all coming."
+    },
+    {
+      "headword": "ar",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ar"
+        }
+      ],
+      "english": [
+        "know",
+        "understand"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ariy",
+          "meaning": "to know"
+        }
+      ],
+      "arabic_translation": "arafa",
+      "arabic_script": "عرف",
+      "ipa": "/ar/",
+      "simple_roman": "ar",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tar-ka ar-ir. = I know him."
+    },
+    {
+      "headword": "ar",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ar"
+        },
+        {
+          "dialect": "K",
+          "form": "arr"
+        },
+        {
+          "dialect": "K",
+          "form": "arw"
+        }
+      ],
+      "english": [
+        "be sad",
+        "angry"
+      ],
+      "arabic_translation": "hazina",
+      "arabic_script": "حزن",
+      "ipa": "/ar/",
+      "simple_roman": "ar",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ar-nu-mun! = Do not be sad!"
+    },
+    {
+      "headword": "ar",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ar"
+        },
+        {
+          "dialect": "KD",
+          "form": "ir"
+        },
+        {
+          "dialect": "Dai",
+          "form": "il"
+        }
+      ],
+      "english": [
+        "ten"
+      ],
+      "variant_forms": [
+        "ar túsko"
+      ],
+      "usage_examples": [
+        "ar túsko (thirty)"
+      ],
+      "arabic_translation": "ashara",
+      "arabic_script": "عشرة",
+      "simple_roman": "ar",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "ar"
+        },
+        {
+          "dialect": "Dai",
+          "form": "are"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "arū"
+        }
+      ],
+      "english": [
+        "sky",
+        "rain"
+      ],
+      "variant_forms": [
+        "are-n torga (thunder)",
+        "ar-n da (heaven)",
+        "ar-n galto (sun)",
+        "arē-tinē (clouds)",
+        "arū-n kwin-dū (mist)",
+        "arō-inja (lightning)",
+        "annēsi (rain)",
+        "ar-tí (God)"
+      ],
+      "arabic_translation": "sama'",
+      "arabic_script": "سماء",
+      "ipa": "/ar/",
+      "simple_roman": "ar",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ar-n galto gē-ir. = The sun is in the sky."
+    },
+    {
+      "headword": "ār",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ār"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ār"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲣ"
+        },
+        {
+          "dialect": "Mid",
+          "form": "arr"
+        }
+      ],
+      "english": [
+        "take",
+        "seize",
+        "catch",
+        "win"
+      ],
+      "variant_forms": [
+        "ār-ar (booty)",
+        "ār-bū (feel; be chosen)",
+        "āra-katt (rest)",
+        "ār-er (adopt)",
+        "ār-kir (seize)"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "ar",
+          "meaning": "be captured"
+        }
+      ],
+      "arabic_translation": "akhada",
+      "arabic_script": "أخذ",
+      "ipa": "/aːr/",
+      "simple_roman": "aar",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Musa nimra ār-sin. = Musa drew the winning number."
+    },
+    {
+      "headword": "arabét",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "arabét"
+        }
+      ],
+      "english": [
+        "bale",
+        "package"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "rabat.",
+          "meaning": "to tie"
+        }
+      ],
+      "arabic_translation": "rabta",
+      "arabic_script": "رابطة",
+      "ipa": "/ar.aˈbet/",
+      "simple_roman": "arabet",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries for page 11. IPA and simple_roman generated based on Murray's diacritics. Dialect codes include K (Kenzi), D (Dongolawi), M (Mahas), Dai (Dairawi), Mid (Midob), Kdr (Kordofan), and ON (Old Nubian)."
+}

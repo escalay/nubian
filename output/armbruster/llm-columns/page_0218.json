@@ -1,0 +1,907 @@
+{
+  "page_number": 218,
+  "total_entries": 34,
+  "entries": [
+    {
+      "headword": "tōr- [partial]",
+      "headword_simple": "tor",
+      "pos": "n. act.",
+      "english": [
+        "the act of entering",
+        "entrance"
+      ],
+      "object_form": "-rɛg˘",
+      "plural_form": "-rɛnč(i)˘",
+      "verb_forms": {
+        "participle": "+-ɛ-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tōrēg˘",
+          "english": "entering/entrance (obj. form)"
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tór-an",
+      "headword_simple": "tor-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to enter",
+        "let enter"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tőwan˘",
+          "english": "let them come (go) in."
+        }
+      ],
+      "categories": [
+        "movement",
+        "social"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tő-bū-",
+      "headword_simple": "to-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a state of motion towards the interior",
+        "be on the subject's way in",
+        "be entering"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gátir˘moháttar˘tőbūn˘",
+          "english": "the train is on its way into the station."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tōr-ɛg-ā́g-",
+      "headword_simple": "tor-eg-aag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to enter"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tōr-ɛ-dól-",
+      "headword_simple": "tor-e-dol-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "-r°d- §1178",
+        "§§4016-17",
+        "4022",
+        "4027"
+      ],
+      "english": [
+        "be about to enter"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tōr-ɛ-mā́-",
+      "headword_simple": "tor-e-maa-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4016-17",
+        "4036",
+        "4041"
+      ],
+      "english": [
+        "become unable to enter"
+      ],
+      "categories": [
+        "movement",
+        "capacity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tōrɛd-ā́g-",
+      "headword_simple": "tored-aag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having entered"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "to-ǧū́",
+      "headword_simple": "to-gu",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "after entering proceed",
+        "go in and onward"
+      ],
+      "verb_forms": {
+        "imperative": "toǧū́!"
+      },
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "to-ǧū́-bū-",
+      "headword_simple": "to-gu-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4216"
+      ],
+      "english": [
+        "be in a state of motion in towards the speaker",
+        "be entering towards the speaker",
+        "be coming in here"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kár˘toǧū́būran˘",
+          "english": "they are coming into the house (to me)."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tőng-ir",
+      "headword_simple": "tong-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to enter",
+        "send in",
+        "let in"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âí˘tőngiddí˘ (˘tőngíddí˘ §1806), ɛr˘tőngirın˘ (-rí˘, -rí˘)",
+          "english": "Present tense indicative forms."
+        },
+        {
+          "nubian": "íngí˘tőngíddíá?",
+          "english": "shall I send (let) this (one) in?"
+        },
+        {
+          "nubian": "tókkow˘wékí˘tőnkırmɛn˘ (-w˘w- < -n˘w- §720)",
+          "english": "don't let anyone in."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tő-tā́",
+      "headword_simple": "to-taa",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "come along in"
+      ],
+      "verb_forms": {
+        "present": "âí˘tőtárí˘, ɛr˘tőtán˘ (-tā́˘, -tá́˘)",
+        "perfect": "âí˘tőtágorí˘ (N. -áko-, -áho-)",
+        "imperative": "tőta!, pl. tőtáwɛ! (-táwé!)"
+      },
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tőb˘",
+      "headword_simple": "tob",
+      "pos": "n.",
+      "english": [
+        "length of cloth, from 7 to 10 cubits",
+        "outer cloth worn by either sex"
+      ],
+      "object_form": "tőbk(í)˘, tőpk(í)˘, -kí˘",
+      "plural_form": "tőbı˘",
+      "etymology": "[< ثوب Sudan Ar. tōb id.]",
+      "arabic_translation": "ثوب",
+      "arabic_script": "ثوب",
+      "categories": [
+        "clothing",
+        "measurement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tőm-d(i)˘",
+      "headword_simple": "tom-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to a (the) length of cloth, etc."
+      ],
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tőbbɛ",
+      "headword_simple": "tobbe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§2870ff.",
+        "2875"
+      ],
+      "english": [
+        "pat",
+        "tap"
+      ],
+      "verb_forms": {
+        "present": "âí˘tőbbɛrí˘",
+        "perfect": "âí˘tőbbɛgorí˘ (N. -ɛko-, -ɛho-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ánn˘osmárkı˘tőbbɛgó˘",
+          "english": "(s)he tapped (patted) my shoulder."
+        },
+        {
+          "nubian": "wél˘ténn˘ɛ́ugɛd˘arídkı˘tőbbɛgó˘",
+          "english": "the dog tapped the floor with its tail."
+        },
+        {
+          "nubian": "wél˘ténn˘ɛ́ut˘tőbbɛgó˘",
+          "english": "the dog tapped its tail (against something)."
+        }
+      ],
+      "etymology": "[imit. §§2870ff., 2875]",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tőbbɛrar",
+      "headword_simple": "tobberar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2210"
+      ],
+      "english": [
+        "patting"
+      ],
+      "compounds": [
+        {
+          "form": "tőbbɛríd",
+          "meaning": "patting, etc.",
+          "grammar_ref": "§§2256ff., 2263"
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tőbbɛrɛd-ā́g-",
+      "headword_simple": "tobbered-aag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having patted, etc."
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tőččɛ",
+      "headword_simple": "tocce",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§2870-4"
+      ],
+      "english": [
+        "crack (make sudden sharp noise)"
+      ],
+      "verb_forms": {
+        "present": "tēr˘tőččɛn˘ (-čē̃˘, -čé̃˘)",
+        "perfect": "tēr˘tőččɛgon˘ (-gō̃˘, -gó̃˘, N. -ɛkon˘, -kō̃˘, -kó̃˘, -ɛhon˘, -hō̃˘, -hó̃˘)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tén˘sárbɛ˘tőččɛgó˘",
+          "english": "his (her) finger cracked."
+        }
+      ],
+      "etymology": "[imit. §§2870-4]",
+      "categories": [
+        "sound"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 218
+    },
+    {
+      "headword": "tóččerar",
+      "headword_simple": "toccerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2210",
+        "2256ff.",
+        "2263"
+      ],
+      "english": [
+        "cracking"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sárben˘toččeríd˘",
+          "english": "cracking of finger(s)"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 218
+    },
+    {
+      "headword": "tód˘",
+      "headword_simple": "tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462",
+        "§2365ff."
+      ],
+      "english": [
+        "child",
+        "offspring",
+        "male child",
+        "son",
+        "boy",
+        "young (of animals)"
+      ],
+      "object_form": "tódk(ı)˘, tótk(ı)˘, tótt(ı)˘, tökk(ı)˘",
+      "plural_form": "tónı˘",
+      "verb_forms": {
+        "imperative": "tót!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ín˘tód!ré˘wálla˘búrurέ?",
+          "english": "is this a boy or a girl?"
+        },
+        {
+          "nubian": "bέrtın˘tód˘",
+          "english": "the (a) goat's kid"
+        },
+        {
+          "nubian": "hánun˘tódun˘",
+          "english": "it’s an ass's colt (foal)"
+        },
+        {
+          "nubian": "káŋ˘tódkı˘nálkoran˘",
+          "english": "they saw (have seen) the snake’s young one (...a young snake)"
+        },
+        {
+          "nubian": "árgadεn˘tód˘",
+          "english": "vertical cog-wheel in water-wheel (kólε˘)"
+        }
+      ],
+      "etymology": "[<*tő*d˘ < √tő- (be) inside (§4594) + -*d* dem. or loc. (§§4506, 4508), so *(what is) inside sc. in the womb* §2230; cp. Sudan Ar. بَطَن child AESA s.v. bear; cp. ON. TOT id. GNT s.v.; RSN, §§129, 200]",
+      "arabic_translation": "ولد / طفل",
+      "arabic_script": "وَلَد",
+      "ipa": "/tɔːd/",
+      "categories": [
+        "kinship",
+        "human",
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 218
+    },
+    {
+      "headword": "tōd-ágıl˘",
+      "headword_simple": "tod-agil",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2361"
+      ],
+      "english": [
+        "large brownish Nile fish",
+        "Mormyrus caschive",
+        "Mormyrus kannume"
+      ],
+      "object_form": "tōdagílg(ı)˘, -gi˘",
+      "plural_form": "tōdág(ı)lı˘",
+      "etymology": "[child-mouth]",
+      "categories": [
+        "fish",
+        "fauna"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 218
+    },
+    {
+      "headword": "tőn-d(ı)˘",
+      "headword_simple": "ton-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to the child",
+        "juvenile"
+      ],
+      "categories": [
+        "human"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 218
+    },
+    {
+      "headword": "tőd-an-",
+      "headword_simple": "tod-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become a boy"
+      ],
+      "categories": [
+        "process"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 218
+    },
+    {
+      "headword": "tőddēr˘",
+      "headword_simple": "toddeer",
+      "pos": "indef. pron.",
+      "grammar_refs": [
+        "§1728",
+        "§2682"
+      ],
+      "english": [
+        "a little",
+        "a few"
+      ],
+      "object_form": "tőddēg˘",
+      "usage_examples": [
+        {
+          "nubian": "X. éssıd˘dólná?",
+          "english": "do you want water?"
+        },
+        {
+          "nubian": "Y. toddέg˘étta˘",
+          "english": "bring a little"
+        },
+        {
+          "nubian": "íččı˘toddέd˘dóllı˘",
+          "english": "I want (like) a little milk"
+        },
+        {
+          "nubian": "bέntı˘toddέk˘kísır˘úndur˘",
+          "english": "put a few dates into the bag"
+        }
+      ],
+      "etymology": "[<*tőd-wēr˘ (§533) < tőd˘ little one + -wēr˘ a]",
+      "categories": [
+        "quantity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 218
+    },
+    {
+      "headword": "tōdn-ḗn˘",
+      "headword_simple": "todn-en",
+      "pos": "n.",
+      "grammar_refs": [
+        "§624"
+      ],
+      "english": [
+        "daughter-in-law"
+      ],
+      "object_form": "-ḗng(i)˘, -gi˘",
+      "plural_form": "-ēñč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "tōnnḗn˘",
+          "english": "daughter-in-law (alternative form)"
+        }
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 218
+    },
+    {
+      "headword": "tǒrt(i)˘, -ti˘",
+      "headword_simple": "tort(i)",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2744",
+        "§§874, 2328"
+      ],
+      "english": [
+        "half"
+      ],
+      "object_form": "-tig˘, -tigi˘",
+      "plural_form": "-tinč(i)˘",
+      "verb_forms": {
+        "present": "āi˘tǒrtigiddī˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ugrésn˘tǒrtit˘tágoran",
+          "english": "they came at midday."
+        },
+        {
+          "nubian": "ugún˘tǒrtin˘nókkoran",
+          "english": "they went at midnight."
+        },
+        {
+          "nubian": "kándi˘tǒrtir˘gúššībūn",
+          "english": "the knife is (has been) broken in half."
+        }
+      ],
+      "etymology": "[< *tǒd-t(i)˘ §§874, 2328]",
+      "categories": [
+        "measurement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 218
+    },
+    {
+      "headword": "tǒrt-an-˘",
+      "headword_simple": "tort-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2760"
+      ],
+      "english": [
+        "become half",
+        "become reduced to a half",
+        "shrink to a half"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éssi˘tǒrtaŋkon",
+          "english": "the water (has) got reduced to a half."
+        },
+        {
+          "nubian": "íu˘tǒrtanóskó",
+          "english": "the grain has got reduced to a half."
+        }
+      ],
+      "categories": [
+        "measurement",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 218
+    },
+    {
+      "headword": "tǒrtam-bū-˘",
+      "headword_simple": "tortam-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§2761"
+      ],
+      "english": [
+        "be in the state or condition of being or having been reduced to half"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éssi˘tǒrtambūn",
+          "english": "the water is reduced (has shrunk) to half."
+        }
+      ],
+      "categories": [
+        "measurement",
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 218
+    },
+    {
+      "headword": "tǒrtan-tómb(i)˘",
+      "headword_simple": "tortan-tomb(i)",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4150",
+        "§1192"
+      ],
+      "english": [
+        "break into halves",
+        "break in half"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sáhan˘tǒrtantómbūgó",
+          "english": "the plate broke (has broken) in half."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 218
+    },
+    {
+      "headword": "tǒrtan-gúšš(i)˘",
+      "headword_simple": "tortan-gusshi(i)",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4150"
+      ],
+      "english": [
+        "break into halves",
+        "break in half"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wíččir˘tǒrtangúššīgó",
+          "english": "the stick broke (has broken) in half."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 218
+    },
+    {
+      "headword": "tǒrtig-ir˘",
+      "headword_simple": "tortig-ir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3697",
+        "§1813",
+        "§707"
+      ],
+      "english": [
+        "halve",
+        "divide into halves",
+        "reduce to a half"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ter˘ám˘mahfjat˘tǒrtigirkó",
+          "english": "(s)he (has) reduced my pay to a half."
+        }
+      ],
+      "categories": [
+        "action",
+        "measurement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 218
+    },
+    {
+      "headword": "tǒrtigir-bagítte˘",
+      "headword_simple": "tortigir-bagitte",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4136",
+        "§707"
+      ],
+      "english": [
+        "divide into halves"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngit˘tǒrtigirbagíttegori",
+          "english": "I (have) divided the money into halves."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 218
+    },
+    {
+      "headword": "tǒrtigir-gúšš(i)˘",
+      "headword_simple": "tortigir-gusshi(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4136"
+      ],
+      "english": [
+        "break into halves"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wíččirkı˘tǒrtigirgúššīgó",
+          "english": "(s)he (it) broke (has broken) the stick in half."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 218
+    },
+    {
+      "headword": "tǒrtigir-tómb(i)˘",
+      "headword_simple": "tortigir-tombi(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4136"
+      ],
+      "english": [
+        "break into halves"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āi˘kálgi˘tǒrtigırtómbūgori",
+          "english": "I broke (have broken) the bread into halves."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 218
+    },
+    {
+      "headword": "toddā́n˘",
+      "headword_simple": "toddaan",
+      "pos": "n.",
+      "grammar_refs": [
+        "§956d",
+        "§1185",
+        "§1071",
+        "§2413",
+        "§2146"
+      ],
+      "english": [
+        "share of crop produced on irrigable estate (kóle˘)",
+        "share at harvest"
+      ],
+      "etymology": "[< *tiddán˘ (§§1185, 1071 Sudan Ar. ندان id.) < *tiddán˘ (§2413) < tíddan˘ inf. of tír give, so giving, what is given (to each), share at harvest §2146]",
+      "arabic_translation": "ندان",
+      "arabic_script": "ندان",
+      "categories": [
+        "agriculture",
+        "economy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 218
+    }
+  ]
+}

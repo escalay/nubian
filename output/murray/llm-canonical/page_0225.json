@@ -1,0 +1,379 @@
+{
+  "book_page_number": 177,
+  "letter_section": "U",
+  "entries": [
+    {
+      "headword": "unát-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "unát-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "anát-ti"
+        },
+        {
+          "dialect": "Dai",
+          "form": "non-to"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "omtü"
+        },
+        {
+          "dialect": "Mid",
+          "form": "uñul"
+        }
+      ],
+      "english": [
+        "moon"
+      ],
+      "variant_forms": [
+        "unát-ti ĕr",
+        "unát-ti dūl",
+        "uñul aydi"
+      ],
+      "usage_examples": [
+        "u. ĕr KD., mïri M. new moon",
+        "u. dūl KD., dawū M. full moon",
+        "u. duksum KD., dukon M. the (new) moon appeared"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "utto",
+          "meaning": "sun (Zaghawa)"
+        }
+      ],
+      "arabic_translation": "qamar",
+      "arabic_script": "قمر",
+      "ipa": "/uˈnatti/",
+      "simple_roman": "unatti",
+      "categories": [
+        "nature",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "unát-ti dūl bābu-r ek-u-sum. = The full moon appeared in the night."
+    },
+    {
+      "headword": "ünē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ünē"
+        },
+        {
+          "dialect": "M",
+          "form": "unne"
+        }
+      ],
+      "english": [
+        "heart",
+        "mind",
+        "understanding"
+      ],
+      "variant_forms": [
+        "ünē-gátti"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wánnë",
+          "meaning": "heart (Galla)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "wádna",
+          "meaning": "heart (Somali)"
+        },
+        {
+          "language": "Semitic",
+          "form": "wazan",
+          "meaning": "weigh, consider (Arabic)"
+        }
+      ],
+      "arabic_translation": "qalb",
+      "arabic_script": "قلب",
+      "ipa": "/ˈyːneː/",
+      "simple_roman": "unee",
+      "categories": [
+        "body",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ünē-gátti ter-u-sum. = He was a wise man."
+    },
+    {
+      "headword": "unde",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "unde"
+        },
+        {
+          "dialect": "Dai",
+          "form": "on-do"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "hánú"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ondi"
+        }
+      ],
+      "english": [
+        "horse"
+      ],
+      "arabic_translation": "hisan",
+      "arabic_script": "حصان",
+      "ipa": "/ˈun.de/",
+      "simple_roman": "unde",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "und-ë",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "und-ë"
+        }
+      ],
+      "english": [
+        "time",
+        "old custom",
+        "formerly",
+        "of old"
+      ],
+      "usage_examples": [
+        "undë-n nagitani after his wont"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wúnd-õ",
+          "meaning": "custom (Kafa)"
+        }
+      ],
+      "arabic_translation": "qadiman",
+      "arabic_script": "قديماً",
+      "ipa": "/ˈun.de/",
+      "simple_roman": "unde",
+      "categories": [
+        "time",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "undë-n nagitani after his wont."
+    },
+    {
+      "headword": "undilti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "undilti"
+        }
+      ],
+      "english": [
+        "hair of the head"
+      ],
+      "arabic_translation": "sha'r",
+      "arabic_script": "شعر",
+      "ipa": "/unˈdilti/",
+      "simple_roman": "undilti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "únd-ur",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "únd-ur"
+        }
+      ],
+      "english": [
+        "lay on",
+        "put on",
+        "pour on",
+        "put on clothes",
+        "add",
+        "ascribe"
+      ],
+      "variant_forms": [
+        "úndur-ar",
+        "bog-úndur",
+        "ark-úndur",
+        "únd-ot-tir"
+      ],
+      "usage_examples": [
+        "tir-gõn išin-bül-ĩ an úndur-ir-sum and he named them disciples",
+        "úndur-ar s. raiment",
+        "bog-úndur pour in",
+        "ark-úndur throw on"
+      ],
+      "arabic_translation": "yada'",
+      "arabic_script": "يضع",
+      "ipa": "/ˈunduɾ/",
+      "simple_roman": "undur",
+      "categories": [
+        "action",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "úndur-ar s. raiment. = Clothes (that which is put on)."
+    },
+    {
+      "headword": "uñg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "uñg"
+        },
+        {
+          "dialect": "KD",
+          "form": "uñg-ir"
+        }
+      ],
+      "english": [
+        "kneel",
+        "fall down"
+      ],
+      "variant_forms": [
+        "uñgi-kir"
+      ],
+      "usage_examples": [
+        "kamlī-gi uñgi-kir-ōssum he made the camels kneel"
+      ],
+      "arabic_translation": "yarka'",
+      "arabic_script": "يركع",
+      "ipa": "/uŋ/",
+      "simple_roman": "unyg",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kamlī-gi uñgi-kir-ōssum. = He made the camels kneel."
+    },
+    {
+      "headword": "uñgi(r)",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "uñgi(r)"
+        },
+        {
+          "dialect": "KD",
+          "form": "iñge"
+        },
+        {
+          "dialect": "KD",
+          "form": "iñgri"
+        },
+        {
+          "dialect": "Dai",
+          "form": "iñgo"
+        }
+      ],
+      "english": [
+        "sweet",
+        "fresh"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "angyor",
+          "meaning": "sweet (Dinka)"
+        }
+      ],
+      "arabic_translation": "hulw",
+      "arabic_script": "حلو",
+      "ipa": "/uˈŋiɾ/",
+      "simple_roman": "unygir",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "uñgu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "uñgu"
+        }
+      ],
+      "english": [
+        "day"
+      ],
+      "arabic_translation": "yawm",
+      "arabic_script": "يوم",
+      "ipa": "/ˈuŋu/",
+      "simple_roman": "unygu",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "üni",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "üni"
+        }
+      ],
+      "english": [
+        "ours"
+      ],
+      "arabic_translation": "lana",
+      "arabic_script": "لنا",
+      "ipa": "/ˈyni/",
+      "simple_roman": "unii",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "ü",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 177. Murray notes the shift in 'unde' which signifies 'horse' in Dongolawi but 'camel' or 'ass' in other dialects. The 'ñ' character represents the velar nasal [ŋ]."
+}

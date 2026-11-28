@@ -1,0 +1,487 @@
+{
+  "book_page_number": 86,
+  "letter_section": "J/K",
+  "entries": [
+    {
+      "headword": "juŋg-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "juŋg-ē"
+        },
+        {
+          "dialect": "Dai",
+          "form": "udyanga"
+        }
+      ],
+      "english": [
+        "fever"
+      ],
+      "variant_forms": [
+        "udyanga"
+      ],
+      "arabic_translation": "حمى",
+      "arabic_script": "حمى",
+      "ipa": "/juŋ.ˈgeː/",
+      "simple_roman": "jungee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "jüg",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "juŋg-ē-l tar-ga kō-re. = The fever seized him."
+    },
+    {
+      "headword": "jún-ti",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jún-ti"
+        },
+        {
+          "dialect": "ON",
+          "form": "δονυτος"
+        }
+      ],
+      "english": [
+        "pregnant"
+      ],
+      "variant_forms": [
+        "júnt-ań",
+        "júnta-kir",
+        "júnti-kanō"
+      ],
+      "arabic_translation": "حامل",
+      "arabic_script": "حامل",
+      "ipa": "/ˈjun.ti/",
+      "simple_roman": "jun-ti",
+      "categories": [
+        "body",
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jún-ti-kanō tōr-re. = Pregnancy has arrived."
+    },
+    {
+      "headword": "jur",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jur"
+        },
+        {
+          "dialect": "D",
+          "form": "jurr"
+        }
+      ],
+      "english": [
+        "to milk"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dur-je",
+          "meaning": "milk"
+        }
+      ],
+      "arabic_translation": "حلب",
+      "arabic_script": "حلب",
+      "ipa": "/jur/",
+      "simple_roman": "jur",
+      "categories": [
+        "agriculture",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ti-ga jur-re. = Milk the cow."
+    },
+    {
+      "headword": "jū(r)",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jū(r)"
+        },
+        {
+          "dialect": "M",
+          "form": "jōr"
+        },
+        {
+          "dialect": "ON",
+          "form": "δο"
+        },
+        {
+          "dialect": "ON",
+          "form": "δωر"
+        },
+        {
+          "dialect": "Dai",
+          "form": "išā"
+        },
+        {
+          "dialect": "Dai",
+          "form": "šu"
+        },
+        {
+          "dialect": "Mid",
+          "form": "so"
+        },
+        {
+          "dialect": "Mid",
+          "form": "sur"
+        }
+      ],
+      "english": [
+        "go",
+        "go away",
+        "vanish"
+      ],
+      "variant_forms": [
+        "jūr-ar",
+        "jū-bū",
+        "ejjū",
+        "ojjū",
+        "tō-jū",
+        "nog-jū",
+        "bēl-jū",
+        "fāla-jū",
+        "jū-n bókon"
+      ],
+      "usage_examples": [
+        "jūr-ar D. journey",
+        "jū-bū K. be on the way",
+        "ejjū, ojjū bring",
+        "tō-jū enter",
+        "nog-jū depart",
+        "Duŋgulá-r jū-n bókon as far as Dongola"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "čor",
+          "meaning": "to go"
+        },
+        {
+          "language": "Nilotic",
+          "form": "čoro",
+          "meaning": "to go"
+        }
+      ],
+      "arabic_translation": "يذهب",
+      "arabic_script": "ذهب",
+      "ipa": "/juː(r)/",
+      "simple_roman": "ju(r)",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai dib-kir nog-si, jū-bi-tāri-an. = I went to Aswan on a visit."
+    },
+    {
+      "headword": "jūr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jūr"
+        }
+      ],
+      "english": [
+        "Acacia gummifera"
+      ],
+      "arabic_translation": "سنط",
+      "arabic_script": "سنط",
+      "ipa": "/juːr/",
+      "simple_roman": "juur",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jura",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "jura"
+        },
+        {
+          "dialect": "ON",
+          "form": "δονρ"
+        }
+      ],
+      "english": [
+        "sake",
+        "cause",
+        "for the sake of"
+      ],
+      "arabic_translation": "من أجل",
+      "arabic_script": "من أجل",
+      "ipa": "/ˈju.ra/",
+      "simple_roman": "jura",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "jirā-d",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "en jura. = For your sake."
+    },
+    {
+      "headword": "jürm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "jürm"
+        }
+      ],
+      "english": [
+        "crush",
+        "squeeze",
+        "take hold of the hand",
+        "knead"
+      ],
+      "arabic_translation": "يسحق",
+      "arabic_script": "يسحق",
+      "ipa": "/jyrm/",
+      "simple_roman": "jurm",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "júrub",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "júrna",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "júrna"
+        }
+      ],
+      "english": [
+        "mountain"
+      ],
+      "arabic_translation": "جبل",
+      "arabic_script": "جبل",
+      "ipa": "/ˈjur.na/",
+      "simple_roman": "jurna",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "júrna-r dōle-re. = Look at the mountain."
+    },
+    {
+      "headword": "júrri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "júrri"
+        },
+        {
+          "dialect": "K",
+          "form": "jer"
+        }
+      ],
+      "english": [
+        "watercourse"
+      ],
+      "arabic_translation": "مجرى مائي",
+      "arabic_script": "مجرى مائي",
+      "ipa": "/ˈjur.ri/",
+      "simple_roman": "jurri",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jūr-tē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jūr-tē"
+        },
+        {
+          "dialect": "KD",
+          "form": "jūr-tē"
+        }
+      ],
+      "english": [
+        "fruit of the Acacia nilotica"
+      ],
+      "arabic_translation": "ثمر السنط",
+      "arabic_script": "ثمر السنط",
+      "ipa": "/ˈjuːr.teː/",
+      "simple_roman": "juur-tee",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "root": "jūr",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "júrub",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "júrub"
+        }
+      ],
+      "english": [
+        "crush",
+        "break bread"
+      ],
+      "variant_forms": [
+        "júrub-kal"
+      ],
+      "usage_examples": [
+        "íči wē-ked júrub-kal-sum he ate bread with sour milk."
+      ],
+      "arabic_translation": "يكسر الخبز",
+      "arabic_script": "كسر الخبز",
+      "simple_roman": "jurub",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jūru-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jūru-d"
+        }
+      ],
+      "english": [
+        "saliva"
+      ],
+      "arabic_translation": "لعاب",
+      "arabic_script": "لعاب",
+      "ipa": "/ˈjuː.rud/",
+      "simple_roman": "juuru-d",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jútti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jútti"
+        }
+      ],
+      "english": [
+        "sister's son",
+        "heir"
+      ],
+      "arabic_translation": "ابن الأخت أو الوريث",
+      "arabic_script": "ابن الأخت",
+      "ipa": "/ˈjut.ti/",
+      "simple_roman": "jutti",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "root": "jud-ti",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "k'",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "k'"
+        }
+      ],
+      "english": [
+        "the feminine article"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "k'",
+          "meaning": "feminine marker"
+        }
+      ],
+      "arabic_translation": "أداة التأنيث (قديمة)",
+      "arabic_script": "أداة التأنيث القديمة",
+      "simple_roman": "k",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kaāl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kaāl"
+        }
+      ],
+      "english": [
+        "door"
+      ],
+      "arabic_translation": "باب",
+      "arabic_script": "باب",
+      "ipa": "/kaːl/",
+      "simple_roman": "kaal",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kaāl-ka kig-re. = Close the door."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 86 of Murray's dictionary (1923). This page covers the end of the 'J' section and the beginning of the 'K' section. Dialect codes include M (Mahas), D (Dongolawi), K (Kenzi), Dai (Dairawi), and ON (Old Nubian). Note that 'jū(r)' is a highly versatile verb with numerous idiomatic uses and compounds listed."
+}

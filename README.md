@@ -39,7 +39,7 @@ Counts come from `output/corpus/unified_corpus.json`, checked 2026-11-28.
 | [`pipeline-api/`](pipeline-api/README.md) | Python: Datalab OCR, one parser per book, the shared entry schema |
 | [`pipeline-llm/`](pipeline-llm/README.md) | TypeScript: Gemini vision extractors for Murray and Armbruster |
 | [`corpus/`](corpus/README.md) | The merger that turns every book's output into one corpus |
-| [`output/corpus/`](output/corpus/README.md) | The merged corpus, the only tracked output |
+| [`output/corpus/`](output/corpus/README.md) | The merged corpus |
 | [`dmlex/`](dmlex/README.md) | Exports to the OASIS DMLex dictionary standard |
 | [`docs/`](docs/CONTEXT.md) | Knowledge base: decisions, rules, timeline, open work |
 | [`archive/`](archive/README.md) | Superseded code, kept for reference |
@@ -76,7 +76,8 @@ jq '.metadata.stats.source_counts' output/corpus/unified_corpus.json
 python3 dmlex/readiness.py            # which records can go to DMLex as they are
 ```
 
-Rebuilding the corpus needs the local extraction folders, which aren't in git. Re-running
+The extraction output (JSON and OCR text) is in git too, so `python3 corpus/merger.py all` works
+on a fresh clone. Page images stay local. Re-running
 extraction needs your own copies of the books and API keys: copy [`.env.example`](.env.example) to
 `.env` and fill in `DATALAB_API_KEY` (OCR) or `OPENROUTER_API_KEY` (Gemini). Those runs cost money.
 The full walkthrough is in **[docs/getting-started.md](docs/getting-started.md)**.

@@ -1,0 +1,1262 @@
+{
+  "page_number": 19,
+  "total_entries": 54,
+  "entries": [
+    {
+      "headword": "áb˘an",
+      "headword_simple": "aban",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890"
+      ],
+      "english": [
+        "tell to catch",
+        "let catch"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "abɛd˘ág˘",
+      "headword_simple": "abedag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having caught"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúlug˘abedágın͡",
+          "english": "(s)he has caught the stone."
+        }
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "áb˘kattı-",
+      "headword_simple": "abkatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be caught"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúr˘ápkattın͡",
+          "english": "the ball is caught."
+        }
+      ],
+      "categories": [
+        "passive verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "áb˘",
+      "headword_simple": "ab",
+      "pos": "n.",
+      "grammar_refs": [
+        "§586"
+      ],
+      "english": [
+        "top of river-bank"
+      ],
+      "object_form": "ábk(ı)˘, ápk(ı)˘, -ki͡",
+      "plural_form": "ábı˘",
+      "etymology": "= Sudan Ar. gēf",
+      "categories": [
+        "geography",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "áb",
+      "headword_simple": "ab",
+      "pos": "v.t.",
+      "english": [
+        "net",
+        "catch with a net"
+      ],
+      "verb_forms": {
+        "present": "aī˘áb(ı)˘ri͡, εr˘ábın͡ (∪ábı͡, ábí͡). \nperf. aī˘ábkori͡ (∪ápk-)."
+      },
+      "categories": [
+        "fishing",
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "ábar",
+      "headword_simple": "abar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "netting",
+        "catching with a net"
+      ],
+      "plural_form": "ábår˘",
+      "categories": [
+        "fishing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "ābíd",
+      "headword_simple": "abid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "netting",
+        "catching with a net"
+      ],
+      "categories": [
+        "fishing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "ábε˘",
+      "headword_simple": "abe",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2234δ"
+      ],
+      "english": [
+        "small fishing-net"
+      ],
+      "object_form": "ábεg˘",
+      "plural_form": "ábεnč(ı)˘",
+      "categories": [
+        "fishing",
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "áb˘an",
+      "headword_simple": "aban",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890"
+      ],
+      "english": [
+        "tell to net",
+        "let net"
+      ],
+      "categories": [
+        "fishing",
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "áb˘bū-",
+      "headword_simple": "abbu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a netted state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kár˘ábbūn͡",
+          "english": "the fish is (has been, are) netted."
+        }
+      ],
+      "categories": [
+        "condition",
+        "fishing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "ābɛd˘ág˘-",
+      "headword_simple": "abedag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having netted"
+      ],
+      "categories": [
+        "condition",
+        "fishing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "áb˘kattı-",
+      "headword_simple": "abkatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be netted"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kár˘ápkattın͡",
+          "english": "the fish is (are) netted."
+        }
+      ],
+      "categories": [
+        "passive verbs",
+        "fishing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "ábadan",
+      "headword_simple": "abadan",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§956a"
+      ],
+      "english": [
+        "ever",
+        "at all",
+        "never",
+        "not at all"
+      ],
+      "etymology": "[أبداً id.]",
+      "arabic_script": "أبداً",
+      "categories": [
+        "adverbs",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "abadáŋg(ı)˘",
+      "headword_simple": "abadangi",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§5998"
+      ],
+      "english": [
+        "ever",
+        "at all",
+        "never",
+        "not at all"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "abadáŋgı˘dāmunun͡",
+          "english": "there isn't any at all."
+        },
+        {
+          "nubian": "abadáŋgı˘nalkómunan͡",
+          "english": "they never saw (have never seen) him (her, it, them)."
+        }
+      ],
+      "categories": [
+        "adverbs",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "abág˘",
+      "headword_simple": "abag",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696a",
+        "§642",
+        "§591"
+      ],
+      "english": [
+        "buttock",
+        "buttocks",
+        "posterior",
+        "hinder part",
+        "back part",
+        "rear",
+        "latter part",
+        "end"
+      ],
+      "object_form": "-ágk(ı)˘, -ákk(ı)˘, -ki͡",
+      "plural_form": "-ágı˘",
+      "usage_examples": [
+        {
+          "nubian": "únn˘abám˘bókkom˘bıñírran͡",
+          "english": "they will wait till the end of the month."
+        }
+      ],
+      "categories": [
+        "anatomy",
+        "position"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "abágk˘εd",
+      "headword_simple": "abagked",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§469",
+        "§966",
+        "§6007"
+      ],
+      "english": [
+        "by the hinder part",
+        "behind",
+        "at (to) the back",
+        "backwards",
+        "afterwards"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "abágkεd˘dεfégoran͡",
+          "english": "afterwards they paid."
+        }
+      ],
+      "categories": [
+        "adverbs",
+        "position",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "abágkεd˘",
+      "headword_simple": "abagked",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§§4380a, 5860",
+        "§4287"
+      ],
+      "english": [
+        "behind",
+        "after"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tínn˘abákkεn˘nókkoran͡",
+          "english": "they went (have gone) behind (after) them."
+        }
+      ],
+      "categories": [
+        "prepositions",
+        "position",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "abág˘-ır͡",
+      "headword_simple": "abagir",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§6007"
+      ],
+      "english": [
+        "on the hinder part",
+        "behind",
+        "at (to) the back",
+        "backwards",
+        "afterwards"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "abágır͡",
+          "english": "(s)he (it) is (they are) at the back (behind)."
+        }
+      ],
+      "categories": [
+        "adverbs",
+        "position",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 19
+    },
+    {
+      "headword": "˘abā́gır˘",
+      "headword_simple": "abāgır",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§§ 5860",
+        "5893",
+        "§ 4287",
+        "§ 4358"
+      ],
+      "english": [
+        "behind",
+        "at (on, to) the back of",
+        "after",
+        "following"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ténn˘abā́gır˘ǧómkō˘",
+          "english": "(s)he (it) (has) struck him (her, it) behind."
+        },
+        {
+          "nubian": "tír˘kán˘abā́gır˘",
+          "english": "they are behind the house."
+        },
+        {
+          "nubian": "urtínčın˘abā́gır˘nókkon",
+          "english": "(s)he (it) went (has gone) after the animals."
+        },
+        {
+          "nubian": "únn˘abā́gır˘bıtā́ran˘",
+          "english": "they will come at the end of the month."
+        }
+      ],
+      "categories": [
+        "position",
+        "preposition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abā́g-d(ı)˘",
+      "headword_simple": "abag-d(ı)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545ff."
+      ],
+      "english": [
+        "appertaining to the buttocks",
+        "hinder",
+        "back",
+        "posterior",
+        "latter"
+      ],
+      "object_form": "-dīg˘",
+      "categories": [
+        "anatomy",
+        "position"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abā́g-an-",
+      "headword_simple": "abāg-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3913β"
+      ],
+      "english": [
+        "move (go, come) to(wards) the hinder part",
+        "backward(s)",
+        "retire",
+        "retreat"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abā́gam-bǔ-",
+      "headword_simple": "abagam-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3950β"
+      ],
+      "english": [
+        "be in a state of backward motion",
+        "be on one's way back(wards)",
+        "be retiring"
+      ],
+      "categories": [
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abā́ganεd-ā́g-",
+      "headword_simple": "abāganed-āg",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3965ff."
+      ],
+      "english": [
+        "be in the situation of having gone (come) back(wards)"
+      ],
+      "categories": [
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abāgan-nóg",
+      "headword_simple": "abāgan-nog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3973",
+        "4150"
+      ],
+      "english": [
+        "go (away) back(wards)",
+        "retire",
+        "retreat"
+      ],
+      "verb_forms": {
+        "imperative": "abāgannók!"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abāgan-nóg-bǔ-",
+      "headword_simple": "abāgan-nog-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 546",
+        "§§ 3974",
+        "4153"
+      ],
+      "english": [
+        "be in a state of motion (going) back(wards)"
+      ],
+      "categories": [
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abāgan-nog(ı)r-εg-ā́g-",
+      "headword_simple": "abāgan-nogregar-āg",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 398c"
+      ],
+      "english": [
+        "be in the situation of having gone back"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abāgan-nog-ε-dól-",
+      "headword_simple": "abāgan-nog-e-dol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 3979",
+        "§ 3981"
+      ],
+      "english": [
+        "be about to go (away) back(wards)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "abāgan-nog(ı)r-ε-dól-",
+          "english": "be about to go (away) back(wards)"
+        }
+      ],
+      "categories": [
+        "motion",
+        "intention"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abāgan-nog-ε-mā́-",
+      "headword_simple": "abāgan-nog-e-ma",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3982",
+        "§ 3983"
+      ],
+      "english": [
+        "become unable to go (away) back(wards)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "abāgan-nog(ı)r-ε-mā́-",
+          "english": "become unable to go (away) back(wards)"
+        }
+      ],
+      "categories": [
+        "motion",
+        "impairment"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abā́gk-ır",
+      "headword_simple": "abāgk-ır",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3698"
+      ],
+      "english": [
+        "cause or allow to be behind",
+        "place behind",
+        "put back"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "énn˘ıbǎrrotō˘kınnég˘abā́kkırkō˘",
+          "english": "(s)he (has) put it (them) a little behind your mark (i.e. the mark you made)."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abā́gkır-óččı(ı)",
+      "headword_simple": "abāgkır-oččı(ı)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4136"
+      ],
+      "english": [
+        "drag backwards",
+        "drag back"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abā́gkır-óččı-kattı-",
+      "headword_simple": "abāgkır-oččı-kattı",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4144"
+      ],
+      "english": [
+        "be dragged backwards"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abā́gkır-tóllε",
+      "headword_simple": "abāgkır-tolle",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4140"
+      ],
+      "english": [
+        "pull backwards",
+        "pull back"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abā́gkır-úskur",
+      "headword_simple": "abāgkır-uskur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4141"
+      ],
+      "english": [
+        "put (etc. s.v. úskur) at the back",
+        "put behind"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abaǧā́ǧ˘",
+      "headword_simple": "abagaag",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 323"
+      ],
+      "english": [
+        "Um Agag (on map), a small island near Sabāne, about seven miles above El-Xándaq"
+      ],
+      "object_form": "-ā́ǧk(ı)˘, -ā́čk(ı)˘, -ǧk-, -čk-, -ki˘",
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abāîa˘",
+      "headword_simple": "abaia",
+      "pos": "n.",
+      "english": [
+        "cloak"
+      ],
+      "object_form": "-ag˘",
+      "plural_form": "-anč(ı)˘",
+      "etymology": "[< عباية id.]",
+      "arabic_translation": "Id.",
+      "arabic_script": "عباية",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "ábajó!",
+      "headword_simple": "abajo",
+      "pos": "apocritic sentence-word",
+      "grammar_refs": [
+        "§ 4488"
+      ],
+      "english": [
+        "O yes! (ironically)",
+        "I dare say",
+        "possibly",
+        "I don't believe you"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. mudír˘sándıbūn˘ Y. ábajó!",
+          "english": "X. the governor is frightened. Y. O yes!"
+        },
+        {
+          "nubian": "X. énn˘íg˘úndur, ín˘íg˘orófélu. Y. ábajó!",
+          "english": "X. put your hand in, this fire is cold. Y. I dare say it is."
+        }
+      ],
+      "categories": [
+        "interjection"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 19
+    },
+    {
+      "headword": "abaláñ",
+      "headword_simple": "abalan",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2304",
+        "RSN, §129"
+      ],
+      "english": [
+        "ape",
+        "Cercopithecus sp."
+      ],
+      "object_form": "-áñg(ı)˘, -gi˘",
+      "plural_form": "-áñı˘",
+      "etymology": "[-ñ dim. §2304; RSN, §129; cp. Sudan Ar. (ع) abaláng id. عبانج, أبالنج]",
+      "arabic_translation": "قرد",
+      "arabic_script": "أبالنج",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "abár˘",
+      "headword_simple": "abar",
+      "pos": "n.",
+      "english": [
+        "explanation"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "= ıbár˘",
+          "english": "refer to ıbár˘"
+        }
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "abátte",
+      "headword_simple": "abatte",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1532"
+      ],
+      "english": [
+        "Abatta (on map), a village and district on the right bank of the Nile near the northern end of Argo Island; opposite it, on the island, are another village and district of the same name."
+      ],
+      "object_form": "abátteg˘, abáttég˘",
+      "categories": [
+        "toponyms"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bág-",
+      "headword_simple": "aa-baag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff.",
+        "§5345",
+        "§601"
+      ],
+      "english": [
+        "be engaged in distributing, etc.",
+        "continually (habitually) distribute, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tórbarım˘máreg˘ābbagıríddan˘",
+          "english": "they are distributing (habitually distribute) (the) millet to the peasants."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bắg-",
+      "headword_simple": "aa-baag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in dividing, etc.",
+        "continually (habitually) divide, etc."
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bagášɛ-",
+      "headword_simple": "aa-bagashe",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in stepping over",
+        "continually (habitually) step over."
+      ],
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bagítte-",
+      "headword_simple": "aa-bagitte",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in distributing, etc."
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bắǧ-",
+      "headword_simple": "aa-baaj",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff.",
+        "§4696a",
+        "§4647"
+      ],
+      "english": [
+        "be engaged in writing, etc.",
+        "continually (habitually) write, etc."
+      ],
+      "verb_forms": {
+        "present": "âı˘ābbắǧ(ı)rı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "én˘tém˘míssıg˘ābbắǧın˘",
+          "english": "the woman habitually paints her eyes (with antimony)."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bắı-",
+      "headword_simple": "aa-baai",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in procuring on hire",
+        "continually (habitually) procure on hire."
+      ],
+      "categories": [
+        "verbs",
+        "commerce"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bắn-",
+      "headword_simple": "aa-baan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in dancing",
+        "continually (habitually) dance."
+      ],
+      "categories": [
+        "verbs",
+        "culture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bắññı-",
+      "headword_simple": "aa-baanni",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in speaking, etc.",
+        "continually (habitually) speak, etc."
+      ],
+      "categories": [
+        "verbs",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bár-",
+      "headword_simple": "aa-baar",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in sorting, etc.",
+        "continually (habitually) sort, etc."
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bắr-",
+      "headword_simple": "aa-baar",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in scratching",
+        "continually (habitually) scratch."
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bárıǧ-",
+      "headword_simple": "aa-baarij",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in sorting or scratching"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "= ábbár-",
+          "english": "refer to ábbár-"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bārıkέdɛ̌n",
+      "headword_simple": "aa-baarikeden",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§3839"
+      ],
+      "english": [
+        "be engaged in congratulating (the speaker)",
+        "continually (habitually) congratulate (the speaker)."
+      ],
+      "categories": [
+        "verbs",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bārıkέtır-",
+      "headword_simple": "aa-baariketir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3839"
+      ],
+      "english": [
+        "be engaged in congratulating (other than the speaker)",
+        "continually (habitually) congratulate (other than the speaker)."
+      ],
+      "categories": [
+        "verbs",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-barískı-",
+      "headword_simple": "aa-baariski",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in vomiting",
+        "continually (habitually) vomit."
+      ],
+      "categories": [
+        "verbs",
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    },
+    {
+      "headword": "āb-bέ-",
+      "headword_simple": "aa-be",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§519",
+        "§§3831ff."
+      ],
+      "english": [
+        "be engaged in killing, etc.",
+        "continually (habitually) kill, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íkk˘ābbέran˘",
+          "english": "they are putting the fire (light) out; they continually (habitually) put the fire (light) out."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 19
+    }
+  ]
+}

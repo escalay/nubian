@@ -1,0 +1,437 @@
+{
+  "book_page_number": 65,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "gü",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gü"
+        },
+        {
+          "dialect": "DM",
+          "form": "gur"
+        }
+      ],
+      "english": [
+        "world",
+        "weather",
+        "earth",
+        "land",
+        "cultivable land",
+        "cornfield",
+        "harvest"
+      ],
+      "variant_forms": [
+        "gü-gi",
+        "gur ēr"
+      ],
+      "usage_examples": [
+        "gur ēr D. newly formed alluvial land.",
+        "gü olgön ūgres-un D. it is still daylight.",
+        "inōngi gü jūgir-in K. it is hot to-day.",
+        "dinad-na gü-gi at the time of the judgment."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gop",
+          "meaning": "land, country"
+        },
+        {
+          "language": "Nilotic",
+          "form": "gobo",
+          "meaning": "mud"
+        }
+      ],
+      "arabic_translation": "aalim / ard",
+      "arabic_script": "عالم / أرض",
+      "ipa": "/ˈɡyː/",
+      "simple_roman": "gu",
+      "categories": [
+        "nature",
+        "agriculture",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gü bai be morning. = The world awakens (it is morning)."
+    },
+    {
+      "headword": "güader",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "güader"
+        },
+        {
+          "dialect": "Mid",
+          "form": "fudār"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kothar"
+        }
+      ],
+      "english": [
+        "knife"
+      ],
+      "arabic_translation": "sikkin",
+      "arabic_script": "سكين",
+      "ipa": "/ˈɡy.a.der/",
+      "simple_roman": "guader",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "güar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "güar"
+        },
+        {
+          "dialect": "KD",
+          "form": "gōr"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kuar"
+        }
+      ],
+      "english": [
+        "ant"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gara",
+          "meaning": "termite"
+        }
+      ],
+      "arabic_translation": "namla",
+      "arabic_script": "نملة",
+      "ipa": "/ˈɡy.ar/",
+      "simple_roman": "guaar",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "güb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "güb"
+        }
+      ],
+      "english": [
+        "deny",
+        "refuse",
+        "withhold"
+      ],
+      "variant_forms": [
+        "güb-ir"
+      ],
+      "arabic_translation": "ankara / rafada",
+      "arabic_script": "أنكر / رَفَضَ",
+      "ipa": "/ˈɡyb/",
+      "simple_roman": "gub",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gubāl",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gubāl"
+        }
+      ],
+      "english": [
+        "opposite"
+      ],
+      "variant_forms": [
+        "gubāl-lo",
+        "gubāl-gir wē"
+      ],
+      "arabic_translation": "muqabil",
+      "arabic_script": "مُقَابِل",
+      "simple_roman": "gubaal",
+      "categories": [
+        "place",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gub-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gub-ē"
+        },
+        {
+          "dialect": "KDM",
+          "form": "kub-ē"
+        },
+        {
+          "dialect": "KM",
+          "form": "keb-ē"
+        }
+      ],
+      "english": [
+        "pitcher",
+        "bowl",
+        "calabash"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "qb",
+          "meaning": "pitcher"
+        },
+        {
+          "language": "Coptic",
+          "form": "ⲕⲁⲃⲓ",
+          "meaning": "bowl"
+        }
+      ],
+      "arabic_translation": "ibriq / wi'aa",
+      "arabic_script": "إبريق / وعاء",
+      "ipa": "/ɡuˈbeː/",
+      "simple_roman": "gubee",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gubgāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gubgāb"
+        }
+      ],
+      "english": [
+        "stool"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "kafe",
+          "meaning": "sit"
+        }
+      ],
+      "arabic_translation": "kursi",
+      "arabic_script": "كرسي",
+      "ipa": "/ɡubˈɡaːb/",
+      "simple_roman": "gubgaab",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gubgāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gubgāb"
+        }
+      ],
+      "english": [
+        "clogs"
+      ],
+      "arabic_translation": "qabqab",
+      "arabic_script": "قبقاب",
+      "simple_roman": "gubgaab",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gūd",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gūd"
+        }
+      ],
+      "english": [
+        "close",
+        "thick",
+        "numerous"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gūd",
+          "meaning": "thick"
+        }
+      ],
+      "arabic_translation": "kathif / adid",
+      "arabic_script": "كثيف / عديد",
+      "ipa": "/ˈɡuːd/",
+      "simple_roman": "gud",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gudd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gudd"
+        }
+      ],
+      "english": [
+        "begin",
+        "commence work on"
+      ],
+      "variant_forms": [
+        "ugudd"
+      ],
+      "arabic_translation": "yabda",
+      "arabic_script": "بدأ",
+      "ipa": "/ˈɡudː/",
+      "simple_roman": "gudd",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "guddo",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "guddo"
+        }
+      ],
+      "english": [
+        "below",
+        "beneath"
+      ],
+      "variant_forms": [
+        "gur-do"
+      ],
+      "arabic_translation": "taht",
+      "arabic_script": "تحت",
+      "simple_roman": "guddo",
+      "categories": [
+        "place",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "gur",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "guf",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "guf"
+        }
+      ],
+      "english": [
+        "be blown up",
+        "bloated",
+        "swollen"
+      ],
+      "variant_forms": [
+        "guf-ād",
+        "guf-ē",
+        "guf-ir",
+        "guf-r-ij"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kufu",
+          "meaning": "lungs"
+        }
+      ],
+      "arabic_translation": "yantafikh",
+      "arabic_script": "ينتفخ",
+      "ipa": "/ˈɡuf/",
+      "simple_roman": "guf",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gug",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gug"
+        }
+      ],
+      "english": [
+        "children's squatting game",
+        "pigeon noise game"
+      ],
+      "arabic_translation": "lu'ba atfal",
+      "arabic_script": "لعبة أطفال",
+      "ipa": "/ˈɡuɡ/",
+      "simple_roman": "gug",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries under G. Words like gub-ē show complex Hamitic/Semitic cognate chains. Root for 'guddo' identified as 'gur'. Several terms related to agriculture and physical actions are prevalent in this section."
+}

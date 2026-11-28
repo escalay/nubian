@@ -1,0 +1,602 @@
+{
+  "page_number": 141,
+  "total_entries": 16,
+  "entries": [
+    {
+      "headword": "kitter-an",
+      "headword_simple": "kitter-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to be silent",
+        "let be silent"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "já˘kítteraj˘já˘nógá!",
+          "english": "let him (her, it) either be silent or go away!"
+        }
+      ],
+      "categories": [
+        "Social Interaction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 141
+    },
+    {
+      "headword": "kitte-dáǧı",
+      "headword_simple": "kitte-daǧi",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "walk about silently"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sáb˘kıttєdáǧın",
+          "english": "the cat wanders silently about."
+        }
+      ],
+      "categories": [
+        "Movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 141
+    },
+    {
+      "headword": "kitte-téb",
+      "headword_simple": "kitte-teb",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "stand silent"
+      ],
+      "verb_forms": {
+        "imperative": "kittetép!"
+      },
+      "categories": [
+        "Posture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 141
+    },
+    {
+      "headword": "kıttos-áǧ",
+      "headword_simple": "kittos-aǧ",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "squat silent",
+        "sit quiet",
+        "keep still"
+      ],
+      "verb_forms": {
+        "imperative": "kıttosák! (-osgák!, -ozg-, -ogg-)"
+      },
+      "categories": [
+        "Posture",
+        "Behavior"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 141
+    },
+    {
+      "headword": "kıttos-nóg",
+      "headword_simple": "kittos-nog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§629",
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "go silently",
+        "go quietly"
+      ],
+      "verb_forms": {
+        "imperative": "kıttosnók! (-tonnók!, -osgınók!, -ozgı-, -oggı-)"
+      },
+      "categories": [
+        "Movement",
+        "Behavior"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 141
+    },
+    {
+      "headword": "kıttos-téb",
+      "headword_simple": "kittos-teb",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§714",
+        "§§4180-4",
+        "§§4185-7"
+      ],
+      "english": [
+        "stand silent",
+        "stand quiet",
+        "stand still"
+      ],
+      "verb_forms": {
+        "imperative": "kıttostép! (-ottép!, -osgıtép!, -ozgı-, -oggı-)"
+      },
+      "categories": [
+        "Posture",
+        "Behavior"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 141
+    },
+    {
+      "headword": "kjátt(ı)",
+      "headword_simple": "kjatti",
+      "pos": "adj.",
+      "english": [
+        "straight",
+        "straight across",
+        "at right angles"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "wíččır˘kjáttın",
+          "english": "the stick is straight."
+        },
+        {
+          "nubian": "dérıb˘kjáttımunun, kérεñun",
+          "english": "the path is not straight, it's crooked."
+        },
+        {
+          "nubian": "bér˘kjáttımunun",
+          "english": "the (piece of) wood (e.g. pole, beam) is not straight."
+        }
+      ],
+      "categories": [
+        "Geometry",
+        "Description"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 141
+    },
+    {
+      "headword": "†klúb",
+      "headword_simple": "klub",
+      "pos": "n.",
+      "english": [
+        "club",
+        "club-house"
+      ],
+      "object_form": "klúbk(ı)˘, klúpk(ı)˘, -ki˘",
+      "plural_form": "klúbı˘",
+      "etymology": "< Eng. club",
+      "categories": [
+        "Buildings",
+        "Society"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 141
+    },
+    {
+      "headword": "†klúbb(ı)",
+      "headword_simple": "klubbi",
+      "pos": "n.",
+      "english": [
+        "club",
+        "club-house"
+      ],
+      "object_form": "-bıg˘",
+      "plural_form": "-bınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "mándo˘klúbhır˘ǧélkori",
+          "english": "I went and found him (her, it) over there at the club."
+        }
+      ],
+      "etymology": "< Eng. club",
+      "categories": [
+        "Buildings",
+        "Society"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 141
+    },
+    {
+      "headword": "kó",
+      "headword_simple": "ko",
+      "pos": "n.",
+      "grammar_refs": [
+        "§200"
+      ],
+      "english": [
+        "lion"
+      ],
+      "object_form": "kőg˘",
+      "plural_form": "kőnč(ı)˘",
+      "verb_forms": {
+        "participle": ""
+      },
+      "usage_examples": [
+        {
+          "nubian": "kōntődun",
+          "english": "it's a lion cub."
+        }
+      ],
+      "etymology": "RSN, §200",
+      "categories": [
+        "Animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 141
+    },
+    {
+      "headword": "kó-tod",
+      "headword_simple": "ko-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2369"
+      ],
+      "english": [
+        "poor specimen of lion",
+        "wretched lion",
+        "lion"
+      ],
+      "object_form": "kőtődk(ı)˘, -tőtk(ı)˘, -tőkk(ı)˘, -tőtt(ı)˘ §2462, -ki˘, -ti˘",
+      "categories": [
+        "Animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 141
+    },
+    {
+      "headword": "kō [fragment]",
+      "headword_simple": "ko",
+      "pos": "n.",
+      "english": [
+        "lion"
+      ],
+      "plural_form": "kōtoni˘",
+      "usage_examples": [
+        {
+          "nubian": "kótodun˘",
+          "english": "it's a (wretched) lion."
+        }
+      ],
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 141
+    },
+    {
+      "headword": "kṓ",
+      "headword_simple": "koo",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3565-6",
+        "4109ff.",
+        "4672",
+        "5545ff."
+      ],
+      "english": [
+        "have",
+        "possess",
+        "own"
+      ],
+      "verb_forms": {
+        "present": "aî˘kóri˘, er˘kón˘ (˘kō̃, ˘kṓō˘, ˘kōn˘, ˘kón˘, ˘kṓn˘, ˘kón˘), ˘kōn˘, ˘kon˘, ˘kō̃",
+        "perfect": "aî˘kógori˘ (N. ˘kókori˘, ˘kóhori˘ §1021)",
+        "imperative": "kó!, pl. kówεl",
+        "participle": "pres. kól˘, past kōrel˘, neg. pres. kōmenıl˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ter˘hélɡı˘kón˘",
+          "english": "(s)he is energetic (lit. (s)he has energy)."
+        },
+        {
+          "nubian": "ín˘ɡ̌ákut˘túllak˘kṓ˘",
+          "english": "this stew is smoked (lit. ...has smoke)."
+        },
+        {
+          "nubian": "ter˘habárkı˘kón˘erán˘ (§6142)",
+          "english": "they say that (s)he has news."
+        },
+        {
+          "nubian": "wélɡı˘kón˘",
+          "english": "you have ((s)he has) the (a) dog."
+        },
+        {
+          "nubian": "wélɡı˘kól˘",
+          "english": "(one) that has a dog."
+        },
+        {
+          "nubian": "ırískı˘kó˘",
+          "english": "it has a smell."
+        },
+        {
+          "nubian": "ırískı˘kómunun˘",
+          "english": "it has no smell."
+        },
+        {
+          "nubian": "ırískı˘kól˘míllın˘",
+          "english": "that that has a smell is bad."
+        },
+        {
+          "nubian": "ırískı˘kómenıl˘sérēn˘",
+          "english": "that that has no smell is good."
+        },
+        {
+          "nubian": "tır˘éddo˘mukóttēk˘kóran?",
+          "english": "how much do you owe them? (lit. how much have they on you?)"
+        },
+        {
+          "nubian": "ter˘éddo˘mínɡı˘kón?",
+          "english": "what do you owe him (her)?"
+        }
+      ],
+      "etymology": "[cp. ON. κo id. GNT s.v.]",
+      "arabic_translation": "يملك، يقتني",
+      "ipa": "/kóː/",
+      "categories": [
+        "verbs",
+        "possession"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 141
+    },
+    {
+      "headword": "kól˘",
+      "headword_simple": "kol",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2543",
+        "4943-8"
+      ],
+      "english": [
+        "unaccompanied",
+        "unassisted",
+        "unprompted",
+        "alone",
+        "only",
+        "by oneself",
+        "of one's own accord"
+      ],
+      "object_form": "(-)kólg(ı)˘, -gi˘",
+      "plural_form": "-konı˘, -kónı˘",
+      "usage_examples": [
+        {
+          "nubian": "kól˘bitán˘",
+          "english": "you (he, she, it) will come (back) by yourself (himself, herself, itself), alone, of your (his, her, its) own accord."
+        },
+        {
+          "nubian": "X. tírgōnon˘uskúrkōná? Y. kólg˘uskúrkori˘",
+          "english": "did (have) you put it with them? I (have) put it by itself."
+        },
+        {
+          "nubian": "kólgı˘bán˘ (<˘buán˘ s.v. bū́)",
+          "english": "let him (her, it) be by himself (herself, itself)."
+        },
+        {
+          "nubian": "kóbıd˘kól˘kóbın˘",
+          "english": "the door shuts of itself."
+        },
+        {
+          "nubian": "šâî˘kólɡ˘áwan˘",
+          "english": "tell him (her) to make (the) tea only."
+        },
+        {
+          "nubian": "X. éssıɡ˘εttáɡori˘ Y. éssı˘kólɡá?",
+          "english": "I (have) brought the (some) water. (the) water only?"
+        },
+        {
+          "nubian": "ínɡı˘kà˘kóllo˘déɡri˘",
+          "english": "I wear this..."
+        }
+      ],
+      "etymology": "[a special use of kól˘ part. of kṓ have § 4944; RN, § 148²]",
+      "arabic_translation": "وحده، بمفرده، فقط",
+      "ipa": "/kól/",
+      "categories": [
+        "adjectives",
+        "manner"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 141
+    },
+    {
+      "headword": "˘kól",
+      "headword_simple": "kol",
+      "pos": "noun-complex",
+      "grammar_refs": [
+        "§2619",
+        "§4947",
+        "§5212"
+      ],
+      "english": [
+        "alone",
+        "by oneself",
+        "of one's own accord",
+        "only"
+      ],
+      "verb_forms": {
+        "present": "âîkól˘ágri, âîkól˘éri"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éndı˘kólgı˘íʃíŋkori",
+          "english": "I (have) sent yours alone (...yours by itself)"
+        },
+        {
+          "nubian": "âîkól˘āgri",
+          "english": "I am (live, etc.) alone, by myself."
+        },
+        {
+          "nubian": "âîkól˘éri",
+          "english": "I am alone, by myself."
+        },
+        {
+          "nubian": "tɛkkólun",
+          "english": "(s)he (it) is alone."
+        },
+        {
+          "nubian": "âîkól˘búgori",
+          "english": "I was alone."
+        },
+        {
+          "nubian": "árkonı˘búgoru",
+          "english": "we were alone."
+        },
+        {
+          "nubian": "ɛkkól˘bınógná?",
+          "english": "will you go alone?"
+        },
+        {
+          "nubian": "tɛkkól˘tāgō",
+          "english": "(s)he (it) came (has come) alone (by himself, etc.)."
+        },
+        {
+          "nubian": "tɛkkól˘bitān",
+          "english": "it will come of its own accord."
+        },
+        {
+          "nubian": "tírkonı˘tāgoran",
+          "english": "they came (have come) alone (by themselves, etc.)."
+        },
+        {
+          "nubian": "âîkólgı˘mugó",
+          "english": "leave me by myself."
+        },
+        {
+          "nubian": "ɛkkólgı˘bımúgri",
+          "english": "I shall leave you by yourself."
+        },
+        {
+          "nubian": "tɛkkólgı˘bán",
+          "english": "let him (her, it) be by himself (herself, itself)."
+        },
+        {
+          "nubian": "tɛkkólgı˘úskuru",
+          "english": "put it by itself."
+        },
+        {
+          "nubian": "árkonım˘mugó",
+          "english": "leave us by ourselves."
+        },
+        {
+          "nubian": "írkonıb˘bımúgru",
+          "english": "we shall leave you by yourselves."
+        },
+        {
+          "nubian": "tírkonıb˘búwan",
+          "english": "let them be by themselves."
+        },
+        {
+          "nubian": "tírkonıb˘búwawwé",
+          "english": "let (pl.) them be by themselves."
+        },
+        {
+          "nubian": "tírkonıg˘úskuru",
+          "english": "put them by themselves."
+        },
+        {
+          "nubian": "gɛzáz˘kól˘kúskó",
+          "english": "the bottle (has) opened by itself."
+        },
+        {
+          "nubian": "gɛzáz˘tɛkkól˘kúskó",
+          "english": "the bottle (has) opened by itself."
+        },
+        {
+          "nubian": "ʃāígı˘tɛkkólg˘āwan",
+          "english": "tell him (her) to make (the) tea only."
+        },
+        {
+          "nubian": "kághkı˘tɛkkólg˘éttāgoran",
+          "english": "they (have) brought the horse only."
+        }
+      ],
+      "arabic_translation": "alone / only",
+      "arabic_script": "بمفرد- / فقط",
+      "categories": [
+        "pronouns",
+        "grammar",
+        "adverbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 141
+    },
+    {
+      "headword": "kób",
+      "headword_simple": "kob",
+      "pos": "v.t., v.i.",
+      "grammar_refs": [
+        "§5341",
+        "§517"
+      ],
+      "english": [
+        "shut",
+        "close",
+        "shut in",
+        "shut up",
+        "confine",
+        "imprison",
+        "shut itself",
+        "close itself"
+      ],
+      "verb_forms": {
+        "present": "âî˘kób(ı)rı, ɛr˘kóbın (-bı̃, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )ĩ, -bí )"
+      },
+      "arabic_translation": "to close / to shut in",
+      "arabic_script": "أغلق / حبس",
+      "ipa": "/koːb/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 141
+    }
+  ]
+}

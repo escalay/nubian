@@ -1,0 +1,1222 @@
+{
+  "page_number": 204,
+  "total_entries": 55,
+  "entries": [
+    {
+      "headword": "šōrogıraw-an",
+      "headword_simple": "šōrogirawan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890",
+        "3905"
+      ],
+      "english": [
+        "tell to make lightly",
+        "let make lightly"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šâígı˘šōrogıráwan˘",
+          "english": "tell him (her) to make the tea weak."
+        }
+      ],
+      "arabic_translation": "يطلب منه التحضير الخفيف",
+      "categories": [
+        "instruction",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šúg",
+      "headword_simple": "šug",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§547"
+      ],
+      "english": [
+        "drive",
+        "drive along",
+        "drive off",
+        "drive away"
+      ],
+      "verb_forms": {
+        "present": "âi˘šúg(l)ri˘, er˘šúgın˘ (-gī˘, -gí˘); past subj. âi˘šúgsı˘ (˘šúksı˘, -su˘); part. pres. šúgıl˘; part. past šúgεl˘; def. perf. âi˘šūgóskori˘; obj. šūgílg(ı)˘, -gi˘, šūgέlg(ı)˘, -gi˘; part. pres. (water-wheel) εwırátt(ı)˘; perf. âi˘šúgkori˘ (˘šúkkori˘). šúk!, pl. šúgwε! (šúgwé!, šúggε! -gέ!)"
+      },
+      "compounds": [
+        {
+          "form": "šúgl˘",
+          "meaning": "instrument for driving cattle, cattle-switch",
+          "grammar_ref": "§694"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bıtán˘tíncīš˘šúgın˘",
+          "english": "a (the) boy drives the cattle (esp. of the water-wheel, kólε)."
+        },
+        {
+          "nubian": "wélīš˘šúgırırīn˘",
+          "english": "he drives the dogs off."
+        },
+        {
+          "nubian": "tíncīgεš˘šúgran˘",
+          "english": "they drive the cattle."
+        }
+      ],
+      "arabic_translation": "يسوق",
+      "categories": [
+        "motion",
+        "herding"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šúgar",
+      "headword_simple": "šugar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "driving"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "السواقة",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūgíd˘",
+      "headword_simple": "šugid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "driving"
+      ],
+      "arabic_translation": "السواقة",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šúg-an",
+      "headword_simple": "šug-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to drive",
+        "let drive"
+      ],
+      "arabic_translation": "يطلب منه أن يسوق",
+      "categories": [
+        "instruction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šúg-bŭ-",
+      "headword_simple": "šug-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§3931β"
+      ],
+      "english": [
+        "be in a driven state"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūg(ı)r-εg-ā́g-",
+      "headword_simple": "šug(i)r-eg-aag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to drive"
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūg-ε-dól-",
+      "headword_simple": "šug-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to drive"
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūg(ı)r-ε-ǵŭ́-bŭ-",
+      "headword_simple": "šug(i)r-e-gu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way to drive"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūg-ε-mā́-",
+      "headword_simple": "šug-e-maa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to drive"
+      ],
+      "categories": [
+        "capacity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūg(ı)r-ε-nóg-",
+      "headword_simple": "šug(i)r-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to drive"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "urtíncīš˘šūgl˘rεnókkó˘",
+          "english": "(s)he went (has gone) to drive away the goats (sheep)."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūg(ı)r-ε-nóg-bŭ-",
+      "headword_simple": "šug(i)r-e-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to drive"
+      ],
+      "categories": [
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūg(ı)r-ε-tā́",
+      "headword_simple": "šug(i)r-e-taa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060ff."
+      ],
+      "english": [
+        "come to drive"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūgεd-ā́g-",
+      "headword_simple": "šuged-aag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having driven"
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūgεd-dā-",
+      "headword_simple": "šuged-daa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3991",
+        "§§3993-4"
+      ],
+      "english": [
+        "be going along driving",
+        "be driving as one goes along"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "urtíncīš˘šūgεddā́ran˘",
+          "english": "they are driving the goats (sheep) along."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūgεn-nóg",
+      "headword_simple": "šugen-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4169ff.",
+        "4193",
+        "§§4176-8"
+      ],
+      "english": [
+        "go driving",
+        "go driving off",
+        "drive off with one",
+        "drive away with one"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hánuš˘šūgεnnókkó˘",
+          "english": "(s)he drove (has driven) the donkey off with him (her)."
+        },
+        {
+          "nubian": "hánuš˘šūgεggınókkoran˘",
+          "english": "they drove (have driven) the donkey off with them."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūgεt-tā́",
+      "headword_simple": "šuget-taa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4169ff.",
+        "5723",
+        "4193",
+        "§§4176-8"
+      ],
+      "english": [
+        "come driving"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 204
+    },
+    {
+      "headword": "šūg-ɛttá",
+      "headword_simple": "šūg-etta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3855",
+        "5723"
+      ],
+      "english": [
+        "bring driving"
+      ],
+      "verb_forms": {
+        "present": "šūg-ɛttá"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šūgos-nóg",
+      "headword_simple": "šūgos-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§629",
+        "§§4180-4",
+        "§4185",
+        "§4193"
+      ],
+      "english": [
+        "go away after driving away"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hánu˘š˘šūhonnókkó",
+          "english": "after driving away the donkey (s)he went (has gone) away."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglé",
+      "headword_simple": "šugle",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1362",
+        "§3617"
+      ],
+      "english": [
+        "work",
+        "labour"
+      ],
+      "verb_forms": {
+        "present": "āı˘šuglérı-na; (N. -éko-, -ého-). ind. pres. āı˘šuglérı-na; perf. āı˘šuglégorı-na (N. -éko-, -ého-). imperat. šuglé!, pl. šugléwε! (-léwε!)."
+      },
+      "etymology": "[< شغل n. work + -έ §3617]",
+      "arabic_translation": "شغل",
+      "arabic_script": "شغل",
+      "categories": [
+        "labor"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglérar",
+      "headword_simple": "šuglerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2207",
+        "§§2256ff.",
+        "2260"
+      ],
+      "english": [
+        "working"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "híttagεš˘šuglégoran",
+          "english": "they (have) worked by the piece."
+        }
+      ],
+      "categories": [
+        "labor"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglér-an",
+      "headword_simple": "šugler-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to work",
+        "let work"
+      ],
+      "categories": [
+        "commands"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglé-bū-",
+      "headword_simple": "šugle-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3927ff."
+      ],
+      "english": [
+        "be in a worked state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ǧéllı˘šuglébūn",
+          "english": "the work is in hand."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglēr-ɛg-āg-",
+      "headword_simple": "šugler-eg-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be in the situation of having worked"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglēr-ɛ-dól-",
+      "headword_simple": "šugler-e-dol-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§§4016-17",
+        "4022",
+        "4027"
+      ],
+      "english": [
+        "be about to work"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglēr-ɛ-ǧū-bū-",
+      "headword_simple": "šugler-e-gu-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way to work"
+      ],
+      "categories": [
+        "states",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglēr-ɛ-mā-",
+      "headword_simple": "šugler-e-ma-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4016-17",
+        "4036",
+        "4041"
+      ],
+      "english": [
+        "become unable to work"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglēr-ɛ-nóg-",
+      "headword_simple": "šugler-e-nog-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to work"
+      ],
+      "categories": [
+        "motion",
+        "labor"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglēr-ɛ-nóg-bū-",
+      "headword_simple": "šugler-e-nog-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to work"
+      ],
+      "categories": [
+        "motion",
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglēr-ɛ-tá",
+      "headword_simple": "šugler-e-ta",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4060ff."
+      ],
+      "english": [
+        "come to work"
+      ],
+      "categories": [
+        "motion",
+        "labor"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglēred-āg-",
+      "headword_simple": "šuglered-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having worked"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šuglég-ır",
+      "headword_simple": "šugleg-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3681"
+      ],
+      "english": [
+        "cause or allow to work",
+        "employ"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bābúrkı˘šoglégírkoná?",
+          "english": "did you make the stove work?"
+        }
+      ],
+      "categories": [
+        "labor"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šugúdd(ı)",
+      "headword_simple": "šugudd(i)",
+      "pos": "v.t.",
+      "english": [
+        "cause to descend"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šúgum",
+      "headword_simple": "šugum",
+      "pos": "v.t.",
+      "english": [
+        "shake especially in order to rinse",
+        "rinse by shaking"
+      ],
+      "verb_forms": {
+        "present": "āı˘šugúmrı-na, εr˘šúgumın-na (-mĩn, -mín); perf. āı˘šugúmkorı-na"
+      },
+      "etymology": "[imit.]",
+      "categories": [
+        "hygiene"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šúgumar",
+      "headword_simple": "šugumar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "shaking"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bέñgı˘šúgumın",
+          "english": "(s)he shakes the skin (bag containing liquid)."
+        },
+        {
+          "nubian": "ánn˘agílgı˘šugúmkorı",
+          "english": "I (have) rinsed my mouth."
+        }
+      ],
+      "categories": [
+        "hygiene"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šugum-an",
+      "headword_simple": "šugum-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to shake",
+        "let shake"
+      ],
+      "categories": [
+        "commands"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šugumɛd-āg-",
+      "headword_simple": "šugumed-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having shaken"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šugúm-kattı-",
+      "headword_simple": "šugum-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be shaken"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šugum-úru",
+      "headword_simple": "šugum-uru",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "rinse by shaking"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bέñgı˘šugumurós",
+          "english": "rinse out the skin by shaking it."
+        }
+      ],
+      "categories": [
+        "hygiene"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šúgur",
+      "headword_simple": "šugur",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2839"
+      ],
+      "english": [
+        "descend",
+        "come down",
+        "go down"
+      ],
+      "etymology": "[cp. dígır fall, ON. σoτop Steigbügel ZNG s.v.]",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 204
+    },
+    {
+      "headword": "šúgur-",
+      "headword_simple": "šugur",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3579",
+        "6290"
+      ],
+      "english": [
+        "descend",
+        "go down",
+        "sink",
+        "come down"
+      ],
+      "verb_forms": {
+        "present": "âĭ˘šugúrri? (-gúddi?); er˘šúgurın? (-rîn?, -rí?)? / §3579, 6290 / perf. âĭ˘šugúrkori? / imperat. šúgur!, pl. šúgurwε! (šugúr-, -wε!) / def. perf. âĭ˘šuguróskori?"
+      },
+      "arabic_translation": "ينزل",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šugurar˘",
+      "headword_simple": "šugurar",
+      "pos": "n.",
+      "english": [
+        "descent"
+      ],
+      "plural_form": "-râr˘",
+      "verb_forms": {
+        "present": "âĭ˘šugúrri? (-gúddi?); er˘šúgurın? (-rîn?, -rí?)? / §3579, 6290 / perf. âĭ˘šugúrkori? / imperat. šúgur!, pl. šúgurwε! (šugúr-, -wε!) / def. perf. âĭ˘šuguróskori?"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ógĭǧ˘ǵówwırtōn˘šugúrkon?",
+          "english": "the man came (has come) down from the tree."
+        },
+        {
+          "nubian": "ógĭǧ˘ǵówwır˘šugúrkon?",
+          "english": "the man went (has gone) down the well."
+        },
+        {
+          "nubian": "éssır˘šugúrmunun, wédın˘",
+          "english": "(s)he (it) doesn't sink in (the) water, (s)he (it) floats."
+        }
+      ],
+      "arabic_translation": "نزول",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šuguríd",
+      "headword_simple": "šugurid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "descent"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šugur-an˘",
+      "headword_simple": "šuguran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to descend",
+        "let descend"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álíš˘šúguru-an",
+          "english": "tell áli to go (come) down."
+        }
+      ],
+      "categories": [
+        "motion",
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šugúr-bū-",
+      "headword_simple": "šugur-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a descending or descended state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bitám˘béntırtōn˘šúgurbūn?",
+          "english": "the boy is on his way down the date-palm."
+        },
+        {
+          "nubian": "ógĭǧ˘ǵówwır˘šúgurbūn?",
+          "english": "the man is on his way down the well."
+        },
+        {
+          "nubian": "áru˘ǵĭbállo˘šúgurbūn?",
+          "english": "(the) rain is falling in the mountains."
+        }
+      ],
+      "categories": [
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šugurr-εg-âǵ-",
+      "headword_simple": "šugurr-eg-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to descend"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šugur-ε-dól- (-r°d- §1178; §4022)",
+          "english": "be about to descend."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šugur-ε-má-",
+      "headword_simple": "šugur-e-ma",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4036"
+      ],
+      "english": [
+        "become unable to descend"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šugurεd-âǵ-",
+      "headword_simple": "šugured-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having descended"
+      ],
+      "categories": [
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šugur-ǵεrrıbé",
+      "headword_simple": "šugur-gerribe",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "try to descend"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šugúdd(1)",
+      "headword_simple": "šugudd",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§2865"
+      ],
+      "english": [
+        "cause or allow to descend",
+        "bring down",
+        "send down",
+        "put down",
+        "let down",
+        "lower"
+      ],
+      "verb_forms": {
+        "present": "âĭ˘šugúddıri?",
+        "perfect": "âĭ˘šugúddıgori? (N. -ıko-, -ıho-)",
+        "imperative": "šugúddı! (§ 6290)"
+      },
+      "etymology": "[< *šugúrd(1) < šúgur descend + -d caus. § 2865]",
+      "arabic_translation": "ينزل",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šugúddar˘",
+      "headword_simple": "šuguddar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "bringing down",
+        "lowering"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šugúdd-an",
+      "headword_simple": "šuguddan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to lower",
+        "let lower"
+      ],
+      "categories": [
+        "action",
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šugúddı-kattı-",
+      "headword_simple": "šuguddi-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be lowered"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šúk!",
+      "headword_simple": "suk",
+      "pos": "imperat. of šúg",
+      "english": [
+        "drive"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    },
+    {
+      "headword": "šúk(1)",
+      "headword_simple": "suk",
+      "pos": "v.t.",
+      "english": [
+        "wash"
+      ],
+      "verb_forms": {
+        "present": "âĭ˘šúkıri?",
+        "perfect": "âĭ˘šúkıkori? (occ. šúkigori §2981)",
+        "imperative": "šúki!"
+      },
+      "arabic_translation": "يغسل",
+      "categories": [
+        "household"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 204
+    }
+  ]
+}

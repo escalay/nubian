@@ -1,0 +1,551 @@
+{
+  "book_page_number": 120,
+  "letter_section": "M",
+  "entries": [
+    {
+      "headword": "men",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "men"
+        }
+      ],
+      "english": [
+        "be",
+        "stay",
+        "rest"
+      ],
+      "variant_forms": [
+        "men-j",
+        "men-č",
+        "kutta-menj",
+        "ūba-menj"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "mn",
+          "meaning": "be established"
+        },
+        {
+          "language": "Coptic",
+          "form": "ⲙⲏⲛ",
+          "meaning": "stay"
+        },
+        {
+          "language": "Nilotic",
+          "form": "mal",
+          "meaning": "stay"
+        }
+      ],
+      "arabic_translation": "yakun",
+      "arabic_script": "يكون",
+      "ipa": "/men/",
+      "simple_roman": "men",
+      "categories": [
+        "grammar",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kamburka ušir-eda-menj. = He is a drummer (continuously)."
+    },
+    {
+      "headword": "mē-ñ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mē-ñ"
+        }
+      ],
+      "english": [
+        "goat"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "mien",
+          "meaning": "Tabi dialect"
+        },
+        {
+          "language": "Hamitic",
+          "form": "méé-tyo",
+          "meaning": "Bari dialect"
+        }
+      ],
+      "arabic_translation": "ma'iz",
+      "arabic_script": "ماعز",
+      "ipa": "/meːɲ/",
+      "simple_roman": "meeny",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mēñ tév-ir aag-ī. = The goat is in the field."
+    },
+    {
+      "headword": "mēr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mēr"
+        }
+      ],
+      "english": [
+        "cut",
+        "sever",
+        "sharpen a pen",
+        "circumcise",
+        "wound",
+        "harm",
+        "pluck",
+        "gather flowers",
+        "cut branches",
+        "flay"
+      ],
+      "variant_forms": [
+        "mēr-ar-kanē"
+      ],
+      "usage_examples": [
+        "dáwi-ga mēr = commit highway robbery",
+        "ájín-gi mēr = flay"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "mura",
+          "meaning": "Galla dialect"
+        },
+        {
+          "language": "Nilotic",
+          "form": "murmur",
+          "meaning": "cut up meat (Nandi)"
+        }
+      ],
+      "arabic_translation": "qata'a",
+      "arabic_script": "قطع",
+      "ipa": "/meːr/",
+      "simple_roman": "meer",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā-ga mēr! = Cut the wood!"
+    },
+    {
+      "headword": "měrě",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "měrě"
+        },
+        {
+          "dialect": "M",
+          "form": "mer-ē"
+        }
+      ],
+      "english": [
+        "pond",
+        "pool"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "mr",
+          "meaning": "canal/lake"
+        },
+        {
+          "language": "Semitic",
+          "form": "marā-t",
+          "meaning": "Tigre dialect"
+        }
+      ],
+      "arabic_translation": "birka",
+      "arabic_script": "بركة",
+      "ipa": "/ˈmer.e/",
+      "simple_roman": "mere",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tod měrě-r aag-ī. = The boy is at the pond."
+    },
+    {
+      "headword": "mēr-el",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "mēr-el"
+        }
+      ],
+      "english": [
+        "sour",
+        "curdled"
+      ],
+      "variant_forms": [
+        "mēr-el"
+      ],
+      "arabic_translation": "hāmiḍ",
+      "arabic_script": "حامض",
+      "simple_roman": "meer-el",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "murr",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "merg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "merg"
+        }
+      ],
+      "english": [
+        "gird oneself",
+        "clothe oneself"
+      ],
+      "variant_forms": [
+        "merg-ir"
+      ],
+      "arabic_translation": "labisa",
+      "arabic_script": "لبس",
+      "ipa": "/merk/",
+      "simple_roman": "merg",
+      "categories": [
+        "clothing",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai merg-ir. = I put on a girdle."
+    },
+    {
+      "headword": "mergan",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mergan"
+        }
+      ],
+      "english": [
+        "Nile barbel",
+        "fish species"
+      ],
+      "variant_forms": [
+        "marǧān"
+      ],
+      "usage_examples": [
+        "Barbus bynni"
+      ],
+      "arabic_translation": "samak al-bunni",
+      "arabic_script": "سمك البني",
+      "simple_roman": "mergan",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "meri",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "meri"
+        }
+      ],
+      "english": [
+        "new"
+      ],
+      "arabic_translation": "jadīd",
+      "arabic_script": "جديد",
+      "ipa": "/ˈme.ri/",
+      "simple_roman": "meri",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā meri. = A new house."
+    },
+    {
+      "headword": "merīsa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "merīsa"
+        },
+        {
+          "dialect": "M",
+          "form": "mers-ē"
+        },
+        {
+          "dialect": "DM",
+          "form": "mersa"
+        }
+      ],
+      "english": [
+        "wine",
+        "date-wine",
+        "dura-beer"
+      ],
+      "variant_forms": [
+        "mers-ē",
+        "mersa"
+      ],
+      "arabic_translation": "marīsa",
+      "arabic_script": "مريسة",
+      "simple_roman": "meriisa",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "merīsi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "merīsi"
+        }
+      ],
+      "english": [
+        "southern"
+      ],
+      "usage_examples": [
+        "túrug merīsi = south wind"
+      ],
+      "arabic_translation": "janūbī",
+      "arabic_script": "جنوبي",
+      "simple_roman": "meriisi",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mesa-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mesa-r"
+        }
+      ],
+      "english": [
+        "kid",
+        "young goat"
+      ],
+      "arabic_translation": "jady",
+      "arabic_script": "جدي",
+      "simple_roman": "mesa-r",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mésel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mésel"
+        },
+        {
+          "dialect": "M",
+          "form": "métel"
+        }
+      ],
+      "english": [
+        "likeness",
+        "similarity"
+      ],
+      "arabic_translation": "mathal",
+      "arabic_script": "مثل",
+      "simple_roman": "mesel",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "m-esk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "m-esk"
+        }
+      ],
+      "english": [
+        "be unable",
+        "weak",
+        "powerless"
+      ],
+      "variant_forms": [
+        "mesk-il",
+        "meski-būl",
+        "meska-fī"
+      ],
+      "arabic_translation": "lā yastaṭī'",
+      "arabic_script": "لا يستطيع",
+      "ipa": "/mesk/",
+      "simple_roman": "m-esk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "esk",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter m-esk-ir. = He is unable."
+    },
+    {
+      "headword": "messēyi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "messēyi"
+        }
+      ],
+      "english": [
+        "green edible bird"
+      ],
+      "arabic_translation": "ṭā'ir akḍar",
+      "arabic_script": "طائر أخضر",
+      "ipa": "/meˈseː.ji/",
+      "simple_roman": "messeeyi",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "methūl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "methūl"
+        }
+      ],
+      "english": [
+        "fool"
+      ],
+      "variant_forms": [
+        "methūl-kanē"
+      ],
+      "arabic_translation": "makhbūl",
+      "arabic_script": "مخبول",
+      "simple_roman": "methuul",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "metlūg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "metlūg"
+        }
+      ],
+      "english": [
+        "mantle",
+        "cloak"
+      ],
+      "variant_forms": [
+        "meteluk"
+      ],
+      "arabic_translation": "mishlaḥ",
+      "arabic_script": "مشلح",
+      "simple_roman": "metluug",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "méttar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "méttar"
+        }
+      ],
+      "english": [
+        "well of a water-wheel"
+      ],
+      "variant_forms": [
+        "mitár"
+      ],
+      "arabic_translation": "bi'r al-sāqiya",
+      "arabic_script": "بئر الساقية",
+      "ipa": "/ˈmet.tar/",
+      "simple_roman": "mettar",
+      "categories": [
+        "agriculture",
+        "water",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 120. Loanwords from Arabic were noted for mēr-el, mergan, merīsa, merīsi, mesa-r, mésel, methūl, and metlūg. Some words showing Nilotic or Egyptian cognates categorized based on context. Diacritics normalized in simple_roman according to instructions."
+}

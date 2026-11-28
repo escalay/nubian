@@ -1,0 +1,517 @@
+{
+  "book_page_number": 70,
+  "letter_section": "H/I",
+  "entries": [
+    {
+      "headword": "huni",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "huni"
+        }
+      ],
+      "english": [
+        "well of a ship"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "in Nile boats there is a huni both in the bow and the stern."
+      ],
+      "arabic_translation": "بئر السفينة",
+      "arabic_script": "بئر السفينة",
+      "ipa": "/ˈhu.ni/",
+      "simple_roman": "huni",
+      "categories": [
+        "water",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "húni-húni",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "húni-húni"
+        }
+      ],
+      "english": [
+        "whispering",
+        "murmuring"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "ir minīna húni-húni wēk' ā-wēru why are ye whispering together."
+      ],
+      "arabic_translation": "همس",
+      "arabic_script": "همس",
+      "ipa": "/ˈhu.ni.ˌhu.ni/",
+      "simple_roman": "huni-huni",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "hur"
+        }
+      ],
+      "english": [
+        "quarter of the world",
+        "direction"
+      ],
+      "usage_examples": [
+        "hur kīnjē the four quarters of the world."
+      ],
+      "arabic_translation": "جهة",
+      "arabic_script": "جهة",
+      "ipa": "/hur/",
+      "simple_roman": "hur",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "hurēt",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hurēt"
+        }
+      ],
+      "english": [
+        "tares",
+        "weeds"
+      ],
+      "arabic_translation": "أعشاب ضارة",
+      "arabic_script": "أعشاب ضارة",
+      "ipa": "/huˈreːt/",
+      "simple_roman": "huureet",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "huši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "huši"
+        },
+        {
+          "dialect": "K",
+          "form": "hušuši"
+        }
+      ],
+      "english": [
+        "obstacle in the path"
+      ],
+      "variant_forms": [
+        "hušuši"
+      ],
+      "arabic_translation": "عقبة",
+      "arabic_script": "عقبة",
+      "ipa": "/ˈhu.ʃi/",
+      "simple_roman": "hushi",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hutt",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hutt"
+        }
+      ],
+      "english": [
+        "moth"
+      ],
+      "arabic_translation": "عثة",
+      "arabic_script": "عثة",
+      "ipa": "/hut/",
+      "simple_roman": "hutt",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ī",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ī"
+        },
+        {
+          "dialect": "KDM",
+          "form": "e"
+        },
+        {
+          "dialect": "ON",
+          "form": "e"
+        }
+      ],
+      "english": [
+        "Oh!"
+      ],
+      "arabic_translation": "يا (أداة نداء)",
+      "arabic_script": "يا",
+      "ipa": "/iː/",
+      "simple_roman": "ii",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ī",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-ī"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-i"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-in"
+        }
+      ],
+      "english": [
+        "plural suffix"
+      ],
+      "variant_forms": [
+        "-i",
+        "-in"
+      ],
+      "usage_examples": [
+        "Contracted from -in."
+      ],
+      "ipa": "/iː/",
+      "simple_roman": "ii",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "-in",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ī"
+        },
+        {
+          "dialect": "ON",
+          "form": "eɪ"
+        }
+      ],
+      "english": [
+        "hand"
+      ],
+      "variant_forms": [
+        "ī-n tū",
+        "ī-n jer",
+        "ī-n kīd",
+        "ī-n barō",
+        "ī-n sōr",
+        "ī-n kúr-ti",
+        "ī-n budúr-ti"
+      ],
+      "arabic_translation": "يد",
+      "arabic_script": "يد",
+      "ipa": "/iː/",
+      "simple_roman": "ii",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ī",
+      "pos": "v.t Narration",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ī"
+        },
+        {
+          "dialect": "ON",
+          "form": "eɪ"
+        }
+      ],
+      "english": [
+        "say",
+        "name"
+      ],
+      "usage_examples": [
+        "ai-ga Aly ī-nan they call me Aly."
+      ],
+      "arabic_translation": "يقول",
+      "arabic_script": "يقول",
+      "ipa": "/iː/",
+      "simple_roman": "ii",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ia",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-ia"
+        },
+        {
+          "dialect": "M",
+          "form": "-ian"
+        }
+      ],
+      "english": [
+        "in order to"
+      ],
+      "arabic_translation": "لكي",
+      "arabic_script": "لكي",
+      "ipa": "/ja/",
+      "simple_roman": "ia",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ia",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "-ia"
+        },
+        {
+          "dialect": "ON",
+          "form": "-eɪa"
+        },
+        {
+          "dialect": "ON",
+          "form": "-ha"
+        }
+      ],
+      "english": [
+        "out of",
+        "in",
+        "to"
+      ],
+      "ipa": "/ja/",
+      "simple_roman": "ia",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ibe",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "ibe"
+        }
+      ],
+      "english": [
+        "corpse"
+      ],
+      "arabic_translation": "جثة",
+      "arabic_script": "جثة",
+      "ipa": "/ˈi.be/",
+      "simple_roman": "ibe",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ib-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ib-ē"
+        }
+      ],
+      "english": [
+        "leave behind"
+      ],
+      "usage_examples": [
+        "AR. aby reject"
+      ],
+      "arabic_translation": "يترك",
+      "arabic_script": "يترك",
+      "ipa": "/i.ˈbeː/",
+      "simple_roman": "ib-ee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "ib",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "ibīča-n",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ibīča-n"
+        },
+        {
+          "dialect": "D",
+          "form": "ebije"
+        }
+      ],
+      "english": [
+        "slow"
+      ],
+      "arabic_translation": "بطيء",
+      "arabic_script": "بطيء",
+      "ipa": "/i.ˈbiː.tʃan/",
+      "simple_roman": "ibiichan",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ibir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ibir"
+        },
+        {
+          "dialect": "K",
+          "form": "ibr-id"
+        }
+      ],
+      "english": [
+        "cover with earth",
+        "earth over",
+        "dust"
+      ],
+      "variant_forms": [
+        "ibr-id (dust)"
+      ],
+      "usage_examples": [
+        "kodē-gi ibir-ōs earth over the cattle-track."
+      ],
+      "arabic_translation": "يدفن / يغطي بالتراب",
+      "arabic_script": "يدفن",
+      "ipa": "/i.ˈbir/",
+      "simple_roman": "ibir",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ibir-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "ibir-ti"
+        },
+        {
+          "dialect": "Dai",
+          "form": "bir-tú"
+        },
+        {
+          "dialect": "Dai",
+          "form": "bir-tando"
+        }
+      ],
+      "english": [
+        "strength",
+        "power",
+        "storm"
+      ],
+      "variant_forms": [
+        "bir-tú",
+        "bir-tando"
+      ],
+      "usage_examples": [
+        "ibirti-g' ūndur (D.), idir (M.) turn."
+      ],
+      "arabic_translation": "قوة / عاصفة",
+      "arabic_script": "قوة / عاصفة",
+      "ipa": "/i.ˈbir.ti/",
+      "simple_roman": "ibirti",
+      "categories": [
+        "weather",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "ibir",
+      "is_loanword": true,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 70. Handled the transition from late 'H' entries to 'I'. Added IPA and MSA translations for basic lemmas."
+}

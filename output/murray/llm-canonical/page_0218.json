@@ -1,0 +1,648 @@
+{
+  "book_page_number": 170,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "tūba",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tūba"
+        }
+      ],
+      "english": [
+        "the month Dec. 27–Jan. 25"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "ⲧⲱⲃⲓ"
+        },
+        {
+          "language": "Arabic",
+          "form": "tūba"
+        }
+      ],
+      "arabic_translation": "شهر طوبة",
+      "arabic_script": "طوبة",
+      "ipa": "/ˈtuː.ba/",
+      "simple_roman": "tuba",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "tūba-n aman ōs-ir. = The water of Tuba is cold."
+    },
+    {
+      "headword": "tūb-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tūb-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "tōb-ē"
+        }
+      ],
+      "english": [
+        "bread",
+        "discs of bread"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ṭābitá",
+          "meaning": "Amharic bread"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ṭabitā",
+          "meaning": "Bil. bread"
+        }
+      ],
+      "arabic_translation": "خبز",
+      "arabic_script": "خبز",
+      "ipa": "/ˈtuː.beː/",
+      "simple_roman": "tubee",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tūb-ē ay kal-ir. = I am eating bread."
+    },
+    {
+      "headword": "tūbos",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tūbos"
+        },
+        {
+          "dialect": "M",
+          "form": "tūbus"
+        }
+      ],
+      "english": [
+        "abdomen"
+      ],
+      "arabic_translation": "بطن",
+      "arabic_script": "بطن",
+      "ipa": "/ˈtuː.bos/",
+      "simple_roman": "tubos",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tūbos iag-i. = The abdomen hurts."
+    },
+    {
+      "headword": "túbro",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "túbro"
+        }
+      ],
+      "english": [
+        "hoe",
+        "mattock"
+      ],
+      "variant_forms": [
+        "nóbro (shuttle)"
+      ],
+      "arabic_translation": "مجرفة",
+      "arabic_script": "معزقة",
+      "ipa": "/ˈtub.ro/",
+      "simple_roman": "tubro",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "tub",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "túbro-gondā jé-re. = Bring the hoe."
+    },
+    {
+      "headword": "túddi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "túddi"
+        },
+        {
+          "dialect": "KM",
+          "form": "túddu"
+        },
+        {
+          "dialect": "KM",
+          "form": "tudu"
+        }
+      ],
+      "english": [
+        "a space walled off for privacy in a house",
+        "the partition wall dividing such space from the rest of the room"
+      ],
+      "usage_examples": [
+        "tuddú-n dogō-r on the partition wall"
+      ],
+      "arabic_translation": "حائط فاصل",
+      "arabic_script": "قاطع",
+      "ipa": "/ˈtud.di/",
+      "simple_roman": "tuddi",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tuddú-n dogō-r on the partition wall. = On the partition wall."
+    },
+    {
+      "headword": "tud-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tud-ē"
+        },
+        {
+          "dialect": "KM",
+          "form": "túdu"
+        }
+      ],
+      "english": [
+        "stubble",
+        "dura-stubble"
+      ],
+      "usage_examples": [
+        "mare-n tudē dura-stubble"
+      ],
+      "arabic_translation": "قش الذرة",
+      "arabic_script": "قش",
+      "ipa": "/tuˈdeː/",
+      "simple_roman": "tudee",
+      "categories": [
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mare-n tudē é-kire. = Cut the dura-stubble."
+    },
+    {
+      "headword": "tuff",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tuff"
+        },
+        {
+          "dialect": "DM",
+          "form": "tūf"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲧⲟⲩⲫⲫ"
+        }
+      ],
+      "english": [
+        "spit"
+      ],
+      "usage_examples": [
+        "tuff úd-ir spit at",
+        "tuff-údir-tir spit on some one"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "tuff"
+        },
+        {
+          "language": "Egyptian",
+          "form": "tf"
+        },
+        {
+          "language": "Coptic",
+          "form": "ⲧⲁϥ"
+        }
+      ],
+      "arabic_translation": "بصق",
+      "arabic_script": "بصق",
+      "ipa": "/tuf/",
+      "simple_roman": "tuff",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "tuff úd-ir. = He spat."
+    },
+    {
+      "headword": "tūg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tūg"
+        },
+        {
+          "dialect": "KD",
+          "form": "túrug"
+        }
+      ],
+      "english": [
+        "air",
+        "wind"
+      ],
+      "variant_forms": [
+        "tūg dawi storm"
+      ],
+      "arabic_translation": "هواء",
+      "arabic_script": "هواء",
+      "ipa": "/tuːɡ/",
+      "simple_roman": "tuug",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tūg dawi tál-ir. = A big storm is coming."
+    },
+    {
+      "headword": "túgal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "túgal"
+        },
+        {
+          "dialect": "M",
+          "form": "túkul"
+        }
+      ],
+      "english": [
+        "bolt",
+        "bar"
+      ],
+      "arabic_translation": "مزلاج الباب",
+      "arabic_script": "مزلاج",
+      "ipa": "/ˈtu.ɡal/",
+      "simple_roman": "tugal",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tū-gay",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tū-gay"
+        },
+        {
+          "dialect": "M",
+          "form": "tū-gō"
+        }
+      ],
+      "english": [
+        "corpulent"
+      ],
+      "arabic_translation": "سمين",
+      "arabic_script": "بدين",
+      "ipa": "/ˈtuː.ɡaj/",
+      "simple_roman": "tuugay",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "tū",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tuggur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tuggur"
+        }
+      ],
+      "english": [
+        "a desert plant"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṭhaḡar",
+          "meaning": "Morettia philaeana"
+        }
+      ],
+      "arabic_translation": "ثغار (نبات)",
+      "arabic_script": "ثغار",
+      "ipa": "/ˈtuɡ.ɡur/",
+      "simple_roman": "tuggur",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tugul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tugul"
+        },
+        {
+          "dialect": "M",
+          "form": "tigil"
+        }
+      ],
+      "english": [
+        "woman's ear-ring"
+      ],
+      "arabic_translation": "حلق",
+      "arabic_script": "قرط",
+      "ipa": "/ˈtu.ɡul/",
+      "simple_roman": "tugul",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tugūn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tugūn"
+        }
+      ],
+      "english": [
+        "seat on the pole of a water-wheel for the boy who drives the oxen"
+      ],
+      "arabic_translation": "مقعد سائق الساقية",
+      "arabic_script": "مقعد الساقية",
+      "ipa": "/tuˈɡuːn/",
+      "simple_roman": "tugun",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "túgur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "túgur"
+        }
+      ],
+      "english": [
+        "pall",
+        "shroud"
+      ],
+      "arabic_translation": "كفن",
+      "arabic_script": "كفن",
+      "ipa": "/ˈtu.ɡur/",
+      "simple_roman": "tugur",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tūji",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tūji"
+        }
+      ],
+      "english": [
+        "scrotum"
+      ],
+      "arabic_translation": "كيس الصفن",
+      "arabic_script": "صفن",
+      "ipa": "/ˈtuː.dʒi/",
+      "simple_roman": "tuuji",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gorbañī-na tūji. = Male scrotum."
+    },
+    {
+      "headword": "tūk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tūk"
+        }
+      ],
+      "english": [
+        "cut the skin",
+        "scourge",
+        "tattoo"
+      ],
+      "variant_forms": [
+        "tūk-id (tattooing)",
+        "tuk-āy (whip)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tok",
+          "meaning": "peck, bite"
+        },
+        {
+          "language": "Nilotic",
+          "form": "toño",
+          "meaning": "peck the ground"
+        }
+      ],
+      "arabic_translation": "وشم / جلد",
+      "arabic_script": "وشم",
+      "ipa": "/tuːk/",
+      "simple_roman": "tuuk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tuka",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tuka"
+        },
+        {
+          "dialect": "M",
+          "form": "duki"
+        }
+      ],
+      "english": [
+        "goatskin"
+      ],
+      "arabic_translation": "جلد الماعز",
+      "arabic_script": "جلد ماعز",
+      "ipa": "/ˈtu.ka/",
+      "simple_roman": "tuka",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tukul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "túkul"
+        }
+      ],
+      "english": [
+        "bolt",
+        "bar"
+      ],
+      "arabic_translation": "مزلاج",
+      "arabic_script": "مزلاج",
+      "ipa": "/ˈtu.kul/",
+      "simple_roman": "tukul",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tull",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲧⲟⲗⲗ"
+        }
+      ],
+      "english": [
+        "be brave",
+        "endure"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tur",
+          "meaning": "wait (Galla)"
+        }
+      ],
+      "arabic_translation": "صمد / شجع",
+      "arabic_script": "صبر",
+      "ipa": "/tull/",
+      "simple_roman": "tull",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "tūll-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tūll-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "túlli"
+        },
+        {
+          "dialect": "D",
+          "form": "dulle"
+        }
+      ],
+      "english": [
+        "smoke",
+        "tobacco"
+      ],
+      "variant_forms": [
+        "túlli-n kid pipe",
+        "túlli-kir (burn)"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tōl"
+        }
+      ],
+      "arabic_translation": "دخان",
+      "arabic_script": "دخان",
+      "ipa": "/ˈtuːl.leː/",
+      "simple_roman": "tuullee",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tūll-i kid-re. = Smoke the pipe."
+    }
+  ],
+  "extraction_notes": "Extracted multiple entries related to the letter T. Noted dialectal variations in Kenzi (K), Mahas (M), and Dongola (D). Added 'simple_roman' without marks. Identified several terms related to traditional Nubian house structures and agriculture (e.g., tuddi, tugun). Murray notes 'tukul' might be a mistake for 'dukul'."
+}

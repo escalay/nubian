@@ -1,0 +1,586 @@
+{
+  "book_page_number": 178,
+  "letter_section": "U",
+  "entries": [
+    {
+      "headword": "unn",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "unn"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲟⲩⲛⲛ"
+        }
+      ],
+      "english": [
+        "bear",
+        "bring forth",
+        "beget"
+      ],
+      "variant_forms": [
+        "unn-átti",
+        "unnitti",
+        "unn-ékkir",
+        "unnisar",
+        "unn-úskar"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "unlá / ullá",
+          "meaning": "birth"
+        },
+        {
+          "language": "Hamitic",
+          "form": "úmul",
+          "meaning": "midwife"
+        },
+        {
+          "language": "Central African",
+          "form": "uñe",
+          "meaning": "beget, bear"
+        }
+      ],
+      "arabic_translation": "yalidu",
+      "arabic_script": "يلد",
+      "ipa": "/ˈun/",
+      "simple_roman": "unn",
+      "categories": [
+        "family",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tēn tōd-ga unn-on. = She bore her son."
+    },
+    {
+      "headword": "unni",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "unni"
+        }
+      ],
+      "english": [
+        "yours"
+      ],
+      "arabic_translation": "lak / milkukum",
+      "arabic_script": "لك / ملككم",
+      "ipa": "/ˈun.ni/",
+      "simple_roman": "unni",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "u-r",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in nōg unni-re. = This house is yours."
+    },
+    {
+      "headword": "unori",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "unori"
+        }
+      ],
+      "english": [
+        "fool"
+      ],
+      "arabic_translation": "ahmaq",
+      "arabic_script": "أحمق",
+      "ipa": "/u.ˈno.ri/",
+      "simple_roman": "unori",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "unori-gu men-ne. = Don't be fools."
+    },
+    {
+      "headword": "un-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "un-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "utti"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲟⲩⲛⲧⲓ"
+        }
+      ],
+      "english": [
+        "dream"
+      ],
+      "variant_forms": [
+        "unti-g"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "wušin",
+          "meaning": "dream"
+        },
+        {
+          "language": "Central African",
+          "form": "úneši",
+          "meaning": "dream"
+        }
+      ],
+      "arabic_translation": "hulm",
+      "arabic_script": "حلم",
+      "ipa": "/ˈun.ti/",
+      "simple_roman": "unti",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai unti-g nalu-m. = I saw a dream."
+    },
+    {
+      "headword": "u-ña",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "u-ña"
+        }
+      ],
+      "english": [
+        "they"
+      ],
+      "arabic_translation": "hum",
+      "arabic_script": "هم",
+      "ipa": "/u.ˈɲa/",
+      "simple_roman": "unya",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "u-ña nōg-ir būn-a. = They are in the house."
+    },
+    {
+      "headword": "u-ñu",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "u-ñu"
+        }
+      ],
+      "english": [
+        "you"
+      ],
+      "arabic_translation": "antum",
+      "arabic_script": "أنتم",
+      "ipa": "/u.ˈɲu/",
+      "simple_roman": "unyu",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "u-ñu min bā-ra? = What are you doing?"
+    },
+    {
+      "headword": "uñ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "uñ"
+        },
+        {
+          "dialect": "K",
+          "form": "uï"
+        }
+      ],
+      "english": [
+        "spring",
+        "gush out"
+      ],
+      "usage_examples": [
+        "aman uñ-ṣ-on the water gushed forth."
+      ],
+      "arabic_translation": "yanba'u",
+      "arabic_script": "ينبع",
+      "ipa": "/uɲ/",
+      "simple_roman": "uny",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman uñ-ṣ-on. = The water gushed forth."
+    },
+    {
+      "headword": "uñi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "uñi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "uin"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "uñu"
+        }
+      ],
+      "english": [
+        "dung",
+        "excrement"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "eñi",
+          "meaning": "dung"
+        }
+      ],
+      "arabic_translation": "rawth",
+      "arabic_script": "روث",
+      "ipa": "/ˈu.ɲi/",
+      "simple_roman": "unyi",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ti-n uñi. = Cow dung."
+    },
+    {
+      "headword": "uñur",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "uñur"
+        },
+        {
+          "dialect": "K",
+          "form": "air"
+        },
+        {
+          "dialect": "K",
+          "form": "oir"
+        }
+      ],
+      "english": [
+        "know",
+        "understand"
+      ],
+      "usage_examples": [
+        "ai uñur bāj-ri or ai bājran-gi uñud-di I know how to write."
+      ],
+      "arabic_translation": "ya'rifu",
+      "arabic_script": "يعرف",
+      "ipa": "/u.ˈɲur/",
+      "simple_roman": "unyur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai uñur bāj-ri. = I know how to write."
+    },
+    {
+      "headword": "u-r",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "u-r"
+        },
+        {
+          "dialect": "KD",
+          "form": "i-r"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲟⲩⲣ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ū"
+        },
+        {
+          "dialect": "Mid",
+          "form": "u-ñu"
+        }
+      ],
+      "english": [
+        "ye"
+      ],
+      "arabic_translation": "antum",
+      "arabic_script": "أنتم",
+      "ipa": "/ur/",
+      "simple_roman": "ur",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "u-r min gile? = What did you (plural) say?"
+    },
+    {
+      "headword": "ur",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "ur"
+        },
+        {
+          "dialect": "K",
+          "form": "or"
+        }
+      ],
+      "english": [
+        "press on",
+        "crush",
+        "throw to the ground",
+        "break",
+        "burst"
+      ],
+      "variant_forms": [
+        "ure-takk",
+        "ur-ed-āg"
+      ],
+      "usage_examples": [
+        "tekki uri-mendanna jirādi-lo lest they should throng him.",
+        "nálu íd-in-dōro ur-éda-fí-ṣ-on sleep lay heavy on the man."
+      ],
+      "arabic_translation": "yashaqu",
+      "arabic_script": "يسحق",
+      "ipa": "/ur/",
+      "simple_roman": "ur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nālu íd-in-dōro ur-éda-fí-ṣ-on. = Sleep lay heavy on the man."
+    },
+    {
+      "headword": "ur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ur"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲟⲩⲣ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ur"
+        },
+        {
+          "dialect": "Bir",
+          "form": "urr"
+        },
+        {
+          "dialect": "Mid",
+          "form": "orr"
+        }
+      ],
+      "english": [
+        "head"
+      ],
+      "variant_forms": [
+        "ur-meri"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "aûr / awur",
+          "meaning": "head"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ur-et",
+          "meaning": "crown"
+        }
+      ],
+      "arabic_translation": "ra's",
+      "arabic_script": "رأس",
+      "ipa": "/ur/",
+      "simple_roman": "ur",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ur mulla. = A bald head."
+    },
+    {
+      "headword": "ur",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲟⲩⲣ"
+        }
+      ],
+      "english": [
+        "self"
+      ],
+      "arabic_translation": "nafs",
+      "arabic_script": "نفس",
+      "ipa": "/ur/",
+      "simple_roman": "ur",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ur-i. = myself."
+    },
+    {
+      "headword": "ur",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "ur"
+        }
+      ],
+      "english": [
+        "fart"
+      ],
+      "variant_forms": [
+        "ur-j"
+      ],
+      "arabic_translation": "fusa'",
+      "arabic_script": "فساء",
+      "ipa": "/ur/",
+      "simple_roman": "ur",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ur",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ur"
+        }
+      ],
+      "english": [
+        "hide",
+        "cover over"
+      ],
+      "usage_examples": [
+        "dúgu-g' úr-ṣ-u hide the money!",
+        "káde kúlu-n togō-r uri-büm the clothes are under the stone."
+      ],
+      "arabic_translation": "yukhfi",
+      "arabic_script": "يخفي",
+      "ipa": "/ur/",
+      "simple_roman": "ur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dúgu-g' úr-ṣ-u! = Hide the money!"
+    },
+    {
+      "headword": "ūr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ūr"
+        }
+      ],
+      "english": [
+        "colocynth"
+      ],
+      "variant_forms": [
+        "tatt-ūr"
+      ],
+      "arabic_translation": "hanzal",
+      "arabic_script": "حنظل",
+      "ipa": "/uːr/",
+      "simple_roman": "uur",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ura(n)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲟⲩⲣⲁⲛ"
+        }
+      ],
+      "english": [
+        "scribe"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wur",
+          "meaning": "scratch, write"
+        }
+      ],
+      "arabic_translation": "katib",
+      "arabic_script": "كاتب",
+      "ipa": "/u.ˈran/",
+      "simple_roman": "uran",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    }
+  ],
+  "extraction_notes": "Extracted various forms of base 'ur' (meaning head, self, hide, press, or fart) and base 'un' (meaning bear, dream, or ye). Old Nubian forms in Coptic-based script were mapped to 'ON' dialect code. Categories assigned based on definitions."
+}

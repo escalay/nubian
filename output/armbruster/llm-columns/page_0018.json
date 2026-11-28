@@ -1,0 +1,494 @@
+{
+  "page_number": 18,
+  "total_entries": 10,
+  "entries": [
+    {
+      "headword": "-á˘",
+      "headword_simple": "a",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "939",
+        "3890-3906"
+      ],
+      "english": [
+        "say (to)",
+        "tell"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "án˘",
+          "english": "say (to), tell"
+        }
+      ],
+      "arabic_translation": "يقول ، يُخبر",
+      "categories": [
+        "verbs",
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 18
+    },
+    {
+      "headword": "-á˘?",
+      "headword_simple": "a",
+      "pos": "particle",
+      "grammar_refs": [
+        "4260-6",
+        "5838-43",
+        "3050-6",
+        "3063",
+        "3065",
+        "1134",
+        "5841",
+        "5842",
+        "5468"
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tárıá?",
+          "english": "shall I come? (§ 5369b)"
+        },
+        {
+          "nubian": "nálná?",
+          "english": "do you (does (s)he, it) see?"
+        },
+        {
+          "nubian": "sándıná?",
+          "english": "are you (is (s)he, it) afraid?"
+        },
+        {
+          "nubian": "εsmán˘óddıná?",
+          "english": "is Ɛothmān ill?"
+        },
+        {
+          "nubian": "wándıgorandé?",
+          "english": "have they come in sight?"
+        },
+        {
+          "nubian": "ı˘mbéllı˘á?",
+          "english": "shall I start?"
+        },
+        {
+          "nubian": "asálgı˘bımbélluá?",
+          "english": "shall we (will you pl.) start to-morrow?"
+        },
+        {
+          "nubian": "tárandıá?",
+          "english": "am I to tell him (her) to come?"
+        },
+        {
+          "nubian": "másıl˘ābbélná?",
+          "english": "is the sun rising?"
+        },
+        {
+          "nubian": "X. tékkı˘tír˘ Y. nígi? álıgá?",
+          "english": "X. give it (them) to him (her). Y. to whom?, to Ɛāli?"
+        },
+        {
+          "nubian": "X. nógan˘ Y. áhmεdká?",
+          "english": "X. tell him (her) to go. Y. Aḥmad?"
+        },
+        {
+          "nubian": "X. álıt˘táran˘ (-t˘t- < -g˘t- § 707) Y. álı˘dríská?",
+          "english": "X. tell Ɛāli to come. Y. Ɛāli Idrīs?"
+        },
+        {
+          "nubian": "X. kándıg˘étta˘ Y. dúlgá?",
+          "english": "X. bring the knife. Y. the large one?"
+        },
+        {
+          "nubian": "X. dén˘ Y. íngá?",
+          "english": "X. give it to me. Y. this?"
+        },
+        {
+          "nubian": "X. tır˘ówwın˘nállı˘ (-n˘n- < -g˘n-, § 625) Y. tır˘ówwıgá?",
+          "english": "X. I see the two of them. Y. the two of them?"
+        },
+        {
+          "nubian": "X. tékk˘úwε˘ Y. nogílgá?",
+          "english": "X. call him (her). Y. the one that is going?"
+        },
+        {
+          "nubian": "X. ágıŋ˘gúššıgó Y. ékkεnεgá?",
+          "english": "X. the leather (has) got broken. Y. now?"
+        },
+        {
+          "nubian": "X. kágk˘étta˘ Y. âı˘bésıgá?",
+          "english": "X. bring the snake. Y. that I killed?"
+        },
+        {
+          "nubian": "εr˘bésıŋgá?",
+          "english": "that you killed?"
+        },
+        {
+          "nubian": "ter˘bésıŋgá?",
+          "english": "that (s)he (it) killed?"
+        },
+        {
+          "nubian": "ar˘bésugá?",
+          "english": "that we killed?"
+        },
+        {
+          "nubian": "ır˘bésugá?",
+          "english": "that you (pl.) killed?"
+        },
+        {
+          "nubian": "tır˘bésaŋgá?",
+          "english": "that they killed?"
+        },
+        {
+          "nubian": "tér˘uñúrná˘ár˘ısáır˘érugi?",
+          "english": "does (s)he (it) know where we are?"
+        },
+        {
+          "nubian": "ter˘índo˘bıkálná?, saháŋg˘éttari?",
+          "english": "will (s)he eat (it, them) here?, shall I bring a plate?"
+        },
+        {
+          "nubian": "álıt˘tágoná˘wálla˘sálum?",
+          "english": "did (has) Ɛāli come or Sālım?"
+        },
+        {
+          "nubian": "ar˘índo˘tégruá˘wálla˘kándu?",
+          "english": "are we to stay here or go home?"
+        }
+      ],
+      "arabic_translation": "أداة استفهام",
+      "categories": [
+        "grammar",
+        "questions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 18
+    },
+    {
+      "headword": "-ā˘",
+      "headword_simple": "aa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§939",
+        "§§ 3890-3906"
+      ],
+      "english": [
+        "say (to)",
+        "tell"
+      ],
+      "arabic_translation": "يقول لـ",
+      "categories": [
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 18
+    },
+    {
+      "headword": "ā˘, ā˘",
+      "headword_simple": "aa",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1066",
+        "§2374b",
+        "§§ 2688ff.",
+        "5170-1",
+        "§511",
+        "§1671"
+      ],
+      "english": [
+        "heart",
+        "self"
+      ],
+      "object_form": "ág˘v., -g˘ assimilated to ˘c. (§ 511), ági˘",
+      "plural_form": "añč(ı)˘",
+      "verb_forms": {
+        "present": "ánn-ā˘, énn-ā˘, ténn-ā˘, ánn-ā˘, ínn-ā˘, tínn-ā˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ánna˘āíg˘óddıgon˘",
+          "english": "I had a pain in my heart, lit. my heart hurt me."
+        },
+        {
+          "nubian": "tínna˘tírg˘óddın˘",
+          "english": "they have a pain in the heart."
+        },
+        {
+          "nubian": "âí˘ánn-áb˘bıbɛ́rı˘ɛgṓ",
+          "english": "(s)he (you) said 'I shall kill myself'."
+        },
+        {
+          "nubian": "tér˘bı˘ténn-āb˘bɛ̂˘",
+          "english": "(s)he will kill himself (herself)."
+        },
+        {
+          "nubian": "tıntımbáb˘ténn-āb˘bɛ́gó",
+          "english": "their father (has) killed himself."
+        },
+        {
+          "nubian": "N. ógığ˘ówwı˘tínn-āb˘bɛ́koran˘",
+          "english": "two men (have) killed themselves."
+        },
+        {
+          "nubian": "er˘énnān˘ádun˘",
+          "english": "you are your own enemy."
+        },
+        {
+          "nubian": "ténn˘āgonom˘báññın˘",
+          "english": "he talks to (lit. with) himself (she talks to herself)."
+        },
+        {
+          "nubian": "âí˘ánnān˘nálkori˘ and âí˘ánnāg˘nálkori˘",
+          "english": "(a) I saw (have seen) myself, (b) I myself saw (have seen) him (her, it, them)."
+        },
+        {
+          "nubian": "âí˘ánn˘ā́gen˘nálkori˘",
+          "english": "I myself saw (have seen) him (her, it, them)."
+        },
+        {
+          "nubian": "ánnāw˘wɛ́ri˘",
+          "english": "(a) I say it to myself, (b) I myself say it."
+        },
+        {
+          "nubian": "tér˘ténnās˘sɛ́rēn˘ɛgṓ",
+          "english": "he said to himself (she said to herself) 'Good!'."
+        },
+        {
+          "nubian": "âí˘ánnās˘sɛ́rēn˘ɛwɛ́gori˘",
+          "english": "I said to myself 'Good!'."
+        },
+        {
+          "nubian": "énnāb˘bálko! and énn-āb˘bálko!",
+          "english": "(a) take care of yourself!; (b) take care yourself!"
+        }
+      ],
+      "etymology": "[§ 4491]",
+      "arabic_translation": "قلب، نفس",
+      "categories": [
+        "anatomy",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 18
+    },
+    {
+      "headword": "án-d(ı)˘",
+      "headword_simple": "an-d(i)",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the heart",
+        "of the heart",
+        "cardiac"
+      ],
+      "object_form": "-dıg˘",
+      "plural_form": "-dınč(ı)˘",
+      "verb_forms": {
+        "present": "énnāb˘bálkor˘εgóri"
+      },
+      "usage_examples": [
+        {
+          "nubian": "énnāb˘bálkor˘εgóri",
+          "english": "I said 'take care (of) yourself!'"
+        }
+      ],
+      "arabic_translation": "قلبي",
+      "ipa": "/an d(i)/",
+      "categories": [
+        "anatomy",
+        "medical"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 18
+    },
+    {
+      "headword": "ā-dūl-kó-",
+      "headword_simple": "aa-duul-ko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4116",
+        "§939",
+        "§1708"
+      ],
+      "english": [
+        "be proud",
+        "have proper pride",
+        "be self-respecting",
+        "be conceited",
+        "be vain"
+      ],
+      "verb_forms": {
+        "present": "aı-ā-dūlkórı˘, er-ā-dūlkón- (-kõ˘, -kō˘, -kõ˘ § 939). \r\nperf. aı-ā-dūlkógori˘\r\npart. pres. ādūlkōl˘ (ādūlkól˘ § 1708) (one that is) proud (etc.)."
+      },
+      "arabic_translation": "تكبر / افتخر",
+      "ipa": "/aː duːl ko/",
+      "categories": [
+        "character",
+        "behavior"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 18
+    },
+    {
+      "headword": "á-seré-kōl˘",
+      "headword_simple": "a-sere-kool",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2578"
+      ],
+      "english": [
+        "sincere",
+        "unassuming"
+      ],
+      "arabic_translation": "مخلص / متواضع",
+      "ipa": "/a sɛ re koːl/",
+      "categories": [
+        "character"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 18
+    },
+    {
+      "headword": "áb",
+      "headword_simple": "ab",
+      "pos": "v.t.",
+      "english": [
+        "catch (a thrown or falling body)"
+      ],
+      "verb_forms": {
+        "present": "aı-áb(ı)rı˘, er-ábın- (ábı˘, ábí˘).",
+        "perfect": "aı-ábkori (ábpk-).",
+        "imperative": "áp!, pl. ábwe! (ábwέ!)."
+      },
+      "compounds": [
+        {
+          "form": "ábar˘",
+          "meaning": "catching",
+          "grammar_ref": "§§ 2200ff."
+        },
+        {
+          "form": "abíd˘",
+          "meaning": "catching",
+          "grammar_ref": "§§ 2256ff."
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúlug˘ábın-",
+          "english": "(s)he catches (you catch) the stone."
+        },
+        {
+          "nubian": "bitáŋ˘kúrag˘ápkó-",
+          "english": "the boy (has) caught the ball."
+        },
+        {
+          "nubian": "āddígırın˘áp!",
+          "english": "he's (she's, it's) falling, catch him (her, it)!"
+        }
+      ],
+      "arabic_translation": "مسك / قبض",
+      "ipa": "/ab/",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 18
+    },
+    {
+      "headword": "átt(ı)˘",
+      "headword_simple": "att(i)",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2325β"
+      ],
+      "english": [
+        "wheel catching and raising water",
+        "vertical wheel on end of horizontal axle in water-wheel"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tınč(ı)˘",
+      "compounds": [
+        {
+          "form": "áttın˘sέn˘",
+          "meaning": "rope binding together the shoreward ends of all the transverse limbs of spokes of átt(ı)˘"
+        }
+      ],
+      "etymology": "[< *áp-t(ı)˘ < *ábt(ı)˘ catching, nomen actionis of áb v.t catch, § 2325β].",
+      "arabic_translation": "قراد (في الساقية)",
+      "ipa": "/atː(i)/",
+      "categories": [
+        "agriculture",
+        "machinery"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 18
+    },
+    {
+      "headword": "ábtı-r˘",
+      "headword_simple": "abti-r",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§5894",
+        "§4375",
+        "§383"
+      ],
+      "english": [
+        "at (to) the side (of)",
+        "alongside",
+        "beside",
+        "by",
+        "near"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tεr˘ánn˘ábtır˘ágın-",
+          "english": "(s)he squats (etc., s.v. ág) beside me (us)"
+        },
+        {
+          "nubian": "ánn˘áttır˘tέp",
+          "english": "stay (stand) by my (our) side."
+        },
+        {
+          "nubian": "zérbεn˘áttır˘élkori",
+          "english": "I found him (her, it, them) by the fence."
+        },
+        {
+          "nubian": "ğébεln˘áttır˘bıdágoran-",
+          "english": "they came (have come) alongside the mountain."
+        },
+        {
+          "nubian": "X. kándı˘isέ? Y. énn˘áttır-",
+          "english": "X. where's the knife? Y. it's beside you."
+        }
+      ],
+      "etymology": "[áb-tı-r in catching, in contact with (in RN, §383 confused with -abd(ı)˘)].",
+      "arabic_translation": "بجانب",
+      "ipa": "/ab tir/",
+      "categories": [
+        "position",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 18
+    }
+  ]
+}

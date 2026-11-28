@@ -1,0 +1,514 @@
+{
+  "book_page_number": 62,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "giyi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "giyi"
+        }
+      ],
+      "english": [
+        "flour-mill"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "طاحونة",
+      "arabic_script": "طاحونة",
+      "ipa": "/ˈgi.ji/",
+      "simple_roman": "giyi",
+      "categories": [
+        "tool",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gīw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gīw"
+        }
+      ],
+      "english": [
+        "insert",
+        "cram into"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "ter des-ki ten dādi-r gīw-ōs-sum",
+        "kal-gi, tū-r kitte ā-gīw-ún-dur-in"
+      ],
+      "arabic_translation": "أدخل",
+      "arabic_script": "أدخل",
+      "ipa": "/ˈgiːw/",
+      "simple_roman": "giiw",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gōb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gōb"
+        }
+      ],
+      "english": [
+        "circle"
+      ],
+      "variant_forms": [
+        "gōb-ir"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "kabba",
+          "meaning": "Ge'ez"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gobo",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "دائرة",
+      "arabic_script": "دائرة",
+      "ipa": "/ˈgoːb/",
+      "simple_roman": "goob",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gobel",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gobel"
+        },
+        {
+          "dialect": "M",
+          "form": "gofil"
+        },
+        {
+          "dialect": "K",
+          "form": "gufel"
+        }
+      ],
+      "english": [
+        "key"
+      ],
+      "variant_forms": [],
+      "simple_roman": "gobel",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "root": "kufl",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gobe-n",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gobe-n"
+        }
+      ],
+      "english": [
+        "because",
+        "for",
+        "at the moment when"
+      ],
+      "arabic_translation": "بسبب",
+      "ipa": "/ˈgo.ben/",
+      "simple_roman": "goben",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gob-ir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gob-ir"
+        },
+        {
+          "dialect": "K",
+          "form": "gūb-ir"
+        }
+      ],
+      "english": [
+        "refuse",
+        "withhold",
+        "forbid"
+      ],
+      "arabic_translation": "رفض",
+      "ipa": "/ˈgo.bir/",
+      "simple_roman": "gobir",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gōd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gōd"
+        },
+        {
+          "dialect": "M",
+          "form": "kōd"
+        }
+      ],
+      "english": [
+        "hew",
+        "cut"
+      ],
+      "arabic_translation": "قطع",
+      "ipa": "/ˈgoːd/",
+      "simple_roman": "good",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "godōn",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "-godōn"
+        },
+        {
+          "dialect": "D",
+          "form": "-gonon"
+        }
+      ],
+      "english": [
+        "with",
+        "in company with"
+      ],
+      "usage_examples": [
+        "in-gū nog-san-godōn as these went their way.",
+        "ai-godōn on my side."
+      ],
+      "arabic_translation": "مع",
+      "simple_roman": "godoon",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gōga",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gōga"
+        }
+      ],
+      "english": [
+        "mud-brick shelter for chickens"
+      ],
+      "arabic_translation": "خم الدجاج",
+      "ipa": "/ˈgoː.ga/",
+      "simple_roman": "googa",
+      "categories": [
+        "house",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gogel",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gogel"
+        },
+        {
+          "dialect": "K",
+          "form": "galgal"
+        }
+      ],
+      "english": [
+        "breathe like a fish",
+        "croak like a frog"
+      ],
+      "variant_forms": [
+        "gogel-átti",
+        "gógl-atti",
+        "gölgōd-āy",
+        "gergad-ay",
+        "galgandi"
+      ],
+      "simple_roman": "gogel",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "goi",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "goi"
+        },
+        {
+          "dialect": "M",
+          "form": "goń"
+        }
+      ],
+      "english": [
+        "construct",
+        "build",
+        "make"
+      ],
+      "variant_forms": [
+        "goi-ti",
+        "sibē-gi ā-goi-el"
+      ],
+      "arabic_translation": "بنى",
+      "ipa": "/ˈgoj/",
+      "simple_roman": "goi",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gōj",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gōj"
+        },
+        {
+          "dialect": "ON",
+          "form": "ḍoḍ"
+        }
+      ],
+      "english": [
+        "kill",
+        "fight",
+        "sacrifice"
+      ],
+      "usage_examples": [
+        "gōjir-ki gōj sacrifice an offering."
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "gōjō",
+          "meaning": "Shilluk"
+        }
+      ],
+      "arabic_translation": "قتل",
+      "ipa": "/ˈgoːdʒ/",
+      "simple_roman": "gooj",
+      "categories": [
+        "action",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "goj",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "goj"
+        }
+      ],
+      "english": [
+        "time"
+      ],
+      "usage_examples": [
+        "goj-ēr ankin . . . goj-ēr ankin at one time . . . at another."
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "gizie",
+          "meaning": "Amharic"
+        }
+      ],
+      "arabic_translation": "وقت",
+      "ipa": "/ˈgodʒ/",
+      "simple_roman": "goj",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gok",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gok"
+        }
+      ],
+      "english": [
+        "arrange",
+        "direct",
+        "manipulate"
+      ],
+      "usage_examples": [
+        "kiye-ga gok work a 'shadúf'."
+      ],
+      "arabic_translation": "رتب",
+      "ipa": "/ˈgok/",
+      "simple_roman": "gok",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gol",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gol"
+        }
+      ],
+      "english": [
+        "fresh marrow of a palm-tree"
+      ],
+      "arabic_translation": "جمار",
+      "ipa": "/ˈgol/",
+      "simple_roman": "gol",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gol",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gol"
+        }
+      ],
+      "english": [
+        "fore-part",
+        "front"
+      ],
+      "usage_examples": [
+        "kūb-in gol prow",
+        "ogól-lo at first"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "gal",
+          "meaning": "Dinka: begin"
+        }
+      ],
+      "arabic_translation": "أمام",
+      "ipa": "/ˈgol/",
+      "simple_roman": "gol",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "göl",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "göl"
+        }
+      ],
+      "english": [
+        "gulp",
+        "swallow",
+        "receive a doctrine"
+      ],
+      "variant_forms": [
+        "gölgöl"
+      ],
+      "arabic_translation": "بلع",
+      "ipa": "/ˈgøl/",
+      "simple_roman": "gol",
+      "categories": [
+        "action",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Entries extracted from page 62. Diacritics on letters like 'ö' were simplified for 'simple_roman'. Comparative linguistic data indicates strong Nilotic and Semitic cognates for these roots."
+}

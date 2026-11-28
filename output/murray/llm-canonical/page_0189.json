@@ -1,0 +1,541 @@
+{
+  "book_page_number": 141,
+  "letter_section": "O",
+  "entries": [
+    {
+      "headword": "oši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "oši"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "oše"
+        },
+        {
+          "dialect": "Mid",
+          "form": "osi"
+        }
+      ],
+      "english": [
+        "arm",
+        "hand"
+      ],
+      "variant_forms": [
+        "oše-n muēnū",
+        "oše-n āldū",
+        "oše-n tundū",
+        "ošū",
+        "ošū ūte"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ōs",
+          "meaning": "arm (Tabi)"
+        }
+      ],
+      "arabic_translation": "yad",
+      "arabic_script": "يد",
+      "ipa": "/ˈo.ʃi/",
+      "simple_roman": "oshi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "oši-n muēnū. = The back of the hand."
+    },
+    {
+      "headword": "ošōl",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ošōl"
+        }
+      ],
+      "english": [
+        "send"
+      ],
+      "arabic_translation": "arsala",
+      "arabic_script": "أرسل",
+      "ipa": "/oˈʃoːl/",
+      "simple_roman": "oshool",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tar-gi ošōl-i. = I sent him."
+    },
+    {
+      "headword": "ōš-ū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "ōš-ū"
+        }
+      ],
+      "english": [
+        "wind",
+        "simoom"
+      ],
+      "variant_forms": [
+        "ōš-ū tublde"
+      ],
+      "arabic_translation": "rih",
+      "arabic_script": "ريح",
+      "ipa": "/ˈoː.ʃuː/",
+      "simple_roman": "ooshu",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "ōš-ū tublde kire-re. = The simoom (hot wind) is coming."
+    },
+    {
+      "headword": "ot",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ot"
+        }
+      ],
+      "english": [
+        "cold",
+        "winter",
+        "cold in the head"
+      ],
+      "arabic_translation": "bard",
+      "arabic_script": "برد",
+      "ipa": "/ot/",
+      "simple_roman": "ot",
+      "categories": [
+        "weather",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ēn-lo ot-ir. = It is cold today."
+    },
+    {
+      "headword": "ōti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ōti"
+        }
+      ],
+      "english": [
+        "father-in-law"
+      ],
+      "arabic_translation": "hamu",
+      "arabic_script": "حم",
+      "ipa": "/ˈoː.ti/",
+      "simple_roman": "ooti",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "otorre",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "otorre"
+        }
+      ],
+      "english": [
+        "week"
+      ],
+      "arabic_translation": "usbu'",
+      "arabic_script": "أسبوع",
+      "ipa": "/oˈtor.re/",
+      "simple_roman": "otorre",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ōtt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "ōtt"
+        }
+      ],
+      "english": [
+        "skim"
+      ],
+      "arabic_translation": "qashat",
+      "arabic_script": "قشط",
+      "ipa": "/oːtː/",
+      "simple_roman": "oott",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ottu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ottu"
+        }
+      ],
+      "english": [
+        "elbow"
+      ],
+      "arabic_translation": "mirfaq",
+      "arabic_script": "مرفق",
+      "ipa": "/ˈot.tu/",
+      "simple_roman": "ottu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ōu",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ōu"
+        }
+      ],
+      "english": [
+        "sing"
+      ],
+      "arabic_translation": "ghanna",
+      "arabic_script": "غنى",
+      "ipa": "/ˈoː.u/",
+      "simple_roman": "oou",
+      "categories": [
+        "music",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ōw-",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ōwu"
+        },
+        {
+          "dialect": "D",
+          "form": "ōwi"
+        },
+        {
+          "dialect": "M",
+          "form": "ūwo"
+        },
+        {
+          "dialect": "ON",
+          "form": "oro"
+        },
+        {
+          "dialect": "Dai",
+          "form": "óra"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ore"
+        },
+        {
+          "dialect": "Mid",
+          "form": "uddi"
+        }
+      ],
+      "english": [
+        "two"
+      ],
+      "variant_forms": [
+        "ōwu-gār",
+        "ōw-ínti"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ōri",
+          "meaning": "Bari"
+        },
+        {
+          "language": "Nilotic",
+          "form": "rou",
+          "meaning": "Dinka"
+        }
+      ],
+      "arabic_translation": "ithnan",
+      "arabic_script": "اثنان",
+      "ipa": "/ˈoː.wu/",
+      "simple_roman": "oowu",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ōwu-gār bog-ir. = Both fell."
+    },
+    {
+      "headword": "owwol",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "owwol"
+        }
+      ],
+      "english": [
+        "first",
+        "foremost",
+        "before"
+      ],
+      "variant_forms": [
+        "owwol-lo"
+      ],
+      "arabic_translation": "awwal",
+      "arabic_script": "أول",
+      "simple_roman": "owwol",
+      "categories": [
+        "time",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "ōye",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "ōye"
+        }
+      ],
+      "english": [
+        "name"
+      ],
+      "arabic_translation": "ism",
+      "arabic_script": "اسم",
+      "ipa": "/ˈoː.je/",
+      "simple_roman": "ooye",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ō",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ō"
+        }
+      ],
+      "english": [
+        "yes"
+      ],
+      "arabic_translation": "na'am",
+      "arabic_script": "نعم",
+      "ipa": "/oː/",
+      "simple_roman": "oo",
+      "categories": [
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ob",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ob"
+        },
+        {
+          "dialect": "M",
+          "form": "ūb"
+        },
+        {
+          "dialect": "ON",
+          "form": "oɣn"
+        }
+      ],
+      "english": [
+        "fall",
+        "upset",
+        "capsize",
+        "overhang",
+        "stoop"
+      ],
+      "variant_forms": [
+        "qb-ir",
+        "qb-kir",
+        "qb-ir-ítti"
+      ],
+      "usage_examples": [
+        "arid-dogōr qb-ōssum he bowed to the ground.",
+        "anōgo-rtō(n) koig' qbirē-nogsi I passed my mother-in-law with averted face."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ōb",
+          "meaning": "sink, fall (Saho/Afar)"
+        }
+      ],
+      "arabic_translation": "saqata",
+      "arabic_script": "سقط",
+      "ipa": "/ɔb/",
+      "simple_roman": "ob",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "odya",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "odya"
+        }
+      ],
+      "english": [
+        "dew",
+        "pond"
+      ],
+      "arabic_translation": "nada",
+      "arabic_script": "ندى",
+      "ipa": "/ˈɔd.ja/",
+      "simple_roman": "odya",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ogut",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ogut",
+          "plural": "oqi"
+        }
+      ],
+      "english": [
+        "goat"
+      ],
+      "arabic_translation": "ma'iz",
+      "arabic_script": "ماعز",
+      "ipa": "/ˈɔ.ɡut/",
+      "simple_roman": "ogut",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "olli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "olli"
+        }
+      ],
+      "english": [
+        "shade"
+      ],
+      "arabic_translation": "zill",
+      "arabic_script": "ظل",
+      "ipa": "/ˈɔl.li/",
+      "simple_roman": "olli",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "olos",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "olos"
+        },
+        {
+          "dialect": "D",
+          "form": "alos"
+        }
+      ],
+      "english": [
+        "rope attaching oxen to water-wheel yoke"
+      ],
+      "arabic_translation": "habl",
+      "arabic_script": "حبل",
+      "ipa": "/ˈo.los/",
+      "simple_roman": "olos",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from the 'O' section including various dialects (Kenzi, Mahas, Dongolawi, Dairawi, etc.). Note that the letter 'O' section begins halfway down the page with a specific phonetic note '(as o in English ore)'. Headwords under this section like 'ob' and 'ogut' use a phonetic variant of 'o' represented in OCR as 'q' or 'ọ'."
+}

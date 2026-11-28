@@ -1,0 +1,960 @@
+{
+  "page_number": 115,
+  "total_entries": 42,
+  "entries": [
+    {
+      "headword": "halán-d(ı)˘",
+      "headword_simple": "halandi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the desert",
+        "wild"
+      ],
+      "categories": [
+        "nature",
+        "environment"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "hál-an-",
+      "headword_simple": "halan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3910β"
+      ],
+      "english": [
+        "go to the desert"
+      ],
+      "verb_forms": {
+        "present": "aī˘hálandi˘, er˘hál... (-nī˘, -ní˘); fut. aī˘bıhál... (˘buh-); perf. aī˘hálankori˘"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "hálam-bū-",
+      "headword_simple": "halambuu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3950β"
+      ],
+      "english": [
+        "be in the state of motion towards the desert",
+        "be on one's way to the desert",
+        "be going to the desert"
+      ],
+      "categories": [
+        "motion",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halanɛd-āg-",
+      "headword_simple": "halaned-aag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3966β"
+      ],
+      "english": [
+        "be in the situation of having gone to the desert"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halás˘",
+      "headword_simple": "halas",
+      "pos": "adv.",
+      "english": [
+        "at an end",
+        "finished",
+        "done"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "halásun",
+          "english": "and halás-taran it's an end, etc."
+        }
+      ],
+      "etymology": "[خلاص < .id]",
+      "arabic_translation": "خلاص",
+      "arabic_script": "خلاص",
+      "categories": [
+        "time",
+        "adverbial"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halás-an-",
+      "headword_simple": "halasan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3910α"
+      ],
+      "english": [
+        "come to an end",
+        "be finished"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sérīñ˘halásaŋkım˘máret˘tíri˘",
+          "english": "when the barley comes to an end give him (her, it) millet"
+        },
+        {
+          "nubian": "šaí˘halásáŋkıs˘sıǧárat˘tírirı",
+          "english": "when tea is over give them cigarettes"
+        }
+      ],
+      "categories": [
+        "process"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halásam-bū-",
+      "headword_simple": "halasambuu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§ 3949 ff."
+      ],
+      "english": [
+        "be in the state or condition of coming to an end"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halāsan-ɛ-dól-",
+      "headword_simple": "halasan-e-dol",
+      "pos": "v.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 3978"
+      ],
+      "english": [
+        "be about to come to an end"
+      ],
+      "verb_forms": {
+        "present": "-nºd- (-dºd-; § 3978)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ǧéllı˘halāsanɛdólın",
+          "english": "the work is nearly done"
+        },
+        {
+          "nubian": "bún˘halāsandɛdólın",
+          "english": "the coffee is nearly finished"
+        }
+      ],
+      "categories": [
+        "state",
+        "imminent"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halbité",
+      "headword_simple": "halbite",
+      "pos": "v.t.",
+      "english": [
+        "confuse",
+        "mix up",
+        "muddle"
+      ],
+      "verb_forms": {
+        "present": "aī˘halbitéri˘; perf. aī˘halbitégori˘ (N. -éko-, -ého-); imperat. halbité!"
+      },
+      "etymology": "[Sudan Ar. خلبط .id (= خبط § 3634)]",
+      "arabic_translation": "مخلوط/خربط",
+      "arabic_script": "خلبط",
+      "categories": [
+        "cognition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halbitɛ́rar˘",
+      "headword_simple": "halbiteraar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200",
+        "§§ 2256 ff."
+      ],
+      "english": [
+        "confusion"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "halbitɛ́rīd˘",
+          "english": "fusion, etc."
+        }
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halbitɛ́rīdk-ır-halbitɛ́",
+      "headword_simple": "halbitereedk-ir-halbite",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4156"
+      ],
+      "english": [
+        "confuse utterly",
+        "confuse thoroughly"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tér˘hısábkı˘halbitɛ̄rīdkırhalbitégon",
+          "english": "(s)he (has) got the account into a thorough muddle"
+        }
+      ],
+      "categories": [
+        "cognition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halbitɛ́-bū-",
+      "headword_simple": "halbite-buu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in the confused state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hısáb˘temámmunun, halbitɛ́būn",
+          "english": "the account isn't right, it's muddled"
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halbitɛ̄red-āg-",
+      "headword_simple": "halbitereed-aag",
+      "grammar_refs": [
+        "§§ 3877 ff."
+      ],
+      "english": [
+        "be in the situation of having confused"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halbitɛ́g-ır",
+      "headword_simple": "halbiteg-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to confuse"
+      ],
+      "verb_forms": {
+        "present": "aī˘halbitɛ́gıddi˘"
+      },
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halbitɛ́-kattı-",
+      "headword_simple": "halbite-katti",
+      "pos": "v.",
+      "english": [
+        "be confused"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halɛ́",
+      "headword_simple": "hale",
+      "pos": "v.t.",
+      "english": [
+        "scare",
+        "startle"
+      ],
+      "etymology": "[prob. < جفل § 3626]",
+      "arabic_translation": "جفل",
+      "arabic_script": "جفل",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 115
+    },
+    {
+      "headword": "halếr",
+      "headword_simple": "haler",
+      "pos": "v.t.",
+      "english": [
+        "scare",
+        "frighten"
+      ],
+      "verb_forms": {
+        "present": "ai˘halếri; perf. ai˘hal... (N. -έko-, -έho-).erative: halế!"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "halĕríd",
+      "headword_simple": "halerid",
+      "pos": "n.",
+      "english": [
+        "scaring"
+      ],
+      "verb_forms": {
+        "present": "ai˘halếri"
+      },
+      "categories": [
+        "abstract concepts"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "hálɛ-kattı-",
+      "headword_simple": "hale-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be scared"
+      ],
+      "verb_forms": {
+        "present": "háləha-, hálha-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "halífă",
+      "headword_simple": "halifa",
+      "pos": "n.",
+      "english": [
+        "caliph",
+        "the Khalifa"
+      ],
+      "object_form": "-fág, -fag, -fɛg",
+      "plural_form": "-fánč(ı), -fanč(ı), -fɛnč(ı)",
+      "usage_examples": [],
+      "etymology": "[Ar. خليفة id.]",
+      "categories": [
+        "titles",
+        "people"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "hálıs",
+      "headword_simple": "halis",
+      "pos": "adv.",
+      "english": [
+        "quite",
+        "very"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sérēn˘xálıs",
+          "english": "(s)he (it) is very good"
+        },
+        {
+          "nubian": "ís-sérɛ˘hálısun",
+          "english": "this (that) is very good"
+        }
+      ],
+      "etymology": "[Ar. خالص]",
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "hallısέ",
+      "headword_simple": "hallise",
+      "pos": "v.t.",
+      "english": [
+        "save",
+        "deliver",
+        "finish",
+        "complete"
+      ],
+      "verb_forms": {
+        "present": "ai˘hallısέri; perf. ai˘... (N. -έko-, -έho-). hallısέ!"
+      },
+      "etymology": "[Ar. imperat. stem of خلص id. + -έ §36]",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "hallısĕríd",
+      "headword_simple": "halliserid",
+      "pos": "n.",
+      "english": [
+        "saving"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "abstract concepts"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "hallısέr-an",
+      "headword_simple": "halliser-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to save",
+        "let save"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "εsmángı˘ǧέllıh˘hallısέran",
+          "english": "tell Osman to finish the work"
+        }
+      ],
+      "categories": [
+        "social"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "hallısέ-bǔ-",
+      "headword_simple": "hallise-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a saved state",
+        "be finished"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ǧέllıh˘hallısέbūn",
+          "english": "the work is (has been) finished"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "hallısēr-ɛ-mǎ-",
+      "headword_simple": "halliser-e-ma-",
+      "pos": "v.t.",
+      "english": [
+        "become unable to save",
+        "cannot finish"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wílgı˘ǧέllıh˘hallısērɛmǎgoran",
+          "english": "they couldn't finish the work yesterday"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "hallısēr-ɛ-nóg-bǔ-",
+      "headword_simple": "halliser-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on one's way to finish"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ǧέllıh˘hallısērɛnóggūran",
+          "english": "they are on their way to finish the work"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "hallısēros-tǎ",
+      "headword_simple": "halliseros-ta",
+      "pos": "v.t.",
+      "english": [
+        "come after saving",
+        "finish it"
+      ],
+      "verb_forms": {
+        "imperative": "hallısērósta!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tέkkı˘hallısērótta",
+          "english": "just finish it (go finish it)"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 115
+    },
+    {
+      "headword": "hallúf",
+      "headword_simple": "halluf",
+      "pos": "n.",
+      "english": [
+        "boar",
+        "pig"
+      ],
+      "object_form": "-úfk(ı)˘, -kı˘",
+      "plural_form": "-úfı˘",
+      "verb_forms": {},
+      "etymology": "[< حلّوف boar.]",
+      "arabic_translation": "خنزير",
+      "arabic_script": "حلوف",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hálwa˘ (xál-)",
+      "headword_simple": "halwa",
+      "pos": "n.",
+      "english": [
+        "room or shed (usually near mosque) for accommodation of strangers",
+        "village school",
+        "primary school"
+      ],
+      "object_form": "-wag˘",
+      "plural_form": "-wanč(ı)˘",
+      "verb_forms": {},
+      "etymology": "[< خلوة id.]",
+      "arabic_translation": "خلوة",
+      "arabic_script": "خلوة",
+      "categories": [
+        "architecture",
+        "education",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hamárte˘",
+      "headword_simple": "hamarte",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1532"
+      ],
+      "english": [
+        "a deeply-rooted grass, Desmostachya cynosuroides, Stapf. (BSP, 674)"
+      ],
+      "object_form": "-tεg˘, -ártég˘",
+      "verb_forms": {},
+      "arabic_translation": "حلفاء",
+      "arabic_script": "حلفاء",
+      "categories": [
+        "plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hamartén-d(ı)˘",
+      "headword_simple": "hamartendi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to D. cynosuroides"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hámbu˘",
+      "headword_simple": "hambu",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 4696b",
+        "§ 2299",
+        "RSN, § 129"
+      ],
+      "english": [
+        "dōm-palm, Hyphaene thebaica, Mart. (BSP, 600)",
+        "with collective sg."
+      ],
+      "object_form": "-bug˘",
+      "plural_form": "-bunč(ı)˘",
+      "verb_forms": {},
+      "compounds": [
+        {
+          "form": "hámbu˘-úmbu˘",
+          "meaning": "trunk(s) of dōm-palm."
+        }
+      ],
+      "categories": [
+        "plants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hambún-d(ı)˘",
+      "headword_simple": "hambundi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the dōm-palm",
+        "of the dōm-palm"
+      ],
+      "object_form": "-díg˘",
+      "plural_form": "-dinč(ı)˘",
+      "verb_forms": {},
+      "categories": [
+        "plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hambundíb˘ (-díp-)",
+      "headword_simple": "hambundib",
+      "pos": "n.",
+      "english": [
+        "Hambundib Id. (on map) an island now attached to the left bank of the Nile about twelve miles above Ed-Débbah"
+      ],
+      "object_form": "-díbk(ı)˘, -dípk(ı)˘, -kí˘",
+      "verb_forms": {},
+      "compounds": [
+        {
+          "form": "hambundíbnárt(ı)˘, -tí˘",
+          "meaning": "the island of Hambundib"
+        }
+      ],
+      "etymology": "[Dōm-palm Castle]",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hambu-kól˘",
+      "headword_simple": "hambukol",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2572 ff."
+      ],
+      "english": [
+        "having dōm-palms"
+      ],
+      "object_form": "-kólg(ı)˘, -gi˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "mán˘ágár˘hambukólun˘",
+          "english": "that place has dōm-palms."
+        }
+      ],
+      "categories": [
+        "plants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hambu-kól˘",
+      "headword_simple": "hambukol",
+      "pos": "n.",
+      "english": [
+        "Abu-Dōm, a village on the left bank of the Nile about fifteen miles above Ed-Débbah and twenty-five below Umbukól."
+      ],
+      "verb_forms": {},
+      "compounds": [
+        {
+          "form": "hambukóllo˘",
+          "meaning": "at (to) Abu-Dōm."
+        },
+        {
+          "form": "hambukólló˘",
+          "meaning": "(s)he (it) is (they are) at Abu-Dōm.",
+          "grammar_ref": "§ 6007"
+        }
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hamdé",
+      "headword_simple": "hamde",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3615",
+        "§ 1073"
+      ],
+      "english": [
+        "praise"
+      ],
+      "verb_forms": {
+        "present": "âı˘hamdérı˘, εr-hamdέn˘",
+        "perfect": "âı˘hamdégorı˘ (N. -éko-, -έho-)",
+        "imperative": "hamdé!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "εr˘sεranágmεn?",
+          "english": "are you (not) well?"
+        },
+        {
+          "nubian": "árthı˘hamdérı˘",
+          "english": "I praise God, i.e. yes, thanks."
+        }
+      ],
+      "etymology": "[< حمد praise + -έ § 3615]",
+      "arabic_translation": "يحمد",
+      "categories": [
+        "religion",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hamdérar˘ and hamděríd˘",
+      "headword_simple": "hamderar and hamderid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "2207",
+        "2256",
+        "2260"
+      ],
+      "english": [
+        "praising"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hamdé-kattı-",
+      "headword_simple": "hamdekatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be praised"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "religion",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hámdıllılá! and hámdıllá!",
+      "headword_simple": "hamdillila",
+      "pos": "interj.",
+      "english": [
+        "praise be to God!"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "εr˘sεranágmεn?",
+          "english": "are you (not) well?"
+        },
+        {
+          "nubian": "hámdıllá!",
+          "english": "(yes), praise be to God!"
+        }
+      ],
+      "etymology": "[< الحمد لله (§ 1389), abbr. hamdıllá! id.]",
+      "arabic_translation": "الحمد لله",
+      "arabic_script": "الحمد لله",
+      "categories": [
+        "religion",
+        "greetings"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 115
+    },
+    {
+      "headword": "hāmedn-árt(ı)˘",
+      "headword_simple": "hamednarti",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 624",
+        "§ 4810"
+      ],
+      "english": [
+        "Hamed Narti (on map), a village (district) to the south-east of"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 115
+    }
+  ]
+}

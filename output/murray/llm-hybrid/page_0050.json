@@ -1,0 +1,423 @@
+{
+  "book_page_number": 2,
+  "letter_section": "A",
+  "page_header": "abā — abi-n",
+  "entries": [
+    {
+      "headword": "abā",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "abā"
+        }
+      ],
+      "english": [
+        "trousseau"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥibā'",
+          "meaning": "gift"
+        }
+      ]
+    },
+    {
+      "headword": "ábad",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "ábad"
+        },
+        {
+          "dialect": "D",
+          "romanization": "hábit"
+        },
+        {
+          "dialect": "K",
+          "romanization": "ábit"
+        }
+      ],
+      "english": [
+        "a plant",
+        "Calotropis procera"
+      ],
+      "variant_forms": [
+        "ábad-nába M. (locust-like insect feeding on Calotropis)",
+        "ábit-mágga K. (locust-like insect feeding on Calotropis)"
+      ],
+      "cross_references": [
+        "s. hábit"
+      ]
+    },
+    {
+      "headword": "abad",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "abad"
+        }
+      ],
+      "english": [
+        "eternity"
+      ],
+      "variant_forms": [
+        "abad-la (for ever)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "abad"
+        }
+      ]
+    },
+    {
+      "headword": "abāg",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "DM",
+          "romanization": "abāg"
+        }
+      ],
+      "english": [
+        "estate",
+        "property in land"
+      ],
+      "cross_references": [
+        "cf. ugub K."
+      ]
+    },
+    {
+      "headword": "abāg",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "DM",
+          "romanization": "abāg"
+        }
+      ],
+      "english": [
+        "posterior",
+        "backside",
+        "stern",
+        "end"
+      ],
+      "variant_forms": [
+        "abāg-log M. (behind, after)",
+        "abāg-ir D. (behind, after)",
+        "abāg-lakin M. (backwards)",
+        "abāga-kir v.t. M. (delay, put off)",
+        "abāg-an D. (retreat, withdraw)",
+        "abāg-ań M. (retreat, withdraw)"
+      ],
+      "usage_examples": [
+        "sigir-in abāg (the stern of the ship)",
+        "abāg ěl-gōn kirkummun M. (the end is not yet)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ba. fuń-öt",
+          "meaning": "buttocks"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Di. amog",
+          "meaning": "buttocks"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Shi. bań",
+          "meaning": "behind"
+        }
+      ]
+    },
+    {
+      "headword": "aba-kúr-do",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "aba-kúr-do"
+        },
+        {
+          "dialect": "K",
+          "romanization": "aburkódro"
+        }
+      ],
+      "english": [
+        "white eagle"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "koru, kolu Dai.",
+          "meaning": "eagle"
+        }
+      ],
+      "cross_references": [
+        "s. abi-n"
+      ]
+    },
+    {
+      "headword": "abal",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "romanization": "abal"
+        }
+      ],
+      "english": [
+        "bud"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'abl"
+        }
+      ]
+    },
+    {
+      "headword": "abal",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "abal"
+        }
+      ],
+      "english": [
+        "hasten"
+      ],
+      "variant_forms": [
+        "abal-la (quickly)"
+      ]
+    },
+    {
+      "headword": "abal-án",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "abal-án"
+        },
+        {
+          "dialect": "K",
+          "romanization": "ábǎl-āy"
+        }
+      ],
+      "english": [
+        "ape",
+        "Cercopithecus griseo-viridis"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Beb. abal-áy, habel-áy"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Ku. gabel-ā"
+        }
+      ]
+    },
+    {
+      "headword": "abań",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "romanization": "abań"
+        }
+      ],
+      "english": [
+        "grandfather"
+      ]
+    },
+    {
+      "headword": "abar",
+      "pos": "v.i.?/v.t.",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "abar"
+        }
+      ],
+      "english": [
+        "revile",
+        "abuse"
+      ],
+      "variant_forms": [
+        "abar-kir M.",
+        "abāre-kir v.t. D."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "abar",
+          "meaning": "cry, weep"
+        }
+      ]
+    },
+    {
+      "headword": "abār",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "romanization": "abār"
+        }
+      ],
+      "english": [
+        "be giddy"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'abar",
+          "meaning": "inflammation of the eyes"
+        }
+      ],
+      "cross_references": [
+        "s. habbu"
+      ]
+    },
+    {
+      "headword": "abbu",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "abbu"
+        },
+        {
+          "dialect": "KD",
+          "romanization": "habbu"
+        }
+      ],
+      "english": [
+        "gonorrhoea",
+        "smallpox"
+      ],
+      "cross_references": [
+        "s. habbu KD"
+      ]
+    },
+    {
+      "headword": "abdemām",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "D",
+          "romanization": "abdemām"
+        },
+        {
+          "dialect": "M",
+          "romanization": "dimō"
+        }
+      ],
+      "english": [
+        "liver"
+      ]
+    },
+    {
+      "headword": "ábdigēr",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "ábdigēr"
+        }
+      ],
+      "english": [
+        "large snake"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. abdergaga"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Som. abguri"
+        }
+      ]
+    },
+    {
+      "headword": "ábid",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "ábid"
+        },
+        {
+          "dialect": "D",
+          "romanization": "abd"
+        }
+      ],
+      "english": [
+        "side",
+        "direction"
+      ],
+      "variant_forms": [
+        "abdi, apti, atti, abdi-gi, abd-ir postpos. D. (to, into, against)",
+        "ábidi, ábi-r postpos. K. (to, into, against)"
+      ],
+      "usage_examples": [
+        "Hirudus-k' ábidi K. (to Herod)",
+        "ai-godōn menil aig' ábid-um K. (he that is not with me is against me)"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "Ge'ez gaba",
+          "meaning": "near, beside"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Bil. De. Qu. gab-á"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Kham. guā"
+        }
+      ],
+      "cross_references": [
+        "cf. āwti D., auti K., atti M. near"
+      ]
+    },
+    {
+      "headword": "abi-n",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "abi-n"
+        }
+      ],
+      "english": [
+        "father of",
+        "possessing",
+        "pertaining to"
+      ],
+      "variant_forms": [
+        "abi-n dákki (shield bearing, turtle)",
+        "abin gummēs (pertaining to the sycamore)",
+        "abin gēs (pertaining to the sycamore)"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "abu + Nubian genitive particle -n"
+        }
+      ]
+    }
+  ],
+  "extraction_notes": "Entry 'ábdigēr' corrected from OCR 'ábdiagēr' based on image. Entry 'ábad' contains insect sub-variants feeding on the Calotropis plant. Entry 'ábid' functions as both a noun (side, direction) and a postposition in various forms."
+}

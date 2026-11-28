@@ -1,0 +1,623 @@
+{
+  "book_page_number": 63,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "göl",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "göl"
+        },
+        {
+          "dialect": "K",
+          "form": "gol"
+        }
+      ],
+      "english": [
+        "play cards",
+        "play chess",
+        "dig",
+        "excavate"
+      ],
+      "variant_forms": [
+        "gol-di"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gulu",
+          "meaning": "deep"
+        },
+        {
+          "language": "Nilotic",
+          "form": "guol",
+          "meaning": "dip"
+        }
+      ],
+      "arabic_translation": "la'iba, hafara",
+      "arabic_script": "لعب، حفر",
+      "ipa": "/ɡøl/",
+      "simple_roman": "gol",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gol-di unnu. = A hole is there."
+    },
+    {
+      "headword": "göl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "göl"
+        }
+      ],
+      "english": [
+        "wooden axle of a mill"
+      ],
+      "arabic_translation": "mihwar tahuuna",
+      "arabic_script": "محور طاحونة",
+      "ipa": "/ɡøl/",
+      "simple_roman": "gol",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gölgöd-āy",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gölgöd-āy"
+        },
+        {
+          "dialect": "K",
+          "form": "gergadai"
+        }
+      ],
+      "english": [
+        "frog"
+      ],
+      "arabic_translation": "difda'",
+      "arabic_script": "ضفدع",
+      "ipa": "/ɡølɡødˈaːj/",
+      "simple_roman": "golgod-aay",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "golgome-dī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "golgome-dī"
+        }
+      ],
+      "english": [
+        "Adam's apple"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "girgūma",
+          "meaning": "Adam's apple"
+        },
+        {
+          "language": "Arabic",
+          "form": "halkūm",
+          "meaning": "throat"
+        }
+      ],
+      "arabic_translation": "tuffahut adam",
+      "arabic_script": "تفاحة آدم",
+      "ipa": "/ɡolɡomeˈdiː/",
+      "simple_roman": "golgome-dii",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "golis-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "golis-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "gonisē"
+        },
+        {
+          "dialect": "K",
+          "form": "ólisē"
+        }
+      ],
+      "english": [
+        "gum"
+      ],
+      "arabic_translation": "litha",
+      "arabic_script": "لثة",
+      "ipa": "/ɡolisˈeː/",
+      "simple_roman": "golis-ee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "golōb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "golōb"
+        }
+      ],
+      "english": [
+        "bend",
+        "curved",
+        "crooked"
+      ],
+      "variant_forms": [
+        "golōbe-būl",
+        "golōba-fī"
+      ],
+      "arabic_translation": "thana",
+      "arabic_script": "ثنى",
+      "ipa": "/ɡoˈloːb/",
+      "simple_roman": "goloob",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-gōn",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-gōn"
+        },
+        {
+          "dialect": "ON",
+          "form": "on"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kō"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kondi"
+        }
+      ],
+      "english": [
+        "and"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ka",
+          "meaning": "and, with"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ko",
+          "meaning": "with"
+        }
+      ],
+      "arabic_translation": "wa",
+      "arabic_script": "وـ",
+      "ipa": "/ɡoːn/",
+      "simple_roman": "goon",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "góndo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "góndo"
+        }
+      ],
+      "english": [
+        "ladies' fingers",
+        "okra"
+      ],
+      "arabic_translation": "bamya",
+      "arabic_script": "بامية",
+      "ipa": "/ˈɡondo/",
+      "simple_roman": "gondo",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gondō",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gondō"
+        }
+      ],
+      "english": [
+        "smooth",
+        "even"
+      ],
+      "arabic_translation": "na'im",
+      "arabic_script": "ناعم",
+      "ipa": "/ɡonˈdoː/",
+      "simple_roman": "gondoo",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-gonon",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "-gonon"
+        },
+        {
+          "dialect": "K",
+          "form": "-godōn"
+        }
+      ],
+      "english": [
+        "with",
+        "in company with"
+      ],
+      "arabic_translation": "ma'a",
+      "arabic_script": "مع",
+      "ipa": "/ɡonon/",
+      "simple_roman": "gonon",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gū kā-gonon. = The land with the house."
+    },
+    {
+      "headword": "goŋgi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "goŋgi"
+        }
+      ],
+      "english": [
+        "palate"
+      ],
+      "arabic_translation": "hanak",
+      "arabic_script": "حنك",
+      "ipa": "/ˈɡoŋɡi/",
+      "simple_roman": "gong-gi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "goń",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "goń"
+        },
+        {
+          "dialect": "K",
+          "form": "goi"
+        },
+        {
+          "dialect": "Mid",
+          "form": "kyon"
+        }
+      ],
+      "english": [
+        "create",
+        "build",
+        "manufacture",
+        "weave"
+      ],
+      "variant_forms": [
+        "gońe"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gina",
+          "meaning": "build"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gweja",
+          "meaning": "create"
+        }
+      ],
+      "arabic_translation": "khalaqa, bana",
+      "arabic_script": "خلق، بنى",
+      "ipa": "/ɡoɲ/",
+      "simple_roman": "gony",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "telli duńa kyon-ińye. = God created the world."
+    },
+    {
+      "headword": "gor",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gor"
+        },
+        {
+          "dialect": "KD",
+          "form": "gur"
+        },
+        {
+          "dialect": "Mid",
+          "form": "kut"
+        }
+      ],
+      "english": [
+        "ox",
+        "cow",
+        "bull",
+        "calf"
+      ],
+      "usage_examples": [
+        "gor óndi bull.",
+        "gor tōd calf."
+      ],
+      "arabic_translation": "baqara, thawr",
+      "arabic_script": "بقرة، ثور",
+      "ipa": "/ɡor/",
+      "simple_roman": "gor",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gōr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gōr"
+        },
+        {
+          "dialect": "KD",
+          "form": "jōr"
+        }
+      ],
+      "english": [
+        "cut",
+        "reap",
+        "harvest",
+        "grass",
+        "fodder"
+      ],
+      "variant_forms": [
+        "gōr-ar",
+        "gor-ē"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kor",
+          "meaning": "cut"
+        },
+        {
+          "language": "Nilotic",
+          "form": "gōr",
+          "meaning": "cut"
+        }
+      ],
+      "arabic_translation": "hasada, qata'a",
+      "arabic_script": "حصد، قطع",
+      "ipa": "/ɡoːr/",
+      "simple_roman": "goor",
+      "categories": [
+        "agriculture",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gōr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gōr"
+        }
+      ],
+      "english": [
+        "chew",
+        "grind",
+        "refuse from mill"
+      ],
+      "variant_forms": [
+        "gōr-ē"
+      ],
+      "arabic_translation": "madagha, tahana",
+      "arabic_script": "مضغ، طحن",
+      "ipa": "/ɡoːr/",
+      "simple_roman": "goor",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai ambu-g' ā-gōr-ri. = I chew dom-nuts."
+    },
+    {
+      "headword": "gōr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gōr"
+        },
+        {
+          "dialect": "M",
+          "form": "gūar"
+        }
+      ],
+      "english": [
+        "ant"
+      ],
+      "arabic_translation": "namla",
+      "arabic_script": "نملة",
+      "ipa": "/ɡoːr/",
+      "simple_roman": "goor",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gorban",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gorban"
+        },
+        {
+          "dialect": "K",
+          "form": "gorbar"
+        },
+        {
+          "dialect": "M",
+          "form": "gorman"
+        }
+      ],
+      "english": [
+        "testicle"
+      ],
+      "variant_forms": [
+        "gorbań-t"
+      ],
+      "arabic_translation": "khisya",
+      "arabic_script": "خصية",
+      "ipa": "/ɡorban/",
+      "simple_roman": "gorban",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gorgo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gorgo"
+        }
+      ],
+      "english": [
+        "father-in-law",
+        "brother-in-law"
+      ],
+      "arabic_translation": "hamu",
+      "arabic_script": "حمو",
+      "ipa": "/ˈɡorɡo/",
+      "simple_roman": "gorgo",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gorgod-āy",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gorgod-āy"
+        },
+        {
+          "dialect": "K",
+          "form": "gergad-āy"
+        }
+      ],
+      "english": [
+        "frog"
+      ],
+      "arabic_translation": "difda'",
+      "arabic_script": "ضفدع",
+      "ipa": "/ɡorɡodˈaːj/",
+      "simple_roman": "gorgod-aay",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 63. Several entries for 'göl' and 'gōr' denote distinct meanings ranging from actions to animals and mill parts. Cross-referenced the comparative column for cognates in Hamitic and Arabic."
+}

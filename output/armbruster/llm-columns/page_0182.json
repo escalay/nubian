@@ -1,0 +1,1221 @@
+{
+  "page_number": 182,
+  "total_entries": 53,
+  "entries": [
+    {
+      "headword": "ošoŋíd˘",
+      "headword_simple": "ošonid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "shaking"
+      ],
+      "arabic_translation": "هز، تحريك",
+      "categories": [
+        "action nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "óšoŋ-an",
+      "headword_simple": "ošoŋ-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to shake",
+        "let shake"
+      ],
+      "verb_forms": {
+        "present": "ośóŋ-"
+      },
+      "arabic_translation": "يأمر بالهز",
+      "categories": [
+        "directives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóŋ-bū-",
+      "headword_simple": "ošoŋ-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a shaken state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "asídd˘ośoŋbūn",
+          "english": "the measure is (has been) shaken down."
+        }
+      ],
+      "arabic_translation": "يكون مهتزاً",
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošoŋɛd-ág-",
+      "headword_simple": "ošoŋed-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having shaken"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "asíddıg˘ośoŋɛdágran",
+          "english": "they have shaken the measure down."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošoŋíng-ır",
+      "headword_simple": "ošon-ingir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to shake"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘ośoŋíngırmen",
+          "english": "don't make (let) him (her, it) shake him (her, it, them)."
+        }
+      ],
+      "arabic_translation": "يجعل يهتز",
+      "categories": [
+        "causatives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ośóŋ-kattı-",
+      "headword_simple": "ošoŋ-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be shaken"
+      ],
+      "categories": [
+        "passive verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóšk(1)",
+      "headword_simple": "ošošk",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§2855"
+      ],
+      "english": [
+        "drag",
+        "trail",
+        "tow"
+      ],
+      "verb_forms": {
+        "present": "āı˘ošóškıri"
+      },
+      "etymology": "[imit., freq. §2855]",
+      "categories": [
+        "physical actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóškar˘",
+      "headword_simple": "ošoškar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "dragging"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúbk˘ośóškıran",
+          "english": "they tow the boat."
+        }
+      ],
+      "categories": [
+        "action nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóškíd˘",
+      "headword_simple": "ošoškid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "dragging"
+      ],
+      "categories": [
+        "action nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóšk-an",
+      "headword_simple": "ošošk-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to drag",
+        "let drag"
+      ],
+      "categories": [
+        "directives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóškı-bū-",
+      "headword_simple": "ošoški-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a dragged state or condition"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóškır-ɛg-ág-",
+      "headword_simple": "ošoškir-eg-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be situation of having dragged"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóšk-ɛ-dól-",
+      "headword_simple": "ošošk-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§§4022-4"
+      ],
+      "english": [
+        "be about to drag"
+      ],
+      "categories": [
+        "intentions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóškır-ɛ-dól-",
+      "headword_simple": "ošoškir-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4027-9"
+      ],
+      "english": [
+        "be about to drag"
+      ],
+      "categories": [
+        "intentions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóškır-ɛ-ğū-bū-",
+      "headword_simple": "ošoškir-e-gu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to drag"
+      ],
+      "categories": [
+        "states",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóšk-ɛ-mấ-",
+      "headword_simple": "ošošk-e-ma",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4036-8"
+      ],
+      "english": [
+        "become unable to drag"
+      ],
+      "categories": [
+        "ability"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóškır-ɛ-nóg",
+      "headword_simple": "ošoškir-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to drag"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóškır-ɛ-nóg-bū-",
+      "headword_simple": "ošoškir-e-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to drag"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúbk˘ošóškırɛnóggūran",
+          "english": "they are on their way to tow the boat."
+        }
+      ],
+      "categories": [
+        "states",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóškır-ɛ-tấ",
+      "headword_simple": "ošoškir-e-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060ff."
+      ],
+      "english": [
+        "come to drag"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóškɛd-ág-",
+      "headword_simple": "ošošked-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having dragged"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúbk˘ośóškɛdágran",
+          "english": "they have towed the boat."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošóškéd-dā-",
+      "headword_simple": "ošošked-da",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3991",
+        "§§3993-4"
+      ],
+      "english": [
+        "be going along dragging",
+        "be dragging along"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ékken˘ɛgéd-dēğ˘ğǎŋkó, nográngı˘ mōñóskó, ośóškéddān",
+          "english": "(s)he has now bought a sheep (and) it won't go (and) (s)he's dragging it along."
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošoškɛn-nóg",
+      "headword_simple": "ošošken-nog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4169ff.",
+        "§§4176-8"
+      ],
+      "english": [
+        "go dragging",
+        "drag away"
+      ],
+      "verb_forms": {
+        "imperative": "ošoškennók!"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "ošoškı-gūšš(1)",
+      "headword_simple": "ošoški-gušš",
+      "pos": "v.t., v.i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "break by dragging",
+        "break"
+      ],
+      "categories": [
+        "destruction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 182
+    },
+    {
+      "headword": "oščšk(ı)",
+      "headword_simple": "oshoshk(i)",
+      "pos": "v.",
+      "english": [
+        "scraping",
+        "dragging",
+        "breaking by dragging"
+      ],
+      "verb_forms": {
+        "present": "oščšk(ı)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "sandúkk˘oščškıgū́ššıgoran˘",
+          "english": "by dragging the box they broke (have broken) it."
+        },
+        {
+          "nubian": "kúb˘oščškıgū́ššıgó˘",
+          "english": "the boat (has) dragged (i.e. scraped the bottom) and broke (got broken, i.e. sprang (has sprung) a leak)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 182
+    },
+    {
+      "headword": "oščškı-kattı-",
+      "headword_simple": "oshoshki-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be dragged"
+      ],
+      "verb_forms": {
+        "present": "oščškı-kattı-"
+      },
+      "categories": [
+        "passive verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 182
+    },
+    {
+      "headword": "-ot!",
+      "headword_simple": "-ot!",
+      "pos": "voc.",
+      "english": [
+        "father-in-law"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "-ot!",
+          "english": "vocative of -od: father-in-law"
+        }
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 182
+    },
+    {
+      "headword": "ǒwwεl",
+      "headword_simple": "owwel",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§1041",
+        "1332a",
+        "1380"
+      ],
+      "english": [
+        "first"
+      ],
+      "object_form": "ǒwwεlg(ı)˘, -gi˘",
+      "etymology": "[< أول id.]",
+      "arabic_translation": "أول",
+      "arabic_script": "أول",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 182
+    },
+    {
+      "headword": "ǒwwεlg-εd",
+      "headword_simple": "owwelg-ed",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§469",
+        "-é˘ §966",
+        "§6007"
+      ],
+      "english": [
+        "at first"
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 182
+    },
+    {
+      "headword": "ǒwwεlεn",
+      "headword_simple": "owwelen",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§956a"
+      ],
+      "english": [
+        "firstly",
+        "at first"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ǒwwεlεŋ˘kíññ˘egón, ékkenε˘dúla-noskon",
+          "english": "at first (s)he (it) was small, now (s)he (it) has grown big."
+        }
+      ],
+      "etymology": "[< أولاً id.]",
+      "arabic_translation": "أولاً",
+      "arabic_script": "أولاً",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 182
+    },
+    {
+      "headword": "ǒwwεl-lo",
+      "headword_simple": "owwel-lo",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§6007"
+      ],
+      "english": [
+        "in the first place",
+        "first",
+        "in front",
+        "ahead",
+        "at the first time",
+        "at first",
+        "firstly",
+        "earliest",
+        "soonest",
+        "previously",
+        "earlier",
+        "sooner",
+        "before"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tĭr˘owwέllo˘",
+          "english": "they are in the first place, etc."
+        }
+      ],
+      "categories": [
+        "time",
+        "space"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 182
+    },
+    {
+      "headword": "ǒwwέllo",
+      "headword_simple": "owwello",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§4370",
+        "5860",
+        "5906",
+        "§4287"
+      ],
+      "english": [
+        "before",
+        "in front of",
+        "sooner than",
+        "earlier than"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "súg˘dúhurn˘ǒwwέllo˘",
+          "english": "the market is before noon."
+        }
+      ],
+      "categories": [
+        "preposition",
+        "time",
+        "space"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 182
+    },
+    {
+      "headword": "ǒwwέln-d(ı)",
+      "headword_simple": "owweln-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2545 ff."
+      ],
+      "english": [
+        "appertaining to the first",
+        "of the first",
+        "first",
+        "foremost",
+        "former",
+        "previous"
+      ],
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 182
+    },
+    {
+      "headword": "ǒww(ı)",
+      "headword_simple": "oww(i)",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§1041",
+        "1202",
+        "§1012",
+        "§1165",
+        "§2699",
+        "2707"
+      ],
+      "english": [
+        "two"
+      ],
+      "object_form": "-wig˘, -wᵘg˘, -gi˘",
+      "plural_form": "-winč(ı)˘, -či˘",
+      "usage_examples": [
+        {
+          "nubian": "ǒwwı˘tóskı˘dán˘",
+          "english": "there are two or three."
+        },
+        {
+          "nubian": "ǒwwı˘tóskın˘",
+          "english": "it's three twos."
+        },
+        {
+          "nubian": "ǒwwín˘",
+          "english": "it's (they're) two."
+        },
+        {
+          "nubian": "tér˘ǒwwín˘",
+          "english": "it's (they're) two."
+        },
+        {
+          "nubian": "ǒwwınčín˘",
+          "english": "they're two."
+        },
+        {
+          "nubian": "ǒwwı˘tágon˘ and ǒwwı˘tágoran˘",
+          "english": "two came (have come)."
+        },
+        {
+          "nubian": "tĭr˘ǒwwı˘nókkon˘ and tĭr˘ǒwwı˘nókkoran˘",
+          "english": "the two of them went (have gone)."
+        },
+        {
+          "nubian": "ógıǧ˘ǒwwı˘kásın˘ and ógıǧ˘ǒwwı˘kásran˘",
+          "english": "two men draw water."
+        },
+        {
+          "nubian": "X. mukóttέgεǧ˘ǧānéttāgó?",
+          "english": "at what price did you buy (it, them)?"
+        }
+      ],
+      "etymology": "[RSN, §115; cp. ON. oto, otou id. GNT s.v.]",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 182
+    },
+    {
+      "headword": "õwwín-d(ı)˘",
+      "headword_simple": "owwin-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2737a"
+      ],
+      "english": [
+        "appertaining to two",
+        "of two",
+        "two's"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "Y. rijal˘õw˘ge at two dollars.",
+          "english": "at two dollars."
+        },
+        {
+          "nubian": "gātır˘sā˘õwwı˘ the train's at 2 o'clock.",
+          "english": "the train's at 2 o'clock."
+        }
+      ],
+      "arabic_translation": "ثنائي / خاص بالاثنين",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwinčín-d(ı)˘",
+      "headword_simple": "owwinchin-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2737b"
+      ],
+      "english": [
+        "appertaining to two",
+        "of two",
+        "two's"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õww-ínt(ı)˘",
+      "headword_simple": "oww-int(i)",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2740"
+      ],
+      "english": [
+        "second"
+      ],
+      "arabic_translation": "ثانٍ",
+      "categories": [
+        "ordinals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwintín-d(ı)˘",
+      "headword_simple": "owwintin-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2743"
+      ],
+      "english": [
+        "appertaining to the second"
+      ],
+      "categories": [
+        "ordinals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "ongắr˘",
+      "headword_simple": "ongar",
+      "pos": "num.",
+      "grammar_refs": [
+        "§§2758, 5261-7"
+      ],
+      "english": [
+        "the two",
+        "both"
+      ],
+      "object_form": "-ắrk(ı)˘, -kı˘",
+      "usage_examples": [
+        {
+          "nubian": "ongắr˘wérun.",
+          "english": "they're both the same."
+        },
+        {
+          "nubian": "sắb˘ongắr˘tágon and sắb˘ongắr˘tágoran",
+          "english": "both cats came (have come)."
+        },
+        {
+          "nubian": "tínn˘ongắr˘nókkon, tínn˘ongắr˘nókkoran, tır˘ongắr˘nókkon and tır˘ongắr˘nókkoran",
+          "english": "both of them went (have gone)."
+        },
+        {
+          "nubian": "er˘ǧawắb˘ongắrkı˘sókkegoná?",
+          "english": "did you take (have you taken) both letters?"
+        },
+        {
+          "nubian": "ǧawắb˘ongắr˘er˘ấıgı˘dénsıng˘eǧǧu-sandūgırundūrkori",
+          "english": "both of the letters you gave me I took (have taken) along and put into the box. (§5605)"
+        },
+        {
+          "nubian": "ấıg˘ánn˘ulug˘óddın",
+          "english": "my ear hurts (ears hurt §4696a) me."
+        },
+        {
+          "nubian": "ongắró?",
+          "english": "both?"
+        },
+        {
+          "nubian": "ongắrré?",
+          "english": "both?"
+        },
+        {
+          "nubian": "er˘ter˘ongắrkı˘nálkona?, er˘tır˘ongắrkı˘nálkona? and er˘tínn˘ongắrkı˘nálkona?",
+          "english": "did you see (have you seen) them both?"
+        }
+      ],
+      "etymology": "[< *oungắr < *owungắr (RNW s.v.) < õwwin- of two + -g obj. suff. + -ắr *seizure, so *comprehension of the two §2218]",
+      "arabic_translation": "كلاهما",
+      "categories": [
+        "numbers",
+        "pronouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwı-kır-ı",
+      "headword_simple": "owwi-kir-i",
+      "pos": "num. adj.",
+      "grammar_refs": [
+        "§§2539, 2540d"
+      ],
+      "english": [
+        "about two",
+        "one or two",
+        "two or three"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õww-an-",
+      "headword_simple": "oww-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2760"
+      ],
+      "english": [
+        "become two",
+        "become double"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwam-bū-",
+      "headword_simple": "owwam-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§2761"
+      ],
+      "english": [
+        "be in a state or condition of becoming two"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwıg-ır",
+      "headword_simple": "owwig-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§2759"
+      ],
+      "english": [
+        "make into two"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwıgı-árbır",
+      "headword_simple": "owwigi-arbir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4141"
+      ],
+      "english": [
+        "fold in two"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwıgı-bắg",
+      "headword_simple": "owwigi-bag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "divide into two"
+      ],
+      "verb_forms": {
+        "imperative": "õwwıgırbắk!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwıgı-bagítte",
+      "headword_simple": "owwigi-bagitte",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "divide into two"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwıgı-gág",
+      "headword_simple": "owwigi-gag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "split in two"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwıgı-gásıg",
+      "headword_simple": "owwigi-gasig",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "split in two"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwıgı-gúšš(ı)",
+      "headword_simple": "owwigi-gusshi(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "break in two"
+      ],
+      "verb_forms": {
+        "imperative": "õwwıgırgúššı!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwıgı-mér",
+      "headword_simple": "owwigi-mer",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "cut in two"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwıgı-órıǧ",
+      "headword_simple": "owwigi-orig",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "tear in two"
+      ],
+      "verb_forms": {
+        "imperative": "õwwıgırórič!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwıgı-órr(ı)",
+      "headword_simple": "owwigi-orr(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "tear in two"
+      ],
+      "verb_forms": {
+        "imperative": "õwwıgırórrı!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "õwwıgı-tómb(ı)",
+      "headword_simple": "owwigi-tomb(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "break in two"
+      ],
+      "verb_forms": {
+        "imperative": "õwwıgırtómbi!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    },
+    {
+      "headword": "ốzbū-",
+      "headword_simple": "ozbu-",
+      "pos": "s.v.",
+      "english": [
+        "be in a discharged state"
+      ],
+      "arabic_translation": "أن يكون في حالة تسريح",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 182
+    }
+  ]
+}

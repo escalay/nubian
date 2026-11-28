@@ -1,0 +1,695 @@
+{
+  "book_page_number": 113,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kúrfā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kúrfā"
+        },
+        {
+          "dialect": "D",
+          "form": "dim-kúrfā"
+        }
+      ],
+      "english": [
+        "upper room",
+        "tower"
+      ],
+      "variant_forms": [
+        "dim-kúrfā",
+        "dib-n kúrfā"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ǵurfā",
+          "meaning": "upper room"
+        }
+      ],
+      "arabic_translation": "غرفة علوية",
+      "arabic_script": "غرفة",
+      "ipa": "/ˈkur.faː/",
+      "simple_roman": "kurfa",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kúrfā-la tōk-ir. = I entered the upper room."
+    },
+    {
+      "headword": "kurk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "корк"
+        }
+      ],
+      "english": [
+        "think"
+      ],
+      "arabic_translation": "فكر",
+      "arabic_script": "يفكر",
+      "ipa": "/kurk/",
+      "simple_roman": "kurk",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "kurk-ir. = Think."
+    },
+    {
+      "headword": "kurkēd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kurkēd"
+        },
+        {
+          "dialect": "D",
+          "form": "kurred"
+        }
+      ],
+      "english": [
+        "youth",
+        "young man"
+      ],
+      "arabic_translation": "شاب",
+      "arabic_script": "شاب",
+      "ipa": "/kurˈkeːd/",
+      "simple_roman": "kurkeed",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "koro",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kurkēd tar-ir. = A young man came."
+    },
+    {
+      "headword": "kurki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kurki"
+        }
+      ],
+      "english": [
+        "skin",
+        "sheepskin that covers the camel-saddle"
+      ],
+      "arabic_translation": "جلد أو غطاء سرج",
+      "arabic_script": "جلد",
+      "ipa": "/ˈkur.ki/",
+      "simple_roman": "kurki",
+      "categories": [
+        "animal",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "root": "kur + kid",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kurki-ga dam-ir. = Take the sheepskin."
+    },
+    {
+      "headword": "kurko",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "kurko"
+        }
+      ],
+      "english": [
+        "thumb"
+      ],
+      "arabic_translation": "إبهام",
+      "arabic_script": "إبهام",
+      "ipa": "/ˈkur.ko/",
+      "simple_roman": "kurko",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kurko-ga dēr-ir. = Look at the thumb."
+    },
+    {
+      "headword": "kúrmē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kúrmē"
+        },
+        {
+          "dialect": "M",
+          "form": "kúrm-ē"
+        }
+      ],
+      "english": [
+        "willow",
+        "Cadaba glandulosa"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kurme",
+          "meaning": "willow"
+        }
+      ],
+      "arabic_translation": "صفصاف",
+      "arabic_script": "صفصاف",
+      "ipa": "/ˈkur.meː/",
+      "simple_roman": "kurmee",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kúrmē nōg-ir. = A willow tree is growing."
+    },
+    {
+      "headword": "kurō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kurō"
+        }
+      ],
+      "english": [
+        "breast-bone"
+      ],
+      "arabic_translation": "عظم الصدر",
+      "arabic_script": "عظم القص",
+      "ipa": "/kuˈroː/",
+      "simple_roman": "kuroo",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kúrr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kúrr"
+        },
+        {
+          "dialect": "M",
+          "form": "kor"
+        }
+      ],
+      "english": [
+        "fasten",
+        "bind together"
+      ],
+      "arabic_translation": "ربط",
+      "arabic_script": "يربط",
+      "ipa": "/kurː/",
+      "simple_roman": "kurr",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kúrr-ir-on. = Bind them together."
+    },
+    {
+      "headword": "kurri",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kurri"
+        }
+      ],
+      "english": [
+        "bent",
+        "curved"
+      ],
+      "arabic_translation": "منحنٍ",
+      "arabic_script": "منحنٍ",
+      "ipa": "/ˈkur.ri/",
+      "simple_roman": "kurri",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kurri ā-re. = It is bent."
+    },
+    {
+      "headword": "kurs-el",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kurs-el"
+        },
+        {
+          "dialect": "KD",
+          "form": "kúrus"
+        }
+      ],
+      "english": [
+        "old"
+      ],
+      "usage_examples": [
+        "kursel-ī-na gelidad = tradition"
+      ],
+      "arabic_translation": "قديم",
+      "arabic_script": "قديم",
+      "ipa": "/ˈkur.sel/",
+      "simple_roman": "kurs-el",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in nōg kurs-el ā-re. = This house is old."
+    },
+    {
+      "headword": "kuršān",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kuršān"
+        }
+      ],
+      "english": [
+        "lying",
+        "false"
+      ],
+      "arabic_translation": "كاذب",
+      "arabic_script": "كاذب",
+      "ipa": "/kurˈʃaːn/",
+      "simple_roman": "kurshaan",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kúrtē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kúrtē"
+        },
+        {
+          "dialect": "M",
+          "form": "kúrt-ē"
+        }
+      ],
+      "english": [
+        "plant of Cyperus species"
+      ],
+      "arabic_translation": "نبات السعد",
+      "arabic_script": "سعد",
+      "ipa": "/ˈkur.teː/",
+      "simple_roman": "kurtee",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kúrti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kúrti"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kuti"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kuttū"
+        }
+      ],
+      "english": [
+        "angle",
+        "corner",
+        "knee",
+        "elbow"
+      ],
+      "variant_forms": [
+        "kúrti-n kōs",
+        "kúrti-kūma"
+      ],
+      "arabic_translation": "ركبة أو زاوية",
+      "arabic_script": "ركبة",
+      "ipa": "/ˈkur.ti/",
+      "simple_roman": "kurti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "kor",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kúrti-ga dāf-ir. = Fold the knee."
+    },
+    {
+      "headword": "kúru",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kúru"
+        },
+        {
+          "dialect": "KD",
+          "form": "kurru"
+        }
+      ],
+      "english": [
+        "palm-dove"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kure",
+          "meaning": "dove (Dinka)"
+        }
+      ],
+      "arabic_translation": "يمامة",
+      "arabic_script": "يمامة",
+      "ipa": "/ˈku.ru/",
+      "simple_roman": "kuru",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kúru fann-ir. = The dove flew."
+    },
+    {
+      "headword": "kúrub",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kúrub"
+        }
+      ],
+      "english": [
+        "clay from which pots are made"
+      ],
+      "arabic_translation": "طين الفخار",
+      "arabic_script": "صلصال",
+      "ipa": "/ˈku.rub/",
+      "simple_roman": "kurub",
+      "categories": [
+        "nature",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kúrub-ga dam-ir bū-ki nabb-ir. = Get clay to make a pot."
+    },
+    {
+      "headword": "kurūka",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kurūka"
+        }
+      ],
+      "english": [
+        "crane"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kurky",
+          "meaning": "crane"
+        }
+      ],
+      "arabic_translation": "طائر الكركي",
+      "arabic_script": "كركي",
+      "ipa": "/kuˈruː.ka/",
+      "simple_roman": "kuruuka",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kurunkurme",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kurunkurme"
+        },
+        {
+          "dialect": "M",
+          "form": "kurumkurm-ē"
+        }
+      ],
+      "english": [
+        "Acacia Albida"
+      ],
+      "arabic_translation": "شجر الحراز",
+      "arabic_script": "حراز",
+      "ipa": "/ku.runˈkur.me/",
+      "simple_roman": "kurunkurmee",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "root": "kúrmē",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuruñi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kuruñi"
+        },
+        {
+          "dialect": "DM",
+          "form": "kuruñ-ād"
+        }
+      ],
+      "english": [
+        "rainy season"
+      ],
+      "arabic_translation": "فصل الأمطار",
+      "arabic_script": "خريف",
+      "ipa": "/kuˈru.ɲi/",
+      "simple_roman": "kurunyi",
+      "categories": [
+        "weather",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kuruñi-la aman ánd-ir. = Much water in the rainy season."
+    },
+    {
+      "headword": "kúruñ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kúruñ"
+        },
+        {
+          "dialect": "K",
+          "form": "kúruy"
+        }
+      ],
+      "english": [
+        "hump",
+        "camel's hump"
+      ],
+      "variant_forms": [
+        "kúruñ-kōl"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kurus",
+          "meaning": "hump (Somali)"
+        }
+      ],
+      "arabic_translation": "سنام الجمل",
+      "arabic_script": "سنام",
+      "ipa": "/ˈku.ruɲ/",
+      "simple_roman": "kuruny",
+      "categories": [
+        "animal",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kúrus",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kúrus"
+        }
+      ],
+      "english": [
+        "old"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "jarsā",
+          "meaning": "old (Galla)"
+        }
+      ],
+      "arabic_translation": "عجوز أو قديم",
+      "arabic_script": "قديم",
+      "ipa": "/ˈku.rus/",
+      "simple_roman": "kurus",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuruši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kuruši"
+        },
+        {
+          "dialect": "K",
+          "form": "korōša"
+        },
+        {
+          "dialect": "D",
+          "form": "kúruš"
+        }
+      ],
+      "english": [
+        "a sort of date"
+      ],
+      "arabic_translation": "نوع من البلح",
+      "arabic_script": "بلح",
+      "ipa": "/kuˈru.ʃi/",
+      "simple_roman": "kurushi",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kŭrw",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kŭrw"
+        }
+      ],
+      "english": [
+        "buttermilk"
+      ],
+      "usage_examples": [
+        "in su kú rwa-fī = buttermilk"
+      ],
+      "arabic_translation": "لبن الخل",
+      "arabic_script": "مخيض",
+      "ipa": "/kurw/",
+      "simple_roman": "kurw",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kus",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kus"
+        }
+      ],
+      "english": [
+        "go away",
+        "depart"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kuš",
+          "meaning": "remove (Bedauye)"
+        }
+      ],
+      "arabic_translation": "ذهب / رحل",
+      "arabic_script": "اذهب",
+      "ipa": "/kus/",
+      "simple_roman": "kus",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kus-ir! = Go away!"
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 113. Included dialectal variants for kurti (knee) and kuruñi (rainy season). Noted several plant species identified by scientific names. IPA provided based on Murray's system."
+}

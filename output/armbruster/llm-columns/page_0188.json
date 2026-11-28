@@ -1,0 +1,928 @@
+{
+  "page_number": 188,
+  "total_entries": 45,
+  "entries": [
+    {
+      "headword": "safarέ",
+      "headword_simple": "safare",
+      "pos": "v.i.",
+      "english": [
+        "travel"
+      ],
+      "verb_forms": {
+        "present": "âĭ˘safarέri˘, er˘safarέn˘ (-rέn˘, -rέn˘, -rέn˘ )/ (-rế˘, -rế˘, -rế˘ ) [Note: the text shows circumflex on i in âĭ and potentially on final vowels in pres. forms as well, treating as -rế etc.]^ind. pres. âĭ˘safarέri˘, er˘safarέn˘ (-rế˘, -rế˘, -rế˘ ) / perf. âĭ˘safarέgori˘ (N. -έko-, -έho-). ^Note: The scan has circumflexes/breves above specific vowels which are complex to render exactly, but I will capture the primary stems."
+      },
+      "arabic_translation": "سفر",
+      "arabic_script": "سَفَر",
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "safarἕrar˘",
+      "headword_simple": "safarerar",
+      "pos": "n.",
+      "english": [
+        "travelling"
+      ],
+      "verb_forms": {
+        "participle": "safarἕríd"
+      },
+      "usage_examples": [],
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "safarέ-bŭ-",
+      "headword_simple": "safare-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state or condition of travelling",
+        "be on a journey"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "saffirέ",
+      "headword_simple": "saffire",
+      "pos": "v.i.",
+      "english": [
+        "whistle (with instrument)",
+        "sound a whistle"
+      ],
+      "verb_forms": {
+        "present": "âĭ˘saffirέri˘, er˘saffirέn˘ (-rế˘, -rế˘, -rế˘ )/ perf. âĭ˘saffirέgori˘ (N. -έko-, -έho-). ^imperat. saffirέ!"
+      },
+      "arabic_translation": "صَفَّارَة - صَفَّرَ",
+      "arabic_script": "صَفَّر",
+      "categories": [
+        "actions",
+        "sounds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "saffirἕrar˘",
+      "headword_simple": "saffirerar",
+      "pos": "n.",
+      "english": [
+        "whistling"
+      ],
+      "verb_forms": {
+        "participle": "saffirἕríd"
+      },
+      "usage_examples": [],
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "saffirέr-an",
+      "headword_simple": "saffirer-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to whistle",
+        "let whistle"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "reískı˘saffirέran˘",
+          "english": "let the steersman sound the whistle"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "saffirἕr-εg-ăg-",
+      "headword_simple": "saffirer-eg-ag-",
+      "pos": "v.i.",
+      "english": [
+        "be about to whistle"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "saffirἕrεd-ăg-",
+      "headword_simple": "saffirered-ag-",
+      "pos": "v.i.",
+      "english": [
+        "be in the situation of having whistled"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bābūr˘saffirέrεdăgın˘",
+          "english": "the steamer (train) has whistled"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "ságar˘",
+      "headword_simple": "sagar",
+      "pos": "n.",
+      "english": [
+        "rust"
+      ],
+      "verb_forms": {
+        "imperative": "şågår˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "şágår id. [etymology ref]",
+          "english": "id. (same definition)"
+        }
+      ],
+      "arabic_translation": "صدأ",
+      "arabic_script": "صَقَر",
+      "categories": [
+        "materials"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "saggirέ",
+      "headword_simple": "saggire",
+      "pos": "v.i.",
+      "english": [
+        "rust"
+      ],
+      "verb_forms": {
+        "present": "ter˘saggirέn˘ (-rế˘, -rế˘, -rế˘ )/ perf. ter˘saggirέgon˘ (-έgõ˘, -έgó˘, N. -έkon˘, -έkõ˘, -έkó˘, -έhon˘, -έhõ˘, -έhó˘)."
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "saggirέ-bŭ-",
+      "headword_simple": "saggire-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a rusty state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kándı˘saggirέbun˘",
+          "english": "the knife is rusty"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "saggirέg-ır",
+      "headword_simple": "saggireg-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to rust",
+        "render rusty",
+        "rust"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šártıs˘saggirέgırın˘",
+          "english": "it rusts the iron"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "ságıf",
+      "headword_simple": "sagif",
+      "pos": "n.",
+      "english": [
+        "roof"
+      ],
+      "verb_forms": {
+        "participle": "ságıfk(ı)˘, -ki˘ (obj.)"
+      },
+      "usage_examples": [],
+      "arabic_translation": "سقف",
+      "arabic_script": "سَقْف",
+      "categories": [
+        "architecture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "sagírt(ı)",
+      "headword_simple": "sagirti",
+      "pos": "n.",
+      "english": [
+        "short drawers (barely reaching the knee)",
+        "shorts"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tórbar˘tés˘sagírtıd˘degεdágın˘",
+          "english": "the (agricultural) labourer has put on his shorts"
+        }
+      ],
+      "arabic_script": "صَغِير",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "sahắb",
+      "headword_simple": "sahab",
+      "pos": "n.",
+      "english": [
+        "cloud"
+      ],
+      "arabic_translation": "سحاب",
+      "arabic_script": "سَحَاب",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 188
+    },
+    {
+      "headword": "sahába˘",
+      "headword_simple": "sahaba",
+      "pos": "n.",
+      "english": [
+        "Sahaba (on map)",
+        "a village on the left bank of the Nile, about 16 miles above Urdi"
+      ],
+      "verb_forms": {
+        "present": "sahábag˘, sahábág˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "geography",
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sáhan˘",
+      "headword_simple": "sahan",
+      "pos": "n.",
+      "english": [
+        "plate",
+        "dish",
+        "small basin"
+      ],
+      "verb_forms": {
+        "present": "saháng(ı)˘, -gi"
+      },
+      "categories": [
+        "household items"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sắı... ?",
+      "headword_simple": "sai",
+      "english": [
+        "which?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sắıg˘ettágoran?",
+          "english": "which did they bring (have they brought)?"
+        },
+        {
+          "nubian": "káčkı",
+          "english": "the horse."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "interrogative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "saḯd",
+      "headword_simple": "said",
+      "pos": "n.",
+      "english": [
+        "Sa'īd (man's name)"
+      ],
+      "verb_forms": {
+        "present": "-ídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘"
+      },
+      "etymology": "[ < سعيد Felix]",
+      "categories": [
+        "names"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "saïn-d(ı)˘",
+      "headword_simple": "sain-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to Sa'ïd",
+        "Sa'ïd's"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sắike... ?",
+      "headword_simple": "saike",
+      "english": [
+        "in which manner?",
+        "how?",
+        "in which position?",
+        "in which direction?"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "grammar",
+        "interrogative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sằir... ?",
+      "headword_simple": "sair",
+      "english": [
+        "where?",
+        "whither?"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "grammar",
+        "interrogative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sằiré?",
+      "headword_simple": "saire",
+      "english": [
+        "where is?",
+        "where are?"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "grammar",
+        "interrogative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sắıg˘",
+      "headword_simple": "saig",
+      "pos": "n.",
+      "english": [
+        "goldsmith"
+      ],
+      "usage_examples": [],
+      "etymology": "[ < صائغ id.]",
+      "categories": [
+        "professions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sǎ́ım˘",
+      "headword_simple": "saim",
+      "pos": "adj.",
+      "english": [
+        "fasting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âı˘sǎ́ım˘érı",
+          "english": "I am fasting"
+        },
+        {
+          "nubian": "ter˘sǎ́ımun",
+          "english": "(s)he is fasting"
+        },
+        {
+          "nubian": "ar˘sǎ́ım˘éru",
+          "english": "we are fasting"
+        },
+        {
+          "nubian": "tır˘sǎ́ım˘erán",
+          "english": "they are fasting"
+        },
+        {
+          "nubian": "ín˘óggı˘sǎ́ımín",
+          "english": "these men are fasting"
+        }
+      ],
+      "etymology": "[ < صائم id.]",
+      "categories": [
+        "religion",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sáis˘",
+      "headword_simple": "sais",
+      "pos": "n.",
+      "english": [
+        "groom"
+      ],
+      "usage_examples": [],
+      "etymology": "[ < سائس id.]",
+      "categories": [
+        "professions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sắjıg˘",
+      "headword_simple": "sajig",
+      "pos": "n.",
+      "english": [
+        "goldsmith"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "professions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sakíbɛ˘",
+      "headword_simple": "sakibe",
+      "pos": "n.",
+      "english": [
+        "sack"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "household items"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sákın˘",
+      "headword_simple": "sakin",
+      "pos": "n.",
+      "english": [
+        "resident"
+      ],
+      "usage_examples": [],
+      "etymology": "[ < ساكن id.]",
+      "categories": [
+        "people"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "†sắla˘",
+      "headword_simple": "sala",
+      "pos": "n.",
+      "english": [
+        "reception-room",
+        "parlour"
+      ],
+      "usage_examples": [],
+      "etymology": "[ < صالة < It. sala id.]",
+      "categories": [
+        "architecture",
+        "home"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "sálag˘",
+      "headword_simple": "salag",
+      "pos": "n.",
+      "english": [
+        "Salagi (on map)",
+        "a village on the left bank of the Nile, about five miles above Hándag"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sálagır˘",
+          "english": "at (to) S."
+        },
+        {
+          "nubian": "sálagır",
+          "english": "(s)he (it) is (they are) at S."
+        }
+      ],
+      "categories": [
+        "geography",
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "salám˘",
+      "headword_simple": "salam",
+      "pos": "n.",
+      "english": [
+        "greeting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âîgı˘salámgı˘déŋkoran",
+          "english": "they greeted me"
+        }
+      ],
+      "etymology": "[ < سلام id.]",
+      "categories": [
+        "social",
+        "basics"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 188
+    },
+    {
+      "headword": "salām-aw-wé-děn",
+      "headword_simple": "salam-aw-we-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3909"
+      ],
+      "english": [
+        "address (the speaker) by saying 'peace!'",
+        "greet (the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "salāmawwédɛŋkó˘",
+          "english": "(s)he greeted me."
+        }
+      ],
+      "arabic_translation": "يسلم علي",
+      "categories": [
+        "social interaction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "salām-aw-wé-tīr",
+      "headword_simple": "salam-aw-we-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3909"
+      ],
+      "english": [
+        "greet (other than the speaker)"
+      ],
+      "arabic_translation": "يسلّم على آخر",
+      "categories": [
+        "social interaction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "sǎlé!",
+      "headword_simple": "sale",
+      "pos": "interj.",
+      "english": [
+        "used (sung) by sailors when hauling",
+        "yoho!"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. (hauling) sǎlé!",
+          "english": "yoho!"
+        },
+        {
+          "nubian": "YY., ZZ. (hauling with X.) jálla!",
+          "english": "Let's go!"
+        }
+      ],
+      "etymology": "[< صلوا عليه bless Him! (sc. the Prophet)]",
+      "categories": [
+        "nautical"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "sálɛh",
+      "headword_simple": "saleh",
+      "pos": "n.",
+      "english": [
+        "Salih, a man's name"
+      ],
+      "object_form": "sālɛ́hk(ı)˘, -ki˘",
+      "verb_forms": {
+        "present": "āı˘sallérı˘"
+      },
+      "usage_examples": [],
+      "etymology": "[< صالح, صلح Probus]",
+      "categories": [
+        "names"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "sálɛhn-d(ı)˘",
+      "headword_simple": "salehn-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "Salih's"
+      ],
+      "categories": [
+        "names"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "sálım",
+      "headword_simple": "salim",
+      "english": [
+        "Salim (see sālum˘)"
+      ],
+      "categories": [
+        "names"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "sǎllɛ",
+      "headword_simple": "salle",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696 b"
+      ],
+      "english": [
+        "Acacia seyal"
+      ],
+      "object_form": "-lɛg˘",
+      "plural_form": "-lɛnč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[cp. طلح id., سيال A. spirocarpa]",
+      "categories": [
+        "botany",
+        "trees"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "sǎllén-d(ı)˘",
+      "headword_simple": "sallen-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to A. seyal"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "sallé",
+      "headword_simple": "salle",
+      "pos": "v.i.",
+      "english": [
+        "pray (especially aloud, according to Muslim ritual)",
+        "chant (e.g. at work)"
+      ],
+      "verb_forms": {
+        "present": "āı˘sallérı˘"
+      },
+      "etymology": "[< imperat. or imperf. stem of صلى id. + -é § 3642]",
+      "categories": [
+        "religion",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "sǎll(ı)˘",
+      "headword_simple": "salli",
+      "pos": "n.",
+      "english": [
+        "Sali (village on the left bank of the Nile, below Handag)"
+      ],
+      "object_form": "-lıg˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "sállır (s.v. -rı˘)",
+          "english": "at (to) Salli"
+        },
+        {
+          "nubian": "sállır˘ (§ 8007)",
+          "english": "(s)he (it) is (they are) at Salli"
+        }
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "sālum",
+      "headword_simple": "salum",
+      "pos": "n.",
+      "english": [
+        "Salim, a man's name"
+      ],
+      "object_form": "sālúmg(ı)˘, -gi˘",
+      "etymology": "[< سالم sound § 1342]",
+      "categories": [
+        "names"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "sám˘",
+      "headword_simple": "sam",
+      "pos": "n.",
+      "english": [
+        "construct genitive of sáb˘ (cat)"
+      ],
+      "categories": [
+        "animals",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 188
+    },
+    {
+      "headword": "sām",
+      "headword_simple": "sam",
+      "pos": "v.i.",
+      "english": [
+        "become intoxicated",
+        "get drunk"
+      ],
+      "verb_forms": {
+        "present": "āı˘sámri˘, er˘sámınn˘ (-mǐ˘, -mí˘)"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 188
+    }
+  ]
+}

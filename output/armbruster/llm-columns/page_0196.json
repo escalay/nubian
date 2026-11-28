@@ -1,0 +1,879 @@
+{
+  "page_number": 196,
+  "total_entries": 31,
+  "entries": [
+    {
+      "headword": "sókke",
+      "headword_simple": "sokke",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§687",
+        "§534",
+        "§1743",
+        "§5838d",
+        "§5364"
+      ],
+      "english": [
+        "take up",
+        "take away",
+        "hoist",
+        "remove",
+        "hold",
+        "contain",
+        "recite"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "aî˘ı́ng˘ı˘dólli; ér˘wéd˘dólkı˘mángı˘sókken",
+          "english": "I want this; if you want one take that yonder."
+        },
+        {
+          "nubian": "er˘bústan˘íllår˘ğawápkı˘sókke˘goná?",
+          "english": "did you take (have you taken) the letter for the post?"
+        },
+        {
+          "nubian": "én˘gawápkı˘sókke˘goná? índo˘búğô",
+          "english": "did you take (have you taken) your letter? it was (lying) here."
+        },
+        {
+          "nubian": "bērākkı˘sókke",
+          "english": "hoist the flag; remove the flag."
+        },
+        {
+          "nubian": "tókkon˘ı́ng˘índotōn˘sókkemen",
+          "english": "don't take this away from here."
+        },
+        {
+          "nubian": "sandúğ˘dıgrfğır˘dúlun, ogíččı˘sókken",
+          "english": "the box is very large, it holds a man."
+        },
+        {
+          "nubian": "kúb˘érdeb˘ımlğı˘sókken",
+          "english": "the boat holds 100 ardebbs."
+        },
+        {
+          "nubian": "ánn˘úbur˘érdeb˘goríččı˘sókken",
+          "english": "my (our) grain-cache holds six arādib."
+        },
+        {
+          "nubian": "fātáhkı˘sókke˘goran",
+          "english": "they (have) recited the fatiha."
+        }
+      ],
+      "etymology": "[أردب] [شالوا الفاتحة]",
+      "arabic_translation": "أخذ، رفع، وسع، احتمل، قرأ (الفاتحة)",
+      "ipa": "/ˈsɔkːɛ/",
+      "categories": [
+        "verbs",
+        "actions",
+        "measurements"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 196
+    },
+    {
+      "headword": "*sókkar",
+      "headword_simple": "sokkar",
+      "english": [
+        "reported not said"
+      ],
+      "categories": [
+        "archaic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 196
+    },
+    {
+      "headword": "sókkerar",
+      "headword_simple": "sokkerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2210",
+        "§§2256ff.",
+        "2263"
+      ],
+      "english": [
+        "taking up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúm˘sokkèrí d˘mıŋkóttērré?",
+          "english": "what is the capacity of the boat?"
+        }
+      ],
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 196
+    },
+    {
+      "headword": "sókker-an",
+      "headword_simple": "sokker-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to take up",
+        "let take up"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 196
+    },
+    {
+      "headword": "sokk-árk(1)",
+      "headword_simple": "sokk-ark",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747e'",
+        "§678",
+        "§5586"
+      ],
+      "english": [
+        "throw after taking up",
+        "pick up and throw"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúlus˘sokkárkıgō",
+          "english": "(s)he (has) picked up a stone and threw (has thrown) it."
+        },
+        {
+          "nubian": "ár˘mám˘málles˘sokkururárkıgoru",
+          "english": "we took all that (other) and threw it into the river."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "compound verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 196
+    },
+    {
+      "headword": "sokk-ark-úndur",
+      "headword_simple": "sokk-ark-undur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4198",
+        "§5605",
+        "§5369b"
+      ],
+      "english": [
+        "throw in(to) after taking up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "aî˘kúlus˘sokkarıkkururundúddi",
+          "english": "I'll take up (away) the (a) stone and throw it into the river."
+        },
+        {
+          "nubian": "kúlus˘sokkururarıkkundúrkori",
+          "english": "I took up (away) the (a) stone and threw it into the river."
+        },
+        {
+          "nubian": "ár˘ıngı˘sokkururbarıkkundúddu",
+          "english": "we shall take this away and throw it into the river."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "compound verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεr-εg-áğ-",
+      "headword_simple": "sokker-eg-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to take up"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεr-ε-dól-",
+      "headword_simple": "sokker-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§§4016-17",
+        "4022",
+        "4027"
+      ],
+      "english": [
+        "be about to take up"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεr-ε-ğú-bŭ-",
+      "headword_simple": "sokker-e-gu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way to take up"
+      ],
+      "categories": [
+        "verbs",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεr˘ε˘mā-",
+      "headword_simple": "sokkerema-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4016-17",
+        "4036",
+        "4041"
+      ],
+      "english": [
+        "become unable to take up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ar˘kúlu˘dū́lgı˘sokkεrεmā́guru",
+          "english": "we couldn't lift the large stone(s)"
+        }
+      ],
+      "arabic_translation": "عجز عن الرفع",
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεr˘ε˘nóg",
+      "headword_simple": "sokkerenog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4048 ff."
+      ],
+      "english": [
+        "go to take up"
+      ],
+      "arabic_translation": "يذهب ليأخذ",
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεr˘ε˘nóg˘bū-",
+      "headword_simple": "sokkerenogbu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 546",
+        "§ 4058"
+      ],
+      "english": [
+        "be on one's way to take up"
+      ],
+      "verb_forms": {
+        "present": "-nóggū-"
+      },
+      "arabic_translation": "في طريقه ليأخذ",
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεr˘ε˘tā́",
+      "headword_simple": "sokkeretaa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4060 ff."
+      ],
+      "english": [
+        "come to take up"
+      ],
+      "arabic_translation": "يأتي ليأخذ",
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεd˘ā́g-",
+      "headword_simple": "sokkedraag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3540",
+        "3877 ff."
+      ],
+      "english": [
+        "be in the situation of having taken up",
+        "be carrying"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éw˘wıččírkı˘tókkon˘íwmen",
+          "english": "don't forget your stick."
+        },
+        {
+          "nubian": "âı˘sokkεdā́grı",
+          "english": "I've taken it."
+        },
+        {
+          "nubian": "šántád˘dēn",
+          "english": "give me the valise."
+        },
+        {
+          "nubian": "âı˘sokkεdā́grıgá?",
+          "english": "the one I am carrying?, lit. the one I am in the situation of having taken up?"
+        },
+        {
+          "nubian": "âı˘sokkεdā́gsıgá?",
+          "english": "the one I was carrying?"
+        }
+      ],
+      "arabic_translation": "حامل",
+      "categories": [
+        "verbs",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεrεd˘ā́g-",
+      "headword_simple": "sokkeredraag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3540",
+        "3877 ff."
+      ],
+      "english": [
+        "be carrying"
+      ],
+      "verb_forms": {
+        "present": "= sokkεd˘ā́g-"
+      },
+      "usage_examples": [],
+      "arabic_translation": "يحمل",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεd˘árk(ı)",
+      "headword_simple": "sokkedarki",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4169 ff.",
+        "§§ 4176-78",
+        "§ 678"
+      ],
+      "english": [
+        "throw after taking up"
+      ],
+      "verb_forms": {
+        "present": "-kεggár- / -aríkk(ı)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kúlus˘sokkεdárkıgó",
+          "english": "(s)he took up and threw a stone."
+        },
+        {
+          "nubian": "kúlus˘sokkεggárkıgó",
+          "english": "(s)he has taken up and thrown a stone."
+        },
+        {
+          "nubian": "kúlug˘úrur˘sokkεdárkı",
+          "english": "pick up a stone and throw it into the river."
+        },
+        {
+          "nubian": "kúlus˘sokkεdururárkı",
+          "english": "pick up a stone and throw it into the river."
+        }
+      ],
+      "arabic_translation": "يلتقط ويرمي",
+      "categories": [
+        "verbs",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokkéd˘dā-",
+      "headword_simple": "sokkedda-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3990",
+        "§§ 3993-4"
+      ],
+      "english": [
+        "be going along having taken up",
+        "be carrying along"
+      ],
+      "verb_forms": {
+        "present": "-kεggı˘dā-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âı˘sokkεddā́rı",
+          "english": "I am carrying it along."
+        },
+        {
+          "nubian": "εr˘sokkéd˘dān",
+          "english": "you are carrying it along."
+        },
+        {
+          "nubian": "bεrrád˘šâındı˘tómbıbūn",
+          "english": "the teapot is broken."
+        },
+        {
+          "nubian": "ní˘sokkεddāsíngı˘nál",
+          "english": "see who was carrying it along."
+        }
+      ],
+      "arabic_translation": "يحمل أثتاء الذهاب",
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεn˘nóg",
+      "headword_simple": "sokkennog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4169 ff.",
+        "§§ 4176-8"
+      ],
+      "english": [
+        "go after taking up",
+        "go off with",
+        "carry off"
+      ],
+      "verb_forms": {
+        "present": "-kεggınóg"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ír˘nókkıru, wıččíŕ˘kómbos˘sokkεn˘nógwε",
+          "english": "when you (pl.) go, take a strong stick with you, lit. ...go taking a strong stick."
+        },
+        {
+          "nubian": "dúngıs˘sokkεnnókkó",
+          "english": "(s)he went off with the money."
+        }
+      ],
+      "arabic_translation": "يأخذ ويرحل، يحمل بعيداً",
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokkε˘sóg",
+      "headword_simple": "sokkesog",
+      "pos": "v.t.",
+      "english": [
+        "accompany after taking up"
+      ],
+      "usage_examples": [],
+      "arabic_translation": "يصطحب بعد الأخذ",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεs˘sóg",
+      "headword_simple": "sokkessog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4169 ff.",
+        "§§ 4176-78"
+      ],
+      "english": [
+        "accompany after taking up",
+        "accompany with"
+      ],
+      "verb_forms": {
+        "present": "-kεggısóg"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éw˘wıččírkı˘sokkεssók",
+          "english": "take your stick and accompany him (her, them); accompany him (her, them) with your stick."
+        }
+      ],
+      "arabic_translation": "يصطحب بـ",
+      "categories": [
+        "verbs",
+        "social"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεt˘tā́",
+      "headword_simple": "sokkettaa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4169 ff.",
+        "5723",
+        "§§ 4176-8"
+      ],
+      "english": [
+        "come after taking up",
+        "come carrying"
+      ],
+      "verb_forms": {
+        "present": "-kεggıtā́"
+      },
+      "arabic_translation": "يأتي حاملاً",
+      "categories": [
+        "verbs",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 196
+    },
+    {
+      "headword": "sokk-ettā́",
+      "headword_simple": "sokk-ettaa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3855",
+        "§5723"
+      ],
+      "english": [
+        "bring after taking up",
+        "bring in one's hand(s) or arm(s)"
+      ],
+      "verb_forms": {
+        "present": "sokkéttāwε!",
+        "imperative": "sokkéttā!"
+      },
+      "arabic_translation": "أحضر بعد الرفع",
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 196
+    },
+    {
+      "headword": "sokkε-ǧóm",
+      "headword_simple": "sokke-gom",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "strike after taking up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tén˘zummáras˘sokkεǧómkō",
+          "english": "he took up his pipe and played on it."
+        },
+        {
+          "nubian": "téw˘wıččírkı˘sokkεǧómkō",
+          "english": "taking up his stick he beat him (her, it, them §5083)."
+        }
+      ],
+      "arabic_translation": "ضرب بعد الرفع",
+      "categories": [
+        "verbs",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 196
+    },
+    {
+      "headword": "sókkε-kattı-",
+      "headword_simple": "sokke-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be taken up"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 196
+    },
+    {
+      "headword": "sokkέng-ır",
+      "headword_simple": "sokkeng-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688",
+        "§1819"
+      ],
+      "english": [
+        "cause to take up",
+        "allow to take up"
+      ],
+      "verb_forms": {
+        "present": "āī˘sokkéngıddi"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘álıg˘éssıs˘sokkεngırmen",
+          "english": "don't let (make) áli take the water away."
+        },
+        {
+          "nubian": "S. íngı˘turúkkı˘dókkon˘sokkεn-gırmen",
+          "english": "don't let the wind carry this (that) away."
+        },
+        {
+          "nubian": "āī˘tírgı˘šḗǰı-wēb˘bısokkεrangırímmunun",
+          "english": "I shall not let (anyone of §5456) them take anything away"
+        }
+      ],
+      "arabic_translation": "خلاه يرفع",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 196
+    },
+    {
+      "headword": "sokk-oǧos-tā́",
+      "headword_simple": "sokk-ogos-taa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§714",
+        "§4189",
+        "§4190"
+      ],
+      "english": [
+        "come (back) after picking up and removing",
+        "take up and carry away"
+      ],
+      "verb_forms": {
+        "imperative": "sokkoǧósta! (-ótta!), sokkoǧósgıta! (-ózgı-, -óggı-)"
+      },
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 196
+    },
+    {
+      "headword": "sókkos-an",
+      "headword_simple": "sokkos-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "§3905",
+        "§3900",
+        "§3901"
+      ],
+      "english": [
+        "tell to take up",
+        "let take up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sokkóswan!",
+          "english": "tell them to take it up"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 196
+    },
+    {
+      "headword": "sokk-ṓs",
+      "headword_simple": "sokk-oos",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "after taking up take out",
+        "take up and out"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 196
+    },
+    {
+      "headword": "sokkṓs-an",
+      "headword_simple": "sokkoos-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "§3905"
+      ],
+      "english": [
+        "tell to take up and out",
+        "let take up and out"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 196
+    },
+    {
+      "headword": "sokkos-nεdmέ",
+      "headword_simple": "sokkos-nedme",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§629",
+        "§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "regret after taking up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sokkonnεdmḗraŋ˘génun˘mugonnεdmḗran˘dógor",
+          "english": "to regret after taking is better than to regret after leaving behind"
+        }
+      ],
+      "etymology": "Arabic شيل انْدَم وَلَا تَخَلِّي تَنْدَم",
+      "arabic_translation": "شيل اندم ولا تخلي تندم",
+      "arabic_script": "شيل انْدَم وَلَا تَخَلِّي تَنْدَم",
+      "categories": [
+        "verbs",
+        "emotions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 196
+    },
+    {
+      "headword": "sokkεros-an",
+      "headword_simple": "sokkeros-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "§3905"
+      ],
+      "english": [
+        "tell to take up",
+        "let take up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sokkεróswan!",
+          "english": "tell them to take it up"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 196
+    }
+  ]
+}

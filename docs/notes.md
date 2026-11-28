@@ -48,5 +48,8 @@ last_verified: 2026-11-28 f69a18b
 - **`pipeline-llm/.gitignore` excludes `package-lock.json`**, so TypeScript installs aren't pinned.
   Tracking the lockfile would make LLM runs reproducible.
 - **Removed:** the leftover untracked folders `pipeline-api/schemas/` and `pipeline-api/tests/`.
-- **About 1.2 GB of local stage output has no backup.** See [structure.md](./structure.md).
+- **Done:** extraction output (JSON + OCR HTML, about 60 MB, 1,222 files) is tracked, so a fresh clone
+  can rebuild the corpus. `output/manifest.json` no longer records this machine's path.
+- **About 1.1 GB of page images (`*.png`) have no backup.** They can be re-rendered from the PDFs, which
+  also have no backup. See [structure.md](./structure.md).
 - **The blog drafts** (`blog-post.md`, `blog-post-personal.md`) are untracked on purpose.

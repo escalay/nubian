@@ -1,0 +1,716 @@
+{
+  "book_page_number": 21,
+  "letter_section": "b",
+  "entries": [
+    {
+      "headword": "basa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "basa"
+        }
+      ],
+      "english": [
+        "the Passover"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "bā'ūṣ",
+          "meaning": "Passover"
+        }
+      ],
+      "arabic_translation": "عيد الفصح",
+      "arabic_script": "عيد الفصح",
+      "ipa": "/ˈba.sa/",
+      "simple_roman": "basa",
+      "categories": [
+        "religion",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "basa dogur-ir. = The Passover is near."
+    },
+    {
+      "headword": "basīr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "basīr"
+        }
+      ],
+      "english": [
+        "carpenter"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bašorp",
+          "meaning": "saw"
+        },
+        {
+          "language": "Arabic",
+          "form": "minšār",
+          "meaning": "saw"
+        }
+      ],
+      "arabic_translation": "نجار",
+      "arabic_script": "نجار",
+      "ipa": "/baˈsiːr/",
+      "simple_roman": "basiir",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "basīr su-ga kor-ir. = The carpenter makes a chair."
+    },
+    {
+      "headword": "bäskál",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "bäskál"
+        }
+      ],
+      "english": [
+        "tweezers"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "máskal",
+          "meaning": "cross"
+        },
+        {
+          "language": "Nilotic",
+          "form": "maskal",
+          "meaning": "cross"
+        }
+      ],
+      "arabic_translation": "ملقط",
+      "arabic_script": "ملقط",
+      "ipa": "/bæsˈkal/",
+      "simple_roman": "baskal",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "bäskál-ga tē-r. = Give me the tweezers."
+    },
+    {
+      "headword": "bass",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bass"
+        }
+      ],
+      "english": [
+        "bubble forth"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "fasse",
+          "meaning": "pour out"
+        },
+        {
+          "language": "Hamitic",
+          "form": "bass",
+          "meaning": "pour out"
+        }
+      ],
+      "arabic_translation": "ينبع",
+      "arabic_script": "ينبع",
+      "ipa": "/bas/",
+      "simple_roman": "bass",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman kōn-lo bassi. = The water bubbles forth from the spring."
+    },
+    {
+      "headword": "bäss",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bäss"
+        }
+      ],
+      "english": [
+        "partly broken"
+      ],
+      "variant_forms": [
+        "bássi-būl"
+      ],
+      "arabic_translation": "مكسور جزئياً",
+      "arabic_script": "مكسور جزئياً",
+      "ipa": "/bæs/",
+      "simple_roman": "bass",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "e-ga bássi-būl. = The pot is partly broken."
+    },
+    {
+      "headword": "bássari",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bássari"
+        },
+        {
+          "dialect": "M",
+          "form": "fássir"
+        }
+      ],
+      "english": [
+        "fresh",
+        "tasteless",
+        "without salt"
+      ],
+      "arabic_translation": "طازج",
+      "arabic_script": "طازج",
+      "ipa": "/ˈbas.sa.ri/",
+      "simple_roman": "bassari",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kāle bássari-re. = The food is tasteless."
+    },
+    {
+      "headword": "bäsul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bäsul"
+        },
+        {
+          "dialect": "K",
+          "form": "basūr"
+        }
+      ],
+      "english": [
+        "camel-palanquin"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "basūr",
+          "meaning": "camel litter"
+        }
+      ],
+      "arabic_translation": "هودج",
+      "arabic_script": "هودج",
+      "ipa": "/bæˈsul/",
+      "simple_roman": "basul",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "bäsul kam-ir dō-r. = The palanquin is on the camel."
+    },
+    {
+      "headword": "baš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "baš"
+        },
+        {
+          "dialect": "K",
+          "form": "baj"
+        }
+      ],
+      "english": [
+        "be finished"
+      ],
+      "arabic_translation": "انتهى",
+      "arabic_script": "انتهي",
+      "ipa": "/baʃ/",
+      "simple_roman": "bash",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ta-ga baš-sum. = It is finished."
+    },
+    {
+      "headword": "baš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "baš"
+        }
+      ],
+      "english": [
+        "tear",
+        "break",
+        "wound"
+      ],
+      "variant_forms": [
+        "báš-ar",
+        "báš-ij"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "batši",
+          "meaning": "fight"
+        },
+        {
+          "language": "Hamitic",
+          "form": "bāš",
+          "meaning": "slaughter"
+        }
+      ],
+      "arabic_translation": "يمزق",
+      "arabic_script": "يمزق",
+      "ipa": "/baʃ/",
+      "simple_roman": "bash",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay u-ga báš-a. = I wound you."
+    },
+    {
+      "headword": "baš-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "baš-ē"
+        }
+      ],
+      "english": [
+        "bee-hive"
+      ],
+      "arabic_translation": "خلية نحل",
+      "arabic_script": "خلية نحل",
+      "ipa": "/baˈʃeː/",
+      "simple_roman": "bash-ee",
+      "categories": [
+        "animal",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "baš-ē kōn-ir. = The beehive is in the tree."
+    },
+    {
+      "headword": "bašōb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bašōb"
+        }
+      ],
+      "english": [
+        "fox"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ba'ášōb",
+          "meaning": "fox (Bedawir)"
+        },
+        {
+          "language": "Coptic",
+          "form": "bašoui",
+          "meaning": "fox"
+        }
+      ],
+      "arabic_translation": "ثعلب",
+      "arabic_script": "ثعلب",
+      "ipa": "/baˈʃoːb/",
+      "simple_roman": "bashoob",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "bašōb tō-r. = The fox ran."
+    },
+    {
+      "headword": "bät",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "bät"
+        }
+      ],
+      "english": [
+        "hoe up the ground for a new crop"
+      ],
+      "variant_forms": [
+        "bäti-bül"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "batt",
+          "meaning": "cut, lop"
+        }
+      ],
+      "arabic_translation": "يعزق",
+      "arabic_script": "يعزق",
+      "ipa": "/bæt/",
+      "simple_roman": "bat",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay guri-ga bäti. = I hoe the ground."
+    },
+    {
+      "headword": "bátti",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bátti"
+        }
+      ],
+      "english": [
+        "dance"
+      ],
+      "variant_forms": [
+        "bán-ti"
+      ],
+      "usage_examples": [
+        "for bán-ti"
+      ],
+      "arabic_translation": "رقصة",
+      "arabic_script": "رقصة",
+      "simple_roman": "batti",
+      "categories": [
+        "music",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "ban",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bau",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bau"
+        },
+        {
+          "dialect": "KM",
+          "form": "wau"
+        }
+      ],
+      "english": [
+        "swim",
+        "row"
+      ],
+      "arabic_translation": "يسبح",
+      "arabic_script": "يسبح",
+      "ipa": "/baʊ/",
+      "simple_roman": "bau",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay aman-ir baui. = I swim in the water."
+    },
+    {
+      "headword": "bē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bē"
+        },
+        {
+          "dialect": "M",
+          "form": "faw"
+        },
+        {
+          "dialect": "Mid",
+          "form": "per"
+        }
+      ],
+      "english": [
+        "kill"
+      ],
+      "variant_forms": [
+        "bē-ir",
+        "bē-r",
+        "jom-bē",
+        "júgur-bē"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bii",
+          "meaning": "destroy (Somali)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "par",
+          "meaning": "kill (Nandi)"
+        }
+      ],
+      "arabic_translation": "يقتل",
+      "arabic_script": "يقتل",
+      "ipa": "/beː/",
+      "simple_roman": "bee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ayi bē-ri. = I kill."
+    },
+    {
+      "headword": "bē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bē"
+        },
+        {
+          "dialect": "M",
+          "form": "mē"
+        }
+      ],
+      "english": [
+        "bleat"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "bēi",
+          "meaning": "goat (Zaghawa)"
+        }
+      ],
+      "arabic_translation": "ثغاء",
+      "arabic_script": "ثغاء",
+      "ipa": "/beː/",
+      "simple_roman": "bee",
+      "categories": [
+        "animal",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bebe",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bebe"
+        }
+      ],
+      "english": [
+        "spleen",
+        "liver"
+      ],
+      "variant_forms": [
+        "bebe gēli",
+        "bebe urūm-ē"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ber",
+          "meaning": "liver (Somali)"
+        }
+      ],
+      "arabic_translation": "كبد",
+      "arabic_script": "كبد",
+      "ipa": "/ˈbe.be/",
+      "simple_roman": "bebe",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bedā",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bedā"
+        }
+      ],
+      "english": [
+        "have intercourse with"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "biḍā'",
+          "meaning": "intercourse"
+        }
+      ],
+      "arabic_translation": "يجامع",
+      "arabic_script": "يجامع",
+      "ipa": "/beˈdaː/",
+      "simple_roman": "bedaa",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "bedañ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bedañ"
+        },
+        {
+          "dialect": "K",
+          "form": "bídā"
+        },
+        {
+          "dialect": "M",
+          "form": "fadañ"
+        }
+      ],
+      "english": [
+        "arrive",
+        "be present"
+      ],
+      "arabic_translation": "حضر",
+      "arabic_script": "حضر",
+      "ipa": "/beˈdaɲ/",
+      "simple_roman": "bedany",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ali bídā-sum. = Ali was there."
+    },
+    {
+      "headword": "beden",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "beden"
+        }
+      ],
+      "english": [
+        "sleeveless cloak"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "badla",
+          "meaning": "suit/cloak"
+        }
+      ],
+      "arabic_translation": "بدلة",
+      "arabic_script": "بدلة",
+      "ipa": "/beˈden/",
+      "simple_roman": "beden",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "bedd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bedd"
+        },
+        {
+          "dialect": "D",
+          "form": "ben-d"
+        }
+      ],
+      "english": [
+        "beg",
+        "pray",
+        "supplicate"
+      ],
+      "variant_forms": [
+        "bedd-ē",
+        "bédda",
+        "béddigli",
+        "beddiñäre"
+      ],
+      "arabic_translation": "يتوسل",
+      "arabic_script": "يتوسل",
+      "ipa": "/bed/",
+      "simple_roman": "bedd",
+      "categories": [
+        "action",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay u-ga beddi. = I pray to you."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 21. Standardized ä to a for simple_roman. Mapped dialect code KDM to Kenzi, Dongolawi, and Mahas forms. Added Arabic translations for pedagogical enrichment."
+}

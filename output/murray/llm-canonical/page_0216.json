@@ -1,0 +1,657 @@
+{
+  "book_page_number": 168,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "tomb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tomb"
+        },
+        {
+          "dialect": "K",
+          "form": "töm"
+        }
+      ],
+      "english": [
+        "break",
+        "break in pieces"
+      ],
+      "variant_forms": [
+        "tomátti",
+        "tombi-bū",
+        "tömmi-bū",
+        "jöm-tomb"
+      ],
+      "usage_examples": [
+        "kal-gi töm-os K. break bread."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ta'anb",
+          "meaning": "break"
+        },
+        {
+          "language": "Hamitic",
+          "form": "tib",
+          "meaning": "pestle"
+        }
+      ],
+      "arabic_translation": "كسر",
+      "arabic_script": "كسر",
+      "ipa": "/tomb/",
+      "simple_roman": "tomb",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kalg-gi tōm-os. = Break the bread."
+    },
+    {
+      "headword": "tommer",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tommer"
+        }
+      ],
+      "english": [
+        "honey"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "tommer Dai. s. (Munz.) honey."
+      ],
+      "arabic_translation": "عسل",
+      "arabic_script": "عسل",
+      "simple_roman": "tommer",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "root": "AR. thamar",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tomos-kíni",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tomos-kíni"
+        }
+      ],
+      "english": [
+        "stupid"
+      ],
+      "arabic_translation": "غبي",
+      "arabic_script": "غبي",
+      "ipa": "/to.mos.ˈkiː.ni/",
+      "simple_roman": "tomos-kini",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-tön",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-tön"
+        },
+        {
+          "dialect": "ON",
+          "form": "ἁπ"
+        }
+      ],
+      "english": [
+        "of",
+        "from"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "eton",
+          "meaning": "from"
+        }
+      ],
+      "arabic_translation": "من",
+      "arabic_script": "من",
+      "ipa": "/tøn/",
+      "simple_roman": "-ton",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tóndi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tóndi"
+        }
+      ],
+      "english": [
+        "point",
+        "headland",
+        "projection"
+      ],
+      "arabic_translation": "رأس",
+      "arabic_script": "رأس",
+      "ipa": "/ˈton.di/",
+      "simple_roman": "tondi",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tóndi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tóndi"
+        },
+        {
+          "dialect": "K",
+          "form": "túndi"
+        }
+      ],
+      "english": [
+        "soft part of a baby's scalp"
+      ],
+      "arabic_translation": "يافوخ",
+      "arabic_script": "يافوخ",
+      "ipa": "/ˈton.di/",
+      "simple_roman": "tondi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "töne",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "töne"
+        }
+      ],
+      "english": [
+        "again"
+      ],
+      "usage_examples": [
+        "töne-gon-gi again."
+      ],
+      "arabic_translation": "مرة أخرى",
+      "arabic_script": "مرة أخرى",
+      "simple_roman": "tone",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tönē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tönē"
+        }
+      ],
+      "english": [
+        "small bird"
+      ],
+      "arabic_translation": "عصفور",
+      "arabic_script": "عصفور",
+      "ipa": "/tø.ˈneː/",
+      "simple_roman": "tonee",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tōni",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tōni"
+        }
+      ],
+      "english": [
+        "heel"
+      ],
+      "usage_examples": [
+        "ósi-n tōni heel."
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tin",
+          "meaning": "heel"
+        }
+      ],
+      "arabic_translation": "كعب",
+      "arabic_script": "كعب",
+      "ipa": "/ˈtoː.ni/",
+      "simple_roman": "tooni",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tonji-l",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tonji-l"
+        },
+        {
+          "dialect": "KD",
+          "form": "tuñgu-l"
+        }
+      ],
+      "english": [
+        "beautiful",
+        "fine"
+      ],
+      "variant_forms": [
+        "tonjil-kir",
+        "tonjil-kanē"
+      ],
+      "arabic_translation": "جميل",
+      "arabic_script": "جميل",
+      "ipa": "/ˈton.dʒil/",
+      "simple_roman": "tonjil",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "toñil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "toñil"
+        }
+      ],
+      "english": [
+        "ram"
+      ],
+      "usage_examples": [
+        "égen-toñil (for éged-in toñil) ram."
+      ],
+      "arabic_translation": "كبش",
+      "arabic_script": "كبش",
+      "ipa": "/ˈto.ɲil/",
+      "simple_roman": "tonyil",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "eged",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tor",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tor"
+        }
+      ],
+      "english": [
+        "lame"
+      ],
+      "arabic_translation": "أعرج",
+      "arabic_script": "أعرج",
+      "ipa": "/tor/",
+      "simple_roman": "tor",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tō(r)",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tō"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tō"
+        },
+        {
+          "dialect": "ON",
+          "form": "ṭor"
+        }
+      ],
+      "english": [
+        "enter",
+        "go in",
+        "set"
+      ],
+      "variant_forms": [
+        "tora-jū",
+        "ṭor-jor",
+        "nada-ṭor",
+        "jak-ṭor",
+        "tora-kir",
+        "tora-fī",
+        "wara-ṭor"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "doro",
+          "meaning": "set, sink"
+        }
+      ],
+      "arabic_translation": "دخل",
+      "arabic_script": "دخل",
+      "ipa": "/toːr/",
+      "simple_roman": "toor",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "baba dī-k tō-re. = My father entered the house."
+    },
+    {
+      "headword": "torb",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "torb"
+        },
+        {
+          "dialect": "K",
+          "form": "turb"
+        }
+      ],
+      "english": [
+        "sleep"
+      ],
+      "arabic_translation": "نام",
+      "arabic_script": "نام",
+      "ipa": "/torb/",
+      "simple_roman": "torb",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "torb-os mān-ir. = Sleep on the bed."
+    },
+    {
+      "headword": "torbak",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "torbak"
+        },
+        {
+          "dialect": "K",
+          "form": "tirbak"
+        }
+      ],
+      "english": [
+        "distraught with grief"
+      ],
+      "arabic_translation": "مفجوع",
+      "arabic_script": "مفجوع",
+      "ipa": "/ˈtor.bak/",
+      "simple_roman": "torbak",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "torbar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "torbar"
+        },
+        {
+          "dialect": "K",
+          "form": "turbar"
+        }
+      ],
+      "english": [
+        "peasant",
+        "farmer"
+      ],
+      "arabic_translation": "فلاح",
+      "arabic_script": "فلاح",
+      "ipa": "/ˈtor.bar/",
+      "simple_roman": "torbar",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "torb-il",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "torb-il"
+        }
+      ],
+      "english": [
+        "wooden contrivance for levelling the ground"
+      ],
+      "arabic_translation": "مسواة",
+      "arabic_script": "مسواة",
+      "ipa": "/ˈtor.bil/",
+      "simple_roman": "torbil",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "torb-il",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "torb-il"
+        }
+      ],
+      "english": [
+        "pad beneath the yoke"
+      ],
+      "arabic_translation": "وسادة النير",
+      "arabic_script": "وسادة",
+      "ipa": "/ˈtor.bil/",
+      "simple_roman": "torbil",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tor-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tor-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "torĕ"
+        }
+      ],
+      "english": [
+        "hoe",
+        "mattock"
+      ],
+      "arabic_translation": "طورية",
+      "arabic_script": "طوريا",
+      "simple_roman": "toree",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Coptic/Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "torē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "torē"
+        }
+      ],
+      "english": [
+        "axle of the pot-carrying wheel"
+      ],
+      "arabic_translation": "محور",
+      "arabic_script": "محور",
+      "ipa": "/to.ˈreː/",
+      "simple_roman": "toree",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tórga",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tórga"
+        }
+      ],
+      "english": [
+        "stream",
+        "canal",
+        "ditch"
+      ],
+      "variant_forms": [
+        "torha",
+        "tóssi"
+      ],
+      "arabic_translation": "جدول",
+      "arabic_script": "جدول",
+      "ipa": "/ˈtor.ga/",
+      "simple_roman": "torga",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tori-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "tori-d"
+        }
+      ],
+      "english": [
+        "rubble house",
+        "drystone house"
+      ],
+      "variant_forms": [
+        "tor-kadē"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tur",
+          "meaning": "hamlet"
+        }
+      ],
+      "arabic_translation": "بيت حجري",
+      "arabic_script": "بيت حجر",
+      "ipa": "/ˈto.rid/",
+      "simple_roman": "torid",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted multiple entries starting with 'tomb' up to 'tori-d'. This section contains specific agricultural terminology related to the saqqia (pot-carrying wheel) and water canals, as well as dialect-specific variations (Dairawi 'tommer' for honey)."
+}

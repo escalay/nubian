@@ -1,0 +1,695 @@
+{
+  "book_page_number": 35,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "dibās",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dibās"
+        }
+      ],
+      "english": [
+        "drawers",
+        "underpants"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "libās"
+        }
+      ],
+      "arabic_translation": "سروال",
+      "arabic_script": "سروال",
+      "ipa": "/diˈbaːs/",
+      "simple_roman": "dibaas",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "dibās-ka āwin. = I bought some drawers."
+    },
+    {
+      "headword": "díb-e",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "díb-e"
+        }
+      ],
+      "english": [
+        "liver",
+        "spleen"
+      ],
+      "variant_forms": [
+        "díbe urúme",
+        "d. gōli"
+      ],
+      "arabic_translation": "كبد",
+      "arabic_script": "كبد",
+      "ipa": "/ˈdi.be/",
+      "simple_roman": "dibe",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "díb-e urúme. = The liver."
+    },
+    {
+      "headword": "dibi-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dibi-r"
+        }
+      ],
+      "english": [
+        "evening",
+        "night"
+      ],
+      "arabic_translation": "مساء",
+      "arabic_script": "مساء",
+      "ipa": "/ˈdi.bir/",
+      "simple_roman": "dibir",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dibir-ir sūd-ag. = Come in the evening."
+    },
+    {
+      "headword": "díbit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "díbit"
+        }
+      ],
+      "english": [
+        "wave"
+      ],
+      "arabic_translation": "موجة",
+      "arabic_script": "موجة",
+      "ipa": "/ˈdi.bit/",
+      "simple_roman": "dibit",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "díbit-kade ēn-ir tō-le. = The wave entered the river."
+    },
+    {
+      "headword": "dibite",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dibite"
+        }
+      ],
+      "english": [
+        "cup",
+        "vessel"
+      ],
+      "variant_forms": [
+        "isbite"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tebed",
+          "meaning": "leathern vessel"
+        }
+      ],
+      "arabic_translation": "فنجان",
+      "arabic_script": "فنجان",
+      "ipa": "/diˈbi.te/",
+      "simple_roman": "dibite",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dibite aman-ka mōl-i. = Fill the cup with water."
+    },
+    {
+      "headword": "díbor-īn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "díbor-īn"
+        },
+        {
+          "dialect": "K",
+          "form": "jóbor-īn"
+        }
+      ],
+      "english": [
+        "water-melon"
+      ],
+      "arabic_translation": "بطيخ",
+      "arabic_script": "بطيخ",
+      "ipa": "/ˈdi.bor.iːn/",
+      "simple_roman": "diboriin",
+      "categories": [
+        "food",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "díbor-īn-ka kāl. = Eat the watermelon."
+    },
+    {
+      "headword": "did",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "did"
+        }
+      ],
+      "english": [
+        "insult",
+        "abuse"
+      ],
+      "variant_forms": [
+        "did-ti",
+        "ditti"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḍidd",
+          "meaning": "contradiction"
+        }
+      ],
+      "arabic_translation": "يهين",
+      "arabic_script": "شتيمة",
+      "ipa": "/did/",
+      "simple_roman": "did",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "er ditti-ka did-m-in. = Do not abuse/insult him."
+    },
+    {
+      "headword": "diff-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "diff-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "diffe"
+        }
+      ],
+      "english": [
+        "unripe dates",
+        "dates in general"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "difā'",
+          "meaning": "twigs, branches"
+        }
+      ],
+      "arabic_translation": "بلح",
+      "arabic_script": "بلح",
+      "ipa": "/difˈfeː/",
+      "simple_roman": "diffee",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "diffi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "diffi"
+        }
+      ],
+      "english": [
+        "ruins of a fortress",
+        "the town of Dirr"
+      ],
+      "arabic_translation": "أطلال الحصن",
+      "arabic_script": "قلعة خرابة",
+      "ipa": "/ˈdif.fi/",
+      "simple_roman": "diffi",
+      "categories": [
+        "house",
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "dige-n",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "dige-n"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tīga"
+        }
+      ],
+      "english": [
+        "maternal uncle"
+      ],
+      "arabic_translation": "خال",
+      "arabic_script": "خال",
+      "ipa": "/diˈgen/",
+      "simple_roman": "digen",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "digid",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "digid"
+        },
+        {
+          "dialect": "KD",
+          "form": "digr-ī"
+        },
+        {
+          "dialect": "M",
+          "form": "dīyi"
+        }
+      ],
+      "english": [
+        "numerous",
+        "much",
+        "many"
+      ],
+      "variant_forms": [
+        "digda-kir",
+        "digri-girigi",
+        "digri-kanē"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dogo",
+          "meaning": "long"
+        }
+      ],
+      "arabic_translation": "كثير",
+      "arabic_script": "كثير",
+      "ipa": "/ˈdi.gid/",
+      "simple_roman": "digid",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "digr-ī kanē-gi tō-ler. = A great multitude entered."
+    },
+    {
+      "headword": "digíl-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "digíl-ti"
+        },
+        {
+          "dialect": "D",
+          "form": "jigíl-ti"
+        }
+      ],
+      "english": [
+        "kidney"
+      ],
+      "arabic_translation": "كلية",
+      "arabic_script": "كلية",
+      "ipa": "/diˈɡilti/",
+      "simple_roman": "digilti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "digin-tē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "digin-tē"
+        },
+        {
+          "dialect": "M",
+          "form": "dínintē"
+        }
+      ],
+      "english": [
+        "a variety of legume"
+      ],
+      "arabic_translation": "لوبيا",
+      "arabic_script": "لوبيا",
+      "ipa": "/diˈgin.teː/",
+      "simple_roman": "digintee",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "digir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "digir"
+        }
+      ],
+      "english": [
+        "fall"
+      ],
+      "usage_examples": [
+        "ā-salī-digir-in = he is falling asleep as he prays.",
+        "digir-tōg = fall and break."
+      ],
+      "arabic_translation": "يسقط",
+      "arabic_script": "يسقط",
+      "ipa": "/ˈdi.gir/",
+      "simple_roman": "digir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wíssi-rtōn digr-el. = A falling star (meteor)."
+    },
+    {
+      "headword": "diīda",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "diīda"
+        },
+        {
+          "dialect": "Dai",
+          "form": "digda"
+        }
+      ],
+      "english": [
+        "clay"
+      ],
+      "arabic_translation": "طين",
+      "arabic_script": "صلصال",
+      "ipa": "/ˈdiː.da/",
+      "simple_roman": "diida",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dij-",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dij-u"
+        },
+        {
+          "dialect": "D",
+          "form": "dij-i"
+        },
+        {
+          "dialect": "M",
+          "form": "dij-a"
+        },
+        {
+          "dialect": "Dai",
+          "form": "diš-u"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "tiš-u"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tēč-i"
+        }
+      ],
+      "english": [
+        "five"
+      ],
+      "variant_forms": [
+        "dij-īnti",
+        "dij-ittī"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "dyeč",
+          "meaning": "five"
+        }
+      ],
+      "arabic_translation": "خمسة",
+      "arabic_script": "خمسة",
+      "ipa": "/diʒ/",
+      "simple_roman": "diju",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dijji",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dijji"
+        }
+      ],
+      "english": [
+        "little bird"
+      ],
+      "arabic_translation": "عصفور صغير",
+      "arabic_script": "عصفور",
+      "ipa": "/ˈdiʒ.ʒi/",
+      "simple_roman": "dijji",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dilig",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dilig"
+        }
+      ],
+      "english": [
+        "full of holes",
+        "patched",
+        "ragged"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "dilk"
+        }
+      ],
+      "arabic_translation": "مرقع",
+      "arabic_script": "مهترئ",
+      "ipa": "/ˈdi.liɡ/",
+      "simple_roman": "dilig",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kad-ē dilig wēr a ragged garment."
+    },
+    {
+      "headword": "dil-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dil-ti"
+        },
+        {
+          "dialect": "Dai",
+          "form": "til"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "tēl-ŭ"
+        },
+        {
+          "dialect": "Mid",
+          "form": "te-di"
+        }
+      ],
+      "english": [
+        "hair",
+        "feathers"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tin",
+          "meaning": "hair"
+        },
+        {
+          "language": "Nilotic",
+          "form": "dōl",
+          "meaning": "hair"
+        }
+      ],
+      "arabic_translation": "شعر",
+      "arabic_script": "شعر",
+      "ipa": "/ˈdil.ti/",
+      "simple_roman": "dilti",
+      "categories": [
+        "body",
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dim-ē",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dim-ē"
+        }
+      ],
+      "english": [
+        "ten"
+      ],
+      "arabic_translation": "عشرة",
+      "arabic_script": "عشرة",
+      "ipa": "/diˈmeː/",
+      "simple_roman": "dimee",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dīmē",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "dīmē"
+        },
+        {
+          "dialect": "K",
+          "form": "dīma"
+        },
+        {
+          "dialect": "D",
+          "form": "dīme-n"
+        },
+        {
+          "dialect": "M",
+          "form": "dīma-n"
+        }
+      ],
+      "english": [
+        "always"
+      ],
+      "variant_forms": [
+        "dīmō-būl",
+        "dīma-fī"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "da'im",
+          "meaning": "always"
+        }
+      ],
+      "arabic_translation": "دائماً",
+      "arabic_script": "دائماً",
+      "ipa": "/ˈdiː.meː/",
+      "simple_roman": "diimee",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 35. This page covers many core Nubian terms including the number five (dij-), hair (dilti), and several words related to quantity and time. Dialectal variations across Kenzi, Mahas, and Dongolawi are well-represented here, alongside Kordofan (Kdr.) and Midob forms for kinship and numbers."
+}

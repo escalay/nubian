@@ -1,0 +1,901 @@
+{
+  "book_page_number": 15,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "āsi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "āsi"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲕⲕⲉⲗ"
+        }
+      ],
+      "english": [
+        "bread put on the tombs of the dead"
+      ],
+      "cognates": [
+        {
+          "language": "Old Nubian",
+          "form": "ⲁⲕⲕⲉⲗ (akkel)",
+          "meaning": "bread"
+        }
+      ],
+      "arabic_translation": "khubz lil-maqābir",
+      "arabic_script": "خبز للمقابر",
+      "ipa": "/ˈaː.si/",
+      "simple_roman": "aasi",
+      "categories": [
+        "religion",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "āsi gūli-ir dā-na. = The tomb-bread is on the grave."
+    },
+    {
+      "headword": "asil",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "asil"
+        },
+        {
+          "dialect": "K",
+          "form": "asl-ē"
+        }
+      ],
+      "english": [
+        "to cook"
+      ],
+      "arabic_translation": "yathbukh",
+      "arabic_script": "يدبخ",
+      "ipa": "/ˈa.sil/",
+      "simple_roman": "asil",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tī asil-ir. = I am cooking meat."
+    },
+    {
+      "headword": "asīlo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "asīlo"
+        }
+      ],
+      "english": [
+        "a long thin edible fish with reddish fins and tail"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ašly",
+          "meaning": "a type of fish"
+        }
+      ],
+      "arabic_translation": "samak al-shali",
+      "arabic_script": "سمك الشلي",
+      "ipa": "/aˈsiː.lo/",
+      "simple_roman": "asiilo",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "asīlo aman-ir dā-na. = The asilo-fish is in the water."
+    },
+    {
+      "headword": "asir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "asir"
+        }
+      ],
+      "english": [
+        "a loan"
+      ],
+      "usage_examples": [
+        "asir-kíd a loan"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'asr",
+          "meaning": "to press hard upon a debtor"
+        }
+      ],
+      "arabic_translation": "qarḍ",
+      "arabic_script": "قرض",
+      "ipa": "/ˈa.sir/",
+      "simple_roman": "asir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "asir-kíd tēdū. = I took a loan."
+    },
+    {
+      "headword": "asir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "asir"
+        }
+      ],
+      "english": [
+        "strangury"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "hušr",
+          "meaning": "difficulty/retention"
+        }
+      ],
+      "arabic_translation": "‘usr al-bawl",
+      "arabic_script": "عسر البول",
+      "ipa": "/ˈa.sir/",
+      "simple_roman": "asir",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "as-kal-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "as-kal-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "es-kal-ē"
+        }
+      ],
+      "english": [
+        "waterwheel"
+      ],
+      "arabic_translation": "sāqiya",
+      "arabic_script": "ساقية",
+      "ipa": "/as.kaˈleː/",
+      "simple_roman": "as-kal-ee",
+      "categories": [
+        "tool",
+        "agriculture",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "askalē aman tū-r. = The waterwheel draws water."
+    },
+    {
+      "headword": "askali",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "askali"
+        }
+      ],
+      "english": [
+        "parti-coloured"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šakl",
+          "meaning": "variety"
+        }
+      ],
+      "arabic_translation": "muta‘adid al-alwān",
+      "arabic_script": "متعدد الألوان",
+      "ipa": "/ˈas.ka.li/",
+      "simple_roman": "askali",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "áskur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "áskur"
+        }
+      ],
+      "english": [
+        "funnel-shaped strainer for date-wine"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sikr",
+          "meaning": "aqueduct"
+        }
+      ],
+      "arabic_translation": "miṣfāh",
+      "arabic_script": "مصفاة",
+      "ipa": "/ˈas.kur/",
+      "simple_roman": "askur",
+      "categories": [
+        "tool",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ásma-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ásma-r"
+        },
+        {
+          "dialect": "K",
+          "form": "osma-r"
+        }
+      ],
+      "english": [
+        "fore-arm"
+      ],
+      "variant_forms": [
+        "ī-nan ásmar"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "azma-t",
+          "meaning": "fore-arm (?)"
+        }
+      ],
+      "arabic_translation": "sā‘id",
+      "arabic_script": "ساعد",
+      "ipa": "/ˈas.mar/",
+      "simple_roman": "asma-r",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ī-nan ásmar = My forearm."
+    },
+    {
+      "headword": "assár",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "assár"
+        },
+        {
+          "dialect": "KD",
+          "form": "ássa"
+        },
+        {
+          "dialect": "KD",
+          "form": "ássi"
+        }
+      ],
+      "english": [
+        "child",
+        "offspring",
+        "grandchild"
+      ],
+      "variant_forms": [
+        "ássar-kanē"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "enš-ari",
+          "meaning": "Khamta word for offspring"
+        },
+        {
+          "language": "Hamitic",
+          "form": "anz-arā",
+          "meaning": "Agm. word for offspring"
+        }
+      ],
+      "arabic_translation": "ṭifl",
+      "arabic_script": "طفل",
+      "ipa": "/asˈsar/",
+      "simple_roman": "assar",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "assár tōd we-na. = The child is a boy."
+    },
+    {
+      "headword": "assed",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "assed"
+        }
+      ],
+      "english": [
+        "long straw"
+      ],
+      "arabic_translation": "qash ṭawīl",
+      "arabic_script": "قش طويل",
+      "ipa": "/ˈas.sed/",
+      "simple_roman": "assed",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "assit-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "assit-ti"
+        }
+      ],
+      "english": [
+        "a species of wheat"
+      ],
+      "arabic_translation": "naw‘ min al-qamḥ",
+      "arabic_script": "نوع من القمح",
+      "ipa": "/asˈsit.ti/",
+      "simple_roman": "assit-ti",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "assi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "assi"
+        }
+      ],
+      "english": [
+        "buds",
+        "green shoots"
+      ],
+      "arabic_translation": "barā‘im",
+      "arabic_script": "براعم",
+      "ipa": "/ˈas.si/",
+      "simple_roman": "assi",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "assár",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "assib-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "assib-ē"
+        }
+      ],
+      "english": [
+        "torment"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'azzab",
+          "meaning": "to torment"
+        }
+      ],
+      "arabic_translation": "yu‘athib",
+      "arabic_script": "يعذب",
+      "ipa": "/as.siˈbeː/",
+      "simple_roman": "assib-ee",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "assib-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "assib-ē"
+        }
+      ],
+      "english": [
+        "pots for butter"
+      ],
+      "arabic_translation": "awāni lil-zubda",
+      "arabic_script": "أواني للزبدة",
+      "ipa": "/as.siˈbeː/",
+      "simple_roman": "assib-ee",
+      "categories": [
+        "house",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "assōd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "assōd"
+        }
+      ],
+      "english": [
+        "my sister's son"
+      ],
+      "arabic_translation": "ibn ukhtī",
+      "arabic_script": "ابن أختي",
+      "ipa": "/asˈsoːd/",
+      "simple_roman": "assood",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "sōd",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "assut-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "assut-ti"
+        }
+      ],
+      "english": [
+        "festivity"
+      ],
+      "arabic_translation": "iḥtifāliyya",
+      "arabic_script": "احتفالية",
+      "ipa": "/asˈsut.ti/",
+      "simple_roman": "assut-ti",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ašai",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ašai"
+        }
+      ],
+      "english": [
+        "land",
+        "earth"
+      ],
+      "arabic_translation": "arḍ",
+      "arabic_script": "أرض",
+      "ipa": "/aˈʃai/",
+      "simple_roman": "ashai",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ašai dá-na. = The land is here."
+    },
+    {
+      "headword": "ašár",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ašár"
+        },
+        {
+          "dialect": "KD",
+          "form": "aši"
+        }
+      ],
+      "english": [
+        "gecko"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "aϣιρⲁ",
+          "meaning": "gecko"
+        }
+      ],
+      "arabic_translation": "baraṣ",
+      "arabic_script": "برص",
+      "ipa": "/aˈʃar/",
+      "simple_roman": "ashar",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "aši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "aši"
+        }
+      ],
+      "english": [
+        "afterbirth"
+      ],
+      "arabic_translation": "khalāṣ",
+      "arabic_script": "خلاص",
+      "ipa": "/ˈa.ʃi/",
+      "simple_roman": "ashi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ášman",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ášman"
+        },
+        {
+          "dialect": "KD",
+          "form": "išmin"
+        },
+        {
+          "dialect": "M",
+          "form": "ášmān"
+        }
+      ],
+      "english": [
+        "palm-fibre",
+        "bast"
+      ],
+      "arabic_translation": "līf",
+      "arabic_script": "ليف",
+      "ipa": "/ˈaʃ.man/",
+      "simple_roman": "ashman",
+      "categories": [
+        "nature",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ášman kūn-ir dā-na. = There is palm-fibre in the date palm."
+    },
+    {
+      "headword": "ašraṅg-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ašraṅg-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "ašraṅkai"
+        },
+        {
+          "dialect": "K",
+          "form": "kašriṅg-ē"
+        }
+      ],
+      "english": [
+        "a species of vetch"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "aϣϣιρⲓ",
+          "meaning": "vetch"
+        },
+        {
+          "language": "Arabic",
+          "form": "ašraṅgīḳ",
+          "meaning": "vetch variety"
+        }
+      ],
+      "arabic_translation": "lablab",
+      "arabic_script": "لبلب",
+      "ipa": "/aʃ.raŋˈgeː/",
+      "simple_roman": "ashrange-ee",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ašri",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ašri"
+        },
+        {
+          "dialect": "KD",
+          "form": "ašir"
+        }
+      ],
+      "english": [
+        "good",
+        "fine",
+        "beautiful"
+      ],
+      "variant_forms": [
+        "ašri-kanē",
+        "ašri-ń"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "aš'ar",
+          "meaning": "be strong (Bedawiet)"
+        },
+        {
+          "language": "Semitic",
+          "form": "'ašir",
+          "meaning": "polite, noble (Tigre)"
+        }
+      ],
+      "arabic_translation": "jamīl",
+      "arabic_script": "جميل",
+      "ipa": "/ˈaʃ.ri/",
+      "simple_roman": "ashri",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tār ašri-na. = She is beautiful."
+    },
+    {
+      "headword": "ášwar-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ášwar-ē"
+        }
+      ],
+      "english": [
+        "present to the bride from the bridegroom of a hundred small articles"
+      ],
+      "arabic_translation": "hadiyyat al-‘arūs",
+      "arabic_script": "هدية العروس",
+      "ipa": "/ˈaʃ.wa.reː/",
+      "simple_roman": "ashwar-ee",
+      "categories": [
+        "family",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ăt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ăt"
+        },
+        {
+          "dialect": "D",
+          "form": "ǎtt"
+        }
+      ],
+      "english": [
+        "knead"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "at",
+          "meaning": "trample (Bedawiet)"
+        }
+      ],
+      "arabic_translation": "ya‘jin",
+      "arabic_script": "يعجن",
+      "ipa": "/at/",
+      "simple_roman": "at",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kāb ăt-ir. = Knead the bread dough."
+    },
+    {
+      "headword": "at",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "at"
+        },
+        {
+          "dialect": "Dai",
+          "form": "id"
+        }
+      ],
+      "english": [
+        "beam",
+        "wood",
+        "wooden stem of a stone pipe"
+      ],
+      "arabic_translation": "khashab",
+      "arabic_script": "خشب",
+      "ipa": "/at/",
+      "simple_roman": "at",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "atiń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "atiń"
+        },
+        {
+          "dialect": "KD",
+          "form": "ajiń"
+        },
+        {
+          "dialect": "M",
+          "form": "arń"
+        },
+        {
+          "dialect": "D",
+          "form": "arīń"
+        }
+      ],
+      "english": [
+        "sneeze"
+      ],
+      "variant_forms": [
+        "atiń-ar snot"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "atīm",
+          "meaning": "sneeze (Dinka)"
+        }
+      ],
+      "arabic_translation": "ya‘ṭis",
+      "arabic_script": "يعطس",
+      "ipa": "/aˈtiɲ/",
+      "simple_roman": "atiny",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay atiń-ir. = I sneeze."
+    },
+    {
+      "headword": "ato",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ato"
+        }
+      ],
+      "english": [
+        "pot"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "atai",
+          "meaning": "pot (Shilluk)"
+        }
+      ],
+      "arabic_translation": "qidr",
+      "arabic_script": "قدر",
+      "ipa": "/ˈa.to/",
+      "simple_roman": "ato",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted all entries from page 15. Variations in dialectal forms for terms like 'sneeze' and 'child' were mapped to single entries. Comparative data on the right column was parsed into the cognates array. Arabic translations were modernized for context."
+}

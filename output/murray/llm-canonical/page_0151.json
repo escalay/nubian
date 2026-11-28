@@ -1,0 +1,478 @@
+{
+  "book_page_number": 103,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kōg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kōg"
+        },
+        {
+          "dialect": "KDM",
+          "form": "kok"
+        }
+      ],
+      "english": [
+        "raven",
+        "crow"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "kukuaye",
+          "meaning": "crow (Tigre)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kuikuāy",
+          "meaning": "crow (Beja)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kūkā",
+          "meaning": "crow (Kunama)"
+        },
+        {
+          "language": "Central African",
+          "form": "kōgo",
+          "meaning": "vulture (Kanuri)"
+        }
+      ],
+      "arabic_translation": "غراب",
+      "arabic_script": "غراب",
+      "ipa": "/koːɡ/",
+      "simple_roman": "koog",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōg gumar-un dille. = The crow is perched on the wall."
+    },
+    {
+      "headword": "kog-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kog-ē"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kogē-dū"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kogo-t"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kund"
+        },
+        {
+          "dialect": "M",
+          "form": "kuge-d"
+        },
+        {
+          "dialect": "D",
+          "form": "kugu-d"
+        }
+      ],
+      "english": [
+        "toe",
+        "foot",
+        "hoof",
+        "ankle"
+      ],
+      "variant_forms": [
+        "kōgē-n al-dū",
+        "kōgē-n koī-dū",
+        "kōgē-n dōlū",
+        "kōgē-n doke"
+      ],
+      "arabic_translation": "إصبع القدم",
+      "arabic_script": "إصبع القدم",
+      "ipa": "/ˈko.ɡeː/",
+      "simple_roman": "kogee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "kogē-n al-dū gurre. = The sole of the foot is hard."
+    },
+    {
+      "headword": "kogondāra",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kogondāra"
+        },
+        {
+          "dialect": "D",
+          "form": "kugundāra"
+        }
+      ],
+      "english": [
+        "dung-beetle"
+      ],
+      "arabic_translation": "جعل",
+      "arabic_script": "جعل",
+      "ipa": "/ˌko.ɡonˈdaː.ra/",
+      "simple_roman": "kogondaara",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kōgor",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kōgor"
+        },
+        {
+          "dialect": "ON",
+          "form": "ϣⲟⲩⲣ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ugguri"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kugul"
+        }
+      ],
+      "english": [
+        "strong",
+        "powerful",
+        "tough",
+        "hard"
+      ],
+      "usage_examples": [
+        "kōgor-kanē strength, might.",
+        "kōgor-an K. wax gross.",
+        "kōgora-kir hold firm.",
+        "tenna ā-gi kōgor-kir-ed Urušalīm-gir kuj-sum Luke ix. 51, steadfastly set his face to go to Jerusalem."
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "kunnur",
+          "meaning": "strong (Zaghawa)"
+        }
+      ],
+      "arabic_translation": "قوي",
+      "arabic_script": "قوي",
+      "ipa": "/ˈkoː.ɡor/",
+      "simple_roman": "koogor",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter kōgor id-re. = He is a strong man."
+    },
+    {
+      "headword": "kogoš",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kogoš"
+        },
+        {
+          "dialect": "M",
+          "form": "koboš"
+        }
+      ],
+      "english": [
+        "small white shells"
+      ],
+      "arabic_translation": "ودع",
+      "arabic_script": "ودع",
+      "ipa": "/ˈko.ɡoʃ/",
+      "simple_roman": "kogosh",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kōi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kōi"
+        },
+        {
+          "dialect": "KDM",
+          "form": "koōi"
+        }
+      ],
+      "english": [
+        "vein",
+        "artery",
+        "roots",
+        "string"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "ϣⲟⲓⲓ",
+          "meaning": "Coptic form"
+        },
+        {
+          "language": "Central African",
+          "form": "ku",
+          "meaning": "Buduma form"
+        }
+      ],
+      "arabic_translation": "وريد",
+      "arabic_script": "وريد",
+      "ipa": "/koːi/",
+      "simple_roman": "kooi",
+      "categories": [
+        "body",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōi-n óndi DM. = vein."
+    },
+    {
+      "headword": "koī-dū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "koī-dū"
+        },
+        {
+          "dialect": "Dai",
+          "form": "koi"
+        },
+        {
+          "dialect": "D",
+          "form": "kōd"
+        },
+        {
+          "dialect": "K",
+          "form": "kīd"
+        }
+      ],
+      "english": [
+        "bone",
+        "skull"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "oī-to",
+          "meaning": "Masai form"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ghotyu",
+          "meaning": "Latuwa form"
+        }
+      ],
+      "arabic_translation": "عظم",
+      "arabic_script": "عظم",
+      "ipa": "/ˈko.iː.duː/",
+      "simple_roman": "koiiduu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "koin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "koin"
+        },
+        {
+          "dialect": "K",
+          "form": "koi"
+        },
+        {
+          "dialect": "M",
+          "form": "koń"
+        }
+      ],
+      "english": [
+        "face"
+      ],
+      "usage_examples": [
+        "árti-n koin D. up-stream end of an island.",
+        "koi-r postpos. in face of, opposite to.",
+        "koi-ōwi-kōl hypocrite."
+      ],
+      "arabic_translation": "وجه",
+      "arabic_script": "وجه",
+      "ipa": "/koin/",
+      "simple_roman": "koin",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "koin-ka tagga. = Wash the face."
+    },
+    {
+      "headword": "koīr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "koīr"
+        },
+        {
+          "dialect": "Dai",
+          "form": "or"
+        },
+        {
+          "dialect": "Mid",
+          "form": "or"
+        }
+      ],
+      "english": [
+        "wood",
+        "tree"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ḳor",
+          "meaning": "wood (Somali)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ḳor-an",
+          "meaning": "wood (Galla)"
+        }
+      ],
+      "arabic_translation": "شجرة",
+      "arabic_script": "شجرة",
+      "ipa": "/koˈiːr/",
+      "simple_roman": "koiir",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "koīr dawid-in dille. = The bird is on the tree."
+    },
+    {
+      "headword": "kojir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kojir"
+        },
+        {
+          "dialect": "ON",
+          "form": "ϣⲟⲇⲓⲣ"
+        }
+      ],
+      "english": [
+        "seed",
+        "kernel"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ḳatsīr",
+          "meaning": "harvest (Hebrew)"
+        }
+      ],
+      "arabic_translation": "بذرة",
+      "arabic_script": "بذرة",
+      "ipa": "/ˈko.dʒir/",
+      "simple_roman": "kojir",
+      "categories": [
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kōjj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kōjj"
+        }
+      ],
+      "english": [
+        "fixed",
+        "pierced"
+      ],
+      "arabic_translation": "انغرس",
+      "arabic_script": "انغرس",
+      "ipa": "/koːdʒː/",
+      "simple_roman": "kojj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "kōk",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōjji-kir. = Drive in, pierce."
+    },
+    {
+      "headword": "kok",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kok"
+        }
+      ],
+      "english": [
+        "strew",
+        "scatter"
+      ],
+      "arabic_translation": "نثر",
+      "arabic_script": "نثر",
+      "ipa": "/kok/",
+      "simple_roman": "kok",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted and enriched words starting with 'kog' through 'kok' on page 103. Dialects include Kenzi, Mahas, Dongolawi, Old Nubian, Dairawi, and Kordofan Nubian."
+}

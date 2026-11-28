@@ -1,0 +1,933 @@
+{
+  "page_number": 106,
+  "total_entries": 37,
+  "entries": [
+    {
+      "headword": "ğillεd-ág",
+      "headword_simple": "ğilled-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877 ff."
+      ],
+      "english": [
+        "be in the condition of having thought"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dεn˘áddo˘tébil˘ğillεbūn",
+          "english": "the debt against me (us) is remembered (constantly borne in mind)."
+        }
+      ],
+      "categories": [
+        "verb",
+        "cognition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 106
+    },
+    {
+      "headword": "ğillεg-ır",
+      "headword_simple": "ğilleg-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3679"
+      ],
+      "english": [
+        "cause or allow to think",
+        "remind"
+      ],
+      "verb_forms": {
+        "present": "āī˘ğillεgıddi, εr˘ğillεgırın (-rīn, -rín)"
+      },
+      "categories": [
+        "verb",
+        "cognition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 106
+    },
+    {
+      "headword": "ğillεgır-an",
+      "headword_simple": "ğillegyr-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff.",
+        "3904"
+      ],
+      "english": [
+        "tell to remind",
+        "let remind"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āīg˘asálg˘ı˘ğillεgır˘āī˘tékkı˘wḗtıddi",
+          "english": "remind me tomorrow to tell him (her)."
+        },
+        {
+          "nubian": "āīg˘ğillεgır˘āī˘tírgı˘dúngıt˘tıríddi",
+          "english": "remind me to give them the money."
+        },
+        {
+          "nubian": "mohammétt˘āīg˘ğillεgıran",
+          "english": "tell Muḥammad to remind me."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 106
+    },
+    {
+      "headword": "ğillε-kattı-",
+      "headword_simple": "ğille-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be thought of"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 106
+    },
+    {
+      "headword": "ğíma˘",
+      "headword_simple": "ğima",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1390"
+      ],
+      "english": [
+        "Friday"
+      ],
+      "object_form": "-mag˘",
+      "plural_form": "ğímánč(ı)˘",
+      "verb_forms": {
+        "participle": "ğímán-d(ı)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ásal˘ğíman˘",
+          "english": "tomorrow is Friday."
+        },
+        {
+          "nubian": "ğíma˘jóm˘",
+          "english": "Friday"
+        },
+        {
+          "nubian": "ğímam˘móŋkon˘",
+          "english": "till Friday."
+        }
+      ],
+      "etymology": "[< Ar. الجُمْعَة id. § 1390]",
+      "arabic_translation": "Friday",
+      "arabic_script": "الجُمْعَة",
+      "categories": [
+        "time",
+        "religion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 106
+    },
+    {
+      "headword": "ğımbéz˘",
+      "headword_simple": "ğimbez",
+      "pos": "n.",
+      "english": [
+        "sycamore fig-tree"
+      ],
+      "object_form": "-εzk(ı)˘, -εsk(ı)˘, -ki˘",
+      "plural_form": "-εzı˘",
+      "etymology": "[< Ar. جُمَّيز id.]",
+      "arabic_translation": "sycamore fig",
+      "arabic_script": "جُمَّيز",
+      "categories": [
+        "plants",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 106
+    },
+    {
+      "headword": "ğınā́je˘",
+      "headword_simple": "ğinaje",
+      "pos": "n.",
+      "english": [
+        "crime",
+        "offence"
+      ],
+      "object_form": "-jεg˘",
+      "plural_form": "-jεnč(ı)˘",
+      "etymology": "[< Ar. جِنَايَة id.]",
+      "arabic_translation": "crime",
+      "arabic_script": "جِنَايَة",
+      "categories": [
+        "law"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 106
+    },
+    {
+      "headword": "ğínd(ı)",
+      "headword_simple": "ğindi",
+      "pos": "v.",
+      "english": [
+        "go and lift"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "s.v. ğú",
+          "english": "see under ğú"
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 106
+    },
+    {
+      "headword": "ğíne˘",
+      "headword_simple": "ğine",
+      "pos": "n.",
+      "english": [
+        "pound (of 100 piastres)"
+      ],
+      "object_form": "ğíneg˘",
+      "plural_form": "ğínenč(ı)˘",
+      "etymology": "[< Ar. جِنَيْه id. < guinea]",
+      "arabic_translation": "Egyptian pound",
+      "arabic_script": "جِنَيْه",
+      "categories": [
+        "money",
+        "finance"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 106
+    },
+    {
+      "headword": "ğınḗna˘",
+      "headword_simple": "ğinena",
+      "pos": "n.",
+      "english": [
+        "garden"
+      ],
+      "object_form": "-nag˘",
+      "plural_form": "-nanč(ı)˘",
+      "etymology": "[< Ar. جُنَيْنَة id.]",
+      "arabic_translation": "garden",
+      "arabic_script": "جُنَيْنَة",
+      "categories": [
+        "places",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 106
+    },
+    {
+      "headword": "ǧínıs˘ (ǧíns(ı)˘)",
+      "headword_simple": "ginis (gins(i))",
+      "pos": "n.",
+      "grammar_refs": [
+        "§483β",
+        "§1368"
+      ],
+      "english": [
+        "species",
+        "sort",
+        "kind",
+        "class",
+        "tribe",
+        "race"
+      ],
+      "object_form": "ǧinísk(ı)˘, -ki˘",
+      "plural_form": "ǧín(ı)sı˘",
+      "usage_examples": [
+        {
+          "nubian": "εsmán˘έn˘ǧínısré?",
+          "english": "is ʿoθmán (of) your tribe?, lit. is ʿoθmán the tribe of you?"
+        },
+        {
+          "nubian": "éjj˘án˘ǧínısū˘",
+          "english": "yes, he is (of) my tribe."
+        },
+        {
+          "nubian": "ím˘mínın˘ǧínıs'ré? (˘ǧínısré?)",
+          "english": "(a) of what kind is this?, lit. is this the kind of what?; (b) of what tribe is this person?"
+        }
+      ],
+      "etymology": "[< جنس id. §1368]",
+      "arabic_translation": "نوع، جنس، قبيلة",
+      "arabic_script": "جنس",
+      "categories": [
+        "social",
+        "taxonomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧíns(ı)˘ (ǧínıs˘)",
+      "headword_simple": "gins(i) (ginis)",
+      "pos": "n.",
+      "grammar_refs": [
+        "§483α",
+        "§1368"
+      ],
+      "english": [
+        "species",
+        "sort",
+        "kind",
+        "class",
+        "tribe",
+        "race"
+      ],
+      "object_form": "ǧínsıg˘",
+      "plural_form": "ǧínsınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "tεr˘mínın˘ǧínsıré?",
+          "english": "(a) of what sort is it?; (b) of what tribe is (s)he?"
+        },
+        {
+          "nubian": "ín˘ógıǧ˘mínın˘ǧínsıré?",
+          "english": "of what tribe is this man?"
+        },
+        {
+          "nubian": "tén˘ǧínsı˘mín'rε? and tén˘ǧínsı˘mınέllέ?",
+          "english": "(a) what kind is it?; (b) what is his (her) tribe?"
+        },
+        {
+          "nubian": "mínın˘ǧínsı˘dán?",
+          "english": "what sort is there (present)?, lit. of what is the sort present?"
+        },
+        {
+          "nubian": "εr˘mínın˘ǧínsıs˘síkkın?",
+          "english": "what kind do you mean?, lit. of what (the) kind do you ask?"
+        },
+        {
+          "nubian": "ín˘ǧínsırtōn˘ and ínın˘ǧínsırtōn˘",
+          "english": "of this kind (from this tribe, etc.)."
+        },
+        {
+          "nubian": "ín˘ǧínsırtōn˘dóllan˘ and ínın˘ǧínsırtōn˘dóllan˘",
+          "english": "they want (one, some) of this kind."
+        }
+      ],
+      "etymology": "[< جنس id. §1368]",
+      "arabic_translation": "جنس، نوع",
+      "arabic_script": "جنس",
+      "categories": [
+        "social",
+        "taxonomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧíñir",
+      "headword_simple": "giñir",
+      "pos": "v.",
+      "english": [
+        "go and wait"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "etc. s.v. ǧú.",
+          "english": "see entry under ǧú"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧíre˘",
+      "headword_simple": "gire",
+      "pos": "n.",
+      "english": [
+        "Girra (on map), a village on the left bank of the Nile, about six miles above Ed-Débba"
+      ],
+      "object_form": "ǧíreg˘",
+      "verb_forms": {
+        "present": "ǧíre˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "places"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧıre˘nárt(ı)˘ (-ti˘)",
+      "headword_simple": "girenart(i)",
+      "pos": "n.",
+      "english": [
+        "Island of ǧíre, Girra Id. (on map)"
+      ],
+      "categories": [
+        "places"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧıré",
+      "headword_simple": "gire",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3628"
+      ],
+      "english": [
+        "happen"
+      ],
+      "verb_forms": {
+        "present": "ǧırέn˘ (-ré˘, -rέ˘, -rε͂́˘) [3rd person sg.]"
+      },
+      "usage_examples": [
+        {
+          "nubian": "míndo˘téddo˘ǧırέgó?",
+          "english": "what (has) happened to him (her, it)?"
+        }
+      ],
+      "etymology": "[< a مصدر or stem of جرى id. + -έ §3628]",
+      "arabic_translation": "يحدث، جرى",
+      "arabic_script": "جرى",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧırέf",
+      "headword_simple": "giref",
+      "pos": "n.",
+      "english": [
+        "Gireif (on map), a village on the left bank of the Nile, about 11 miles below Ed-Débba"
+      ],
+      "object_form": "-έfk(ı)˘, -ki˘",
+      "etymology": "[< جريف dim. of جرف river's edge]",
+      "arabic_translation": "جريف",
+      "arabic_script": "جريف",
+      "categories": [
+        "places"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧírıñ",
+      "headword_simple": "giriñ",
+      "pos": "v.",
+      "english": [
+        "go and wait"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "etc. s.v. ǧú.",
+          "english": "see entry under ǧú"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧısíkk(ı)",
+      "headword_simple": "gisik(i)",
+      "pos": "v.",
+      "english": [
+        "go and ask"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "etc. s.v. ǧú.",
+          "english": "see entry under ǧú"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧísım˘",
+      "headword_simple": "gisim",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1359"
+      ],
+      "english": [
+        "body"
+      ],
+      "object_form": "ǧısímg(ı)˘, -gi˘",
+      "plural_form": "ǧís(ı)mı˘",
+      "etymology": "[< جسم id. §1359]",
+      "arabic_translation": "جسم",
+      "arabic_script": "جسم",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧíšın",
+      "headword_simple": "gišin",
+      "pos": "v.",
+      "english": [
+        "go and send"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "s.v. ǧú.",
+          "english": "see entry under ǧú"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧítta˘",
+      "headword_simple": "gitta",
+      "pos": "n.",
+      "english": [
+        "body"
+      ],
+      "object_form": "-tag˘",
+      "plural_form": "-tanč(ı)˘",
+      "arabic_translation": "جسم",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 106
+    },
+    {
+      "headword": "ǧíza˘",
+      "headword_simple": "giza",
+      "english": [
+        "requital",
+        "retribution",
+        "punishment",
+        "penalty"
+      ],
+      "object_form": "-zag˘",
+      "plural_form": "ǧizánč(i)˘",
+      "verb_forms": {
+        "present": "(-š˘uš- < -g˘uš- §695)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "gád˘itín˘ǧízaš˘šórogırkon˘",
+          "english": "the judge (has) reduced their punishment."
+        }
+      ],
+      "etymology": "[< جزاء .id]",
+      "arabic_translation": "requital",
+      "arabic_script": "جزاء",
+      "categories": [
+        "abstract",
+        "law"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧuzúli˘",
+      "headword_simple": "guzuli",
+      "pos": "n.",
+      "english": [
+        "a man's name"
+      ],
+      "object_form": "-líg˘",
+      "verb_forms": {
+        "present": "ǧizūlín-d(i)˘ (§§2545ff.) adj. appertaining to Ǧuzúli."
+      },
+      "usage_examples": [],
+      "etymology": "[< الجزوليّ §1389]",
+      "arabic_script": "الجزوليّ",
+      "categories": [
+        "names"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóbbε",
+      "headword_simple": "gobbe",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§2870ff."
+      ],
+      "english": [
+        "have patience",
+        "wait",
+        "stay"
+      ],
+      "verb_forms": {
+        "present": "â˘ǧóbbεri˘; (N. -eko-, -eho-). ind. pres. â˘ǧóbbεri˘; perf. â˘ǧóbbεgori˘ (N. -eko-, -eho-). part. pres. ǧóbbεl˘ (one) that has patience, etc., patient, etc.; part. past ǧóbbεrel˘ (one) that had patience, etc., patient, etc."
+      },
+      "usage_examples": [
+        {
+          "nubian": "ín˘ógıǧ˘ǧóbbélun˘",
+          "english": "this man is patient."
+        },
+        {
+          "nubian": "ter˘tám˘bókkon˘ǧóbbε˘",
+          "english": "wait till (s)he (it) comes (back)."
+        },
+        {
+          "nubian": "ter˘tám˘móŋkon˘ǧóbbε˘",
+          "english": "wait till (s)he (it) comes (back)."
+        }
+      ],
+      "categories": [
+        "human behavior",
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóbbεrar",
+      "headword_simple": "gobberar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2210"
+      ],
+      "english": [
+        "patience",
+        "waiting"
+      ],
+      "verb_forms": {
+        "present": "ǧóbbεríd˘ (§§2256ff., 2263) n. patience, waiting, etc."
+      },
+      "usage_examples": [],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóbbεr-an",
+      "headword_simple": "gobberan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to have patience",
+        "let have patience"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íng˘ettarélgı˘ǧóbbεran˘",
+          "english": "tell the bringer of this to wait."
+        }
+      ],
+      "categories": [
+        "verbs of speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóbbε-bū-",
+      "headword_simple": "gobbe-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a patient state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘ógıǧ˘ǧóbbεbūn˘",
+          "english": "this man is patient."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóbbεl-an-",
+      "headword_simple": "gobbelan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "grow patient"
+      ],
+      "categories": [
+        "verbs of transformation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóbbεlam-bū-",
+      "headword_simple": "gobbelambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in a state or condition of growing or having grown patient"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóbbεlanεd-āǵ-",
+      "headword_simple": "gobbelanedag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in the condition of having grown patient"
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóbbεr-ε-mā-",
+      "headword_simple": "gobberema",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4016-17",
+        "4036",
+        "4041"
+      ],
+      "english": [
+        "become unable to have patience"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ár˘ǧóbbεrεmágoru˘",
+          "english": "we couldn't (were unable to) wait."
+        }
+      ],
+      "categories": [
+        "abstract states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóbbε-nóg",
+      "headword_simple": "gobbenog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "go slowly"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóbbε-nog",
+      "headword_simple": "gobbenog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1964"
+      ],
+      "english": [
+        "go slowly"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóbbε-nóg-bū-",
+      "headword_simple": "gobbenogbu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§4058",
+        "§546"
+      ],
+      "english": [
+        "be going slowly"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bābúr˘ǧóbbεnógbūn˘",
+          "english": "the steamer (train) is travelling slowly."
+        }
+      ],
+      "categories": [
+        "motion",
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóčč(i)˘",
+      "headword_simple": "gocci",
+      "english": [
+        "go and drag"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "s.v. ǧú",
+          "english": "refer to headword ǧú"
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    },
+    {
+      "headword": "ǧóǵ",
+      "headword_simple": "gog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§2777",
+        "RSN, §129"
+      ],
+      "english": [
+        "grind",
+        "work",
+        "work on (stone for grinding)",
+        "turn (hand-mill)"
+      ],
+      "verb_forms": {
+        "present": "â˘ǧóǵ(!)ri˘; perf. â˘ǧóǵkori˘ (˘ǧókkori˘). part. pres. ǧóǵıl˘ (one) that grinds, grinder, grinding. imperat. ǧók! subj. past â˘ǧóǵsı˘ (˘ǧóksı˘, -su˘)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "ám˘bélεdır˘ǧóǵıl˘έn-tànnan˘",
+          "english": "in my (our) country the one that grinds is the (a) woman."
+        },
+        {
+          "nubian": "nógo˘márεǧ˘ǧóǵın˘",
+          "english": "the female slave grinds the millet."
+        },
+        {
+          "nubian": "nógo˘ǧūntókkeǧ˘ǧóǵın˘",
+          "english": "the female slave grinds."
+        }
+      ],
+      "categories": [
+        "labor",
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 106
+    }
+  ]
+}

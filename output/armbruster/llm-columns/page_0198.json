@@ -1,0 +1,918 @@
+{
+  "page_number": 198,
+  "total_entries": 36,
+  "entries": [
+    {
+      "headword": "-ssōd",
+      "headword_simple": "ssod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462",
+        "§2631"
+      ],
+      "english": [
+        "sister's child",
+        "nephew",
+        "niece"
+      ],
+      "object_form": "-ssōdk(ı), -ssōtk(ı)˘, -ssōkk(ı)˘, -ssōtt(ı)˘",
+      "plural_form": "-ssonı˘",
+      "verb_forms": {
+        "present": "-ssōdn˘v., -ssōnn˘v.c., -ssōn˘c. (gen.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "voc. -ssōt!",
+          "english": "O sister's child!"
+        }
+      ],
+      "etymology": "[a much worn-down form of ánnessın˘tōd˘ id.]",
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 198
+    },
+    {
+      "headword": "ássōd˘",
+      "headword_simple": "assod",
+      "pos": "n.",
+      "english": [
+        "my sister's child"
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 198
+    },
+    {
+      "headword": "íssōd˘",
+      "headword_simple": "issod",
+      "pos": "n.",
+      "english": [
+        "your sister's child"
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 198
+    },
+    {
+      "headword": "tíssōd˘",
+      "headword_simple": "tissod",
+      "pos": "n.",
+      "english": [
+        "his (her) sister's child"
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 198
+    },
+    {
+      "headword": "ántıssōd˘",
+      "headword_simple": "antissod",
+      "pos": "n.",
+      "english": [
+        "our sister's child"
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 198
+    },
+    {
+      "headword": "íntıssōd˘",
+      "headword_simple": "intissod",
+      "pos": "n.",
+      "english": [
+        "your (pl.) sister's child"
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 198
+    },
+    {
+      "headword": "tíntıssōd˘",
+      "headword_simple": "tintissod",
+      "pos": "n.",
+      "english": [
+        "their sister's child"
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 198
+    },
+    {
+      "headword": "súd",
+      "headword_simple": "sud",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§2495"
+      ],
+      "english": [
+        "miss",
+        "fail to attain"
+      ],
+      "verb_forms": {
+        "present": "ai˘súdri˘",
+        "perfect": "ai˘súdkori˘ (sútk-)",
+        "imperative": "sút!"
+      },
+      "compounds": [
+        {
+          "form": "súdar˘",
+          "meaning": "missing, failure to attain",
+          "grammar_ref": "§§2200ff."
+        },
+        {
+          "form": "sudíd",
+          "meaning": "missing, failure to attain",
+          "grammar_ref": "§§2256ff."
+        },
+        {
+          "form": "súd-bŭ-",
+          "meaning": "be in a missed state or condition",
+          "grammar_ref": "§3931β"
+        },
+        {
+          "form": "sudεd-ág-",
+          "meaning": "be in the situation of having missed",
+          "grammar_ref": "§§3877ff."
+        },
+        {
+          "form": "súd-kattı-",
+          "meaning": "be missed",
+          "grammar_ref": "§4093"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tεr˘bundúkkεğ˘ğómkó, súdkó˘",
+          "english": "he (has) fired and missed."
+        },
+        {
+          "nubian": "X. dúrkoná? Y. súdkori˘",
+          "english": "X. did you get it? Y. I (have) missed it."
+        },
+        {
+          "nubian": "gókkas˘sútkori˘",
+          "english": "I (have) missed the pigeon."
+        },
+        {
+          "nubian": "gεlgı˘sútkó",
+          "english": "he (has) missed the gazelle."
+        }
+      ],
+      "arabic_translation": "أخفق، أضاع",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 198
+    },
+    {
+      "headword": "súd˘",
+      "headword_simple": "sud",
+      "pos": "adj. n.",
+      "grammar_refs": [
+        "§4954",
+        "§2495"
+      ],
+      "english": [
+        "empty",
+        "vacant",
+        "bare",
+        "mere",
+        "emptiness",
+        "vacancy",
+        "nothing"
+      ],
+      "object_form": "súdk(ı)˘, sútk(ı)˘, sútt(ı)˘",
+      "plural_form": "súdı˘",
+      "usage_examples": [
+        {
+          "nubian": "ıbríg˘súdk˘εttágon˘",
+          "english": "(s)he (has) brought the (an) empty pot."
+        },
+        {
+          "nubian": "sandúg˘súdun˘",
+          "english": "the box is empty."
+        },
+        {
+          "nubian": "ınğáhw˘éssı˘súdun˘",
+          "english": "this coffee is mere water."
+        },
+        {
+          "nubian": "ím˘bélεd˘éskεs˘súdun˘",
+          "english": "this country is all dust, lit. is mere dust."
+        },
+        {
+          "nubian": "ín˘sún˘dógor˘génun˘",
+          "english": "this is better than nothing"
+        }
+      ],
+      "arabic_translation": "فارغ، لا شيء",
+      "categories": [
+        "descriptor"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 198
+    },
+    {
+      "headword": "súd-ır˘",
+      "headword_simple": "sud-ir",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4446"
+      ],
+      "english": [
+        "in vacancy",
+        "vacantly",
+        "merely",
+        "only",
+        "just"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "súdır˘ágı̆n˘",
+          "english": "(s)he (it) just sits, i.e. is doing nothing, merely exists."
+        },
+        {
+          "nubian": "ai˘súdır˘ágri˘",
+          "english": "I am unoccupied (at leisure)."
+        },
+        {
+          "nubian": "súdır˘dán˘",
+          "english": "(s)he (it) merely is present, i.e. is present and does nothing."
+        }
+      ],
+      "arabic_translation": "مجرد، هكذا فقط",
+      "arabic_script": "يقعُد ساكت",
+      "categories": [
+        "adverbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 198
+    },
+    {
+      "headword": "súdnagar˘",
+      "headword_simple": "sudnagar",
+      "pos": "n.",
+      "english": [
+        "time or situation in which one has nothing to do",
+        "spare time",
+        "leisure"
+      ],
+      "verb_forms": {
+        "present": "súdn˘agárk(ı)˘, -ki˘ and sūdnagárk(ı)˘, -ki˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ar˘sūdnagárkı˘dóllu˘",
+          "english": "we want (like) leisure."
+        },
+        {
+          "nubian": "âi˘sūdnagárk˘εlkómunun˘",
+          "english": "I (have) found no leisure."
+        }
+      ],
+      "categories": [
+        "time",
+        "state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "súd-an-",
+      "headword_simple": "sudan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910a"
+      ],
+      "english": [
+        "become empty"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gırbád˘súdankó˘",
+          "english": "the water-skin (has) got empty."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "súdam-bū",
+      "headword_simple": "sudambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in an emptying or empty state or condition"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "sūdan-túrb(ı)",
+      "headword_simple": "sudanturbi",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§520",
+        "§4151"
+      ],
+      "english": [
+        "lie empty"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "sūdantúrb-an",
+      "headword_simple": "sudanturban",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "let lie empty"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘agárkı˘sūdantúbbá˘",
+          "english": "let this place remain empty (keep this place clear)."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "súdır-bū-",
+      "headword_simple": "sudirbu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3945"
+      ],
+      "english": [
+        "be in an empty state or condition",
+        "lie vacant",
+        "lie idle"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tér˘árıd˘súdırbú, búrú˘ that (§5105) land lies waste, it is uncultivated.",
+          "english": "that land lies waste, it is uncultivated."
+        },
+        {
+          "nubian": "tér˘árıd˘εwırbúmunun, súdırbūl-tànnan˘",
+          "english": "that land is not under cultivation, it is what is lying fallow."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "súdk-ır",
+      "headword_simple": "sudkir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3702"
+      ],
+      "english": [
+        "cause or allow to be empty",
+        "render empty"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "súdkır-an",
+      "headword_simple": "sudkiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3904"
+      ],
+      "english": [
+        "tell to empty",
+        "let empty"
+      ],
+      "categories": [
+        "state",
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "sútte˘",
+      "headword_simple": "sutte",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4408"
+      ],
+      "english": [
+        "quickly",
+        "fast"
+      ],
+      "verb_forms": {
+        "imperative": "sútte˘tá!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âi˘sútte˘báuri",
+          "english": "I shall do it quickly."
+        },
+        {
+          "nubian": "sútte˘bınógri˘",
+          "english": "I shall go quickly."
+        },
+        {
+          "nubian": "sútte˘étta˘",
+          "english": "bring him (her, it, them) quickly."
+        },
+        {
+          "nubian": "sútte˘ettáran˘",
+          "english": "tell him (her) to bring him (her, it, them) quickly."
+        },
+        {
+          "nubian": "sútte˘tá! (sútte˘tal §1742)",
+          "english": "come quickly!"
+        },
+        {
+          "nubian": "sútte˘táwε!",
+          "english": "come (pl.) quickly!"
+        }
+      ],
+      "categories": [
+        "speed"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "sútté!",
+      "headword_simple": "sutte",
+      "pos": "interj. and v. imperat.",
+      "grammar_refs": [
+        "§3601"
+      ],
+      "english": [
+        "quick!",
+        "be quick!",
+        "make haste!"
+      ],
+      "verb_forms": {
+        "imperative": "sútté!"
+      },
+      "categories": [
+        "speed",
+        "exclamation"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "sutte-nóg",
+      "headword_simple": "suttenog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4127"
+      ],
+      "english": [
+        "go quickly"
+      ],
+      "categories": [
+        "movement",
+        "speed"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "suttenóg-an",
+      "headword_simple": "suttenogan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell or allow to go quickly"
+      ],
+      "categories": [
+        "speech",
+        "speed"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "sutte-tá",
+      "headword_simple": "sutteta",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4127"
+      ],
+      "english": [
+        "come quickly"
+      ],
+      "categories": [
+        "movement",
+        "speed"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "suttetár-an",
+      "headword_simple": "suttetaran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell or allow to come quickly"
+      ],
+      "categories": [
+        "speech",
+        "speed"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "sutt-εttá",
+      "headword_simple": "suttetta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3855"
+      ],
+      "english": [
+        "bring quickly"
+      ],
+      "categories": [
+        "movement",
+        "speed"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "suttεttár-an",
+      "headword_simple": "suttettaran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell or allow to bring quickly"
+      ],
+      "categories": [
+        "speech",
+        "speed"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "sūdā́n˘",
+      "headword_simple": "sudaan",
+      "pos": "n.",
+      "grammar_refs": [
+        "§956a",
+        "§6007"
+      ],
+      "english": [
+        "the Sudan"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sūdándo˘",
+          "english": "in (to) the Sudan."
+        },
+        {
+          "nubian": "sūdándo˘",
+          "english": "(s)he is in the Sudan."
+        }
+      ],
+      "etymology": "[السودان < ssūdā́n the blacks]",
+      "arabic_translation": "السودان",
+      "arabic_script": "السودان",
+      "categories": [
+        "location",
+        "places"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "sūdā́n-d(ı)˘",
+      "headword_simple": "sudaandi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to the Sudan",
+        "of the Sudan",
+        "Sudanese"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "demonyms",
+        "adjectives"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "suffāra˘",
+      "headword_simple": "suffaara",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1336"
+      ],
+      "english": [
+        "whistle (instrument)"
+      ],
+      "etymology": "[< Sudan Ar. صفّارة id. §1336]",
+      "arabic_translation": "صافرة",
+      "arabic_script": "صفّارة",
+      "categories": [
+        "tools",
+        "music"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 198
+    },
+    {
+      "headword": "súfra",
+      "headword_simple": "sufra",
+      "pos": "n.",
+      "english": [
+        "table (for meals)"
+      ],
+      "verb_forms": {
+        "present": "(-rȧ˘)"
+      },
+      "usage_examples": [],
+      "etymology": "[< سُفْرَة id.]",
+      "arabic_translation": "سفرة",
+      "arabic_script": "سُفْرَة",
+      "categories": [
+        "furniture",
+        "household"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 198
+    },
+    {
+      "headword": "sufráġı",
+      "headword_simple": "sufragi",
+      "pos": "n.",
+      "english": [
+        "table-waiter",
+        "waiter"
+      ],
+      "object_form": "-ġıg˘",
+      "plural_form": "sufraġínč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "sufraġínčı˘dámunan",
+          "english": "there are no waiters (the waiters are absent)."
+        },
+        {
+          "nubian": "X. mınín˘ġéllıġ˘āġāuran?",
+          "english": "what work are they doing?"
+        },
+        {
+          "nubian": "Y. sufraġínčí",
+          "english": "they are waiters."
+        }
+      ],
+      "arabic_translation": "سفرجي",
+      "arabic_script": "سُفْرَجِي",
+      "categories": [
+        "profession"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 198
+    },
+    {
+      "headword": "súg˘",
+      "headword_simple": "sug",
+      "pos": "n.",
+      "english": [
+        "large round flat loaf or cake, two or three inches thick and 20 inches or so in diameter, made esp. for use on journeys"
+      ],
+      "object_form": "súgk(ı)˘, súkk(ı)˘, -ki˘",
+      "plural_form": "súgı˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "súk˘kóččérro˘bíllēgoŋ˘undúddan˘ kóččérro˘béntigoŋ˘undúddan",
+          "english": "in some cakes they put onions as well (s.v. -on), in others they put dates as well."
+        },
+        {
+          "nubian": "súg˘maróndı˘dấn˘ılléndı˘dấn",
+          "english": "there is cake made of millet and (cake) made of wheat."
+        }
+      ],
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 198
+    },
+    {
+      "headword": "súgar",
+      "headword_simple": "sugar",
+      "pos": "n.",
+      "english": [
+        "satchel",
+        "bag attached to the body"
+      ],
+      "object_form": "sugárk(ı)˘, -ki˘",
+      "plural_form": "súgarı˘",
+      "verb_forms": {},
+      "categories": [
+        "objects"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 198
+    },
+    {
+      "headword": "súg",
+      "headword_simple": "sug",
+      "pos": "v.t.",
+      "english": [
+        "bake",
+        "make (the cake called súg)"
+      ],
+      "verb_forms": {
+        "present": "âı˘súgrı, er˘súgın (súgī, súgí) ; perf. âı˘súgkori (súkkori). imperat. súk!"
+      },
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 198
+    },
+    {
+      "headword": "súg-bū-",
+      "headword_simple": "sug-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a baked state or condition"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "kál˘súggūn",
+          "english": "the bread is (has been) baked."
+        }
+      ],
+      "categories": [
+        "state",
+        "cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 198
+    },
+    {
+      "headword": "súg",
+      "headword_simple": "sug",
+      "pos": "n.",
+      "english": [
+        "market"
+      ],
+      "object_form": "súgk(ı)˘, súkk(ı)˘, -ki˘",
+      "plural_form": "súgı˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "súgır˘",
+          "english": "in (to) the market."
+        },
+        {
+          "nubian": "súgır˘",
+          "english": "(s)he (it) is (they are) in the market."
+        }
+      ],
+      "arabic_translation": "سوق",
+      "arabic_script": "سُوق",
+      "categories": [
+        "places"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 198
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "book_page_number": 159,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "taf",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "taf"
+        },
+        {
+          "dialect": "M",
+          "form": "taffir"
+        },
+        {
+          "dialect": "D",
+          "form": "tobb"
+        }
+      ],
+      "english": [
+        "dip",
+        "dip bread in milk",
+        "quench"
+      ],
+      "variant_forms": [
+        "taffir",
+        "tobb"
+      ],
+      "cognates": [],
+      "arabic_translation": "ghamsa",
+      "arabic_script": "غمس",
+      "ipa": "/taf/",
+      "simple_roman": "taf",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kaba-gi milk-ir taf-fir. = Dip the bread in the milk."
+    },
+    {
+      "headword": "taf",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "taf"
+        },
+        {
+          "dialect": "ON",
+          "form": "ΤΑΦ"
+        }
+      ],
+      "english": [
+        "side",
+        "part"
+      ],
+      "cognates": [],
+      "arabic_translation": "janib",
+      "arabic_script": "جانب",
+      "ipa": "/taf/",
+      "simple_roman": "taf",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "táffab",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "táffab"
+        }
+      ],
+      "english": [
+        "his father",
+        "her father"
+      ],
+      "cognates": [],
+      "arabic_translation": "abuhu",
+      "arabic_script": "أبوه",
+      "ipa": "/ˈtaf.fab/",
+      "simple_roman": "taffab",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "fáb",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tag",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tag"
+        },
+        {
+          "dialect": "KDM",
+          "form": "tág-ir"
+        },
+        {
+          "dialect": "K",
+          "form": "tage-dí"
+        },
+        {
+          "dialect": "DM",
+          "form": "tágé-ndi"
+        },
+        {
+          "dialect": "DM",
+          "form": "tagétti"
+        }
+      ],
+      "english": [
+        "be covered",
+        "cover",
+        "lid",
+        "cloak"
+      ],
+      "variant_forms": [
+        "tág-ir",
+        "tage-dí",
+        "tagáddi",
+        "tágé-ndi",
+        "tág-indí",
+        "tagétti",
+        "taga-dí",
+        "tagre-dí"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tāgo",
+          "meaning": "a cover"
+        },
+        {
+          "language": "Hamitic",
+          "form": "tuk",
+          "meaning": "to cover"
+        }
+      ],
+      "arabic_translation": "ghita'",
+      "arabic_script": "غطاء",
+      "ipa": "/taɡ/",
+      "simple_roman": "tag",
+      "categories": [
+        "action",
+        "house",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kaba-gi tag-ir. = Cover the food."
+    },
+    {
+      "headword": "-tág",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "-tág"
+        },
+        {
+          "dialect": "M",
+          "form": "-tán"
+        },
+        {
+          "dialect": "ON",
+          "form": "ΤΑΓΚ"
+        }
+      ],
+      "english": [
+        "till",
+        "when",
+        "before"
+      ],
+      "usage_examples": [
+        "mulki nál-men-tág till they see the kingdom.",
+        "ičí-gi ew-men-tág before they had washed their hands.",
+        "sit-tág when?",
+        "sittág-bókon till when?"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "teng",
+          "meaning": "until"
+        },
+        {
+          "language": "Nilotic",
+          "form": "čañ",
+          "meaning": "day, time"
+        }
+      ],
+      "arabic_translation": "hatta",
+      "arabic_script": "حتى",
+      "ipa": "/taːɡ/",
+      "simple_roman": "taag",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "táia",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "táia"
+        },
+        {
+          "dialect": "K",
+          "form": "taya"
+        }
+      ],
+      "english": [
+        "herd",
+        "companies"
+      ],
+      "variant_forms": [
+        "táia táia-ña",
+        "taya taya-ged"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "tay'a-t",
+          "meaning": "herd"
+        }
+      ],
+      "arabic_translation": "qati'",
+      "arabic_script": "قطيع",
+      "ipa": "/ˈta.ja/",
+      "simple_roman": "taya",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tain",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tain"
+        },
+        {
+          "dialect": "M",
+          "form": "tańń"
+        }
+      ],
+      "english": [
+        "come",
+        "go",
+        "pass by"
+      ],
+      "cognates": [],
+      "arabic_translation": "ja'a",
+      "arabic_script": "جاء",
+      "ipa": "/tain/",
+      "simple_roman": "tain",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "táj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "táj"
+        }
+      ],
+      "english": [
+        "suffer the pangs of labour",
+        "travail"
+      ],
+      "usage_examples": [
+        "in mallē-gōn tájár-na ugud-ar ter-an = But all these things are the beginning of travail."
+      ],
+      "cognates": [],
+      "arabic_translation": "makhad",
+      "arabic_script": "مخاض",
+      "ipa": "/taːdʒ/",
+      "simple_roman": "taj",
+      "categories": [
+        "body",
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tájín",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "tájín"
+        }
+      ],
+      "english": [
+        "saucepan",
+        "cooking pot"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "tājín",
+          "meaning": "pan"
+        }
+      ],
+      "arabic_translation": "tajin",
+      "arabic_script": "طاجن",
+      "ipa": "/ˈtaː.dʒiːn/",
+      "simple_roman": "taajiin",
+      "categories": [
+        "tool",
+        "house",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tak",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "tak"
+        }
+      ],
+      "english": [
+        "bind",
+        "braid"
+      ],
+      "cognates": [],
+      "arabic_translation": "jadala",
+      "arabic_script": "جدل",
+      "ipa": "/tak/",
+      "simple_roman": "tak",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tak",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tak"
+        }
+      ],
+      "english": [
+        "enter"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tek",
+          "meaning": "go"
+        }
+      ],
+      "arabic_translation": "dakhala",
+      "arabic_script": "دخل",
+      "ipa": "/tak/",
+      "simple_roman": "tak",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "taka",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "taka"
+        },
+        {
+          "dialect": "M",
+          "form": "taka-n"
+        }
+      ],
+      "english": [
+        "quickly"
+      ],
+      "cognates": [],
+      "arabic_translation": "bi-sur'a",
+      "arabic_script": "بسرعة",
+      "ipa": "/ˈta.ka/",
+      "simple_roman": "taka",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "taka taka jū! = Go quickly!"
+    },
+    {
+      "headword": "takk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "takk"
+        },
+        {
+          "dialect": "ON",
+          "form": "ТАК"
+        }
+      ],
+      "english": [
+        "passive suffix",
+        "stick in throat"
+      ],
+      "usage_examples": [
+        "mer-takk be cut.",
+        "ólli-takk be hung.",
+        "kúsu aigi takki-kiróssan the meat stuck in my throat."
+      ],
+      "cognates": [],
+      "arabic_translation": "lahila al-majhul",
+      "arabic_script": "لاحقة المجهول",
+      "ipa": "/takː/",
+      "simple_roman": "takk",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tal"
+        }
+      ],
+      "english": [
+        "bamboo"
+      ],
+      "cognates": [],
+      "arabic_translation": "khayzaran",
+      "arabic_script": "خيزران",
+      "ipa": "/tal/",
+      "simple_roman": "tal",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tal"
+        }
+      ],
+      "english": [
+        "rope for tethering goats",
+        "tether"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tol",
+          "meaning": "rope"
+        }
+      ],
+      "arabic_translation": "habl",
+      "arabic_script": "حبل",
+      "ipa": "/tal/",
+      "simple_roman": "tal",
+      "categories": [
+        "tool",
+        "animal",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "talb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "talb"
+        },
+        {
+          "dialect": "M",
+          "form": "tab"
+        },
+        {
+          "dialect": "M",
+          "form": "taf"
+        }
+      ],
+      "english": [
+        "dip in water"
+      ],
+      "cognates": [],
+      "arabic_translation": "ghams",
+      "arabic_script": "غمس",
+      "ipa": "/talb/",
+      "simple_roman": "talb",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "talín",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "talín"
+        },
+        {
+          "dialect": "K",
+          "form": "tain"
+        },
+        {
+          "dialect": "M",
+          "form": "tańń"
+        }
+      ],
+      "english": [
+        "go",
+        "come"
+      ],
+      "variant_forms": [
+        "taim-bül",
+        "talín-bül"
+      ],
+      "cognates": [],
+      "arabic_translation": "ja'a",
+      "arabic_script": "جاء",
+      "ipa": "/ta.ˈliːn/",
+      "simple_roman": "taliin",
+      "categories": [
+        "action",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tall",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tall"
+        }
+      ],
+      "english": [
+        "lick water"
+      ],
+      "cognates": [],
+      "arabic_translation": "lahasa",
+      "arabic_script": "لحس",
+      "ipa": "/talː/",
+      "simple_roman": "tall",
+      "categories": [
+        "animal",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tam",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tam"
+        }
+      ],
+      "english": [
+        "not",
+        "negative imperative suffix"
+      ],
+      "usage_examples": [
+        "toga-tam-ē do not strike.",
+        "toga-tam-ana do not strike (plural)."
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "tm",
+          "meaning": "not"
+        }
+      ],
+      "arabic_translation": "la",
+      "arabic_script": "لا (للنهي)",
+      "ipa": "/tam/",
+      "simple_roman": "tam",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 159 focuses on the beginning of the 'T' section, covering entries from 'taf' to 'tam'. Many entries refer to movement verbs (talín, tain) or actions like covering (tag) and dipping (talb)."
+}

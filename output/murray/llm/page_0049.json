@@ -1,0 +1,226 @@
+{
+  "page_number": 1,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "a",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "a"
+        }
+      ],
+      "english": [
+        "say",
+        "speak"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "-u pl. -a"
+        },
+        {
+          "language": "Nilotic",
+          "form": "a"
+        }
+      ]
+    },
+    {
+      "headword": "-a",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "M.Mid",
+          "romanization": "-a"
+        }
+      ],
+      "english": [
+        "predicative suffix"
+      ]
+    },
+    {
+      "headword": "-ā",
+      "pos": "particle",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "-ā"
+        }
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "-ā"
+        },
+        {
+          "language": "Nilotic",
+          "form": "-ā"
+        }
+      ]
+    },
+    {
+      "headword": "ā",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KD",
+          "romanization": "ā"
+        }
+      ],
+      "english": [
+        "heart",
+        "soul",
+        "mind",
+        "self"
+      ]
+    },
+    {
+      "headword": "āg",
+      "pos": "prefix",
+      "forms": [
+        {
+          "dialect": "KM",
+          "romanization": "āg"
+        }
+      ],
+      "english": [
+        "prefixed to the verb to express habit"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "a-"
+        }
+      ]
+    },
+    {
+      "headword": "-ā",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "romanization": "-ā"
+        }
+      ],
+      "english": [
+        "in order that"
+      ]
+    },
+    {
+      "headword": "-ab",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "-ab"
+        }
+      ],
+      "english": [
+        "children of",
+        "commonly suffixed to tribal names"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "-ab"
+        }
+      ]
+    },
+    {
+      "headword": "ab",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "romanization": "ab"
+        }
+      ],
+      "english": [
+        "throw",
+        "rock in the arms"
+      ]
+    },
+    {
+      "headword": "āb",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "āb"
+        }
+      ],
+      "english": [
+        "small steep bank of alluvium"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "abā hillock"
+        }
+      ]
+    },
+    {
+      "headword": "ab",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "romanization": "ab"
+        }
+      ],
+      "english": [
+        "catch",
+        "catch in the arms",
+        "catch in a net",
+        "scoop up",
+        "skim"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gab"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kab"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kafe"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kob"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kab"
+        }
+      ]
+    },
+    {
+      "headword": "aba",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "romanization": "aba"
+        }
+      ],
+      "english": [
+        "some one",
+        "any one"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "abā man"
+        }
+      ]
+    }
+  ]
+}

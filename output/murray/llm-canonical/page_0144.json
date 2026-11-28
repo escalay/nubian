@@ -1,0 +1,543 @@
+{
+  "book_page_number": 96,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kenid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kenid"
+        },
+        {
+          "dialect": "K",
+          "form": "kégit"
+        }
+      ],
+      "english": [
+        "sister"
+      ],
+      "variant_forms": [
+        "indi-kégit"
+      ],
+      "arabic_translation": "ukht",
+      "arabic_script": "أخت",
+      "ipa": "/ˈke.nid/",
+      "simple_roman": "kenid",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ind-kégit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "indi-kégit"
+        }
+      ],
+      "english": [
+        "mother's sister",
+        "aunt"
+      ],
+      "arabic_translation": "khāla",
+      "arabic_script": "خالة",
+      "ipa": "/in.diˈke.git/",
+      "simple_roman": "indi-kegit",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "kégit",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kenn-īd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kenn-īd"
+        },
+        {
+          "dialect": "M",
+          "form": "ker-nīt"
+        }
+      ],
+      "english": [
+        "firebrand"
+      ],
+      "arabic_translation": "jamra",
+      "arabic_script": "جمرة",
+      "ipa": "/ˈken.niːd/",
+      "simple_roman": "kenniid",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kén-tē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kén-tē"
+        },
+        {
+          "dialect": "D",
+          "form": "kéntē"
+        },
+        {
+          "dialect": "K",
+          "form": "kēti"
+        }
+      ],
+      "english": [
+        "nest"
+      ],
+      "arabic_translation": "ʿush",
+      "arabic_script": "عش",
+      "ipa": "/ˈken.teː/",
+      "simple_roman": "kentee",
+      "categories": [
+        "nature",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "Kenūs",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "Kenūs"
+        }
+      ],
+      "english": [
+        "the Nile valley between Sebua and Aswan"
+      ],
+      "variant_forms": [
+        "knst"
+      ],
+      "usage_examples": [
+        "the Nile valley between Sebua and Aswan."
+      ],
+      "arabic_translation": "Kunūz",
+      "arabic_script": "كنوز",
+      "ipa": "/keˈnuːs/",
+      "simple_roman": "Kenuus",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kén-ū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kén-ū"
+        }
+      ],
+      "english": [
+        "heel"
+      ],
+      "variant_forms": [
+        "kōgē-n kén-ū"
+      ],
+      "arabic_translation": "kaʿb",
+      "arabic_script": "كعب",
+      "ipa": "/ˈke.nuː/",
+      "simple_roman": "kenuu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kēr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kēr"
+        }
+      ],
+      "english": [
+        "sing"
+      ],
+      "variant_forms": [
+        "ker-ē (song)"
+      ],
+      "arabic_translation": "yughannī",
+      "arabic_script": "يغني",
+      "ipa": "/keːr/",
+      "simple_roman": "keer",
+      "categories": [
+        "music",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kēr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kēr"
+        },
+        {
+          "dialect": "ON",
+          "form": "ΚΕΡ"
+        },
+        {
+          "dialect": "ON",
+          "form": "ΚΕΔΑ"
+        }
+      ],
+      "english": [
+        "mount",
+        "climb upon",
+        "ascend"
+      ],
+      "variant_forms": [
+        "kēra-fī",
+        "kēra-jū",
+        "kēra-kī",
+        "kēr-kir"
+      ],
+      "arabic_translation": "yatasallaqu",
+      "arabic_script": "يتسلق",
+      "ipa": "/keːr/",
+      "simple_roman": "keer",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kerbetīn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kerbetīn"
+        }
+      ],
+      "english": [
+        "tongs",
+        "large pincers"
+      ],
+      "arabic_translation": "kalbatān",
+      "arabic_script": "كلبتان",
+      "ipa": "/ker.beˈtiːn/",
+      "simple_roman": "kerbetiin",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kere-ńe",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kere-ńe"
+        }
+      ],
+      "english": [
+        "elbow"
+      ],
+      "arabic_translation": "kūʿ",
+      "arabic_script": "كوع",
+      "ipa": "/keˈre.ɲe/",
+      "simple_roman": "kerenye",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kereń",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kereń"
+        },
+        {
+          "dialect": "KD",
+          "form": "koroy"
+        }
+      ],
+      "english": [
+        "crooked",
+        "bent"
+      ],
+      "variant_forms": [
+        "kereńe-būl",
+        "koroyē-būl"
+      ],
+      "arabic_translation": "aʿwaj",
+      "arabic_script": "أعوج",
+      "ipa": "/keˈreɲ/",
+      "simple_roman": "kereny",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kerker",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kerker"
+        }
+      ],
+      "english": [
+        "tremble",
+        "shake",
+        "quiver"
+      ],
+      "variant_forms": [
+        "kerker-īd (quivering)",
+        "kerker-kir (shake)"
+      ],
+      "arabic_translation": "yartajifu",
+      "arabic_script": "يرتجف",
+      "ipa": "/ˈker.ker/",
+      "simple_roman": "kerker",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kerri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kerri"
+        },
+        {
+          "dialect": "KM",
+          "form": "keri"
+        }
+      ],
+      "english": [
+        "house built of straw mats",
+        "booth",
+        "tabernacle"
+      ],
+      "variant_forms": [
+        "keri-čī (city)"
+      ],
+      "arabic_translation": "kūkḥ",
+      "arabic_script": "كوخ",
+      "ipa": "/ˈker.ri/",
+      "simple_roman": "kerri",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kerri",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kerri"
+        }
+      ],
+      "english": [
+        "bleed"
+      ],
+      "arabic_translation": "yanzifu",
+      "arabic_script": "ينزف",
+      "ipa": "/ˈker.ri/",
+      "simple_roman": "kerri",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kérrīt",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kérrīt"
+        }
+      ],
+      "english": [
+        "buttermilk"
+      ],
+      "usage_examples": [
+        "īči kérrīt - buttermilk"
+      ],
+      "arabic_translation": "laban khaḍḍ",
+      "arabic_script": "لبن خض",
+      "ipa": "/ˈker.riːt/",
+      "simple_roman": "kerriit",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kēs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kēs"
+        },
+        {
+          "dialect": "ON",
+          "form": "ΚOΚΚΙC"
+        }
+      ],
+      "english": [
+        "plague",
+        "molest",
+        "harm",
+        "injure"
+      ],
+      "variant_forms": [
+        "kēsdań (suffer loss)"
+      ],
+      "usage_examples": [
+        "nāl-ir-sum waw-ar kēs-ed-āg-irin-gi = He saw the rowing distressed them.",
+        "óddi kēsa-kī-bū = be between life and death."
+      ],
+      "arabic_translation": "yuʾdhī",
+      "arabic_script": "يؤذي",
+      "ipa": "/keːs/",
+      "simple_roman": "kees",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kesbit-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kesbit-ti"
+        }
+      ],
+      "english": [
+        "squirrel"
+      ],
+      "arabic_translation": "sinjāb",
+      "arabic_script": "سنجاب",
+      "ipa": "/kesˈbit.ti/",
+      "simple_roman": "kesbitti",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ketal",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ΚΕΤΔΛ"
+        }
+      ],
+      "english": [
+        "also",
+        "even"
+      ],
+      "arabic_translation": "ayḍan",
+      "arabic_script": "أيضاً",
+      "ipa": "/ˈke.tal/",
+      "simple_roman": "ketal",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ketili",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ketili"
+        }
+      ],
+      "english": [
+        "saddle"
+      ],
+      "arabic_translation": "sarj",
+      "arabic_script": "سرج",
+      "ipa": "/keˈti.li/",
+      "simple_roman": "ketili",
+      "categories": [
+        "animal",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 96 of Murray's dictionary. Note that 'kēr' appears as two distinct entries (one intransitive 'sing', one transitive 'mount'). 'Kenūs' refers to the Kenzi territory/people. 'ketal' is identified primarily as an Old Nubian form. Variant 'indi-kégit' describes a maternal aunt."
+}

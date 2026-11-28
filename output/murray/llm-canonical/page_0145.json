@@ -1,0 +1,613 @@
+{
+  "book_page_number": 97,
+  "letter_section": "k",
+  "entries": [
+    {
+      "headword": "kēwi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kēwi"
+        },
+        {
+          "dialect": "KDM",
+          "form": "kēu"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ke-to"
+        },
+        {
+          "dialect": "K",
+          "form": "kēw"
+        }
+      ],
+      "english": [
+        "arm",
+        "palm of the hand",
+        "slap with the open hand",
+        "cubit",
+        "ell"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kaff",
+          "meaning": "palm"
+        }
+      ],
+      "arabic_translation": "ذراع",
+      "arabic_script": "ذراع",
+      "ipa": "/ˈkeː.wi/",
+      "simple_roman": "kewi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kēwi-r-ai. = With my palm."
+    },
+    {
+      "headword": "kewid",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kewid"
+        }
+      ],
+      "english": [
+        "remain",
+        "be"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "te-ḳa-waṭa",
+          "meaning": "Amharic cognate"
+        }
+      ],
+      "arabic_translation": "بقي",
+      "arabic_script": "بقي",
+      "ipa": "/ˈke.wid/",
+      "simple_roman": "kewid",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kewid-i! = Remain!"
+    },
+    {
+      "headword": "kī",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kī"
+        },
+        {
+          "dialect": "M",
+          "form": "kir"
+        }
+      ],
+      "english": [
+        "come"
+      ],
+      "arabic_translation": "جاء",
+      "arabic_script": "جاء",
+      "ipa": "/kiː/",
+      "simple_roman": "ki",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "kir",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai kī-re. = I came."
+    },
+    {
+      "headword": "kī",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kī"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kī"
+        }
+      ],
+      "english": [
+        "hear"
+      ],
+      "arabic_translation": "سمع",
+      "arabic_script": "سمع",
+      "ipa": "/kiː/",
+      "simple_roman": "ki",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter-ka kī-r. = Hear him."
+    },
+    {
+      "headword": "kīb",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kīb"
+        }
+      ],
+      "english": [
+        "fold"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kabb",
+          "meaning": "roll up thread"
+        }
+      ],
+      "arabic_translation": "طوى",
+      "arabic_script": "طوى",
+      "simple_roman": "kib",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kib",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kib"
+        }
+      ],
+      "english": [
+        "fit",
+        "suit"
+      ],
+      "variant_forms": [
+        "kiberar"
+      ],
+      "usage_examples": [
+        "káde ai-godōn kibe-būm",
+        "welīli werē-kodōn kibe-būran"
+      ],
+      "arabic_translation": "ناسب",
+      "arabic_script": "ناسب",
+      "ipa": "/kib/",
+      "simple_roman": "kib",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "káde ai-godōn kibe-būm. = The clothes fit me."
+    },
+    {
+      "headword": "kibedy",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kibedy"
+        }
+      ],
+      "english": [
+        "crocodile"
+      ],
+      "arabic_translation": "تمساح",
+      "arabic_script": "تمساح",
+      "ipa": "/kiˈbe.di/",
+      "simple_roman": "kibedy",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kiččā-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kiččā-d"
+        }
+      ],
+      "english": [
+        "gazelle"
+      ],
+      "variant_forms": [
+        "kiččād-n aman"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ašinka-t",
+          "meaning": "Auelimmiden"
+        }
+      ],
+      "arabic_translation": "غزال",
+      "arabic_script": "غزال",
+      "ipa": "/kit͡ʃˈt͡ʃaːd/",
+      "simple_roman": "kicchaad",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kīd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kīd"
+        },
+        {
+          "dialect": "K",
+          "form": "kit"
+        },
+        {
+          "dialect": "K",
+          "form": "kuti"
+        }
+      ],
+      "english": [
+        "stone",
+        "rock"
+      ],
+      "variant_forms": [
+        "kīd-in tū",
+        "kīd-in fénti",
+        "tūlli-n kīd"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "koto",
+          "meaning": "Gurague"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kit",
+          "meaning": "Shilluk"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kitte",
+          "meaning": "Barea quartz"
+        }
+      ],
+      "arabic_translation": "حجر",
+      "arabic_script": "حجر",
+      "ipa": "/kiːd/",
+      "simple_roman": "kiid",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kid",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kid"
+        },
+        {
+          "dialect": "M",
+          "form": "kida-fī"
+        }
+      ],
+      "english": [
+        "remain",
+        "be left over"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ḥad",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "فائض",
+      "arabic_script": "بقي",
+      "ipa": "/kid/",
+      "simple_roman": "kid",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kid",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kid"
+        }
+      ],
+      "english": [
+        "ten"
+      ],
+      "usage_examples": [
+        "kid tūsko",
+        "kid kémso"
+      ],
+      "arabic_translation": "عشرة",
+      "arabic_script": "عشرة",
+      "ipa": "/kid/",
+      "simple_roman": "kid",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kid tūsko. = Thirty."
+    },
+    {
+      "headword": "kīd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kīd"
+        },
+        {
+          "dialect": "M",
+          "form": "kídě"
+        },
+        {
+          "dialect": "M",
+          "form": "kīd-ēr"
+        },
+        {
+          "dialect": "KD",
+          "form": "kína"
+        }
+      ],
+      "english": [
+        "some",
+        "a little"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "kt",
+          "meaning": "Ancient Egyptian"
+        },
+        {
+          "language": "Coptic",
+          "form": "ⲕⲟ̥ⲥⲓ",
+          "meaning": "small"
+        }
+      ],
+      "arabic_translation": "بعض",
+      "arabic_script": "بعض",
+      "simple_roman": "kiid",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kid"
+        },
+        {
+          "dialect": "Dai",
+          "form": "keid"
+        }
+      ],
+      "english": [
+        "winter"
+      ],
+      "arabic_translation": "شتاء",
+      "arabic_script": "شتاء",
+      "ipa": "/kid/",
+      "simple_roman": "kid",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kīd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kīd"
+        },
+        {
+          "dialect": "KDM",
+          "form": "kíd-ir"
+        }
+      ],
+      "english": [
+        "make",
+        "do",
+        "cause"
+      ],
+      "arabic_translation": "فعل",
+      "arabic_script": "فعل",
+      "ipa": "/kiːd/",
+      "simple_roman": "kiid",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kīd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kīd"
+        },
+        {
+          "dialect": "KD",
+          "form": "kit"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "koī-dū"
+        },
+        {
+          "dialect": "Dai",
+          "form": "koi"
+        }
+      ],
+      "english": [
+        "bone"
+      ],
+      "arabic_translation": "عظم",
+      "arabic_script": "عظم",
+      "ipa": "/kiːd/",
+      "simple_roman": "kiid",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kīd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kīd"
+        },
+        {
+          "dialect": "ON",
+          "form": "KIT"
+        }
+      ],
+      "english": [
+        "clothe oneself",
+        "dress"
+      ],
+      "arabic_translation": "لبس",
+      "arabic_script": "لبس",
+      "ipa": "/kiːd/",
+      "simple_roman": "kiid",
+      "categories": [
+        "clothing",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kīd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kīd"
+        }
+      ],
+      "english": [
+        "scurf",
+        "dandruff"
+      ],
+      "arabic_translation": "قشرة",
+      "arabic_script": "قشرة الرأس",
+      "ipa": "/kiːd/",
+      "simple_roman": "kiid",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kídd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kídd"
+        },
+        {
+          "dialect": "KDM",
+          "form": "kíd"
+        },
+        {
+          "dialect": "KDM",
+          "form": "kídd-ir"
+        }
+      ],
+      "english": [
+        "immersed",
+        "drowned",
+        "immerse",
+        "drown"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kind",
+          "meaning": "Galla"
+        }
+      ],
+      "arabic_translation": "غمر",
+      "arabic_script": "غمر",
+      "ipa": "/ˈkidː/",
+      "simple_roman": "kidd",
+      "categories": [
+        "nature",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ā-kíd-ir-il. = The Baptist."
+    }
+  ],
+  "extraction_notes": "Multiple entries for 'kīd' exist with distinct meanings: stone, some, bone, dress, and dandruff. These are kept as separate entries to maintain distinct grammatical and semantic attributes. The entry for 'kidd' includes the derived title 'The Baptist' as an example from the text."
+}

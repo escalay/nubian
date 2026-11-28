@@ -1,0 +1,557 @@
+{
+  "book_page_number": 137,
+  "letter_section": "O",
+  "entries": [
+    {
+      "headword": "ok",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "ok"
+        },
+        {
+          "dialect": "ON",
+          "form": "ok"
+        },
+        {
+          "dialect": "KD",
+          "form": "eg-ir"
+        }
+      ],
+      "english": [
+        "sit",
+        "be on anything",
+        "hang",
+        "settle"
+      ],
+      "variant_forms": [
+        "ok-kir",
+        "matt-ókki",
+        "saīd-ókki",
+        "tīn-ókki"
+      ],
+      "arabic_translation": "jalasa",
+      "arabic_script": "جلس",
+      "ipa": "/ok/",
+      "simple_roman": "ok",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ōk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ōk"
+        }
+      ],
+      "english": [
+        "vomit"
+      ],
+      "usage_examples": [
+        "ōk"
+      ],
+      "arabic_translation": "taqayya'a",
+      "arabic_script": "تقيأ",
+      "ipa": "/oːk/",
+      "simple_roman": "ook",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "ok",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oké",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "oké"
+        }
+      ],
+      "english": [
+        "thread"
+      ],
+      "arabic_translation": "khayt",
+      "arabic_script": "خيط",
+      "ipa": "/ɔˈkɛ/",
+      "simple_roman": "oke",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ókka",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ókka"
+        }
+      ],
+      "english": [
+        "very much"
+      ],
+      "variant_forms": [
+        "ókka-gón"
+      ],
+      "arabic_translation": "kathiran",
+      "arabic_script": "كثيراً",
+      "ipa": "/ˈɔk.ka/",
+      "simple_roman": "okka",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "okke",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "okke"
+        },
+        {
+          "dialect": "Dai",
+          "form": "oku"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "akka"
+        }
+      ],
+      "english": [
+        "cotton"
+      ],
+      "arabic_translation": "quṭn",
+      "arabic_script": "قطن",
+      "ipa": "/ˈɔk.kɛ/",
+      "simple_roman": "okke",
+      "categories": [
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "okki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "okki"
+        }
+      ],
+      "english": [
+        "large iron nail"
+      ],
+      "arabic_translation": "mismār ḥadīdī kabīr",
+      "arabic_script": "مسمار حديدي كبير",
+      "ipa": "/ˈɔk.ki/",
+      "simple_roman": "okki",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "okōl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "okōl"
+        }
+      ],
+      "english": [
+        "fox",
+        "jackal"
+      ],
+      "arabic_translation": "tha'lab",
+      "arabic_script": "ثعلب",
+      "ipa": "/ɔˈkoːl/",
+      "simple_roman": "okool",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ok-ur",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ok-ur"
+        }
+      ],
+      "english": [
+        "in the neighbourhood"
+      ],
+      "arabic_translation": "fī al-jiwār",
+      "arabic_script": "في الجوار",
+      "ipa": "/ˈɔk.ur/",
+      "simple_roman": "ok-ur",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "-ol",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "-ol"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-al"
+        }
+      ],
+      "english": [
+        "verbal suffix"
+      ],
+      "usage_examples": [
+        "šu-ol",
+        "take-al"
+      ],
+      "arabic_translation": "lāḥiqa fi'liyya",
+      "arabic_script": "لاحقة فعلية",
+      "ipa": "/ol/",
+      "simple_roman": "ol",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ol",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ol"
+        },
+        {
+          "dialect": "KDM",
+          "form": "el"
+        }
+      ],
+      "english": [
+        "this"
+      ],
+      "variant_forms": [
+        "ól-gón",
+        "ol-óngu"
+      ],
+      "arabic_translation": "hādhā",
+      "arabic_script": "هذا",
+      "ipa": "/ɔl/",
+      "simple_roman": "ol",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "olā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "olā"
+        }
+      ],
+      "english": [
+        "room"
+      ],
+      "arabic_translation": "ghurfa",
+      "arabic_script": "غرفة",
+      "ipa": "/ɔˈlaː/",
+      "simple_roman": "olaa",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ólisē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ólisē"
+        },
+        {
+          "dialect": "M",
+          "form": "golis-ē"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ule"
+        }
+      ],
+      "english": [
+        "gum",
+        "juice"
+      ],
+      "variant_forms": [
+        "ule-n"
+      ],
+      "arabic_translation": "ṣamgh",
+      "arabic_script": "صمغ",
+      "ipa": "/ˈɔ.li.sɛː/",
+      "simple_roman": "olisee",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ólgon",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ólgon"
+        },
+        {
+          "dialect": "M",
+          "form": "órgon"
+        },
+        {
+          "dialect": "K",
+          "form": "elgón"
+        }
+      ],
+      "english": [
+        "still",
+        "yet"
+      ],
+      "arabic_translation": "lā yazāl",
+      "arabic_script": "لا يزال",
+      "ipa": "/ˈɔl.gɔn/",
+      "simple_roman": "olgon",
+      "categories": [
+        "time",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "oll",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "oll"
+        }
+      ],
+      "english": [
+        "draw water",
+        "pour out"
+      ],
+      "variant_forms": [
+        "olli",
+        "aman-olli"
+      ],
+      "arabic_translation": "yasḥab al-mā'",
+      "arabic_script": "يسحب الماء",
+      "ipa": "/ɔlː/",
+      "simple_roman": "oll",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "öll",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "öll"
+        },
+        {
+          "dialect": "ON",
+          "form": "oλ"
+        },
+        {
+          "dialect": "KD",
+          "form": "söll"
+        }
+      ],
+      "english": [
+        "hang",
+        "hang down",
+        "weigh",
+        "fish",
+        "rock in a swing",
+        "shake"
+      ],
+      "variant_forms": [
+        "ólli-dañ",
+        "óll-ir",
+        "óll-alē"
+      ],
+      "arabic_translation": "‘allaqa",
+      "arabic_script": "علق",
+      "ipa": "/œlː/",
+      "simple_roman": "oll",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "olli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "olli"
+        }
+      ],
+      "english": [
+        "dance"
+      ],
+      "arabic_translation": "raqṣ",
+      "arabic_script": "رقص",
+      "ipa": "/ˈɔl.li/",
+      "simple_roman": "olli",
+      "categories": [
+        "music",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ólli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ólli"
+        }
+      ],
+      "english": [
+        "shade"
+      ],
+      "usage_examples": [
+        "ten ólli máres-un its shade is deficient."
+      ],
+      "arabic_translation": "ẓill",
+      "arabic_script": "ظل",
+      "ipa": "/ˈɔl.li/",
+      "simple_roman": "olli",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "olli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "olli"
+        }
+      ],
+      "english": [
+        "the hands when brought together"
+      ],
+      "usage_examples": [
+        "esi-gi olli-ge(d) nī! make a cup with your hands and drink!",
+        "olli-g ā-tōg clap the hands (a sign of discontent)."
+      ],
+      "arabic_translation": "kofouf al-yad",
+      "arabic_script": "كفوف اليد مجموعة",
+      "ipa": "/ˈɔl.li/",
+      "simple_roman": "olli",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "olli-d",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "olli-d"
+        }
+      ],
+      "english": [
+        "quick",
+        "active",
+        "light"
+      ],
+      "variant_forms": [
+        "ollida-kir",
+        "ollid-añ"
+      ],
+      "arabic_translation": "sarī'",
+      "arabic_script": "سريع",
+      "ipa": "/ɔˈlːid/",
+      "simple_roman": "ollid",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted terms including variants for dwellings (mat-okki) and complex adverbials (okka-gon). Noted vocalic length markings in IPA where Murray used macrons. Old Nubian forms (oλ) and Kordofan variants (oku, akka) included."
+}

@@ -1,0 +1,673 @@
+{
+  "book_page_number": 188,
+  "letter_section": "W/Y",
+  "entries": [
+    {
+      "headword": "wíssi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wíssi"
+        }
+      ],
+      "english": [
+        "grandchild's child"
+      ],
+      "variant_forms": [
+        "ássi-n wíssi"
+      ],
+      "usage_examples": [
+        "in ássi-n wíssi grandchild's child."
+      ],
+      "arabic_translation": "ابن الحفيد",
+      "arabic_script": "ابن الحفيد",
+      "ipa": "/ˈwisːi/",
+      "simple_roman": "wissi",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wíssi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wíssi"
+        }
+      ],
+      "english": [
+        "move to and fro",
+        "shake"
+      ],
+      "variant_forms": [
+        "wíssi-kir"
+      ],
+      "usage_examples": [
+        "hǎnu ten ulúk-ki wíssi-kín KD. the ass shakes his ears."
+      ],
+      "arabic_translation": "هز",
+      "arabic_script": "هز",
+      "ipa": "/ˈwisːi/",
+      "simple_roman": "wissi",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "hǎnu ten ulúk-ki wíssi-kín. = The ass shakes his ears."
+    },
+    {
+      "headword": "wítti",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wítti"
+        }
+      ],
+      "english": [
+        "mad"
+      ],
+      "variant_forms": [
+        "witt-añ",
+        "witti-káne"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "walli",
+          "meaning": "madness"
+        }
+      ],
+      "arabic_translation": "مجنون",
+      "arabic_script": "مجنون",
+      "ipa": "/ˈwitːi/",
+      "simple_roman": "witti",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wíy",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wíy"
+        }
+      ],
+      "english": [
+        "be silent"
+      ],
+      "variant_forms": [
+        "wiyya-fí"
+      ],
+      "arabic_translation": "يصمت",
+      "arabic_script": "صمت",
+      "ipa": "/ˈwij/",
+      "simple_roman": "wiy",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wíyan",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wíya-n"
+        }
+      ],
+      "english": [
+        "always"
+      ],
+      "arabic_translation": "دائماً",
+      "arabic_script": "دائماً",
+      "ipa": "/ˈwija.n/",
+      "simple_roman": "wiyan",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "root": "wāi",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wiyyar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "wiyyar"
+        }
+      ],
+      "english": [
+        "guest-house"
+      ],
+      "arabic_translation": "مضافة",
+      "arabic_script": "بيت الضيافة",
+      "ipa": "/ˈwijːar/",
+      "simple_roman": "wiyyar",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wo",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wo"
+        }
+      ],
+      "english": [
+        "Oh!"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "a",
+          "meaning": "oh"
+        }
+      ],
+      "arabic_translation": "يا",
+      "arabic_script": "يا",
+      "ipa": "/wo/",
+      "simple_roman": "wo",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "woden",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "woden"
+        },
+        {
+          "dialect": "M",
+          "form": "oti"
+        }
+      ],
+      "english": [
+        "father-in-law"
+      ],
+      "arabic_translation": "حمو",
+      "arabic_script": "حمو",
+      "ipa": "/ˈwoden/",
+      "simple_roman": "woden",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "woi-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "woi-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "oi-ē"
+        }
+      ],
+      "english": [
+        "okra",
+        "bamia"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "wēka",
+          "meaning": "dried okra"
+        }
+      ],
+      "arabic_translation": "بامية",
+      "arabic_script": "بامية",
+      "ipa": "/woɪˈeː/",
+      "simple_roman": "woiee",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wolan-do",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "wolan-do"
+        }
+      ],
+      "english": [
+        "thin"
+      ],
+      "arabic_translation": "رقيق",
+      "arabic_script": "رقيق",
+      "ipa": "/woˈlan.do/",
+      "simple_roman": "wolando",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "won",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "won"
+        },
+        {
+          "dialect": "ON",
+          "form": "ōn"
+        }
+      ],
+      "english": [
+        "and",
+        "if"
+      ],
+      "arabic_translation": "إذا",
+      "arabic_script": "إذا",
+      "ipa": "/won/",
+      "simple_roman": "won",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wǒń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "wǒń"
+        },
+        {
+          "dialect": "DM",
+          "form": "oń"
+        },
+        {
+          "dialect": "K",
+          "form": "oi"
+        }
+      ],
+      "english": [
+        "weep"
+      ],
+      "arabic_translation": "يبكي",
+      "arabic_script": "بكى",
+      "ipa": "/wɔɲ/",
+      "simple_roman": "wony",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wud",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wud"
+        }
+      ],
+      "english": [
+        "put",
+        "place"
+      ],
+      "arabic_translation": "يضع",
+      "arabic_script": "وضع",
+      "ipa": "/wud/",
+      "simple_roman": "wud",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "ūd",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wuk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wuk"
+        }
+      ],
+      "english": [
+        "bark"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "waka",
+          "meaning": "a shout"
+        }
+      ],
+      "arabic_translation": "ينبح",
+      "arabic_script": "نباح",
+      "ipa": "/wuk/",
+      "simple_roman": "wuk",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wússi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wússi"
+        }
+      ],
+      "english": [
+        "window"
+      ],
+      "arabic_translation": "نافذة",
+      "arabic_script": "شباك",
+      "ipa": "/ˈwisːi/",
+      "simple_roman": "wussi",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "root": "waši",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wuš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wuš"
+        }
+      ],
+      "english": [
+        "strike",
+        "beat"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "wšwš",
+          "meaning": "strike"
+        },
+        {
+          "language": "Semitic",
+          "form": "wasa",
+          "meaning": "strike"
+        }
+      ],
+      "arabic_translation": "يضرب",
+      "arabic_script": "ضرب",
+      "ipa": "/wuʃ/",
+      "simple_roman": "wush",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "uš",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wuy",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "wuy"
+        }
+      ],
+      "english": [
+        "boiled grain",
+        "bread"
+      ],
+      "arabic_translation": "بليلة",
+      "arabic_script": "بليلة",
+      "ipa": "/wuj/",
+      "simple_roman": "wuy",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "yā",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "yā"
+        }
+      ],
+      "english": [
+        "either... or"
+      ],
+      "usage_examples": [
+        "yā ekki yā Ali-gi ai bu-tóg-ri D. I shall beat either you or Aly."
+      ],
+      "arabic_translation": "إما... أو",
+      "arabic_script": "إما... أو",
+      "ipa": "/jaː/",
+      "simple_roman": "yaa",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "yā ekki yā Ali-gi ai bu-tóg-ri. = I shall beat either you or Aly."
+    },
+    {
+      "headword": "yā",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "yā"
+        }
+      ],
+      "english": [
+        "Oh!"
+      ],
+      "arabic_translation": "يا",
+      "arabic_script": "يا",
+      "ipa": "/jaː/",
+      "simple_roman": "yaa",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "yāndi",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "yā-ndi"
+        }
+      ],
+      "english": [
+        "I",
+        "myself"
+      ],
+      "arabic_translation": "أنا (للتأكيد)",
+      "arabic_script": "أنا",
+      "ipa": "/ˈjaːndi/",
+      "simple_roman": "yaandi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "yer",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "yer"
+        }
+      ],
+      "english": [
+        "know"
+      ],
+      "arabic_translation": "يعرف",
+      "arabic_script": "عرف",
+      "ipa": "/jer/",
+      "simple_roman": "yer",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "air",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "yerndo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "yern-do"
+        }
+      ],
+      "english": [
+        "bride"
+      ],
+      "arabic_translation": "عروس",
+      "arabic_script": "عروس",
+      "ipa": "/ˈjerndo/",
+      "simple_roman": "yerndo",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "er",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "yīr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "yī-r"
+        }
+      ],
+      "english": [
+        "come"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "yi",
+          "meaning": "come"
+        }
+      ],
+      "arabic_translation": "يأتي",
+      "arabic_script": "جاء",
+      "ipa": "/jiːr/",
+      "simple_roman": "yiir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "yōyō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "yōyō"
+        },
+        {
+          "dialect": "K",
+          "form": "iyōyō"
+        }
+      ],
+      "english": [
+        "my mother"
+      ],
+      "arabic_translation": "أمي",
+      "arabic_script": "أمي",
+      "ipa": "/ˈjoːjoː/",
+      "simple_roman": "yoyo",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "iya",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 188 features entries for 'W' and the beginning of 'Y'. Dialect variations include Dairawi (Dai.) and Midob (Mid.), which often show phonetic shifts like 'yir' for 'come'. The word 'woi-ē' for okra highlights the influence of Nubian on Sudanese Arabic."
+}

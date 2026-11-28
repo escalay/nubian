@@ -1,0 +1,1023 @@
+{
+  "page_number": 63,
+  "total_entries": 46,
+  "entries": [
+    {
+      "headword": "darr-e-dól-",
+      "headword_simple": "darredol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to ascend"
+      ],
+      "verb_forms": {
+        "present": "darrir-e-dól-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "movement",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "darrir-e-ǧú-bū-",
+      "headword_simple": "darriregubuu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one’s way (coming) to ascend"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "darr-e-má-",
+      "headword_simple": "darrema",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to ascend"
+      ],
+      "verb_forms": {
+        "present": "darrir-e-má-"
+      },
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "darrir-e-nóg-",
+      "headword_simple": "darrirenog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4048 ff."
+      ],
+      "english": [
+        "go to ascend"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "darrir-e-nóg-bū-",
+      "headword_simple": "darrirenogbuu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one’s way (going) to ascend"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "darrir-e-tá-",
+      "headword_simple": "darrireta",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4060 ff."
+      ],
+      "english": [
+        "come to ascend"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "darred-ág-",
+      "headword_simple": "darredag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having ascended"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "dárrig-ır",
+      "headword_simple": "darrigir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3682"
+      ],
+      "english": [
+        "cause or allow to ascend",
+        "send up"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "(N.) āi˘bitángi˘béntir˘dárrıkiddi",
+          "english": "I’ll send the boy up the date-palm."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "darrı-mér",
+      "headword_simple": "darrimer",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "cut after ascending"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "darrı-túrb(i)",
+      "headword_simple": "darriturbi",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§520",
+        "§3747ε'"
+      ],
+      "english": [
+        "lie down after ascending"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sáb˘ǧówwi˘darritúbbin",
+          "english": "the cat rests up in the tree."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "dárub˘",
+      "headword_simple": "darub",
+      "pos": "n.",
+      "english": [
+        "path",
+        "road"
+      ],
+      "verb_forms": {
+        "present": "dárib˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "darúm˘túr",
+          "english": "in (on, to) the path."
+        }
+      ],
+      "categories": [
+        "transportation",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "darúm-d(i)˘",
+      "headword_simple": "darumdi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the road"
+      ],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "darúrı˘",
+      "headword_simple": "daruri",
+      "pos": "adj.",
+      "english": [
+        "necessary"
+      ],
+      "object_form": "darúrı˘rigu",
+      "usage_examples": [],
+      "etymology": "[< ضروري id.]",
+      "arabic_translation": "ضروري",
+      "arabic_script": "ضروري",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "dáško",
+      "headword_simple": "dashko",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d"
+      ],
+      "english": [
+        "a large Nile catfish",
+        "Bagrus bayad Forskal"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "nature",
+        "fish"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "dátt(i)",
+      "headword_simple": "datti",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1048",
+        "§713",
+        "§4585",
+        "§2901"
+      ],
+      "english": [
+        "walk stumblingly",
+        "walk a few steps and stumble",
+        "totter"
+      ],
+      "verb_forms": {
+        "present": "āi˘dáttirḭ"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bánga˘dáttin",
+          "english": "the grasshopper (locust) walks a few steps and stumbles."
+        },
+        {
+          "nubian": "bitāntód˘dattósko",
+          "english": "the infant has begun to walk a few steps and stumble."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "dáttar",
+      "headword_simple": "dattar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200 ff."
+      ],
+      "english": [
+        "stumbling walk"
+      ],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "dattíd",
+      "headword_simple": "dattid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256 ff."
+      ],
+      "english": [
+        "stumbling walk"
+      ],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "datted-ág-",
+      "headword_simple": "dattedag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having walked stumblingly"
+      ],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "dáw(w)a˘",
+      "headword_simple": "dawwa",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1386"
+      ],
+      "english": [
+        "medicine"
+      ],
+      "compounds": [
+        {
+          "form": "dáwan˘hábba",
+          "meaning": "pill"
+        }
+      ],
+      "etymology": "[< دواء id.]",
+      "arabic_translation": "دواء",
+      "arabic_script": "دواء",
+      "categories": [
+        "medical"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "dáftår",
+      "headword_simple": "daftar",
+      "pos": "n.",
+      "english": [
+        "book",
+        "note-book",
+        "register"
+      ],
+      "etymology": "[< دفتر id.]",
+      "arabic_translation": "دفتر",
+      "arabic_script": "دفتر",
+      "categories": [
+        "education"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "dárib˘",
+      "headword_simple": "darib",
+      "pos": "n.",
+      "english": [
+        "path",
+        "road"
+      ],
+      "etymology": "[< درب id. §1361]",
+      "arabic_translation": "درب",
+      "arabic_script": "درب",
+      "categories": [
+        "transportation"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 63
+    },
+    {
+      "headword": "dårím˘túr",
+      "headword_simple": "darimtur",
+      "grammar_refs": [
+        "§§5858-60"
+      ],
+      "english": [
+        "(s)he (it) is (they are) in (on) the path"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dårím˘túr",
+          "english": "(s)he (it) is (they are) in (on) the path."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "location"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "dȧrím-d(ı)˘",
+      "headword_simple": "darim-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the (a) path, etc."
+      ],
+      "verb_forms": {
+        "present": "dar- / dɛr- / -rúm-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "-dɛ!, -dέ!",
+      "headword_simple": "de",
+      "grammar_refs": [
+        "§3092"
+      ],
+      "english": [
+        "alternative ending of negative imperative plural"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókkon˘úskurmendέ!",
+          "english": "tókkon˘úskurmeｗｗél don't (pl.) put it!"
+        }
+      ],
+      "categories": [
+        "grammar",
+        "suffixes"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "-dé?",
+      "headword_simple": "de",
+      "grammar_refs": [
+        "§4240",
+        "§4273"
+      ],
+      "english": [
+        "interrogative sign of predication",
+        "particle"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ólgon˘ still, yet; ólgondé? is (s)he (it, are they) still?",
+          "english": "is (s)he (it, are they) still?"
+        },
+        {
+          "nubian": "nógran˘ they go; nógrandé?",
+          "english": "do they go?"
+        }
+      ],
+      "categories": [
+        "grammar",
+        "particles"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "dɛ́!, dέ!, dέ!",
+      "headword_simple": "de",
+      "pos": "imperat.",
+      "english": [
+        "give (to the speaker)"
+      ],
+      "verb_forms": {
+        "imperative": "dɛ́!"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "débba˘",
+      "headword_simple": "debba",
+      "english": [
+        "Ed-Débbah"
+      ],
+      "etymology": "s.v. dábba˘",
+      "categories": [
+        "toponyms"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "defέ",
+      "headword_simple": "defe",
+      "pos": "v.t.",
+      "english": [
+        "pay",
+        "give in payment",
+        "give to in payment"
+      ],
+      "verb_forms": {
+        "present": "aī˘defέri, er˘defέn (-fέn, -fέn˘); perf. aī˘defέgori (N. -έko-, -έho-); imperat. defέ!, pl. defέｗɛ! (˘-έ); subj. past aī˘defέsı˘ (-su˘); part. pres. defέl˘ (one) that pays, payer, paying; part. past defέrel˘ (one) that paid, payer, paying"
+      },
+      "arabic_translation": "دفع",
+      "arabic_script": "دفع",
+      "categories": [
+        "commerce",
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "defέrar",
+      "headword_simple": "deferar",
+      "pos": "n.",
+      "english": [
+        "payment"
+      ],
+      "verb_forms": {
+        "present": "-rȧr˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "commerce",
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "defέr-an",
+      "headword_simple": "defer-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to pay",
+        "let pay"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "commerce",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "defέr-ɛ-dól-",
+      "headword_simple": "defer-e-dol",
+      "pos": "v.t.",
+      "english": [
+        "be about to pay"
+      ],
+      "verb_forms": {
+        "present": "-r°d-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "defɛr-ɛ-ğú-bŭ-",
+      "headword_simple": "defer-e-gu-bu",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on one's way (coming) to pay"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "defɛ̄r-ɛ-mắ-",
+      "headword_simple": "defer-e-ma",
+      "pos": "v.t.",
+      "english": [
+        "become unable to pay"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tɛššắš˘dúngıｄ˘defēmắgon˘",
+          "english": "the pedlar couldn't (was unable to) pay the money."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "commerce"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "defέ-kattı-",
+      "headword_simple": "defe-katti",
+      "pos": "v.p.",
+      "english": [
+        "be paid"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngı˘defέkattıgon˘",
+          "english": "the money was (has been) paid."
+        },
+        {
+          "nubian": "tórbarı˘defέkattıgómunan˘",
+          "english": "the labourers were not (have not been) paid."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "passive"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "defέ-dɛ̆n",
+      "headword_simple": "defe-den",
+      "pos": "v.t.",
+      "english": [
+        "give (to the speaker) in payment",
+        "pay (the speaker)"
+      ],
+      "verb_forms": {
+        "imperative": "defέdɛ̆n!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "aīgı˘dúngıｄ˘defέdɛ̆nkoran˘",
+          "english": "they (have) paid me the money."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "commerce"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "defέdēnd-ɛ-ğŭ-bŭ-",
+      "headword_simple": "defedend-e-gu-bu",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on the way (coming) to pay (the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "aīgı˘defέdēndɛğŭburan˘",
+          "english": "they are coming to pay me."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 63
+    },
+    {
+      "headword": "defēděned-ág-",
+      "headword_simple": "defedened-ag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having paid (to the speaker)"
+      ],
+      "verb_forms": {
+        "present": "defēděned-ág-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ter˘áig˘defēděndεtágô",
+          "english": "(s)he came (has come) to pay me."
+        }
+      ],
+      "categories": [
+        "commerce",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 63
+    },
+    {
+      "headword": "defé-tir",
+      "headword_simple": "defe-tir",
+      "pos": "v.t.",
+      "english": [
+        "give (to other than the speaker) in payment",
+        "pay (other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "defé-tir"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tórbarid˘defεtíkkori",
+          "english": "I (have) paid the labourers."
+        },
+        {
+          "nubian": "tórbarid˘defεtiríkkori",
+          "english": "I (have) paid the labourers."
+        },
+        {
+          "nubian": "tírg˘dúngid˘defεtiríkkoran",
+          "english": "they (have) paid (each of) them the money."
+        }
+      ],
+      "categories": [
+        "commerce",
+        "human interaction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 63
+    },
+    {
+      "headword": "defεtídd-ε-nóg-bū-",
+      "headword_simple": "defetidd-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on one's way (coming) to pay (other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "defεtídd-ε-nóg-bū-"
+      },
+      "categories": [
+        "movement",
+        "commerce"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 63
+    },
+    {
+      "headword": "defεtídd-ε-nóg-",
+      "headword_simple": "defetidd-e-nog-",
+      "pos": "v.t.",
+      "english": [
+        "go to pay (other than the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tirtékk˘defεtīddenókkoran",
+          "english": "they went (have gone) to pay him (her)."
+        }
+      ],
+      "categories": [
+        "movement",
+        "commerce"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 63
+    },
+    {
+      "headword": "defεtīdd-ε-nóg-bū-",
+      "headword_simple": "defetidd-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on one's way (going) to pay (other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "defεtīdd-ε-nóg-bū-"
+      },
+      "categories": [
+        "movement",
+        "commerce"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 63
+    },
+    {
+      "headword": "defεtīdd-ε-tá-",
+      "headword_simple": "defetidd-e-ta-",
+      "pos": "v.t.",
+      "english": [
+        "come to pay (other than the speaker)"
+      ],
+      "categories": [
+        "movement",
+        "commerce"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 63
+    },
+    {
+      "headword": "defεtīred-ág-",
+      "headword_simple": "defetired-ag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having paid (other than the speaker)"
+      ],
+      "categories": [
+        "commerce"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 63
+    },
+    {
+      "headword": "défter",
+      "headword_simple": "defter",
+      "pos": "n.",
+      "english": [
+        "note-book"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dáftàr",
+          "english": "note-book"
+        }
+      ],
+      "etymology": "[Arabic دفتر]",
+      "categories": [
+        "education",
+        "writing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 63
+    },
+    {
+      "headword": "dég",
+      "headword_simple": "deg",
+      "pos": "v.i, v.t.",
+      "english": [
+        "cover one's loins by putting a garment round them",
+        "put a garment round one's loins",
+        "put on clothes",
+        "dress oneself",
+        "dress",
+        "wear",
+        "put a saddle on",
+        "saddle",
+        "place a burden on",
+        "load"
+      ],
+      "verb_forms": {
+        "present": "âidég(!)ri, εrdégin (-gī, dégí-); perf. âidégkori (dékkol-). imperat. dék!, pl. dégwe! (dégwél; déggel §547, -gél!). part. pres. dégìl (one) that covers the loins, etc. part. past dégεl (one) that covered the loins, etc."
+      },
+      "categories": [
+        "clothing",
+        "daily life",
+        "agriculture",
+        "transport"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 63
+    },
+    {
+      "headword": "dég",
+      "headword_simple": "deg",
+      "pos": "v.t.",
+      "english": [
+        "load",
+        "saddle"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "téŋ˘kádεd˘dékkõ",
+          "english": "(s)he (has) put on his (her) clothes (...dressed himself, herself)."
+        },
+        {
+          "nubian": "âi˘ín˘tagíab˘budéŋŋunun",
+          "english": "I shall not wear this cap."
+        },
+        {
+          "nubian": "búr˘akášk˘úlugir˘dégin",
+          "english": "the girl wears the ear-rings in her ears."
+        },
+        {
+          "nubian": "kámgı˘dék",
+          "english": "saddle the camel; load the camel."
+        },
+        {
+          "nubian": "hánud˘dékkori",
+          "english": "I (have) saddled the donkey; I (have) loaded the donkey."
+        },
+        {
+          "nubian": "aféšku˘dékkori",
+          "english": "I (have) put the baggage on (the animal's back), I (have) loaded the baggage."
+        },
+        {
+          "nubian": "umbúdkı˘dék",
+          "english": "load the salt (sc. on to the animal)."
+        },
+        {
+          "nubian": "éssıd˘dék",
+          "english": "load the water."
+        }
+      ],
+      "categories": [
+        "animals",
+        "transport"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 63
+    }
+  ]
+}

@@ -1,0 +1,437 @@
+{
+  "book_page_number": 1,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "a",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "a"
+        },
+        {
+          "dialect": "D",
+          "form": "an"
+        }
+      ],
+      "english": [
+        "say",
+        "speak"
+      ],
+      "usage_examples": [
+        "s. an."
+      ],
+      "arabic_translation": "qala",
+      "arabic_script": "قال",
+      "ipa": "/a/",
+      "simple_roman": "a",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter an-i. = He said."
+    },
+    {
+      "headword": "-a",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-a"
+        },
+        {
+          "dialect": "Mid",
+          "form": "-a"
+        }
+      ],
+      "english": [
+        "predicative suffix"
+      ],
+      "usage_examples": [
+        "ašri-a M. my daughter is beautiful.",
+        "pesi ayr-a ha arr-a Mid. is the gazelle male or female?"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. -u pl. -a",
+          "meaning": "suffix"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Barea ya",
+          "meaning": "it is"
+        }
+      ],
+      "arabic_translation": "lahiqat isnad",
+      "arabic_script": "لاحقة إسناد",
+      "ipa": "/a/",
+      "simple_roman": "a",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ašri-a. = [She] is beautiful."
+    },
+    {
+      "headword": "-ā",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-ā"
+        },
+        {
+          "dialect": "M",
+          "form": "-ē"
+        }
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "usage_examples": [
+        "ai tōgri-á?"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Kham. -ā",
+          "meaning": "question marker"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Sa. 'Af. -ay",
+          "meaning": "question marker"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Shi. -ā",
+          "meaning": "question marker"
+        }
+      ],
+      "arabic_translation": "adat istifham",
+      "arabic_script": "أداة استفهام",
+      "ipa": "/ˈaː/",
+      "simple_roman": "aa",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai tōgri-á? = Am I striking?"
+    },
+    {
+      "headword": "ā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ā"
+        },
+        {
+          "dialect": "M",
+          "form": "āi"
+        },
+        {
+          "dialect": "M",
+          "form": "āil"
+        }
+      ],
+      "english": [
+        "heart",
+        "soul",
+        "mind",
+        "self"
+      ],
+      "variant_forms": [
+        "ā-n bétti — heart",
+        "ā-n etti — gall",
+        "ā-na kōgor-kanē — fortitude",
+        "ā-dūl — pride",
+        "ā-dūl-kōl — proud",
+        "ārōkōl — pure in heart",
+        "ā-jagadel-kōl — kind-hearted"
+      ],
+      "usage_examples": [
+        "ai an ā, er en ā, ter ten ā I myself, thou thyself, he himself.",
+        "ten ā-gi wētir-kōn he has said in his heart."
+      ],
+      "arabic_translation": "qalb",
+      "arabic_script": "قلب",
+      "ipa": "/aː/",
+      "simple_roman": "aa",
+      "categories": [
+        "body",
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter ten ā-gi wētir-kōn. = He has said in his heart."
+    },
+    {
+      "headword": "ā",
+      "pos": "prefix",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "ā"
+        }
+      ],
+      "english": [
+        "verbal prefix for habit"
+      ],
+      "usage_examples": [
+        "ā-nīj-il tailor",
+        "ā-mer-ti-j-ír-il executioner."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Mas. a-",
+          "meaning": "prefix for trades"
+        },
+        {
+          "language": "Central African",
+          "form": "Bari ka-",
+          "meaning": "prefix for trades"
+        }
+      ],
+      "arabic_translation": "sabiqa 'itiyadiya",
+      "arabic_script": "سابقة اعتيادية",
+      "ipa": "/aː/",
+      "simple_roman": "aa",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "āg",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ā-nīj-il. = Tailor (one who habitually sews)."
+    },
+    {
+      "headword": "-ā",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-ā"
+        }
+      ],
+      "english": [
+        "in order that"
+      ],
+      "arabic_translation": "likay",
+      "arabic_script": "لكي",
+      "ipa": "/aː/",
+      "simple_roman": "aa",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "root": "-eiā",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nāl-ā. = In order to see."
+    },
+    {
+      "headword": "-ab",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-ab"
+        }
+      ],
+      "english": [
+        "children of",
+        "tribal suffix"
+      ],
+      "usage_examples": [
+        "Ali-ab children of Aly",
+        "Bisin-čī-n-ab children of the Bosnians."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. -ab",
+          "meaning": "tribal suffix"
+        }
+      ],
+      "arabic_translation": "abna'",
+      "arabic_script": "أبناء",
+      "ipa": "/ab/",
+      "simple_roman": "ab",
+      "categories": [
+        "family",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ali-ab. = Children of Ali."
+    },
+    {
+      "headword": "ab",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ab"
+        },
+        {
+          "dialect": "M",
+          "form": "af"
+        }
+      ],
+      "english": [
+        "throw",
+        "rock in the arms"
+      ],
+      "arabic_translation": "rama",
+      "arabic_script": "رمى",
+      "ipa": "/ab/",
+      "simple_roman": "ab",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tōd-gi ab. = Rock the boy in the arms."
+    },
+    {
+      "headword": "āb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "āb"
+        }
+      ],
+      "english": [
+        "small steep bank of alluvium"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Kham. abā",
+          "meaning": "hillock"
+        }
+      ],
+      "arabic_translation": "jaraf",
+      "arabic_script": "جرف",
+      "ipa": "/aːb/",
+      "simple_roman": "aab",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "āb kōn-ir. = There is a small bank in the river."
+    },
+    {
+      "headword": "āb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "āb"
+        }
+      ],
+      "english": [
+        "catch",
+        "catch in the arms",
+        "catch in a net",
+        "scoop up",
+        "skim"
+      ],
+      "variant_forms": [
+        "ābe KD., āb-ō M. — fishing net",
+        "kāre-g' ab-il D. — fisherman"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bil. Qu. gab",
+          "meaning": "catch"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Sa. 'Af. kab",
+          "meaning": "catch"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Som. Ga. qab",
+          "meaning": "catch"
+        },
+        {
+          "language": "Hamitic",
+          "form": "Haus. čafe",
+          "meaning": "catch"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Shi. Di. kab",
+          "meaning": "catch"
+        }
+      ],
+      "arabic_translation": "amsaka",
+      "arabic_script": "أمسك",
+      "ipa": "/aːb/",
+      "simple_roman": "aab",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kāre-gi āb. = Catch the fish."
+    },
+    {
+      "headword": "aba",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "aba"
+        }
+      ],
+      "english": [
+        "some one",
+        "any one"
+      ],
+      "usage_examples": [
+        "aba wēr some one, any one."
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "Ku. abā",
+          "meaning": "man"
+        }
+      ],
+      "arabic_translation": "ay shakhs",
+      "arabic_script": "أي شخص",
+      "ipa": "/ˈa.ba/",
+      "simple_roman": "aba",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aba wēr. = Some one."
+    }
+  ],
+  "extraction_notes": "Page 1 contains the lead-in to letter A. The entries include various grammatical particles, verbs of action, and the core word for 'heart/self' (ā). Note the high number of comparative cognates from Hamitic and Nilotic languages provided by Murray."
+}

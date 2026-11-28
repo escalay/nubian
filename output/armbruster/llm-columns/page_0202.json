@@ -1,0 +1,1090 @@
+{
+  "page_number": 202,
+  "total_entries": 49,
+  "entries": [
+    {
+      "headword": "šekré-kattı-",
+      "headword_simple": "šekre-kattı",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be thanked"
+      ],
+      "categories": [
+        "passive verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šellál˘",
+      "headword_simple": "šellal",
+      "pos": "n.",
+      "english": [
+        "cataract",
+        "rapid"
+      ],
+      "object_form": "-lálg(ı)˘, -gi˘",
+      "plural_form": "-lálı˘",
+      "etymology": "[< شلّال id. ‘der meroïtische Ortsname Sl'l'’ ZMS, p. 417y]",
+      "arabic_translation": "شلال",
+      "arabic_script": "شلّال",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šélog",
+      "headword_simple": "šelog",
+      "pos": "v.t. and i.",
+      "english": [
+        "shake"
+      ],
+      "verb_forms": {
+        "present": "āî˘šélog(ı)rı˘; perf. āî˘šélókkori˘; imperat. šélok!"
+      },
+      "etymology": "[imit.]",
+      "categories": [
+        "physical actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šelogíŋk-ır",
+      "headword_simple": "šelogiŋk-ır",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to shake"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "N. sandúkkı˘tókkon˘šelogıŋkírmen, tén˘túr˘dábūl˘buhárbεkattın˘",
+          "english": "don't let the box get shaken, its contents will be spoiled."
+        }
+      ],
+      "categories": [
+        "causative verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šéma˘",
+      "headword_simple": "šema",
+      "pos": "n.",
+      "english": [
+        "wax",
+        "candle"
+      ],
+      "object_form": "-mag˘",
+      "plural_form": "-manč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "sg. (§4696d)",
+          "english": "with collective sg."
+        }
+      ],
+      "etymology": "[< شمع id. §1258]",
+      "arabic_translation": "شمع",
+      "arabic_script": "شمع",
+      "categories": [
+        "household objects",
+        "materials"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šεmadán˘",
+      "headword_simple": "šεmadan",
+      "pos": "n.",
+      "english": [
+        "candlestick"
+      ],
+      "object_form": "-áŋg(ı)˘, -gi˘",
+      "plural_form": "-ánı˘",
+      "etymology": "[< شمعدان id.]",
+      "arabic_translation": "شمعدان",
+      "arabic_script": "شمعدان",
+      "categories": [
+        "household objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šénεb˘",
+      "headword_simple": "šεnεb",
+      "pos": "n.",
+      "english": [
+        "moustache"
+      ],
+      "object_form": "šεnébk(ı)˘, -épk(ı)˘, -ki˘",
+      "plural_form": "šénεbı˘",
+      "etymology": "[< شنب id.]",
+      "arabic_translation": "شنب",
+      "arabic_script": "شنب",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šεníf˘",
+      "headword_simple": "šεnif",
+      "pos": "n.",
+      "english": [
+        "small fishing-net",
+        "network sack"
+      ],
+      "object_form": "-ífk(ı)˘, -ki˘",
+      "plural_form": "-ífı˘",
+      "etymology": "[= ábε] [< شنيف network sack]",
+      "arabic_translation": "شنيف",
+      "arabic_script": "شنيف",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šéŋkɛl˘",
+      "headword_simple": "šεŋkεl",
+      "pos": "n.",
+      "english": [
+        "hook",
+        "door hook",
+        "window hook",
+        "lid hook"
+      ],
+      "object_form": "šɛŋkélgı˘, -gi˘",
+      "plural_form": "šéŋkɛlı˘",
+      "etymology": "[< شنكل id.]",
+      "arabic_translation": "شنكل",
+      "arabic_script": "شنكل",
+      "categories": [
+        "tools",
+        "architecture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šɛŋkılé",
+      "headword_simple": "šεŋkile",
+      "pos": "v.t.",
+      "english": [
+        "hook",
+        "fasten with a hook"
+      ],
+      "verb_forms": {
+        "present": "āî˘šɛŋkılérı˘; perf. āî˘šɛŋkılégori˘ (N. -ɛ́ko-, -ɛ́ho-); imperat. šɛŋkılé!"
+      },
+      "etymology": "[< imperat. or imperf. stem of شنكل id. + -ɛ́ §3634]",
+      "arabic_translation": "شنكل",
+      "arabic_script": "شنكل",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šɛŋkılér-an",
+      "headword_simple": "šεŋkiler-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to hook",
+        "let hook"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šeríf",
+      "headword_simple": "šerif",
+      "pos": "n.",
+      "english": [
+        "Sherif",
+        "village name"
+      ],
+      "object_form": "-ífk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "šéh˘šeríf",
+          "english": "Sh. Sherif (on map), a village on the left bank of the Nile, about five miles above Urdi"
+        }
+      ],
+      "etymology": "[< شريف]",
+      "arabic_translation": "شريف",
+      "arabic_script": "شريف",
+      "categories": [
+        "toponyms"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šɛríg˘",
+      "headword_simple": "šεrig",
+      "pos": "n.",
+      "english": [
+        "partner"
+      ],
+      "object_form": "-ígk(ı)˘, -íkk(ı)˘, -ki˘",
+      "plural_form": "-ígı˘",
+      "usage_examples": [
+        {
+          "nubian": "tér˘án˘šɛrígun˘",
+          "english": "(s)he is my partner."
+        }
+      ],
+      "etymology": "[< شريك id.]",
+      "arabic_translation": "شريك",
+      "arabic_script": "شريك",
+      "categories": [
+        "social relations"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šεríg-an-",
+      "headword_simple": "šεrig-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become a partner"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šεrígaŋkó˘",
+          "english": "(s)he became (has become) a partner."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šɛ́rıg˘",
+      "headword_simple": "šεrig",
+      "pos": "n.",
+      "english": [
+        "east",
+        "right bank of the Nile"
+      ],
+      "object_form": "šɛrígk(ı)˘, -íkk(ı)˘, -ki˘",
+      "verb_forms": {
+        "participle": "šɛ́rıgır˘ (s.v. -r˘) adv. in (to) the east, on (to) the right bank (etc.)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "šɛ́rıgır˘ (§6007)",
+          "english": "(s)he (it) is (they are) in the east (on the right bank, etc.)."
+        }
+      ],
+      "etymology": "[< شرق id. §1359]",
+      "arabic_translation": "شرق",
+      "arabic_script": "شرق",
+      "categories": [
+        "geography",
+        "directions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 202
+    },
+    {
+      "headword": "šerígk-εd˘",
+      "headword_simple": "šerigked",
+      "pos": "adv.",
+      "english": [
+        "on the east",
+        "by the eastern route",
+        "by (on) the right bank"
+      ],
+      "verb_forms": {
+        "present": "šeríkken˘nókkoran˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "šeríkken˘nókkoran˘",
+          "english": "they went (have gone) by the eastern route (...by the right bank, etc.)."
+        },
+        {
+          "nubian": "káwwa˘hannán˘gębéllo˘šeríkké",
+          "english": "Káwwa is opposite Hannág, (it's) on the east bank."
+        }
+      ],
+      "ipa": "/ʃɛˈrɪɡk.ɛd/",
+      "categories": [
+        "direction",
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerín-d(ı)˘",
+      "headword_simple": "šerindi",
+      "pos": "adj.",
+      "english": [
+        "eastern",
+        "of the right bank"
+      ],
+      "verb_forms": {
+        "present": "-ígnd(ı)˘, -ígnd(ı)˘, -ínnd(ı)˘"
+      },
+      "ipa": "/ʃɛˈrɪn.dɪ/",
+      "categories": [
+        "direction",
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šeríg-an-",
+      "headword_simple": "šerigan",
+      "pos": "v.i.",
+      "english": [
+        "go to the east",
+        "become (part of) the right bank"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hāmednártı˘šerígankó",
+          "english": "Hámıd's Island has become part of the right bank."
+        }
+      ],
+      "ipa": "/ʃɛˈrɪɡ.an/",
+      "categories": [
+        "direction",
+        "geography",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerigkεb-bél",
+      "headword_simple": "šerigkeb-bel",
+      "pos": "v.i.",
+      "english": [
+        "issue (sc. from river, boat) on the right bank"
+      ],
+      "verb_forms": {
+        "present": "-ıkkεb-",
+        "imperative": "šerıgkεbbél! and šerıgkébbεl!"
+      },
+      "ipa": "/ʃɛ.rɪɡ.kɛb.ˈbɛl/",
+      "categories": [
+        "motion",
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerigkεbbél-an",
+      "headword_simple": "šerigkebbelan",
+      "pos": "v.t.",
+      "english": [
+        "tell to issue on the right bank",
+        "let issue on the right bank"
+      ],
+      "verb_forms": {
+        "present": "-ıkkεb-"
+      },
+      "ipa": "/ʃɛ.rɪɡ.kɛb.ˈbɛl.an/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerigkεn-nóg",
+      "headword_simple": "šerigkennog",
+      "pos": "v.i.",
+      "english": [
+        "go by the eastern route"
+      ],
+      "verb_forms": {
+        "present": "-ıkkεn-",
+        "imperative": "šerıgkεnnók! and šerıgkénnok!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "šeríkkennókkoran˘ = šeríkken˘nókkoran˘",
+          "english": "they went by the eastern route"
+        }
+      ],
+      "ipa": "/ʃɛ.rɪɡ.kɛn.ˈnɔɡ/",
+      "categories": [
+        "motion",
+        "direction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerigkεnnóg-an",
+      "headword_simple": "šerigkennogan",
+      "pos": "v.t.",
+      "english": [
+        "tell to go by the eastern route",
+        "let go by the eastern route"
+      ],
+      "verb_forms": {
+        "present": "-ıkkεn-"
+      },
+      "ipa": "/ʃɛ.rɪɡ.kɛn.ˈnɔɡ.an/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerigkır-nóg",
+      "headword_simple": "šerigkirnog",
+      "pos": "v.i.",
+      "english": [
+        "go eastwards",
+        "go to the right bank"
+      ],
+      "verb_forms": {
+        "present": "-ıkkır-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "šeríkkırnókkoran˘",
+          "english": "they went (have gone) eastwards (etc.)."
+        }
+      ],
+      "ipa": "/ʃɛ.rɪɡ.kɪr.ˈnɔɡ/",
+      "categories": [
+        "motion",
+        "direction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerigkırnóg-an",
+      "headword_simple": "šerigkirnogan",
+      "pos": "v.t.",
+      "english": [
+        "tell to go eastwards",
+        "let go eastwards"
+      ],
+      "verb_forms": {
+        "present": "-ıkkır-"
+      },
+      "ipa": "/ʃɛ.rɪɡ.kɪr.ˈnɔɡ.an/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerke",
+      "headword_simple": "šerke",
+      "english": [
+        "be well"
+      ],
+      "etymology": "= šárke",
+      "categories": [
+        "state"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerkέ",
+      "headword_simple": "šerke",
+      "pos": "v.t.",
+      "english": [
+        "share",
+        "be a partner in"
+      ],
+      "verb_forms": {
+        "present": "āî˘šerkέri˘; perf. āî˘šerkέgori˘ (N. -έko-, -έho-). imperat. šerkέ!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āî˘íngı˘tékkonon˘šerkέri˘",
+          "english": "I share this with him (her) (I am a partner with him (her) in this)."
+        }
+      ],
+      "etymology": "[< a stem of Sudan Ar. اِشَّارَك (في) id. +-έ §3657]",
+      "arabic_translation": "يشارك",
+      "arabic_script": "اشترك (في)",
+      "ipa": "/ʃɛrˈkɛ/",
+      "categories": [
+        "action",
+        "economics"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerkέρar",
+      "headword_simple": "šerkerar",
+      "pos": "n.",
+      "english": [
+        "partnership"
+      ],
+      "verb_forms": {
+        "present": "-rȧr˘"
+      },
+      "ipa": "/ʃɛrˈkɛrar/",
+      "categories": [
+        "economics",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerkέρíd",
+      "headword_simple": "šerkerid",
+      "pos": "n.",
+      "english": [
+        "partnership"
+      ],
+      "ipa": "/ʃɛrˈkɛrɪd/",
+      "categories": [
+        "economics",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerkέρ-an",
+      "headword_simple": "šerkeran",
+      "pos": "v.t.",
+      "english": [
+        "tell to share",
+        "let share"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerk-áu",
+      "headword_simple": "šerkau",
+      "pos": "v.t.",
+      "english": [
+        "do jointly",
+        "share in doing"
+      ],
+      "verb_forms": {
+        "present": "-ȧw, -āˆu"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ğéllıš˘šerkáwwέ",
+          "english": "share (pl.) the work."
+        }
+      ],
+      "ipa": "/ʃɛrk.ˈaʊ/",
+      "categories": [
+        "action",
+        "work"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerkέ-bū-",
+      "headword_simple": "šerkebu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a shared state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngı˘šerkέbun˘",
+          "english": "the money is jointly owned."
+        }
+      ],
+      "categories": [
+        "state",
+        "economics"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerkέρεd-āg-",
+      "headword_simple": "šerkered-ag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having shared"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šerkέ-kattı-",
+      "headword_simple": "šerkekatti",
+      "pos": "v.p.",
+      "english": [
+        "be shared"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngı˘šerkέkattın˘",
+          "english": "the money is shared."
+        }
+      ],
+      "categories": [
+        "passive",
+        "economics"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 202
+    },
+    {
+      "headword": "šētán˘",
+      "headword_simple": "shetan",
+      "pos": "n.",
+      "grammar_refs": [
+        "§956a"
+      ],
+      "english": [
+        "evil spirit",
+        "fiend",
+        "devil",
+        "benevolent spirit"
+      ],
+      "verb_forms": {
+        "present": "šētán˘mílligon˘dán˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "šētán˘ sérε˘ dámunun˘",
+          "english": "a good devil does not exist."
+        },
+        {
+          "nubian": "šētán˘ mílligon˘ dán˘ serέgon˘ dán, tír˘ dígrinči˘",
+          "english": "there are evil spirits and good spirits, they are numerous."
+        }
+      ],
+      "categories": [
+        "religion",
+        "spirituality"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šētán-d(i)˘",
+      "headword_simple": "shetan-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to an evil spirit",
+        "fiendish",
+        "devilish"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šētán-kĭrĭ˘",
+      "headword_simple": "shetan-kiri",
+      "pos": "adj.",
+      "english": [
+        "like an evil spirit"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šétil˘ (-tul˘)",
+      "headword_simple": "shetil",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b",
+        "§1361"
+      ],
+      "english": [
+        "young plant",
+        "seedling",
+        "shoot"
+      ],
+      "object_form": "šetílg(i)˘, -túl-, -gi˘",
+      "plural_form": "šétli˘, -tíli˘, -túli˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< شتل id. §1361]",
+      "arabic_translation": "شتلة",
+      "arabic_script": "شتل",
+      "categories": [
+        "botany",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šəwál˘",
+      "headword_simple": "shawal",
+      "pos": "n.",
+      "english": [
+        "sack"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "objects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šĭ́r",
+      "headword_simple": "shir",
+      "pos": "v.t.",
+      "english": [
+        "plait",
+        "haul in"
+      ],
+      "verb_forms": {
+        "present": "ai˘ šírrĭ˘, er˘ šírrin˘ (-rĭ̄˘, -rĭ́˘ ) / perf. ai˘ šírkori˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "énči˘ werwén˘ díltiš˘ šírran˘",
+          "english": "the women plait one another's hair."
+        },
+        {
+          "nubian": "hawwád˘ úlgĭ˘ šírĭn˘",
+          "english": "the fisherman hauls in the line."
+        },
+        {
+          "nubian": "hawwádĭ˘ tínn˘ úlĭš˘ šírran˘",
+          "english": "the fishermen haul in their lines."
+        }
+      ],
+      "etymology": "[< *ššĭ́r (§403) < *iššĭ́r (§1075) < *inšĭ́r (§698) < *insĭ́r (§690) < ín- this + -s dem. (§2319) + -ĭr make, so *make that (into) this §2859a]",
+      "categories": [
+        "actions",
+        "craft"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šĭ́rar˘",
+      "headword_simple": "shirar",
+      "pos": "n.",
+      "english": [
+        "plaiting",
+        "hauling in"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "craft"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šĭ́r-an˘",
+      "headword_simple": "shir-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to plait",
+        "let plait"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šĭ́r-bŭ̄-",
+      "headword_simple": "shir-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a plaited state or condition"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šĭ́r-ε-dól-",
+      "headword_simple": "shir-e-dol",
+      "pos": "v.t.",
+      "english": [
+        "be about to plait"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šĭ́r-ε-mắ-",
+      "headword_simple": "shir-e-ma",
+      "pos": "v.t.",
+      "english": [
+        "become unable to plait"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šĭred-ắg-",
+      "headword_simple": "shired-ag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having plaited"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šĭ́r-kattı-",
+      "headword_simple": "shir-katti",
+      "pos": "v.p.",
+      "english": [
+        "be plaited"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šĭbbắǵ",
+      "headword_simple": "shibbag",
+      "pos": "n.",
+      "english": [
+        "lattice",
+        "window"
+      ],
+      "object_form": "-ắgk(i)˘, -ắkk(i)˘, -ki˘",
+      "plural_form": "-ắgi˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< Sudan Ar. شباك id.]",
+      "arabic_translation": "شباك",
+      "arabic_script": "شباك",
+      "categories": [
+        "home",
+        "architecture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šíbĭr˘ (1)",
+      "headword_simple": "shibir",
+      "pos": "n.",
+      "english": [
+        "flexible basket"
+      ],
+      "object_form": "šibírk(i)˘, -ki˘",
+      "plural_form": "šíb(i)rĭ˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[cp. Sudan Ar. كونشبير id. HSAT s.v.]",
+      "categories": [
+        "household",
+        "objects"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 202
+    },
+    {
+      "headword": "šíbĭr˘ (2)",
+      "headword_simple": "shibir",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1359"
+      ],
+      "english": [
+        "span between extended ends of thumb and forefinger",
+        "approx. 7 inches"
+      ],
+      "object_form": "šibírk(i)˘, -ki˘",
+      "plural_form": "šíb(i)rĭ˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< Sudan Ar. šíbĭr id. < شبر id. §1359]",
+      "arabic_translation": "شبر",
+      "arabic_script": "شبر",
+      "categories": [
+        "measurement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 202
+    }
+  ]
+}

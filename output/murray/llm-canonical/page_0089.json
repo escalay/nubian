@@ -1,0 +1,663 @@
+{
+  "book_page_number": 41,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "dúti",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dúti"
+        }
+      ],
+      "english": [
+        "silent",
+        "sulky",
+        "sad"
+      ],
+      "variant_forms": [
+        "duti-bū",
+        "dút-os"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḍuta",
+          "meaning": "blockhead"
+        }
+      ],
+      "arabic_translation": "صامت",
+      "arabic_script": "صامت",
+      "ipa": "/ˈdu.ti/",
+      "simple_roman": "duti",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "duti-bū. = Be sulky."
+    },
+    {
+      "headword": "dū-tin",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dū-tin"
+        },
+        {
+          "dialect": "KD",
+          "form": "nū-tin"
+        },
+        {
+          "dialect": "KD",
+          "form": "nun-tin"
+        }
+      ],
+      "english": [
+        "each",
+        "every"
+      ],
+      "arabic_translation": "كل",
+      "arabic_script": "كل",
+      "ipa": "/ˈduː.tin/",
+      "simple_roman": "duutin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nun-tin ōr-ir. = Every person."
+    },
+    {
+      "headword": "dútti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dútti"
+        },
+        {
+          "dialect": "D",
+          "form": "danat-ti"
+        }
+      ],
+      "english": [
+        "vegetable marrow"
+      ],
+      "arabic_translation": "كوسة",
+      "arabic_script": "كوسة",
+      "ipa": "/ˈdut.ti/",
+      "simple_roman": "dutti",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dūw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dūw"
+        },
+        {
+          "dialect": "M",
+          "form": "dū"
+        }
+      ],
+      "english": [
+        "reach",
+        "arrive at",
+        "happen",
+        "grow old"
+      ],
+      "variant_forms": [
+        "dūwi"
+      ],
+      "arabic_translation": "وصل",
+      "arabic_script": "وصل",
+      "ipa": "/duːw/",
+      "simple_roman": "duuw",
+      "categories": [
+        "action",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dūwi old. = An old person."
+    },
+    {
+      "headword": "dūwin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dūwin"
+        },
+        {
+          "dialect": "DM",
+          "form": "dūn"
+        }
+      ],
+      "english": [
+        "hare"
+      ],
+      "arabic_translation": "أرنب",
+      "arabic_script": "أرنب",
+      "ipa": "/ˈduː.win/",
+      "simple_roman": "duuwin",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ḍē",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ḍē"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ḍē-ndi"
+        }
+      ],
+      "english": [
+        "who?",
+        "what?"
+      ],
+      "variant_forms": [
+        "ḍē-ndi"
+      ],
+      "arabic_translation": "من أو ما",
+      "arabic_script": "من؟ ما؟",
+      "ipa": "/ɖeː/",
+      "simple_roman": "de",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ḍi",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ḍi"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "di"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ti"
+        }
+      ],
+      "english": [
+        "drink"
+      ],
+      "arabic_translation": "شرب",
+      "arabic_script": "شرب",
+      "ipa": "/ɖi/",
+      "simple_roman": "di",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ḍi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ḍi"
+        }
+      ],
+      "english": [
+        "stand up"
+      ],
+      "arabic_translation": "وقف",
+      "arabic_script": "وقف",
+      "ipa": "/ɖi/",
+      "simple_roman": "di",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ḍodyí",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ḍodyí"
+        },
+        {
+          "dialect": "M",
+          "form": "nasi"
+        }
+      ],
+      "english": [
+        "long"
+      ],
+      "arabic_translation": "طويل",
+      "arabic_script": "طويل",
+      "ipa": "/ˈɖo.dʝi/",
+      "simple_roman": "dodyi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ḍug",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ḍug"
+        }
+      ],
+      "english": [
+        "hit"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ṭaḵ",
+          "meaning": "hit (Khamir)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ḍa",
+          "meaning": "hit (Bedauye)"
+        }
+      ],
+      "arabic_translation": "ضرب",
+      "arabic_script": "ضرب",
+      "ipa": "/ɖug/",
+      "simple_roman": "dug",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ḍyal-do",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ḍyal-do"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "jal-dū"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "jal-de"
+        }
+      ],
+      "english": [
+        "tongue"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "ñéla",
+          "meaning": "tongue (Kunama)"
+        }
+      ],
+      "arabic_translation": "لسان",
+      "arabic_script": "لسان",
+      "ipa": "/ˈɖjal.do/",
+      "simple_roman": "dyal-do",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ḍyē",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ḍyē"
+        }
+      ],
+      "english": [
+        "where?"
+      ],
+      "arabic_translation": "أين",
+      "arabic_script": "أين؟",
+      "ipa": "/ɖjeː/",
+      "simple_roman": "dye",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "ḍyer",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ḍyer"
+        }
+      ],
+      "english": [
+        "sleep"
+      ],
+      "arabic_translation": "نام",
+      "arabic_script": "نام",
+      "ipa": "/ɖjer/",
+      "simple_roman": "dyer",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "e",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "e"
+        },
+        {
+          "dialect": "ON",
+          "form": "e"
+        }
+      ],
+      "english": [
+        "Oh"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ai",
+          "meaning": "Oh (Masai)"
+        }
+      ],
+      "arabic_translation": "يا",
+      "arabic_script": "يا",
+      "ipa": "/e/",
+      "simple_roman": "e",
+      "categories": [
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "e",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "e"
+        },
+        {
+          "dialect": "KD",
+          "form": "en"
+        }
+      ],
+      "english": [
+        "be"
+      ],
+      "arabic_translation": "يكون",
+      "arabic_script": "يكون",
+      "ipa": "/e/",
+      "simple_roman": "e",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "en",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ē",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ē"
+        },
+        {
+          "dialect": "KDM",
+          "form": "ai"
+        }
+      ],
+      "english": [
+        "I"
+      ],
+      "arabic_translation": "أنا",
+      "arabic_script": "أنا",
+      "ipa": "/eː/",
+      "simple_roman": "ee",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ē"
+        },
+        {
+          "dialect": "KD",
+          "form": "wē"
+        }
+      ],
+      "english": [
+        "say",
+        "name"
+      ],
+      "arabic_translation": "قال",
+      "arabic_script": "قال",
+      "ipa": "/eː/",
+      "simple_roman": "ee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "wē",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ē"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "e"
+        }
+      ],
+      "english": [
+        "sun"
+      ],
+      "variant_forms": [
+        "ē-teréi",
+        "e-n ḍōkōn",
+        "ē-tatwé",
+        "e-n bakr"
+      ],
+      "arabic_translation": "شمس",
+      "arabic_script": "شمس",
+      "ipa": "/eː/",
+      "simple_roman": "ee",
+      "categories": [
+        "nature",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ē",
+      "pos": "particle",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "-ā"
+        }
+      ],
+      "english": [
+        "interrogative particle"
+      ],
+      "ipa": "/e/",
+      "simple_roman": "e",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ē",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ē"
+        },
+        {
+          "dialect": "K",
+          "form": "wē"
+        }
+      ],
+      "english": [
+        "one"
+      ],
+      "usage_examples": [
+        "kina-tōd-ē-ki a very little"
+      ],
+      "arabic_translation": "واحد",
+      "arabic_script": "واحد",
+      "ipa": "/eː/",
+      "simple_roman": "ee",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ē",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-ē"
+        },
+        {
+          "dialect": "KDM",
+          "form": "-āy"
+        }
+      ],
+      "english": [
+        "noun-forming suffix"
+      ],
+      "ipa": "/e/",
+      "simple_roman": "e",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "eb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "eb"
+        }
+      ],
+      "english": [
+        "put",
+        "place",
+        "fasten",
+        "plant",
+        "arrange"
+      ],
+      "variant_forms": [
+        "eb-ir",
+        "ebi-dār"
+      ],
+      "arabic_translation": "وضع",
+      "arabic_script": "وضع",
+      "ipa": "/eb/",
+      "simple_roman": "eb",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai sufra-gi eb-ir-ri. = I lay the table."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 41, including sections under D (dotted d), DY, and E. Added IPA based on Murray's system and provided Modern Standard Arabic translations."
+}

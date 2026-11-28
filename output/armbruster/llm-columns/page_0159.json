@@ -1,0 +1,999 @@
+{
+  "page_number": 159,
+  "total_entries": 32,
+  "entries": [
+    {
+      "headword": "mír-",
+      "headword_simple": "mir",
+      "pos": "v.t.",
+      "english": [
+        "hinder",
+        "stop",
+        "forbid",
+        "check the flow"
+      ],
+      "verb_forms": {
+        "present": "mírın"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tér˘áigı˘bắččırtōm˘mírın",
+          "english": "(s)he (it) hinders me from writing."
+        },
+        {
+          "nubian": "tén˘híss˘áigı˘bắččırumírın",
+          "english": "his (her) voice (its sound) hinders me in (my) writing."
+        },
+        {
+          "nubian": "éssım˘mírkoran",
+          "english": "they (have) checked the flow of the water."
+        },
+        {
+          "nubian": "tεlεfōngεg˘gatírk˘ínnār˘mírw˘εgó",
+          "english": "he (has) telephoned to them to keep the train back at their station."
+        },
+        {
+          "nubian": "áigı˘mírkoran, zummắrat˘tókkon˘ğómmen˘égi",
+          "english": "they (have) stopped me, telling me not to play on the pipe."
+        },
+        {
+          "nubian": "tér˘áigı˘mírkó, tókkon˘súgammen˘égi",
+          "english": "(s)he forbade (has forbidden) me to go to the market."
+        },
+        {
+          "nubian": "mírkori, tókkon˘áumεn˘égi",
+          "english": "I forbade (have forbidden) him (her) to do it."
+        },
+        {
+          "nubian": "ékkı˘mírkoná, tókkon˘nógmεn˘égi?",
+          "english": "did (s)he forbid (has (s)he forbidden) you to go?"
+        }
+      ],
+      "categories": [
+        "General"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "míra˘",
+      "headword_simple": "mira",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2510"
+      ],
+      "english": [
+        "barren",
+        "sterile"
+      ],
+      "object_form": "-ragu˘",
+      "plural_form": "-ranč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "én˘míran",
+          "english": "the woman is barren."
+        },
+        {
+          "nubian": "tī˘míran",
+          "english": "the cow is barren."
+        },
+        {
+          "nubian": "kañ-kárrı˘míran",
+          "english": "the mare is barren."
+        }
+      ],
+      "etymology": "[< mírar (§ 959) prevention specialized in passive adjectival sense prevented § 2510; cp. ON. μιρα id.]",
+      "arabic_translation": "عاقر",
+      "arabic_script": "عاقر",
+      "categories": [
+        "Biology"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "mírar / miríd",
+      "headword_simple": "mirar / mirid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "§§ 2256ff."
+      ],
+      "english": [
+        "hindering",
+        "preventing"
+      ],
+      "categories": [
+        "General"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "mír-an-",
+      "headword_simple": "mir-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3910α"
+      ],
+      "english": [
+        "become barren"
+      ],
+      "categories": [
+        "Biology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "míram-bū-",
+      "headword_simple": "miram-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§ 3949ff."
+      ],
+      "english": [
+        "be in the state of becoming barren",
+        "having become barren"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "én˘mírámbūn",
+          "english": "the woman is past childbearing."
+        }
+      ],
+      "categories": [
+        "Biology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "mír-an",
+      "headword_simple": "mir-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3980ff."
+      ],
+      "english": [
+        "tell to hinder",
+        "let hinder"
+      ],
+      "categories": [
+        "General"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "mír-bū-",
+      "headword_simple": "mir-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a hindered state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éssı˘mírbun",
+          "english": "the (flow of) water is cut off."
+        }
+      ],
+      "categories": [
+        "General"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "mīr-ε-mắ-",
+      "headword_simple": "miir-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4036",
+        "§ 4041"
+      ],
+      "english": [
+        "become unable to hinder"
+      ],
+      "categories": [
+        "General"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "mīr-kattı-",
+      "headword_simple": "miir-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be hindered"
+      ],
+      "categories": [
+        "General"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "mizā́n",
+      "headword_simple": "mizan",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 956a"
+      ],
+      "english": [
+        "balance",
+        "scales",
+        "weighing-machine"
+      ],
+      "object_form": "-áng(ı)˘, -gı˘",
+      "plural_form": "-ánı˘",
+      "usage_examples": [
+        {
+          "nubian": "mizánd˘úskur",
+          "english": "put it (them) on the scales."
+        }
+      ],
+      "etymology": "[< ميزان id.]",
+      "arabic_translation": "ميزان",
+      "arabic_script": "ميزان",
+      "categories": [
+        "Tools",
+        "Measurement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "mídrasa˘",
+      "headword_simple": "midrasa",
+      "pos": "n.",
+      "english": [
+        "school"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "مدرسة",
+      "arabic_script": "مدرسة",
+      "categories": [
+        "Education"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "mígrib",
+      "headword_simple": "migrib",
+      "pos": "n.",
+      "english": [
+        "sunset",
+        "dusk",
+        "early evening"
+      ],
+      "object_form": "mígribk(ı)˘, -ípk(ı)˘, -kı˘",
+      "plural_form": "mígribı˘",
+      "etymology": "[< مَغْرِب id.]",
+      "arabic_translation": "مغرب",
+      "arabic_script": "مغرب",
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "míll(ı)˘",
+      "headword_simple": "mill",
+      "pos": "adj.",
+      "english": [
+        "bad",
+        "of bad quality"
+      ],
+      "object_form": "-lıgı˘",
+      "plural_form": "-lınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "kúmbu˘míllın",
+          "english": "the egg is (eggs are) bad."
+        },
+        {
+          "nubian": "wíndı˘míllεgō",
+          "english": "yesterday's was bad."
+        },
+        {
+          "nubian": "míllımunun",
+          "english": "(s)he's (it's) not bad (i.e. fairly good)."
+        }
+      ],
+      "arabic_translation": "سيء",
+      "arabic_script": "سيء",
+      "categories": [
+        "General Qualities"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 159
+    },
+    {
+      "headword": "míllikanɛ",
+      "headword_simple": "millikane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2295"
+      ],
+      "english": [
+        "badness"
+      ],
+      "verb_forms": {
+        "present": "ter˘míllanın⌢ (-nı⌢, -ní⌢)"
+      },
+      "arabic_translation": "سوء",
+      "categories": [
+        "abstract nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "míll-an-",
+      "headword_simple": "mill-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "go bad",
+        "deteriorate",
+        "get worse"
+      ],
+      "verb_forms": {
+        "present": "ter˘míllanın⌢ (-nı⌢, -ní⌢); fut. ter˘bímíllanın⌢ (˘bum-, -nı⌢, -ní⌢); perf. ter˘míllankon⌢ (-kõ⌢, -kó⌢)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kúsu˘míllanoskon⌢",
+          "english": "the meat has (definitely) gone bad"
+        }
+      ],
+      "arabic_translation": "يسوء، يفسد",
+      "categories": [
+        "condition",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "míllam-bū-",
+      "headword_simple": "millam-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in a deteriorating state",
+        "be in a deteriorated state",
+        "be in a deteriorating condition",
+        "be in a deteriorated condition",
+        "be (getting) worse"
+      ],
+      "arabic_translation": "يكون في حالة تدهور",
+      "categories": [
+        "verbs",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "mílland-ɛg-āg-",
+      "headword_simple": "milland-eg-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3977"
+      ],
+      "english": [
+        "be about to go bad"
+      ],
+      "arabic_translation": "على وشك الفساد",
+      "categories": [
+        "verbs",
+        "future condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "míllan-ɛ-dól-",
+      "headword_simple": "millan-e-dol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§3975"
+      ],
+      "english": [
+        "be about to go bad"
+      ],
+      "verb_forms": {
+        "present": "mílland⁰dólin⌢"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íŋ˘káre˘mílland⁰dólin⌢",
+          "english": "this (that) fish is about to go bad"
+        }
+      ],
+      "arabic_translation": "يقترب من الفساد",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "míllanɛd-āg-",
+      "headword_simple": "millaned-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966 α"
+      ],
+      "english": [
+        "be in the condition of having gone bad",
+        "be in a deteriorated condition",
+        "be worse"
+      ],
+      "arabic_translation": "متعفن، تالف",
+      "categories": [
+        "verbs",
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "míllaníŋg-ır",
+      "headword_simple": "millaning-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§4213"
+      ],
+      "english": [
+        "cause or allow to go bad"
+      ],
+      "verb_forms": {
+        "present": "míllaníŋg-ır"
+      },
+      "arabic_translation": "يفسد، يترك شيء يفسد",
+      "categories": [
+        "verbs",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "mín˘...?",
+      "headword_simple": "min",
+      "pos": "adv. interr.",
+      "grammar_refs": [
+        "§1122"
+      ],
+      "english": [
+        "how...?"
+      ],
+      "verb_forms": {},
+      "arabic_translation": "كيف؟",
+      "categories": [
+        "interrogatives"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "mín-... ?",
+      "headword_simple": "min",
+      "pos": "interr. pron.",
+      "grammar_refs": [
+        "§2654"
+      ],
+      "english": [
+        "what...?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "er˘íŋı˘mínun˘ándān?",
+          "english": "what do you think this is?"
+        },
+        {
+          "nubian": "mín(ı)ré?",
+          "english": "what is it?"
+        },
+        {
+          "nubian": "tén˘ǧínsı˘mín!ré?",
+          "english": "(a) what is his (her) tribe?; (b) what kind is it?"
+        },
+        {
+          "nubian": "X. tıntımbáb˘mínré?",
+          "english": "what is their father?"
+        },
+        {
+          "nubian": "Y. ter˘hawwádun⌢",
+          "english": "he is a fisherman."
+        },
+        {
+          "nubian": "mín-gálıgın?",
+          "english": "what's it like?"
+        },
+        {
+          "nubian": "míngı˘kálli?",
+          "english": "what am I to eat?"
+        },
+        {
+          "nubian": "míngı˘dólín?",
+          "english": "what do you (does (s)he, it) want?"
+        },
+        {
+          "nubian": "íŋı˘míng˘ɛrán?",
+          "english": "what do they call this? (what's the name of this?)"
+        },
+        {
+          "nubian": "mínın˘íllār?",
+          "english": "on account of what?, because of what?, why?"
+        },
+        {
+          "nubian": "tér˘mínın˘ǧéllıg˘āgáwın?",
+          "english": "what work (lit. the work of what) is (s)he doing?"
+        }
+      ],
+      "arabic_translation": "ماذا؟",
+      "categories": [
+        "interrogatives",
+        "pronouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "mín-dɛ˘...?",
+      "headword_simple": "min-de",
+      "pos": "interr. pron.",
+      "grammar_refs": [
+        "§2654",
+        "§889",
+        "§4275"
+      ],
+      "english": [
+        "what...?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "míndɛ˘nókkõ?",
+          "english": "what went (has gone)?"
+        },
+        {
+          "nubian": "míndɛ˘haslégon?",
+          "english": "what (has) happened?"
+        }
+      ],
+      "arabic_translation": "ماذا؟",
+      "categories": [
+        "interrogatives",
+        "pronouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "˘mín-dé?",
+      "headword_simple": "min-de",
+      "grammar_refs": [
+        "§§4244",
+        "5797"
+      ],
+      "english": [
+        "is what?",
+        "what is?"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "tér˘míndé?",
+          "english": "what is the matter with him (her, it)?"
+        }
+      ],
+      "arabic_translation": "ماذا يكون؟",
+      "categories": [
+        "interrogatives",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "mín-dé",
+      "headword_simple": "min-de",
+      "pos": "sentence-word",
+      "grammar_refs": [
+        "§5796"
+      ],
+      "english": [
+        "whatever for?",
+        "for what possible reason?",
+        "what's the meaning of it!"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "X. súgaŋkoran⌢",
+          "english": "they went (have gone) to the market."
+        },
+        {
+          "nubian": "Y. míndé?",
+          "english": "what ever for?"
+        },
+        {
+          "nubian": "X. bınógmunan⌢",
+          "english": "they won't go."
+        },
+        {
+          "nubian": "Y. míndé!",
+          "english": "what do they mean!"
+        }
+      ],
+      "arabic_translation": "لماذا بحق السماء؟",
+      "categories": [
+        "exclamations",
+        "interrogatives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 159
+    },
+    {
+      "headword": "mín-dé˘... ?",
+      "headword_simple": "min-de",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§5798"
+      ],
+      "english": [
+        "why...?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "míndé˘tír˘mén˘nókkoran?",
+          "english": "why ever (on earth) did they go (have they gone)?"
+        },
+        {
+          "nubian": "mínd˘âi˘mén˘nálmendí?",
+          "english": "why on earth don't I see him (her, it, them)?"
+        },
+        {
+          "nubian": "mínd˘ér˘mén˘tūmεnīn?",
+          "english": "why on earth don't you come?"
+        },
+        {
+          "nubian": "mínd˘ér˘mén˘tāgomεnīn?",
+          "english": "why ever didn't you come?"
+        }
+      ],
+      "arabic_translation": "لماذا",
+      "ipa": "miːn dɛ",
+      "categories": [
+        "interrogative",
+        "adverb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 159
+    },
+    {
+      "headword": "mín-do... ?",
+      "headword_simple": "min-do",
+      "pos": "interr. pron.",
+      "grammar_refs": [
+        "§2654"
+      ],
+      "english": [
+        "what...?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "míndo˘dắ?",
+          "english": "what is there?"
+        },
+        {
+          "nubian": "míndo˘nókkõ?",
+          "english": "what went (has gone)?"
+        },
+        {
+          "nubian": "míndo˘dabóskó?",
+          "english": "what has disappeared?"
+        },
+        {
+          "nubian": "míndo˘haslégon?",
+          "english": "what (has) happened?"
+        }
+      ],
+      "arabic_translation": "ماذا",
+      "ipa": "miːn dɔ",
+      "categories": [
+        "interrogative",
+        "pronoun"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 159
+    },
+    {
+      "headword": "mín-do... ?",
+      "headword_simple": "min-do",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4450",
+        "§6007"
+      ],
+      "english": [
+        "on what?",
+        "in what?",
+        "to what?",
+        "where?",
+        "whither?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "míndo˘dắ?",
+          "english": "where is there some?"
+        },
+        {
+          "nubian": "míndo˘bún?",
+          "english": "where does (s)he (it) lie? (where is it?)."
+        },
+        {
+          "nubian": "mínd˘ágīn?",
+          "english": "where does (s)he (do you) live? (where is (s)he?)."
+        },
+        {
+          "nubian": "míndo˘nókkó?",
+          "english": "where did you go (have you been) to?"
+        },
+        {
+          "nubian": "míndo˘dabóskó?",
+          "english": "where has (s)he (it) disappeared to?"
+        }
+      ],
+      "arabic_translation": "أين / على ماذا",
+      "ipa": "miːn dɔ",
+      "categories": [
+        "interrogative",
+        "adverb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 159
+    },
+    {
+      "headword": "mín-dotōn˘... ?",
+      "headword_simple": "min-doton",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4454",
+        "§6007"
+      ],
+      "english": [
+        "from what?",
+        "of what?",
+        "whence?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "míndotōn˘áukattīn?",
+          "english": "what is it made of?"
+        }
+      ],
+      "arabic_translation": "من ماذا / من أين",
+      "ipa": "miːn dɔ tɔːn",
+      "categories": [
+        "interrogative",
+        "adverb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 159
+    },
+    {
+      "headword": "mín-ε˘... ?, mín-v... ?",
+      "headword_simple": "min-e, min-v",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4416",
+        "§5958",
+        "§213"
+      ],
+      "english": [
+        "how?"
+      ],
+      "verb_forms": {
+        "present": "saying what?, being what?"
+      },
+      "usage_examples": [
+        {
+          "nubian": "er˘mín˘ε˘wέ?",
+          "english": "what do you say?"
+        },
+        {
+          "nubian": "hánum˘mín˘ε˘wέgoran?",
+          "english": "what did they say about the donkey?"
+        },
+        {
+          "nubian": "mín˘áuri!",
+          "english": "what shall I do! (expressing perplexity), what am I to do!"
+        },
+        {
+          "nubian": "bi-mín-áuran?",
+          "english": "what will they do? (expressing perplexity)."
+        },
+        {
+          "nubian": "er˘hánum˘mín˘âukon?",
+          "english": "what did you do (have you done) with (about) the donkey?"
+        }
+      ],
+      "arabic_translation": "كيف",
+      "ipa": "miːn ɛ",
+      "categories": [
+        "interrogative",
+        "adverb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 159
+    },
+    {
+      "headword": "míneg˘... ?, -gi?",
+      "headword_simple": "mineg, minegi",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4417",
+        "§5985"
+      ],
+      "english": [
+        "how?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "er˘mínew˘wέgon?",
+          "english": "what did you say?"
+        },
+        {
+          "nubian": "X. tém˘bắññid˘sérēn",
+          "english": "what (s)he says is good."
+        },
+        {
+          "nubian": "Y. mínegi?",
+          "english": "how so?"
+        }
+      ],
+      "arabic_translation": "كيف",
+      "ipa": "miː nɛg",
+      "categories": [
+        "interrogative",
+        "adverb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 159
+    },
+    {
+      "headword": "˘minéllé?",
+      "headword_simple": "minelle",
+      "grammar_refs": [
+        "§4245",
+        "§5799-800"
+      ],
+      "english": [
+        "what is...?",
+        "what is it?"
+      ],
+      "plural_form": "˘minélīré?",
+      "usage_examples": [
+        {
+          "nubian": "minéllé?",
+          "english": "what is it?"
+        },
+        {
+          "nubian": "minélīré?",
+          "english": "what are they?"
+        },
+        {
+          "nubian": "ím˘minéllé?",
+          "english": "what is this (that)? (near)."
+        },
+        {
+          "nubian": "mám˘minéllé?",
+          "english": "what is that (over there)?"
+        },
+        {
+          "nubian": "íñgu˘minélīré?",
+          "english": "what are these (those)? (near)."
+        },
+        {
+          "nubian": "mángu˘minélīré?",
+          "english": "what are those (over there)?"
+        }
+      ],
+      "etymology": "[<mín- what? + -él˘ being (part. of ε- be) + -*dé? is? (§4236) what is it that is?]",
+      "arabic_translation": "ما هو / ما هي",
+      "ipa": "mɪ nɛl lɛ",
+      "categories": [
+        "interrogative",
+        "pronoun"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 159
+    }
+  ]
+}

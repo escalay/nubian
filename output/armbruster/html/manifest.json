@@ -1,0 +1,16 @@
+{
+  "input_file": "../books/Dongolese Nubian_ A Lexicon - Charles Hubert Armbruster (1).pdf",
+  "page_range": "18-22",
+  "total_pages": 5,
+  "mode": "accurate",
+  "total_time_seconds": 105.42,
+  "batches": [
+    {
+      "batch": 1,
+      "pages": "18-22",
+      "time_seconds": 105.42,
+      "pages_saved": 5,
+      "quality_score": null
+    }
+  ]
+}

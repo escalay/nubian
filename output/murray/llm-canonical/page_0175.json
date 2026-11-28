@@ -1,0 +1,693 @@
+{
+  "book_page_number": 127,
+  "letter_section": "N",
+  "entries": [
+    {
+      "headword": "nābē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nābē"
+        },
+        {
+          "dialect": "M",
+          "form": "nābē"
+        },
+        {
+          "dialect": "ON",
+          "form": "ϣⲁⲛⲉ"
+        }
+      ],
+      "english": [
+        "sin"
+      ],
+      "variant_forms": [
+        "nābē-gátti"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "ⲛⲁⲃⲉ",
+          "meaning": "sin"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gnube",
+          "meaning": "sin"
+        }
+      ],
+      "arabic_translation": "khatīʾa",
+      "arabic_script": "خطيئة",
+      "ipa": "/ˈnaːbeː/",
+      "simple_roman": "naabee",
+      "categories": [
+        "religion",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "nābē-gátti sinful, a sinner."
+    },
+    {
+      "headword": "nad",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nad"
+        },
+        {
+          "dialect": "ON",
+          "form": "ϣⲁⲇ"
+        }
+      ],
+      "english": [
+        "fall"
+      ],
+      "variant_forms": [
+        "nada-kir",
+        "nada-tōr-jōr"
+      ],
+      "arabic_translation": "saqaṭa",
+      "arabic_script": "سقط",
+      "ipa": "/nad/",
+      "simple_roman": "nad",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nada-kir fell."
+    },
+    {
+      "headword": "naddi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "naddi"
+        },
+        {
+          "dialect": "M",
+          "form": "nardi"
+        }
+      ],
+      "english": [
+        "bitter",
+        "salt",
+        "liquor"
+      ],
+      "arabic_translation": "murr",
+      "arabic_script": "مر",
+      "ipa": "/ˈnad.di/",
+      "simple_roman": "naddi",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nāf",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nāf"
+        },
+        {
+          "dialect": "KDM",
+          "form": "nafā"
+        }
+      ],
+      "english": [
+        "escape",
+        "lie hid",
+        "conceal"
+      ],
+      "variant_forms": [
+        "nāf-īd",
+        "nāf-ir",
+        "nāfē-bū"
+      ],
+      "arabic_translation": "haraba",
+      "arabic_script": "هرب",
+      "ipa": "/naːf/",
+      "simple_roman": "naaf",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nāg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nāg"
+        }
+      ],
+      "english": [
+        "think",
+        "suppose"
+      ],
+      "arabic_translation": "ẓanna",
+      "arabic_script": "ظن",
+      "ipa": "/naːɡ/",
+      "simple_roman": "naag",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai jēlek ter-ma nāg-si. = I thought he was a jackal."
+    },
+    {
+      "headword": "nagit",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nagit"
+        }
+      ],
+      "english": [
+        "like",
+        "as"
+      ],
+      "variant_forms": [
+        "nagit-an",
+        "nahit-an"
+      ],
+      "arabic_translation": "mithla",
+      "arabic_script": "مثل",
+      "ipa": "/naˈɡit/",
+      "simple_roman": "nagit",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-nai",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "-nai"
+        },
+        {
+          "dialect": "D",
+          "form": "-nar"
+        }
+      ],
+      "english": [
+        "to",
+        "at"
+      ],
+      "variant_forms": [
+        "nai-tōn"
+      ],
+      "arabic_translation": "ilā",
+      "arabic_script": "إلى",
+      "ipa": "/nai/",
+      "simple_roman": "nai",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nāi",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nāi"
+        },
+        {
+          "dialect": "M",
+          "form": "nā"
+        }
+      ],
+      "english": [
+        "who?",
+        "which?"
+      ],
+      "arabic_translation": "man",
+      "arabic_script": "من",
+      "ipa": "/naːi/",
+      "simple_roman": "naai",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "náji",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "náji"
+        },
+        {
+          "dialect": "ON",
+          "form": "ϣⲁⲃⲃ"
+        }
+      ],
+      "english": [
+        "waste land",
+        "desert"
+      ],
+      "arabic_translation": "ṣaḥrāʾ",
+      "arabic_script": "صحراء",
+      "ipa": "/ˈna.dʒi/",
+      "simple_roman": "naji",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nak",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nak"
+        },
+        {
+          "dialect": "D",
+          "form": "nakk"
+        }
+      ],
+      "english": [
+        "drift downstream"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "lok",
+          "meaning": "float"
+        }
+      ],
+      "arabic_translation": "indajarafa",
+      "arabic_script": "انجرف",
+      "ipa": "/nak/",
+      "simple_roman": "nak",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nakari",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nakari"
+        }
+      ],
+      "english": [
+        "grow to resemble"
+      ],
+      "arabic_translation": "yushbihu",
+      "arabic_script": "يشبه",
+      "ipa": "/naˈka.ri/",
+      "simple_roman": "nakari",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nakk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nakk"
+        },
+        {
+          "dialect": "M",
+          "form": "nārk"
+        }
+      ],
+      "english": [
+        "drip",
+        "fall like a drop"
+      ],
+      "arabic_translation": "qaṭara",
+      "arabic_script": "قطر",
+      "ipa": "/nakk/",
+      "simple_roman": "nakk",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nal",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "nal"
+        }
+      ],
+      "english": [
+        "stone",
+        "strike in the face"
+      ],
+      "arabic_translation": "laḥama",
+      "arabic_script": "لحم",
+      "ipa": "/nal/",
+      "simple_roman": "nal",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nāl",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nāl"
+        },
+        {
+          "dialect": "ON",
+          "form": "ϣⲁⲗ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ñel"
+        }
+      ],
+      "english": [
+        "see",
+        "look"
+      ],
+      "variant_forms": [
+        "nāl-ar",
+        "nāl-īd",
+        "nāl-kídir",
+        "nāl-ij"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kallo",
+          "meaning": "gaze"
+        }
+      ],
+      "arabic_translation": "raʾā",
+      "arabic_script": "رأى",
+      "ipa": "/naːl/",
+      "simple_roman": "naal",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "an-nan barē-r nālu! = Decide between us!"
+    },
+    {
+      "headword": "nálu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nálu"
+        },
+        {
+          "dialect": "ON",
+          "form": "ϣⲁⲗⲟⲩ"
+        }
+      ],
+      "english": [
+        "sleep"
+      ],
+      "variant_forms": [
+        "nálu-kín",
+        "nāl-ij",
+        "nar-j",
+        "narj-īd"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "lulo",
+          "meaning": "be sleepy"
+        }
+      ],
+      "arabic_translation": "nawm",
+      "arabic_script": "نوم",
+      "ipa": "/ˈna.lu/",
+      "simple_roman": "nalu",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aiga nálu dumm-in. = I fall asleep."
+    },
+    {
+      "headword": "nandi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "nandi"
+        }
+      ],
+      "english": [
+        "common people"
+      ],
+      "arabic_translation": "ʿāmmat al-nās",
+      "arabic_script": "عامة الناس",
+      "ipa": "/ˈnan.di/",
+      "simple_roman": "nandi",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nāñg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "nāñg"
+        },
+        {
+          "dialect": "M",
+          "form": "nar"
+        }
+      ],
+      "english": [
+        "sow"
+      ],
+      "arabic_translation": "badhara",
+      "arabic_script": "بذر",
+      "ipa": "/naːŋ/",
+      "simple_roman": "naanyg",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nañ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nañ"
+        }
+      ],
+      "english": [
+        "be moistened",
+        "be overflowed"
+      ],
+      "arabic_translation": "taraṭṭaba",
+      "arabic_script": "ترطب",
+      "ipa": "/naɲ/",
+      "simple_roman": "nany",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nañ",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nañ"
+        }
+      ],
+      "english": [
+        "deny",
+        "reject"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "na'",
+          "meaning": "deny"
+        }
+      ],
+      "arabic_translation": "rafaḍa",
+      "arabic_script": "رفض",
+      "ipa": "/naɲ/",
+      "simple_roman": "nany",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nāñ",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "nāñ"
+        }
+      ],
+      "english": [
+        "scratch"
+      ],
+      "arabic_translation": "khadasha",
+      "arabic_script": "خدش",
+      "ipa": "/naːɲ/",
+      "simple_roman": "naany",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nār",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nār"
+        },
+        {
+          "dialect": "KD",
+          "form": "nēd"
+        }
+      ],
+      "english": [
+        "tongue",
+        "language"
+      ],
+      "variant_forms": [
+        "nār-nasi-kō"
+      ],
+      "arabic_translation": "lisān",
+      "arabic_script": "لسان",
+      "ipa": "/naːr/",
+      "simple_roman": "naar",
+      "categories": [
+        "body",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "nar"
+        },
+        {
+          "dialect": "K",
+          "form": "nai"
+        },
+        {
+          "dialect": "M",
+          "form": "gar"
+        },
+        {
+          "dialect": "ON",
+          "form": "ϣⲁⲣ"
+        }
+      ],
+      "english": [
+        "side",
+        "at",
+        "beside"
+      ],
+      "variant_forms": [
+        "-nartōn"
+      ],
+      "arabic_translation": "jānib",
+      "arabic_script": "جانب",
+      "ipa": "/nar/",
+      "simple_roman": "nar",
+      "categories": [
+        "place",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted terms matching initial 'N' sequences on page 127. Included Old Nubian forms (prefixed with ϣ usually corresponding to modern N/Sh). Cognates mapped specifically where provided on the right margin."
+}

@@ -1,0 +1,581 @@
+{
+  "book_page_number": 110,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kugŭj",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kugŭj"
+        },
+        {
+          "dialect": "D",
+          "form": "kukŭj"
+        }
+      ],
+      "english": [
+        "mouse"
+      ],
+      "cognates": [],
+      "arabic_translation": "فأر",
+      "arabic_script": "فأر",
+      "ipa": "/ˈku.ɡʊd͡ʒ/",
+      "simple_roman": "kuguj",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kugŭj kā-n-ir kōn-ir. = The mouse is in the house."
+    },
+    {
+      "headword": "kugul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Bir",
+          "form": "kugul"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kul"
+        }
+      ],
+      "english": [
+        "ox"
+      ],
+      "cognates": [],
+      "arabic_translation": "ثور",
+      "arabic_script": "ثور",
+      "ipa": "/ˈku.ɡul/",
+      "simple_roman": "kugul",
+      "categories": [
+        "animal",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kuj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kuj"
+        },
+        {
+          "dialect": "M",
+          "form": "kuč"
+        }
+      ],
+      "english": [
+        "swim",
+        "bathe"
+      ],
+      "variant_forms": [
+        "kuč-átti",
+        "kuji-kátti"
+      ],
+      "cognates": [],
+      "arabic_translation": "يسبح",
+      "arabic_script": "سبح",
+      "ipa": "/kud͡ʒ/",
+      "simple_roman": "kuj",
+      "categories": [
+        "action",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay aman-ir kuj-ir. = I swim in the water."
+    },
+    {
+      "headword": "kūj",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kūj"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kudy"
+        },
+        {
+          "dialect": "ON",
+          "form": "κορδδρα-τορ"
+        }
+      ],
+      "english": [
+        "ascend",
+        "climb",
+        "increase",
+        "grow great",
+        "lay on top"
+      ],
+      "variant_forms": [
+        "kūj-ir",
+        "kūjur",
+        "kūjir-ar"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kiwe",
+          "meaning": "ascend, climb"
+        }
+      ],
+      "arabic_translation": "يصعد / يزداد",
+      "arabic_script": "يصعد",
+      "ipa": "/ˈkuːd͡ʒ/",
+      "simple_roman": "kuuj",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kūj",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kūj"
+        }
+      ],
+      "english": [
+        "tuft of hair left when head is shaved"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kug",
+          "meaning": "top"
+        }
+      ],
+      "arabic_translation": "قزعة",
+      "arabic_script": "خصلة شعر",
+      "ipa": "/ˈkuːd͡ʒ/",
+      "simple_roman": "kuuj",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kūkāi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kūkāi"
+        },
+        {
+          "dialect": "K",
+          "form": "kūki"
+        }
+      ],
+      "english": [
+        "hernia"
+      ],
+      "cognates": [],
+      "arabic_translation": "فتق",
+      "arabic_script": "فتق",
+      "ipa": "/kuːˈkaː.i/",
+      "simple_roman": "kuukai",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kukis",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kukis"
+        },
+        {
+          "dialect": "K",
+          "form": "kukūn-de"
+        },
+        {
+          "dialect": "Kold",
+          "form": "kuú-uni"
+        }
+      ],
+      "english": [
+        "dung-beetle",
+        "hedgehog"
+      ],
+      "cognates": [],
+      "arabic_translation": "جعران",
+      "arabic_script": "جعل",
+      "ipa": "/ˈku.kis/",
+      "simple_roman": "kukis",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "kuú",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kukulul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kukulul"
+        },
+        {
+          "dialect": "DM",
+          "form": "kŭklūg"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kokorré"
+        },
+        {
+          "dialect": "Kold",
+          "form": "koker"
+        }
+      ],
+      "english": [
+        "cock",
+        "rooster"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "čukuri",
+          "meaning": "cock"
+        },
+        {
+          "language": "Hausa",
+          "form": "zakara",
+          "meaning": "cock"
+        }
+      ],
+      "arabic_translation": "ديك",
+      "arabic_script": "ديك",
+      "ipa": "/ku.ku.ˈlul/",
+      "simple_roman": "kukulul",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kukur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "kukur"
+        }
+      ],
+      "english": [
+        "beer",
+        "merissa"
+      ],
+      "cognates": [],
+      "arabic_translation": "بيرة بلدية",
+      "arabic_script": "مريسة",
+      "ipa": "/ˈku.kur/",
+      "simple_roman": "kukur",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kúkwai",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kúkwai"
+        }
+      ],
+      "english": [
+        "small bird"
+      ],
+      "cognates": [],
+      "arabic_translation": "طائر صغير",
+      "arabic_script": "عصفور",
+      "ipa": "/ˈkʊ.kwaɪ/",
+      "simple_roman": "kukwai",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kūl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kūl"
+        },
+        {
+          "dialect": "KD",
+          "form": "kúulul"
+        }
+      ],
+      "english": [
+        "loins",
+        "haunch"
+      ],
+      "cognates": [],
+      "arabic_translation": "خصر / ورك",
+      "arabic_script": "خصر",
+      "ipa": "/kuːl/",
+      "simple_roman": "kuul",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kul",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kul"
+        },
+        {
+          "dialect": "M",
+          "form": "kū"
+        }
+      ],
+      "english": [
+        "draw",
+        "pull out"
+      ],
+      "usage_examples": [
+        "kandi kul-éd-ir-gi, aig' ab-ir tā-sum K. (He came at me with his knife out.)"
+      ],
+      "cognates": [],
+      "arabic_translation": "يسحب / يستل",
+      "arabic_script": "يسحب",
+      "ipa": "/kul/",
+      "simple_roman": "kul",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kandi kul-éd-ir-gi, aig' ab-ir tā-sum. = He came at me with his knife out."
+    },
+    {
+      "headword": "kul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kul"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kol"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "kol-do"
+        }
+      ],
+      "english": [
+        "hole",
+        "grave",
+        "cave",
+        "bottom"
+      ],
+      "usage_examples": [
+        "marō kul (hole from which manure is taken)",
+        "barrāt-na kul-lo (at the bottom of the jar)"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gulu",
+          "meaning": "deep channel"
+        },
+        {
+          "language": "Central African",
+          "form": "kul",
+          "meaning": "cave"
+        }
+      ],
+      "arabic_translation": "حفرة / كهف / قبر",
+      "arabic_script": "حفرة",
+      "ipa": "/kul/",
+      "simple_roman": "kul",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kul"
+        }
+      ],
+      "english": [
+        "edge",
+        "limit"
+      ],
+      "usage_examples": [
+        "bāb-in kul-la (at the door)",
+        "mulō-nčī-n kul-la (at the foot of the hills)"
+      ],
+      "cognates": [],
+      "arabic_translation": "حافة / نهاية",
+      "arabic_script": "حافة",
+      "ipa": "/kul/",
+      "simple_roman": "kul",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "root": "kel",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kul",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kul"
+        },
+        {
+          "dialect": "KD",
+          "form": "kūr"
+        },
+        {
+          "dialect": "ON",
+          "form": "κορλα"
+        }
+      ],
+      "english": [
+        "learn"
+      ],
+      "variant_forms": [
+        "kula-fī",
+        "kúli-kir"
+      ],
+      "cognates": [],
+      "arabic_translation": "يتعلم",
+      "arabic_script": "يتعلم",
+      "ipa": "/kul/",
+      "simple_roman": "kul",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kulah-dōš",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kulah-dōš"
+        }
+      ],
+      "english": [
+        "stupid small bird"
+      ],
+      "cognates": [],
+      "arabic_translation": "طائر صغير غبي",
+      "arabic_script": "طائر غبي",
+      "ipa": "/ku.lah.ˈdoːʃ/",
+      "simple_roman": "kulah-doosh",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kulal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kulal"
+        },
+        {
+          "dialect": "DM",
+          "form": "kulel"
+        }
+      ],
+      "english": [
+        "ring"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥalḥal",
+          "meaning": "anklet"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kulēl",
+          "meaning": "bracelet"
+        }
+      ],
+      "arabic_translation": "خاتم / خلخال",
+      "arabic_script": "خاتم",
+      "ipa": "/ˈku.lal/",
+      "simple_roman": "kulal",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Unified ox entries from Bir. and Dai. dialects. Noted correlation between 'kul' (learn) and 'kūr'. IPA is approximate based on Murray's transcription. The Old Nubian forms are included where provided in the text as variants."
+}

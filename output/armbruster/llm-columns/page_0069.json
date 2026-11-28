@@ -1,0 +1,1239 @@
+{
+  "page_number": 69,
+  "total_entries": 51,
+  "entries": [
+    {
+      "headword": "dıgrıgır-kál",
+      "headword_simple": "digrigir-kal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4137"
+      ],
+      "english": [
+        "eat a great deal",
+        "eat much"
+      ],
+      "verb_forms": {
+        "present": "N. -ikır- (reduplicated prefix form §4137/4139 variant for Dongolese Nubian verb serialization)"
+      },
+      "categories": [
+        "verbs",
+        "eating"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-kaleğ-ğu-bókk(ı)",
+      "headword_simple": "digrigir-kaleğ-ğu-bokki",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§4179a",
+        "§534"
+      ],
+      "english": [
+        "after eating much go and hide (oneself)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘sâb˘dıgrıgırkaleğğubókkın˘",
+          "english": "this cat after eating much goes and hides"
+        },
+        {
+          "nubian": "élum˘kâred˘dıgrıgırkaleğğubókkın˘ (-d˘d- < -g˘d- §534)",
+          "english": "the crocodile after eating a large quantity of fish goes and hides"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-kál-kattı-",
+      "headword_simple": "digrigir-kal-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4144"
+      ],
+      "english": [
+        "be eaten much"
+      ],
+      "categories": [
+        "verbs",
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-kórrε",
+      "headword_simple": "digrigir-korre",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "snore much",
+        "snore heavily"
+      ],
+      "categories": [
+        "verbs",
+        "bodily activities"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-nóg",
+      "headword_simple": "digrigir-nog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4137",
+        "§628"
+      ],
+      "english": [
+        "go far",
+        "walk much",
+        "walk far"
+      ],
+      "verb_forms": {
+        "participle": "-ginnóg"
+      },
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-sándı",
+      "headword_simple": "digrigir-sandi",
+      "pos": "v.i., v.t.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "be much afraid",
+        "be much afraid of",
+        "fear much"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "éddotōn˘dıgrıgırsándıran˘ and ékkı˘dıgrıgırsándıran˘",
+          "english": "they are much afraid of you"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "emotions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-sándıgır",
+      "headword_simple": "digrigir-sandigir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4141"
+      ],
+      "english": [
+        "frighten a great deal"
+      ],
+      "categories": [
+        "verbs",
+        "emotions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-sellı̄mé",
+      "headword_simple": "digrigir-sellime",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "greet many times",
+        "greet heartily"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tér˘ékkı˘dıgrıgırsellı̄mégon˘",
+          "english": "(s)he sent you many greetings"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "social activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-sellı̄mέ-dε̌n",
+      "headword_simple": "digrigir-sellime-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4142"
+      ],
+      "english": [
+        "give many greetings to (the speaker)"
+      ],
+      "categories": [
+        "verbs",
+        "social activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-sellı̄mέ-tır",
+      "headword_simple": "digrigir-sellime-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4142"
+      ],
+      "english": [
+        "give many greetings to (other than the speaker)"
+      ],
+      "categories": [
+        "verbs",
+        "social activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-sínnε",
+      "headword_simple": "digrigir-sinne",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "become very angry"
+      ],
+      "categories": [
+        "verbs",
+        "emotions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-sínnε-bǔ-",
+      "headword_simple": "digrigir-sinne-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4142"
+      ],
+      "english": [
+        "be in a very angry state"
+      ],
+      "categories": [
+        "verbs",
+        "emotions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dıgrıgır-tíllε",
+      "headword_simple": "digrigir-tille",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "perspire profusely"
+      ],
+      "categories": [
+        "verbs",
+        "bodily activities"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "díğ˘ (díč˘)",
+      "headword_simple": "diğ (dich)",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§§2699",
+        "2707",
+        "§523",
+        "§323",
+        "§632"
+      ],
+      "english": [
+        "five"
+      ],
+      "object_form": "díğk(ı)˘, -díčk(ı)˘, díčč(ı)˘ §523; -ğk-, -čk §323; -kı˘, -čı˘",
+      "plural_form": "díğı˘, -ği˘",
+      "usage_examples": [
+        {
+          "nubian": "díğun˘ (-ğǔ˘, -ğú˘ §§939, 5232) and tér˘díğun˘ (ter˘ §5233)",
+          "english": "it's (they're) five"
+        },
+        {
+          "nubian": "díğín˘ (-ğì˘, -ğí˘ §5235) and tír˘díğín˘ (tir˘ §5236)",
+          "english": "they're five"
+        },
+        {
+          "nubian": "dıč˘tágon˘ and díč˘tágoran˘",
+          "english": "five came (have come; §5229)"
+        },
+        {
+          "nubian": "tír˘díğ˘nókkon˘ and tír˘díğ˘nókkoran˘",
+          "english": "the five of them went (have gone; §5245)"
+        },
+        {
+          "nubian": "wél˘díğ˘belbótkon˘ and wél˘díğ˘belbótkoran˘",
+          "english": "five dogs ran (have run) out (§5239)"
+        },
+        {
+          "nubian": "sá˘díğı˘díğun˘ and (more commonly in N. than in S.) sá˘díğğı˘díğun˘",
+          "english": "it's 5·5 (s.v. sá˘)"
+        }
+      ],
+      "etymology": "[RSN, §§ 120, 200]",
+      "arabic_translation": "khamsa",
+      "arabic_script": "خمسة",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dığín-d(ı)˘",
+      "headword_simple": "diğin-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2737b"
+      ],
+      "english": [
+        "fifth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dığ-int(ı)˘",
+      "headword_simple": "dig-int(i)",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2740"
+      ],
+      "english": [
+        "fifth"
+      ],
+      "object_form": "-tıgı˘",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 69
+    },
+    {
+      "headword": "dığíntínd(ı)˘",
+      "headword_simple": "dighintindi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the fifth"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/diɣinˈtindi/",
+      "categories": [
+        "ordinal numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "dığírɛ",
+      "headword_simple": "dighire",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2745",
+        "§2287"
+      ],
+      "english": [
+        "1/5",
+        "fifth part"
+      ],
+      "object_form": "-rɛg˘",
+      "plural_form": "-renč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< dığ- 5 + ır *(action of) making* + -ɛ of n. ess., so *one of what makes into 5 §2287]",
+      "arabic_translation": "خمس",
+      "ipa": "/diˈɣirɛ/",
+      "categories": [
+        "fractions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "dīñ-d(ı)˘",
+      "headword_simple": "diindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2737a"
+      ],
+      "english": [
+        "appertaining to five",
+        "of five",
+        "five's"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/diːɲdi/",
+      "categories": [
+        "cardinal numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "dıngár˘",
+      "headword_simple": "dingar",
+      "pos": "num.",
+      "grammar_refs": [
+        "§2758",
+        "§5261-7",
+        "§5199"
+      ],
+      "english": [
+        "the whole five",
+        "all five"
+      ],
+      "object_form": "-árk(ı)˘, -ki˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ter˘dıngárk˘étta˘",
+          "english": "bring them all five"
+        },
+        {
+          "nubian": "ter˘dıngárk˘ a",
+          "english": "a pronoun-complex (§5199)"
+        }
+      ],
+      "etymology": "[< *dıngár (§645) < dīñ˘ of 5+-g- obj. suff. + -ár˘ *seizure*, so *comprehension of the 5 §2218]",
+      "arabic_translation": "الخمسة جميعهم",
+      "ipa": "/dinˈɡar/",
+      "categories": [
+        "cardinal numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "dı̆́ğ-kırı˘",
+      "headword_simple": "dighkiri",
+      "pos": "num. adj.",
+      "grammar_refs": [
+        "§323",
+        "§1532",
+        "§2736"
+      ],
+      "english": [
+        "about five"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/diɣˈkiri/",
+      "categories": [
+        "cardinal numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "dı̆́ğ-an-",
+      "headword_simple": "dighan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2760"
+      ],
+      "english": [
+        "become five"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/diˈɣan/",
+      "categories": [
+        "cardinal numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "dı̆́ğam-bū-",
+      "headword_simple": "dighambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§2761"
+      ],
+      "english": [
+        "be in a state or condition of becoming five"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/diɣamˈbuː/",
+      "categories": [
+        "cardinal numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "dı̆́ğk-ır",
+      "headword_simple": "dighkir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§523",
+        "§2759"
+      ],
+      "english": [
+        "make into five"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/diɣˈkir/",
+      "categories": [
+        "cardinal numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "dı̆́ğkır-báğ",
+      "headword_simple": "dighkirbag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138",
+        "§534"
+      ],
+      "english": [
+        "divide into five"
+      ],
+      "verb_forms": {
+        "imperative": "dı̆́ğkırbák!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dúngıd˘dı̆́ğkırbákkori˘",
+          "english": "I have divided the money into five shares."
+        },
+        {
+          "nubian": "dúngıd˘dı̆́ččırbákkori˘",
+          "english": "I have divided the money into five shares."
+        }
+      ],
+      "ipa": "/diɣkirˈbaɣ/",
+      "categories": [
+        "cardinal numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "díkke˘",
+      "headword_simple": "dikke",
+      "pos": "n.",
+      "english": [
+        "string or band (passing round waist) suspending drawers"
+      ],
+      "object_form": "-kɛg˘",
+      "plural_form": "-kenč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< دِكَّة id.]",
+      "arabic_translation": "دكة",
+      "arabic_script": "دِكَّة",
+      "ipa": "/ˈdikke/",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "dílt(ı)˘",
+      "headword_simple": "dilti",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696a",
+        "§126",
+        "§2323",
+        "§2326",
+        "§129",
+        "§200"
+      ],
+      "english": [
+        "hair (anywhere on body)",
+        "fur",
+        "coat",
+        "feathers",
+        "plumage"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tınč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "kámn˘dílt(ı)˘",
+          "english": "the camel's coat."
+        },
+        {
+          "nubian": "wél˘dílt(ı)˘",
+          "english": "the dog's coat (fur)."
+        },
+        {
+          "nubian": "ɛgén˘dílt(ı)˘",
+          "english": "the sheep's fleece."
+        },
+        {
+          "nubian": "sắm˘dílt(ı)˘",
+          "english": "the cat's fur."
+        },
+        {
+          "nubian": "káŭırtɛn˘dílt(ı)˘",
+          "english": "the bird's feathers."
+        }
+      ],
+      "etymology": "[cp. MN. tẹl id. coll. KB, §126, tẹlü id. HKN 9; -t(ı)˘ §§2323, 2326; RSN, §§129, 200]",
+      "arabic_translation": "شعر، فرو، ريش",
+      "ipa": "/ˈdilti/",
+      "categories": [
+        "anatomy",
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "díltín-d(ı)˘",
+      "headword_simple": "diltindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to hair",
+        "of hair",
+        "hair's"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/ˈdiltindi/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "díltı-kıññ(ı)˘",
+      "headword_simple": "diltikinni",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "devoid of hair",
+        "hairless"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/ˈdiltikiɲɲi/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "dímın˘",
+      "headword_simple": "dimin",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§956d",
+        "§2699",
+        "§2707",
+        "§123-4",
+        "§939",
+        "§5232",
+        "§5233",
+        "§5235",
+        "§5236"
+      ],
+      "english": [
+        "ten"
+      ],
+      "object_form": "dímíng(ı)˘, -gi˘",
+      "plural_form": "dím(ı)nı˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "dím(ı)nun˘",
+          "english": "it's ten."
+        },
+        {
+          "nubian": "tér˘dím(ı)nun˘",
+          "english": "they're ten."
+        },
+        {
+          "nubian": "dím(ı)nín˘",
+          "english": "they're ten (second form)."
+        },
+        {
+          "nubian": "tír˘dím(ı)nín˘",
+          "english": "they're ten (third form)."
+        },
+        {
+          "nubian": "dúngı˘mıŋkóttērré?",
+          "english": "how much is the money?"
+        },
+        {
+          "nubian": "gírıš˘dímnun˘",
+          "english": "it's ten piastres."
+        }
+      ],
+      "etymology": "[cp. Bed. támın id., etc. RSN, §§123-4; ON. ΤΙΜΙΝ id. ZNG, s.v.; 'hamitisches Lehnwort' MSM, p. 15¹; DNN, p. 389]",
+      "arabic_translation": "عشرة",
+      "ipa": "/ˈdimin/",
+      "categories": [
+        "cardinal numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 69
+    },
+    {
+      "headword": "dımín-d(ı)˘",
+      "headword_simple": "dimindi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to ten",
+        "of ten",
+        "ten's"
+      ],
+      "verb_forms": {
+        "present": "fadlén"
+      },
+      "usage_examples": [
+        {
+          "nubian": "gírıš˘dımın˘fadlén",
+          "english": "ten piastres remain"
+        }
+      ],
+      "categories": [
+        "numbers",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dım(ı)nín-d(ı)˘",
+      "headword_simple": "diminindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2737b"
+      ],
+      "english": [
+        "appertaining to ten",
+        "of ten",
+        "ten's"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-d-ídıw˘",
+      "headword_simple": "dimin-d-idiw",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2712"
+      ],
+      "english": [
+        "eighteen"
+      ],
+      "object_form": "-idíwg(ı)˘, -ídıwg(ı)˘",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-d-ískōd˘",
+      "headword_simple": "dimin-d-iskood",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2712"
+      ],
+      "english": [
+        "nineteen"
+      ],
+      "object_form": "-ıskōdk(ı)˘",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-d-őwwεl˘",
+      "headword_simple": "dimin-d-owwel",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§1041",
+        "§989",
+        "§1332a",
+        "§2741"
+      ],
+      "english": [
+        "eleventh"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dımındőwwélg˘étta˘",
+          "english": "bring the eleventh"
+        },
+        {
+          "nubian": "dımındowēríntıg˘étta˘",
+          "english": "bring the eleventh"
+        }
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-d-őww(ı)˘",
+      "headword_simple": "dimin-d-owwi",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§1041",
+        "§1202",
+        "§1012",
+        "§2712"
+      ],
+      "english": [
+        "twelve"
+      ],
+      "object_form": "-wíg˘, -wug˘",
+      "usage_examples": [
+        {
+          "nubian": "dımındốwwín˘",
+          "english": "it's (they're) twelve"
+        },
+        {
+          "nubian": "tér˘dımındốwwín˘",
+          "english": "it's (they're) twelve"
+        },
+        {
+          "nubian": "tír˘dımındốwwín˘",
+          "english": "they're twelve"
+        }
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-d-őww-ínt(ı)˘",
+      "headword_simple": "dimin-d-oww-inti",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2742"
+      ],
+      "english": [
+        "twelfth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-díž˘",
+      "headword_simple": "dimindij",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2716"
+      ],
+      "english": [
+        "fifty"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-do-díž˘",
+      "headword_simple": "dimindodij",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2712"
+      ],
+      "english": [
+        "fifteen"
+      ],
+      "object_form": "-díšk(ı)˘",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-do-górıǧ˘",
+      "headword_simple": "dimindogorig",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2712"
+      ],
+      "english": [
+        "sixteen"
+      ],
+      "object_form": "-goríǧk(ı)˘",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-do-kémıs˘",
+      "headword_simple": "dimindokemis",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2712"
+      ],
+      "english": [
+        "fourteen"
+      ],
+      "object_form": "-kεmísk(ı)˘, -kém(ı)sk(ı)˘, -kı˘",
+      "verb_forms": {
+        "present": "dımındokémısn˘unátt(ı)˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "numbers",
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımındokémısn˘unátt(ı)˘",
+      "headword_simple": "dimindokemisnunatti",
+      "pos": "n.",
+      "english": [
+        "full moon"
+      ],
+      "verb_forms": {},
+      "etymology": "[cp. ابن أربعتأشر .id.]",
+      "categories": [
+        "astronomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-do-kólod˘",
+      "headword_simple": "dimindokolod",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2712"
+      ],
+      "english": [
+        "seventeen"
+      ],
+      "object_form": "-kolódk(ı)˘",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-do-tósk(ı)˘",
+      "headword_simple": "dimindotoski",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2712"
+      ],
+      "english": [
+        "thirteen"
+      ],
+      "object_form": "-kıg˘",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-do-tosk-ínt(ı)˘",
+      "headword_simple": "dimindotoskinti",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2742"
+      ],
+      "english": [
+        "thirteenth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-do-wḗr˘",
+      "headword_simple": "dimindoweer",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2712"
+      ],
+      "english": [
+        "eleven"
+      ],
+      "object_form": "-wḗg˘",
+      "usage_examples": [
+        {
+          "nubian": "dımındowḗrun˘",
+          "english": "it's (they're) eleven"
+        },
+        {
+          "nubian": "tér˘dımındowḗrun˘",
+          "english": "it's (they're) eleven"
+        },
+        {
+          "nubian": "dımındowḗrín˘",
+          "english": "they're eleven"
+        },
+        {
+          "nubian": "tír˘dımındowḗrín˘",
+          "english": "they're eleven"
+        }
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-do-wēr-ínt(ı)˘",
+      "headword_simple": "dimindoweerinti",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2741"
+      ],
+      "english": [
+        "eleventh"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dımın-ídıw˘",
+      "headword_simple": "diminidiw",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§2716"
+      ],
+      "english": [
+        "eighty"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dım(ı)n-ínt(ı)˘",
+      "headword_simple": "dimininti",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2740"
+      ],
+      "english": [
+        "tenth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dım(ı)nıntínd(ı)˘",
+      "headword_simple": "diminintindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2743"
+      ],
+      "english": [
+        "appertaining to the tenth"
+      ],
+      "categories": [
+        "numbers",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    },
+    {
+      "headword": "dím(ı)nıre˘",
+      "headword_simple": "diminire",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2745"
+      ],
+      "english": [
+        "1/10",
+        "tenth part"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "numbers",
+        "mathematics"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 69
+    }
+  ]
+}

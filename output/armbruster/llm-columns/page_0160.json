@@ -1,0 +1,939 @@
+{
+  "page_number": 160,
+  "total_entries": 34,
+  "entries": [
+    {
+      "headword": "mín˘...? (cont.)",
+      "headword_simple": "min",
+      "english": [
+        "what"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tér˘mınéllé?",
+          "english": "what is it?"
+        },
+        {
+          "nubian": "tír˘mınélıré?",
+          "english": "what are they?"
+        },
+        {
+          "nubian": "X. tér˘mınélé?",
+          "english": "what is (s)he?"
+        },
+        {
+          "nubian": "Y. béndıgılun",
+          "english": "(s)he's a beggar."
+        },
+        {
+          "nubian": "tén˘ğínsi˘mınéllé?",
+          "english": "(a) what kind is it?; (b) what is his (her) tribe?"
+        }
+      ],
+      "categories": [
+        "Question words"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 160
+    },
+    {
+      "headword": "míng-ed˘...?",
+      "headword_simple": "ming-ed",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§469",
+        "§966",
+        "§§4463, 6007"
+      ],
+      "english": [
+        "by means of what?",
+        "with what?",
+        "how?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "míŋgek˘káččıran?",
+          "english": "what do they play with?"
+        }
+      ],
+      "categories": [
+        "Question words"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 160
+    },
+    {
+      "headword": "mìnín-d(i)˘...?",
+      "headword_simple": "minind(i)",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to what?",
+        "of what?"
+      ],
+      "categories": [
+        "Question words"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 160
+    },
+    {
+      "headword": "mìŋ-kırı˘...?",
+      "headword_simple": "ming-kiri",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§2539-40"
+      ],
+      "english": [
+        "like what?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "míŋkırın?",
+          "english": "what is (s)he (it) like?"
+        }
+      ],
+      "categories": [
+        "Question words"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 160
+    },
+    {
+      "headword": "mìŋ-kótt(ı)˘...?",
+      "headword_simple": "ming-kott(i)",
+      "pos": "interr. pron.",
+      "grammar_refs": [
+        "§§2663",
+        "5141",
+        "5147-8",
+        "5355"
+      ],
+      "english": [
+        "how much?",
+        "how many?"
+      ],
+      "object_form": "-kóttıg˘...?, -gi?",
+      "compounds": [
+        {
+          "form": "mìŋkóttı˘dán?",
+          "meaning": "and... how many?"
+        },
+        {
+          "form": "mìŋkóttı˘dáran?",
+          "meaning": "how much/many are there?"
+        },
+        {
+          "form": "sā˘mìŋkóttıgı?",
+          "meaning": "at what time?"
+        },
+        {
+          "form": "mìŋkóttıré?",
+          "meaning": "how much is it/how many are they?"
+        },
+        {
+          "form": "sā˘mìŋkóttıré?",
+          "meaning": "what's the time?"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āĭ˘káčkeb˘bı˘ğúri",
+          "english": "I shall go on horseback."
+        },
+        {
+          "nubian": "káčči˘sā˘mıŋkóttıd˘dólın?",
+          "english": "at what time do you want the horse?"
+        },
+        {
+          "nubian": "gádas˘sā˘mıŋkóttır˘dólın?",
+          "english": "at what time do you want lunch?"
+        }
+      ],
+      "etymology": "[< mín-? what...? kótt(ı)˘ amount, quantity]",
+      "arabic_translation": "kam",
+      "arabic_script": "كم",
+      "categories": [
+        "Question words",
+        "Numbers",
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 160
+    },
+    {
+      "headword": "mìŋkóttırε˘...?",
+      "headword_simple": "mingkottire",
+      "pos": "interr. pron.",
+      "grammar_refs": [
+        "§§2664",
+        "5144"
+      ],
+      "english": [
+        "how much?",
+        "how many?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kándı˘mıŋkóttırε˘dán?",
+          "english": "how many knives are there?"
+        }
+      ],
+      "categories": [
+        "Question words"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 160
+    },
+    {
+      "headword": "mìŋkótt-ēr˘...?",
+      "headword_simple": "mingkott-er",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§2684",
+        "5141",
+        "5147-8",
+        "5355"
+      ],
+      "english": [
+        "how much?",
+        "how many?"
+      ],
+      "object_form": "mıŋkóttēg˘...?, mıŋkóttēgu...? (§1728), -gi?",
+      "usage_examples": [
+        {
+          "nubian": "er˘mıŋkóttēg˘ettāğõ?",
+          "english": "how much (many) did you bring?"
+        },
+        {
+          "nubian": "mıŋkóttēk˘kóran?",
+          "english": "how much (many) have they got?"
+        },
+        {
+          "nubian": "tır˘íddo˘mıŋkóttēk˘kóran?",
+          "english": "how much do you (pl.) owe them?"
+        },
+        {
+          "nubian": "ugrĕs˘mıŋkóttēr˘fadlērōskó?",
+          "english": "how many days are left?"
+        },
+        {
+          "nubian": "ter˘séna˘mıŋkóttēg˘índoré?",
+          "english": "how many years has (s)he been here?"
+        },
+        {
+          "nubian": "ógiğ˘mıŋkóttēr˘nókkoran?",
+          "english": "how many men went?"
+        },
+        {
+          "nubian": "sā˘mıŋkóttērro˘nókkoran?",
+          "english": "at what time did they go?"
+        },
+        {
+          "nubian": "sā˘mıŋkóttērr˘undúddı?",
+          "english": "at what time shall I put him in?"
+        }
+      ],
+      "etymology": "[ < *mıŋkótt-wēr˘...? (§717) a how much? كَمْ واحِد ]",
+      "arabic_script": "كَمْ واحِد",
+      "categories": [
+        "Question words",
+        "Time"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 160
+    },
+    {
+      "headword": "mıŋkóttérre˘...?",
+      "headword_simple": "miŋkotterre...?",
+      "pos": "interr. pron. adj.",
+      "english": [
+        "how much?",
+        "how many?"
+      ],
+      "verb_forms": {
+        "present": "mukót-, muhót-, -tέrɛ...?"
+      },
+      "usage_examples": [
+        {
+          "nubian": "mıŋkóttērré? and mıŋkóttēré?",
+          "english": "how much is it?; how many are they?"
+        },
+        {
+          "nubian": "mıŋkóttērré? wέrrέ˘wálá˘ốwwuʳré?",
+          "english": "how many are they? one? or two?"
+        },
+        {
+          "nubian": "sá˘mıŋkóttērré?",
+          "english": "what's the time?"
+        },
+        {
+          "nubian": "ógig˘mıŋkóttérre˘dábūn?",
+          "english": "how many men are there?"
+        },
+        {
+          "nubian": "kándı˘mıŋkóttérre˘dán?",
+          "english": "how many knives are there?"
+        }
+      ],
+      "categories": [
+        "interrogative pronouns",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 160
+    },
+    {
+      "headword": "mıŋkótt-an-?",
+      "headword_simple": "miŋkott-an-?",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2665"
+      ],
+      "english": [
+        "become how much?",
+        "become how many?"
+      ],
+      "verb_forms": {
+        "present": "mukót-, muhót-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dúngı˘mıŋkóttankó?",
+          "english": "how much has the money become?, i.e. how much does the money amount to now?"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 160
+    },
+    {
+      "headword": "mıŋkottέr-an-?",
+      "headword_simple": "miŋkotter-an-?",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2686"
+      ],
+      "english": [
+        "become how much?",
+        "become how many?"
+      ],
+      "verb_forms": {
+        "present": "mukot-, muhot-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 160
+    },
+    {
+      "headword": "mındíl",
+      "headword_simple": "mindil",
+      "pos": "n.",
+      "english": [
+        "napkin",
+        "handkerchief"
+      ],
+      "object_form": "-dílg(ı)˘, -gi˘",
+      "plural_form": "-dílı˘",
+      "etymology": "[< منديل id.]",
+      "arabic_translation": "منديل",
+      "arabic_script": "منديل",
+      "categories": [
+        "objects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 160
+    },
+    {
+      "headword": "míndo˘...?",
+      "headword_simple": "mindo...?",
+      "pos": "s.v.",
+      "english": [
+        "what...?",
+        "where...?"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "interrogative pronouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 160
+    },
+    {
+      "headword": "mıñmıñ",
+      "headword_simple": "miñmiñ",
+      "pos": "n.",
+      "english": [
+        "measles"
+      ],
+      "object_form": "-íñg(ı)˘, -gi˘",
+      "usage_examples": [
+        {
+          "nubian": "bitám˘mıñmıñígı˘kó˘",
+          "english": "the child has measles."
+        }
+      ],
+      "etymology": "[§2153; -ñ-, -ñ˘ dim. §4572]",
+      "categories": [
+        "health",
+        "diseases"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 160
+    },
+    {
+      "headword": "mıraslı",
+      "headword_simple": "mirasli",
+      "pos": "n.",
+      "english": [
+        "messenger"
+      ],
+      "object_form": "-lıg˘",
+      "plural_form": "-lınĕ(ı)˘",
+      "etymology": "[< مراسلة id. §1348]",
+      "arabic_translation": "مراسل",
+      "arabic_script": "مراسلة",
+      "categories": [
+        "people",
+        "professions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 160
+    },
+    {
+      "headword": "mírıg",
+      "headword_simple": "mirig",
+      "pos": "n.",
+      "english": [
+        "cross-beam supporting roof and resting on vertical beam (έndɛ˘)",
+        "side-piece of frame of bedstead (áŋgarɛ˘)"
+      ],
+      "object_form": "mírıgk(ı)˘, -ríkk(ı)˘, -ki˘",
+      "plural_form": "mírígı˘",
+      "etymology": "[> Sudan Ar. مرق id.]",
+      "arabic_translation": "مرق",
+      "arabic_script": "مرق",
+      "categories": [
+        "architecture",
+        "furniture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 160
+    },
+    {
+      "headword": "mısέka˘",
+      "headword_simple": "miseka",
+      "pos": "n.",
+      "english": [
+        "a village in the district of Awadánda on Argo Island"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mısέkar˘massınčındıgɛb˘báññıran˘",
+          "english": "at Misέka they talk Máhasi."
+        }
+      ],
+      "categories": [
+        "places"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 160
+    },
+    {
+      "headword": "mısíd˘",
+      "headword_simple": "misid",
+      "pos": "n.",
+      "english": [
+        "small mosque",
+        "primary school, held in a mosque"
+      ],
+      "object_form": "-ídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘ §2462, -ki˘, -ti˘",
+      "plural_form": "-ídı˘",
+      "etymology": "[< Sudan Ar. مسيد id. < مسجد]",
+      "arabic_translation": "مسيد (مسجد)",
+      "arabic_script": "مسيد / مسجد",
+      "categories": [
+        "places",
+        "buildings",
+        "education",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 160
+    },
+    {
+      "headword": "mísır",
+      "headword_simple": "misir",
+      "pos": "v.t.",
+      "english": [
+        "miss",
+        "fail to find",
+        "fail to reach",
+        "not obtain"
+      ],
+      "verb_forms": {
+        "present": "aī˘mısírri˘, er˘mısírın˘ (-rĩ˘, -rí˘ )"
+      },
+      "usage_examples": [
+        {
+          "nubian": "gatírkı˘mısírkoran˘",
+          "english": "they (have) missed the train."
+        }
+      ],
+      "etymology": "[< *mısír (§1154) < neg. m- (§4561) + ıs-? where...? + -ír make, so *not make where, not locate §2849]",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 160
+    },
+    {
+      "headword": "mísırar",
+      "headword_simple": "misirar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "§§ 2256ff."
+      ],
+      "english": [
+        "missing",
+        "failure to find"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mısıríd",
+          "english": "missing, failure to find"
+        }
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "mısır-bū-",
+      "headword_simple": "misir-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931 β"
+      ],
+      "english": [
+        "be in a missed state or condition"
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "mısıred-āg-",
+      "headword_simple": "misired-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877ff."
+      ],
+      "english": [
+        "be in the situation of having missed"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bābúrkı˘mısıredágran",
+          "english": "they have missed the steamer (train)"
+        }
+      ],
+      "categories": [
+        "condition",
+        "travel"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "mísır-kattı-",
+      "headword_simple": "misir-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be missed"
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "míslım",
+      "headword_simple": "mislim",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1348"
+      ],
+      "english": [
+        "Moslem"
+      ],
+      "object_form": "míslımg(ı)˘, -gi˘",
+      "plural_form": "míslımı˘",
+      "etymology": "[< Ar. مُسْلِم id. § 1348]",
+      "arabic_translation": "مسلم",
+      "arabic_script": "مسلم",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "míslım-d(ı)˘",
+      "headword_simple": "mislim-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to a Moslem",
+        "of a Moslem",
+        "Moslem"
+      ],
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "mıslimín-d(ı)˘",
+      "headword_simple": "mislimin-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to Moslems",
+        "of Moslems",
+        "Moslem"
+      ],
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "mısṓr˘",
+      "headword_simple": "misor",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 129",
+        "§ 335"
+      ],
+      "english": [
+        "high Nile",
+        "inundation",
+        "time of the inundation"
+      ],
+      "object_form": "-sōrk(ı)˘, -ki˘",
+      "plural_form": "-sōrı˘",
+      "usage_examples": [
+        {
+          "nubian": "dεmíre˘",
+          "english": "high Nile"
+        }
+      ],
+      "etymology": "[< Copt. Μεσωρη August, RSN, § 129; SNK, § 335]",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "mísse",
+      "headword_simple": "misse",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 2870ff., 2875"
+      ],
+      "english": [
+        "sprinkle",
+        "bespatter",
+        "splash"
+      ],
+      "verb_forms": {
+        "present": "âi˘míssei˘ ; âi˘míssegori˘ (perf.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "arítk˘éssıgem˘mísseran",
+          "english": "they sprinkle the ground with water"
+        },
+        {
+          "nubian": "agárkı˘síugem˘míssegoran",
+          "english": "they (have) sprinkled the place with sand"
+        },
+        {
+          "nubian": "ékk˘éssı˘míssen",
+          "english": "the water splashes you"
+        }
+      ],
+      "categories": [
+        "activity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "mísserar",
+      "headword_simple": "misserar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "§ 2210",
+        "§§ 2256ff.",
+        "§ 2263",
+        "§ 2264"
+      ],
+      "english": [
+        "sprinkling"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mısseríd",
+          "english": "sprinkling"
+        },
+        {
+          "nubian": "mıssíd",
+          "english": "sprinkling"
+        }
+      ],
+      "categories": [
+        "activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "mísser-an",
+      "headword_simple": "misser-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to sprinkle",
+        "let sprinkle"
+      ],
+      "categories": [
+        "activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "mísse-bū-",
+      "headword_simple": "misse-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931 β"
+      ],
+      "english": [
+        "be in a sprinkled state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árıd˘éssıgem˘míssebūn",
+          "english": "the ground is (has been) besprinkled with water"
+        }
+      ],
+      "categories": [
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "míssed-āg-",
+      "headword_simple": "missed-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3540"
+      ],
+      "english": [
+        "be in the situation of having sprinkled"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mıssered-āg-",
+          "english": "be in the situation of having sprinkled"
+        }
+      ],
+      "categories": [
+        "activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "mıssered-āg-",
+      "headword_simple": "missered-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877ff."
+      ],
+      "english": [
+        "be in the situation of having sprinkled"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "arítk˘éssıgem˘mısseredágran",
+          "english": "they have sprinkled the ground with water"
+        }
+      ],
+      "categories": [
+        "activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "mísse-kattı-",
+      "headword_simple": "misse-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be sprinkled"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árıd˘éssıgem˘míssekattin",
+          "english": "the ground is sprinkled with water"
+        }
+      ],
+      "categories": [
+        "activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    },
+    {
+      "headword": "míss(ı)˘",
+      "headword_simple": "missi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696a",
+        "§ 680",
+        "§ 2319"
+      ],
+      "english": [
+        "eye",
+        "the evil eye",
+        "spring (of water)"
+      ],
+      "object_form": "-sig˘",
+      "plural_form": "-sınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "ám˘míssıgen˘nálkori",
+          "english": "I saw (have seen) him (her, it, them § 5083) myself, lit. I saw... with my eye"
+        },
+        {
+          "nubian": "ém˘míssın˘tógortōn˘nógram˘bókkon˘gúñči",
+          "english": "watch them until they are out of your sight, lit....until they go from under your eye"
+        }
+      ],
+      "etymology": "[< *míns(ı)˘ § 680 < mín-? what? + -s dim., so *little (sc. means of seeing) what? § 2319]",
+      "arabic_translation": "عين",
+      "arabic_script": "عين",
+      "categories": [
+        "anatomy",
+        "superstition",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 160
+    }
+  ]
+}

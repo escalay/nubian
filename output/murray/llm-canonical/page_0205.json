@@ -1,0 +1,682 @@
+{
+  "book_page_number": 157,
+  "letter_section": "š",
+  "entries": [
+    {
+      "headword": "šön",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šön"
+        },
+        {
+          "dialect": "KD",
+          "form": "šön-d"
+        }
+      ],
+      "english": [
+        "shake"
+      ],
+      "usage_examples": [
+        "šöndi-bül K. shaken together"
+      ],
+      "cognates": [],
+      "arabic_translation": "hazz",
+      "arabic_script": "هز",
+      "ipa": "/ʃøn/",
+      "simple_roman": "shoen",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šöndi-bül ēn. = It is shaken together."
+    },
+    {
+      "headword": "šoŋgi-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šoŋgi-r"
+        },
+        {
+          "dialect": "D",
+          "form": "duŋgi"
+        },
+        {
+          "dialect": "K",
+          "form": "dūgu"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tungi"
+        }
+      ],
+      "english": [
+        "money",
+        "gold"
+      ],
+      "cognates": [],
+      "arabic_translation": "māl",
+      "arabic_script": "مال",
+      "ipa": "/ˈʃoŋ.ɡir/",
+      "simple_roman": "shongir",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay-ka šoŋgir tē-n. = Give me money."
+    },
+    {
+      "headword": "šör",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "šör"
+        }
+      ],
+      "english": [
+        "counsel"
+      ],
+      "cognates": [],
+      "arabic_translation": "naṣīḥa",
+      "arabic_script": "نصيحة",
+      "ipa": "/ʃør/",
+      "simple_roman": "shoer",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šör-ka tē. = Give counsel."
+    },
+    {
+      "headword": "šör",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šör"
+        },
+        {
+          "dialect": "K",
+          "form": "šöli"
+        }
+      ],
+      "english": [
+        "one-eyed",
+        "squinting"
+      ],
+      "variant_forms": [
+        "šöalē"
+      ],
+      "cognates": [],
+      "arabic_translation": "ʾaʿwar",
+      "arabic_script": "أعور",
+      "ipa": "/ʃør/",
+      "simple_roman": "shoer",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter šöli-n. = He is one-eyed."
+    },
+    {
+      "headword": "šör-aŋ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šör-aŋ"
+        }
+      ],
+      "english": [
+        "lose the sight of one eye"
+      ],
+      "cognates": [],
+      "arabic_translation": "yafqidu al-baṣar fī ʿayn wāḥida",
+      "arabic_script": "يفقد البصر في عين واحدة",
+      "ipa": "/ˈʃør.aŋ/",
+      "simple_roman": "shoer-ang",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "šör",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šör-aŋ-össum. = He lost sight in one eye."
+    },
+    {
+      "headword": "šör",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "šör"
+        },
+        {
+          "dialect": "KD",
+          "form": "sör"
+        },
+        {
+          "dialect": "M",
+          "form": "šö"
+        },
+        {
+          "dialect": "ON",
+          "form": "ϣⲟ"
+        },
+        {
+          "dialect": "ON",
+          "form": "ϣⲟⲗ"
+        }
+      ],
+      "english": [
+        "writing",
+        "book",
+        "charm",
+        "the Qurân"
+      ],
+      "variant_forms": [
+        "šö-n nör",
+        "sör-kátti",
+        "sör-in kā",
+        "ī-n sör"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "š'",
+          "meaning": "book, roll, letter"
+        },
+        {
+          "language": "Arabic",
+          "form": "sūra-t",
+          "meaning": "chapter of Quran"
+        }
+      ],
+      "arabic_translation": "kitāb",
+      "arabic_script": "كتاب",
+      "ipa": "/ʃør/",
+      "simple_roman": "shoer",
+      "categories": [
+        "grammar",
+        "religion"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šö-n nör scholar-i. = He is a scholar."
+    },
+    {
+      "headword": "šorbē",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šorbē"
+        },
+        {
+          "dialect": "M",
+          "form": "šorbo-d"
+        },
+        {
+          "dialect": "ON",
+          "form": "сарпи"
+        }
+      ],
+      "english": [
+        "drink",
+        "draught",
+        "soup"
+      ],
+      "variant_forms": [
+        "šorbē",
+        "šorbo-d"
+      ],
+      "usage_examples": [
+        "šurba-t. AR."
+      ],
+      "arabic_translation": "shūrba",
+      "arabic_script": "شوربة",
+      "simple_roman": "shorbee",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šoro",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "šoro"
+        }
+      ],
+      "english": [
+        "quick",
+        "active",
+        "easy",
+        "light"
+      ],
+      "variant_forms": [
+        "šoro-gir",
+        "šur-te",
+        "šuttē",
+        "suttē"
+      ],
+      "cognates": [
+        {
+          "language": "Dairawi",
+          "form": "šer-do",
+          "meaning": "short"
+        }
+      ],
+      "arabic_translation": "sarīʿ",
+      "arabic_script": "سريع",
+      "ipa": "/ˈʃo.ro/",
+      "simple_roman": "shoro",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šur-te tōl! = Come quickly!"
+    },
+    {
+      "headword": "šör-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "šör-ti"
+        }
+      ],
+      "english": [
+        "breath",
+        "spirit",
+        "life"
+      ],
+      "usage_examples": [
+        "šörti fál-össum the life is fled.",
+        "ūr-in šörti movement of the scalp."
+      ],
+      "cognates": [],
+      "arabic_translation": "rūḥ",
+      "arabic_script": "روح",
+      "ipa": "/ˈʃør.ti/",
+      "simple_roman": "shoer-ti",
+      "categories": [
+        "nature",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "šogór-ti",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "šörti fál-össum. = The life is fled."
+    },
+    {
+      "headword": "šöšar",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šöšar"
+        }
+      ],
+      "english": [
+        "fickle",
+        "inconstant"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šalšal",
+          "meaning": "alert, nimble"
+        }
+      ],
+      "arabic_translation": "mutaqallib",
+      "arabic_script": "متقلب",
+      "ipa": "/ˈʃø.ʃar/",
+      "simple_roman": "shoeshar",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šowa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "šowa"
+        }
+      ],
+      "english": [
+        "share",
+        "part"
+      ],
+      "arabic_translation": "ḥiṣṣa",
+      "arabic_script": "حصة",
+      "ipa": "/ˈʃo.wa/",
+      "simple_roman": "showa",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šöwir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šöwir"
+        },
+        {
+          "dialect": "M",
+          "form": "šöir"
+        }
+      ],
+      "english": [
+        "woven basket"
+      ],
+      "arabic_translation": "salla",
+      "arabic_script": "سلة",
+      "ipa": "/ˈʃø.wir/",
+      "simple_roman": "shoewir",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šu",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šu"
+        }
+      ],
+      "english": [
+        "be"
+      ],
+      "arabic_translation": "yakūn",
+      "arabic_script": "يكون",
+      "ipa": "/ʃu/",
+      "simple_roman": "shu",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šu",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šu"
+        }
+      ],
+      "english": [
+        "go"
+      ],
+      "arabic_translation": "dhahaba",
+      "arabic_script": "ذهب",
+      "ipa": "/ʃu/",
+      "simple_roman": "shu",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "jū",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šugšug-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "šugšug-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "šugšuge"
+        }
+      ],
+      "english": [
+        "sparrow"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šakšak",
+          "meaning": "twitter"
+        }
+      ],
+      "arabic_translation": "ʿuṣfūr",
+      "arabic_script": "عصفور",
+      "ipa": "/ˈʃuɡ.ʃu.ɡeː/",
+      "simple_roman": "shugshugee",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šúgüm",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "šúgüm"
+        }
+      ],
+      "english": [
+        "rinse out"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šugúđ",
+          "meaning": "wash"
+        }
+      ],
+      "arabic_translation": "maḍmaḍa",
+      "arabic_script": "مضمض",
+      "ipa": "/ˈʃu.ɡym/",
+      "simple_roman": "shugum",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai ágil-gi šúgüm-ēs-si. = I rinsed out my mouth."
+    },
+    {
+      "headword": "šúgur",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "šúgur"
+        }
+      ],
+      "english": [
+        "descend",
+        "fall down",
+        "be put up for sale"
+      ],
+      "variant_forms": [
+        "šúgud",
+        "uskir-šúgud"
+      ],
+      "arabic_translation": "nazala",
+      "arabic_script": "نزل",
+      "ipa": "/ˈʃu.ɡur/",
+      "simple_roman": "shugur",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "digir",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šük",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "šük"
+        },
+        {
+          "dialect": "M",
+          "form": "soŋg"
+        }
+      ],
+      "english": [
+        "wash clothes",
+        "wash dishes"
+      ],
+      "arabic_translation": "ghasala",
+      "arabic_script": "غسل",
+      "ipa": "/ʃyk/",
+      "simple_roman": "shuk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šūl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "šūl"
+        }
+      ],
+      "english": [
+        "excrescence",
+        "projection"
+      ],
+      "arabic_translation": "nutūʾ",
+      "arabic_script": "نتوء",
+      "ipa": "/ʃuːl/",
+      "simple_roman": "shuul",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "šūna",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "šūna"
+        }
+      ],
+      "english": [
+        "clay bin for corn"
+      ],
+      "usage_examples": [
+        "AR.šūua-t."
+      ],
+      "arabic_translation": "shūna",
+      "arabic_script": "شونة",
+      "simple_roman": "shuuna",
+      "categories": [
+        "agriculture",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "šundī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "šundī"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ogl-sūl-dū"
+        }
+      ],
+      "english": [
+        "lip"
+      ],
+      "arabic_translation": "shifa",
+      "arabic_script": "شفة",
+      "ipa": "/ˈʃun.diː/",
+      "simple_roman": "shundii",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Page 157 covers various words starting with 'š'. Note that šundī (lip) and šūna (storage bin) are common terms. The word šör has multiple distinct meanings: writing, one-eyed, and counsel, which are cross-referenced to other variants like sör, šurē, and šöalē."
+}

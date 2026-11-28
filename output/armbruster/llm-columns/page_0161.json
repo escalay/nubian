@@ -1,0 +1,843 @@
+{
+  "page_number": 161,
+  "total_entries": 28,
+  "entries": [
+    {
+      "headword": "míssı",
+      "headword_simple": "missi",
+      "grammar_refs": [
+        "§4696a"
+      ],
+      "english": [
+        "the eye",
+        "the evil eye"
+      ],
+      "compounds": [
+        {
+          "form": "míssın˘áğıı˘",
+          "meaning": "eyeball"
+        },
+        {
+          "form": "míssın˘kóbıd˘",
+          "meaning": "eyelid"
+        },
+        {
+          "form": "míssın˘tagídd(ı)˘",
+          "meaning": "eyelid"
+        },
+        {
+          "form": "míssın˘kál˘",
+          "meaning": "pupil"
+        },
+        {
+          "form": "míssın˘kaníssɛ˘",
+          "meaning": "rheum of the eye"
+        },
+        {
+          "form": "míssın˘nébɛd˘",
+          "meaning": "mucous discharge of the eye"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âı˘míssı˘s˘sándıri˘",
+          "english": "I fear the (evil) eye."
+        },
+        {
+          "nubian": "ín˘ım˘míssırtōn˘sándıran˘",
+          "english": "they are afraid of this person's (evil) eye."
+        }
+      ],
+      "categories": [
+        "anatomy",
+        "physicality"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "mıssín-d(ı)˘",
+      "headword_simple": "missin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the (an) eye"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "mıssıgélīñ",
+      "headword_simple": "missigeliin",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§1521-2",
+        "§2304"
+      ],
+      "english": [
+        "the largest Nile fish, of light colour, with red eyes",
+        "Lates niloticus"
+      ],
+      "object_form": "-gélīñg(ı)˘, -gi˘",
+      "plural_form": "-gélīñı˘",
+      "usage_examples": [
+        {
+          "nubian": "sāmús˘",
+          "english": "Lates niloticus"
+        }
+      ],
+      "etymology": "[< míssı- eye + √gél- red (§4524) + -ñ dim., so *little red eye §2304]",
+      "categories": [
+        "animals",
+        "fish"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "míssı-kıññ(ı)˘",
+      "headword_simple": "missi-kinni",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "without eyes"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "mıssı-wér-an-",
+      "headword_simple": "missi-wer-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3910ff.",
+        "3913α"
+      ],
+      "english": [
+        "become of fixed opinion"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘ógı˘mıssıwérankó˘",
+          "english": "this man is (lit. has become) of fixed opinion."
+        }
+      ],
+      "categories": [
+        "mental activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "mıssı-wék-kö",
+      "headword_simple": "missi-wek-ko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4117"
+      ],
+      "english": [
+        "have (only) one view",
+        "be of fixed opinion"
+      ],
+      "verb_forms": {
+        "participle": "mıssıwékköl˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ín˘én˘mıssıwékkōn˘",
+          "english": "this (that) woman is of fixed opinion."
+        }
+      ],
+      "categories": [
+        "mental activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "míšano",
+      "headword_simple": "mishano",
+      "english": [
+        "Friday"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "móšono",
+          "english": "Friday"
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "mıšíndıl˘",
+      "headword_simple": "mishindil",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§690",
+        "§2319",
+        "§2546",
+        "§2532"
+      ],
+      "english": [
+        "ugly"
+      ],
+      "object_form": "mıšíndılg(ı)˘, -gi˘",
+      "plural_form": "mıšíndılı˘",
+      "usage_examples": [
+        {
+          "nubian": "búru˘mıšíndılun˘",
+          "english": "the girl is ugly."
+        }
+      ],
+      "etymology": "[<*mınsíndıl (§690) < mín-? what? + -s dem. (§2319) + -ı- euphonic + -nd- appertaining to (§2546) + -ıl participial, quasi *that that is appertaining to what? §2532]",
+      "categories": [
+        "appearance"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "mıšíndılkanɛ˘",
+      "headword_simple": "mishindilkane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2295"
+      ],
+      "english": [
+        "ugliness"
+      ],
+      "categories": [
+        "appearance"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "míšš(ı)˘",
+      "headword_simple": "misshi",
+      "pos": "n.",
+      "english": [
+        "door-post",
+        "vertical axle of larger cog-wheel of water-wheel"
+      ],
+      "object_form": "-šıg˘",
+      "plural_form": "-šıñč(ı)˘",
+      "compounds": [
+        {
+          "form": "míššın˘úr",
+          "meaning": "apex of vertical axle"
+        },
+        {
+          "form": "míššın˘úsud",
+          "meaning": "bottom of vertical axle"
+        }
+      ],
+      "etymology": "[> Sudan Ar. مشق míššıg]",
+      "arabic_translation": "míššıg",
+      "arabic_script": "مِشِّق",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "mítar˘",
+      "headword_simple": "mitar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§1334",
+        "1394"
+      ],
+      "english": [
+        "well supplying water-wheel (away from river)"
+      ],
+      "object_form": "mıtárk(ı)˘, -ki˘",
+      "plural_form": "mítarı˘",
+      "usage_examples": [
+        {
+          "nubian": "mıtárked˘āgewírran˘",
+          "english": "they are (make a practice of) cultivating by means of (water from) a well."
+        }
+      ],
+      "etymology": "[> Ar. مَتْوَة id. §§1334, 1394]",
+      "arabic_script": "مَتْوَة",
+      "categories": [
+        "water",
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "mohámmɛd˘",
+      "headword_simple": "mohammed",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462",
+        "§1522",
+        "§§778-88"
+      ],
+      "english": [
+        "Muhammud",
+        "Mohammed",
+        "a man's name"
+      ],
+      "object_form": "mohammédk(ı)˘, -étk(ı)˘, -étt(ı)˘, -ékk(ı)˘, -ki˘, -ti˘",
+      "etymology": "[< مُحَمَّد]",
+      "arabic_script": "مُحَمَّد",
+      "categories": [
+        "proper names"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 161
+    },
+    {
+      "headword": "mohammén-d(ı)˘",
+      "headword_simple": "mohammen-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to Muḥámmad",
+        "of Muḥámmad",
+        "Muḥámmad's"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mohámmεn˘báññıd˘sérεn",
+          "english": "Muḥámmad's (way of) speaking is good."
+        }
+      ],
+      "arabic_translation": "محمدي",
+      "categories": [
+        "people"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 161
+    },
+    {
+      "headword": "mohátta˘",
+      "headword_simple": "mohatta",
+      "english": [
+        "station"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mohátta˘ = måhátta˘",
+          "english": "station"
+        }
+      ],
+      "etymology": "[Arabic محطة]",
+      "arabic_translation": "محطة",
+      "categories": [
+        "transportation"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 161
+    },
+    {
+      "headword": "moís˘",
+      "headword_simple": "mois",
+      "pos": "n.",
+      "english": [
+        "track round which cattle working water-wheel (kólε˘) walk counter-clockwise"
+      ],
+      "object_form": "-ísk(ı)˘, -kı˘",
+      "plural_form": "-ísı˘",
+      "usage_examples": [
+        {
+          "nubian": "tínčı˘moísır˘nógran",
+          "english": "the cattle walk on the track."
+        }
+      ],
+      "etymology": "[ (?) cp. Copt. MOEIT way]",
+      "arabic_translation": "مدار الساقية",
+      "ipa": "/moˈis/",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 161
+    },
+    {
+      "headword": "mṓn",
+      "headword_simple": "moon",
+      "pos": "v.t., v.i.",
+      "grammar_refs": [
+        "§952",
+        "§974",
+        "§§3890 ff."
+      ],
+      "english": [
+        "hate",
+        "dislike",
+        "refuse",
+        "be unwilling"
+      ],
+      "verb_forms": {
+        "present": "āî˘mṓndi˘, εr˘mṓı n˘ (-nī˘, -ní˘ )/ mṓnıl˘ (part. pres.) / mṓnεl˘ (part. past.) / āî˘mṓnóskori˘ (def. perf.) / mōnóskō˘ (perf. 3s.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "εr˘mṓnná? (εr˘mṓnı ná?)",
+          "english": "do you refuse?"
+        },
+        {
+          "nubian": "def. perf. āî˘mṓnóskori˘",
+          "english": "I have refused."
+        },
+        {
+          "nubian": "mōnóskō˘",
+          "english": "(s)he won't, lit. (s)he has refused."
+        },
+        {
+          "nubian": "ānúsı˘mbélkō, šugurrángı˘mōnóskō˘",
+          "english": "the lantern has gone up and one can't get it down, lit. ...it has refused to descend."
+        },
+        {
+          "nubian": "kúšar˘dugállo˘tōráŋŋı˘mṓnın˘",
+          "english": "the key won't go into the lock."
+        },
+        {
+          "nubian": "áŋ˘kṓr˘gendıráŋŋı˘mṓnın˘",
+          "english": "my wound won't heal."
+        }
+      ],
+      "etymology": "[ < m- negative + √on- to like (§4578), as ON. monid. < m- neg. + on love GNT s.vv.; RSN, §§129, 200]",
+      "arabic_translation": "يكره، يرفض",
+      "categories": [
+        "verbs",
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 161
+    },
+    {
+      "headword": "mṓnar",
+      "headword_simple": "moonar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200 ff.",
+        "§§2256 ff."
+      ],
+      "english": [
+        "hatred",
+        "dislike",
+        "refusal",
+        "unwillingness"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mṓnar (-når) / mōnīd",
+          "english": "hatred, dislike; refusal; unwillingness."
+        }
+      ],
+      "arabic_translation": "كراهية",
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 161
+    },
+    {
+      "headword": "mōnīd-am-mṓn-bū-",
+      "headword_simple": "monid-am-mon-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4166a"
+      ],
+      "english": [
+        "be in an intensely hated state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mán˘sámıl˘mōnīdammṓmbūn˘",
+          "english": "that sheikh is very much hated."
+        }
+      ],
+      "arabic_translation": "ممقوت جداً",
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 161
+    },
+    {
+      "headword": "mōnīdk-ı r-mṓn",
+      "headword_simple": "monidk-ir-mon",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4156-7"
+      ],
+      "english": [
+        "hate intensely",
+        "refuse absolutely"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nográŋı ı˘mōnīdkırmṓŋkoran˘",
+          "english": "they (have) absolutely refused to go."
+        }
+      ],
+      "arabic_translation": "يرفض قطعياً",
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 161
+    },
+    {
+      "headword": "mṓn-bū-",
+      "headword_simple": "moon-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931 β"
+      ],
+      "english": [
+        "be in a hated state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ádεmıg˘goššέl˘mṓmbūn˘",
+          "english": "a cheat is disliked."
+        }
+      ],
+      "arabic_translation": "مكروه",
+      "categories": [
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 161
+    },
+    {
+      "headword": "mōn-ε-dól-",
+      "headword_simple": "mon-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to hate"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bunóŋgunum˘mōnεdólın˘",
+          "english": "(s)he (it) won't go, (s)he (it) is going to refuse."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 161
+    },
+    {
+      "headword": "mōned-ā́g-",
+      "headword_simple": "moned-aag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877 ff."
+      ],
+      "english": [
+        "be in the situation of having hated"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nográŋgı˘mōnedā́gran˘",
+          "english": "they have refused to go."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 161
+    },
+    {
+      "headword": "mṓŋ-kattı-",
+      "headword_simple": "moong-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be hated"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ím˘mṓŋkattın˘",
+          "english": "this (one) is hated."
+        }
+      ],
+      "arabic_translation": "مكروه",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 161
+    },
+    {
+      "headword": "mōnos-bód",
+      "headword_simple": "monos-bod",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§521",
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "run away after refusing"
+      ],
+      "verb_forms": {
+        "present": "-osgıbód, -ozgı-, -oggı-",
+        "perfect": "-obbód"
+      },
+      "arabic_translation": "يهرب بعد الرفض",
+      "categories": [
+        "Movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 161
+    },
+    {
+      "headword": "mōnos-ğebalam-bód",
+      "headword_simple": "monos-gebalam-bod",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§556",
+        "§§629b",
+        "4185"
+      ],
+      "english": [
+        "after refusing run away into the desert (mountains)"
+      ],
+      "verb_forms": {
+        "present": "-osgığeb-, -ozgı-, -oggı- "
+      },
+      "categories": [
+        "Movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 161
+    },
+    {
+      "headword": "˘móŋkon",
+      "headword_simple": "moŋkon",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§939",
+        "§4287",
+        "§4383",
+        "§604",
+        "§§2473-4",
+        "§680",
+        "§786",
+        "§612",
+        "§606",
+        "§1972",
+        "§1970",
+        "§659a",
+        "§677"
+      ],
+      "english": [
+        "as far as",
+        "up to",
+        "down to",
+        "to",
+        "till",
+        "until"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bókkon˘kám˘móŋkon˘tágoran",
+          "english": "they came (have come) as far as the house."
+        },
+        {
+          "nubian": "gúss˘érdeb˘tóskım˘móŋkos˘sókken",
+          "english": "the corn-bin holds up to three arádıb (أرادب)."
+        },
+        {
+          "nubian": "tém˘béled˘móŋkon",
+          "english": "as far as his (her) village."
+        },
+        {
+          "nubian": "ám˘béledırtōn˘tém˘béled˘móŋkos˘sá˘kémsırén",
+          "english": "from my (our) village to his (her) village is a quarter of an hour."
+        },
+        {
+          "nubian": "índotōn˘hándan˘móŋkon˘hánuges˘sá˘ów-wín",
+          "english": "from here to El-Xándaq by donkey is two hours."
+        },
+        {
+          "nubian": "ékkenertō˘sá˘tóskım˘móŋkō",
+          "english": "from now till 3 o'clock."
+        }
+      ],
+      "etymology": "a stereotyped verb-concretion (§5730) <*m-on-k-on < m- neg. (§4561) + -on- like (§4578) + -k obj. suff. + -on˘ like; móŋk- is the object of -on˘, so *(if you) like (if you) dislike, *suppose that you don't suppose, approx. *more or less",
+      "arabic_translation": "حتى",
+      "categories": [
+        "Locatives",
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 161
+    },
+    {
+      "headword": "˘móŋkon",
+      "headword_simple": "moŋkon",
+      "pos": "conj.",
+      "grammar_refs": [
+        "§4287",
+        "§4317",
+        "§§2943",
+        "2951",
+        "§4483",
+        "§5377",
+        "§5704"
+      ],
+      "english": [
+        "till",
+        "until",
+        "as long as"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "máŋg˘éllı˘móŋkon˘íŋı˘buskúddi",
+          "english": "until I find that other I shall put this (one)."
+        },
+        {
+          "nubian": "ár˘táru˘móŋkon˘tép",
+          "english": "remain until we come."
+        },
+        {
+          "nubian": "táram˘móŋkon˘tébwe",
+          "english": "remain (pl.) until they come."
+        },
+        {
+          "nubian": "ar˘táru˘móŋkon˘índo˘ték",
+          "english": "wait here till we come."
+        },
+        {
+          "nubian": "ar˘náman˘táru˘móŋkon˘índo˘ték",
+          "english": "wait here till we come."
+        },
+        {
+          "nubian": "aî˘tásı˘móŋkon˘tékkoran",
+          "english": "they waited till I came."
+        },
+        {
+          "nubian": "másıl˘tóm˘móŋkon˘ğóbbe",
+          "english": "wait till the sun sets."
+        },
+        {
+          "nubian": "tírg˘ér˘nálım˘móŋkon˘gúňči",
+          "english": "watch them as long as you (can) see them."
+        },
+        {
+          "nubian": "ter˘nálkattım˘móŋkon˘gúňči",
+          "english": "watch him (her, it) as long as (s)he (it) can be seen."
+        }
+      ],
+      "categories": [
+        "Conjunctions",
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 161
+    },
+    {
+      "headword": "mṓr",
+      "headword_simple": "mor",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4564"
+      ],
+      "english": [
+        "bind",
+        "tie up",
+        "fasten"
+      ],
+      "etymology": "[§4564; RSN, §129]",
+      "arabic_translation": "ربط",
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 161
+    }
+  ]
+}

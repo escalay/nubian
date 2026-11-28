@@ -1,0 +1,750 @@
+{
+  "book_page_number": 152,
+  "letter_section": "S",
+  "entries": [
+    {
+      "headword": "sūd",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "sūd"
+        },
+        {
+          "dialect": "KD",
+          "form": "zūd"
+        }
+      ],
+      "english": [
+        "empty"
+      ],
+      "variant_forms": [
+        "sūda-kir",
+        "sūd-kir",
+        "sūd-an",
+        "sūd-añ",
+        "sūsám"
+      ],
+      "usage_examples": [
+        "sūda-kir, sūd-kir v.t. empty, finish.",
+        "sūd-an K., sūd-añ M. be finished, cease.",
+        "sūsám (for sūd-sám?) to be completely finished, empty."
+      ],
+      "cognates": [],
+      "arabic_translation": "فارغ",
+      "arabic_script": "فارغ",
+      "ipa": "/ˈsuːd/",
+      "simple_roman": "suud",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sūd-an-num. = It is finished."
+    },
+    {
+      "headword": "sūd",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "sūd"
+        }
+      ],
+      "english": [
+        "quick",
+        "swift"
+      ],
+      "variant_forms": [
+        "sūda sūda-ña",
+        "sūd-dir"
+      ],
+      "usage_examples": [
+        "sūda sūda-ña M. quickly.",
+        "sūd-dir K. for sūd-gir advb. freely."
+      ],
+      "cognates": [],
+      "arabic_translation": "سريع",
+      "arabic_script": "سريع",
+      "ipa": "/ˈsuːd/",
+      "simple_roman": "suud",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sūda sūda-ña jor. = Go quickly."
+    },
+    {
+      "headword": "súffa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "súffa"
+        },
+        {
+          "dialect": "D",
+          "form": "sulfā"
+        },
+        {
+          "dialect": "DM",
+          "form": "surfa"
+        }
+      ],
+      "english": [
+        "rosary"
+      ],
+      "variant_forms": [
+        "sulfā",
+        "surfa"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "subha-t",
+          "meaning": "rosary"
+        }
+      ],
+      "arabic_translation": "سبحة",
+      "arabic_script": "سبحة",
+      "ipa": "/ˈsuf.fa/",
+      "simple_roman": "suffa",
+      "categories": [
+        "religion",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "súffa-ga tēka. = Take the rosary."
+    },
+    {
+      "headword": "sugútt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "sugútt"
+        }
+      ],
+      "english": [
+        "pinch"
+      ],
+      "variant_forms": [
+        "suñunt"
+      ],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "يقرص",
+      "arabic_script": "قرصة",
+      "ipa": "/suˈɡutː/",
+      "simple_roman": "sugutt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai tana-ga sugútt-ir. = I pinch him."
+    },
+    {
+      "headword": "sūk",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "sūk"
+        },
+        {
+          "dialect": "DM",
+          "form": "sūg"
+        },
+        {
+          "dialect": "DM",
+          "form": "súkki"
+        }
+      ],
+      "english": [
+        "heel"
+      ],
+      "variant_forms": [
+        "sūg",
+        "súkki"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "šakna",
+          "meaning": "heel"
+        }
+      ],
+      "arabic_translation": "كعب",
+      "arabic_script": "كعب",
+      "ipa": "/suːk/",
+      "simple_roman": "suuk",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sūk-ka bā-suwa. = Do not hit the heel."
+    },
+    {
+      "headword": "sūk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sūk"
+        },
+        {
+          "dialect": "ON",
+          "form": "соукк"
+        },
+        {
+          "dialect": "Mid",
+          "form": "sukki"
+        }
+      ],
+      "english": [
+        "descend",
+        "fall down",
+        "sink"
+      ],
+      "variant_forms": [
+        "sūk-ōs",
+        "sūk-kir"
+      ],
+      "usage_examples": [
+        "áman ólli sūka-fīn rain falls.",
+        "sūk-ōs arise (lit. come down) from prayer!",
+        "sūk-kir v.t. put down, unload, dismount some one.",
+        "sūk-kir advb. beneath, below."
+      ],
+      "cognates": [],
+      "arabic_translation": "ينزل",
+      "arabic_script": "نزل",
+      "ipa": "/suːk/",
+      "simple_roman": "suuk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "áman ólli sūka-fīn. = Rain falls."
+    },
+    {
+      "headword": "sul",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sul"
+        },
+        {
+          "dialect": "D",
+          "form": "süll"
+        }
+      ],
+      "english": [
+        "strew"
+      ],
+      "variant_forms": [
+        "süll",
+        "sill"
+      ],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "ينثر",
+      "arabic_script": "نثر",
+      "ipa": "/sul/",
+      "simple_roman": "sul",
+      "categories": [
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kū-ga sul. = Strew the seeds."
+    },
+    {
+      "headword": "sule",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sule"
+        }
+      ],
+      "english": [
+        "go away"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zalā",
+          "meaning": "go away"
+        }
+      ],
+      "arabic_translation": "يذهب بعيدا",
+      "arabic_script": "زال",
+      "ipa": "/ˈsu.le/",
+      "simple_roman": "sule",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "tara sule-gon. = He went away."
+    },
+    {
+      "headword": "sulē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sulē"
+        },
+        {
+          "dialect": "K",
+          "form": "síle"
+        },
+        {
+          "dialect": "K",
+          "form": "sílle"
+        },
+        {
+          "dialect": "D",
+          "form": "sule"
+        }
+      ],
+      "english": [
+        "pot",
+        "pan",
+        "kettle"
+      ],
+      "variant_forms": [
+        "síle",
+        "sílle"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zil'a",
+          "meaning": "jar / pot"
+        }
+      ],
+      "arabic_translation": "قدر",
+      "arabic_script": "قدر",
+      "ipa": "/suˈleː/",
+      "simple_roman": "sulee",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "sulē-r áman dōn-ir. = There is water in the pot."
+    },
+    {
+      "headword": "sulfā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "sulfā"
+        }
+      ],
+      "english": [
+        "rosary"
+      ],
+      "variant_forms": [
+        "sulfā-d",
+        "súffa"
+      ],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "سبحة",
+      "arabic_script": "سبحة",
+      "ipa": "/sulˈfaː/",
+      "simple_roman": "sulfaa",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "sulfā-d sūn-ir. = The rosary is in the hand."
+    },
+    {
+      "headword": "sulu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sulu"
+        }
+      ],
+      "english": [
+        "apparition which lurks round villages"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "When seen, it shoots up as high as a palm-tree and vanishes."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šul",
+          "meaning": "ghost/vapor"
+        }
+      ],
+      "arabic_translation": "طيف",
+      "arabic_script": "شول",
+      "ipa": "/ˈsu.lu/",
+      "simple_roman": "sulu",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": true,
+      "example_sentence": "sulu-ga gīr-ir. = He saw an apparition."
+    },
+    {
+      "headword": "súlu",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "súlu"
+        }
+      ],
+      "english": [
+        "weep",
+        "mourn"
+      ],
+      "variant_forms": [
+        "súlu-kanē"
+      ],
+      "usage_examples": [
+        "súlu-kanē misery.",
+        "Sulwī-n ešei village of weepers, in Abu Hór district.",
+        "Sulwī-n naurē ā-jor-ē to weep like the Sulwi."
+      ],
+      "cognates": [],
+      "arabic_translation": "يبكي",
+      "arabic_script": "بكى",
+      "ipa": "/ˈsu.lu/",
+      "simple_roman": "sulu",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "toddí súlu-n-ir. = The boy is weeping."
+    },
+    {
+      "headword": "súluk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "súluk"
+        }
+      ],
+      "english": [
+        "pinch"
+      ],
+      "variant_forms": [
+        "suñunt"
+      ],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "يقرص",
+      "arabic_script": "قرص",
+      "ipa": "/ˈsu.luk/",
+      "simple_roman": "suluk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "súluk-ga bā-tēka. = Don't pinch."
+    },
+    {
+      "headword": "sūnn",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "sūnn"
+        },
+        {
+          "dialect": "D",
+          "form": "sūnd"
+        }
+      ],
+      "english": [
+        "sniff at",
+        "blow the nose",
+        "put anything in the nose"
+      ],
+      "variant_forms": [
+        "sūnti",
+        "sūnt-ar",
+        "sūnn-id",
+        "sūnd-īd"
+      ],
+      "usage_examples": [
+        "sūnti, sūnt-ar snot.",
+        "sūnn-id KM., sūnd-īd D. sense of smell.",
+        "ai nešug-ga āga-sūnn-ir M. I take snuff (AR. nišūḳ)."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "snsn",
+          "meaning": "sniff"
+        },
+        {
+          "language": "Coptic",
+          "form": "shant",
+          "meaning": "nose"
+        },
+        {
+          "language": "Semitic",
+          "form": "šin",
+          "meaning": "smell"
+        }
+      ],
+      "arabic_translation": "يشم",
+      "arabic_script": "شم",
+      "ipa": "/ˈsuːnː/",
+      "simple_roman": "suunn",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai nešug-ga āga-sūnn-ir. = I take snuff."
+    },
+    {
+      "headword": "sún-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "sún-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "sútti"
+        },
+        {
+          "dialect": "Dai",
+          "form": "šin-du"
+        }
+      ],
+      "english": [
+        "nail",
+        "toe-nail",
+        "hoof"
+      ],
+      "variant_forms": [
+        "sūnti-kañutti"
+      ],
+      "usage_examples": [
+        "sūnti-kañutti K. 'nail-crusher', crab."
+      ],
+      "cognates": [],
+      "arabic_translation": "ظفر",
+      "arabic_script": "ظفر",
+      "ipa": "/ˈsun.ti/",
+      "simple_roman": "sunti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ed-in sún-ti. = The nail of the hand."
+    },
+    {
+      "headword": "sunučia",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "sunučia"
+        }
+      ],
+      "english": [
+        "small"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "صغير",
+      "arabic_script": "صغير",
+      "ipa": "/suˈnu.tʃia/",
+      "simple_roman": "sunuchia",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "wē-n sunučia. = A small one."
+    },
+    {
+      "headword": "sun-unt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sun-unt"
+        }
+      ],
+      "english": [
+        "pinch"
+      ],
+      "variant_forms": [
+        "sunuk",
+        "súluk",
+        "sugútt"
+      ],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tong",
+          "meaning": "pinch"
+        }
+      ],
+      "arabic_translation": "يقرص",
+      "arabic_script": "قرص",
+      "ipa": "/ˈsu.nunt/",
+      "simple_roman": "sununt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sununt bā-kir. = Don't pinch."
+    },
+    {
+      "headword": "sur",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sur"
+        }
+      ],
+      "english": [
+        "bind",
+        "wrap in a shawl"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ṣarr",
+          "meaning": "bind/tie"
+        }
+      ],
+      "arabic_translation": "يربط",
+      "arabic_script": "ربط",
+      "ipa": "/sur/",
+      "simple_roman": "sur",
+      "categories": [
+        "action",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "sur-ga sur. = Bind the tie."
+    },
+    {
+      "headword": "sūr",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sūr"
+        }
+      ],
+      "english": [
+        "false"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zūr",
+          "meaning": "falsehood"
+        }
+      ],
+      "arabic_translation": "زور",
+      "arabic_script": "زور",
+      "ipa": "/suːr/",
+      "simple_roman": "suur",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "sūr wed-da. = He speaks false words."
+    }
+  ],
+  "extraction_notes": "Extracted multiple entries for sūd and sūk based on unique definitions and dialect markings. Standardized Arabic translations to Modern Standard Arabic counterparts. Handled phonetic characters like ñ and š according to the simplified romanization rules."
+}

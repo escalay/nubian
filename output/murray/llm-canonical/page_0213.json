@@ -1,0 +1,693 @@
+{
+  "book_page_number": 165,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "tiṅgel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tiṅgel"
+        },
+        {
+          "dialect": "M",
+          "form": "tiṅgil"
+        },
+        {
+          "dialect": "D",
+          "form": "tuṅgul"
+        }
+      ],
+      "english": [
+        "wooden pestle",
+        "pestle for pounding bast"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "teṇo",
+          "meaning": "stamp"
+        },
+        {
+          "language": "Hamitic",
+          "form": "tun",
+          "meaning": "pound"
+        }
+      ],
+      "arabic_translation": "مدقة خشبية",
+      "arabic_script": "مدقة خشبية",
+      "ipa": "/ˈtiŋ.ɡel/",
+      "simple_roman": "tingel",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tiṅgel-la pounding ka-r-ir. = Using the pestle he pounds."
+    },
+    {
+      "headword": "tiṅgeré",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tiṅgeré"
+        }
+      ],
+      "english": [
+        "thorn"
+      ],
+      "arabic_translation": "شوكة",
+      "arabic_script": "شوكة",
+      "ipa": "/tiŋ.ɡeˈre/",
+      "simple_roman": "tingere",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tiṅgeré aiga kā-on. = A thorn bit me."
+    },
+    {
+      "headword": "tiṅgete",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tiṅgete"
+        },
+        {
+          "dialect": "M",
+          "form": "tiggete"
+        }
+      ],
+      "english": [
+        "lubia",
+        "Dolichos lablab"
+      ],
+      "arabic_translation": "لوبيا",
+      "arabic_script": "لوبيا",
+      "ipa": "/ˈtiŋ.ɡe.te/",
+      "simple_roman": "tingete",
+      "categories": [
+        "food",
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "dínin-tē",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tinjai",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tinjai"
+        }
+      ],
+      "english": [
+        "a sort of date"
+      ],
+      "arabic_translation": "نوع من البلح",
+      "arabic_script": "نوع من البلح",
+      "simple_roman": "tinjai",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tinnī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tinnī"
+        }
+      ],
+      "english": [
+        "venomous reptile",
+        "serpent",
+        "dragon"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "tinīn",
+          "meaning": "dragon"
+        }
+      ],
+      "arabic_translation": "تنين",
+      "arabic_script": "تنين",
+      "ipa": "/tinˈniː/",
+      "simple_roman": "tinnii",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tintin",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tintin"
+        }
+      ],
+      "english": [
+        "theirs"
+      ],
+      "variant_forms": [
+        "tintimbāb"
+      ],
+      "arabic_translation": "لهم",
+      "arabic_script": "لهم",
+      "ipa": "/ˈtin.tin/",
+      "simple_roman": "tintin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "root": "tin",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tintim-bāb tull-on. = Their father called."
+    },
+    {
+      "headword": "tir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tir"
+        },
+        {
+          "dialect": "KD",
+          "form": "tīr"
+        }
+      ],
+      "english": [
+        "God"
+      ],
+      "arabic_translation": "الله",
+      "arabic_script": "الله",
+      "ipa": "/ˈtir/",
+      "simple_roman": "tir",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ti-r",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ti-r"
+        },
+        {
+          "dialect": "M",
+          "form": "ter"
+        }
+      ],
+      "english": [
+        "they"
+      ],
+      "arabic_translation": "هم",
+      "arabic_script": "هم",
+      "ipa": "/tir/",
+      "simple_roman": "tir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tir (give)",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tir"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲧⲓⲣ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ti"
+        }
+      ],
+      "english": [
+        "give"
+      ],
+      "variant_forms": [
+        "wē-tir",
+        "āu-tir",
+        "āwa-tir",
+        "tir-ta"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dir",
+          "meaning": "send"
+        }
+      ],
+      "arabic_translation": "أعطى",
+      "arabic_script": "أعطى",
+      "ipa": "/tir/",
+      "simple_roman": "tir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "ti",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ikka tir-on he gave to thee. = He gave it to you."
+    },
+    {
+      "headword": "tīr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tīr"
+        }
+      ],
+      "english": [
+        "meet",
+        "encounter",
+        "become surety for"
+      ],
+      "arabic_translation": "يوجه / يقابل",
+      "arabic_script": "قابل",
+      "ipa": "/ˈtiːr/",
+      "simple_roman": "tiir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-tīr",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-tīr"
+        },
+        {
+          "dialect": "M",
+          "form": "-tīra"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-ōtīr"
+        }
+      ],
+      "english": [
+        "to",
+        "towards"
+      ],
+      "arabic_translation": "إلى",
+      "arabic_script": "إلى / نحو",
+      "ipa": "/tiːr/",
+      "simple_roman": "tiir",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Hartūm-ga tīr towards Khartum. = Towards Khartoum."
+    },
+    {
+      "headword": "tirat",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "tirat"
+        }
+      ],
+      "english": [
+        "crown"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "tiāra-t",
+          "meaning": "circlet / crown"
+        }
+      ],
+      "arabic_translation": "تاج",
+      "arabic_script": "تاج",
+      "ipa": "/ˈti.rat/",
+      "simple_roman": "tirat",
+      "categories": [
+        "clothing",
+        "military"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": true
+    },
+    {
+      "headword": "tirg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tirg"
+        }
+      ],
+      "english": [
+        "run"
+      ],
+      "arabic_translation": "يجري",
+      "arabic_script": "جري",
+      "ipa": "/tirɡ/",
+      "simple_roman": "tirg",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tiriā",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tiriā"
+        }
+      ],
+      "english": [
+        "soapstone",
+        "steatite"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ziryāṭ",
+          "meaning": "loam, clay"
+        }
+      ],
+      "arabic_translation": "حجر الصابون",
+      "arabic_script": "حجر الصابون",
+      "ipa": "/ti.riˈaː/",
+      "simple_roman": "tiriaa",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tīrib",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "tīrib"
+        },
+        {
+          "dialect": "D",
+          "form": "tūrub"
+        }
+      ],
+      "english": [
+        "sickle"
+      ],
+      "arabic_translation": "منجل",
+      "arabic_script": "منجل",
+      "ipa": "/ˈtiː.rib/",
+      "simple_roman": "tiirib",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tirim",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tirim"
+        },
+        {
+          "dialect": "M",
+          "form": "terim"
+        }
+      ],
+      "english": [
+        "fox"
+      ],
+      "arabic_translation": "ثعلب",
+      "arabic_script": "ثعلب",
+      "ipa": "/ˈti.rim/",
+      "simple_roman": "tirim",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tiriń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tiriń"
+        },
+        {
+          "dialect": "K",
+          "form": "tiriy"
+        }
+      ],
+      "english": [
+        "stretch oneself at waking"
+      ],
+      "arabic_translation": "يتمطى",
+      "arabic_script": "يتمطى",
+      "ipa": "/tiˈriɲ/",
+      "simple_roman": "tiriny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tiríssi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "tiríssi"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tessi"
+        }
+      ],
+      "english": [
+        "iron",
+        "chain",
+        "horseshoe"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "teddi",
+          "meaning": "metal (Zaghawa)"
+        }
+      ],
+      "arabic_translation": "حديد",
+      "arabic_script": "حديد",
+      "ipa": "/tiˈris.si/",
+      "simple_roman": "tirissi",
+      "categories": [
+        "tool",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tirit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "tirit"
+        }
+      ],
+      "english": [
+        "wherefore",
+        "why"
+      ],
+      "arabic_translation": "لماذا",
+      "arabic_script": "لماذا",
+      "ipa": "/tiˈrit/",
+      "simple_roman": "tirit",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "tirń-itti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "tirń-itti"
+        }
+      ],
+      "english": [
+        "loins"
+      ],
+      "arabic_translation": "خاصرة",
+      "arabic_script": "أوصال",
+      "ipa": "/ˈtirɲ.it.ti/",
+      "simple_roman": "tirny-itti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "teriń",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tir-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "tir-ti"
+        }
+      ],
+      "english": [
+        "owner",
+        "master"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "tr",
+          "meaning": "strength, power"
+        }
+      ],
+      "arabic_translation": "صاحب / مالك",
+      "arabic_script": "مالك",
+      "ipa": "/ˈtir.ti/",
+      "simple_roman": "tir-ti",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tísinu",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tísinu"
+        }
+      ],
+      "english": [
+        "good"
+      ],
+      "arabic_translation": "جيد",
+      "arabic_script": "جيد",
+      "ipa": "/ˈti.si.nu/",
+      "simple_roman": "tisinu",
+      "categories": [
+        "emotion",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tíssi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tíssi"
+        }
+      ],
+      "english": [
+        "thread"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tesi",
+          "meaning": "fasten (Barea)"
+        }
+      ],
+      "arabic_translation": "خيط",
+      "arabic_script": "خيط",
+      "ipa": "/ˈtis.si/",
+      "simple_roman": "tissi",
+      "categories": [
+        "clothing",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 165. Note that '-tīr' as a postposition is distinct from the verb 'tir' (give) and nominal 'tir' (God). Dialect variants for iron (tirissi/tessi) were combined. Old Nubian forms were tagged as archaic."
+}

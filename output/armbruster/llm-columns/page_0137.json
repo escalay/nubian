@@ -1,0 +1,936 @@
+{
+  "page_number": 137,
+  "total_entries": 37,
+  "entries": [
+    {
+      "headword": "kášɛ",
+      "headword_simple": "kase",
+      "pos": "n.",
+      "english": [
+        "gourd or tin",
+        "peg in batten (sword tie)"
+      ],
+      "object_form": "kašắug",
+      "plural_form": "kašawínč(ι)˘",
+      "etymology": "[< √káš- onom. of crepitation (§4545) + -ắu make, produce, so *go-káš!; cp. Sudan Ar. كَشْكُوش id.]",
+      "arabic_translation": "كشكوش",
+      "arabic_script": "كَشْكُوش",
+      "ipa": "/'kaʃɛ/",
+      "categories": [
+        "tools",
+        "household items"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 137
+    },
+    {
+      "headword": "kášš",
+      "headword_simple": "kass",
+      "english": [
+        "stir (a liquid)"
+      ],
+      "verb_forms": {
+        "present": "âĭ˘káššeri˘, er˘káššen˘ (-šĕ˘, -šē˘); perf. âĭ˘káššɛgori˘ (N. -ɛko-, -ɛho-). dcf. perf. âĭ˘kāšeróskoskori˘ and more commonly âĭ˘kāšóskori˘"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 137
+    },
+    {
+      "headword": "káššε",
+      "headword_simple": "kasse",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2319",
+        "§2234δ",
+        "§2322"
+      ],
+      "english": [
+        "finger"
+      ],
+      "object_form": "-šεg˘",
+      "plural_form": "-šεnč(ι)˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘káššε (íŋ˘káš-)",
+          "english": "finger(s)."
+        },
+        {
+          "nubian": "ánn-íŋ˘káššε",
+          "english": "my finger(s)."
+        }
+      ],
+      "etymology": "[< *káyšɛ < *kájšɛ < kâĭ to fashion, form, shape + -s dem. or dim. (§2319) + -ɛ of n. act. (§2234δ), so *that (little) fashioner §2322]",
+      "ipa": "/'kaʃːɛ/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 137
+    },
+    {
+      "headword": "kášš(ι)",
+      "headword_simple": "kass",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d",
+        "§4545",
+        "§2324"
+      ],
+      "english": [
+        "refuse",
+        "waste",
+        "scrap",
+        "debris (especially of crops or other vegetation)"
+      ],
+      "object_form": "-šιg˘",
+      "plural_form": "-šιnč(ι)˘",
+      "usage_examples": [
+        {
+          "nubian": "arắŋ˘kášš(ι)",
+          "english": "debris of mustard-tree (e.g. when attacked by termites)."
+        },
+        {
+          "nubian": "ašraŋkáññ˘kášš(ι)",
+          "english": "roots and stalks of beans."
+        },
+        {
+          "nubian": "bérn˘kášš(ι) and bḗrŋ˘kášš(ι)",
+          "english": "fragment(s) of wood, shaving(s), sawdust."
+        },
+        {
+          "nubian": "hasénn˘kášš(ι)",
+          "english": "refuse of reaped crop, straw."
+        },
+        {
+          "nubian": "íllen˘kášš(ι)",
+          "english": "wheat stubble, wheat straw."
+        }
+      ],
+      "etymology": "[< *kášt(ι) < √káš- *crepitation (§4545) sc. of disturbed dry stalks, etc. + -t dem. (§2324)]",
+      "ipa": "/'kaʃː(i)/",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 137
+    },
+    {
+      "headword": "kašwắrɛ",
+      "headword_simple": "kasware",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2234γ",
+        "§2350"
+      ],
+      "english": [
+        "whirling column of sand or dust travelling in eddy of wind"
+      ],
+      "object_form": "-wắrεg˘",
+      "plural_form": "kašwắrĕnč(ι)˘",
+      "etymology": "[< *kağwắrɛ < káğ- horse + wár- jump + -ɛ of n. act. (§2234γ), so *horse-jumping; káğ- perhaps influenced by káš-ɛ stir; §2350]",
+      "arabic_translation": "عصار",
+      "arabic_script": "عصار",
+      "ipa": "/kaʃ'warɛ/",
+      "categories": [
+        "weather",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 137
+    },
+    {
+      "headword": "kát(ι)rɛ",
+      "headword_simple": "katre",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2234β"
+      ],
+      "english": [
+        "wall"
+      ],
+      "object_form": "-rεg˘",
+      "plural_form": "kat(ι)rénč(ι)˘",
+      "usage_examples": [
+        {
+          "nubian": "kátrεn˘súmbud˘",
+          "english": "foundation(s) of wall."
+        }
+      ],
+      "etymology": "[cp. Eth. ቀጽር: id. (RSN, §129); -ɛ of n. ess. §2234β]",
+      "ipa": "/'katrɛ/",
+      "categories": [
+        "buildings"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 137
+    },
+    {
+      "headword": "kátter˘hḗrak",
+      "headword_simple": "katter heerak",
+      "pos": "phrase",
+      "grammar_refs": [
+        "§1397",
+        "§5665",
+        "§5692"
+      ],
+      "english": [
+        "thank you"
+      ],
+      "compounds": [
+        {
+          "form": "katter-hḗrak-an",
+          "meaning": "say ‘thank you’ to (one person), thank."
+        },
+        {
+          "form": "katter-hērak-aw-wḗ-tır",
+          "meaning": "express thanks to (person not the speaker), thank."
+        }
+      ],
+      "etymology": "[كثّر خيرك addressed to one person]",
+      "arabic_translation": "كثر خيرك",
+      "arabic_script": "كَثَّر خِيرك",
+      "categories": [
+        "common phrases",
+        "social"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 137
+    },
+    {
+      "headword": "katter-hērak-an-ǧu-wέ-tīr",
+      "headword_simple": "katter-herak-an-gu-we-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§5692"
+      ],
+      "english": [
+        "go and express thanks to (person not the speaker)",
+        "go and thank"
+      ],
+      "verb_forms": {
+        "present": "katter-hērak-an-ǧu-wέ-tīr"
+      },
+      "categories": [
+        "behavior",
+        "social interaction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "-kátt(ı)˘",
+      "headword_simple": "-katti",
+      "pos": "adj. suffix",
+      "grammar_refs": [
+        "§2534"
+      ],
+      "english": [
+        "given to",
+        "addicted to"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "-kattı-",
+      "headword_simple": "-katti-",
+      "pos": "suffix",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "suffix forming passive"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "kátt(ı)",
+      "headword_simple": "katti",
+      "english": [
+        "wrap (object in covering)",
+        "wrap up",
+        "envelop",
+        "swathe",
+        "roll up",
+        "wind",
+        "wrap round",
+        "roll round",
+        "wind round"
+      ],
+      "verb_forms": {
+        "present": "â˘káttırī; perf. â˘káttıgorī (N. -ıko-, -ıho-)"
+      },
+      "ipa": "/ˈkatti/",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "kátt(ı)",
+      "headword_simple": "katti",
+      "pos": "v.t.",
+      "english": [
+        "wrap (object in covering)",
+        "wrap up",
+        "envelop",
+        "swathe",
+        "roll up",
+        "wind",
+        "wrap round",
+        "roll round",
+        "wind round"
+      ],
+      "verb_forms": {
+        "present": "â˘káttırī; perf. â˘káttıgorī (N. -ıko-, -ıho-)"
+      },
+      "compounds": [
+        {
+          "form": "káttar˘ (-tār˘; §§2200ff.)",
+          "meaning": "wrapping"
+        },
+        {
+          "form": "kattíd˘ (§§2256ff.)",
+          "meaning": "wrapping"
+        },
+        {
+          "form": "kátt-an (§§3890ff.)",
+          "meaning": "tell to wrap, let wrap"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngık˘kádegek˘káttıgoranç",
+          "english": "they (have) wrapped the money up in (a, the) cloth."
+        },
+        {
+          "nubian": "úlgı˘káttın",
+          "english": "(s)he winds the thread."
+        }
+      ],
+      "etymology": "[< *kánt(ı), cp. M. kánt(ı) id.; AZN has kắnti D. wickeln, winden]",
+      "arabic_translation": "لف",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "káttı-bū-",
+      "headword_simple": "katti-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a wrapped state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gezā́z˘káder˘káttıbūnç",
+          "english": "the glass (bottle) is wrapped in the cloth."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "kattı-dígır",
+      "headword_simple": "katti-digir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4132"
+      ],
+      "english": [
+        "tie after wrapping"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "kattı-dígır-ɛd-ā́g-",
+      "headword_simple": "katti-digir-ed-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having tied after wrapping"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngıt˘tén˘káder˘kattıdígırɛdā́gınç",
+          "english": "he has the money wrapped and tied in his cloth (she has, etc. in her cloth)."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "kattɛd-ā́g-",
+      "headword_simple": "katted-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having wrapped"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "kattέd-dā-",
+      "headword_simple": "katted-da-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3990",
+        "§§3993-4"
+      ],
+      "english": [
+        "be going along after wrapping",
+        "carry (an object) along wrapped (up)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "saīd˘kálgı˘kádegek˘kattέddānç",
+          "english": "Saīd is going along after wrapping the bread in a cloth, i.e. S. is carrying the bread along wrapped in a cloth."
+        }
+      ],
+      "categories": [
+        "actions",
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "katteddắr-an",
+      "headword_simple": "katteddar-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to carry along wrapped",
+        "let carry along wrapped"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álıt˘tén˘kádegek˘katteddắranç",
+          "english": "tell ‘Ali to (let ‘Ali) carry it (them) wrapped in his cloth."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "káttı-kattı-",
+      "headword_simple": "katti-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be wrapped"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tumbā́g˘wáragır˘káttıkattınç",
+          "english": "(the) tobacco is wrapped in paper."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "káukaū",
+      "headword_simple": "kaukau",
+      "pos": "adj.",
+      "english": [
+        "timid",
+        "shy",
+        "cowardly"
+      ],
+      "object_form": "káukaūg(ı)˘, -giç",
+      "plural_form": "káukaūnč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "bū́ru˘káukaūn, ógiǧ˘káukaūmununç",
+          "english": "the girl is shy, the man isn't."
+        },
+        {
+          "nubian": "ógiǧ˘káukaūgı˘dólmunanç",
+          "english": "they don't like a cowardly man."
+        }
+      ],
+      "etymology": "[§2507]",
+      "arabic_translation": "خجول، جبان",
+      "categories": [
+        "personality"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "káwırte˘, kắu(ı)rtɛ",
+      "headword_simple": "kawirte, kaurte",
+      "pos": "n.",
+      "english": [
+        "bird"
+      ],
+      "object_form": "-teg˘",
+      "plural_form": "-tenč(ı)˘",
+      "etymology": "[< k- prob. dem. (§2167) + áwır wing (§2148) + -te˘ (§2335); doublet of háwirte˘ palm-frond; see §207; RSN, §129]",
+      "arabic_translation": "طائر",
+      "categories": [
+        "nature",
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 137
+    },
+    {
+      "headword": "kawırtén-d(ı)˘",
+      "headword_simple": "kawırtendi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to a bird",
+        "bird's"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "kawíš",
+      "headword_simple": "kawis",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d"
+      ],
+      "english": [
+        "débris of fields",
+        "dead leaves",
+        "litter",
+        "rubbish",
+        "refuse"
+      ],
+      "object_form": "-íšk(ı)˘, -ki.",
+      "plural_form": "-íši˘.",
+      "etymology": "[?cp. Eg. Ar. كوش collect, gather]",
+      "arabic_script": "كوش",
+      "categories": [
+        "environment"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "káwwa˘",
+      "headword_simple": "kawwa",
+      "pos": "n.",
+      "english": [
+        "Kawa (on map), a village on the right bank of the Nile, about 2 miles above Urdi."
+      ],
+      "object_form": "-wag˘.",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "káwwa˘",
+      "headword_simple": "kawwa",
+      "pos": "adj.",
+      "english": [
+        "broad",
+        "wide"
+      ],
+      "object_form": "-wag˘.",
+      "plural_form": "-wanč(ı)˘.",
+      "usage_examples": [
+        {
+          "nubian": "dárıp˘káwwán",
+          "english": "the path is broad."
+        }
+      ],
+      "categories": [
+        "description"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "káwwagıd˘",
+      "headword_simple": "kawwagıd",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2247-8"
+      ],
+      "english": [
+        "breadth",
+        "width"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "téŋ˘káwwagıd˘mıŋkottérré?",
+          "english": "what is its breadth?"
+        },
+        {
+          "nubian": "téŋ˘kawwagíttı˘nál˘",
+          "english": "see what its width is."
+        }
+      ],
+      "categories": [
+        "measurement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "káww-an-",
+      "headword_simple": "kawwan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become broad, etc."
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "káwwam-bū-",
+      "headword_simple": "kawwambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in a broadening (i.) state or condition"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "kawwanɛd-ág-",
+      "headword_simple": "kawwanedag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in the condition of having become broad, etc."
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "káwwag-ır",
+      "headword_simple": "kawwagır",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3701"
+      ],
+      "english": [
+        "cause or allow to be broad, etc.",
+        "broaden",
+        "widen"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "kawwāñ˘",
+      "headword_simple": "kawwañ",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§4572"
+      ],
+      "english": [
+        "deficient in one dimension",
+        "thin"
+      ],
+      "object_form": "-wāñí(ı)˘, -gi",
+      "plural_form": "-wāñi˘",
+      "usage_examples": [
+        {
+          "nubian": "íŋ˘kádɛ˘kawwāñun",
+          "english": "this cloth is (too) thin."
+        },
+        {
+          "nubian": "wárāg˘kawwāñun",
+          "english": "the paper is (too) thin."
+        }
+      ],
+      "etymology": "[app. < káwwa˘ broad + -ñ˘ dim. §4572]",
+      "categories": [
+        "description"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "kawwāñ-tod˘",
+      "headword_simple": "kawwañtod",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2484, 2582",
+        "§2462"
+      ],
+      "english": [
+        "unsatisfactorily thin",
+        "wretchedly thin",
+        "miserably thin"
+      ],
+      "object_form": "-tŏdk(ı)˘, -tŏtk(ı)˘, -tŏkk(ı)˘, -tŏtt(ı)˘ §2462, -ki, -ti.",
+      "plural_form": "kawwāñitonı.",
+      "usage_examples": [
+        {
+          "nubian": "kádɛ˘kawwāñtodun",
+          "english": "the cloth is miserably thin."
+        }
+      ],
+      "categories": [
+        "description"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "kawwāñ-an-",
+      "headword_simple": "kawwañan",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become thin"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "kawwāñg-ır",
+      "headword_simple": "kawwañgır",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3702"
+      ],
+      "english": [
+        "cause or allow to be thin",
+        "render thin",
+        "make thin"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "káwwe!",
+      "headword_simple": "kawwe",
+      "english": [
+        "go (pl.) to the house!",
+        "go (pl.) home!"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "commands"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "kébɛ˘",
+      "headword_simple": "kebe",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2412",
+        "§129"
+      ],
+      "english": [
+        "great gourd, Cucurbita maxima",
+        "drinking-bowl cut out of rind of fruit of (a)"
+      ],
+      "object_form": "kébɛg",
+      "plural_form": "kεbénč(ı)˘.",
+      "usage_examples": [
+        {
+          "nubian": "éssın˘kébɛ",
+          "english": "gourd (drinking-bowl) for water."
+        },
+        {
+          "nubian": "kébɛged˘éssın˘nfran",
+          "english": "they drink (the) water from (out of, lit. by means of, s.v. -ɛd) the (a) gourd."
+        }
+      ],
+      "etymology": "[> Sudan Ar. كبيتق kεbέĝ bowl §2412]",
+      "arabic_script": "كبيت",
+      "categories": [
+        "botany",
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 137
+    },
+    {
+      "headword": "keččinέ",
+      "headword_simple": "keččine",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3636"
+      ],
+      "english": [
+        "hate",
+        "dislike",
+        "refuse"
+      ],
+      "verb_forms": {
+        "present": "āı˘keččinέri;",
+        "perfect": "āı˘keččiné-gori (N. -έko-, -έho-).",
+        "imperative": "keččiné!"
+      },
+      "etymology": "[< imperat. or imperf. stem of Sudan Ar. كجن id. + -έ §3636]",
+      "arabic_script": "كجن",
+      "categories": [
+        "verbs",
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 137
+    }
+  ]
+}

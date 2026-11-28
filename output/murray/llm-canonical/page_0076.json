@@ -1,0 +1,584 @@
+{
+  "book_page_number": 28,
+  "letter_section": "B",
+  "entries": [
+    {
+      "headword": "bundi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "bundi"
+        }
+      ],
+      "english": [
+        "grass"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "arabic_translation": "uashb",
+      "arabic_script": "عشب",
+      "ipa": "/ˈbun.di/",
+      "simple_roman": "bundi",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bu-nori-čī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bu-nori-čī"
+        }
+      ],
+      "english": [
+        "girls",
+        "young girls"
+      ],
+      "variant_forms": [
+        "— bur-nori-čī"
+      ],
+      "usage_examples": [
+        "bu-nori-čī (for bur-nori-čī)"
+      ],
+      "arabic_translation": "fatayat",
+      "arabic_script": "فتيات",
+      "ipa": "/bu.ˈno.ri.tʃiː/",
+      "simple_roman": "bu-nori-chi",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "búru",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "būn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "būn"
+        },
+        {
+          "dialect": "K",
+          "form": "bün"
+        }
+      ],
+      "english": [
+        "lower part",
+        "bottom",
+        "roots"
+      ],
+      "usage_examples": [
+        "ūlu-n būn (D), ulgi-n būn (K) lobe of the ear.",
+        "kūlu barrát-nan būn-do büm (K) the stone lies at the bottom of the jar.",
+        "geši būn roots of plants."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wuyu-t",
+          "meaning": "bottom"
+        },
+        {
+          "language": "Nilotic",
+          "form": "piń",
+          "meaning": "earth"
+        }
+      ],
+      "arabic_translation": "qa'a",
+      "arabic_script": "قاع",
+      "ipa": "/ˈbuːn/",
+      "simple_roman": "buun",
+      "categories": [
+        "grammar",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kūlu barrát-nan būn-do büm. = The stone lies at the bottom of the jar."
+    },
+    {
+      "headword": "bura",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bura"
+        },
+        {
+          "dialect": "KM",
+          "form": "fúro"
+        }
+      ],
+      "english": [
+        "fish",
+        "Hydrocyon species"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "fyaro",
+          "meaning": "fish"
+        }
+      ],
+      "arabic_translation": "samakat al-kalb",
+      "arabic_script": "سمكة الكلب",
+      "ipa": "/ˈbu.ra/",
+      "simple_roman": "bura",
+      "categories": [
+        "animal",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "búré",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "búré"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "bure"
+        }
+      ],
+      "english": [
+        "ten"
+      ],
+      "arabic_translation": "ashara",
+      "arabic_script": "عشرة",
+      "ipa": "/ˈbu.reː/",
+      "simple_roman": "buree",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "búru",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "búru"
+        },
+        {
+          "dialect": "KDM",
+          "form": "burū"
+        }
+      ],
+      "english": [
+        "maiden",
+        "daughter",
+        "girl"
+      ],
+      "variant_forms": [
+        "— bur-feta",
+        "— burui-n dūru"
+      ],
+      "usage_examples": [
+        "bur-feta (K.) virgin",
+        "burui-n dūru (D.) 'old woman of the girls', owl."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bara",
+          "meaning": "boy"
+        },
+        {
+          "language": "Hamitic",
+          "form": "baluwá",
+          "meaning": "girl"
+        },
+        {
+          "language": "Central African",
+          "form": "burr",
+          "meaning": "boy"
+        }
+      ],
+      "arabic_translation": "fatat",
+      "arabic_script": "فتاة",
+      "ipa": "/ˈbu.ru/",
+      "simple_roman": "buru",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "burúbi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "burúbi"
+        }
+      ],
+      "english": [
+        "stalk of corn",
+        "stubble",
+        "mote"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ferik",
+          "meaning": "stalk"
+        }
+      ],
+      "arabic_translation": "qash",
+      "arabic_script": "قش",
+      "ipa": "/bu.ˈru.bi/",
+      "simple_roman": "burubi",
+      "categories": [
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "burúki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "burúki"
+        }
+      ],
+      "english": [
+        "field-mouse"
+      ],
+      "arabic_translation": "f'ar al-haql",
+      "arabic_script": "فأر الحقل",
+      "ipa": "/bu.ˈru.ki/",
+      "simple_roman": "buruki",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "burul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "burul"
+        }
+      ],
+      "english": [
+        "sole of the foot"
+      ],
+      "arabic_translation": "batin al-qadam",
+      "arabic_script": "باطن القدم",
+      "ipa": "/ˈbu.rul/",
+      "simple_roman": "burul",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "būs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "būs"
+        },
+        {
+          "dialect": "MD",
+          "form": "fūs"
+        }
+      ],
+      "english": [
+        "pound",
+        "shell",
+        "husk"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "buḍ",
+          "meaning": "pound"
+        }
+      ],
+      "arabic_translation": "yaduq",
+      "arabic_script": "يدق",
+      "ipa": "/ˈbuːs/",
+      "simple_roman": "buus",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "busi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "busi"
+        }
+      ],
+      "english": [
+        "plate hung over door",
+        "ritual offering"
+      ],
+      "usage_examples": [
+        "'to bring bread to the house'."
+      ],
+      "arabic_translation": "tabaq",
+      "arabic_script": "طبق",
+      "ipa": "/ˈbu.si/",
+      "simple_roman": "busi",
+      "categories": [
+        "house",
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "busmār",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "busmār"
+        }
+      ],
+      "english": [
+        "nail"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "musmār",
+          "meaning": "nail"
+        }
+      ],
+      "arabic_translation": "mismar",
+      "arabic_script": "مسمار",
+      "ipa": "/bus.ˈmaːr/",
+      "simple_roman": "busmaar",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "búsug",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "búsug"
+        }
+      ],
+      "english": [
+        "leathern food-bag",
+        "wallet"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "msk",
+          "meaning": "leather"
+        },
+        {
+          "language": "Semitic",
+          "form": "masak",
+          "meaning": "skin-bag"
+        }
+      ],
+      "arabic_translation": "mahfadha",
+      "arabic_script": "محفظة",
+      "ipa": "/ˈbu.sug/",
+      "simple_roman": "busug",
+      "categories": [
+        "tool",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "búsug wē-ki dárub-na jirádí-lo. = a wallet for the journey."
+    },
+    {
+      "headword": "būšn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "būšn"
+        },
+        {
+          "dialect": "M",
+          "form": "fūs"
+        }
+      ],
+      "english": [
+        "Sunday",
+        "Monday"
+      ],
+      "usage_examples": [
+        "būšn-un nahār, būšn-n óni (D.), fūs-in ugu (M.) Sunday."
+      ],
+      "arabic_translation": "al-ahad",
+      "arabic_script": "الأحد",
+      "ipa": "/ˈbuːʃn/",
+      "simple_roman": "buushn",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "búšši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "búšši"
+        }
+      ],
+      "english": [
+        "fish with long snout",
+        "Mormyrus"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "mušt",
+          "meaning": "fish"
+        }
+      ],
+      "arabic_translation": "khashm al-banat",
+      "arabic_script": "سمكة خشم البنات",
+      "ipa": "/ˈbuʃ.ʃi/",
+      "simple_roman": "busshi",
+      "categories": [
+        "animal",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "but",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "but"
+        }
+      ],
+      "english": [
+        "field",
+        "irrigated plot"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bur",
+          "meaning": "earth"
+        }
+      ],
+      "arabic_translation": "haql",
+      "arabic_script": "حقل",
+      "ipa": "/ˈbut/",
+      "simple_roman": "but",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bu-tān",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bu-tān"
+        },
+        {
+          "dialect": "D",
+          "form": "bitān"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ba-tendo"
+        }
+      ],
+      "english": [
+        "youngster",
+        "boy",
+        "child"
+      ],
+      "usage_examples": [
+        "butān-an be a child.",
+        "fag-in butān kid."
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "wō-ten",
+          "meaning": "child"
+        }
+      ],
+      "arabic_translation": "sabi",
+      "arabic_script": "صبي",
+      "ipa": "/bu.ˈtaːn/",
+      "simple_roman": "bu-taan",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "búru",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted terms starting from 'bundi' to 'bu-tān' on page 28. Standardized grammatical forms like Kenzi plurals were linked to their roots where noted (e.g., búru). Dialect markers: K=Kenzi, M=Mahas, D=Dongolawi, Dai=Dairawi, Kdr=Kordofan."
+}

@@ -1,0 +1,495 @@
+{
+  "book_page_number": 58,
+  "letter_section": "g",
+  "entries": [
+    {
+      "headword": "gas-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gas-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "gusút-ti"
+        }
+      ],
+      "english": [
+        "smoke"
+      ],
+      "variant_forms": [],
+      "usage_examples": [],
+      "cognates": [],
+      "arabic_translation": "dukhaan",
+      "arabic_script": "دخان",
+      "ipa": "/ˈɡas.ti/",
+      "simple_roman": "gasti",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "root": "gusút",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gas-ti nogo-r toka-re. = Smoke is coming out of the hole."
+    },
+    {
+      "headword": "gāš",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gāš"
+        }
+      ],
+      "english": [
+        "caress",
+        "fondle"
+      ],
+      "variant_forms": [
+        "gāš-kir"
+      ],
+      "cognates": [],
+      "arabic_translation": "yulaatif",
+      "arabic_script": "يلاطف",
+      "ipa": "/ˈɡaːʃ/",
+      "simple_roman": "gaash",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "toda-ka gāš-ir. = He caresses the boy."
+    },
+    {
+      "headword": "gātti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gātti"
+        }
+      ],
+      "english": [
+        "scent of blossoms"
+      ],
+      "cognates": [],
+      "arabic_translation": "itr al-azhaar",
+      "arabic_script": "عطر الأزهار",
+      "ipa": "/ˈɡaːt.ti/",
+      "simple_roman": "gaatti",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gātti-ka jē-r. = He smells the scent of the blossoms."
+    },
+    {
+      "headword": "gatti",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gatti"
+        },
+        {
+          "dialect": "M",
+          "form": "gasi"
+        },
+        {
+          "dialect": "K",
+          "form": "gisa"
+        },
+        {
+          "dialect": "K",
+          "form": "guda"
+        },
+        {
+          "dialect": "D",
+          "form": "gassi"
+        }
+      ],
+      "english": [
+        "piece",
+        "share",
+        "something"
+      ],
+      "variant_forms": [
+        "gatti-n"
+      ],
+      "arabic_translation": "qit'a",
+      "arabic_script": "قطعة",
+      "simple_roman": "gatti",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gaw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gaw"
+        }
+      ],
+      "english": [
+        "dedicate",
+        "initiate",
+        "launch a boat"
+      ],
+      "variant_forms": [
+        "gaw-ōs"
+      ],
+      "arabic_translation": "yukarris",
+      "arabic_script": "يكرس",
+      "ipa": "/ɡaw/",
+      "simple_roman": "gaw",
+      "categories": [
+        "action",
+        "house",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gūm-ka gaw-ōs-ir. = He initiates the pot."
+    },
+    {
+      "headword": "gawad",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "gawad"
+        }
+      ],
+      "english": [
+        "servant"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "gawad",
+          "meaning": "servant"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gawad",
+          "meaning": "servant"
+        }
+      ],
+      "arabic_translation": "khadim",
+      "arabic_script": "خادم",
+      "ipa": "/ˈɡa.wad/",
+      "simple_roman": "gawad",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "gaw-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gaw-ē"
+        }
+      ],
+      "english": [
+        "reed"
+      ],
+      "arabic_translation": "qasab",
+      "arabic_script": "قصب",
+      "ipa": "/ˈɡa.weː/",
+      "simple_roman": "gawee",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gáwed",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gáwed"
+        },
+        {
+          "dialect": "KM",
+          "form": "gábad"
+        }
+      ],
+      "english": [
+        "bark of trees"
+      ],
+      "arabic_translation": "luhaa'",
+      "arabic_script": "لحاء",
+      "ipa": "/ˈɡa.wed/",
+      "simple_roman": "gawed",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gawi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gawi"
+        },
+        {
+          "dialect": "KD",
+          "form": "jōwwi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tui"
+        }
+      ],
+      "english": [
+        "acacia nilotica"
+      ],
+      "variant_forms": [
+        "gaw-ači"
+      ],
+      "arabic_translation": "sunt",
+      "arabic_script": "سنط",
+      "ipa": "/ˈɡa.wi/",
+      "simple_roman": "gawi",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gay",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gay"
+        }
+      ],
+      "english": [
+        "shave"
+      ],
+      "arabic_translation": "yahliq",
+      "arabic_script": "يحلق",
+      "ipa": "/ɡaj/",
+      "simple_roman": "gay",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ged",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ged"
+        },
+        {
+          "dialect": "KD",
+          "form": "ked"
+        }
+      ],
+      "english": [
+        "with",
+        "for",
+        "because"
+      ],
+      "variant_forms": [],
+      "usage_examples": [
+        "sárki-ged = for fear",
+        "dárub-ked = on the way",
+        "ōwitti-ged = for the second time"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "güad",
+          "meaning": "after"
+        },
+        {
+          "language": "Nilotic",
+          "form": "gad",
+          "meaning": "back"
+        }
+      ],
+      "arabic_translation": "ma' / li-ajl",
+      "arabic_script": "مع / لأجل",
+      "simple_roman": "ged",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gede",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "gede"
+        }
+      ],
+      "english": [
+        "ball",
+        "sphere",
+        "circle"
+      ],
+      "variant_forms": [
+        "gede-kōl",
+        "gede-gōi"
+      ],
+      "usage_examples": [
+        "misi-n gede = eye-ball",
+        "mań-in gede = eye-ball"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "qd",
+          "meaning": "circle"
+        }
+      ],
+      "arabic_translation": "kura / daa'ira",
+      "arabic_script": "كرة / دائرة",
+      "simple_roman": "gede",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gedo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "gedo"
+        }
+      ],
+      "english": [
+        "shirt"
+      ],
+      "arabic_translation": "qamis",
+      "arabic_script": "قميص",
+      "ipa": "/ˈɡe.do/",
+      "simple_roman": "gedo",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "gedo-ka mōr-ir. = He wears a shirt."
+    },
+    {
+      "headword": "gēger",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gēger"
+        },
+        {
+          "dialect": "M",
+          "form": "gerger"
+        },
+        {
+          "dialect": "M",
+          "form": "gargad"
+        }
+      ],
+      "english": [
+        "to roll"
+      ],
+      "variant_forms": [
+        "gégr-ij"
+      ],
+      "arabic_translation": "yudahrij",
+      "arabic_script": "يدحرج",
+      "ipa": "/ˈɡeː.ɡer/",
+      "simple_roman": "geeger",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gede-ka gēger-ir. = He rolls the ball."
+    },
+    {
+      "headword": "gēger",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gēger"
+        }
+      ],
+      "english": [
+        "enclosing wall",
+        "wall round a fort",
+        "Halfa fort"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "garagara",
+          "meaning": ""
+        },
+        {
+          "language": "Hamitic",
+          "form": "gargar",
+          "meaning": "surround"
+        }
+      ],
+      "arabic_translation": "sur / hisn",
+      "arabic_script": "سور / حصن",
+      "ipa": "/ˈɡeː.ɡer/",
+      "simple_roman": "geeger",
+      "categories": [
+        "house",
+        "military"
+      ],
+      "difficulty": "advanced",
+      "root": "gerger",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted terms from page 58. Grouped dialect variants under main headwords. Unified cognates into structured objects. Added modern Arabic translations and IPA based on Murray's notation. Note: 'gedo' is specific to the Kargo (Kordofan) dialect."
+}

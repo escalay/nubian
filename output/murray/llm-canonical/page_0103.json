@@ -1,0 +1,467 @@
+{
+  "book_page_number": 55,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "ga",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ga"
+        }
+      ],
+      "english": [
+        "son"
+      ],
+      "variant_forms": [
+        "ga-n as",
+        "gango"
+      ],
+      "arabic_translation": "ibn",
+      "arabic_script": "ابن",
+      "ipa": "/ɡa/",
+      "simple_roman": "ga",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ai-n ga nū-n. = My son went."
+    },
+    {
+      "headword": "-gād",
+      "pos": "conj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "-gād"
+        },
+        {
+          "dialect": "D",
+          "form": "-gāl"
+        },
+        {
+          "dialect": "M",
+          "form": "-gā"
+        },
+        {
+          "dialect": "ON",
+          "form": "-καλο"
+        }
+      ],
+      "english": [
+        "when",
+        "after"
+      ],
+      "usage_examples": [
+        "šúgur-ōssin-gād"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gata",
+          "meaning": "time"
+        }
+      ],
+      "arabic_translation": "indama",
+      "arabic_script": "عندما",
+      "ipa": "/ɡaːd/",
+      "simple_roman": "gaad",
+      "categories": [
+        "grammar",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Tar dūl-gād, ai nū-ri. = When he arrived, I went."
+    },
+    {
+      "headword": "gab",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gab"
+        }
+      ],
+      "english": [
+        "fool"
+      ],
+      "variant_forms": [
+        "gaby"
+      ],
+      "simple_roman": "gab",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gábad",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "gábad"
+        },
+        {
+          "dialect": "D",
+          "form": "gáwed"
+        }
+      ],
+      "english": [
+        "bark of trees"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "hambā",
+          "meaning": "bark"
+        }
+      ],
+      "arabic_translation": "luha'",
+      "arabic_script": "لحاء",
+      "ipa": "/ˈɡabad/",
+      "simple_roman": "gabad",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Gábad-ki kōn-u. = Take the bark."
+    },
+    {
+      "headword": "gad",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "gad"
+        }
+      ],
+      "english": [
+        "flesh",
+        "body"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "gundo",
+          "meaning": "flesh/body"
+        }
+      ],
+      "arabic_translation": "jasad",
+      "arabic_script": "جسد",
+      "ipa": "/ɡad/",
+      "simple_roman": "gad",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "gadab",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "gadab"
+        }
+      ],
+      "english": [
+        "thing"
+      ],
+      "arabic_translation": "shay'",
+      "arabic_script": "شيء",
+      "ipa": "/ɡadab/",
+      "simple_roman": "gadab",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gadagada",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gadagada"
+        }
+      ],
+      "english": [
+        "sandgrouse",
+        "Ardea stellaris"
+      ],
+      "simple_roman": "gadagada",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "ḳaṭā",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gag",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "gag"
+        },
+        {
+          "dialect": "M",
+          "form": "gak"
+        }
+      ],
+      "english": [
+        "split",
+        "ripped up"
+      ],
+      "variant_forms": [
+        "gag-ir"
+      ],
+      "arabic_translation": "inshaqqa",
+      "arabic_script": "انشق",
+      "ipa": "/ɡaɡ/",
+      "simple_roman": "gag",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gāi",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gāi"
+        },
+        {
+          "dialect": "D",
+          "form": "gān"
+        }
+      ],
+      "english": [
+        "lick",
+        "taste",
+        "nibble"
+      ],
+      "usage_examples": [
+        "iči-gi gai-ōs-u",
+        "gāi-nal"
+      ],
+      "arabic_translation": "tadhawwaqa",
+      "arabic_script": "تذوق",
+      "ipa": "/ɡaːi/",
+      "simple_roman": "gaai",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gal",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gal"
+        },
+        {
+          "dialect": "ON",
+          "form": "gadd"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kaāl"
+        }
+      ],
+      "english": [
+        "open"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "iḳa'al",
+          "meaning": "open"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kala'",
+          "meaning": "open"
+        }
+      ],
+      "arabic_translation": "fataha",
+      "arabic_script": "فتح",
+      "ipa": "/ɡal/",
+      "simple_roman": "gal",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Orei gal-u. = Open the door."
+    },
+    {
+      "headword": "galag",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "galag"
+        },
+        {
+          "dialect": "D",
+          "form": "galg"
+        }
+      ],
+      "english": [
+        "like",
+        "as"
+      ],
+      "usage_examples": [
+        "tūba-n esi galg-um",
+        "galg-an"
+      ],
+      "arabic_translation": "mithl",
+      "arabic_script": "مثل",
+      "ipa": "/ˈɡalaɡ/",
+      "simple_roman": "galag",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Aman galg-um. = It is like water."
+    },
+    {
+      "headword": "gala-k-āg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gala-k-āg"
+        },
+        {
+          "dialect": "M",
+          "form": "gāla-k-ag"
+        }
+      ],
+      "english": [
+        "slanderer"
+      ],
+      "simple_roman": "galakaag",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "ḳāla-t",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "galat",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "galat"
+        }
+      ],
+      "english": [
+        "little adze"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "k'olo",
+          "meaning": "adze"
+        }
+      ],
+      "ipa": "/ɡalat/",
+      "simple_roman": "galat",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gal-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "gal-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "gallē"
+        },
+        {
+          "dialect": "D",
+          "form": "gālli"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kōl"
+        }
+      ],
+      "english": [
+        "stick",
+        "staff",
+        "branch"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kūal-áy",
+          "meaning": "stick"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kora",
+          "meaning": "stick"
+        }
+      ],
+      "arabic_translation": "asa",
+      "arabic_script": "عصا",
+      "ipa": "/ɡaˈleː/",
+      "simple_roman": "galee",
+      "categories": [
+        "nature",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted morphological variations for 'when' and 'after' in conjunction entries. Linked phonological shifts like M. ga for gar. Noted Old Nubian forms such as gadd (open). Loanwords noted for 'slanderer' and 'fool' based on Arabic roots."
+}

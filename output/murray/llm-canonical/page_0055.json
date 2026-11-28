@@ -1,0 +1,720 @@
+{
+  "book_page_number": 7,
+  "letter_section": "A",
+  "entries": [
+    {
+      "headword": "ájín",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ájín"
+        },
+        {
+          "dialect": "Mid",
+          "form": "adan-gyi"
+        }
+      ],
+      "english": [
+        "skin",
+        "hide",
+        "eyelid",
+        "foreskin",
+        "bark of a tree"
+      ],
+      "variant_forms": [
+        "misi-n ájín",
+        "kuffi-n ájín"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "anjal-á",
+          "meaning": "skin"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ajín",
+          "meaning": "covering"
+        }
+      ],
+      "arabic_translation": "jild",
+      "arabic_script": "جلد",
+      "ipa": "/ˈaː.dʒin/",
+      "simple_roman": "ajin",
+      "categories": [
+        "body",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ájín ān tōk-ir gum-m-e. = The skin is on my body."
+    },
+    {
+      "headword": "ajiñ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ajiñ"
+        },
+        {
+          "dialect": "KDM",
+          "form": "atíñ"
+        }
+      ],
+      "english": [
+        "sneeze"
+      ],
+      "arabic_translation": "atas",
+      "arabic_script": "عطس",
+      "ipa": "/aˈdʒiɲ/",
+      "simple_roman": "ajiny",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter ajiñ-éssum. = He sneezed."
+    },
+    {
+      "headword": "ajj-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ajj-ē"
+        },
+        {
+          "dialect": "KDM",
+          "form": "ájaj-ē"
+        }
+      ],
+      "english": [
+        "bite",
+        "quarrel",
+        "cry"
+      ],
+      "usage_examples": [
+        "inóngu ájaj-éssum K. there was a quarrel to-day."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "aḍḍ"
+        }
+      ],
+      "arabic_translation": "add",
+      "arabic_script": "عض",
+      "ipa": "/ˈadʒːeː/",
+      "simple_roman": "ajjee",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "inóngu ájaj-éssum. = There was a quarrel to-day."
+    },
+    {
+      "headword": "ajwa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ajwa"
+        }
+      ],
+      "english": [
+        "pressed dates"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'ajwa-t"
+        }
+      ],
+      "arabic_translation": "ajwa",
+      "arabic_script": "عجوة",
+      "ipa": "/ˈadʒ.wa/",
+      "simple_roman": "ajwa",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ajwa-ga naba. = Buy the pressed dates."
+    },
+    {
+      "headword": "ajw-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ajw-ē"
+        }
+      ],
+      "english": [
+        "plait",
+        "weave"
+      ],
+      "arabic_translation": "dafra",
+      "arabic_script": "ضفر",
+      "ipa": "/adʒˈweː/",
+      "simple_roman": "ajwee",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "root": "áwij",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter tar-ga ajw-ē. = She weaves the mat."
+    },
+    {
+      "headword": "ák",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ák"
+        },
+        {
+          "dialect": "M",
+          "form": "ág"
+        },
+        {
+          "dialect": "KD",
+          "form": "ágil"
+        }
+      ],
+      "english": [
+        "mouth",
+        "beak"
+      ],
+      "arabic_translation": "fam",
+      "arabic_script": "فم",
+      "ipa": "/ak/",
+      "simple_roman": "ak",
+      "categories": [
+        "body",
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ák-ka áwa. = Open the mouth."
+    },
+    {
+      "headword": "ak",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "ak"
+        }
+      ],
+      "english": [
+        "wean"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ak",
+          "meaning": "feed cattle"
+        }
+      ],
+      "arabic_translation": "fatama",
+      "arabic_script": "فطم",
+      "ipa": "/ak/",
+      "simple_roman": "ak",
+      "categories": [
+        "family",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tood-ga ak-éssum. = They weaned the boy."
+    },
+    {
+      "headword": "akinningam",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "akinningam"
+        }
+      ],
+      "english": [
+        "perhaps"
+      ],
+      "arabic_translation": "rubbama",
+      "arabic_script": "ربما",
+      "ipa": "/a.kin.nin.gam/",
+      "simple_roman": "akinningam",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ákkoñ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "ákkoñ"
+        },
+        {
+          "dialect": "DM",
+          "form": "ákkoin"
+        }
+      ],
+      "english": [
+        "castor-oil plant"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "akoi",
+          "meaning": "sacred bush"
+        }
+      ],
+      "arabic_translation": "khirwa'",
+      "arabic_script": "خروع",
+      "ipa": "/ˈakːoɲ/",
+      "simple_roman": "akkony",
+      "categories": [
+        "plant",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "akres",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "akres"
+        },
+        {
+          "dialect": "KD",
+          "form": "agres"
+        }
+      ],
+      "english": [
+        "unlucky"
+      ],
+      "arabic_translation": "manhus",
+      "arabic_script": "منحوس",
+      "ipa": "/akˈres/",
+      "simple_roman": "akres",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ál",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ál"
+        },
+        {
+          "dialect": "M",
+          "form": "álli"
+        }
+      ],
+      "english": [
+        "mirror"
+      ],
+      "arabic_translation": "mir'ah",
+      "arabic_script": "مرآة",
+      "ipa": "/al/",
+      "simple_roman": "al",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "āl",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "āl"
+        }
+      ],
+      "english": [
+        "behind",
+        "later"
+      ],
+      "arabic_translation": "khalf",
+      "arabic_script": "خلف",
+      "ipa": "/aːl/",
+      "simple_roman": "aal",
+      "categories": [
+        "time",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ála-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ála-d"
+        },
+        {
+          "dialect": "M",
+          "form": "ala-t"
+        },
+        {
+          "dialect": "M",
+          "form": "g'ala-t"
+        }
+      ],
+      "english": [
+        "adze",
+        "hammer"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "k'olo",
+          "meaning": "hammer"
+        },
+        {
+          "language": "Central African",
+          "form": "kori",
+          "meaning": "hammer"
+        }
+      ],
+      "arabic_translation": "qadum",
+      "arabic_script": "قدوم",
+      "ipa": "/ˈa.lad/",
+      "simple_roman": "alad",
+      "categories": [
+        "tool",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "al-agíd-ē",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "al-agíd-ē"
+        }
+      ],
+      "english": [
+        "now"
+      ],
+      "arabic_translation": "al-an",
+      "arabic_script": "الآن",
+      "ipa": "/al.aˈɡid.eː/",
+      "simple_roman": "alagidee",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "al-agíd-ē kīre. = Come now."
+    },
+    {
+      "headword": "alai",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "alai"
+        }
+      ],
+      "english": [
+        "see there!"
+      ],
+      "usage_examples": [
+        "alai-čí-r-gi see those people there !"
+      ],
+      "arabic_translation": "unzur hunak",
+      "arabic_script": "انظر هناك",
+      "ipa": "/aˈlai/",
+      "simple_roman": "alai",
+      "categories": [
+        "greeting",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "al-do",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kargo",
+          "form": "al-do"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "al-dū"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ālū"
+        }
+      ],
+      "english": [
+        "foot",
+        "sole of the foot"
+      ],
+      "arabic_translation": "qadam",
+      "arabic_script": "قدم",
+      "ipa": "/al.do/",
+      "simple_roman": "aldo",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "al-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "al-ē"
+        },
+        {
+          "dialect": "ON",
+          "form": "aλλe"
+        }
+      ],
+      "english": [
+        "truth",
+        "righteousness"
+      ],
+      "variant_forms": [
+        "alē-gátti",
+        "alīmi",
+        "alē-gir",
+        "alē-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sal",
+          "meaning": "true"
+        }
+      ],
+      "arabic_translation": "sidq",
+      "arabic_script": "صدق",
+      "ipa": "/alˈeː/",
+      "simple_roman": "alee",
+      "categories": [
+        "religion",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "al-ē-ga tēre. = Speak the truth."
+    },
+    {
+      "headword": "ālē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ālē"
+        }
+      ],
+      "english": [
+        "grass",
+        "fodder"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'aliḳ"
+        }
+      ],
+      "arabic_translation": "alaf",
+      "arabic_script": "علف",
+      "ipa": "/aːˈleː/",
+      "simple_roman": "aalee",
+      "categories": [
+        "agriculture",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "álga",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "álga"
+        }
+      ],
+      "english": [
+        "watch",
+        "division of the day",
+        "division of the night"
+      ],
+      "variant_forms": [
+        "álga-kūlu"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "alḳa"
+        }
+      ],
+      "arabic_translation": "waqt",
+      "arabic_script": "وقت",
+      "ipa": "/ˈal.ɡa/",
+      "simple_roman": "alga",
+      "categories": [
+        "time",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "alī",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "alī"
+        }
+      ],
+      "english": [
+        "good day!"
+      ],
+      "arabic_translation": "tab yawmuka",
+      "arabic_script": "طاب يومك",
+      "ipa": "/aˈliː/",
+      "simple_roman": "alii",
+      "categories": [
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "áli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "áli"
+        },
+        {
+          "dialect": "M",
+          "form": "all-ē"
+        }
+      ],
+      "english": [
+        "rope",
+        "cord"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "ἅλσε"
+        }
+      ],
+      "arabic_translation": "habl",
+      "arabic_script": "حبل",
+      "ipa": "/ˈa.li/",
+      "simple_roman": "ali",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "all",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "all"
+        },
+        {
+          "dialect": "K",
+          "form": "all-ē"
+        }
+      ],
+      "english": [
+        "mend",
+        "repair"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "'adl"
+        }
+      ],
+      "arabic_translation": "sallaha",
+      "arabic_script": "صلح",
+      "ipa": "/alː/",
+      "simple_roman": "all",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ter bē-ga all-ē. = He repairs the house."
+    }
+  ],
+  "extraction_notes": "Extracted from page 7. Handled complex variants like ájín synonyms (eyelid/foreskin) and merged dialect forms for ak/mouth. Verified loanword sources from AR and EG. AR notations. IPA generated based on standard Nubian phonology and Murray's marks."
+}

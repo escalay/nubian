@@ -1,0 +1,490 @@
+{
+  "book_page_number": 47,
+  "letter_section": "E",
+  "entries": [
+    {
+      "headword": "er-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "er-ti"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ūl-dū"
+        }
+      ],
+      "english": [
+        "breast",
+        "pap",
+        "teat"
+      ],
+      "usage_examples": [
+        "tī-n er-ti — teat",
+        "bétti-n er-ti — date-bearing twigs"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "epwte",
+          "meaning": "milk"
+        }
+      ],
+      "arabic_translation": "ثدي",
+      "arabic_script": "ثدي",
+      "ipa": "/ˈer.ti/",
+      "simple_roman": "erti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Tī-n er-ti dūl-a. = The cow's teat is big."
+    },
+    {
+      "headword": "er-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "er-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "er-īd"
+        },
+        {
+          "dialect": "M",
+          "form": "ir-īd"
+        }
+      ],
+      "english": [
+        "dirt of the body"
+      ],
+      "usage_examples": [
+        "ur-n er-ti — scurf"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gaıpe",
+          "meaning": "Coptic"
+        }
+      ],
+      "arabic_translation": "وسخ الجسم",
+      "arabic_script": "وسخ الجسم",
+      "ipa": "/ˈer.ti/",
+      "simple_roman": "erti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "er",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ur-n er-ti wēn-a. = There is scurf on the head."
+    },
+    {
+      "headword": "es",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "es"
+        }
+      ],
+      "english": [
+        "urinate"
+      ],
+      "usage_examples": [
+        "irrō-ga es — urinate"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wš",
+          "meaning": "A.E."
+        },
+        {
+          "language": "Hamitic",
+          "form": "ōša",
+          "meaning": "Bed."
+        }
+      ],
+      "arabic_translation": "تبول",
+      "arabic_script": "تبول",
+      "ipa": "/es/",
+      "simple_roman": "es",
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Irrō-ga es. = Urinate."
+    },
+    {
+      "headword": "esē",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "esē"
+        },
+        {
+          "dialect": "KD",
+          "form": "esse"
+        },
+        {
+          "dialect": "KD",
+          "form": "esse-tōd"
+        }
+      ],
+      "english": [
+        "thin",
+        "slender",
+        "narrow"
+      ],
+      "variant_forms": [
+        "esō-gid — distress"
+      ],
+      "cognates": [],
+      "arabic_translation": "رقيق",
+      "arabic_script": "رقيق",
+      "ipa": "/eˈseː/",
+      "simple_roman": "esee",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Én dar esē-ne. = This path is narrow."
+    },
+    {
+      "headword": "esi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "esi"
+        },
+        {
+          "dialect": "KD",
+          "form": "essi"
+        },
+        {
+          "dialect": "ON",
+          "form": "etpō"
+        },
+        {
+          "dialect": "Dai",
+          "form": "otho"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "utū"
+        }
+      ],
+      "english": [
+        "water"
+      ],
+      "variant_forms": [
+        "esi-kāg — eel",
+        "esi-n jamūs — hippopotamus",
+        "esi-n kōs — turtle",
+        "es-kalō — waterwheel"
+      ],
+      "usage_examples": [
+        "e. orōfel — cold water",
+        "e. dūl — Nile",
+        "esi-čī — streams, branches of the Nile",
+        "esi-n-tī — hippopotamus"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "atō",
+          "meaning": "Meroitic"
+        }
+      ],
+      "arabic_translation": "ماء",
+      "arabic_script": "ماء",
+      "ipa": "/ˈe.si/",
+      "simple_roman": "esi",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Esi-ga nīs-e. = Drink water."
+    },
+    {
+      "headword": "esi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "esi"
+        }
+      ],
+      "english": [
+        "bill",
+        "beak"
+      ],
+      "cognates": [],
+      "arabic_translation": "منقار",
+      "arabic_script": "منقار",
+      "ipa": "/ˈe.si/",
+      "simple_roman": "esi",
+      "categories": [
+        "animal",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Kāw-n esi kīr-re. = The bird's beak is sharp."
+    },
+    {
+      "headword": "eske",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "eske"
+        },
+        {
+          "dialect": "M",
+          "form": "eska"
+        },
+        {
+          "dialect": "ON",
+          "form": "ecki"
+        }
+      ],
+      "english": [
+        "can",
+        "be able",
+        "conquer"
+      ],
+      "variant_forms": [
+        "esk-ir — get into one's power",
+        "eskir-ar — power, majesty"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "tokko",
+          "meaning": "Bag."
+        },
+        {
+          "language": "Central African",
+          "form": "eske",
+          "meaning": "Zagh. be willing"
+        }
+      ],
+      "arabic_translation": "يستطيع",
+      "arabic_script": "يستطيع",
+      "ipa": "/ˈes.ke/",
+      "simple_roman": "eske",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ay én-ga eske-re. = I can do this."
+    },
+    {
+      "headword": "ésked",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ésked"
+        },
+        {
+          "dialect": "M",
+          "form": "īskid"
+        }
+      ],
+      "english": [
+        "dust",
+        "sand"
+      ],
+      "cognates": [],
+      "arabic_translation": "غبار",
+      "arabic_script": "غبار",
+      "ipa": "/ˈes.ked/",
+      "simple_roman": "esked",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ésked dar-a. = Dust has arrived (a dust storm)."
+    },
+    {
+      "headword": "esoggi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ecoggi"
+        }
+      ],
+      "english": [
+        "comfort",
+        "relief"
+      ],
+      "cognates": [],
+      "arabic_translation": "راحة",
+      "arabic_script": "راحة",
+      "ipa": "/eˈsog.gi/",
+      "simple_roman": "esoggi",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "Nandil-ga esoggi tī-re. = He gave comfort to the heart."
+    },
+    {
+      "headword": "essi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "essi"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ēsi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "inta-ñ"
+        }
+      ],
+      "english": [
+        "sister",
+        "brother",
+        "sibling"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ol alaše",
+          "meaning": "brother"
+        },
+        {
+          "language": "Hamitic",
+          "form": "en anaše",
+          "meaning": "sister"
+        },
+        {
+          "language": "Nilotic",
+          "form": "anda",
+          "meaning": "Ku."
+        },
+        {
+          "language": "Central African",
+          "form": "atā",
+          "meaning": "Zagh. elder brother"
+        }
+      ],
+      "arabic_translation": "أخت",
+      "arabic_script": "أخت",
+      "ipa": "/ˈes.si/",
+      "simple_roman": "essi",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Én-n essi dūl-a. = His sister is big."
+    },
+    {
+      "headword": "essin",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "essin"
+        },
+        {
+          "dialect": "M",
+          "form": "essíñgi"
+        }
+      ],
+      "english": [
+        "cream",
+        "fresh butter"
+      ],
+      "cognates": [],
+      "arabic_translation": "قشدة",
+      "arabic_script": "قشدة",
+      "ipa": "/ˈes.sin/",
+      "simple_roman": "essin",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Essin-ga kal-le. = He ate the cream."
+    },
+    {
+      "headword": "essi-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "essi-r"
+        },
+        {
+          "dialect": "M",
+          "form": "issi-ñga"
+        }
+      ],
+      "english": [
+        "flask",
+        "bottle"
+      ],
+      "cognates": [],
+      "arabic_translation": "قارورة",
+      "arabic_script": "قارورة",
+      "ipa": "/ˈes.sir/",
+      "simple_roman": "essir",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "esi",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Essi-r-ga esi-ga kal-le. = Fill the bottle with water."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 47 of Murray's English-Nubian Dictionary. Several entries share the same headword (er-ti, esi) but represent distinct lexical units. The word 'essi' (sister) has multiple dialectal synonyms and complex Nilotic/Hamitic cognates."
+}

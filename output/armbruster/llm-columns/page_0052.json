@@ -1,0 +1,994 @@
+{
+  "page_number": 52,
+  "total_entries": 43,
+  "entries": [
+    {
+      "headword": "bértitó˘ (partial)",
+      "headword_simple": "bertito",
+      "pos": "n.",
+      "english": [
+        "a rather poor goat"
+      ],
+      "verb_forms": {
+        "present": "bértitõt!, bértitó!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bértitodun↷",
+          "english": "it's a (rather poor) goat."
+        }
+      ],
+      "categories": [
+        "Animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 52
+    },
+    {
+      "headword": "bértín-d(i)˘",
+      "headword_simple": "bertindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the (a) goat",
+        "of the (a) goat",
+        "(the, a) goat's"
+      ],
+      "categories": [
+        "Animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 52
+    },
+    {
+      "headword": "bértinčín-d(i)˘",
+      "headword_simple": "bertinchindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to (the) goats",
+        "of (the) goats",
+        "(the) goats'"
+      ],
+      "categories": [
+        "Animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 52
+    },
+    {
+      "headword": "bértíndı-kıri˘",
+      "headword_simple": "bertindi-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§ 2541"
+      ],
+      "english": [
+        "like the (a) goat's"
+      ],
+      "categories": [
+        "Animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 52
+    },
+    {
+      "headword": "bértinčíndı-kıri˘",
+      "headword_simple": "bertinchindi-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§ 2541"
+      ],
+      "english": [
+        "like the (the) goats'"
+      ],
+      "categories": [
+        "Animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 52
+    },
+    {
+      "headword": "-bεs˘",
+      "headword_simple": "bes",
+      "pos": "n.",
+      "english": [
+        "brother"
+      ],
+      "verb_forms": {
+        "present": "-besn˘, -bezn˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âı˘tímbes˘érí↷",
+          "english": "I am his (her) brother."
+        },
+        {
+          "nubian": "ter˘ámbésun↷",
+          "english": "he is my brother."
+        },
+        {
+          "nubian": "ámbés-sẽrun↷",
+          "english": "he is one of my brothers, lit. he is a my brother."
+        },
+        {
+          "nubian": "ámbesn˘én↷",
+          "english": "my brother's wife."
+        },
+        {
+          "nubian": "ánnēn˘tímbes˘",
+          "english": "my wife's brother."
+        },
+        {
+          "nubian": "ánnogıñ˘tímbésun↷",
+          "english": "he is my husband's brother."
+        },
+        {
+          "nubian": "búru˘timbéskı˘dólın↷",
+          "english": "the girl loves (wants) her brother."
+        }
+      ],
+      "categories": [
+        "Family",
+        "People"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 52
+    },
+    {
+      "headword": "-bésnd(i)˘",
+      "headword_simple": "besndi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to a brother",
+        "brother's"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngı˘timbézndı˘dabóskõ↷",
+          "english": "his (her) brother's money has disappeared."
+        }
+      ],
+      "categories": [
+        "Family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 52
+    },
+    {
+      "headword": "-bestõd˘",
+      "headword_simple": "bestod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2368"
+      ],
+      "english": [
+        "brother's child",
+        "nephew",
+        "niece"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ámbestõd˘",
+          "english": "my brother's child."
+        },
+        {
+          "nubian": "ímbestõd˘",
+          "english": "your brother's child."
+        },
+        {
+          "nubian": "tímbestõd˘",
+          "english": "his (her) brother's child."
+        },
+        {
+          "nubian": "antímbestõd˘",
+          "english": "our brother's child."
+        }
+      ],
+      "etymology": "[ < -*besn-tõd˘ § 2474]",
+      "categories": [
+        "Family",
+        "People"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 52
+    },
+    {
+      "headword": "bés˘",
+      "headword_simple": "bes",
+      "pos": "adv.",
+      "english": [
+        "only",
+        "just"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wég˘éttagom˘bés↷",
+          "english": "(a) you (have) brought one only; (b) (s)he (has) brought one only."
+        },
+        {
+          "nubian": "bés˘íñk˘úskur↷",
+          "english": "put it just like this (that)."
+        },
+        {
+          "nubian": "íñge˘bés↷",
+          "english": "(put it) just like this (that)."
+        }
+      ],
+      "etymology": "[بس id.]",
+      "arabic_translation": "بس",
+      "arabic_script": "بس",
+      "categories": [
+        "Adverbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 52
+    },
+    {
+      "headword": "bés",
+      "headword_simple": "bes",
+      "pos": "v.t.",
+      "english": [
+        "comb"
+      ],
+      "verb_forms": {
+        "present": "âi˘bésri, er˘bésin (bésĩ, bésī); perf. âi˘béskori"
+      },
+      "categories": [
+        "grooming",
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "bés-an",
+      "headword_simple": "bes-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to comb",
+        "let comb"
+      ],
+      "categories": [
+        "grooming",
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "béz-bū-",
+      "headword_simple": "bez-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a combed state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tén˘dílti˘bézbūn",
+          "english": "his (her) hair is combed."
+        }
+      ],
+      "categories": [
+        "grooming"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "bēsír˘ and bésır˘",
+      "headword_simple": "besir and besir",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 1068, 1154",
+        "§§ 2283-4"
+      ],
+      "english": [
+        "comb",
+        "heddle"
+      ],
+      "object_form": "bēsírk(i)˘, bēsírk(i)˘, bésırk(i)˘; -ki˘",
+      "plural_form": "bēsírī˘, bésırī˘",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "béssandi˘",
+      "headword_simple": "bessandi",
+      "grammar_refs": [
+        "s.v. éss(i)˘"
+      ],
+      "english": [
+        "I shall go to the water"
+      ],
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "béšɛ˘",
+      "headword_simple": "beshe",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2322β"
+      ],
+      "english": [
+        "jar in a water-wheel"
+      ],
+      "object_form": "-šɛg˘, -gi˘",
+      "plural_form": "-šɛnč(i)˘",
+      "compounds": [
+        {
+          "form": "béšɛŋ˘kórıs˘",
+          "meaning": "cradle of jar"
+        }
+      ],
+      "etymology": "[< *béššɛ < *béñšɛ < *béñsɛ < béñ small skin bag + -s dem. or dim. + -ɛ of n. ess., from its baglike shape § 2322β]",
+      "categories": [
+        "agriculture",
+        "irrigation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betέ (bɛdέ)",
+      "headword_simple": "bete",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 1218, 3626",
+        "§ 519"
+      ],
+      "english": [
+        "begin",
+        "start",
+        "commence"
+      ],
+      "verb_forms": {
+        "present": "âi˘betέri",
+        "perfect": "âi˘betέgori",
+        "imperative": "betέ!, pl. betέwe!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âi˘íŋgu˘nnówwib˘ubibetέri",
+          "english": "I shall begin this today."
+        },
+        {
+          "nubian": "ár˘ólgom˘betēgómunun",
+          "english": "we haven't begun yet."
+        },
+        {
+          "nubian": "ólgon˘gullíttı˘bedēgómunan",
+          "english": "they haven't started sowing yet."
+        }
+      ],
+      "etymology": "[< بدء beginning + -έ §§ 1218, 3626]",
+      "arabic_translation": "to begin",
+      "arabic_script": "بدء",
+      "ipa": "bɛdέ",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betέrar˘ and betέríd˘",
+      "headword_simple": "beterar and beterid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "§§ 2256ff."
+      ],
+      "english": [
+        "beginning",
+        "start",
+        "commencement"
+      ],
+      "ipa": "bɛdέ-rar",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betέr-an",
+      "headword_simple": "beter-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890, 3899"
+      ],
+      "english": [
+        "tell to begin",
+        "let begin"
+      ],
+      "ipa": "bɛdέr-",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betέ-bū-",
+      "headword_simple": "bete-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a begun state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ǧéllı˘bedέbūn",
+          "english": "the work is (has been) begun."
+        }
+      ],
+      "ipa": "bɛdέ-",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betēr-εg-ā́g-",
+      "headword_simple": "beteer-eg-aag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4071ff."
+      ],
+      "english": [
+        "be about to begin"
+      ],
+      "ipa": "bɛdɛ̄r-",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betēr-ε-dól-",
+      "headword_simple": "beteer-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§§ 4016-7, 4022, 4027",
+        "§ 519"
+      ],
+      "english": [
+        "be about to begin"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âi˘níččib˘betēredólli",
+          "english": "I am just going to start sewing."
+        }
+      ],
+      "ipa": "bɛdɛ̄r-",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betēr-ε-ǧū́-bū-",
+      "headword_simple": "beteer-e-ju-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 4069"
+      ],
+      "english": [
+        "be on one’s way (coming) to begin"
+      ],
+      "ipa": "bɛdɛ̄r-",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betēr-ε-mā́-",
+      "headword_simple": "beteer-e-maa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4016-17, 4036, 4041"
+      ],
+      "english": [
+        "become unable to begin"
+      ],
+      "ipa": "bɛdɛ̄r-",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betēr-ε-nóg-",
+      "headword_simple": "beteer-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4048ff."
+      ],
+      "english": [
+        "go to begin"
+      ],
+      "ipa": "bɛdɛ̄r-",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betēr-ε-nōg-bū-",
+      "headword_simple": "beteer-e-noog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 546",
+        "§ 4058"
+      ],
+      "english": [
+        "be on one's way (going) to begin"
+      ],
+      "ipa": "bɛdɛ̄r-",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betēr-ε-tā́-",
+      "headword_simple": "beteer-e-taa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4060ff."
+      ],
+      "english": [
+        "come to begin"
+      ],
+      "ipa": "bɛdɛ̄r-",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betēred-ā́g-",
+      "headword_simple": "beteered-aag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3877"
+      ],
+      "english": [
+        "be in the situation of having begun"
+      ],
+      "ipa": "bɛdɛ̄r-",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "betέŋg-ır",
+      "headword_simple": "beteng-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3688"
+      ],
+      "english": [
+        "cause or allow to begin"
+      ],
+      "ipa": "bɛdέ-",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 52
+    },
+    {
+      "headword": "beté-kattı-",
+      "headword_simple": "bete-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be begun"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğéllıb˘beténgıddi⸗",
+          "english": "I make (let) the work begin (I set the work going)."
+        },
+        {
+          "nubian": "áî˘tékki˘ğéllıb˘beténgıddi⸗",
+          "english": "I make (let) him (her) begin (the) work."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "béu",
+      "headword_simple": "beu",
+      "pos": "v.t.",
+      "english": [
+        "unravel",
+        "untwist",
+        "separate the strands of",
+        "unwind",
+        "disentangle",
+        "clear up",
+        "straighten out",
+        "make peace between",
+        "reconcile"
+      ],
+      "verb_forms": {
+        "present": "áî˘béurı, ɛr˘béwın (-wìn, -wí⸗ )"
+      },
+      "ipa": "/ˈbeu/",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "béwar",
+      "headword_simple": "bewar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "§§ 2256ff."
+      ],
+      "english": [
+        "unravelling",
+        "peacemaking",
+        "reconciliation"
+      ],
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "béw-an",
+      "headword_simple": "bew-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to unravel",
+        "let unravel"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "béu-bū-",
+      "headword_simple": "beu-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in an unravelled state",
+        "be untwisted",
+        "be unwound",
+        "be disentangled",
+        "reconciled"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "írı˘béubūn⸗",
+          "english": "the rope (a) is (has come) untwisted; (b) is unwound; (c) is disentangled."
+        },
+        {
+          "nubian": "šakılḗbūgoran˘ékkɛnɛ˘béuburan⸗",
+          "english": "they were quarrelling, now they are reconciled."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "condition"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "bēur-ɛg-ág-",
+      "headword_simple": "beur-eg-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4071ff."
+      ],
+      "english": [
+        "unravel"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "bēw-ɛ-dól-",
+      "headword_simple": "bew-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 4022"
+      ],
+      "english": [
+        "be about to unravel"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "bēur-ɛ-ğú-bū-",
+      "headword_simple": "beur-e-gu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 4069"
+      ],
+      "english": [
+        "be on one's way (coming) to unravel"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "bēw-ɛ-má-",
+      "headword_simple": "bew-e-ma",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4036"
+      ],
+      "english": [
+        "become unable to unravel"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "bēur-ɛ-nóg-",
+      "headword_simple": "beur-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4048ff."
+      ],
+      "english": [
+        "go to unravel"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "bēur-ɛ-nógbū-",
+      "headword_simple": "beur-e-nogbu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 546",
+        "§ 4058"
+      ],
+      "english": [
+        "be on one's way (going) to unravel"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "bēur-ɛ-tā́-",
+      "headword_simple": "beur-e-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4060ff."
+      ],
+      "english": [
+        "come to unravel"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "bēwɛd-ā́g-",
+      "headword_simple": "bewed-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3877"
+      ],
+      "english": [
+        "be in the situation of having unravelled"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "béu-kattı-",
+      "headword_simple": "beu-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be unravelled",
+        "be reconciled"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šɛklḗbūgoram˘bēukattóskoran⸗",
+          "english": "they were quarrelling, they have been reconciled."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 52
+    },
+    {
+      "headword": "†bíba",
+      "headword_simple": "biba",
+      "pos": "n.",
+      "english": [
+        "tobacco-pipe"
+      ],
+      "object_form": "bíbag˘, -gi⸗",
+      "plural_form": "bíbanč(ı)˘",
+      "etymology": "[بيبـا < It. pipa id.]",
+      "arabic_translation": "بايب، غليون",
+      "arabic_script": "بيبـا",
+      "categories": [
+        "objects",
+        "smoking"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 52
+    }
+  ]
+}

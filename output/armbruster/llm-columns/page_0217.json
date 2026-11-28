@@ -1,0 +1,966 @@
+{
+  "page_number": 217,
+  "total_entries": 40,
+  "entries": [
+    {
+      "headword": "tírt(ı)˘ — tí",
+      "headword_simple": "tirti - ti",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§571a",
+        "§723",
+        "§683",
+        "§1083",
+        "§628",
+        "§607",
+        "§947",
+        "§3037",
+        "§1742",
+        "§707",
+        "§519",
+        "§1103"
+      ],
+      "english": [
+        "give",
+        "giving",
+        "to give"
+      ],
+      "verb_forms": {
+        "present": "aı˘tíddi˘, er˘tírin˘ (tīrī˘, tíri˘); pl. aı˘tíríddi˘, er˘tírírin˘ (-rī˘, -rí˘); neg. aı˘tírmunun˘ (tímmu-nun˘ §607, -munǔ˘, -munu˘, -mun˘ §947). interr. ind. pres. sg. 2nd and 3rd (t)er˘tírná? (§1083, tínná? §628). partic. pres. tírıl (one) that gives, tírel (one) that gave (etc.). pl. -obj. conjug. (§3037) tírir. subj. past aı˘tírsı˘ (tíssı˘ §683, -su˘); cond. pres. aı-ŏntírkıri˘ (tíkkıri˘ §571a). neg. imperat. tókkon˘tírmen! (tímmen! §607, -mě!, -mél!); pl. tókkon˘tírmewwe! (tímme-, -wé!) . fut. aı˘bıtíddi˘ (but-). perf. aı˘tírkori˘ (tíkkori˘ §571a); perf. aı˘tírírkori˘ (tíríkkori˘). subj. past aı˘tírírsı˘ (tíríssı˘ §683, -su˘). imperat. tír!, pl. tírwe! (tírwé!, tíwwe! §723, -wél!)"
+      },
+      "arabic_translation": "to give",
+      "arabic_script": "أعطى",
+      "categories": [
+        "verbs",
+        "transfers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 217
+    },
+    {
+      "headword": "ıngı˘tír˘",
+      "headword_simple": "ingi tir",
+      "grammar_refs": [
+        "§5091"
+      ],
+      "english": [
+        "give him (her, it) this"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ıngı˘tékkı˘tír˘",
+          "english": "give him (her, it) this"
+        },
+        {
+          "nubian": "tékkı˘ıngı˘tír˘",
+          "english": "give this to him (her, it; §4636)"
+        },
+        {
+          "nubian": "tékkı˘ıngǔt˘tír˘",
+          "english": "give these (this lot) to him (her, it)"
+        },
+        {
+          "nubian": "tékkı˘ıngǔt˘tírir˘",
+          "english": "give these (various things) to him (her, it)"
+        },
+        {
+          "nubian": "tírɡı˘ıngǔt˘tír˘ and tírɡı˘ıngǔt˘tírir˘",
+          "english": "give these to them"
+        },
+        {
+          "nubian": "ér˘tékkı˘dúnɡıb˘bıtínná?",
+          "english": "will you give him (her) the money?"
+        },
+        {
+          "nubian": "ambéskı˘tíkkori˘",
+          "english": "I gave (have given) it (them) to my brother."
+        },
+        {
+          "nubian": "aı˘tékkı˘tíróskori˘",
+          "english": "I have given it (them) to him (her, it)."
+        }
+      ],
+      "categories": [
+        "phrases"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 217
+    },
+    {
+      "headword": "tír-an",
+      "headword_simple": "tiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to give (to other than the speaker)",
+        "let give (etc.)"
+      ],
+      "categories": [
+        "verbs",
+        "commands"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 217
+    },
+    {
+      "headword": "tıdd-εg-áǧ-",
+      "headword_simple": "tidd-eg-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "be about to give"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tıdd-εg-áǧ- = tıre˘dól-",
+          "english": "be about to give"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 217
+    },
+    {
+      "headword": "tır-ε-dól-",
+      "headword_simple": "tir-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022"
+      ],
+      "english": [
+        "be about to give (to other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "-r°d-"
+      },
+      "categories": [
+        "verbs",
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 217
+    },
+    {
+      "headword": "tıdd-ε-dól-",
+      "headword_simple": "tidd-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4027"
+      ],
+      "english": [
+        "be about to give (to other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "-d°d-"
+      },
+      "categories": [
+        "verbs",
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 217
+    },
+    {
+      "headword": "tıdd-ε-ǧǔ-bǔ-",
+      "headword_simple": "tidd-e-gu-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to give (etc.)"
+      ],
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 217
+    },
+    {
+      "headword": "tır-ε-mǎ-",
+      "headword_simple": "tir-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036"
+      ],
+      "english": [
+        "become unable to give"
+      ],
+      "categories": [
+        "verbs",
+        "potentiality"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 217
+    },
+    {
+      "headword": "tıdd-ε-mǎ-",
+      "headword_simple": "tidd-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4041"
+      ],
+      "english": [
+        "become unable to give"
+      ],
+      "categories": [
+        "verbs",
+        "potentiality"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 217
+    },
+    {
+      "headword": "tıdd-ε-nóg",
+      "headword_simple": "tidd-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to give (to other than the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúnɡıt˘tırıddε˘nogóskoran˘",
+          "english": "they have gone to give (each of §5456) them money."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 217
+    },
+    {
+      "headword": "tıdd-ε-nóg-bǔ-",
+      "headword_simple": "tidd-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to give (etc.)"
+      ],
+      "verb_forms": {
+        "present": "-nóɡɡǔ-"
+      },
+      "categories": [
+        "verbs",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 217
+    },
+    {
+      "headword": "tidd-ε-tā́",
+      "headword_simple": "tidde-ta",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060ff."
+      ],
+      "english": [
+        "come to give"
+      ],
+      "verb_forms": {},
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tıred-ā́g-",
+      "headword_simple": "tiredaag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having given (to other than the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âı˘tékkı˘dúngıtı˘tıredā́grı˘",
+          "english": "I have given him (her) the money."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tıros-an",
+      "headword_simple": "tirosan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to give",
+        "let give"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tıróswan (-óswā̂, -óswá, -óssan, -óssā̂, -óssá, -ówwan, -ówwā̂, -ówwá)",
+          "english": "tell them to give it (them)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tıros-tā́",
+      "headword_simple": "tirostaa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4180-4",
+        "§§4185-7",
+        "§5713"
+      ],
+      "english": [
+        "come after giving (to other than the speaker)",
+        "go and give"
+      ],
+      "verb_forms": {
+        "imperative": "tırósta (-óttā!, -ósgitā!, -ózgı-, -óggı-)"
+      },
+      "compounds": [
+        {
+          "form": "-ottā́",
+          "meaning": "variant stem",
+          "grammar_ref": "§714"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngıtı˘tırosírgı˘bıtárı˘",
+          "english": "I shall come (back) after giving them money, i.e. I'll (just) go and give them money."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tıros-wı́dε",
+      "headword_simple": "tiroswide",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4180-4",
+        "§4185",
+        "§5714"
+      ],
+      "english": [
+        "return after giving (to other than the speaker)",
+        "go and give"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sālúmgı˘tırowwudé",
+          "english": "give it to Sālım and come back, i.e. just go and give it to Sālım."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tírt(ı)˘, -tı˘",
+      "headword_simple": "tirti",
+      "pos": "n.",
+      "english": [
+        "owner",
+        "master"
+      ],
+      "object_form": "tírtıg˘",
+      "plural_form": "tírtınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "έn˘kān˘tírtı-taran˘",
+          "english": "the woman is owner of the house."
+        },
+        {
+          "nubian": "ter˘tírtık˘kṓmunun˘",
+          "english": "(s)he (it) has no owner."
+        }
+      ],
+      "etymology": "[< *tírt(ı)˘ (§1048) < deictic t- (§§4591-2) + -í- hand + -r- in + -t dem., so *he-in-(whose)-hand §§2172, 2332; RN, 292]",
+      "arabic_script": "مالك",
+      "ipa": "/ˈtirtɪ/",
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tırtín-d(ı)˘",
+      "headword_simple": "tirtindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to the owner"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tírtı-kıññ(ı)˘",
+      "headword_simple": "tirti-kiññi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "without an owner",
+        "ownerless"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tírtı-ko",
+      "headword_simple": "tirti-ko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4118"
+      ],
+      "english": [
+        "have an owner",
+        "belong to an owner"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ter˘tırtıkṓmunun˘",
+          "english": "(s)he (it) has no owner."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tısaín˘",
+      "headword_simple": "tisain",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§956a"
+      ],
+      "english": [
+        "ninety"
+      ],
+      "object_form": "-íng(ı)˘, -gi˘",
+      "etymology": "[< Arabic تسعين id.]",
+      "arabic_script": "تسعين",
+      "ipa": "/tɪˈsaɪn/",
+      "categories": [
+        "cardinal numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tısaín-d(ı)˘",
+      "headword_simple": "tisaindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff.",
+        "2738"
+      ],
+      "english": [
+        "appertaining to 90, of 90, 90's"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tısaín-ínt(ı)˘",
+      "headword_simple": "tisain-inti",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2742"
+      ],
+      "english": [
+        "ninetieth"
+      ],
+      "categories": [
+        "ordinal numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tısaín-kırı˘",
+      "headword_simple": "tisain-kiri",
+      "pos": "num. adj.",
+      "grammar_refs": [
+        "§1701",
+        "§2736"
+      ],
+      "english": [
+        "about ninety"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tíss(ı)˘",
+      "headword_simple": "tissi",
+      "pos": "n.",
+      "english": [
+        "afterbirth"
+      ],
+      "object_form": "-sıg˘",
+      "plural_form": "-sınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "ádam˘tíssıg˘úrur˘undúddan, úru˘ dā́meŋkın˘árıdır˘kuñúrran, úrtun˘tíssıš˘šídarr˘arkundúddan, wέl˘ kálmenınn˘ı́llār˘",
+          "english": "they put the human afterbirth into the Nile; if the Nile is not there they bury it in the ground; the afterbirth of sheep (goats) they throw into trees; (all this) that the dogs (§4696d) should not eat it."
+        }
+      ],
+      "ipa": "/ˈtɪssɪ/",
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 217
+    },
+    {
+      "headword": "tíssı˘ < tírsı˘",
+      "headword_simple": "tissi < tirsi",
+      "grammar_refs": [
+        "v. tír"
+      ],
+      "english": [
+        "(the fact, the one) that I gave"
+      ],
+      "categories": [
+        "Grammatical Form"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tíssŏd˘",
+      "headword_simple": "tissod",
+      "grammar_refs": [
+        "v. -ssõd˘"
+      ],
+      "english": [
+        "his (her) sister's child"
+      ],
+      "categories": [
+        "Family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tĭššέ",
+      "headword_simple": "tishshe",
+      "grammar_refs": [
+        "tuššέ"
+      ],
+      "english": [
+        "lose one's way"
+      ],
+      "categories": [
+        "Movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tíšt(ı)˘",
+      "headword_simple": "tishti",
+      "pos": "n.",
+      "english": [
+        "shallow metal pan",
+        "basin"
+      ],
+      "verb_forms": {
+        "present": "tíšt(ı)˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "Household"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tíšt(ı)˘",
+      "headword_simple": "tishti",
+      "pos": "n.",
+      "english": [
+        "shallow metal pan",
+        "basin"
+      ],
+      "verb_forms": {
+        "present": "tíšt(ı)˘"
+      },
+      "categories": [
+        "Household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tíšt(ı)˘",
+      "headword_simple": "tishti",
+      "pos": "n.",
+      "english": [
+        "shallow metal pan",
+        "basin"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tınč(ı)˘",
+      "etymology": "[<طشت id.]",
+      "arabic_script": "طشت",
+      "categories": [
+        "Household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tıwέr˘",
+      "headword_simple": "tiwer",
+      "pos": "n.",
+      "english": [
+        "Tárgi",
+        "one of the Tawárıg",
+        "a distant tribe, members of which are met with in the desert west of Dóngola"
+      ],
+      "object_form": "-wέrk(ı)˘, -kı˘",
+      "plural_form": "-wέrı˘",
+      "etymology": "[تَوَارِق is regarded as a pl. objective tıwέrıg˘ §2406]",
+      "arabic_translation": "طوارق",
+      "arabic_script": "تَرْقِي",
+      "categories": [
+        "Ethnicity",
+        "Geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tíwrı˘",
+      "headword_simple": "tiwri",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2377"
+      ],
+      "english": [
+        "friend"
+      ],
+      "object_form": "-rıg˘",
+      "plural_form": "-rınč(ı)˘ (tıwrínč(ı)˘)",
+      "etymology": "[<*tín-wrı §§2349, 2634]",
+      "categories": [
+        "Relationships"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tıwrı-kıññ(ı)˘",
+      "headword_simple": "tiwri-kinni",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536–7"
+      ],
+      "english": [
+        "friendless"
+      ],
+      "categories": [
+        "Relationships"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tíwwɛ! < tírwɛ!",
+      "headword_simple": "tiwwe < tirwe",
+      "grammar_refs": [
+        "v. tír"
+      ],
+      "english": [
+        "give! (plural)"
+      ],
+      "categories": [
+        "Imperative"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "-tó˘ < -tŏt˘",
+      "headword_simple": "to < tot",
+      "grammar_refs": [
+        "v. tőd˘"
+      ],
+      "english": [
+        "child",
+        "etc."
+      ],
+      "categories": [
+        "Family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tő",
+      "headword_simple": "to",
+      "pos": "v.i.",
+      "english": [
+        "enter",
+        "pass in",
+        "come in",
+        "go in",
+        "set (of a heavenly body)"
+      ],
+      "verb_forms": {
+        "present": "âı-tőrı˘, ɛr-tőn˘, tőn˘, tő˘ or tőhori˘ (N. tőkori˘, tőhorı˘) used with -r˘ (-ro˘, etc.) ind. pres. âı-tőrı˘, ɛr-tőn˘ (tőn˘, tő˘); perf. âı-tőgorı˘ (N. tőkori˘, tőhorı˘). imperat. tó!, tőr˘u˘, tő˘c˘, pl. tőwɛ!, tőwέ! subj. past âı-tősı˘ (-su˘). part. pres. tő l˘ (one) that enters, entrant, entering, obj. tőlg(ı)˘, -gı˘; past tő rɛ l˘ (one) that entered, entrant, entering, obj. tő r έ l g ( ı ) ˘, -gı˘."
+      },
+      "categories": [
+        "Movement",
+        "Astronomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tő",
+      "headword_simple": "to",
+      "pos": "v.i.",
+      "english": [
+        "enter",
+        "pass in",
+        "come in",
+        "go in",
+        "set (heavenly body)"
+      ],
+      "verb_forms": {
+        "present": "âı-tőrı˘, ɛr-tőn˘, tőn˘, tő˘; perf. âı-tőgorı˘ (N. tőkori˘, tőhorı˘). imperat. tó!, tőr˘u˘, tő˘c˘, pl. tőwɛ!, tőwέ! subj. past âı-tősı˘ (-su˘). part. pres. től˘ (one) that enters, entrant, entering, obj. tőlg(ı)˘, -gı˘; past tőrɛl˘ (one) that entered, entrant, entering, obj. tőrélg(ı)˘, -gı˘."
+      },
+      "usage_examples": [
+        {
+          "nubian": "kár˘tőgő˘",
+          "english": "(s)he (it) (has) entered the house."
+        },
+        {
+          "nubian": "sandúgır˘tógon˘",
+          "english": "it went (has gone) into the box."
+        },
+        {
+          "nubian": "fɛǧírro˘tőgő˘",
+          "english": "(s)he (it) came (went) in at dawn (etc., s.v. fɛǧír˘)."
+        },
+        {
+          "nubian": "âı-tékkı˘tőr˘ɛgórı˘",
+          "english": "I told him (her) to come (go) in."
+        },
+        {
+          "nubian": "ékkɛnɛ˘tőróskő˘",
+          "english": "now (s)he (it) has entered."
+        },
+        {
+          "nubian": "kár˘tőróskoran˘",
+          "english": "they have entered the house."
+        },
+        {
+          "nubian": "X. tőróskorandé?",
+          "english": "have they entered?"
+        },
+        {
+          "nubian": "Y. tőgomun˘",
+          "english": "no (§§ 949, 5364)."
+        },
+        {
+          "nubian": "ámbɛs˘mădrăsăr˘séna˘tóskit˘ tőgon˘",
+          "english": "my brother has been three years at school, lit....entered the school three years (ago) (-t˘t- < -g˘t- §707; §4665)."
+        },
+        {
+          "nubian": "másıl˘tőmɛnıŋ˘kóttıt˘tá˘",
+          "english": "come before the sun sets (s.v. kóttıg˘)."
+        }
+      ],
+      "categories": [
+        "Movement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tőrar˘",
+      "headword_simple": "torar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200 ff., 2207",
+        "§§ 2256 ff., 2260"
+      ],
+      "english": [
+        "entrance",
+        "passing in",
+        "setting"
+      ],
+      "verb_forms": {
+        "present": "tőríd˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "Movement",
+        "Architecture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 217
+    },
+    {
+      "headword": "tőre˘",
+      "headword_simple": "tore",
+      "pos": "n.",
+      "english": [
+        "horizontal axle of wheel raising water in a water-wheel",
+        "cloth-beam or breast-beam in a loom"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "kólɛ",
+          "english": "water-wheel"
+        },
+        {
+          "nubian": "duhấn˘",
+          "english": "loom"
+        }
+      ],
+      "etymology": "[<tő enter + gerundial -r (§3556)]",
+      "categories": [
+        "Tools",
+        "Agriculture",
+        "Weaving"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 217
+    }
+  ]
+}

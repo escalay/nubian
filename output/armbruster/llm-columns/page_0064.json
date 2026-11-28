@@ -1,0 +1,937 @@
+{
+  "page_number": 64,
+  "total_entries": 37,
+  "entries": [
+    {
+      "headword": "dégar˘ / degíd˘",
+      "headword_simple": "degar / degid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2200ff.",
+        "§2256ff."
+      ],
+      "english": [
+        "covering one's loins",
+        "dressing",
+        "wearing",
+        "saddling",
+        "loading",
+        "burden",
+        "load"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "clothing",
+        "labor",
+        "transportation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dégir˘",
+      "headword_simple": "degir",
+      "pos": "n.",
+      "english": [
+        "saddle"
+      ],
+      "object_form": "dεgírk(ı)˘, -kī˘",
+      "plural_form": "dég(ı)rı˘",
+      "verb_forms": {
+        "present": "dεgírk(ı)˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "equipment",
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dégirn˘hizām˘",
+      "headword_simple": "degirnhizam",
+      "pos": "n.",
+      "grammar_refs": [
+        "§614"
+      ],
+      "english": [
+        "girth"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[Arabic حزام]",
+      "categories": [
+        "equipment",
+        "animals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dég-an",
+      "headword_simple": "deg-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890ff.",
+        "§559",
+        "§534"
+      ],
+      "english": [
+        "tell to cover",
+        "let cover"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "álıh˘hánud˘dégan˘",
+          "english": "let Ali saddle (load) the donkey."
+        }
+      ],
+      "categories": [
+        "commands"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dég-bū-",
+      "headword_simple": "deg-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§3931",
+        "§4696d"
+      ],
+      "english": [
+        "be in a state or condition of having one's loins covered",
+        "be dressed",
+        "be saddled",
+        "be laden"
+      ],
+      "verb_forms": {
+        "present": "déggū-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âı˘dégbūrī˘",
+          "english": "I am dressed (I have my clothes on)."
+        },
+        {
+          "nubian": "âı˘degbúmunun˘",
+          "english": "I am not dressed."
+        },
+        {
+          "nubian": "tεr˘kádεd˘dégbūn˘",
+          "english": "(a) (s)he is covered with the (a) cloth; (b) (s)he is wearing clothes."
+        },
+        {
+          "nubian": "hánu˘déggūn˘",
+          "english": "(a) the donkey is saddled; (b) the donkey is laden."
+        },
+        {
+          "nubian": "hán˘afέškεd˘dégbūn˘",
+          "english": "the donkey is laden with (the) baggage."
+        },
+        {
+          "nubian": "áfεš˘dégbūn˘",
+          "english": "the baggage is loaded."
+        },
+        {
+          "nubian": "áfεš˘hánuŋ˘kóččır˘dégbūn˘",
+          "english": "the baggage is loaded on the donkey."
+        },
+        {
+          "nubian": "ádámı˘dégbūran˘",
+          "english": "the men have (got) the (their) baggage loaded."
+        }
+      ],
+      "categories": [
+        "state",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dεg(ı)r-εg-ā́g-",
+      "headword_simple": "degr-eg-aag",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§4071ff."
+      ],
+      "english": [
+        "be about to cover one's loins",
+        "be about to saddle",
+        "be about to load"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "hánud˘dεg!rεgā́grī˘",
+          "english": "I am just going to saddle (load) the donkey."
+        }
+      ],
+      "categories": [
+        "intentionality"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dεg-ε-dól- / dεg(ı)r-ε-dól-",
+      "headword_simple": "deg-e-dol / degr-e-dol",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022",
+        "§4027"
+      ],
+      "english": [
+        "be about to cover one's loins"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "future"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dεg(ı)r-ε-ğū́-bū-",
+      "headword_simple": "degr-e-ghuu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to saddle or load"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "hánud˘dεg!rεğū́būn˘",
+          "english": "he is coming to saddle (load) the donkey."
+        },
+        {
+          "nubian": "afέškı˘dεgrεğū́būran˘",
+          "english": "they are coming to load the baggage."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dεg-ε-mā́- / dεg(ı)r-ε-mā́-",
+      "headword_simple": "deg-e-maa / degr-e-maa",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to cover one's loins",
+        "unable to saddle",
+        "unable to load"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "kámgı˘dεg!rεmā́goran˘",
+          "english": "they couldn't saddle (load) the camel."
+        }
+      ],
+      "categories": [
+        "ability"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dεg(ı)r-ε-nóg-",
+      "headword_simple": "degr-e-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4048ff."
+      ],
+      "english": [
+        "go to saddle or load"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dεg(ı)r-ε-nóg-bū-",
+      "headword_simple": "degr-e-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to saddle or load"
+      ],
+      "verb_forms": {
+        "present": "-nóggū-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "movement",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dεg(ı)r-ε-tā́-",
+      "headword_simple": "degr-e-taa",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4060ff.",
+        "§534"
+      ],
+      "english": [
+        "come to saddle or load"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "hánud˘dεg!rεtā́goran˘",
+          "english": "they came (have come) to saddle (load) the donkey."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dεged-ā́g-",
+      "headword_simple": "deged-aag",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the condition or situation of having covered one's loins",
+        "be dressed"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "áŋ˘kádεd˘dεgedā́grī˘",
+          "english": "I have got my clothes on."
+        },
+        {
+          "nubian": "âı˘degedā́grī˘",
+          "english": "I am dressed."
+        },
+        {
+          "nubian": "ár˘degedā́gmendu˘tókkon˘tā́men˘",
+          "english": "don't come when (if, while) we are not [clothed/dressed]."
+        }
+      ],
+      "categories": [
+        "state",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 64
+    },
+    {
+      "headword": "dēgɛd-āǧǧéllıgāǔ-",
+      "headword_simple": "deged-aggelligau",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§551",
+        "§5637"
+      ],
+      "english": [
+        "after putting (a garment) on be engaged in working",
+        "be at work wearing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tórbar˘tís˘sagírtıd˘degɛdāǧǧéllıgāǔkon",
+          "english": "the peasant was at work (habitually worked) in his shorts."
+        }
+      ],
+      "arabic_translation": "يعمل وهو يرتدي (ثياباً معينة)",
+      "categories": [
+        "verbs of work",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "dēgɛd-āššuglé-",
+      "headword_simple": "deged-assugle",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§5636"
+      ],
+      "english": [
+        "after putting (a garment) on be engaged in working",
+        "be at work wearing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tórbar˘sagírtıd˘degɛdāššogolén",
+          "english": "the peasant is at work (habitually works) in shorts."
+        }
+      ],
+      "arabic_translation": "يعمل وهو يرتدي ملابس العمل",
+      "categories": [
+        "verbs of work",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "degéb-bū-",
+      "headword_simple": "degeb-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3947-8"
+      ],
+      "english": [
+        "lie with loins covered",
+        "lie down in one's clothes"
+      ],
+      "verb_forms": {
+        "imperative": "degébbu!"
+      },
+      "arabic_translation": "يرقد بملابسه",
+      "categories": [
+        "state verbs",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "degéd-dā-",
+      "headword_simple": "deged-da",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§3992",
+        "§§3993-4"
+      ],
+      "english": [
+        "be going along covering one's loins",
+        "be going along with one's loins covered",
+        "be proceeding with a load"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "én˘tén˘kadénčid˘degéddān",
+          "english": "the woman is walking along wearing her (various) clothes."
+        },
+        {
+          "nubian": "kám˘umbúdkı˘degéddān",
+          "english": "the camel is proceeding with a (the) load of salt."
+        },
+        {
+          "nubian": "ógıǧ˘hánur˘káded˘degéddān",
+          "english": "the man is going along with a donkey laden with (the) cloth."
+        }
+      ],
+      "arabic_translation": "يسير وهو مرتدٍ ثيابه أو محملاً بشيء",
+      "categories": [
+        "motion",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "degɛǧ-ǧɛllıgāǧāǔ-",
+      "headword_simple": "degeg-gelligagau",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§5638"
+      ],
+      "english": [
+        "after putting (a garment) on be engaged in working",
+        "be at work wearing"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tórbarı˘tís˘sagírtıd˘degɛǧǧɛllıgāǧāǔran",
+          "english": "the peasants are working (habitually work) in their shorts."
+        }
+      ],
+      "arabic_translation": "يكون منشغلاً بالعمل مرتدياً ثياب العمل",
+      "categories": [
+        "verbs of work",
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "dég-kattı-",
+      "headword_simple": "deg-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be put round one's loins",
+        "be worn",
+        "be saddled",
+        "be laden",
+        "be loaded"
+      ],
+      "arabic_translation": "يكون عليه ثياب أو أحمال",
+      "categories": [
+        "passive verbs",
+        "clothing",
+        "transport"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "dég",
+      "headword_simple": "deg",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§546-547",
+        "§2776"
+      ],
+      "english": [
+        "irrigate",
+        "water"
+      ],
+      "verb_forms": {
+        "present": "âı˘dég(ı)ri, er˘dégın (-gīn, dégín-); perf. âı˘dégkori (dékko-).irri-gating, etc. obj. dēgílg(ı)n, -gin. part. past dégɛl (one) that irrigated, etc., irrigator, etc., irrigating, etc. obj. dēgílg(ı)n, -gin. márej˘jóm˘kémızm˘bádır˘dégran (-j˘j- < -g˘j- §566, -zm˘b- < -sn˘b- § 731) they water the millet every (lit. after) four days. dégar (-går; §§ 2200 ff.) and dēgíd (§§ 2256ff.) n. irrigation. dég-an (§§ 3890ff.) v.t. tell to irrigate, etc., let irrigate, etc. dég-bū- (déggū- § 546; § 3931 β ) v.i. stat. be in an irrigated (etc.) state or condition. árıd˘dēgbūn the land has been watered. dēg(ı)r-ɛg-āǧ- (§§ 4071 ff.) v.t. = dēgɛdól-."
+      },
+      "etymology": "[phonetic variant of dég cover specialized to mean cover with water §2776]",
+      "arabic_translation": "يسقي / يروي",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "dēgar",
+      "headword_simple": "degar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "irrigation"
+      ],
+      "arabic_translation": "رَيّ",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "dēgíd",
+      "headword_simple": "degid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "irrigation"
+      ],
+      "arabic_translation": "رَيّ",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "dég-an",
+      "headword_simple": "deg-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to irrigate",
+        "let irrigate"
+      ],
+      "arabic_translation": "يأمر بالري",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "dég-bū-",
+      "headword_simple": "deg-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "§3931β"
+      ],
+      "english": [
+        "be in an irrigated state",
+        "be watered"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árıd˘dēgbūn",
+          "english": "the land has been watered."
+        }
+      ],
+      "arabic_translation": "يكون مروياً",
+      "categories": [
+        "agriculture",
+        "state verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "dēg(ı)r-ɛg-āǧ-",
+      "headword_simple": "deg(i)r-eg-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4071ff."
+      ],
+      "english": [
+        "= dēgɛdól-"
+      ],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 64
+    },
+    {
+      "headword": "dēg-ɛ-dól-",
+      "headword_simple": "deg-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§1178",
+        "§4022"
+      ],
+      "english": [
+        "be about to irrigate"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dēg(ⁱ)r-ɛ-dól-",
+          "english": "be about to irrigate"
+        }
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 64
+    },
+    {
+      "headword": "dēg(ⁱ)r-ɛ-ǧú-bǔ-",
+      "headword_simple": "degr-e-gu-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to irrigate"
+      ],
+      "categories": [
+        "agriculture",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 64
+    },
+    {
+      "headword": "dēg-ɛ-má-",
+      "headword_simple": "deg-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to irrigate"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dēg(ⁱ)r-ɛ-má-",
+          "english": "become unable to irrigate"
+        }
+      ],
+      "categories": [
+        "agriculture",
+        "ability"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 64
+    },
+    {
+      "headword": "dēg(ⁱ)r-ɛ-nóg-",
+      "headword_simple": "degr-e-nog-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4048 ff."
+      ],
+      "english": [
+        "go to irrigate"
+      ],
+      "categories": [
+        "agriculture",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 64
+    },
+    {
+      "headword": "dēg(ⁱ)r-ɛ-nōg-bǔ-",
+      "headword_simple": "degr-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4058"
+      ],
+      "english": [
+        "be on one's way (going) to irrigate"
+      ],
+      "categories": [
+        "agriculture",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 64
+    },
+    {
+      "headword": "dēg(ⁱ)r-ɛ-tá-",
+      "headword_simple": "degr-e-ta-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§4060 ff."
+      ],
+      "english": [
+        "come to irrigate"
+      ],
+      "categories": [
+        "agriculture",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 64
+    },
+    {
+      "headword": "dēgɛd-ág-",
+      "headword_simple": "deged-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having irrigated"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mārod˘dēgɛdāgran",
+          "english": "they have watered the millet"
+        }
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 64
+    },
+    {
+      "headword": "dég-kattɩ-",
+      "headword_simple": "deg-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be irrigated"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘árid˘dékkattɩn, mán˘dékkáttɩmunuŋ",
+          "english": "this island is irrigated, that yonder is not (this land can be irrigated, that can't §5704)"
+        }
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 64
+    },
+    {
+      "headword": "dégge!",
+      "headword_simple": "degge!",
+      "pos": "imperat. pl.",
+      "english": [
+        "cover one's loins",
+        "irrigate"
+      ],
+      "categories": [
+        "clothing",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 64
+    },
+    {
+      "headword": "dékk(ɩ)",
+      "headword_simple": "dekki",
+      "pos": "v.i.",
+      "english": [
+        "hop"
+      ],
+      "verb_forms": {
+        "present": "āî˘dékkiriŋ"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 64
+    },
+    {
+      "headword": "demíre",
+      "headword_simple": "demire",
+      "pos": "n.",
+      "english": [
+        "high Nile",
+        "inundation",
+        "time of the inundation"
+      ],
+      "verb_forms": {
+        "present": "misór˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "demíre = misór˘",
+          "english": "time of the inundation"
+        }
+      ],
+      "etymology": "[< Eg. Ar. دميرة < Copt. ΤεΜΗρΕ id. W. Spiegelberg ZS, 4, 1, p. 61; AZN, s.v.]",
+      "arabic_translation": "دميرة",
+      "arabic_script": "دميرة",
+      "categories": [
+        "nature",
+        "Nile"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 64
+    },
+    {
+      "headword": "děn",
+      "headword_simple": "den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3584-92",
+        "5534"
+      ],
+      "english": [
+        "give (to the speaker)"
+      ],
+      "verb_forms": {
+        "present": "(t)εr˘děnín˘ (˘děnî˘, ˘děníŋ); fut. (t)εr˘biděníŋ (˘bud-, etc.); perf. (t)εr˘děŋkon˘ (˘děk-, ˘děἕk-, ˘děk-; -kōn˘, -kóŋ); imperat. děn! (dé!, dἕ!, dέ!); imperat. pl. děnwe! (dέwεl, dέἕwεl; dέwwe! (§ 720))"
+      },
+      "categories": [
+        "common verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 64
+    }
+  ]
+}

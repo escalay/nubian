@@ -56,29 +56,31 @@ nubian/
 │   ├── schemas/                       official schema, checksum-pinned
 │   ├── tests/                         unittest, the repo's only tests
 │   └── README.md                      the module's own guide; read it before touching dmlex/
-└── output/corpus/                     the only tracked output
-    ├── README.md                      what each file is for
-    ├── unified_corpus.json            14,140 source records (~26 MB)
-    ├── canonical_words.json           279 proposed cross-book matches
-    ├── source_conventions/            what each book's codes and signs mean
-    └── source_sampling_report.json    5 sample entries per source, for spot checks
+└── output/                            extraction output: JSON + OCR HTML tracked, page images local
+    ├── <book>/                        every stage per book (see the table below)
+    ├── app/                           flashcards, search index, dialect comparison, proverb sentences
+    ├── manifest.json, qa_report.json  merger manifest and QA report
+    └── corpus/                        the merged corpus
+        ├── README.md                  what each file is for
+        ├── unified_corpus.json        14,140 source records (~26 MB)
+        ├── canonical_words.json       279 proposed cross-book matches
+        ├── source_conventions/        what each book's codes and signs mean
+        └── source_sampling_report.json  5 sample entries per source, for spot checks
 ```
 
-## Local only (git-ignored)
+## Output per book
 
-| Path | Size | What |
-|---|---:|---|
-| `books/` | — | Source PDFs. Holds 4 books not yet extracted (see notes.md) |
-| `output/armbruster/` | 640 MB | screenshots, 615 column PNGs at 4x, OCR HTML, LLM column JSON, parsed pages |
-| `output/murray/` | 420 MB | screenshots, OCR HTML, parser versions v1–v7, LLM reads (plain, hybrid, canonical) |
-| `output/sambaj/` | 120 MB | screenshots, OCR HTML, raw / clean / v2 dictionary |
-| `output/app/` | 17 MB | flashcards, search index, dialect comparison, proverb sentences |
-| `output/proverbs/` | 1 MB | OCR HTML, `proverbs_parsed.json`, `proverbs_dmlex.json` |
-| `output/satzinger/` | 0.2 MB | OCR HTML, `satzinger_parsed.json` |
-| `output/manifest.json`, `output/qa_report.json` | — | merger manifest and QA report |
+| Path | Tracked (JSON + OCR HTML) | Local only (PNG) |
+|---|---|---|
+| `output/armbruster/` | OCR HTML per column, LLM column JSON, parsed pages | 205 page screenshots, 615 column crops at 4x (~640 MB) |
+| `output/murray/` | OCR HTML, parser versions v1–v7, LLM reads (plain, hybrid, canonical) | 189 page screenshots (~400 MB) |
+| `output/sambaj/` | OCR HTML, raw / clean / v2 dictionary | page screenshots (~117 MB) |
+| `output/proverbs/` | OCR HTML, `proverbs_parsed.json`, `proverbs_dmlex.json` | — |
+| `output/satzinger/` | OCR HTML, `satzinger_parsed.json` | — |
 
-There's no backup of the local folders. Losing them means paying for OCR and LLM runs again
-(see [pipelines.md](./pipelines.md)).
+The tracked part is about 60 MB. The page images and the book PDFs in `books/` stay local because
+they're copies of copyrighted books, and there's no backup of either. The images can be re-rendered
+from the PDFs.
 
 ## How DMLex fits
 

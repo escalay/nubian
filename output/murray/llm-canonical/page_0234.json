@@ -1,0 +1,660 @@
+{
+  "book_page_number": 186,
+  "letter_section": "W",
+  "entries": [
+    {
+      "headword": "wēr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wēr"
+        },
+        {
+          "dialect": "KD",
+          "form": "-wri"
+        },
+        {
+          "dialect": "M",
+          "form": "awwēr",
+          "plural": "uwēr"
+        }
+      ],
+      "english": [
+        "friend",
+        "partner"
+      ],
+      "variant_forms": [
+        "awwēr",
+        "iwwēr",
+        "tawwēr",
+        "āwri",
+        "íwri"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wehel",
+          "meaning": "friend"
+        },
+        {
+          "language": "Nilotic",
+          "form": "weiri",
+          "meaning": "brother"
+        }
+      ],
+      "arabic_translation": "صديق",
+      "arabic_script": "صديق",
+      "ipa": "/weːr/",
+      "simple_roman": "weer",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Tar ai-n wēr. = He is my friend."
+    },
+    {
+      "headword": "wer-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wer-ē"
+        }
+      ],
+      "english": [
+        "speech",
+        "news"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "warye",
+          "meaning": "story/news"
+        },
+        {
+          "language": "Hamitic",
+          "form": "waré",
+          "meaning": "news"
+        }
+      ],
+      "arabic_translation": "كلام",
+      "arabic_script": "كلام",
+      "ipa": "/weˈreː/",
+      "simple_roman": "were",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Wer-ē dōl-is. = The news is big (important)."
+    },
+    {
+      "headword": "weri-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "weri-d"
+        }
+      ],
+      "english": [
+        "vein",
+        "artery"
+      ],
+      "variant_forms": [
+        "wille"
+      ],
+      "arabic_translation": "وريد",
+      "arabic_script": "وريد",
+      "simple_roman": "werid",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "wille",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "werrit-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "werrit-ē"
+        }
+      ],
+      "english": [
+        "appoint"
+      ],
+      "arabic_translation": "يعيّن",
+      "arabic_script": "يعين",
+      "simple_roman": "werritee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "warith",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "wers",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wers"
+        },
+        {
+          "dialect": "KD",
+          "form": "wéris"
+        },
+        {
+          "dialect": "Dai",
+          "form": "war"
+        }
+      ],
+      "english": [
+        "desire",
+        "wish"
+      ],
+      "variant_forms": [
+        "wersi-bū"
+      ],
+      "arabic_translation": "رغبة",
+      "arabic_script": "رغبة",
+      "ipa": "/wers/",
+      "simple_roman": "wers",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ay dersi-k wers-ir. = I wish for a lesson."
+    },
+    {
+      "headword": "wěrwē(r)",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wěrwē(r)"
+        },
+        {
+          "dialect": "M",
+          "form": "wěrwē"
+        },
+        {
+          "dialect": "M",
+          "form": "wěwē"
+        }
+      ],
+      "english": [
+        "one",
+        "another"
+      ],
+      "arabic_translation": "واحد آخر",
+      "arabic_script": "واحد آخر",
+      "ipa": "/ˈwer.weː/",
+      "simple_roman": "werwee",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "wēr",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wěs",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wěs"
+        },
+        {
+          "dialect": "D",
+          "form": "wess"
+        }
+      ],
+      "english": [
+        "whisper"
+      ],
+      "arabic_translation": "همس",
+      "arabic_script": "همس",
+      "ipa": "/wes/",
+      "simple_roman": "wes",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wěs",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "wěs"
+        }
+      ],
+      "english": [
+        "barren ground"
+      ],
+      "arabic_translation": "أرض قاحلة",
+      "arabic_script": "أرض قاحلة",
+      "ipa": "/wes/",
+      "simple_roman": "wes",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wessa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wessa"
+        }
+      ],
+      "english": [
+        "order"
+      ],
+      "arabic_translation": "وصية",
+      "arabic_script": "وصية",
+      "simple_roman": "wessa",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "wěwē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "wěwē"
+        }
+      ],
+      "english": [
+        "speak",
+        "say"
+      ],
+      "arabic_translation": "يقول",
+      "arabic_script": "يقول",
+      "ipa": "/ˈwe.weː/",
+      "simple_roman": "wewee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "wě",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Wěwē-ri! = Speak!"
+    },
+    {
+      "headword": "wič",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wič"
+        }
+      ],
+      "english": [
+        "hem"
+      ],
+      "variant_forms": [
+        "wič-ōs"
+      ],
+      "arabic_translation": "حاشية",
+      "arabic_script": "حاشية الثوب",
+      "ipa": "/witʃ/",
+      "simple_roman": "wich",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wičči",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wičči"
+        },
+        {
+          "dialect": "D",
+          "form": "winč-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "winti"
+        }
+      ],
+      "english": [
+        "pus",
+        "matter"
+      ],
+      "arabic_translation": "قيح",
+      "arabic_script": "قيح",
+      "ipa": "/ˈwitʃːi/",
+      "simple_roman": "wichchi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "wint",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wičir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wičir"
+        }
+      ],
+      "english": [
+        "staff",
+        "rod"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "watri",
+          "meaning": "rope/cord"
+        },
+        {
+          "language": "Semitic",
+          "form": "bittir",
+          "meaning": "stick"
+        }
+      ],
+      "arabic_translation": "عصا",
+      "arabic_script": "عصا",
+      "ipa": "/ˈwi.tʃir/",
+      "simple_roman": "wichir",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wid",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "wid"
+        },
+        {
+          "dialect": "Dai",
+          "form": "wit"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "wēde"
+        }
+      ],
+      "english": [
+        "nine"
+      ],
+      "arabic_translation": "تسعة",
+      "arabic_script": "تسعة",
+      "ipa": "/wid/",
+      "simple_roman": "wid",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "wid",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wid"
+        },
+        {
+          "dialect": "M",
+          "form": "ud-ē"
+        },
+        {
+          "dialect": "KD",
+          "form": "wíďě"
+        }
+      ],
+      "english": [
+        "return",
+        "back",
+        "again"
+      ],
+      "variant_forms": [
+        "wíďe-gir",
+        "wíď-kir",
+        "widé-kir",
+        "wida-tor",
+        "wíde-tō"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "idē",
+          "meaning": "return"
+        }
+      ],
+      "arabic_translation": "يعود",
+      "arabic_script": "يرجع",
+      "ipa": "/wid/",
+      "simple_roman": "wid",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ay wid-ī. = I will return."
+    },
+    {
+      "headword": "wíddub",
+      "pos": "advb",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wíddub"
+        }
+      ],
+      "english": [
+        "yesterday evening"
+      ],
+      "arabic_translation": "مساء الأمس",
+      "arabic_script": "مساء الأمس",
+      "ipa": "/ˈwidːub/",
+      "simple_roman": "widdub",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "root": "wil-dib",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "widlǎ(g)",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "widlǎ(g)"
+        },
+        {
+          "dialect": "D",
+          "form": "widla-ṅ"
+        },
+        {
+          "dialect": "D",
+          "form": "udla-ṅ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "wudla-ṅ"
+        }
+      ],
+      "english": [
+        "hare"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "mantálye",
+          "meaning": "hare"
+        },
+        {
+          "language": "Hamitic",
+          "form": "bitla",
+          "meaning": "hare"
+        }
+      ],
+      "arabic_translation": "أرنب",
+      "arabic_script": "أرنب",
+      "ipa": "/ˈwid.la/",
+      "simple_roman": "widla(g)",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wig",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wig"
+        }
+      ],
+      "english": [
+        "cry",
+        "weep",
+        "roar"
+      ],
+      "arabic_translation": "يبكي",
+      "arabic_script": "يبكي",
+      "ipa": "/wig/",
+      "simple_roman": "wig",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Burū wig-r. = The girl is crying."
+    },
+    {
+      "headword": "wíggi-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "wíggi-d"
+        },
+        {
+          "dialect": "KD",
+          "form": "wíggit-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "wīrkǐ"
+        }
+      ],
+      "english": [
+        "worm",
+        "leech"
+      ],
+      "arabic_translation": "دودة",
+      "arabic_script": "دودة",
+      "ipa": "/ˈwigːid/",
+      "simple_roman": "wiggid",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "root": "wīrkǐ",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wíj-ič",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wíj-ič"
+        },
+        {
+          "dialect": "K",
+          "form": "wíj-ij"
+        }
+      ],
+      "english": [
+        "sing",
+        "twitter"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wijwij",
+          "meaning": "whimper"
+        }
+      ],
+      "arabic_translation": "يغني",
+      "arabic_script": "يغني",
+      "ipa": "/ˈwi.dʒitʃ/",
+      "simple_roman": "wij-ich",
+      "categories": [
+        "music",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 186. Includes kinship terms like 'friend' (wēr), nouns for 'vein' and 'hare' (widla), and verbs like 'cry' (wig) and 'sing' (wij-ich). Note the distinct Dairawi forms for numerals."
+}

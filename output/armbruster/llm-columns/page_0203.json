@@ -1,0 +1,1041 @@
+{
+  "page_number": 203,
+  "total_entries": 49,
+  "entries": [
+    {
+      "headword": "šibšibillε˘ (-la˘)",
+      "headword_simple": "shibshibille",
+      "pos": "n.",
+      "english": [
+        "vulture"
+      ],
+      "object_form": "-lεg˘, -lag˘",
+      "plural_form": "šibšibillénč(i)˘, -lán-",
+      "verb_forms": {
+        "participle": "šibíll-ε"
+      },
+      "usage_examples": [],
+      "categories": [
+        "Nature",
+        "Birds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šidár˘ (-dar˘, -der˘, šitár˘)",
+      "headword_simple": "shidar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696b",
+        "§§867, 2403"
+      ],
+      "english": [
+        "trees",
+        "collective singular"
+      ],
+      "object_form": "šidárk(i)˘, -dár-, -dér-, šitárk(i)˘-ki-",
+      "plural_form": "šidárı˘, -dar-, -der-, šitárı˘",
+      "etymology": "[< Sud. Ar. شجر trees §§ 867, 2403]",
+      "arabic_translation": "شجر",
+      "arabic_script": "شجر",
+      "categories": [
+        "Nature",
+        "Plants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šídda˘ (-då˘)",
+      "headword_simple": "shidda",
+      "pos": "n.",
+      "english": [
+        "energy",
+        "intensity",
+        "vehemence",
+        "violence",
+        "force",
+        "strength"
+      ],
+      "object_form": "-dag˘, -dåg˘",
+      "usage_examples": [
+        {
+          "nubian": "âî˘šíddak˘kómunun",
+          "english": "I have no energy."
+        }
+      ],
+      "etymology": "[< Ar. شِدَّة id]",
+      "arabic_translation": "شدة",
+      "arabic_script": "شدة",
+      "categories": [
+        "Abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šíddag-εd- (-dåg-; -εt˘, -έ˘)",
+      "headword_simple": "shiddaged",
+      "grammar_refs": [
+        "§96",
+        "§§5858-60"
+      ],
+      "english": [
+        "energy"
+      ],
+      "compounds": [
+        {
+          "form": "šíddagémmunun˘",
+          "meaning": "it is not by force (e.g. that it was done)"
+        }
+      ],
+      "categories": [
+        "Abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šíddagεb-bóđ (-dåg-; §§3745, 4165)",
+      "headword_simple": "shiddagebbodh",
+      "grammar_refs": [
+        "§§3745, 4165",
+        "§1923"
+      ],
+      "english": [
+        "run with energy",
+        "run hard"
+      ],
+      "verb_forms": {
+        "imperative": "šíddagεbbóđ!"
+      },
+      "categories": [
+        "Verbs",
+        "Motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šíddagεb-bóg (-dåg-; §§3745, 4167)",
+      "headword_simple": "shiddagebbog",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§§3745, 4167"
+      ],
+      "english": [
+        "pour with energy",
+        "pour hard"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "úru˘šiddågebbógın˘",
+          "english": "the rain is pouring heavily (it pours heavily with rain)"
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagéđ-dā- (-dåg-; §3988)",
+      "headword_simple": "shiddaged-daa",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3988",
+        "§519"
+      ],
+      "english": [
+        "be going along with energy"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bābúr˘šiddagéđdān˘",
+          "english": "the train (steamer) is travelling at a good rate."
+        },
+        {
+          "nubian": "bābúron˘šiddageddágogın˘ádan˘ dıgríb˘bawwirεgó˘ (§519) and N. bābúron˘šiddagεddåhokın˘ádan˘ dıgríb˘buawwirεkõ˘",
+          "english": "if the train (steamer) had been travelling hard it would have injured many people."
+        }
+      ],
+      "categories": [
+        "Verbs",
+        "Motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagεğ-ğóm (-dåg-; §§3745, 4165)",
+      "headword_simple": "shiddageggom",
+      "grammar_refs": [
+        "§§3745, 4165",
+        "§1923"
+      ],
+      "english": [
+        "strike with energy",
+        "hit hard"
+      ],
+      "verb_forms": {
+        "imperative": "šíddageğğóm!"
+      },
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagεğ-ğŭ-bŭ- (-dåg-; §4219)",
+      "headword_simple": "shiddageggu-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4219"
+      ],
+      "english": [
+        "be in a state of energetic coming",
+        "be coming vehemently"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagek-káll(i) (-dåg-; §§3745, 4165)",
+      "headword_simple": "shiddagekkalli",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3745, 4165"
+      ],
+      "english": [
+        "push with energy",
+        "push hard"
+      ],
+      "verb_forms": {
+        "imperative": "šíddagekkálli!"
+      },
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagen-nóg (-dåg-; §§3745, 4165)",
+      "headword_simple": "shiddagennog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3745, 4165"
+      ],
+      "english": [
+        "go with energy",
+        "go impetuously"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mándotōm˘bišiddagennógran˘",
+          "english": "rush away from there."
+        }
+      ],
+      "categories": [
+        "Verbs",
+        "Motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagen-nóg-bŭ- (-dåg-; -nógg- ... §4219)",
+      "headword_simple": "shiddagennog-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§4219"
+      ],
+      "english": [
+        "be in a state of energetic motion",
+        "be going hard"
+      ],
+      "categories": [
+        "Verbs",
+        "Motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagεd-óčč(i) (-dåg-; §§3745, 4165)",
+      "headword_simple": "shiddaged-occi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3745, 4165"
+      ],
+      "english": [
+        "drag with energy"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagεd-ošóšk(i) (-dåg-; §§3745)",
+      "headword_simple": "shiddaged-oshoshki",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3745"
+      ],
+      "english": [
+        "drag with energy"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagεt-tā́ (-dåg-; §§3745, 4167)",
+      "headword_simple": "shiddaget-taa",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3745, 4167"
+      ],
+      "english": [
+        "come with energy",
+        "come vehemently"
+      ],
+      "categories": [
+        "Verbs",
+        "Motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagεt-tólle (-dåg-; §§3745, 4165)",
+      "headword_simple": "shiddaget-tolle",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3745, 4165"
+      ],
+      "english": [
+        "pull with energy",
+        "pull hard"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagɛd-úndur",
+      "headword_simple": "šiddaged-undur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3745, 4167"
+      ],
+      "english": [
+        "insert with energy"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókkǒš˘šiddagɛdundúrmen˘",
+          "english": "don't put him (it, them) in by force."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šiddagɛd-úrr(ı)",
+      "headword_simple": "šiddaged-urri",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3745, 4167"
+      ],
+      "english": [
+        "press with energy",
+        "press hard",
+        "press tight"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šídda-kıññ(ı)˘",
+      "headword_simple": "šidda-kinni",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2536-7"
+      ],
+      "english": [
+        "devoid of vehemence",
+        "gentle",
+        "mild"
+      ],
+      "categories": [
+        "descriptors"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šíddakıññıg-ır",
+      "headword_simple": "šiddakinnig-ir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3703, 5708"
+      ],
+      "english": [
+        "cause or allow to be devoid of vehemence",
+        "render gentle",
+        "render mild"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šíg˘",
+      "headword_simple": "šig",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1372"
+      ],
+      "english": [
+        "side",
+        "part"
+      ],
+      "verb_forms": {
+        "present": "ā˘šókkırı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "én˘šígır˘tɛ́p˘",
+          "english": "keep to your side."
+        },
+        {
+          "nubian": "éš˘šíkken˘nók˘",
+          "english": "go to your side."
+        }
+      ],
+      "etymology": "[ < شِقّ Ar. id. § 1372]",
+      "categories": [
+        "location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šírag˘",
+      "headword_simple": "širag",
+      "pos": "n.",
+      "english": [
+        "bolt (of lock, etc.)"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[app. < شرك Ar.]",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šírɛ˘",
+      "headword_simple": "šire",
+      "pos": "n.",
+      "english": [
+        "tamarisk"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šıtár˘",
+      "headword_simple": "šitar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1016",
+        "§ 4696b"
+      ],
+      "english": [
+        "tree"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šítɛ˘",
+      "headword_simple": "šite",
+      "pos": "n.",
+      "english": [
+        "winter"
+      ],
+      "verb_forms": {
+        "present": "šít-an-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "šítankó˘",
+          "english": "it became (has become) winter."
+        },
+        {
+          "nubian": "šítambūn˘",
+          "english": "winter is coming (has come)."
+        }
+      ],
+      "etymology": "[ < شتاء Ar. id.]",
+      "categories": [
+        "time",
+        "seasons"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šoglé",
+      "headword_simple": "šogle",
+      "pos": "v.i.",
+      "english": [
+        "work",
+        "labour"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šóka˘",
+      "headword_simple": "šoka",
+      "pos": "n.",
+      "english": [
+        "fork"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šókan˘í˘",
+          "english": "handle of fork."
+        }
+      ],
+      "etymology": "[ < شوكة Ar. id.]",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šókk(ı)",
+      "headword_simple": "šokk(i)",
+      "pos": "v.t.",
+      "english": [
+        "pound",
+        "batter"
+      ],
+      "verb_forms": {
+        "present": "ā˘šókkırı˘ [ind. pres.] / -ıko-, -ıho- (N.) / šókkı! [imperat.]"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ğúrtɛš˘šókkıran˘",
+          "english": "they pound the pods of Acacia Arabica."
+        },
+        {
+          "nubian": "búngı˘šártıgɛf˘fúnduŋ˘tűr˘šókkıran˘",
+          "english": "they pound the coffee with a (the) piece of iron in the mortar."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 203
+    },
+    {
+      "headword": "šokkεd-ág-",
+      "headword_simple": "šokkεd-ag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having pounded"
+      ],
+      "verb_forms": {
+        "present": "šokkεd-ág-"
+      },
+      "categories": [
+        "physics",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šókkı-kattı-",
+      "headword_simple": "šokki-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be pounded"
+      ],
+      "verb_forms": {
+        "present": "šókkı-kattı-"
+      },
+      "usage_examples": [],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šokk-os-néñg-ır",
+      "headword_simple": "šokk-os-neñg-ır",
+      "pos": "v.t.",
+      "english": [
+        "soak after pounding"
+      ],
+      "verb_forms": {
+        "present": "šokk-os-néñg-ır"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ğúrtεš˘šokkosεssırnéñgıddan",
+          "english": "after pounding the pods of Acacia arabica they steep them in water."
+        }
+      ],
+      "categories": [
+        "cooking",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šólag",
+      "headword_simple": "šolag",
+      "pos": "n.",
+      "english": [
+        "cylindrical gold bead",
+        "bead combined with mutémma in woman’s necklace"
+      ],
+      "object_form": "šōlágk(ı)˘, -ákk(ı)˘, -ki˘",
+      "plural_form": "šólagı",
+      "etymology": "[ < Sudan Ar. شولق šólag id.]",
+      "arabic_translation": "šólag",
+      "arabic_script": "شولق",
+      "categories": [
+        "jewelry",
+        "adornment"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šólog",
+      "headword_simple": "šolog",
+      "pos": "v.t. and i.",
+      "english": [
+        "shake"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šónd(ı)",
+      "headword_simple": "šónd(i)",
+      "pos": "v.t.",
+      "english": [
+        "shake",
+        "shake up",
+        "shake out",
+        "shake clean",
+        "shake about",
+        "scatter",
+        "strew"
+      ],
+      "verb_forms": {
+        "present": "āı˘šóndırıּּּּּּּּ"
+      },
+      "usage_examples": [
+        {
+          "nubian": "nıbídkı˘šóndi",
+          "english": "shake out the mat."
+        },
+        {
+          "nubian": "íllεn˘núrεm˘bérro˘šóndıran",
+          "english": "they strew the (reaped heads of) wheat about the post in the threshing-floor."
+        }
+      ],
+      "categories": [
+        "motion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šóndar",
+      "headword_simple": "šondar",
+      "pos": "n.",
+      "english": [
+        "shaking"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šondíd",
+      "headword_simple": "šondid",
+      "pos": "n.",
+      "english": [
+        "shaking"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šónd-an",
+      "headword_simple": "šond-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to shake",
+        "let shake"
+      ],
+      "categories": [
+        "communication",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šóndı-bu-",
+      "headword_simple": "šondi-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a shaken state",
+        "be in a shaken condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "níbıd˘šóndıbūn",
+          "english": "the mat is (has been) shaken out."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šondεd-ág-",
+      "headword_simple": "šondεd-ag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having shaken"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "níbıš˘šondεdágran",
+          "english": "they have shaken out the mats."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šóndı-kattı-",
+      "headword_simple": "šondi-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be shaken"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šóro",
+      "headword_simple": "šoro",
+      "pos": "adj.",
+      "english": [
+        "light (not heavy)",
+        "nimble",
+        "agile"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "šāı˘šóro",
+          "english": "weak tea."
+        }
+      ],
+      "categories": [
+        "description",
+        "physics"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šórogıd",
+      "headword_simple": "šorogid",
+      "pos": "n.",
+      "english": [
+        "lightness"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šórokanε",
+      "headword_simple": "šorokanε",
+      "pos": "n.",
+      "english": [
+        "lightness"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šóro-tod˘",
+      "headword_simple": "šoro-tod",
+      "pos": "adj.",
+      "english": [
+        "unsatisfactorily light"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "description"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šór-an-",
+      "headword_simple": "šor-an-",
+      "pos": "v.i.",
+      "english": [
+        "become light",
+        "grow light",
+        "lose weight"
+      ],
+      "categories": [
+        "action",
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šóram-bū-",
+      "headword_simple": "šoram-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state or condition of growing light",
+        "having grown light"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šōranεd-āg-",
+      "headword_simple": "šōranεd-ag-",
+      "pos": "v.i.",
+      "english": [
+        "be in the condition of having grown light"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šórog-ır",
+      "headword_simple": "šorog-ır",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause to be light",
+        "allow to be light",
+        "lighten",
+        "alleviate"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tén˘ğízab˘bišórogıddan",
+          "english": "they will reduce his (her) punishment."
+        }
+      ],
+      "categories": [
+        "action",
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    },
+    {
+      "headword": "šōrogır-āu",
+      "headword_simple": "šōrogır-au",
+      "pos": "v.t.",
+      "english": [
+        "make lightly",
+        "keep light in making",
+        "make without allowing to be heavy"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 203
+    }
+  ]
+}

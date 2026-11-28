@@ -59,8 +59,8 @@ rather than repeating it.
 | `corpus/` | `merger.py`: books → unified corpus, canonical words, app datasets |
 | `pipeline-llm/` | TypeScript: funcai + Gemini vision extractors (Murray, Armbruster columns) |
 | `dmlex/` | DMLex export, readiness check, tests, pinned schema |
-| `output/<book>/` | Every pipeline stage per book (git-ignored) |
-| `output/corpus/` | The merged corpus (the only tracked output) |
+| `output/<book>/` | Every pipeline stage per book. JSON and OCR HTML tracked, page images local |
+| `output/corpus/` | The merged corpus |
 | `docs/` | This KB |
 
 ## State

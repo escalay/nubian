@@ -1,0 +1,1004 @@
+{
+  "page_number": 197,
+  "total_entries": 42,
+  "entries": [
+    {
+      "headword": "sokkε-sóg",
+      "headword_simple": "sokkε-sog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3747ε'"
+      ],
+      "english": [
+        "accompany after taking up",
+        "accompany with"
+      ],
+      "verb_forms": {
+        "present": "s.v. sóg"
+      },
+      "usage_examples": [
+        {
+          "nubian": "fānúskı˘sokkεsók",
+          "english": "accompany him (her, them § 5083) with a lantern."
+        },
+        {
+          "nubian": "éw˘wıččírkı˘sokkεsók",
+          "english": "take your stick and accompany him (her, them)."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sokkε-sogεn-nóg",
+      "headword_simple": "sokkε-sogen-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4179",
+        "§4179b"
+      ],
+      "english": [
+        "go accompanying after taking up",
+        "go accompanying with"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "fānúskı˘sokkεsogennók",
+          "english": "take the lantern and go with him (her, them)."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sokkεs-sogεn-nóg",
+      "headword_simple": "sokkεs-sogen-nog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4196a"
+      ],
+      "english": [
+        "go accompanying (a person) after taking up (an object)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wıččírkı˘sokkessogennók",
+          "english": "take a stick and go with him (her, them)."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sokkε-wídεgır",
+      "headword_simple": "sokkε-widegir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§4133a"
+      ],
+      "english": [
+        "cause to turn after taking up"
+      ],
+      "verb_forms": {
+        "present": "-wıdégır, -wudé- (N. -εkır, -ékır, -εhır, -éhır)"
+      },
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sólıb",
+      "headword_simple": "solib",
+      "pos": "n.",
+      "english": [
+        "Saleb, a village on the right bank of the Nile about 9 miles below Ed-Débbah"
+      ],
+      "object_form": "solíbk(ı), -ípk(ı), -ki",
+      "etymology": "[صلب > crosses]",
+      "arabic_translation": "صلب",
+      "arabic_script": "صلب",
+      "categories": [
+        "geographic"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sóll(1)",
+      "headword_simple": "soll",
+      "pos": "v.i.",
+      "english": [
+        "get suspended",
+        "hang",
+        "become pendent",
+        "hang down"
+      ],
+      "verb_forms": {
+        "present": "ā˘sóllırií (ind. pres.)/ā˘sóllıriʔ (ind. pres.) [Note: Image shows phonetic marks above final vowels.]/ind. pres. ā˘sóllıri͡ʔ / ind. perf. ā˘sóllıgori͡ʔ / imperat. sólli!/ā˘sóllıri͡ʔ / (N. -ıko-, -ıho-)."
+      },
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sóllı-bū-",
+      "headword_simple": "solli-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931α"
+      ],
+      "english": [
+        "be in a state or condition of suspension",
+        "be hanging"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "fānúskı˘ólgen˘sóllıbūn",
+          "english": "the lantern is still hanging up."
+        },
+        {
+          "nubian": "ǧówwır˘sóllıburan",
+          "english": "they are hanging on (etc.) the tree."
+        }
+      ],
+      "categories": [
+        "stat",
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sóllı-bū-an",
+      "headword_simple": "solli-bu-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3962-3"
+      ],
+      "english": [
+        "have, or let be, in a state of suspension"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "fānúskı˘dógor˘mugó",
+          "english": "leave the lantern aloft."
+        },
+        {
+          "nubian": "ā˘sóllıbandi",
+          "english": "I'll let it hang."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sóllıg-ır",
+      "headword_simple": "sollig-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3682"
+      ],
+      "english": [
+        "cause or allow to get suspended",
+        "suspend",
+        "hang",
+        "hang up"
+      ],
+      "verb_forms": {
+        "present": "ā˘sóllıgıddi, er˘sóllıgırın (-rī, -rí)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "fānúskı˘sollıgírkoran",
+          "english": "they (have) hung the lantern up."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sóllıgır-an",
+      "headword_simple": "solligir-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "§3904"
+      ],
+      "english": [
+        "tell to suspend",
+        "let suspend"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "álıf˘fānúskı˘sóllıgıran",
+          "english": "let ‘ali hang the lantern up."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sóllıgıred-áǧ-",
+      "headword_simple": "solligired-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having suspended"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sóllıgıros-šákk(1)",
+      "headword_simple": "solligiros-shakk",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§701",
+        "§§4180-4",
+        "§4185"
+      ],
+      "english": [
+        "shake after suspending"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íččım˘bēñgı˘sollıgıroššákkıran",
+          "english": "having suspended the skin of milk they shake it."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sóllı-kattı-",
+      "headword_simple": "solli-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4098"
+      ],
+      "english": [
+        "be suspended"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "fānús˘sollıkattıránnı˘móñkó",
+          "english": "the lantern couldn't (be suspended) [context implies inability for lantern to hang]"
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 197
+    },
+    {
+      "headword": "sór˘",
+      "headword_simple": "sor",
+      "pos": "n.",
+      "english": [
+        "Suri (on map), a village and district on the left bank of the Nile about 7 miles below Hándag"
+      ],
+      "verb_forms": {
+        "present": "sórro"
+      },
+      "usage_examples": [
+        {
+          "nubian": "sórro",
+          "english": "at (to) Sór"
+        },
+        {
+          "nubian": "sórró˘",
+          "english": "(s)he it is (they are) at Sór"
+        }
+      ],
+      "ipa": "/sɔːr/",
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sórtod",
+      "headword_simple": "sortod",
+      "pos": "n.",
+      "english": [
+        "Sortot (on map), a village and district on the left bank of the Nile, about 8 miles above Urdi"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘sórtodun˘",
+          "english": "this is Sórtod"
+        }
+      ],
+      "etymology": "[Little Sór]",
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sór-an-",
+      "headword_simple": "sor-an",
+      "pos": "v.i.",
+      "english": [
+        "go to Sór"
+      ],
+      "verb_forms": {
+        "present": "sór-an-"
+      },
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sóram-bū-",
+      "headword_simple": "soram-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a state of motion towards Sór"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sórambūri˘",
+          "english": "I am on my way to Sór"
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sōranεd-ág-",
+      "headword_simple": "soraned-ag",
+      "pos": "v.i.",
+      "english": [
+        "be in the situation of having gone to Sór"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sōran-nog(ı)r-εg-ág-",
+      "headword_simple": "soran-nogreg-ag",
+      "pos": "v.i.",
+      "english": [
+        "be in the situation of having gone to Sór"
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sōran-nog-ε-dól-",
+      "headword_simple": "soran-nog-e-dol",
+      "pos": "v.i.",
+      "english": [
+        "be about to go to Sór"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sōrannogεdólli˘",
+          "english": "I am just going to Sór"
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sōran-nog-ε-mắ-",
+      "headword_simple": "soran-nog-e-ma",
+      "pos": "v.i.",
+      "english": [
+        "become unable to go to Sór"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sōrannogεmắgori˘",
+          "english": "I couldn't have been able to go to Sór"
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sóriiñ",
+      "headword_simple": "soriin",
+      "pos": "n.",
+      "english": [
+        "nose"
+      ],
+      "verb_forms": {
+        "present": "sóriiñ"
+      },
+      "usage_examples": [
+        {
+          "nubian": "soríñ˘túr",
+          "english": "(inside) the nose"
+        }
+      ],
+      "arabic_translation": "أنف",
+      "ipa": "/ˈsoːriːɲ/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "soríñ-d(ı)˘",
+      "headword_simple": "sorin-d",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the nose",
+        "nasal"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sórod",
+      "headword_simple": "sorod",
+      "pos": "n.",
+      "english": [
+        "scrotum"
+      ],
+      "verb_forms": {
+        "present": "sórod"
+      },
+      "usage_examples": [],
+      "arabic_translation": "صفن / كيس الصفن",
+      "ipa": "/ˈsoːrod/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sorón-d(ı)˘",
+      "headword_simple": "soron-d",
+      "pos": "adj.",
+      "english": [
+        "scrotal"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sorőğ",
+      "headword_simple": "sorogh",
+      "pos": "n.",
+      "english": [
+        "Sorog (on map), a village on the left bank of the Nile, west of Bádın Island near Kérma"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sorőğır",
+          "english": "at (to) Sorog"
+        },
+        {
+          "nubian": "sorőğír˘",
+          "english": "(s)he it is (they are) at Sorog"
+        }
+      ],
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sőww(ı)",
+      "headword_simple": "soww",
+      "pos": "v.i.",
+      "english": [
+        "get dry",
+        "dry",
+        "dry up"
+      ],
+      "verb_forms": {
+        "present": "aı˘sőwwıri˘ or sőwwin˘ (3rd pers.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ín˘árıd˘sútte˘sőwwin˘",
+          "english": "this soil dries quickly"
+        },
+        {
+          "nubian": "éssı˘bısőwwin˘",
+          "english": "the water will dry up"
+        },
+        {
+          "nubian": "éssı˘sowwóskó˘",
+          "english": "the water has dried up"
+        },
+        {
+          "nubian": "ter˘sőwwu^gın˘úndur˘",
+          "english": "when it gets dry put it in"
+        },
+        {
+          "nubian": "áñ˘kóñ˘sőwwin˘",
+          "english": "I am ashamed, lit. my face dries"
+        }
+      ],
+      "arabic_translation": "جف / يبس",
+      "ipa": "/sɔʊ/",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sőwwar",
+      "headword_simple": "sowwar",
+      "pos": "n.",
+      "english": [
+        "drying",
+        "desiccation"
+      ],
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 197
+    },
+    {
+      "headword": "sǒww-an",
+      "headword_simple": "sowwan",
+      "pos": "v.t.",
+      "english": [
+        "let get dry"
+      ],
+      "verb_forms": {
+        "present": "sǒwwan"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ín˘kádes˘sǒwwan",
+          "english": "let this cloth (etc., s.v. káde) dry"
+        },
+        {
+          "nubian": "ín˘kadénčis˘sǒwwiwan",
+          "english": "let these cloths (etc.) dry"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒwwεd",
+      "headword_simple": "sowwed",
+      "pos": "adj.",
+      "english": [
+        "dry",
+        "avaricious",
+        "stingy"
+      ],
+      "object_form": "sǒwwédk(ı)˘, -étk(ı)˘, -étt(ı)˘",
+      "plural_form": "sǒwwεdı",
+      "verb_forms": {
+        "present": "-wod˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "úluk˘sǒwwεdun",
+          "english": "the leaf is (leaves are) dry (withered, dead)"
+        },
+        {
+          "nubian": "hartūm˘háwa˘sǒwwódun",
+          "english": "the climate of Khartoum is dry"
+        },
+        {
+          "nubian": "ter˘sǒwwεd˘én˘úndur",
+          "english": "when it's dry put it in"
+        }
+      ],
+      "ipa": "/soːwwɛd/",
+      "categories": [
+        "descriptors",
+        "personality"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒwwεd-an-",
+      "headword_simple": "sowwed-an",
+      "pos": "v.i.",
+      "english": [
+        "get dry"
+      ],
+      "verb_forms": {
+        "present": "sǒwwεdan-"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒwwεdam-bū-",
+      "headword_simple": "sowwedam-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a drying (up) or dried (up) state or condition"
+      ],
+      "verb_forms": {
+        "present": "sǒwwεdam-bū-"
+      },
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒwwédk-ır",
+      "headword_simple": "sowwedk-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to be dry",
+        "render dry",
+        "dry",
+        "dry up"
+      ],
+      "verb_forms": {
+        "present": "-étkır, -éttır"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āî˘sǒwwédkıddi",
+          "english": "I am causing it to dry"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒwwédkır-an",
+      "headword_simple": "sowwedkir-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to or cause or allow to dry"
+      ],
+      "verb_forms": {
+        "present": "-étkı-, -éttı-"
+      },
+      "categories": [
+        "actions_speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒwwı-bū-",
+      "headword_simple": "sowwi-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a dry state or condition"
+      ],
+      "verb_forms": {
+        "present": "-wūbū-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kál˘fıkkεs˘sǒwwıbūl",
+          "english": "bread that has been dried by means of fire (e.g. the toast that Europeans cause to be made)"
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒww-ídd(ı)",
+      "headword_simple": "soww-iddi",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to get dry",
+        "render dry",
+        "dry",
+        "dry up"
+      ],
+      "verb_forms": {
+        "present": "āî˘sǒwwíddıri",
+        "perfect": "āî˘sǒwwíddıgori"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āî˘sǒwwíddıri",
+          "english": "I am drying (it)"
+        },
+        {
+          "nubian": "sǒwwúddırıá?",
+          "english": "shall I dry it?"
+        },
+        {
+          "nubian": "énn-Is˘sowwíddi",
+          "english": "dry your hand(s)"
+        },
+        {
+          "nubian": "ár˘kálgı˘furúndo˘sowwíddıru˘ sáfarn˘illår",
+          "english": "we dry bread in the oven for a journey"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒwwídd-an",
+      "headword_simple": "sowwidd-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to or let, cause or allow to get dry"
+      ],
+      "verb_forms": {
+        "present": "-wúd-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tékk˘íŋ˘kádes˘sowwíddan",
+          "english": "let him (her, it) dry this cloth"
+        },
+        {
+          "nubian": "tékk˘íŋ˘kadénčis˘sowwíddırıran",
+          "english": "let him (her, it) dry these (various) cloths"
+        }
+      ],
+      "categories": [
+        "actions_speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒwwuddós-dεn",
+      "headword_simple": "sowwuddos-den",
+      "pos": "v.t.",
+      "english": [
+        "give (to the speaker) after drying",
+        "dry for (the speaker)"
+      ],
+      "verb_forms": {
+        "present": "-wud-; -óddεn"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íu˘toddém˘mér˘ígır˘sǒwwuddód-dεn",
+          "english": "cut a little bread and when you have toasted it give it to me (and toast it for me)"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒwwiddós-tır",
+      "headword_simple": "sowwiddos-tir",
+      "pos": "v.t.",
+      "english": [
+        "give (to other than the speaker) after drying",
+        "dry for (other than the speaker)"
+      ],
+      "verb_forms": {
+        "present": "-wud-; -óttır"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒwwıg-ır",
+      "headword_simple": "sowwig-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to be dry",
+        "render dry",
+        "dry",
+        "dry up"
+      ],
+      "verb_forms": {
+        "present": "-wug-"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "sǒwwıgır-an",
+      "headword_simple": "sowwigir-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to or cause or allow to dry"
+      ],
+      "verb_forms": {
+        "present": "-wug-"
+      },
+      "categories": [
+        "actions_speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    },
+    {
+      "headword": "-ssŏd",
+      "headword_simple": "-ssod",
+      "pos": "n.",
+      "english": [
+        "sister's child",
+        "nephew",
+        "niece"
+      ],
+      "verb_forms": {
+        "present": "*-stŏd < *-sstŏd < *-ess-tŏd"
+      },
+      "usage_examples": [
+        {
+          "nubian": "-essın˘tŏd",
+          "english": "sister's child (nephew/niece)"
+        }
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 197
+    }
+  ]
+}

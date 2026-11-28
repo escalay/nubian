@@ -1,0 +1,551 @@
+{
+  "book_page_number": 34,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "dessi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "dessi"
+        },
+        {
+          "dialect": "KD",
+          "form": "desse"
+        },
+        {
+          "dialect": "Dai",
+          "form": "té"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tessē"
+        }
+      ],
+      "english": [
+        "green",
+        "blue",
+        "raw",
+        "unripe",
+        "uncooked",
+        "greens",
+        "vegetables"
+      ],
+      "variant_forms": [
+        "dess-an",
+        "déssě-kir",
+        "děssíy-ar"
+      ],
+      "usage_examples": [
+        "dess-an: grow green",
+        "déssě-kir: dye green",
+        "děssíy-ar: very green"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dad",
+          "meaning": "fresh grass"
+        }
+      ],
+      "arabic_translation": "akhḍar / khām",
+      "arabic_script": "أخضر / خام",
+      "ipa": "/ˈdes.si/",
+      "simple_roman": "dessi",
+      "categories": [
+        "color",
+        "food",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Dessi kiir-re. = Dye it green."
+    },
+    {
+      "headword": "deša",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "deša"
+        }
+      ],
+      "english": [
+        "miser"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ğaší’",
+          "meaning": "greedy"
+        }
+      ],
+      "arabic_translation": "bakheel",
+      "arabic_script": "بخيِل",
+      "ipa": "/ˈde.ʃa/",
+      "simple_roman": "desha",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Ir deša-re. = You are a miser."
+    },
+    {
+      "headword": "dešě-bū",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dešě-bū"
+        },
+        {
+          "dialect": "K",
+          "form": "dehšě-bū"
+        }
+      ],
+      "english": [
+        "be bewildered"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "dahiš",
+          "meaning": "bewildered"
+        }
+      ],
+      "arabic_translation": "andahasha",
+      "arabic_script": "اندهش",
+      "ipa": "/de.ʃɛˈbuː/",
+      "simple_roman": "deshe-buu",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Dešě-bū-re. = I am bewildered."
+    },
+    {
+      "headword": "dešša",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "dešša"
+        }
+      ],
+      "english": [
+        "midwife"
+      ],
+      "arabic_translation": "qābila",
+      "arabic_script": "قابلة",
+      "ipa": "/ˈdeʃ.ʃa/",
+      "simple_roman": "dessha",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Dešša tōd-ka tēg-re. = The midwife took the boy."
+    },
+    {
+      "headword": "dět",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "dět"
+        },
+        {
+          "dialect": "KM",
+          "form": "děd"
+        }
+      ],
+      "english": [
+        "pick up",
+        "gather",
+        "collect",
+        "firewood"
+      ],
+      "variant_forms": [
+        "dět-id",
+        "dět-ed",
+        "děta-kab",
+        "dět-ē"
+      ],
+      "usage_examples": [
+        "dět-id: remove",
+        "dět-ed: snatch away",
+        "děta-kab: graze",
+        "dět-ē: firewood"
+      ],
+      "arabic_translation": "jama‘a",
+      "arabic_script": "جمع",
+      "ipa": "/det/",
+      "simple_roman": "det",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ōsi dětín-gōn jū. = Walk carefully!"
+    },
+    {
+      "headword": "děu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "děu"
+        },
+        {
+          "dialect": "M",
+          "form": "dei"
+        }
+      ],
+      "english": [
+        "oven",
+        "griddle for cooking"
+      ],
+      "usage_examples": [
+        "děu-gi goi-el: a potter",
+        "děu-ga gońi: a potter"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dub",
+          "meaning": "cook (Somali)"
+        },
+        {
+          "language": "Nilotic",
+          "form": "deb",
+          "meaning": "cook (Dinka)"
+        }
+      ],
+      "arabic_translation": "furn",
+      "arabic_script": "فرن",
+      "ipa": "/dɛu/",
+      "simple_roman": "deu",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Děu-gi goi-el an-i. = He is a potter."
+    },
+    {
+      "headword": "deyir-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "deyir-ē"
+        }
+      ],
+      "english": [
+        "transform",
+        "turn one thing into another"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "dayir",
+          "meaning": "turn round"
+        }
+      ],
+      "arabic_translation": "ḥawwala / ghayyara",
+      "arabic_script": "حوّل / غيّر",
+      "ipa": "/de.jirˈeː/",
+      "simple_roman": "deyir-ee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Deyir-ē-re. = I transformed it."
+    },
+    {
+      "headword": "-di",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "-di"
+        }
+      ],
+      "english": [
+        "possessive suffix"
+      ],
+      "arabic_translation": "yā’ al-mulkiyya",
+      "arabic_script": "ياء الملكية",
+      "ipa": "/di/",
+      "simple_roman": "di",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "di",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "di"
+        }
+      ],
+      "english": [
+        "stand up"
+      ],
+      "arabic_translation": "waqafa",
+      "arabic_script": "وقف",
+      "ipa": "/di/",
+      "simple_roman": "di",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "-dī",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "-dī"
+        },
+        {
+          "dialect": "M",
+          "form": "-dē"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-di"
+        }
+      ],
+      "english": [
+        "instrumental suffix"
+      ],
+      "usage_examples": [
+        "kuse-dī: key",
+        "bare-dī: winnowing fan",
+        "agse-dī: whetstone"
+      ],
+      "arabic_translation": "lāḥiqat al-’āla",
+      "arabic_script": "لاحقة الآلة",
+      "ipa": "/diː/",
+      "simple_roman": "dii",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "di",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "di"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲇⲓ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ṭi"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ti"
+        }
+      ],
+      "english": [
+        "die",
+        "be extinguished",
+        "death"
+      ],
+      "usage_examples": [
+        "dī-ar: death",
+        "dī-el: dead",
+        "di-atti: murderer"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dū",
+          "meaning": "die"
+        },
+        {
+          "language": "Nilotic",
+          "form": "tua",
+          "meaning": "die (Masai)"
+        }
+      ],
+      "arabic_translation": "māta",
+      "arabic_script": "مات",
+      "ipa": "/di/",
+      "simple_roman": "di",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "In aman dí-ar. = This water is dead."
+    },
+    {
+      "headword": "dib",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dib"
+        },
+        {
+          "dialect": "M",
+          "form": "diffi"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲇⲓⲃⲃⲓ"
+        }
+      ],
+      "english": [
+        "village",
+        "fortified village",
+        "fortress",
+        "high mounds of ruins"
+      ],
+      "usage_examples": [
+        "diffi M.: Dirr (ruins)"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "daber",
+          "meaning": "fortress"
+        },
+        {
+          "language": "Hamitic",
+          "form": "daber",
+          "meaning": "fortress (Saho)"
+        }
+      ],
+      "arabic_translation": "qarya / ḥiṣn",
+      "arabic_script": "قرية / حصن",
+      "ipa": "/dib/",
+      "simple_roman": "dib",
+      "categories": [
+        "place",
+        "military"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Dib K-ir. = Aswan."
+    },
+    {
+      "headword": "dib",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dib"
+        },
+        {
+          "dialect": "K",
+          "form": "dobbo"
+        }
+      ],
+      "english": [
+        "bad",
+        "wicked"
+      ],
+      "arabic_translation": "sayyi’",
+      "arabic_script": "سيء",
+      "ipa": "/dib/",
+      "simple_roman": "dib",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dib",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dib"
+        },
+        {
+          "dialect": "K",
+          "form": "tūr"
+        }
+      ],
+      "english": [
+        "evening",
+        "night"
+      ],
+      "usage_examples": [
+        "díbi-r: evening",
+        "dippa: by night"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dib",
+          "meaning": "sunset (Bedauye)"
+        }
+      ],
+      "arabic_translation": "masā’ / layl",
+      "arabic_script": "مساء / ليل",
+      "ipa": "/dib/",
+      "simple_roman": "dib",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Dib-ga tēga-re. = I stood by night."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 34. Note the dialect variation in 'dessi' (green) and the multiple lemmas for 'dib' (village, bad, evening). IPA is estimated based on Murray's system."
+}

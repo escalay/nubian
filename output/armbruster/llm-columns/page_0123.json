@@ -1,0 +1,833 @@
+{
+  "page_number": 123,
+  "total_entries": 35,
+  "entries": [
+    {
+      "headword": "íddo-",
+      "headword_simple": "iddo",
+      "pos": "v.t.",
+      "english": [
+        "ask",
+        "request"
+      ],
+      "verb_forms": {
+        "present": "ai˘íddiri, er˘íddin- (etc.); fut. ai˘bíddiri (etc.); perf. ai˘túrg˘iddiríddi (N. -iko-, -iho-); imperat. íddi˘; subj. past ai˘íddisi (su˘)."
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "íddo-",
+      "headword_simple": "iddo",
+      "pos": "pron.",
+      "english": [
+        "on you (pl.)",
+        "to you (pl.)"
+      ],
+      "verb_forms": {
+        "present": "ai˘íddiri"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ai˘ólgon˘nóŋŋeŋŋon˘ékkı˘bído",
+          "english": "before I go I shall ask you (sc. whether I may)"
+        },
+        {
+          "nubian": "ai˘u˘human-kánd˘éssıg˘íddir˘é",
+          "english": "I shall go to that house to ask for water"
+        }
+      ],
+      "categories": [
+        "pronouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "íddar-",
+      "headword_simple": "iddar",
+      "pos": "n.",
+      "english": [
+        "asking",
+        "question",
+        "request"
+      ],
+      "verb_forms": {
+        "present": "-dár"
+      },
+      "usage_examples": [
+        {
+          "nubian": "iddíd",
+          "english": "asking, question, request."
+        }
+      ],
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "ídd-an",
+      "headword_simple": "idd-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to ask"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tékk˘íddan˘",
+          "english": "let him (her) ask him (her)"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "iddır-ε-ğú-bū-",
+      "headword_simple": "iddir-e-gu-bu-",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on the way (coming) to ask"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "iddır-ε-nóg",
+          "english": "go to ask"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "iddır-ε-nóg-bū-",
+      "headword_simple": "iddir-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on one's way (going) to ask"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "iddır-ε-tá",
+      "headword_simple": "iddir-e-ta",
+      "pos": "v.t.",
+      "english": [
+        "come to ask"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "íddi-katti-",
+      "headword_simple": "iddi-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be asking"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "ídiw˘",
+      "headword_simple": "idiw",
+      "pos": "card. num.",
+      "english": [
+        "eight"
+      ],
+      "verb_forms": {
+        "present": "íd(i)wun˘ (-wūn, -wú)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tér˘íd(i)wun˘",
+          "english": "it's eight"
+        },
+        {
+          "nubian": "íd(i)wín˘ (-wín, -wí)",
+          "english": "they're eight"
+        },
+        {
+          "nubian": "gírıš˘ídiw˘dabóskó˘",
+          "english": "eight piastres disappeared"
+        },
+        {
+          "nubian": "sā˘íd(i)wun˘",
+          "english": "it's eight o'clock"
+        }
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "idíwn-d(i)˘",
+      "headword_simple": "idiwn-d(i)",
+      "pos": "adj.",
+      "english": [
+        "appertaining to eight",
+        "of eight",
+        "eight's"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘súfri˘idíwndin˘",
+          "english": "this table is for (a party of) eight"
+        }
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "ıd(i)wín-d(i)˘",
+      "headword_simple": "id(i)win-d(i)",
+      "pos": "adj.",
+      "english": [
+        "appertaining to eight"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "ıd(i)w-ínt(i)˘",
+      "headword_simple": "id(i)w-int(i)",
+      "pos": "num.",
+      "english": [
+        "eighth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "ıd(i)wintínd(i)˘",
+      "headword_simple": "id(i)wintind(i)",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the eighth"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "íd(i)wire˘",
+      "headword_simple": "id(i)wire",
+      "pos": "n.",
+      "english": [
+        "an eighth",
+        "eighth part"
+      ],
+      "verb_forms": {
+        "present": "obj. -rεg˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "pi. -rεnč(í)˘",
+          "english": "eighth parts"
+        }
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "ıdíw-kıri˘",
+      "headword_simple": "idiw-kıri",
+      "pos": "adj.",
+      "english": [
+        "about eight"
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "ıdıwngár˘",
+      "headword_simple": "idiwngar",
+      "pos": "adj.",
+      "english": [
+        "the whole eight",
+        "all eight"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ter˘ıdıwngárk˘ettágoran˘",
+          "english": "they brought the whole eight"
+        },
+        {
+          "nubian": "kám˘ıdıwngárkı˘ğānárkoran˘",
+          "english": "they (have) bought all eight camels"
+        }
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "ıdíw-an-",
+      "headword_simple": "idiw-an-",
+      "pos": "v.i.",
+      "english": [
+        "become eight"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "ıdíwam-bū-",
+      "headword_simple": "idiwam-bu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in the state or condition of becoming eight"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "ıdíwg-ır",
+      "headword_simple": "idiwg-ir",
+      "pos": "v.t.",
+      "english": [
+        "make into eight"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 123
+    },
+    {
+      "headword": "ıdıwgır-bág",
+      "headword_simple": "idiwgir-bag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "divide into eight"
+      ],
+      "verb_forms": {
+        "imperative": "ıdıwgırbák!"
+      },
+      "categories": [
+        "Numbers",
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 123
+    },
+    {
+      "headword": "idrís˘",
+      "headword_simple": "idris",
+      "pos": "n.",
+      "english": [
+        "Idrīs, a man's name"
+      ],
+      "verb_forms": {
+        "present": "â˘idríssirı˘"
+      },
+      "usage_examples": [],
+      "etymology": "[< إدريس]",
+      "categories": [
+        "People",
+        "Proper Names"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 123
+    },
+    {
+      "headword": "ıgíd˘",
+      "headword_simple": "igid",
+      "grammar_refs": [
+        "s.v. Íg tell, etc."
+      ],
+      "english": [
+        "tale"
+      ],
+      "categories": [
+        "Literature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 123
+    },
+    {
+      "headword": "ıgídd(ı)",
+      "headword_simple": "igiddi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3723"
+      ],
+      "english": [
+        "water",
+        "give drink to"
+      ],
+      "verb_forms": {
+        "present": "â˘ıgíddırı˘"
+      },
+      "categories": [
+        "Agriculture",
+        "Verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 123
+    },
+    {
+      "headword": "ıgíddı-bū-",
+      "headword_simple": "igiddi-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931 β"
+      ],
+      "english": [
+        "be watered",
+        "state or condition of having been watered"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tínč˘ıgíddıbūran˘",
+          "english": "the cows (cattle típ) are (have been) watered."
+        }
+      ],
+      "categories": [
+        "Agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 123
+    },
+    {
+      "headword": "ıgıddır-ε-ğú-bū-",
+      "headword_simple": "igiddir-e-gu-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§4069"
+      ],
+      "english": [
+        "be on one's way (coming) to water"
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 123
+    },
+    {
+      "headword": "ıgıddır-ε-nóg-bū-",
+      "headword_simple": "igiddir-e-nog-bu",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§546",
+        "§4053"
+      ],
+      "english": [
+        "be on one's way (going) to water"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tíg˘ıgíddırenóggūn˘",
+          "english": "(s)he is on his (her) way to water the cow."
+        },
+        {
+          "nubian": "kámlıg˘ıgíddırı́ddenóggūran˘",
+          "english": "they are on their way to water the camels."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 123
+    },
+    {
+      "headword": "ıgıddı́ng-ır",
+      "headword_simple": "igidding-ir",
+      "pos": "v.i. caus.",
+      "grammar_refs": [
+        "§3686"
+      ],
+      "english": [
+        "cause or allow to water"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tíg˘ıgıddı́ngíddi˘",
+          "english": "I'll have the cow watered."
+        },
+        {
+          "nubian": "tékkı˘káčč˘ıgıddı́ngíddan˘",
+          "english": "they caused (let) him water the horse."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 123
+    },
+    {
+      "headword": "ıgrígı˘",
+      "headword_simple": "igrigi",
+      "pos": "adj. and n.",
+      "english": [
+        "Greek"
+      ],
+      "verb_forms": {
+        "present": "â˘ıgrígırı˘"
+      },
+      "usage_examples": [],
+      "etymology": "[< Sud. Ar. إِقْرِيقي ıgrígī id. < Greek]",
+      "categories": [
+        "Nationality",
+        "Language"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 123
+    },
+    {
+      "headword": "ığáza˘",
+      "headword_simple": "igaza",
+      "pos": "n.",
+      "english": [
+        "leave of absence"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ığázag˘árkon˘",
+          "english": "he (has) got leave of absence."
+        },
+        {
+          "nubian": "ığázar˘nókkó˘",
+          "english": "he went on leave."
+        }
+      ],
+      "etymology": "[< Ar. إجازة]",
+      "categories": [
+        "Work"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 123
+    },
+    {
+      "headword": "ılátte˘",
+      "headword_simple": "ilatte",
+      "pos": "n.",
+      "english": [
+        "Letti, a district on the right bank of the Nile, from Ambukól to opposite Bág, below Old Dóngola"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 123
+    },
+    {
+      "headword": "ilbe˘",
+      "headword_simple": "ilbe",
+      "pos": "n.",
+      "english": [
+        "small receptacle",
+        "small box",
+        "tin"
+      ],
+      "object_form": "-bεg˘",
+      "plural_form": "-bεnč(i)˘",
+      "etymology": "[ < علبة id.]",
+      "arabic_translation": "علبة",
+      "arabic_script": "عِلْبَة",
+      "categories": [
+        "containers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 123
+    },
+    {
+      "headword": "ílla˘",
+      "headword_simple": "illa",
+      "pos": "prep., conj.",
+      "grammar_refs": [
+        "§4282",
+        "§4483"
+      ],
+      "english": [
+        "less",
+        "minus",
+        "except",
+        "except that"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ídiw˘ílla˘rúbu˘",
+          "english": "7 3/4; a quarter to eight"
+        },
+        {
+          "nubian": "âi˘dúngı˘málleg˘élkor˘ílla˘rijál˘tóskıg˘elkómunun",
+          "english": "I have found all the money except three dollars that I did not find."
+        }
+      ],
+      "etymology": "[ < إلّا id.]",
+      "arabic_translation": "إلا",
+      "arabic_script": "إِلَّا",
+      "categories": [
+        "grammar",
+        "math"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 123
+    },
+    {
+      "headword": "íllàr˘",
+      "headword_simple": "illar",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§1327",
+        "§4287",
+        "§4377",
+        "§5902",
+        "§§5858-60"
+      ],
+      "english": [
+        "for",
+        "intended for",
+        "for the purpose of",
+        "for the sake of",
+        "on account of",
+        "because of"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğawáb˘dáná˘bústan˘íllar?",
+          "english": "is there a letter for the post?"
+        },
+        {
+          "nubian": "ín˘hébırn˘íllàr, ín˘hébırn˘íllàrmunun",
+          "english": "this (that) is for ink, this (that) is not for ink."
+        },
+        {
+          "nubian": "máll˘énn˘íllàr",
+          "english": "it is all for you."
+        },
+        {
+          "nubian": "ín˘énn˘íllàró?",
+          "english": "is this for you?"
+        },
+        {
+          "nubian": "ín˘ánn˘íllàrmunun",
+          "english": "this is not for me (us)."
+        },
+        {
+          "nubian": "tím˘báññıd˘ánn˘íllàr˘dúllon",
+          "english": "their language is difficult for me (us)."
+        },
+        {
+          "nubian": "âi˘énn˘íller˘nógburi",
+          "english": "I am going on your account (...for your sake)."
+        }
+      ],
+      "etymology": "[ < آل relationship + -r in]",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 123
+    },
+    {
+      "headword": "íllàr˘",
+      "headword_simple": "illar",
+      "pos": "conj.",
+      "grammar_refs": [
+        "§1327",
+        "§4287",
+        "§4378",
+        "6210-13",
+        "§2943",
+        "2953"
+      ],
+      "english": [
+        "in order that",
+        "because"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âi˘geddimérın˘íllar˘bódri",
+          "english": "I run that I may get ahead."
+        },
+        {
+          "nubian": "âi˘geddimésın˘íllàr˘bótkori",
+          "english": "I ran in order that I might get ahead."
+        },
+        {
+          "nubian": "wílgı˘kobíttı˘kópkoran˘âi˘tírgı˘nálmendın˘íllàr",
+          "english": "yesterday they closed the door in order that I should not see them."
+        },
+        {
+          "nubian": "súttε˘nóg˘ér˘ğómkattımenınn˘íllàr",
+          "english": "go quickly that you may not be beaten."
+        },
+        {
+          "nubian": "serēgírúskur, túrug˘árkımenınn˘íllàr",
+          "english": "set it well, so that the wind should not throw it down."
+        },
+        {
+          "nubian": "bálkoran˘dígírmendann˘íllàr",
+          "english": "they take care lest they fall."
+        },
+        {
+          "nubian": "âi˘bóssun˘íllar˘geddimégori",
+          "english": "because I ran I (have) got ahead."
+        },
+        {
+          "nubian": "er˘eskığábemunun˘ğúgr˘énn˘íllàr",
+          "english": "you can't touch it because it is (too) hot."
+        },
+        {
+          "nubian": "íččıg˘erı˘íšínsınn˘íllar˘ékkı˘šekkirén",
+          "english": "(s)he thanks you for sending the milk."
+        },
+        {
+          "nubian": "sándıgoran˘ar˘tuššḗsun˘íller",
+          "english": "they were alarmed at our getting lost."
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 123
+    },
+    {
+      "headword": "ílle˘",
+      "headword_simple": "ille",
+      "pos": "n.",
+      "grammar_refs": [
+        "RSN, §80",
+        "GNT"
+      ],
+      "english": [
+        "wheat"
+      ],
+      "object_form": "-lεg˘",
+      "etymology": "[RSN, §80; cp. ON. ειλ̅λε id. GNT, s.v.]",
+      "arabic_translation": "قمح",
+      "categories": [
+        "plants",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 123
+    }
+  ]
+}

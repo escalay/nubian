@@ -1,0 +1,551 @@
+{
+  "book_page_number": 93,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "katāy",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "katāy"
+        }
+      ],
+      "english": [
+        "a toothsome fish"
+      ],
+      "cognates": [],
+      "arabic_translation": "samak ladhidh",
+      "arabic_script": "سمك لذيذ",
+      "ipa": "/kaˈtaːj/",
+      "simple_roman": "kataay",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "katāy gē-ri kal-ir. = I eat a toothsome fish."
+    },
+    {
+      "headword": "katar-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "katar-ē"
+        },
+        {
+          "dialect": "KDM",
+          "form": "káttarē"
+        }
+      ],
+      "english": [
+        "wall"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ḳęṭěr",
+          "meaning": "Amharic"
+        },
+        {
+          "language": "Semitic",
+          "form": "ḳeṣer",
+          "meaning": "Ge'ez"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gidar",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "jidār",
+      "arabic_script": "جدار",
+      "ipa": "/ka.taˈreː/",
+      "simple_roman": "kataree",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "root": "katar",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "katar-ē nōg-ir bisse-re. = The wall is in the house."
+    },
+    {
+      "headword": "kāte",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kāte"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ketě-twānū"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ke-to"
+        }
+      ],
+      "english": [
+        "fore-arm"
+      ],
+      "cognates": [],
+      "arabic_translation": "sā'id",
+      "arabic_script": "ساعد",
+      "ipa": "/ˈkaː.te/",
+      "simple_roman": "kaate",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kāte-n ay-ir. = On my fore-arm."
+    },
+    {
+      "headword": "kate-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kate-r"
+        }
+      ],
+      "english": [
+        "morning"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kasa-i",
+          "meaning": "in the morning (Barea)"
+        }
+      ],
+      "arabic_translation": "ṣabāḥ",
+      "arabic_script": "صباح",
+      "ipa": "/ka.ter/",
+      "simple_roman": "kater",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kate-r tū-lo yer-ri. = Come in the morning."
+    },
+    {
+      "headword": "kati",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kati"
+        },
+        {
+          "dialect": "KDM",
+          "form": "katti"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kote"
+        }
+      ],
+      "english": [
+        "young male animal",
+        "calf",
+        "lamb",
+        "kid",
+        "goal"
+      ],
+      "variant_forms": [
+        "katti-n tōd",
+        "kote-ndo"
+      ],
+      "cognates": [],
+      "arabic_translation": "‘ajl aw ḥamal",
+      "arabic_script": "عجل أو حمل",
+      "ipa": "/ka.ti/",
+      "simple_roman": "kati",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "katti-n tōd dā-re. = It is a young male calf."
+    },
+    {
+      "headword": "kato",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kato"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "katū"
+        }
+      ],
+      "english": [
+        "field"
+      ],
+      "usage_examples": [
+        "kato-n ob-ur on the field path."
+      ],
+      "cognates": [],
+      "arabic_translation": "ḥaql",
+      "arabic_script": "حقل",
+      "ipa": "/ka.to/",
+      "simple_roman": "kato",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kato-ir búru-re. = There is a girl in the field."
+    },
+    {
+      "headword": "katt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "katt"
+        },
+        {
+          "dialect": "KD",
+          "form": "kant"
+        },
+        {
+          "dialect": "DM",
+          "form": "kand"
+        }
+      ],
+      "english": [
+        "wrap up",
+        "envelop"
+      ],
+      "cognates": [],
+      "arabic_translation": "yughallif",
+      "arabic_script": "يغلف",
+      "ipa": "/kat/",
+      "simple_roman": "katt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kand-ir. = He wraps up."
+    },
+    {
+      "headword": "katt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "katt"
+        }
+      ],
+      "english": [
+        "get",
+        "obtain"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "katt",
+          "meaning": "fetch (Zaghawa)"
+        }
+      ],
+      "arabic_translation": "yaḥṣul ‘ala",
+      "arabic_script": "يحصل على",
+      "ipa": "/kat/",
+      "simple_roman": "katt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ēn gā-gi katt-ir. = I get this thing."
+    },
+    {
+      "headword": "katt",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "katt"
+        }
+      ],
+      "english": [
+        "miss"
+      ],
+      "usage_examples": [
+        "wabūr-ki katt miss the steamer (Ar. wabūr.—French vapeur).",
+        "kūlu tōd-irtōn kátt-ōssum the stone missed the boy."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥaṭa'",
+          "meaning": "mistake/miss"
+        }
+      ],
+      "arabic_translation": "faqad",
+      "arabic_script": "فقد",
+      "ipa": "/kat/",
+      "simple_roman": "katt",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "wabūr-ki katt-i. = I missed the steamer."
+    },
+    {
+      "headword": "-kátti",
+      "pos": "suffix",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-kátti"
+        },
+        {
+          "dialect": "KDM",
+          "form": "-kánti"
+        }
+      ],
+      "english": [
+        "agential suffix"
+      ],
+      "variant_forms": [
+        "kal-kátti",
+        "jāl-kátti"
+      ],
+      "cognates": [],
+      "arabic_translation": "lāḥiqat al-fā‘il",
+      "arabic_script": "لاحقة الفاعل",
+      "ipa": "/ˈkat.ti/",
+      "simple_roman": "-katti",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kāu",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kāu"
+        },
+        {
+          "dialect": "M",
+          "form": "kauwe"
+        },
+        {
+          "dialect": "K",
+          "form": "kow"
+        }
+      ],
+      "english": [
+        "be uncovered",
+        "appear manifest",
+        "shine"
+      ],
+      "variant_forms": [
+        "káw-ir"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ḥawi",
+          "meaning": "Somali"
+        },
+        {
+          "language": "Old Nubian",
+          "form": "כָּו",
+          "meaning": "naked"
+        }
+      ],
+      "arabic_translation": "yashruq",
+      "arabic_script": "يشرق",
+      "ipa": "/ˈkaːu/",
+      "simple_roman": "kaau",
+      "categories": [
+        "action",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kāu-ir. = It shines."
+    },
+    {
+      "headword": "kau",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kau"
+        },
+        {
+          "dialect": "M",
+          "form": "kaur"
+        },
+        {
+          "dialect": "K",
+          "form": "káre-n kaur"
+        }
+      ],
+      "english": [
+        "backwater",
+        "bay of the Nile",
+        "place where driftwood collects"
+      ],
+      "cognates": [],
+      "arabic_translation": "khalīj fi al-nil",
+      "arabic_script": "خليج في النيل",
+      "ipa": "/kau/",
+      "simple_roman": "kau",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kaukau",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kaukau"
+        }
+      ],
+      "english": [
+        "shy",
+        "cowardly",
+        "shyness"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "kahkah",
+          "meaning": "cry out in fear"
+        }
+      ],
+      "arabic_translation": "khajūl",
+      "arabic_script": "خجول",
+      "ipa": "/ˈkau.kau/",
+      "simple_roman": "kaukau",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "is_archaic": false,
+      "example_sentence": "ēn tōd kaukau-re. = This boy is shy."
+    },
+    {
+      "headword": "kaw",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kaw"
+        }
+      ],
+      "english": [
+        "gather up in the hands"
+      ],
+      "cognates": [],
+      "arabic_translation": "yajma‘ bi-yadayhi",
+      "arabic_script": "يجمع بيديه",
+      "ipa": "/kaw/",
+      "simple_roman": "kaw",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ésked-gi kaw! = Gather up the dust!"
+    },
+    {
+      "headword": "kawaya",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kawaya"
+        }
+      ],
+      "english": [
+        "small clay dish"
+      ],
+      "cognates": [],
+      "arabic_translation": "ṣaḥn ṭīnī ṣaghīr",
+      "arabic_script": "صحن طيني صغير",
+      "ipa": "/kaˈwa.ja/",
+      "simple_roman": "kawaya",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kawite",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kawite"
+        }
+      ],
+      "english": [
+        "straightway",
+        "immediately"
+      ],
+      "variant_forms": [
+        "kabīte"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "kauwi",
+          "meaning": "quickly (Buduma)"
+        }
+      ],
+      "arabic_translation": "fawran",
+      "arabic_script": "فوراً",
+      "ipa": "/kaˈwi.te/",
+      "simple_roman": "kawite",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kawite yer-ri! = Come immediately!"
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 93. Note on 'katt': This page lists four distinct semantic uses of 'katt' (wrap, obtain, passive suffix, miss), which have been separated into individual entries. Dialect labels such as Dai. (Dairawi) and Kdr. (Kordofan) indicate regionalisms from the Nuba Mountains."
+}

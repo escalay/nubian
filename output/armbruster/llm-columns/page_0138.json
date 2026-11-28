@@ -1,0 +1,934 @@
+{
+  "page_number": 138,
+  "total_entries": 40,
+  "entries": [
+    {
+      "headword": "kɛččiné-",
+      "headword_simple": "keccine-",
+      "pos": "v.t.",
+      "english": [
+        "dislike",
+        "refuse"
+      ],
+      "verb_forms": {
+        "present": "kɛččinéri˘, kɛččinén"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ai˘tín˘kálg˘u˘kɛččinéri˘",
+          "english": "I dislike their food."
+        },
+        {
+          "nubian": "ter˘ín˘irískı˘u˘kɛččinén",
+          "english": "(s)he (it) dislikes this smell."
+        },
+        {
+          "nubian": "nográngı˘u˘kɛččinégori˘",
+          "english": "I (have) refused to go."
+        },
+        {
+          "nubian": "ter˘āígı˘defērangı˘u˘kɛččinégon",
+          "english": "(s)he (has) refused to pay me."
+        }
+      ],
+      "categories": [
+        "perception",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kɛččinérar˘ / kɛččinéríd˘",
+      "headword_simple": "keccinerar / keccinerid",
+      "pos": "n.",
+      "english": [
+        "hating",
+        "refusing"
+      ],
+      "verb_forms": {
+        "participle": "kɛččinérar˘, kɛččinéríd˘"
+      },
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kɛččiné-bū-",
+      "headword_simple": "keccine-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a hated state or condition"
+      ],
+      "verb_forms": {
+        "present": "kɛččiné-bū-"
+      },
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kɛččiněred-ág-",
+      "headword_simple": "keccinered-ag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having refused"
+      ],
+      "verb_forms": {
+        "present": "kɛččiněred-ág-"
+      },
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kɛččiné-katti-",
+      "headword_simple": "keccine-katti",
+      "pos": "v.p.",
+      "english": [
+        "be hated"
+      ],
+      "categories": [
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "-kɛd-",
+      "headword_simple": "-ked-",
+      "pos": "s.v.",
+      "english": [
+        "objective suffix"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "RN §359; -kɛt˘, -kɛ",
+          "english": "variants of objective suffix plus -ɛd"
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kḗf˘",
+      "headword_simple": "keef",
+      "pos": "n.",
+      "english": [
+        "liking",
+        "fancy"
+      ],
+      "object_form": "kḗfk(ı)˘, -kı˘",
+      "verb_forms": {
+        "present": "éŋ˘kḗfír˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éŋ˘kḗfun˘",
+          "english": "as you like (lit. it is as you like)"
+        }
+      ],
+      "etymology": "[< كَيْف id.]",
+      "ipa": "/keːf/",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kɛfḗ",
+      "headword_simple": "kefe",
+      "pos": "v.i.",
+      "english": [
+        "suffice",
+        "be enough"
+      ],
+      "verb_forms": {
+        "present": "ai˘kɛféri˘, er˘kɛfén˘ (-fê˘, -fè˘, -fè˘) / ai˘kɛfégori˘ (N. -ḗko-, -ḗho-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kɛfén, ai˘ténnɛ˘dólmunun˘",
+          "english": "it's enough, I don't want any more."
+        },
+        {
+          "nubian": "kɛfḗ!",
+          "english": "enough of you!, stop! (imperative)"
+        },
+        {
+          "nubian": "kɛféwé!",
+          "english": "enough of you (pl.)!, stop! (imperative plural)"
+        }
+      ],
+      "etymology": "[< part of a stem of كَفَى id. + -ḗ §3632]",
+      "arabic_translation": "كفى",
+      "categories": [
+        "quantity"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kɛférar˘ / kɛféríd˘",
+      "headword_simple": "keferar / keferid",
+      "pos": "n.",
+      "english": [
+        "sufficing"
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kɛfég-ir",
+      "headword_simple": "kefeg-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause to suffice",
+        "allow to suffice"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kɛffád˘",
+      "headword_simple": "keffad",
+      "pos": "n.",
+      "english": [
+        "upper arm"
+      ],
+      "plural_form": "-ádı˘",
+      "usage_examples": [
+        {
+          "nubian": "kɛffám˘budúrt(ı)˘",
+          "english": "shoulder-joint(s)"
+        }
+      ],
+      "etymology": "[cp. كَفَّة palm §2397]",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "-keɡid˘",
+      "headword_simple": "-kegid",
+      "pos": "s.v. -ēn",
+      "english": [
+        "mother"
+      ],
+      "categories": [
+        "kinship"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kɛkkɛbɛrrúd˘",
+      "headword_simple": "kekkeberrud",
+      "pos": "n.",
+      "english": [
+        "A Nile fish that inflates itself",
+        "Tetrodon fahaka"
+      ],
+      "object_form": "-údk(ı)˘, -útk(ı)˘, -útt(ı)˘",
+      "plural_form": "-údɩ˘",
+      "categories": [
+        "fauna",
+        "fish"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kḗl˘",
+      "headword_simple": "keel",
+      "pos": "n.",
+      "english": [
+        "end",
+        "extremity",
+        "tip",
+        "edge",
+        "border",
+        "boundary",
+        "frontier"
+      ],
+      "plural_form": "kḗlı˘",
+      "usage_examples": [
+        {
+          "nubian": "sárbeŋ˘kḗl˘",
+          "english": "finger-tip(s), tip of toe (tips of toes)."
+        },
+        {
+          "nubian": "belén˘kḗl˘",
+          "english": "the boundary (-ries) of the district."
+        },
+        {
+          "nubian": "kóleŋ˘kḗl˘",
+          "english": "boundary (-ries) of estate irrigated by water-wheel."
+        }
+      ],
+      "etymology": "[cp. ON. κεⲗ id. ZNG s.v., RSN, §129]",
+      "categories": [
+        "location",
+        "geography"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 138
+    },
+    {
+      "headword": "kḗla˘",
+      "headword_simple": "kela",
+      "pos": "n.",
+      "english": [
+        "measure (vessel of standard capacity)",
+        "1/12 ardebb (érdeb), i.e. 16.5 litres = 3.63 gallons = 0.454 bushel"
+      ],
+      "object_form": "-lag˘",
+      "plural_form": "-lanč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "márek˘kḗlaged˘ā́sran˘ and márek˘kḗlaged˘abbɩrḗran˘",
+          "english": "they ascertain the amount of millet with a measure."
+        },
+        {
+          "nubian": "erdébɩr˘kḗla˘dɩmɩndówwɩ˘dā́bun˘",
+          "english": "in an ardebb there are twelve kela."
+        },
+        {
+          "nubian": "íun˘kḗla˘",
+          "english": "the (a) measure(ful) of grain (about 28 lb.)"
+        },
+        {
+          "nubian": "béntɩŋ˘kḗla˘",
+          "english": "the (a) measure of dates"
+        },
+        {
+          "nubian": "kḗlar˘málw˘ídɩw˘dā́bun˘",
+          "english": "there are eight malwa in a kela."
+        },
+        {
+          "nubian": "kḗla˘wḗr˘rátul˘arrídíwkırɩn˘",
+          "english": "a kela is something like 28 lb."
+        },
+        {
+          "nubian": "káǧ˘dórr˘íun˘kḗlak˘kálkó˘",
+          "english": "the horse ate (has eaten) a kela of corn in a (the) week."
+        }
+      ],
+      "etymology": "[ < كَيْلَة id.]",
+      "arabic_translation": "كيلة",
+      "arabic_script": "كَيْلَة",
+      "categories": [
+        "measurements"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 138
+    },
+    {
+      "headword": "kəllɩfḗ",
+      "headword_simple": "kəllife",
+      "pos": "v.t.",
+      "english": [
+        "charge (command)",
+        "cost"
+      ],
+      "arabic_translation": "تكلف",
+      "categories": [
+        "economics",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 138
+    },
+    {
+      "headword": "kēlā́n˘",
+      "headword_simple": "kelan",
+      "pos": "n.",
+      "grammar_refs": [
+        "§956a"
+      ],
+      "english": [
+        "lock"
+      ],
+      "object_form": "-úŋg(ı)˘, -gi˘",
+      "plural_form": "-únı˘",
+      "etymology": "[ < كَيْلُون id.]",
+      "arabic_translation": "كالون",
+      "arabic_script": "كَيْلُون",
+      "categories": [
+        "household",
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 138
+    },
+    {
+      "headword": "kémɩs˘",
+      "headword_simple": "kemis",
+      "pos": "card. num.",
+      "grammar_refs": [
+        "§§2699, 2707"
+      ],
+      "english": [
+        "four"
+      ],
+      "object_form": "kɛmísk(ı)˘, kém(ı)sk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "kémɩz˘dā́n˘",
+          "english": "there are four."
+        },
+        {
+          "nubian": "tér˘kém(ı)sun˘",
+          "english": "it's (they're) four."
+        },
+        {
+          "nubian": "kémɩs˘nókkon",
+          "english": "the four of them went (have gone)."
+        },
+        {
+          "nubian": "ógɩč˘kémɩs˘kúpk˘óččɩn˘",
+          "english": "four men tow the boat."
+        },
+        {
+          "nubian": "sā́˘kém(ı)sun˘",
+          "english": "it's four o'clock."
+        },
+        {
+          "nubian": "sā́˘kém(ı)sɩr˘",
+          "english": "at four o'clock."
+        },
+        {
+          "nubian": "sā́˘kémɩz˘bókkon˘",
+          "english": "till 4 o'clock."
+        }
+      ],
+      "etymology": "[RSN, § 119; cp. ON. кемсо id. GNT s.v.]",
+      "arabic_translation": "أربعة",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 138
+    },
+    {
+      "headword": "kɛmísn-d(ı)˘",
+      "headword_simple": "kemisnd(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2737a"
+      ],
+      "english": [
+        "appertaining to four",
+        "of four",
+        "four's"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 138
+    },
+    {
+      "headword": "kɛmsín-d(ı)˘",
+      "headword_simple": "kemsind(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2737b"
+      ],
+      "english": [
+        "appertaining to four",
+        "of four",
+        "four's"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 138
+    },
+    {
+      "headword": "kɛms-ínt(ı)˘",
+      "headword_simple": "kemsinti",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2740"
+      ],
+      "english": [
+        "fourth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 138
+    },
+    {
+      "headword": "kɛmsıntínd(ı)˘",
+      "headword_simple": "kemsintindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2743"
+      ],
+      "english": [
+        "appertaining to the fourth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 138
+    },
+    {
+      "headword": "kɛmɩŋgā́r˘",
+      "headword_simple": "keminggar",
+      "pos": "num.",
+      "grammar_refs": [
+        "§§2758, 5261-8"
+      ],
+      "english": [
+        "the whole four",
+        "all four"
+      ],
+      "object_form": "-ā́rk(ı)˘, -ki˘",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 138
+    },
+    {
+      "headword": "kémisıre˘",
+      "headword_simple": "kemisıre",
+      "pos": "n.",
+      "english": [
+        "1/4",
+        "fourth part"
+      ],
+      "object_form": "kémsıreg˘",
+      "plural_form": "-renč(ı)˘",
+      "verb_forms": {
+        "present": "kémıse˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kémsıred˘dén˘",
+          "english": "give me a quarter."
+        },
+        {
+          "nubian": "sá˘kémsırem˘bádkı˘tá˘",
+          "english": "come in a quarter of an hour's time."
+        }
+      ],
+      "categories": [
+        "fractions",
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kemís-kírı",
+      "headword_simple": "kemis-kiri",
+      "pos": "num. adj.",
+      "grammar_refs": [
+        "§1532",
+        "§2736"
+      ],
+      "english": [
+        "about four"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kém(ı)s-an-",
+      "headword_simple": "kem(ı)san-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2760"
+      ],
+      "english": [
+        "become four"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kém(ı)sam-bŭ-",
+      "headword_simple": "kem(ı)sam-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§2761"
+      ],
+      "english": [
+        "be in a state or condition of becoming four"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kemisk-ır",
+      "headword_simple": "kemisk-ır",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§2759"
+      ],
+      "english": [
+        "make into four"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kemiskır-árbır",
+      "headword_simple": "kemiskır-arbır",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4141"
+      ],
+      "english": [
+        "fold in four"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kemiskır-bág",
+      "headword_simple": "kemiskır-bag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "divide into four"
+      ],
+      "verb_forms": {
+        "imperative": "kemiskırbák!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kemiskır-bagítte",
+      "headword_simple": "kemiskır-bagitte",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "divide into four"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğínek˘kemiskırbagíttegori˘",
+          "english": "I (have) divided the pound into four."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kendımér˘",
+      "headword_simple": "kendımer",
+      "pos": "n.",
+      "english": [
+        "Kandamir (on map), ruins and a village on Tángas Island"
+      ],
+      "object_form": "-mérk(ı)˘, -kí˘",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kéred˘, -ɛt˘",
+      "headword_simple": "kered",
+      "pos": "n.",
+      "english": [
+        "Kerat (on map), a village on the left bank of the Nile"
+      ],
+      "object_form": "kerédk(ı)˘, -étk(ı)˘, -kí˘",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kéreñ˘",
+      "headword_simple": "kereñ",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2509"
+      ],
+      "english": [
+        "curved",
+        "bent",
+        "crooked",
+        "oblique",
+        "slanting"
+      ],
+      "object_form": "keréñg(ı)˘, -gí˘",
+      "plural_form": "kéreñı˘",
+      "usage_examples": [
+        {
+          "nubian": "íw˘wíččir˘kéreñun˘",
+          "english": "this stick is crooked."
+        },
+        {
+          "nubian": "dábbar˘másıl˘kéreñun˘",
+          "english": "at Ed-Debbah the sun is slanting (i.e. its apparent course from east to west is obliquely inclined to that of the Nile)."
+        }
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kérker",
+      "headword_simple": "kerker",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2851",
+        "§129",
+        "§200"
+      ],
+      "english": [
+        "oscillate",
+        "vibrate",
+        "shake",
+        "rock",
+        "quiver",
+        "tremble"
+      ],
+      "verb_forms": {
+        "present": "aī˘kerkérrı˘, er˘kérkerın˘ (-rĩ, -írı́); perf. aī˘kerkérkorı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ténni˘kérkerın˘",
+          "english": "his (her) hand is (hands are) unsteady."
+        }
+      ],
+      "etymology": "[onom. §2851; RSN, §§ 129, 200]",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kérkerar˘",
+      "headword_simple": "kerkerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2200ff."
+      ],
+      "english": [
+        "oscillation"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kerkérid˘",
+          "english": "oscillation, etc."
+        }
+      ],
+      "categories": [
+        "nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kerkerk-ídd(ı)",
+      "headword_simple": "kerkerk-iddı",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3726"
+      ],
+      "english": [
+        "cause or allow to oscillate"
+      ],
+      "verb_forms": {
+        "present": "aī˘kerkerkíddırı˘, er˘kerker-kíddın˘ (-dĩ, -dí); perf. aī˘kerkerkíddıgorı˘ (N. -ıko-, -ıho-). imperat. kerkérkıddı!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kerkeríng-ır",
+      "headword_simple": "kerkerıng-ır",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause or allow to oscillate"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kérma˘",
+      "headword_simple": "kerma",
+      "pos": "n.",
+      "english": [
+        "Kerma (on map), a small town on the right bank of the Nile"
+      ],
+      "object_form": "-mag˘",
+      "etymology": "[perhaps < كرمة vine]",
+      "arabic_translation": "كرمة",
+      "arabic_script": "كرمة",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 138
+    },
+    {
+      "headword": "kérrı˘",
+      "headword_simple": "kerrı",
+      "pos": "n.",
+      "english": [
+        "hut or shed built of straw",
+        "stable",
+        "byre"
+      ],
+      "etymology": "[RSN, § 129]",
+      "categories": [
+        "architecture",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 138
+    }
+  ]
+}

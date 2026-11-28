@@ -1,0 +1,1053 @@
+{
+  "metadata": {
+    "source": "Murray 1923 — An English-Nubian Comparative Dictionary",
+    "method": "LLM vision extraction (Gemini 2.5 Flash via OpenRouter)",
+    "pages_processed": 3,
+    "total_entries": 49
+  },
+  "pages": [
+    {
+      "pdf_page": 150,
+      "extraction": {
+        "page_number": 102,
+        "letter_section": "K",
+        "entries": [
+          {
+            "headword": "kobkobĕ",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "D",
+                "romanization": "kobkobĕ"
+              },
+              {
+                "dialect": "M",
+                "romanization": "kobkob-ē"
+              }
+            ],
+            "english": [
+              "a weed?",
+              "chick-peas"
+            ]
+          },
+          {
+            "headword": "kobóba",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kobóba"
+              },
+              {
+                "dialect": "M",
+                "romanization": "kobōd"
+              }
+            ],
+            "english": [
+              "basket with lid"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "kebbāba"
+              }
+            ]
+          },
+          {
+            "headword": "koboš",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "koboš"
+              },
+              {
+                "dialect": "M",
+                "romanization": "kogoš"
+              }
+            ],
+            "english": [
+              "small white shells"
+            ]
+          },
+          {
+            "headword": "kobra",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Dai",
+                "romanization": "kobra"
+              }
+            ],
+            "english": [
+              "buffalo"
+            ],
+            "cognates": [
+              {
+                "language": "Nilotic",
+                "form": "Bon. kobbi"
+              }
+            ]
+          },
+          {
+            "headword": "koči",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "koči"
+              }
+            ],
+            "english": [
+              "top",
+              "summit",
+              "end",
+              "extremity",
+              "head",
+              "one of anything",
+              "a unit"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "Ba. kiwe"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Ba. kwe"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Mas. kue"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Haus. kai"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Som. kug"
+              },
+              {
+                "language": "Central African",
+                "form": "Maba kēji"
+              },
+              {
+                "language": "Central African",
+                "form": "Teda keki"
+              },
+              {
+                "language": "Central African",
+                "form": "Kan. kokiō"
+              }
+            ]
+          },
+          {
+            "headword": "kod",
+            "pos": "v.i",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "kod"
+              }
+            ],
+            "english": [
+              "sweat",
+              "evaporate"
+            ]
+          },
+          {
+            "headword": "kōd",
+            "pos": "v.t",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kōd"
+              },
+              {
+                "dialect": "D",
+                "romanization": "gōd"
+              }
+            ],
+            "english": [
+              "hew",
+              "cut"
+            ],
+            "cognates": [
+              {
+                "language": "Nilotic",
+                "form": "Shi. ṅodo"
+              },
+              {
+                "language": "Nilotic",
+                "form": "Di. guöt"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Auel. kaut"
+              }
+            ]
+          },
+          {
+            "headword": "kōd",
+            "pos": "v.t",
+            "forms": [
+              {
+                "dialect": "KD",
+                "romanization": "kōd"
+              }
+            ],
+            "english": [
+              "scrape",
+              "scratch",
+              "rub",
+              "dig",
+              "well of a water-wheel"
+            ],
+            "cognates": [
+              {
+                "language": "Nilotic",
+                "form": "Di. kod"
+              },
+              {
+                "language": "Nilotic",
+                "form": "Shi. godo"
+              }
+            ]
+          },
+          {
+            "headword": "kōda-ṅ",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Dai",
+                "romanization": "kōda-ṅ"
+              }
+            ],
+            "english": [
+              "cousin"
+            ]
+          },
+          {
+            "headword": "koddē",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "koddē"
+              }
+            ],
+            "english": [
+              "bean",
+              "vetch"
+            ],
+            "cognates": [
+              {
+                "language": "Nilotic",
+                "form": "Shi. kodo seed"
+              }
+            ]
+          },
+          {
+            "headword": "kod-ē",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kod-ē"
+              }
+            ],
+            "english": [
+              "track of the cattle round a water-wheel"
+            ]
+          },
+          {
+            "headword": "kodele",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Kdr",
+                "romanization": "kodele"
+              }
+            ],
+            "english": [
+              "backside"
+            ]
+          },
+          {
+            "headword": "kodulŭ",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Kdr",
+                "romanization": "kodulŭ"
+              }
+            ],
+            "english": [
+              "throat",
+              "the back of the tongue?"
+            ]
+          },
+          {
+            "headword": "kof",
+            "pos": "v.i",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kof"
+              },
+              {
+                "dialect": "KD",
+                "romanization": "kob"
+              }
+            ],
+            "english": [
+              "cost",
+              "be worth"
+            ],
+            "cognates": [
+              {
+                "language": "Nubian",
+                "form": "kob"
+              }
+            ]
+          },
+          {
+            "headword": "kŏf",
+            "pos": "v.i",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kŏf"
+              },
+              {
+                "dialect": "KD",
+                "romanization": "kŏb"
+              }
+            ],
+            "english": [
+              "shut",
+              "close",
+              "cork",
+              "stopper"
+            ]
+          },
+          {
+            "headword": "kofar-é",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "D",
+                "romanization": "kofar-é"
+              },
+              {
+                "dialect": "M",
+                "romanization": "kofar-ē"
+              }
+            ],
+            "english": [
+              "henna"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "pdf_page": 151,
+      "extraction": {
+        "page_number": 103,
+        "letter_section": "K",
+        "entries": [
+          {
+            "headword": "kōg",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "kōg"
+              },
+              {
+                "dialect": "KDM",
+                "romanization": "kok"
+              }
+            ],
+            "english": [
+              "raven",
+              "crow"
+            ],
+            "cognates": [
+              {
+                "language": "Semitic",
+                "form": "Ti. kukuaye"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Bed. kuīkuāy"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Sa. 'Af. kākó"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Nan. kwog"
+              },
+              {
+                "language": "Nilotic",
+                "form": "Ku. kūkā"
+              },
+              {
+                "language": "Nilotic",
+                "form": "Di. gak"
+              },
+              {
+                "language": "Nilotic",
+                "form": "Shi. agak"
+              },
+              {
+                "language": "Central African",
+                "form": "Kan. kōgo vulture"
+              }
+            ]
+          },
+          {
+            "headword": "kog-ē",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Dai",
+                "romanization": "kog-ē"
+              },
+              {
+                "dialect": "Kdr",
+                "romanization": "kogĕ-dŭ"
+              },
+              {
+                "dialect": "Dai",
+                "romanization": "kund"
+              },
+              {
+                "dialect": "M",
+                "romanization": "kuge-d"
+              },
+              {
+                "dialect": "D",
+                "romanization": "kugu-d"
+              }
+            ],
+            "english": [
+              "toe",
+              "foot",
+              "hoof",
+              "ankle"
+            ],
+            "cognates": []
+          },
+          {
+            "headword": "kogondāra",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "D",
+                "romanization": "kogondāra"
+              },
+              {
+                "dialect": "D",
+                "romanization": "kugundāra"
+              }
+            ],
+            "english": [
+              "dung-beetle"
+            ],
+            "cognates": []
+          },
+          {
+            "headword": "kőgor",
+            "pos": "adj",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "kőgor"
+              }
+            ],
+            "english": [
+              "strong",
+              "powerful",
+              "tough",
+              "hard"
+            ],
+            "cognates": [
+              {
+                "language": "Central African",
+                "form": "Zagh. kunnur"
+              }
+            ]
+          },
+          {
+            "headword": "kogoš",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kogoš"
+              },
+              {
+                "dialect": "M",
+                "romanization": "koboš"
+              }
+            ],
+            "english": [
+              "small white shells"
+            ],
+            "cognates": []
+          },
+          {
+            "headword": "kōi",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "kōi"
+              },
+              {
+                "dialect": "KDM",
+                "romanization": "koöi"
+              }
+            ],
+            "english": [
+              "vein",
+              "artery",
+              "roots",
+              "string"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "Copt. koigi"
+              },
+              {
+                "language": "Central African",
+                "form": "Bud. ku"
+              }
+            ]
+          },
+          {
+            "headword": "koī-dŭ",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Kdr",
+                "romanization": "koī-dŭ"
+              },
+              {
+                "dialect": "Dai",
+                "romanization": "koi"
+              },
+              {
+                "dialect": "D",
+                "romanization": "kōd"
+              },
+              {
+                "dialect": "K",
+                "romanization": "kīd"
+              }
+            ],
+            "english": [
+              "skull"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "Mas. oï-to"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Lat. ghotyu"
+              }
+            ]
+          },
+          {
+            "headword": "koin",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "D",
+                "romanization": "koin"
+              },
+              {
+                "dialect": "K",
+                "romanization": "koi"
+              },
+              {
+                "dialect": "M",
+                "romanization": "koń"
+              }
+            ],
+            "english": [
+              "face"
+            ],
+            "cognates": []
+          },
+          {
+            "headword": "koïr",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "koïr"
+              },
+              {
+                "dialect": "Dai",
+                "romanization": "koïr"
+              },
+              {
+                "dialect": "Mid",
+                "romanization": "koïr"
+              }
+            ],
+            "english": [
+              "wood",
+              "tree"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "Som. kor"
+              },
+              {
+                "language": "Hamitic",
+                "form": "Ga. kor-an"
+              }
+            ]
+          },
+          {
+            "headword": "kojir",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kojir"
+              }
+            ],
+            "english": [
+              "seed",
+              "kernel"
+            ],
+            "cognates": [
+              {
+                "language": "Semitic",
+                "form": "Heb. kaṭsīr harvest"
+              }
+            ]
+          },
+          {
+            "headword": "kőjj",
+            "pos": "v.i",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kőjj"
+              }
+            ],
+            "english": [
+              "be fixed",
+              "pierced"
+            ],
+            "cognates": []
+          },
+          {
+            "headword": "kok",
+            "pos": "v.t",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kok"
+              }
+            ],
+            "english": [
+              "strew",
+              "scatter"
+            ],
+            "cognates": []
+          }
+        ]
+      }
+    },
+    {
+      "pdf_page": 152,
+      "extraction": {
+        "page_number": 104,
+        "letter_section": "K",
+        "entries": [
+          {
+            "headword": "kŏk",
+            "pos": "v.i",
+            "forms": [
+              {
+                "dialect": "KM",
+                "romanization": "kŏk"
+              }
+            ],
+            "english": [
+              "be fixed",
+              "planted",
+              "driven in"
+            ],
+            "cognates": [
+              {
+                "language": "Nilotic",
+                "form": "Shi. kago plant"
+              }
+            ]
+          },
+          {
+            "headword": "kōka",
+            "pos": "adj",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kōka"
+              }
+            ],
+            "english": [
+              "unlucky",
+              "sick",
+              "ill"
+            ]
+          },
+          {
+            "headword": "kokk",
+            "pos": "v.t",
+            "forms": [
+              {
+                "dialect": "KM",
+                "romanization": "kokk"
+              }
+            ],
+            "english": [
+              "knock at a door"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "ḥakk rattle, clatter"
+              }
+            ]
+          },
+          {
+            "headword": "kokker",
+            "pos": "adj",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kokker"
+              }
+            ],
+            "english": [
+              "grow bold"
+            ]
+          },
+          {
+            "headword": "kokki",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "DM",
+                "romanization": "kokki"
+              }
+            ],
+            "english": [
+              "nipple"
+            ]
+          },
+          {
+            "headword": "kokon-de",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Kdr",
+                "romanization": "kokon-de"
+              },
+              {
+                "dialect": "Dai",
+                "romanization": "kakar"
+              },
+              {
+                "dialect": "Kold",
+                "romanization": "kager"
+              }
+            ],
+            "english": [
+              "stone"
+            ]
+          },
+          {
+            "headword": "kol",
+            "pos": "v.t",
+            "forms": [
+              {
+                "dialect": "KM",
+                "romanization": "kol"
+              },
+              {
+                "dialect": "KD",
+                "romanization": "koll"
+              }
+            ],
+            "english": [
+              "cling to",
+              "stick to",
+              "join oneself to"
+            ]
+          },
+          {
+            "headword": "kol",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Dai",
+                "romanization": "kol"
+              }
+            ],
+            "english": [
+              "room"
+            ],
+            "cognates": [
+              {
+                "language": "Hamitic",
+                "form": "Som. gol"
+              }
+            ]
+          },
+          {
+            "headword": "kōl",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Dai",
+                "romanization": "kōl"
+              }
+            ],
+            "english": [
+              "stick"
+            ]
+          },
+          {
+            "headword": "kō-l",
+            "pos": "adj",
+            "forms": [
+              {
+                "dialect": "KD",
+                "romanization": "kō-l"
+              },
+              {
+                "dialect": "K",
+                "romanization": "kō"
+              },
+              {
+                "dialect": "M",
+                "romanization": "kō-tōd"
+              }
+            ],
+            "english": [
+              "alone"
+            ]
+          },
+          {
+            "headword": "kole",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Kdr",
+                "romanization": "kole"
+              }
+            ],
+            "english": [
+              "harvest",
+              "dura harvest"
+            ]
+          },
+          {
+            "headword": "kōle",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "KD",
+                "romanization": "kōle"
+              }
+            ],
+            "english": [
+              "water-wheel"
+            ]
+          },
+          {
+            "headword": "koll",
+            "pos": "v.t",
+            "forms": [
+              {
+                "dialect": "Mid",
+                "romanization": "koll"
+              }
+            ],
+            "english": [
+              "want"
+            ]
+          },
+          {
+            "headword": "kolli",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kolli"
+              }
+            ],
+            "english": [
+              "blow"
+            ],
+            "cognates": [
+              {
+                "language": "Arabic",
+                "form": "kal beat, whip"
+              }
+            ]
+          },
+          {
+            "headword": "kollid-a",
+            "pos": "adj",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "kollid-a"
+              }
+            ],
+            "english": [
+              "light",
+              "not heavy"
+            ]
+          },
+          {
+            "headword": "kol-lo",
+            "pos": "postpos",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "kol-lo"
+              }
+            ],
+            "english": [
+              "at",
+              "beside",
+              "when"
+            ]
+          },
+          {
+            "headword": "kollo",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "K",
+                "romanization": "kollo"
+              }
+            ],
+            "english": [
+              "game in which small boys ride on each other"
+            ]
+          },
+          {
+            "headword": "kolloṅ",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "DM",
+                "romanization": "kolloṅ"
+              }
+            ],
+            "english": [
+              "bell hung on cattle",
+              "war-drum"
+            ]
+          },
+          {
+            "headword": "kólŏd",
+            "pos": "num",
+            "forms": [
+              {
+                "dialect": "KDM",
+                "romanization": "kólŏd"
+              },
+              {
+                "dialect": "K",
+                "romanization": "kólŏd-u"
+              },
+              {
+                "dialect": "D",
+                "romanization": "kólŏd-i"
+              },
+              {
+                "dialect": "M",
+                "romanization": "kólŏd-a"
+              },
+              {
+                "dialect": "Dai",
+                "romanization": "kualád"
+              },
+              {
+                "dialect": "Kdr",
+                "romanization": "kolāde"
+              },
+              {
+                "dialect": "Mid",
+                "romanization": "olot-ti"
+              }
+            ],
+            "english": [
+              "seven"
+            ],
+            "cognates": [
+              {
+                "language": "Semitic",
+                "form": "Ge'ez kel'ētu two"
+              }
+            ]
+          },
+          {
+            "headword": "kolu",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "Dai",
+                "romanization": "kolu"
+              },
+              {
+                "dialect": "Dai",
+                "romanization": "koru"
+              }
+            ],
+            "english": [
+              "eagle"
+            ]
+          },
+          {
+            "headword": "komăn",
+            "pos": "s",
+            "forms": [
+              {
+                "dialect": "M",
+                "romanization": "komăn"
+              },
+              {
+                "dialect": "D",
+                "romanization": "koban"
+              }
+            ],
+            "english": [
+              "shirt",
+              "women's outer garment"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

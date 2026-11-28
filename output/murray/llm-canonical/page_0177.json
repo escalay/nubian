@@ -1,0 +1,568 @@
+{
+  "book_page_number": 129,
+  "letter_section": "N",
+  "entries": [
+    {
+      "headword": "něd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "něd"
+        },
+        {
+          "dialect": "KD",
+          "form": "năd"
+        },
+        {
+          "dialect": "M",
+          "form": "năr"
+        }
+      ],
+      "english": [
+        "tongue",
+        "dialect",
+        "the edge of the sword"
+      ],
+      "variant_forms": [
+        "něd-nosō-kōl",
+        "năr-nasi-kō",
+        "siwid-na něd"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "ns",
+          "meaning": "tongue"
+        },
+        {
+          "language": "Coptic",
+          "form": "las",
+          "meaning": "tongue"
+        },
+        {
+          "language": "Berber",
+          "form": "i-les",
+          "meaning": "tongue"
+        }
+      ],
+      "arabic_translation": "lisān",
+      "arabic_script": "لسان",
+      "ipa": "/nɛd/",
+      "simple_roman": "ned",
+      "categories": [
+        "body",
+        "grammar",
+        "military"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "en nětt' ōs. = Put out your tongue."
+    },
+    {
+      "headword": "něddi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "něddi"
+        }
+      ],
+      "english": [
+        "milt",
+        "spleen"
+      ],
+      "arabic_translation": "ṭiḥāl",
+      "arabic_script": "طحال",
+      "ipa": "/ˈnɛdːi/",
+      "simple_roman": "neddi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "něgriš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "něgriš"
+        }
+      ],
+      "english": [
+        "be brightly coloured"
+      ],
+      "variant_forms": [
+        "AR. naqaš"
+      ],
+      "simple_roman": "negrish",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "intermediate",
+      "root": "naqaš",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "nehet",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nehet"
+        }
+      ],
+      "english": [
+        "burial pit sunk in the floor of the grave"
+      ],
+      "variant_forms": [
+        "AR. laḥd"
+      ],
+      "simple_roman": "nehet",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "nei",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nei"
+        },
+        {
+          "dialect": "K",
+          "form": "něň"
+        }
+      ],
+      "english": [
+        "be wet",
+        "be moist"
+      ],
+      "ipa": "/neɪ/",
+      "simple_roman": "nei",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "něi",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "něi"
+        }
+      ],
+      "english": [
+        "swell"
+      ],
+      "variant_forms": [
+        "něi-gid",
+        "něy-ăd",
+        "něy-id"
+      ],
+      "ipa": "/nɛɪ/",
+      "simple_roman": "nei",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "něj",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "něj"
+        },
+        {
+          "dialect": "D",
+          "form": "negua"
+        },
+        {
+          "dialect": "K",
+          "form": "gij"
+        }
+      ],
+      "english": [
+        "deaf"
+      ],
+      "variant_forms": [
+        "něj-kanō",
+        "mūmur-něj"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "úngwa",
+          "meaning": "deaf"
+        }
+      ],
+      "arabic_translation": "aṣamm",
+      "arabic_script": "أصم",
+      "ipa": "/nɛdʒ/",
+      "simple_roman": "nej",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "něk",
+      "pos": "interj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "něk"
+        }
+      ],
+      "english": [
+        "make haste"
+      ],
+      "variant_forms": [
+        "AR. nak'"
+      ],
+      "simple_roman": "nek",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "něk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "něk"
+        },
+        {
+          "dialect": "D",
+          "form": "někk"
+        }
+      ],
+      "english": [
+        "stretch out"
+      ],
+      "ipa": "/nɛk/",
+      "simple_roman": "nek",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "neket",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "neket"
+        },
+        {
+          "dialect": "ON",
+          "form": "νεκω"
+        }
+      ],
+      "english": [
+        "care",
+        "be anxious"
+      ],
+      "variant_forms": [
+        "EG. AR. nakat"
+      ],
+      "simple_roman": "neket",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "něl",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "něl"
+        },
+        {
+          "dialect": "KD",
+          "form": "năl"
+        },
+        {
+          "dialect": "KD",
+          "form": "nil"
+        },
+        {
+          "dialect": "Dai",
+          "form": "gil"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "jil-ŭ"
+        }
+      ],
+      "english": [
+        "tooth"
+      ],
+      "variant_forms": [
+        "něl-fuya",
+        "níd-kíd",
+        "něl-kid",
+        "něl-girgid",
+        "něl-kōl",
+        "jilě-tōno"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kūle",
+          "meaning": "tooth"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kel-da",
+          "meaning": "tooth"
+        }
+      ],
+      "arabic_translation": "sinn",
+      "arabic_script": "سن",
+      "ipa": "/nɛl/",
+      "simple_roman": "nel",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nemét-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "nemét-ti"
+        }
+      ],
+      "english": [
+        "gnat"
+      ],
+      "ipa": "/nɛˈmɛtːi/",
+      "simple_roman": "nemetti",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "neň-dé",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "neň-dé"
+        }
+      ],
+      "english": [
+        "reed"
+      ],
+      "simple_roman": "neny-dee",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "něň",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "něň"
+        },
+        {
+          "dialect": "M",
+          "form": "nuň"
+        },
+        {
+          "dialect": "K",
+          "form": "nei"
+        }
+      ],
+      "english": [
+        "be wet",
+        "moist",
+        "damp",
+        "be submerged",
+        "overflowed"
+      ],
+      "variant_forms": [
+        "něň-būl",
+        "nuňa-fī",
+        "něň-ir",
+        "nuň"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "nu",
+          "meaning": "sink, lower down"
+        }
+      ],
+      "simple_roman": "neny",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ner",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "ner"
+        }
+      ],
+      "english": [
+        "desire"
+      ],
+      "variant_forms": [
+        "nálu-n ner",
+        "esi-n ner"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "nyar",
+          "meaning": "love, prefer"
+        },
+        {
+          "language": "Nilotic",
+          "form": "anyar",
+          "meaning": "love"
+        }
+      ],
+      "simple_roman": "ner",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nēr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "nēr"
+        }
+      ],
+      "english": [
+        "lentils"
+      ],
+      "variant_forms": [
+        "nēr bus-būl"
+      ],
+      "arabic_translation": "‘adas",
+      "arabic_script": "عدس",
+      "ipa": "/nɛːr/",
+      "simple_roman": "neer",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nēr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nēr"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ger"
+        },
+        {
+          "dialect": "Dai",
+          "form": "gel"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "zer"
+        }
+      ],
+      "english": [
+        "sleep"
+      ],
+      "variant_forms": [
+        "nēr-id",
+        "nēr-átti",
+        "nēr-kátti",
+        "nēr-kir",
+        "gel-ti",
+        "ner-de"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "nar'i",
+          "meaning": "sleep"
+        }
+      ],
+      "arabic_translation": "nawm",
+      "arabic_script": "نوم",
+      "ipa": "/nɛːr/",
+      "simple_roman": "neer",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Entries for 'něd' to 'nēr' extracted. Diacritics handled for simple_roman. Arabic script added for common meanings. Comparative data preserved in cognates array."
+}

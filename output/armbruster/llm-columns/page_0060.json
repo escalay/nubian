@@ -1,0 +1,440 @@
+{
+  "page_number": 60,
+  "total_entries": 10,
+  "entries": [
+    {
+      "headword": "dā",
+      "headword_simple": "da",
+      "pos": "n.",
+      "english": [
+        "home",
+        "place",
+        "house",
+        "district",
+        "part where one lives"
+      ],
+      "verb_forms": {
+        "present": "āī˘...-dándi"
+      },
+      "usage_examples": [
+        {
+          "nubian": "án˘dár˘",
+          "english": "(s)he (it) is in my (our) home."
+        },
+        {
+          "nubian": "ín˘dár˘",
+          "english": "(s)he (it) is in your (sg. and pl.) home."
+        },
+        {
+          "nubian": "tín˘dár˘",
+          "english": "(s)he (it) is in his (her, their) home."
+        },
+        {
+          "nubian": "ánda-dān˘índa-dām˘bárrer˘",
+          "english": "(s)he (it) is (they are) between my (our) home and yours."
+        },
+        {
+          "nubian": "ğızúlın˘dār˘ášab˘bukállan˘",
+          "english": "they will dine at Ğuzúlı's."
+        }
+      ],
+      "arabic_translation": "بيت أو مكان سكن",
+      "arabic_script": "دار / بيت",
+      "ipa": "/daː/",
+      "categories": [
+        "locations",
+        "social"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 60
+    },
+    {
+      "headword": "dăn-d(ı)˘",
+      "headword_simple": "dandi",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the home",
+        "of the home",
+        "domestic"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "andánd(ı)˘",
+          "english": "Dóngola Nubian (the language) of our home."
+        },
+        {
+          "nubian": "andándıb˘báññıran˘",
+          "english": "they speak Dóngola Nubian."
+        }
+      ],
+      "arabic_translation": "منزلي أو أهلي",
+      "arabic_script": "منزلي",
+      "ipa": "/dandɪ/",
+      "categories": [
+        "domestic",
+        "language"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 60
+    },
+    {
+      "headword": "-dán",
+      "headword_simple": "-dan",
+      "pos": "v.i.",
+      "english": [
+        "go to the home"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āī˘andándi˘",
+          "english": "I go home."
+        },
+        {
+          "nubian": "er˘indánın˘",
+          "english": "you go home."
+        }
+      ],
+      "arabic_translation": "يذهب للمنزل",
+      "arabic_script": "يذهب للبيت",
+      "ipa": "/-dan/",
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 60
+    },
+    {
+      "headword": "[-dá-]",
+      "headword_simple": "da",
+      "pos": "v.t.",
+      "english": [
+        "go home",
+        "go to"
+      ],
+      "verb_forms": {
+        "present": "ındánın/ındándu/ındándi/ındándan"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ter˘tındánın˘",
+          "english": "(s)he (it) goes home."
+        },
+        {
+          "nubian": "ar˘andándu˘",
+          "english": "we go home."
+        },
+        {
+          "nubian": "aî˘bandandi˘",
+          "english": "I shall go home."
+        },
+        {
+          "nubian": "aî˘andáŋkori˘",
+          "english": "I went home."
+        },
+        {
+          "nubian": "aî˘andándi˘",
+          "english": "I go to my (our) home."
+        },
+        {
+          "nubian": "ındán!",
+          "english": "go home! (*-dâ!, *-dá! not heard §952)."
+        },
+        {
+          "nubian": "ındáwwεl",
+          "english": "go (pl.) home!"
+        },
+        {
+          "nubian": "ındámmen!",
+          "english": "don't go home!"
+        },
+        {
+          "nubian": "mássın-dándi˘",
+          "english": "I go to Máhas."
+        },
+        {
+          "nubian": "mássın˘dánsaw˘wεkítt(ı)˘",
+          "english": "when they went to Máhas."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 60
+    },
+    {
+      "headword": "-dám-bŭ-",
+      "headword_simple": "dambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3961"
+      ],
+      "english": [
+        "be in a state of motion towards the home",
+        "be on one's way to the home",
+        "be going to the home"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "aî˘andámbŭri˘",
+          "english": "I am on my way home."
+        },
+        {
+          "nubian": "er˘ındámbŭn˘",
+          "english": "you are on your way home."
+        },
+        {
+          "nubian": "ter˘tındámbŭn˘",
+          "english": "(s)he is on his (her) way home."
+        },
+        {
+          "nubian": "ar˘andámbŭru˘",
+          "english": "we are on our way home."
+        },
+        {
+          "nubian": "tır˘tındámbŭran˘",
+          "english": "they are on their way home."
+        },
+        {
+          "nubian": "aî˘bandámbŭri˘",
+          "english": "I shall be on my way home."
+        },
+        {
+          "nubian": "aî˘andámbŭgori˘",
+          "english": "I was on my way home."
+        },
+        {
+          "nubian": "aî˘andámbŭsı˘wεkídk(ı)˘",
+          "english": "when I was on my way home."
+        },
+        {
+          "nubian": "aî˘ındámbŭri˘",
+          "english": "I am on my way to your (sg. and pl.) home."
+        },
+        {
+          "nubian": "ar˘tındámbŭru˘",
+          "english": "we are on our way to his (her, their) home."
+        }
+      ],
+      "categories": [
+        "movement",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 60
+    },
+    {
+      "headword": "(-damb-)",
+      "headword_simple": "damb",
+      "english": [
+        "be on the way to"
+      ],
+      "verb_forms": {
+        "present": "dambur-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tı˘r˘andámbūran˘",
+          "english": "they are on their way to my (our) home."
+        },
+        {
+          "nubian": "tı˘r˘tındámbūran˘",
+          "english": "they are on their way to his (her, their) home."
+        },
+        {
+          "nubian": "âı˘mássındámbūri˘",
+          "english": "I am on my way to Mahas."
+        }
+      ],
+      "categories": [
+        "Verbs",
+        "Motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 60
+    },
+    {
+      "headword": "-danεd-ā́g-",
+      "headword_simple": "daned-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3966 β"
+      ],
+      "english": [
+        "be in the situation of having gone to the home"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tındanedā́gın˘",
+          "english": "(a) (s)he has gone home; (b) (s)he has gone to their home."
+        },
+        {
+          "nubian": "tındanedā́gran˘",
+          "english": "(a) they have gone home; (b) they have gone to his (her) home."
+        },
+        {
+          "nubian": "mássındanedā́gran˘",
+          "english": "they have gone to Mahas."
+        }
+      ],
+      "arabic_translation": "ذهب إلى البيت ولبث هناك",
+      "categories": [
+        "Verbs",
+        "Location"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 60
+    },
+    {
+      "headword": "dắ-",
+      "headword_simple": "da",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3818–20"
+      ],
+      "english": [
+        "be going",
+        "be proceeding",
+        "walk about"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "é˘rı˘sā́ı˘r˘nókkó?",
+          "english": "where did you go (have you been) to?"
+        },
+        {
+          "nubian": "âı˘sū́gı˘r˘dắgori˘",
+          "english": "I was (have been) walking in the market."
+        },
+        {
+          "nubian": "tékk˘âı˘hartū́mı˘r˘dắsıddo˘nálkori˘",
+          "english": "I saw him (her, it) when I was going about Khartoum."
+        }
+      ],
+      "arabic_translation": "يسير",
+      "categories": [
+        "Verbs",
+        "Motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 60
+    },
+    {
+      "headword": "-dā-",
+      "headword_simple": "da",
+      "pos": "aux.",
+      "grammar_refs": [
+        "§ 3987"
+      ],
+      "english": [
+        "moving along",
+        "proceeding",
+        "travelling",
+        "going"
+      ],
+      "categories": [
+        "Verbs",
+        "Suffixes",
+        "Motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 60
+    },
+    {
+      "headword": "dā́-",
+      "headword_simple": "daa",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3533, 3558",
+        "§ 2049",
+        "§ 337",
+        "§ 942",
+        "§ 1786",
+        "§ 5372"
+      ],
+      "english": [
+        "be present",
+        "be at hand",
+        "exist",
+        "be"
+      ],
+      "verb_forms": {
+        "present": "âı˘dā́ri˘, εr˘dā́n˘ (˘dắ˘n, ˘dā́˘, ˘dān˘ )"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ter˘ímmam˘māsı˘r˘dā́n˘",
+          "english": "he is present without a turban."
+        },
+        {
+          "nubian": "ógı˘ğ˘dı˘ğ˘dā́n˘",
+          "english": "there are five men."
+        },
+        {
+          "nubian": "ám˘bēledı˘r˘dā́munun˘",
+          "english": "in my (our) country there isn't any."
+        },
+        {
+          "nubian": "wílgı˘dā́gomunun˘",
+          "english": "yesterday (a) there wasn't one (any); (b) (s)he (it) was not present."
+        },
+        {
+          "nubian": "wílgı˘dā́gomunan˘",
+          "english": "yesterday (a) there weren't any; (b) they were not present."
+        },
+        {
+          "nubian": "bún˘dā́mení?",
+          "english": "isn't there any coffee?"
+        },
+        {
+          "nubian": "sū́gı˘r˘dā́",
+          "english": "there is some in the market."
+        },
+        {
+          "nubian": "wíldotōn˘dā́munun˘",
+          "english": "(a) there has been none since yesterday; (b) (s)he (it) has been absent since yesterday."
+        },
+        {
+          "nubian": "é˘rı˘sā́ı˘r˘egó?",
+          "english": "where were you? (where have you been?)."
+        },
+        {
+          "nubian": "âı˘sū́gı˘r˘dắgori˘",
+          "english": "I was (have been) in the market."
+        },
+        {
+          "nubian": "tékk˘ár˘hartū́mı˘r˘dā́sūddo˘nálkori˘",
+          "english": "I saw him (her, it) when we were at Khartoum."
+        }
+      ],
+      "etymology": "[prob. a specialization of dắ- be going (§ 3819), cp. (a) going and current = existing, to be had; ON. ⲁⲁ be GNT]",
+      "arabic_translation": "يوجد",
+      "categories": [
+        "Verbs",
+        "Existence"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 60
+    }
+  ]
+}

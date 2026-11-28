@@ -41,8 +41,8 @@ python corpus/merger.py all
 |---|---|
 | `refresh-murray` | `output/murray/llm-canonical/murray_canonical.json` from the per-page files |
 | `source-conventions` | `output/corpus/source_conventions/*.json` |
-| `manifest` | `output/manifest.json` (local, not tracked) |
-| `qa` | `output/qa_report.json` (local, not tracked) |
+| `manifest` | `output/manifest.json` |
+| `qa` | `output/qa_report.json` |
 | `merge` | `output/corpus/unified_corpus.json` |
 | `canonical` | `output/corpus/canonical_words.json` |
 | `app-datasets` | `output/app/*.json` (flashcards, search index, dialect comparison, proverb sentences) |
@@ -54,6 +54,7 @@ See [../dmlex/README.md](../dmlex/README.md) for the proverb export, its validat
 
 ## Outputs
 
-`output/` is git-ignored except `output/corpus/`. Each book keeps every stage (screenshots, OCR HTML,
-LLM JSON per page, parsed JSON), so any corpus entry can be traced back to a page image. If the
-local `output/<book>/` folders are lost, the corpus can only be rebuilt by running OCR or the LLM again.
+Each book keeps every stage (screenshots, OCR HTML, LLM JSON per page, parsed JSON), so any corpus
+entry can be traced back to a page image. JSON and OCR HTML are tracked in git, so the corpus can be
+rebuilt from a clone. Page images (`*.png`) stay local because they're scans of copyrighted books;
+they can be re-rendered from the PDFs (`armbruster_split_columns.py` for the Armbruster columns).

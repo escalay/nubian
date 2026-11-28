@@ -1,0 +1,968 @@
+{
+  "page_number": 122,
+  "total_entries": 40,
+  "entries": [
+    {
+      "headword": "íu, îu, íw",
+      "headword_simple": "iu, iu, iw",
+      "pos": "v.t.",
+      "english": [
+        "tend at pasture",
+        "lead to pasture",
+        "graze",
+        "pasture"
+      ],
+      "verb_forms": {
+        "present": "āî˘íuri (˘íuri, ˘íw(l)ri), er˘íwīn (˘íwīn, ˘íwín); fut. āî˘bíuri (˘bíuri, ˘bíw(l)ri); perf. āî˘íukori (˘íuk-, ˘íw(l)k-, N. -uho-). subj. past āî˘íusi (˘íusi, ˘íw(l)sī, -su˘). part. pres. íwīl herdsman."
+      },
+      "arabic_translation": "يرعى",
+      "categories": [
+        "herding",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 122
+    },
+    {
+      "headword": "úrtīg˘íwīl",
+      "headword_simple": "urtig-iwil",
+      "pos": "n.",
+      "english": [
+        "goatherd"
+      ],
+      "verb_forms": {
+        "participle": "íwīl"
+      },
+      "usage_examples": [
+        {
+          "nubian": "X. ní˘bertíncīg˘íwīrīn?",
+          "english": "who pastures the goats?"
+        },
+        {
+          "nubian": "kámg˘íwri",
+          "english": "I graze the camel."
+        },
+        {
+          "nubian": "kámlīg˘īwīríddī",
+          "english": "I graze the camels."
+        },
+        {
+          "nubian": "bitán˘úrtīg˘íwīn, bitán˘urtíncīg˘íwīn and bitán˘urtíncīg˘íwīrīn",
+          "english": "the boy pastures the goats (sheep)."
+        },
+        {
+          "nubian": "árab˘égēdīg˘íwīrīn",
+          "english": "the Arab grazes the sheep (pl.)."
+        }
+      ],
+      "arabic_translation": "راعي غنم",
+      "categories": [
+        "occupations",
+        "herding"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 122
+    },
+    {
+      "headword": "tíncīg˘íwīl",
+      "headword_simple": "tincig-iwil",
+      "pos": "n.",
+      "english": [
+        "neat-herd",
+        "cowherd"
+      ],
+      "arabic_translation": "راعي بقر",
+      "categories": [
+        "occupations",
+        "herding"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 122
+    },
+    {
+      "headword": "íwar˘ (íwår˘; §§2200ff.) and íwíd˘ (§§2256ff.)",
+      "headword_simple": "iwar and iwid",
+      "pos": "n.",
+      "english": [
+        "tending at pasture"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "herding"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 122
+    },
+    {
+      "headword": "íwīd˘",
+      "headword_simple": "iwid",
+      "pos": "n.",
+      "english": [
+        "pasture",
+        "place for grazing"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "úrt˘íwīdīr",
+          "english": "(a) the goat (sheep) is at pasture; (b) the goats (sheep) are at pasture."
+        },
+        {
+          "nubian": "āî˘tékk˘úrtun˘íwīdīr˘īšīndī",
+          "english": "I send him (her) to pasture the goats (sheep)."
+        }
+      ],
+      "categories": [
+        "herding",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 122
+    },
+    {
+      "headword": "íw-an",
+      "headword_simple": "iw-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to tend at pasture",
+        "let tend at pasture"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "herding",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 122
+    },
+    {
+      "headword": "íwɛd-āg-",
+      "headword_simple": "iwed-ag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having tended at pasture"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "úrtīg˘īwɛdāgīn",
+          "english": "(s)he has led the goats (sheep) to pasture."
+        }
+      ],
+      "categories": [
+        "herding",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 122
+    },
+    {
+      "headword": "íwīng-īr",
+      "headword_simple": "iwing-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to tend at pasture"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "āî˘tékk˘úrtīg˘íwīngíddī and N. āî˘tékk˘úrtíncīg˘íwīnkíddī",
+          "english": "I make (let) him (her) graze the goats (sheep)."
+        }
+      ],
+      "categories": [
+        "herding",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 122
+    },
+    {
+      "headword": "íu-kattī-",
+      "headword_simple": "iu-katti-",
+      "pos": "v.p.",
+      "english": [
+        "be tended at pasture"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "úrt˘íukattīn",
+          "english": "the goats (sheep) are led to (etc.) pasture."
+        }
+      ],
+      "categories": [
+        "herding",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 122
+    },
+    {
+      "headword": "íu, îu, íw",
+      "headword_simple": "iu, iu, iw",
+      "pos": "v.t.",
+      "english": [
+        "forget"
+      ],
+      "verb_forms": {
+        "present": "āî˘íuri (˘íuri, ˘íw(l)ri), er˘íwīn (˘íwīn, ˘íwīn); fut. āî˘bíuri (˘bíuri, ˘bíw(l)ri); perf. āî˘íukori (˘íuk-, ˘íw(l)k-, N. -uho-). subj. past āî˘íusi (˘íusi, ˘íw(l)sī, -su˘). neg. fut. āî˘bíumunun (˘bíum-, ˘bíwm-, -munū, -munu, -munu-)."
+      },
+      "usage_examples": [
+        {
+          "nubian": "éw˘wiccírk˘íukon",
+          "english": "you have forgotten your stick."
+        },
+        {
+          "nubian": "ténn˘írk˘íukori",
+          "english": "I forgot (have forgotten) their (lit. its §4647) number, i.e. how many they were."
+        }
+      ],
+      "arabic_translation": "نسي",
+      "categories": [
+        "cognition",
+        "verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 122
+    },
+    {
+      "headword": "íwar˘ (íwår˘; §§2200ff.) and íwíd˘ (§§2256ff.)",
+      "headword_simple": "iwar and iwid",
+      "pos": "n.",
+      "english": [
+        "forgetting"
+      ],
+      "categories": [
+        "cognition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 122
+    },
+    {
+      "headword": "íu-bū-",
+      "headword_simple": "iu-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a forgotten state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "támugıd˘ıfúbūn˘",
+          "english": "the war is (has been) forgotten."
+        }
+      ],
+      "categories": [
+        "state",
+        "mental action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "īwɛd-ā́g-",
+      "headword_simple": "iwed-aag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the condition of having forgotten"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "íwk-ır",
+      "headword_simple": "iwk-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3683"
+      ],
+      "english": [
+        "cause to forget",
+        "allow to forget"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "iwíng-ır",
+      "headword_simple": "iwing-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3688"
+      ],
+      "english": [
+        "cause to forget",
+        "allow to forget"
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "íu-kattı-",
+      "headword_simple": "iu-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be forgotten"
+      ],
+      "categories": [
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "íwıs",
+      "headword_simple": "iwis",
+      "pos": "v.t.",
+      "english": [
+        "wring",
+        "twist"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıbáia˘",
+      "headword_simple": "ibaia",
+      "pos": "n.",
+      "english": [
+        "cloak"
+      ],
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıbár˘",
+      "headword_simple": "ibar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1339",
+        "§4696d",
+        "§1393"
+      ],
+      "english": [
+        "explanation",
+        "explanatory mark",
+        "sign"
+      ],
+      "object_form": "-árk(ı)˘, -ki˘",
+      "plural_form": "-árı˘",
+      "usage_examples": [
+        {
+          "nubian": "árıdır˘ıbárk˘áukō˘",
+          "english": "(s)he (has) made explanatory marking(s) on the ground."
+        }
+      ],
+      "etymology": "[< عبارة id. § 1393]",
+      "arabic_translation": "ʿibāra",
+      "arabic_script": "عبارة",
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıbettamṓda˘",
+      "headword_simple": "ibettamooda",
+      "pos": "n.",
+      "english": [
+        "sort of date"
+      ],
+      "categories": [
+        "food",
+        "plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıbírt(ı)˘",
+      "headword_simple": "ibirti",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d",
+        "§§2323ff."
+      ],
+      "english": [
+        "twist"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "úl˘ıbírtık˘kṓn˘",
+          "english": "the thread (line, etc.) has a twist (has twists, is twisted)."
+        }
+      ],
+      "categories": [
+        "action",
+        "measurement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıbırtı-dā́-bū-",
+      "headword_simple": "ibirti-daa-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3943"
+      ],
+      "english": [
+        "be in a twisted state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "úl˘ıbırtıdábūn, géndıgı-r˘",
+          "english": "the thread (etc.) is twisted, put it right."
+        }
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıbırtıg-úndur",
+      "headword_simple": "ibirtig-undur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4130"
+      ],
+      "english": [
+        "twist"
+      ],
+      "verb_forms": {
+        "present": "âı˘ıbırtıgundúddı˘, er˘ıbırtıgúndurın˘ (-rı˘, -rí˘); perf. âı˘ıbırtıgundúrkori˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "káǧ˘ténn˘írıg˘ıbırtıgundúrkō-n˘",
+          "english": "the horse (has) twisted its rope (tether, etc.)."
+        }
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıbırtıgúndur-an",
+      "headword_simple": "ibirtigundur-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to twist",
+        "let twist"
+      ],
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıbırtıgundıríŋ-ır",
+      "headword_simple": "ibirtigundirin-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§4211"
+      ],
+      "english": [
+        "cause to twist",
+        "allow to twist"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tókko-h˘hánut˘ténn˘írıg˘ıbırtıgundıríŋırmen˘",
+          "english": "don't let the donkey twist its rope."
+        }
+      ],
+      "categories": [
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıblís˘",
+      "headword_simple": "iblis",
+      "pos": "n.",
+      "english": [
+        "devil",
+        "demon"
+      ],
+      "object_form": "-ísk(ı)˘, -ki˘",
+      "plural_form": "-ísı˘",
+      "etymology": "[< إبليس id.]",
+      "arabic_translation": "Iblīs",
+      "arabic_script": "إبليس",
+      "categories": [
+        "religion",
+        "supernatural"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıblísn-d(ı)˘",
+      "headword_simple": "iblisn-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "devilish",
+        "diabolical",
+        "appertaining to the devil"
+      ],
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıblisín-d(ı)˘",
+      "headword_simple": "iblisin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "devilish",
+        "diabolical",
+        "appertaining to devils"
+      ],
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıbríŋ˘",
+      "headword_simple": "ibrin",
+      "pos": "n.",
+      "english": [
+        "pot"
+      ],
+      "object_form": "-íŋk(ı)˘, -íkk(ı)˘, -ki˘",
+      "plural_form": "-íŋı˘",
+      "etymology": "[< إبريق id.]",
+      "arabic_translation": "ibrīq",
+      "arabic_script": "إبريق",
+      "categories": [
+        "household"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "íčč(ı)˘",
+      "headword_simple": "icci",
+      "pos": "n.",
+      "english": [
+        "milk"
+      ],
+      "object_form": "-čıg˘",
+      "usage_examples": [
+        {
+          "nubian": "íččıǧ˘ǧúrrıgon˘",
+          "english": "(s)he drew (has drawn) the milk (from the cow, etc.)."
+        },
+        {
+          "nubian": "íččım˘mέrel˘",
+          "english": "curdled milk."
+        },
+        {
+          "nubian": "íččın˘nébed˘ and íččın˘némεd˘",
+          "english": "cream of milk."
+        }
+      ],
+      "etymology": "[< *ígt(ı)˘ (§ 525) < √íg- *drink (§ 4532) +-t of n. act. (§ 2325), so *drinking § 2228; cp. MN. ęcz pl. Milch KBW, s.v.]",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 122
+    },
+    {
+      "headword": "ıččín-d(ı)˘",
+      "headword_simple": "iccindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to (the) milk",
+        "of (the) milk",
+        "the milk's"
+      ],
+      "arabic_translation": "لبني",
+      "categories": [
+        "nature",
+        "attributes"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 122
+    },
+    {
+      "headword": "ıččı-kátt(ı)˘",
+      "headword_simple": "iccikatti",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2534-5"
+      ],
+      "english": [
+        "possessing much milk",
+        "rich in milk"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘tı˘ıččıkáttın˘",
+          "english": "this cow yields much milk."
+        }
+      ],
+      "arabic_translation": "كثير اللبن",
+      "categories": [
+        "nature",
+        "attributes"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 122
+    },
+    {
+      "headword": "ıččı-kıññ(ı)˘",
+      "headword_simple": "iccikinn",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "devoid of milk"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tí˘ıččıkıññ(ı)˘",
+          "english": "the (a) cow without milk."
+        }
+      ],
+      "arabic_translation": "خالي من اللبن",
+      "categories": [
+        "nature",
+        "attributes"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 122
+    },
+    {
+      "headword": "ıččı-kırı˘",
+      "headword_simple": "iccikiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2539-40"
+      ],
+      "english": [
+        "resembling milk"
+      ],
+      "arabic_translation": "يشبه اللبن",
+      "categories": [
+        "nature",
+        "attributes"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 122
+    },
+    {
+      "headword": "ıččı-ko˘",
+      "headword_simple": "icciko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4109, 4119",
+        "§1708"
+      ],
+      "english": [
+        "have milk",
+        "be in milk (lactare)"
+      ],
+      "object_form": "ıččıkólg(ı)˘",
+      "plural_form": "ıččıkonı˘",
+      "verb_forms": {
+        "participle": "ıččıkōl˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tí˘ıččıkō˘",
+          "english": "the cow is in milk."
+        },
+        {
+          "nubian": "bért˘ıččıkōl˘dígó˘",
+          "english": "the milch-goat (has) died."
+        },
+        {
+          "nubian": "bért˘ıččıkōmenílgı˘déñkó˘",
+          "english": "(s)he gave (has given) me a goat that has no milk."
+        }
+      ],
+      "arabic_translation": "يدر لبناً",
+      "categories": [
+        "verbs",
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 122
+    },
+    {
+      "headword": "ıččín˘",
+      "headword_simple": "iccin",
+      "pos": "n.",
+      "grammar_refs": [
+        "§939"
+      ],
+      "english": [
+        "scorpion"
+      ],
+      "object_form": "-číñg(ı)˘, -gi˘",
+      "plural_form": "-čínı˘",
+      "usage_examples": [
+        {
+          "nubian": "ter˘ıččínú˘",
+          "english": "(s)he's a scorpion, i.e. a person that makes spiteful (stinging) remarks."
+        }
+      ],
+      "etymology": "[< *igtírñ (§§1154, 525, 615) < íg˘ fire + -t (§2326) + -ír *causation (§2283) + -ñ dim. (§4572), particularized in concrete sense *little causer of fieriness §2282]",
+      "arabic_translation": "عقرب",
+      "categories": [
+        "insects",
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 122
+    },
+    {
+      "headword": "ıččín-ber˘",
+      "headword_simple": "iccin-ber",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§593, 2363"
+      ],
+      "english": [
+        "a prostrate herb, Aristolochia bracteata"
+      ],
+      "categories": [
+        "plants"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 122
+    },
+    {
+      "headword": "ıččín-kırı˘",
+      "headword_simple": "iccinkiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2539-40"
+      ],
+      "english": [
+        "resembling a scorpion"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tém˘báññıdı˘ıččínkırın˘",
+          "english": "(s)he has a stinging tongue, lit. his (her) speech is like a scorpion."
+        }
+      ],
+      "categories": [
+        "animals",
+        "attributes"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 122
+    },
+    {
+      "headword": "íd˘",
+      "headword_simple": "id",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462",
+        "§4811",
+        "§2354",
+        "§2363"
+      ],
+      "english": [
+        "man (vir)",
+        "husband",
+        "person"
+      ],
+      "object_form": "ídk(ı)˘, ítk(ı)˘, ítt(ı)˘, -ki˘, -ti˘",
+      "plural_form": "íri˘",
+      "compounds": [
+        {
+          "form": "kán˘íd˘",
+          "meaning": "inmate of house, householder"
+        },
+        {
+          "form": "bélεdn˘íd˘",
+          "meaning": "person of the country, inhabitant, native; countryman, rustic"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ténn˘íd˘ısáíré?",
+          "english": "where is her husband?"
+        },
+        {
+          "nubian": "ín˘íd˘béndıgı˘",
+          "english": "this person begs (is a beggar)."
+        },
+        {
+          "nubian": "kánırı˘ágmunan˘",
+          "english": "the inmates are not at home."
+        }
+      ],
+      "etymology": "[nominal specialization of *id *doer, 'hard' §§2061, 2141; cp. ON. ειτ person GNT, s.v.]",
+      "arabic_translation": "رجل، زوج",
+      "categories": [
+        "people",
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 122
+    },
+    {
+      "headword": "ídd(ı)˘",
+      "headword_simple": "iddi",
+      "pos": "v.t.",
+      "english": [
+        "ask",
+        "inquire",
+        "question",
+        "ask of",
+        "inquire of",
+        "ask for",
+        "request"
+      ],
+      "etymology": "[< *ıgd(ı) (§§534, 1048) cause to tell < íg tell + -d caus. §2865; cp. ON. ετιλ, εκιλ πυνθάνομαι GNT, s.v.]",
+      "arabic_translation": "سأل",
+      "categories": [
+        "communication",
+        "verbs"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 122
+    }
+  ]
+}

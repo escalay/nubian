@@ -1,0 +1,862 @@
+{
+  "book_page_number": 144,
+  "letter_section": "S",
+  "entries": [
+    {
+      "headword": "saa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "saa"
+        }
+      ],
+      "english": [
+        "hour"
+      ],
+      "usage_examples": [
+        "ter saay-en from that hour"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sā'a-t",
+          "meaning": "hour"
+        }
+      ],
+      "arabic_translation": "ساعة",
+      "arabic_script": "ساعة",
+      "ipa": "/ˈsaː.a/",
+      "simple_roman": "saa",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ter saay-en. = from that hour."
+    },
+    {
+      "headword": "sāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sāb"
+        }
+      ],
+      "english": [
+        "cat"
+      ],
+      "variant_forms": [
+        "sāb mori"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sab'",
+          "meaning": "lion"
+        }
+      ],
+      "arabic_translation": "قط",
+      "arabic_script": "قط",
+      "ipa": "/ˈsaːb/",
+      "simple_roman": "saab",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "sāb mori. = wild cat."
+    },
+    {
+      "headword": "sábād",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "sábād"
+        },
+        {
+          "dialect": "M",
+          "form": "sabād"
+        }
+      ],
+      "english": [
+        "civet cat"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zabād",
+          "meaning": "civet"
+        }
+      ],
+      "arabic_translation": "زباد",
+      "arabic_script": "زباد",
+      "ipa": "/ˈsa.baːd/",
+      "simple_roman": "sabad",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "sāb"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "sa'b"
+        }
+      ],
+      "english": [
+        "clouds"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "sahāb",
+          "meaning": "clouds"
+        },
+        {
+          "language": "Hamitic",
+          "form": "sa' (acc. sa'b)",
+          "meaning": "clouds"
+        }
+      ],
+      "arabic_translation": "سحاب",
+      "arabic_script": "سحاب",
+      "ipa": "/ˈsaːb/",
+      "simple_roman": "saab",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sabāta",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sabāta"
+        },
+        {
+          "dialect": "K",
+          "form": "šabāt"
+        }
+      ],
+      "english": [
+        "thatch"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "sabāit",
+          "meaning": "thatch"
+        }
+      ],
+      "arabic_translation": "قش",
+      "arabic_script": "قش",
+      "ipa": "/sa.ˈbaː.ta/",
+      "simple_roman": "sabata",
+      "categories": [
+        "house",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sabē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sabē"
+        }
+      ],
+      "english": [
+        "wall"
+      ],
+      "variant_forms": [
+        "sobē"
+      ],
+      "arabic_translation": "جدار",
+      "arabic_script": "جدار",
+      "ipa": "/sa.ˈbeː/",
+      "simple_roman": "sabee",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sablo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sablo"
+        },
+        {
+          "dialect": "M",
+          "form": "salbo"
+        }
+      ],
+      "english": [
+        "weir",
+        "obstruction to the flow of water in a saqqia channel"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "sabal",
+          "meaning": "pour"
+        }
+      ],
+      "arabic_translation": "سد القناة",
+      "arabic_script": "سد",
+      "ipa": "/ˈsab.lo/",
+      "simple_roman": "sablo",
+      "categories": [
+        "agriculture",
+        "water"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sade",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "sade"
+        }
+      ],
+      "english": [
+        "bead"
+      ],
+      "arabic_translation": "خرزة",
+      "arabic_script": "خرزة",
+      "ipa": "/ˈsa.de/",
+      "simple_roman": "sade",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "saendi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "saendi"
+        }
+      ],
+      "english": [
+        "bait",
+        "carrion"
+      ],
+      "usage_examples": [
+        "sa-endi tīnga bait, carrion"
+      ],
+      "arabic_translation": "طعم",
+      "arabic_script": "طعم",
+      "ipa": "/sa.ˈen.di/",
+      "simple_roman": "saendi",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "sagar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "sagar"
+        }
+      ],
+      "english": [
+        "breast-pocket"
+      ],
+      "variant_forms": [
+        "šikal"
+      ],
+      "arabic_translation": "جيب الصدر",
+      "arabic_script": "جيب",
+      "ipa": "/ˈsa.gar/",
+      "simple_roman": "sagar",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "safāt-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "safāt-ti"
+        }
+      ],
+      "english": [
+        "very small trough of a water-wheel"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "safāt",
+          "meaning": "trough"
+        }
+      ],
+      "arabic_translation": "حوض الساقية الصغير",
+      "arabic_script": "حوض",
+      "ipa": "/sa.ˈfaːt.ti/",
+      "simple_roman": "safatti",
+      "categories": [
+        "agriculture",
+        "water",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sāfi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sāfi"
+        }
+      ],
+      "english": [
+        "chemise"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "şayif",
+          "meaning": "woollen garment"
+        }
+      ],
+      "arabic_translation": "قميص نسائي",
+      "arabic_script": "قميص",
+      "ipa": "/ˈsaː.fi/",
+      "simple_roman": "saafii",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sāi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "sāi"
+        }
+      ],
+      "english": [
+        "sunrise"
+      ],
+      "arabic_translation": "شروق الشمس",
+      "arabic_script": "شروق",
+      "ipa": "/ˈsaː.i/",
+      "simple_roman": "saai",
+      "categories": [
+        "time",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "sāi",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sāi"
+        }
+      ],
+      "english": [
+        "where"
+      ],
+      "variant_forms": [
+        "isai",
+        "sāi-r"
+      ],
+      "arabic_translation": "أين",
+      "arabic_script": "أين",
+      "ipa": "/ˈsaː.i/",
+      "simple_roman": "saai",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "sāi-r whither? = To where?"
+    },
+    {
+      "headword": "sai-i",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "sai-i"
+        }
+      ],
+      "english": [
+        "rainy season"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sayah",
+          "meaning": "dew (Somali)"
+        }
+      ],
+      "arabic_translation": "موسم الأمطار",
+      "arabic_script": "خريف",
+      "ipa": "/ˈsa.i.i/",
+      "simple_roman": "saii",
+      "categories": [
+        "time",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "sait",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "sait"
+        }
+      ],
+      "english": [
+        "olive"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šait",
+          "meaning": "olive (Coptic)"
+        },
+        {
+          "language": "Arabic",
+          "form": "zeit-ūn",
+          "meaning": "olive"
+        }
+      ],
+      "arabic_translation": "زيتون",
+      "arabic_script": "زيتون",
+      "ipa": "/ˈsa.it/",
+      "simple_roman": "sait",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Coptic",
+      "is_archaic": true
+    },
+    {
+      "headword": "sāk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sāk"
+        },
+        {
+          "dialect": "KD",
+          "form": "sākk"
+        }
+      ],
+      "english": [
+        "hew",
+        "wound"
+      ],
+      "variant_forms": [
+        "šāg"
+      ],
+      "arabic_translation": "جرح أو قطع",
+      "arabic_script": "جرح",
+      "ipa": "/ˈsaːk/",
+      "simple_roman": "saak",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sak",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "sak"
+        }
+      ],
+      "english": [
+        "tap"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "şakk",
+          "meaning": "beat violently"
+        },
+        {
+          "language": "Arabic",
+          "form": "sakḳ",
+          "meaning": "sound of a nail"
+        }
+      ],
+      "arabic_translation": "نقر أو طرق",
+      "arabic_script": "نقر",
+      "ipa": "/ˈsak/",
+      "simple_roman": "sak",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sake-dī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "sake-dī"
+        }
+      ],
+      "english": [
+        "men's apron"
+      ],
+      "variant_forms": [
+        "sakre-dī"
+      ],
+      "arabic_translation": "مئزر رجالي",
+      "arabic_script": "مئزر",
+      "ipa": "/sa.ˈke.diː/",
+      "simple_roman": "sakedii",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sákki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "sákki"
+        }
+      ],
+      "english": [
+        "small clay dish",
+        "flat wooden dish"
+      ],
+      "variant_forms": [
+        "kawayā",
+        "dákki"
+      ],
+      "arabic_translation": "طبق فخاري أو خشبي",
+      "arabic_script": "طبق",
+      "ipa": "/ˈsak.ki/",
+      "simple_roman": "sakki",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "sakre-dī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "sakre-dī"
+        },
+        {
+          "dialect": "KD",
+          "form": "sakar-di"
+        }
+      ],
+      "english": [
+        "women's short drawers"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zukra-t",
+          "meaning": "belly"
+        }
+      ],
+      "arabic_translation": "سروال نسائي قصير",
+      "arabic_script": "لباس",
+      "ipa": "/sak.ˈre.diː/",
+      "simple_roman": "sakredii",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "sal"
+        }
+      ],
+      "english": [
+        "word"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "hal, jāl",
+          "meaning": "word (Somali)"
+        }
+      ],
+      "arabic_translation": "كلمة",
+      "arabic_script": "كلمة",
+      "ipa": "/ˈsal/",
+      "simple_roman": "sal",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "salaglāg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "salaglāg"
+        }
+      ],
+      "english": [
+        "werewolf"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "silġ",
+          "meaning": "wolf"
+        },
+        {
+          "language": "Nilotic",
+          "form": "salaṅga",
+          "meaning": "jackal"
+        }
+      ],
+      "arabic_translation": "مستذئب",
+      "arabic_script": "مستذئب",
+      "ipa": "/sa.ˈla.glaːg/",
+      "simple_roman": "salaglaag",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "salatyē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "salatyē"
+        },
+        {
+          "dialect": "K",
+          "form": "selōčē"
+        }
+      ],
+      "english": [
+        "lance"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "salláṭṭye",
+          "meaning": "lance (Amharic)"
+        }
+      ],
+      "arabic_translation": "رمح",
+      "arabic_script": "رمح",
+      "ipa": "/sa.la.ˈtjeː/",
+      "simple_roman": "salatyee",
+      "categories": [
+        "tool",
+        "military"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Amharic",
+      "is_archaic": false
+    },
+    {
+      "headword": "saldyo",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "saldyo"
+        }
+      ],
+      "english": [
+        "lightning"
+      ],
+      "arabic_translation": "برق",
+      "arabic_script": "برق",
+      "ipa": "/ˈsal.djo/",
+      "simple_roman": "saldyo",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "salō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "salō"
+        },
+        {
+          "dialect": "M",
+          "form": "sāle"
+        }
+      ],
+      "english": [
+        "Acacia tortilis",
+        "Acacia seyal"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "sīyāl",
+          "meaning": "acacia"
+        }
+      ],
+      "arabic_translation": "سيال (نوع من الأكاسيا)",
+      "arabic_script": "سيال",
+      "ipa": "/sa.ˈloː/",
+      "simple_roman": "saloo",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Egyptian Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "sáléč",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "sáléč"
+        }
+      ],
+      "english": [
+        "a blow",
+        "strike"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "şalaġ",
+          "meaning": "beat"
+        }
+      ],
+      "arabic_translation": "ضربة",
+      "arabic_script": "ضربة",
+      "ipa": "/ˈsa.letʃ/",
+      "simple_roman": "salech",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "ōsi-n sáléč. = a kick (a blow of the foot)."
+    }
+  ],
+  "extraction_notes": "Extracted numerous terms related to tools, clothing, and nature from page 144. Noted distinctions between Kenzi and Mahas/Dongolawi forms (e.g., salō vs sāle). Many terms show Arabic and Egyptian-Arabic loanword origins."
+}

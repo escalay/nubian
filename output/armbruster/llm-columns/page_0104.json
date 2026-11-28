@@ -1,0 +1,830 @@
+{
+  "page_number": 104,
+  "total_entries": 31,
+  "entries": [
+    {
+      "headword": "ğέdar˘",
+      "headword_simple": "gedar",
+      "pos": "n.",
+      "english": [
+        "swearing",
+        "affirmation on oath",
+        "oath"
+      ],
+      "verb_forms": {
+        "present": "ğέdar˘ (-dȧr˘, -dεr˘)"
+      },
+      "usage_examples": [],
+      "arabic_translation": "حلف، قسم",
+      "categories": [
+        "customs",
+        "law"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğєdíd˘",
+      "headword_simple": "gedid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2256ff."
+      ],
+      "english": [
+        "swearing",
+        "affirmation on oath",
+        "oath"
+      ],
+      "arabic_translation": "حلف، قسم",
+      "categories": [
+        "customs",
+        "law"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğέdtı˘",
+      "headword_simple": "gedti",
+      "pos": "n.",
+      "grammar_refs": [
+        "§706",
+        "§2325α"
+      ],
+      "english": [
+        "swearing",
+        "oath"
+      ],
+      "verb_forms": {
+        "present": "ğέdtı˘ (ğέttı˘)"
+      },
+      "usage_examples": [],
+      "arabic_translation": "حلف، قسم",
+      "categories": [
+        "customs",
+        "law"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğέd-an",
+      "headword_simple": "ged-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to swear",
+        "let swear"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "fεgírro˘ğέdá˘",
+          "english": "let him (her) swear on (the tomb of) the holy man."
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğέd-bū-",
+      "headword_simple": "ged-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3927ff.",
+        "3938"
+      ],
+      "english": [
+        "be in a sworn state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "έn˘ğέdbūn, tékkı˘ğєtkírkoran˘",
+          "english": "the woman is sworn, they have sworn her."
+        }
+      ],
+      "categories": [
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğєdr-ε-nóg",
+      "headword_simple": "gedre-nog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4048ff."
+      ],
+      "english": [
+        "go to swear"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğєdr-ε-nóg-bū-",
+      "headword_simple": "gedre-nog-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§546",
+        "4058"
+      ],
+      "english": [
+        "be on one's way to swear"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "fεgírro˘ğєdrεnógbūran˘",
+          "english": "they are on their way to swear on (the tomb of) the holy man."
+        }
+      ],
+      "categories": [
+        "actions",
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğєdεd-ā́g-",
+      "headword_simple": "geded-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§3877ff."
+      ],
+      "english": [
+        "be in the situation of having sworn"
+      ],
+      "categories": [
+        "actions",
+        "states"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğέdk-ır",
+      "headword_simple": "gedk-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3683"
+      ],
+      "english": [
+        "cause or allow to swear",
+        "administer oath to swear"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "actions",
+        "law"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğєdíd˘",
+      "headword_simple": "gedid",
+      "pos": "adj.",
+      "english": [
+        "new",
+        "fresh"
+      ],
+      "object_form": "ğєdídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘",
+      "plural_form": "ğєdídı˘",
+      "usage_examples": [
+        {
+          "nubian": "ı̄sáı-tε˘ğєdít?",
+          "english": "which is the newer (newest)?"
+        }
+      ],
+      "etymology": "[< Ar. جديد id.]",
+      "arabic_translation": "جديد",
+      "arabic_script": "جديد",
+      "ipa": "/ɟɛˈdiːd/",
+      "categories": [
+        "descriptors"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğєdíd-an-",
+      "headword_simple": "gedid-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become new",
+        "grow afresh"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "έssıg˘έlkın˘ğєdídnın˘",
+          "english": "if it gets water it grows afresh."
+        }
+      ],
+      "categories": [
+        "nature",
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğέham˘",
+      "headword_simple": "geham",
+      "english": [
+        "cheek"
+      ],
+      "compounds": [
+        {
+          "form": "ğáham˘",
+          "meaning": "cheek"
+        }
+      ],
+      "arabic_translation": "خد",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğєhέnnєb",
+      "headword_simple": "gehenneb",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1288"
+      ],
+      "english": [
+        "hell"
+      ],
+      "object_form": "ğєhєnnέbk(ı)˘, -έpk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "tír˘ğєhέnnέbır˘",
+          "english": "they are in hell."
+        },
+        {
+          "nubian": "έn˘ğєhέnnεbır˘nók!",
+          "english": "go to hell! (lit. go to your hell!)"
+        }
+      ],
+      "etymology": "[< Ar. جهنّم id. §1288]",
+      "arabic_translation": "جهنم",
+      "arabic_script": "جهنّم",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğєhєnnέm-d(ı)˘",
+      "headword_simple": "gehennem-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to hell",
+        "hellish",
+        "infernal"
+      ],
+      "categories": [
+        "religion",
+        "descriptors"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 104
+    },
+    {
+      "headword": "ğεhɛnnéb˘kırɪ",
+      "headword_simple": "gehennebkiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2539-40"
+      ],
+      "english": [
+        "resembling hell"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tím˘béled˘ğεhɛnnéb˘kırın",
+          "english": "their country is like hell."
+        }
+      ],
+      "categories": [
+        "description"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğέkk(ı)",
+      "headword_simple": "gekk(i)",
+      "english": [
+        "jug"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğέkk(ı) = ğάkk(ı)",
+          "english": "jug"
+        }
+      ],
+      "categories": [
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğέkk(ı)",
+      "headword_simple": "gekk(i)",
+      "grammar_refs": [
+        "§ 1111"
+      ],
+      "english": [
+        "go and relieve nature"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğέkk(ı) go and relieve nature, s.v. ğú.",
+          "english": "go and relieve nature"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğέl",
+      "headword_simple": "gel",
+      "grammar_refs": [
+        "§ 1111"
+      ],
+      "english": [
+        "go and find"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğέl go and find, s.v. ğú.",
+          "english": "go and find"
+        }
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğέllı",
+      "headword_simple": "gelli",
+      "pos": "n.",
+      "english": [
+        "affair",
+        "matter",
+        "occupation",
+        "business",
+        "work",
+        "task",
+        "job"
+      ],
+      "object_form": "-lıg˘",
+      "plural_form": "-lı́nč(ı)˘",
+      "verb_forms": {
+        "participle": "ğέllık˘kőL"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ğέllı˘tέnnár˘dān",
+          "english": "(s)he (it) is occupied (engaged, busy)."
+        },
+        {
+          "nubian": "έr˘mının˘ğέllıg˘āgάwın?",
+          "english": "what work (lit. the work of what) are you doing?"
+        },
+        {
+          "nubian": "ğέllık˘kőran",
+          "english": "they have work."
+        },
+        {
+          "nubian": "ğέllık˘kőmunan",
+          "english": "they have not got work."
+        },
+        {
+          "nubian": "εr˘ğέllık˘kőná?",
+          "english": "have you got work? (... a job?)"
+        }
+      ],
+      "etymology": "[stereotyped form of ğ-έllı (the fact that) I go and find, s.v. ğú, § 2385; cpd. with ON. δαλλ λατρεία GNT, s.v., δαλλι ZNG, s.v.]",
+      "categories": [
+        "work",
+        "business"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğέllı˘kō-",
+      "headword_simple": "gellikoo-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 4118"
+      ],
+      "english": [
+        "be occupied",
+        "engaged",
+        "busy"
+      ],
+      "verb_forms": {
+        "present": "âı˘ğέllıkōrı˘; perf. âı˘ğεllı˘kőgorı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "εr˘ğέllıkőná?",
+          "english": "are you engaged (... busy)?"
+        }
+      ],
+      "categories": [
+        "states",
+        "work"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğεllıg˘āg˘ā́u",
+      "headword_simple": "gelligagaau",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 5632"
+      ],
+      "english": [
+        "be engaged in working",
+        "be labouring",
+        "be at work",
+        "habitually work",
+        "labour habitually"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tér˘dúngık˘kőmεnnon˘ğεllıgāgā́umunun",
+          "english": "though he has no money he is not working."
+        }
+      ],
+      "categories": [
+        "actions",
+        "work"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğέllıg˘ā́u",
+      "headword_simple": "gelligaau",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 1879",
+        "§ 3747α, b, 2",
+        "§ 5578"
+      ],
+      "english": [
+        "work",
+        "labour"
+      ],
+      "verb_forms": {
+        "present": "âı˘ğέllıgā́urı˘, εr˘ğέllıgā́wın˘ (˘-ʼ, -wĩ, -wí-).impetat. ğέllıgā́u!"
+      },
+      "categories": [
+        "actions",
+        "work"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğεllıg˘āu˘kátt(ı)",
+      "headword_simple": "gelligaaukatt(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2534-5c"
+      ],
+      "english": [
+        "hard-working",
+        "industrious",
+        "diligent"
+      ],
+      "object_form": "-tıg˘",
+      "plural_form": "-tınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘őgığ˘ğεllıgāukáttın",
+          "english": "this man is industrious."
+        }
+      ],
+      "categories": [
+        "personality"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğέm",
+      "headword_simple": "gem",
+      "pos": "c. gen.",
+      "english": [
+        "pocket"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ğέm c. gen. of ğέb pocket.",
+          "english": "c. gen. of ğέb pocket."
+        }
+      ],
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğέmb(ı)",
+      "headword_simple": "gemb(i)",
+      "pos": "n.",
+      "english": [
+        "side",
+        "labium"
+      ],
+      "object_form": "-bıg˘",
+      "plural_form": "-bınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "tér˘kán˘ğέmbır˘",
+          "english": "it is at (on) the side of the house."
+        },
+        {
+          "nubian": "kúm˘ğέmb(ı)",
+          "english": "boat's side."
+        },
+        {
+          "nubian": "kumáttεn˘ğέmb(ı)",
+          "english": "labium (labia pudendi muliebris)."
+        }
+      ],
+      "etymology": "[< جنب id.]",
+      "arabic_translation": "جنب",
+      "arabic_script": "جنب",
+      "categories": [
+        "anatomy",
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğέn",
+      "headword_simple": "gen",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 956d",
+        "§ 4696d"
+      ],
+      "english": [
+        "year"
+      ],
+      "object_form": "ğέng(ı)˘, -gi˘",
+      "plural_form": "ğέnı˘",
+      "etymology": "[cp. ON. δει, γεμ id. GNT, s.v.; TEG, § 614, 1].",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 104
+    },
+    {
+      "headword": "ğén˘",
+      "headword_simple": "ğen",
+      "pos": "n.",
+      "english": [
+        "year"
+      ],
+      "verb_forms": {
+        "present": "ğén˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ter˘ğén˘digríg˘índ˘εgó",
+          "english": "(s)he (it) was (has been) here many years."
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 104
+    },
+    {
+      "headword": "ín˘ğén˘",
+      "headword_simple": "inğen",
+      "pos": "n.",
+      "english": [
+        "this year"
+      ],
+      "verb_forms": {
+        "present": "ín˘ğén˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ín˘ğén˘ódun",
+          "english": "this year is cold."
+        },
+        {
+          "nubian": "ı́ňğεn˘ódun",
+          "english": "this year is cold."
+        },
+        {
+          "nubian": "ıngěng(ı)˘ (-gi̮)",
+          "english": "this year (adverbial)"
+        },
+        {
+          "nubian": "ıngěng˘ódun",
+          "english": "this year it's cold."
+        },
+        {
+          "nubian": "béntı˘níndı˘dólmunun, ıngěndı˘dóllı",
+          "english": "I don't want last year's dates, I want this year's."
+        }
+      ],
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 104
+    },
+    {
+      "headword": "ğεnğεníssε˘",
+      "headword_simple": "ğenğenisse",
+      "pos": "n.",
+      "english": [
+        "lizard"
+      ],
+      "object_form": "-sεg˘",
+      "plural_form": "-sεnč(ı)˘",
+      "verb_forms": {
+        "present": "ğεnğεníssε"
+      },
+      "usage_examples": [],
+      "categories": [
+        "animals",
+        "reptiles"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 104
+    },
+    {
+      "headword": "ğεnzír",
+      "headword_simple": "ğenzir",
+      "pos": "n.",
+      "english": [
+        "chain"
+      ],
+      "object_form": "-írk(ı)˘, -ki̮",
+      "plural_form": "-íri̮",
+      "verb_forms": {
+        "present": "ğεnzír"
+      },
+      "usage_examples": [],
+      "arabic_translation": "سلسلة",
+      "arabic_script": "جنزير",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 104
+    },
+    {
+      "headword": "ğέr",
+      "headword_simple": "ğer",
+      "pos": "n.",
+      "english": [
+        "back"
+      ],
+      "object_form": "ğέrk(ı)˘, -ki̮",
+      "plural_form": "ğέri̮",
+      "verb_forms": {
+        "present": "ğέr"
+      },
+      "usage_examples": [
+        {
+          "nubian": "án˘ğεr˘âıg˘óddıń",
+          "english": "my back hurts me."
+        },
+        {
+          "nubian": "ín-ğεr˘",
+          "english": "back of hand(s)."
+        },
+        {
+          "nubian": "kán˘ğέrro˘dámunun",
+          "english": "behind the house there is none."
+        },
+        {
+          "nubian": "ter˘kóbıń˘ğέrró",
+          "english": "(s)he (it) is behind the door."
+        },
+        {
+          "nubian": "ğebéln˘ğέrró",
+          "english": "(s)he (it) is (they are) behind the mountain."
+        },
+        {
+          "nubian": "ğówwı˘kán˘ğέrké",
+          "english": "the tree is (trees are) behind the house."
+        },
+        {
+          "nubian": "kán˘ğέrkεt˘tébıń",
+          "english": "(s)he (it) stands behind the house."
+        }
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 104
+    }
+  ]
+}

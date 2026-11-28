@@ -1,0 +1,611 @@
+{
+  "book_page_number": 39,
+  "letter_section": "D",
+  "entries": [
+    {
+      "headword": "dū",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dū"
+        },
+        {
+          "dialect": "M",
+          "form": "dūw"
+        }
+      ],
+      "english": [
+        "come",
+        "come about"
+      ],
+      "variant_forms": [
+        "dūe-fā-mini",
+        "dēfān"
+      ],
+      "cognates": [],
+      "arabic_translation": "jāʼ",
+      "arabic_script": "جاء",
+      "ipa": "/ˈduː/",
+      "simple_roman": "duu",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay dū-ri. = I come."
+    },
+    {
+      "headword": "duarš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "duarš"
+        }
+      ],
+      "english": [
+        "run"
+      ],
+      "cognates": [],
+      "arabic_translation": "yarkuḍ",
+      "arabic_script": "يركض",
+      "ipa": "/duˈarʃ/",
+      "simple_roman": "duarsh",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "duarši-šu! = Run away!"
+    },
+    {
+      "headword": "dub",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dub"
+        }
+      ],
+      "english": [
+        "vulture"
+      ],
+      "cognates": [],
+      "arabic_translation": "nasr",
+      "arabic_script": "نسر",
+      "ipa": "/dub/",
+      "simple_roman": "dub",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dub-gā dūl-re. = I see a vulture."
+    },
+    {
+      "headword": "dub",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dub"
+        },
+        {
+          "dialect": "KD",
+          "form": "dub-ē"
+        }
+      ],
+      "english": [
+        "curse"
+      ],
+      "cognates": [],
+      "arabic_translation": "yalʻan",
+      "arabic_script": "يلعن",
+      "ipa": "/dub/",
+      "simple_roman": "dub",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tar-ga dub-ri. = I curse him."
+    },
+    {
+      "headword": "dūdū",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "dūdū"
+        }
+      ],
+      "english": [
+        "baby at the breast"
+      ],
+      "cognates": [],
+      "arabic_translation": "raḍīʻ",
+      "arabic_script": "رضيع",
+      "ipa": "/ˈduːduː/",
+      "simple_roman": "duduu",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "dūg",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dūdū aman-ga nī-re. = The baby drinks water."
+    },
+    {
+      "headword": "dūdū",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "dūdū"
+        }
+      ],
+      "english": [
+        "thunder"
+      ],
+      "variant_forms": [
+        "udūd-ē",
+        "semā-n dūdū"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "Ku. totō"
+        }
+      ],
+      "arabic_translation": "raʻd",
+      "arabic_script": "رعد",
+      "ipa": "/ˈduːduː/",
+      "simple_roman": "duduu",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dūg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dūg"
+        }
+      ],
+      "english": [
+        "suck",
+        "lick",
+        "taste"
+      ],
+      "variant_forms": [
+        "duñússi"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. dug"
+        }
+      ],
+      "arabic_translation": "yamtaṣṣ",
+      "arabic_script": "يمتص",
+      "ipa": "/duːg/",
+      "simple_roman": "duug",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dūg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dūg"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲇⲟⲩⲕ"
+        }
+      ],
+      "english": [
+        "pray",
+        "worship"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Som. tuko"
+        }
+      ],
+      "arabic_translation": "yuṣallī",
+      "arabic_script": "يصلي",
+      "ipa": "/duːg/",
+      "simple_roman": "duug",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dugil",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dugil"
+        }
+      ],
+      "english": [
+        "pile up"
+      ],
+      "cognates": [],
+      "arabic_translation": "yukawwim",
+      "arabic_script": "يكوم",
+      "ipa": "/duˈgil/",
+      "simple_roman": "dugil",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dugis",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dugis"
+        }
+      ],
+      "english": [
+        "roof over"
+      ],
+      "variant_forms": [
+        "duksi-d"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Som. duk-si",
+          "meaning": "shelter"
+        }
+      ],
+      "arabic_translation": "yusaqqif",
+      "arabic_script": "يسقف",
+      "ipa": "/duˈgis/",
+      "simple_roman": "dugis",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dūgu",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dūgu"
+        },
+        {
+          "dialect": "D",
+          "form": "duñgi"
+        }
+      ],
+      "english": [
+        "money"
+      ],
+      "cognates": [],
+      "arabic_translation": "nuqūd",
+      "arabic_script": "نقود",
+      "ipa": "/ˈduːgu/",
+      "simple_roman": "duugu",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "dūgu-ga tē-ne. = Give me the money."
+    },
+    {
+      "headword": "dugud",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dugud"
+        },
+        {
+          "dialect": "M",
+          "form": "dugdi"
+        }
+      ],
+      "english": [
+        "battlefield",
+        "enemy"
+      ],
+      "cognates": [],
+      "arabic_translation": "sāḥat al-maʻrakah",
+      "arabic_script": "ساحة المعركة",
+      "ipa": "/duˈgud/",
+      "simple_roman": "dugud",
+      "categories": [
+        "military"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dugún-ti",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dugún-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "dugút-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "jugút-ti"
+        }
+      ],
+      "english": [
+        "pot-carrying wheel of a waterwheel"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Bed. dúgūra",
+          "meaning": "water-pot"
+        },
+        {
+          "language": "Semitic",
+          "form": "Ti. šages"
+        }
+      ],
+      "arabic_translation": "ʻajalat as-sāqiyah",
+      "arabic_script": "عجلة الساقية",
+      "ipa": "/duˈgun.ti/",
+      "simple_roman": "dugun-ti",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dúgur",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dúgur"
+        },
+        {
+          "dialect": "D",
+          "form": "duñur"
+        }
+      ],
+      "english": [
+        "blind"
+      ],
+      "cognates": [],
+      "arabic_translation": "ʼaʻmá",
+      "arabic_script": "أعمى",
+      "ipa": "/ˈdu.gur/",
+      "simple_roman": "dugur",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter dúgur-re. = He is blind."
+    },
+    {
+      "headword": "dúgus",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "dúgus"
+        },
+        {
+          "dialect": "DM",
+          "form": "dúñus"
+        }
+      ],
+      "english": [
+        "entrails"
+      ],
+      "cognates": [],
+      "arabic_translation": "ʼaḥshāʼ",
+      "arabic_script": "أحشاء",
+      "ipa": "/ˈdu.gus/",
+      "simple_roman": "dugus",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "duk",
+      "pos": "v.i & t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "duk"
+        }
+      ],
+      "english": [
+        "lift",
+        "raise",
+        "extract",
+        "save",
+        "put to",
+        "harness",
+        "forge iron",
+        "heave a sigh",
+        "doff clothes"
+      ],
+      "variant_forms": [
+        "duk-kir",
+        "duk-ir",
+        "duk-are"
+      ],
+      "usage_examples": [
+        "kinisē-gi duk = pull out thorns",
+        "nefís-ka duk = heave a sigh",
+        "kāde-gi duk = doff clothes"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ba. dok",
+          "meaning": "raise"
+        },
+        {
+          "language": "Nilotic",
+          "form": "Bag. digi",
+          "meaning": "carry"
+        }
+      ],
+      "arabic_translation": "yarfaʻ",
+      "arabic_script": "يرفع",
+      "ipa": "/duk/",
+      "simple_roman": "duk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "duki",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "duki"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tuka"
+        }
+      ],
+      "english": [
+        "goatskin bag"
+      ],
+      "cognates": [],
+      "arabic_translation": "qirbah",
+      "arabic_script": "قربة",
+      "ipa": "/du.ki/",
+      "simple_roman": "duki",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dukul",
+      "pos": "s",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "dukul"
+        }
+      ],
+      "english": [
+        "trap for hares",
+        "wooden lock"
+      ],
+      "cognates": [
+        {
+          "language": "Nubian",
+          "form": "tukul"
+        }
+      ],
+      "arabic_translation": "fakhkh",
+      "arabic_script": "فخ",
+      "ipa": "/du.kul/",
+      "simple_roman": "dukul",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "dū-l",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "dū-l"
+        },
+        {
+          "dialect": "M",
+          "form": "dawū-r"
+        }
+      ],
+      "english": [
+        "great",
+        "long",
+        "old"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "Ba. du"
+        }
+      ],
+      "arabic_translation": "kabīr",
+      "arabic_script": "كبير",
+      "ipa": "/duːl/",
+      "simple_roman": "duul",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tōd dūl = the eldest son."
+    }
+  ],
+  "extraction_notes": "Entries extracted from page 39. Includes verbal roots like dūg and duk, and common adjectives like dū-l. Dialect forms consolidated into forms array."
+}

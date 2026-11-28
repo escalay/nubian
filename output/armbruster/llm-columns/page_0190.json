@@ -1,0 +1,738 @@
+{
+  "page_number": 190,
+  "total_entries": 34,
+  "entries": [
+    {
+      "headword": "săŵır-an",
+      "headword_simple": "sawir-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to mingle",
+        "let mingle"
+      ],
+      "verb_forms": {
+        "present": "săŵur-"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 190
+    },
+    {
+      "headword": "săŵır-ā́u",
+      "headword_simple": "sawir-au",
+      "pos": "v.t.",
+      "english": [
+        "make by mingling"
+      ],
+      "verb_forms": {
+        "present": "săŵur-"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 190
+    },
+    {
+      "headword": "săŵıred-ắg-",
+      "headword_simple": "sawired-ag-",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having mingled"
+      ],
+      "verb_forms": {
+        "present": "săŵur-"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 190
+    },
+    {
+      "headword": "săŵır-ɛttā́",
+      "headword_simple": "sawir-ettaa",
+      "pos": "v.t.",
+      "english": [
+        "bring after mingling"
+      ],
+      "verb_forms": {
+        "present": "săŵur-"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 190
+    },
+    {
+      "headword": "sábăb˘",
+      "headword_simple": "sabab",
+      "pos": "n.",
+      "english": [
+        "cause",
+        "reason",
+        "motive"
+      ],
+      "object_form": "sábábk(ı)˘, -ápk(ı)˘, -kı˘",
+      "plural_form": "sábábı˘",
+      "arabic_translation": "سبب",
+      "arabic_script": "سبب",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 190
+    },
+    {
+      "headword": "sábăd˘",
+      "headword_simple": "sabad",
+      "pos": "n.",
+      "english": [
+        "rigid basket"
+      ],
+      "object_form": "sábádk(ı)˘, -átk(ı)˘, -átt(ı)˘ § 2462, -kı˘, -tı˘",
+      "plural_form": "sábádı˘",
+      "etymology": "[ < سبت id.]",
+      "arabic_translation": "سلة، سبت",
+      "arabic_script": "سبت",
+      "categories": [
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 190
+    },
+    {
+      "headword": "såkíbɛ˘",
+      "headword_simple": "sakibe",
+      "pos": "n.",
+      "english": [
+        "sack"
+      ],
+      "plural_form": "-bȧ˘, -ba˘",
+      "categories": [
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 190
+    },
+    {
+      "headword": "sāuākın",
+      "headword_simple": "saauakin",
+      "pos": "n.",
+      "english": [
+        "Suakin"
+      ],
+      "object_form": "-ākíng(ı)˘, -gi˘",
+      "usage_examples": [
+        {
+          "nubian": "sāuākíndo˘",
+          "english": "at (to) Suákin."
+        },
+        {
+          "nubian": "sāuākíndo˘",
+          "english": "(s)he (it) is (they are) at Suákin."
+        }
+      ],
+      "etymology": "[ < سواكن < Beḍ. ó-sók-ıb at (to) the market (sók < سوق); taken popularly as pl. of ساكنة female dweller; see E. M. Roper, SNR, xxii, ii, pp. 293-4].",
+      "arabic_translation": "سواكن",
+      "arabic_script": "سواكن",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 190
+    },
+    {
+      "headword": "˘sɛ˘",
+      "headword_simple": "se",
+      "pos": "adv.",
+      "english": [
+        "where?",
+        "whither?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ér˘sɛ˘kombáŋkomɛn?",
+          "english": "where have you not got better? formula=I hope you are quite better (§ 6254)."
+        },
+        {
+          "nubian": "hám dılıllá!",
+          "english": "praise be to God!"
+        }
+      ],
+      "categories": [
+        "questions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 190
+    },
+    {
+      "headword": "˘sé?",
+      "headword_simple": "se",
+      "pos": "interr.",
+      "english": [
+        "where are?",
+        "where is?",
+        "where are (pl.)?"
+      ],
+      "verb_forms": {
+        "present": "isāíré?"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tér˘sé?",
+          "english": "where is (s)he (it)?"
+        },
+        {
+          "nubian": "tír˘sé?",
+          "english": "where are they?"
+        },
+        {
+          "nubian": "ká˘sé?",
+          "english": "where is the house?"
+        },
+        {
+          "nubian": "kušár˘sé?",
+          "english": "where is the key?"
+        },
+        {
+          "nubian": "én˘hánu˘sé?",
+          "english": "where is your donkey?"
+        }
+      ],
+      "categories": [
+        "questions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 190
+    },
+    {
+      "headword": "s-án-?",
+      "headword_simple": "s-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3915",
+        "§ 5588"
+      ],
+      "english": [
+        "go where to?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "sg. 1 âı˘sándı?",
+          "english": "where do I (shall I, am I to) go to? (§ 5369b)"
+        }
+      ],
+      "categories": [
+        "motion",
+        "questions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 190
+    },
+    {
+      "headword": "sám-bū-",
+      "headword_simple": "sambu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be going where?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āı˘sámbūrì?",
+          "english": "where am I going to?"
+        },
+        {
+          "nubian": "εr˘sámbūn? (-bū̃?, -bū?, -bú?)",
+          "english": "where are you going to?"
+        }
+      ],
+      "categories": [
+        "motion",
+        "question"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 190
+    },
+    {
+      "headword": "sέbεb˘",
+      "headword_simple": "sebeb",
+      "pos": "n.",
+      "english": [
+        "cause",
+        "reason",
+        "motive"
+      ],
+      "verb_forms": {
+        "present": "āı˘sámbūrì?"
+      },
+      "usage_examples": [],
+      "etymology": "[< سبب id.]",
+      "arabic_translation": "سبب",
+      "arabic_script": "سبب",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 190
+    },
+    {
+      "headword": "sεbέb-kıññ(ı)˘",
+      "headword_simple": "sebeb-kinni",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "devoid of cause, etc."
+      ],
+      "usage_examples": [],
+      "categories": [
+        "descriptive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 190
+    },
+    {
+      "headword": "sεbέbkıññı-r˘",
+      "headword_simple": "sebebkinnir",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§6007"
+      ],
+      "english": [
+        "without cause, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tέρ˘sεbεbkıññır˘sínnebūn˘",
+          "english": "(s)he is angry without a reason."
+        }
+      ],
+      "categories": [
+        "adverb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 190
+    },
+    {
+      "headword": "sεbtέ",
+      "headword_simple": "sebte",
+      "pos": "v.i.",
+      "english": [
+        "be firm",
+        "be fixed",
+        "be steady",
+        "be still"
+      ],
+      "verb_forms": {
+        "present": "āı˘sεbtέrı˘ ; perf. āı˘sεbtέgorì˘ (N. -έko-, -έho-). imperative. sebté!"
+      },
+      "etymology": "[< ثابت firm, etc. + -έ §3631]",
+      "arabic_translation": "ثابت",
+      "arabic_script": "ثابت",
+      "categories": [
+        "state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 190
+    },
+    {
+      "headword": "sɛbtĕrar˘",
+      "headword_simple": "sebterar",
+      "pos": "n.",
+      "english": [
+        "firmness"
+      ],
+      "verb_forms": {
+        "present": "sɛpt- or -rar˘"
+      },
+      "usage_examples": [],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛbtĕríd˘",
+      "headword_simple": "sebterid",
+      "pos": "n.",
+      "english": [
+        "firmness"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛbtĕr-an",
+      "headword_simple": "sebter-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to be firm",
+        "let be firm"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛbtĕ-bŭ-",
+      "headword_simple": "sebte-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a firm state or condition"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛbtĕ-b-an",
+      "headword_simple": "sebte-b-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to be in a firm state or condition",
+        "let be in a firm state or condition"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "énn-is˘sɛptĕban",
+          "english": "keep your hand(s) steady."
+        }
+      ],
+      "categories": [
+        "speech",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛbtĕr-ɛ-má-",
+      "headword_simple": "sebter-e-ma",
+      "pos": "v.i.",
+      "english": [
+        "become unable to be firm"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "séd˘",
+      "headword_simple": "sed",
+      "pos": "n.",
+      "english": [
+        "hunting"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< صيد id.]",
+      "arabic_translation": "صيد",
+      "arabic_script": "صيد",
+      "categories": [
+        "activities"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "ségıf˘",
+      "headword_simple": "segif",
+      "pos": "n.",
+      "english": [
+        "roof"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "architecture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "séhɛm˘",
+      "headword_simple": "sehem",
+      "pos": "n.",
+      "english": [
+        "5/76th part",
+        "1/24 girād (square measure)"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< سهم id.]",
+      "arabic_translation": "سهم",
+      "arabic_script": "سهم",
+      "categories": [
+        "measurements"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛjjıdé",
+      "headword_simple": "sejjide",
+      "pos": "v.t.",
+      "english": [
+        "hunt"
+      ],
+      "verb_forms": {
+        "present": "âı˘sɛjjıdéri˘-n˘-g-s- §678) keep your hand(s §4696a) steady.\\nsɛbtĕr-ɛ-má- (sɛpt-; §§4016-17, 4036, 4041) v.i. become unable to be firm, etc.\\nséd˘ n. hunting [< Ar. صيد id.]\\nobj. sédk(ı)˘, sétk(ı)˘, sétt(ı)˘ § 2462, -ki˘, -ti˘.\\ngen. sédnu˘, sénc.\\nsén-d(ı)˘ (§§ 2545 ff.) adj. appertaining to hunting.\\nségıf˘ n. roof = ságıf˘.\\nséhɛm˘ n. 5/76th part, 1/24 girād (square measure) [< Ar. سهم id.]\\nobj. sehɛmg(ı)˘, -gi˘.\\npl. séhɛmı˘.\\nsɛjjıdé (sɛjjıdé § 1381) v.t. hunt [< a stem of Sudan Ar. إصيد = تصيد id. + -ĕ §3652].\\nind. pres. âı˘sɛjjıdéri˘; perf. âı˘sɛjjıdégori˘ (N. -éko-, -ého-).\\nimperat. sɛjjıdél\\ngélıs˘sɛjjıdéran (-s˘s- < -g˘s- § 678) they hunt (the) gazelles.\\nsɛkíbe˘ (sàk-, sak-, -bà˘, -ba˘) n. sack [< Ar. سكيبة id.]\\nobj. -bɛg˘.\\npl. -bɛnč(ı)˘.\\nsɛlgé v.t. boil (in a liquid) [< Ar. سلق boiling + -ĕ § 3616].\\nind. pres. âı˘sɛlgéri˘; perf. âı˘sɛlgégori˘ (N. -éko-, -ého-).\\nimperat. sɛlgél\\nN. kúmbus˘sɛlgékori˘ (-s˘s- < -g˘s- § 678) I (have) boiled the egg(s § 4696d).\\nsɛlgĕrar˘ (-rar˘; §§ 2200ff., 2207) and sɛlgĕríd˘ (§§ 2256ff., 2260) n. boiling.\\nsɛlgĕr-an (§§ 3890ff., 3899) v.t. tell to boil, let boil.\\nsɛlgé-bŭ- (§ 3931β) v.i. stat. be in a boiled state or condition.\\nkúmbu˘sɛlgébūn˘ the egg is (has been, eggs are, have been) boiled.\\nsɛlgé-dĕn (§§ 3996-7) v.t. after boiling give (to the speaker), boil for (the speaker).\\nkúmb˘ówwıs˘sɛlgédēn˘ (-s˘- < -g˘s- § 678) boil me two eggs.\\nsɛlgé-kattı- (N. -éha-; § 4093) v.p. be boiled.\\nsɛlgēred-āg- (§§ 3877ff.) v.t. be in the situation of having boiled.\\nkúmbus˘sɛlgēredágın˘ (s)he has boiled the eggs.\",\n    \"column_notes\": \"Entries cover terms for stability (sɛbt-), hunting (séd-), measures (séhɛm), and boiling (sɛlgé-). The symbol ˘ is frequently used to show morphological connections and assimilation (e.g., -s˘s- < -g˘s-).\"\n  }\n]\n}"
+      },
+      "usage_examples": [
+        {
+          "nubian": "gélıs˘sɛjjıdéran",
+          "english": "they hunt (the) gazelles."
+        }
+      ],
+      "etymology": "[< a stem of Sudan Ar. إصيد = تصيد id. + -ĕ §3652]",
+      "arabic_translation": "يصطاد",
+      "arabic_script": "إصيد = تصيد",
+      "categories": [
+        "activities"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛkíbe˘",
+      "headword_simple": "sekibe",
+      "pos": "n.",
+      "english": [
+        "sack"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< سكيبة id.]",
+      "arabic_translation": "شوال",
+      "arabic_script": "سكيبة",
+      "categories": [
+        "household",
+        "objects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛlgé",
+      "headword_simple": "selge",
+      "pos": "v.t.",
+      "english": [
+        "boil (in a liquid)"
+      ],
+      "verb_forms": {
+        "present": "âı˘sɛlgéri˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "N. kúmbus˘sɛlgékori˘",
+          "english": "I (have) boiled the egg(s)."
+        }
+      ],
+      "etymology": "[< سلق boiling + -ĕ §3616]",
+      "arabic_translation": "سلق",
+      "arabic_script": "سلق",
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛlgĕrar˘",
+      "headword_simple": "selgerar",
+      "pos": "n.",
+      "english": [
+        "boiling"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛlgĕr-an",
+      "headword_simple": "selger-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to boil",
+        "let boil"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "speech",
+        "cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛlgé-bŭ-",
+      "headword_simple": "selge-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a boiled state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúmbu˘sɛlgébūn˘",
+          "english": "the egg is (has been, eggs are, have been) boiled."
+        }
+      ],
+      "categories": [
+        "cooking",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛlgé-dĕn",
+      "headword_simple": "selge-den",
+      "pos": "v.t.",
+      "english": [
+        "after boiling give (to the speaker)",
+        "boil for (the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúmb˘ówwıs˘sɛlgédēn˘",
+          "english": "boil me two eggs."
+        }
+      ],
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛlgé-kattı-",
+      "headword_simple": "selge-katti",
+      "pos": "v.p.",
+      "english": [
+        "be boiled"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    },
+    {
+      "headword": "sɛlgēred-āg-",
+      "headword_simple": "selgered-ag",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having boiled"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúmbus˘sɛlgēredágın˘",
+          "english": "(s)he has boiled the eggs."
+        }
+      ],
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 190
+    }
+  ]
+}

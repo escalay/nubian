@@ -1,0 +1,913 @@
+{
+  "page_number": 73,
+  "total_entries": 37,
+  "entries": [
+    {
+      "headword": "dūland-ε-dól-",
+      "headword_simple": "dulande-dol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3978"
+      ],
+      "english": [
+        "be about to become great, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "úru˘dūlandεdólın˘",
+          "english": "the river is about to rise."
+        }
+      ],
+      "arabic_translation": "يوشك أن يعظم",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dūlanεd-ā́g-",
+      "headword_simple": "dulaned-aag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in a condition of having become great, etc.",
+        "be in an increased condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ambáb˘dūlanεdā́gın˘",
+          "english": "my father is an aged man."
+        }
+      ],
+      "arabic_translation": "يكون في حالة تعاظم",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dūlg-ır",
+      "headword_simple": "dulg-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3702"
+      ],
+      "english": [
+        "cause or allow to be or become great, etc.",
+        "render great, etc.",
+        "enlarge",
+        "increase"
+      ],
+      "verb_forms": {
+        "present": "āi˘dūlgıddi˘, εr˘dūlgırın˘ (-rı̂n, -rí n ) ; perf. āi˘dūlgırkori˘"
+      },
+      "arabic_translation": "يعظم، يكبر",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dūlgır-an",
+      "headword_simple": "dulgir-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890, 3904"
+      ],
+      "english": [
+        "tell to enlarge, etc.",
+        "let enlarge, etc."
+      ],
+      "arabic_translation": "يسمح بالتكبير",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dūlgır-báññ(ı)",
+      "headword_simple": "dulgir-baññi",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1964"
+      ],
+      "english": [
+        "speak loud"
+      ],
+      "verb_forms": {
+        "imperative": "dūlgırbáññı!"
+      },
+      "arabic_translation": "يتحدث بصوت عال",
+      "categories": [
+        "Verbs",
+        "Communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dūlgır-ő",
+      "headword_simple": "dulgir-o",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4137"
+      ],
+      "english": [
+        "sing loud"
+      ],
+      "arabic_translation": "يغني بصوت عال",
+      "categories": [
+        "Verbs",
+        "Music"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dū́llo˘",
+      "headword_simple": "dullo",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2561β"
+      ],
+      "english": [
+        "heavy",
+        "weighing much",
+        "ponderous",
+        "dull",
+        "slow",
+        "oppressive",
+        "tyrannical",
+        "unjust",
+        "difficult",
+        "hard",
+        "strong"
+      ],
+      "object_form": "-log˘",
+      "plural_form": "-lorı˘ and -lonč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "áfεš˘dū́llòn˘",
+          "english": "the baggage is heavy."
+        },
+        {
+          "nubian": "tín˘hāsıbēríd˘dū́llon˘",
+          "english": "their calculation is heavy (i.e. they are slow in calculating) or their calculation is difficult (i.e. difficult to be calculated)."
+        },
+        {
+          "nubian": "tín˘nálar˘dū́llon˘",
+          "english": "their sight is dull (do not see well) or they are hard to see (hard to be seen)."
+        },
+        {
+          "nubian": "derεwíšın˘hókum˘dū́llεgó˘",
+          "english": "the rule of the dervishes was oppressive."
+        },
+        {
+          "nubian": "nóbım˘báññıd˘őwwalεn˘dū́llon˘",
+          "english": "the Nubians' language (Mahasi) is difficult at first."
+        },
+        {
+          "nubian": "bún˘dū́llo˘",
+          "english": "strong coffee."
+        },
+        {
+          "nubian": "šâi˘dū́llod˘dóllan˘",
+          "english": "they like strong tea."
+        }
+      ],
+      "etymology": "[§2561β; ?cogn. dā́l great]",
+      "arabic_translation": "ثقيل، صعب، كدِر",
+      "categories": [
+        "Adjectives",
+        "Physical properties"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dū́llogıd˘",
+      "headword_simple": "dullogid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2247-8",
+        "§2462"
+      ],
+      "english": [
+        "heaviness",
+        "dullness"
+      ],
+      "object_form": "dullogídk(ı)˘, -ítk(ı)˘, -ítt(ı)˘, -ki˘, -ti˘",
+      "etymology": "[§§2247-8]",
+      "arabic_translation": "ثقل، كدر",
+      "categories": [
+        "Nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dū́llokanε˘",
+      "headword_simple": "dullokane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2295"
+      ],
+      "english": [
+        "heaviness",
+        "dullness"
+      ],
+      "arabic_translation": "ثقل، كدر",
+      "categories": [
+        "Nouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dū́ll-an-",
+      "headword_simple": "dull-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become heavy, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šâi˘dū́llaŋkō˘",
+          "english": "the tea (has) got strong."
+        }
+      ],
+      "arabic_translation": "يثقل",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dū́llam-bŭ-",
+      "headword_simple": "dullam-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in a state or condition of becoming or having become heavy, etc."
+      ],
+      "arabic_translation": "يكون في حالة ثقل",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dullanεd-ā́g-",
+      "headword_simple": "dullaned-aag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in the condition of having become heavy, etc."
+      ],
+      "usage_examples": [
+        {
+          "nubian": "šâi˘dullanεdā́gın˘",
+          "english": "the tea has got strong."
+        }
+      ],
+      "arabic_translation": "يكون ثقيلاً",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dū́llog-ır",
+      "headword_simple": "dullog-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3701"
+      ],
+      "english": [
+        "cause or allow to be or become heavy, etc.",
+        "render heavy, etc."
+      ],
+      "arabic_translation": "يثقّل",
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 73
+    },
+    {
+      "headword": "dúllogı˘",
+      "headword_simple": "dullogi",
+      "pos": "v.t.",
+      "english": [
+        "make strong"
+      ],
+      "verb_forms": {
+        "present": "aî˘dúllogıddı˘, er˘dúllogırın˘ (-rî˘, -rí˘)"
+      },
+      "categories": [
+        "verbs",
+        "food and drink"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dúllogır-an",
+      "headword_simple": "dullogiran",
+      "pos": "v.t.",
+      "english": [
+        "tell to render heavy",
+        "let render heavy"
+      ],
+      "verb_forms": {
+        "present": "-okır-, -ohır-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "gáhwak˘kınnéd˘dúllogıran˘",
+          "english": "tell him (her) to make the coffee rather strong."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dullogır-áu",
+      "headword_simple": "dullogirau",
+      "pos": "v.t.",
+      "english": [
+        "make (a drink) strong"
+      ],
+      "verb_forms": {
+        "present": "-okır-, -ohır-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "mérsed˘dullogıráuran˘",
+          "english": "they make the beer strong."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "food and drink"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dullogıráw-an",
+      "headword_simple": "dullogirawan",
+      "pos": "v.t.",
+      "english": [
+        "tell to make (a drink) strong",
+        "let make strong"
+      ],
+      "verb_forms": {
+        "present": "-okır-, -ohır-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "šāıgı˘dullogıráwan˘",
+          "english": "tell him (her) to make the tea strong."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "food and drink"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dúmmade˘",
+      "headword_simple": "dummade",
+      "english": [
+        "hen"
+      ],
+      "etymology": "< dúrmade˘",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dúng(ı)˘",
+      "headword_simple": "dungi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2032"
+      ],
+      "english": [
+        "silver",
+        "money",
+        "coin"
+      ],
+      "plural_form": "dúngınč(ı)˘",
+      "verb_forms": {
+        "present": "dúngın˘ákaš silver ear-ring."
+      },
+      "usage_examples": [
+        {
+          "nubian": "X. íngı˘fekké˘",
+          "english": "change this."
+        },
+        {
+          "nubian": "Y. dúngıgá˘wála˘warákk˘éttari?",
+          "english": "shall I bring coin or notes?"
+        },
+        {
+          "nubian": "X. dúngıd˘dén, aî˘warákkı˘dólmunun˘",
+          "english": "give me coin; I don't want notes."
+        }
+      ],
+      "categories": [
+        "money",
+        "materials"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dungín-d(ı)˘",
+      "headword_simple": "dungindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to (the) silver",
+        "of (the) silver"
+      ],
+      "categories": [
+        "adjectives",
+        "money"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dúngı˘kıññ(ı)˘",
+      "headword_simple": "dungikinn(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2536-7"
+      ],
+      "english": [
+        "without money",
+        "penniless"
+      ],
+      "categories": [
+        "adjectives",
+        "money"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dúngı˘kıññıg-ır˘",
+      "headword_simple": "dungikinnigir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3703, 5708"
+      ],
+      "english": [
+        "cause or allow to become without money",
+        "render or leave penniless"
+      ],
+      "verb_forms": {
+        "present": "-ıkır-, -ıhır-"
+      },
+      "categories": [
+        "verbs",
+        "money"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dúngı-kō",
+      "headword_simple": "dungiko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§4109, 4115"
+      ],
+      "english": [
+        "have money",
+        "be well off"
+      ],
+      "verb_forms": {
+        "present": "dungıkómenıl˘ (one) that has no money, penniless",
+        "participle": "dúngıkōl˘ (one) that has money, well off"
+      },
+      "usage_examples": [
+        {
+          "nubian": "dúngıkōran˘",
+          "english": "they have money (are well off)."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "money"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dúngula˘",
+      "headword_simple": "dungula",
+      "pos": "n.",
+      "english": [
+        "Old Dongola",
+        "the country Dongola"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngular˘nókkoran˘",
+          "english": "they went (have gone) to (Old) Dongola."
+        }
+      ],
+      "etymology": "[‘may be for Do-ońgo-la “Do in the south”’ GCD, p. 28; ‘An older form of ‘Donḳola’ was ‘Domḳola’...]",
+      "arabic_translation": "دنقلا العجوز",
+      "arabic_script": "دُنْقُلَا الْعَجُوز , دُمْقُلَة",
+      "categories": [
+        "geography",
+        "place names"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dungulán-d(ı)˘",
+      "headword_simple": "dungulandi",
+      "pos": "adj., n.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to Old Dongola",
+        "of Dongola",
+        "Dongolese",
+        "the language of Dongola",
+        "Dongolese Nubian"
+      ],
+      "categories": [
+        "adjectives",
+        "languages",
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 73
+    },
+    {
+      "headword": "dunguláwɩ",
+      "headword_simple": "dungulawi",
+      "pos": "n.",
+      "english": [
+        "Nubian (native) of Dóngola",
+        "Dongolese"
+      ],
+      "object_form": "-wɩg˘",
+      "plural_form": "-áwīnč(ɩ)˘",
+      "etymology": "[دُنْقُلَاوِي id.]",
+      "arabic_translation": "دنقلاوي",
+      "arabic_script": "دُنْقُلَاوِي",
+      "ipa": "/duŋɡulawiː/",
+      "categories": [
+        "people",
+        "nationality"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 73
+    },
+    {
+      "headword": "dungulăwín-d(ɩ)˘",
+      "headword_simple": "dungulawin-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the Nubian of Dóngola"
+      ],
+      "categories": [
+        "nationality"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 73
+    },
+    {
+      "headword": "dungulăwĭnčín-d(ɩ)˘",
+      "headword_simple": "dungulawinchin-d(i)",
+      "pos": "adj., n.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the Nubians of Dóngola",
+        "of the Dongolese",
+        "Dongolese language",
+        "Dongolese Nubian"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dungulawĭnčíndib˘báññiran",
+          "english": "they speak Dongolese Nubian"
+        },
+        {
+          "nubian": "dungulawĭnčíndigeb˘báññiran",
+          "english": "they speak Dongolese Nubian"
+        }
+      ],
+      "categories": [
+        "language"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 73
+    },
+    {
+      "headword": "dúngul-an-",
+      "headword_simple": "dungul-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910β"
+      ],
+      "english": [
+        "go to Old Dóngola"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngulaŋkoran",
+          "english": "they went (have gone) to Old Dóngola (etc.)"
+        }
+      ],
+      "categories": [
+        "motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 73
+    },
+    {
+      "headword": "dúngur˘",
+      "headword_simple": "dungur",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2033–4, 2569"
+      ],
+      "english": [
+        "blind"
+      ],
+      "object_form": "dúngúrk(ɩ)˘, -ki˘",
+      "plural_form": "dúngurɩ˘",
+      "etymology": "[*dú-ŋɩr < dúg become clouded + -ɩr˘ making or made §2496]",
+      "categories": [
+        "health",
+        "disability"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 73
+    },
+    {
+      "headword": "dungúrkane",
+      "headword_simple": "dungurkane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2295"
+      ],
+      "english": [
+        "blindness"
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 73
+    },
+    {
+      "headword": "dúngur-an-",
+      "headword_simple": "dungur-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become blind",
+        "go blind"
+      ],
+      "verb_forms": {
+        "present": "âɩ˘dúngurandi (ind.)_âɩ˘dúnguraŋkori (perf.)"
+      },
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 73
+    },
+    {
+      "headword": "dúnguram-bū-",
+      "headword_simple": "dunguram-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949 ff."
+      ],
+      "english": [
+        "be in a state of going blind",
+        "be advanced in the process of going blind"
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 73
+    },
+    {
+      "headword": "duŋguraneđ-ág-",
+      "headword_simple": "duŋgurane-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in the condition of having gone blind",
+        "be quite blind"
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 73
+    },
+    {
+      "headword": "dungútt(ɩ)˘",
+      "headword_simple": "dungutti",
+      "pos": "n.",
+      "english": [
+        "thick spoke of wheel raising water in water-wheel",
+        "thick spoke alternating with four thin spokes"
+      ],
+      "object_form": "-tɩg˘",
+      "plural_form": "-tɩnč(ɩ)˘",
+      "etymology": "[§2347; < *dungúnt(ɩ) (§710), cp. F. duŋunti id. SNK, 377A, 10; ?cogn. with dūŋus-gut; for -t(ɩ) see §2323]",
+      "categories": [
+        "agriculture",
+        "technology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 73
+    },
+    {
+      "headword": "dū́ŋus˘",
+      "headword_simple": "dungus",
+      "english": [
+        "intestine"
+      ],
+      "compounds": [
+        {
+          "form": "dúgus˘",
+          "meaning": "intestine"
+        }
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 73
+    },
+    {
+      "headword": "dúr",
+      "headword_simple": "dur",
+      "pos": "v.t.",
+      "english": [
+        "reach",
+        "attain",
+        "overtake",
+        "obtain",
+        "get"
+      ],
+      "verb_forms": {
+        "present": "âɩ˘dúrrɩ, er˘dúrɩn (-rɩ˘, -rɩ́˘) (ind.)_âɩ˘dū́rkori (perf.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "béntɩr˘dárrigori, béntɩd˘dū́rkómunun",
+          "english": "I climbed up the palm but couldn't reach the dates"
+        },
+        {
+          "nubian": "gátɩr˘urúm˘bābū́rkɩ˘dū́rkómunun",
+          "english": "the train didn't catch the steamer"
+        },
+        {
+          "nubian": "ğawáb˘bústab˘bɩdū́rmunun",
+          "english": "the letter will not catch the post"
+        },
+        {
+          "nubian": "âɩ˘tékkɩ˘bundúkkɛğ˘ğómkori, dū́rkori",
+          "english": "I fired at and hit him (her, it)"
+        },
+        {
+          "nubian": "ténn˘abágɩr˘bṓdkori, dū́rkómunun",
+          "english": "I ran after him (her, it) but couldn't catch him (her, it) up"
+        }
+      ],
+      "etymology": "[§4505]",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 73
+    }
+  ]
+}

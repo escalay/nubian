@@ -1,0 +1,1010 @@
+{
+  "page_number": 169,
+  "total_entries": 37,
+  "entries": [
+    {
+      "headword": "nērr-eg-ā́g-",
+      "headword_simple": "nerr-eg-aag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 4071 ff."
+      ],
+      "english": [
+        "synonymous with nēredól-"
+      ],
+      "verb_forms": {
+        "present": "nēredól-"
+      },
+      "categories": [
+        "sleep"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nēr-ɛ-dól-",
+      "headword_simple": "ner-e-dol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 4022",
+        "§ 4027"
+      ],
+      "english": [
+        "be about to fall asleep"
+      ],
+      "categories": [
+        "sleep"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nērr-ɛ-ğú-bŭ-",
+      "headword_simple": "nerr-e-gu-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 4069"
+      ],
+      "english": [
+        "be on one's way (coming) to sleep"
+      ],
+      "categories": [
+        "sleep"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nēr-ɛ-mā́-",
+      "headword_simple": "ner-e-maa",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 4036",
+        "§ 4041"
+      ],
+      "english": [
+        "become unable to sleep"
+      ],
+      "categories": [
+        "sleep"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nērr-ɛ-nóg",
+      "headword_simple": "nerr-e-nog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 4048 ff."
+      ],
+      "english": [
+        "go (away) to sleep",
+        "retire to sleep"
+      ],
+      "categories": [
+        "sleep"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nērr-ɛ-nóg-bŭ-",
+      "headword_simple": "nerr-e-nog-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 546",
+        "§ 4058"
+      ],
+      "english": [
+        "be on one's way (going) to retire to sleep"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āi˘nērrɛnógbūri",
+          "english": "I am on my way to bed."
+        },
+        {
+          "nubian": "nērrɛnóggūran",
+          "english": "they are on their way to bed."
+        }
+      ],
+      "categories": [
+        "sleep"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nērr-ɛ-tā́",
+      "headword_simple": "nerr-e-taa",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 4060 ff."
+      ],
+      "english": [
+        "come to sleep"
+      ],
+      "categories": [
+        "sleep"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nērĭng-ir",
+      "headword_simple": "nering-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3688"
+      ],
+      "english": [
+        "let (someone) sleep"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kūlt˘ékkı˘nērĭngírmunun",
+          "english": "the flies don't (won't) let you sleep."
+        }
+      ],
+      "categories": [
+        "sleep"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nérk-ır",
+      "headword_simple": "nerk-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3683"
+      ],
+      "english": [
+        "cause or allow to sleep"
+      ],
+      "categories": [
+        "sleep"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nɛššáb",
+      "headword_simple": "nessab",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1393"
+      ],
+      "english": [
+        "arrow"
+      ],
+      "object_form": "-ábk(ı)˘, -ki˘",
+      "plural_form": "-ábi˘",
+      "etymology": "[< Sudan Ar. نشَّاب id. coll. § 1393]",
+      "arabic_translation": "نشاب",
+      "arabic_script": "نشَّاب",
+      "categories": [
+        "weapons"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nɛššigé",
+      "headword_simple": "nessige",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3636"
+      ],
+      "english": [
+        "give snuff to"
+      ],
+      "verb_forms": {
+        "present": "āi˘nɛššĭgéri˘(ind.)/āi˘nɛššĭgégori˘(perf.)/nɛššigé!(imperat.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âig˘nɛššigéró",
+          "english": "give me some snuff."
+        },
+        {
+          "nubian": "āi˘ékkı˘nɛššĭgékori˘",
+          "english": "I gave (have given) you some."
+        }
+      ],
+      "etymology": "[< imperf. or imperat. stem of نشق id. + -ɛ § 3636]",
+      "arabic_script": "نشق",
+      "categories": [
+        "habits"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nɛšúg",
+      "headword_simple": "nesug",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1336"
+      ],
+      "english": [
+        "snuff"
+      ],
+      "object_form": "-úgk(ı)˘, -úkk(ı)˘, -ki˘",
+      "etymology": "[< نشُوْق id.]",
+      "arabic_script": "نشُوْق",
+      "categories": [
+        "habits"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nếu",
+      "headword_simple": "neu",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "RSN",
+        "§ 129"
+      ],
+      "english": [
+        "inherit",
+        "be the heir of",
+        "inherit from"
+      ],
+      "verb_forms": {
+        "present": "āi˘nếw(ı)ri˘ (nếuri˘), er˘nếwın (-win̆, -wi᷇) (ind.) / āi˘nếukori˘ (perf.) / nếwıl (part. pres.) / nếwɛl (part. past)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "er˘kắn˘nếukoná?",
+          "english": "did you inherit (have you inherited) the house?"
+        },
+        {
+          "nubian": "ín˘arítkı˘bınếuri˘",
+          "english": "I shall inherit this land."
+        },
+        {
+          "nubian": "āi˘índın˘aríttı˘nếukori˘",
+          "english": "I (have) inherited my mother's land."
+        },
+        {
+          "nubian": "arítt˘índınarton˘nếukori˘",
+          "english": "I (have) inherited the land from my mother."
+        },
+        {
+          "nubian": "āi˘ambábkı˘nếukori, índın˘nếukori",
+          "english": "I inherited from my father and from my mother."
+        }
+      ],
+      "categories": [
+        "legal",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nếwar",
+      "headword_simple": "newar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "2215"
+      ],
+      "english": [
+        "inheritance",
+        "what is inherited",
+        "heir"
+      ],
+      "object_form": "nɛwórk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "āi˘álın˘nếwar˘éri˘",
+          "english": "I am Ali's heir."
+        }
+      ],
+      "categories": [
+        "legal",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nĕwíd˘",
+      "headword_simple": "newid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256 ff."
+      ],
+      "english": [
+        "(act of) inheriting"
+      ],
+      "categories": [
+        "legal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nếu-kattı-",
+      "headword_simple": "neu-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be inherited"
+      ],
+      "categories": [
+        "legal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "nếwɛ",
+      "headword_simple": "newe",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 2870 ff.",
+        "RSN",
+        "§ 129"
+      ],
+      "english": [
+        "breathe"
+      ],
+      "verb_forms": {
+        "present": "āi˘nếwerı˘, er˘nếwen˘ (-wẽ)"
+      },
+      "categories": [
+        "physiology"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 169
+    },
+    {
+      "headword": "néwerar (-rár˘; §§ 2200ff., 2210) and nēweríd (§§ 2256ff., 2263)",
+      "headword_simple": "newerar, newerid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff.",
+        "2210",
+        "§§ 2256ff.",
+        "2263"
+      ],
+      "english": [
+        "breathing"
+      ],
+      "arabic_translation": "تنفس",
+      "ipa": "/neːwerar/",
+      "categories": [
+        "physiology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 169
+    },
+    {
+      "headword": "nēwért(i)˘, -ti˘",
+      "headword_simple": "newerti, -ti",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2323ff.",
+        "§ 2691",
+        "5170 γ iii"
+      ],
+      "english": [
+        "breathing",
+        "breath",
+        "spirit",
+        "soul",
+        "self"
+      ],
+      "object_form": "nēwértid˘tíg˘",
+      "usage_examples": [
+        {
+          "nubian": "án˘nēwérti˘dúkkın",
+          "english": "I am out of breath."
+        }
+      ],
+      "arabic_translation": "نفس، روح، ذات",
+      "categories": [
+        "physiology",
+        "philosophy",
+        "reflexives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 169
+    },
+    {
+      "headword": "nēwértid˘dúkk(i)",
+      "headword_simple": "newertidukki",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 534"
+      ],
+      "english": [
+        "breathe deeply",
+        "sigh"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "nēwértid˘dúkkıgón",
+          "english": "(s)he heaved a sigh."
+        },
+        {
+          "nubian": "timbáb˘tén-nēwértıb˘bégó",
+          "english": "his (her) father (has) killed himself."
+        }
+      ],
+      "arabic_translation": "تنهد",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 169
+    },
+    {
+      "headword": "nēwε-dúkk(i)",
+      "headword_simple": "newe-dukki",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3747ε'"
+      ],
+      "english": [
+        "breathe deeply",
+        "sigh",
+        "utter unvoiced or voiced sigh (groan) while yawning"
+      ],
+      "verb_forms": {
+        "present": "āī˘nēwεdúkkiri˘; perf. āī˘nēwεdúkkigori˘"
+      },
+      "arabic_translation": "تنهد، أنين",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 169
+    },
+    {
+      "headword": "nēwer-ε-má-",
+      "headword_simple": "newer-e-ma",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 4016-17",
+        "4036",
+        "4041"
+      ],
+      "english": [
+        "become unable to breathe"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "āī˘nēwerεmágori˘",
+          "english": "I couldn't (can't) breathe."
+        }
+      ],
+      "arabic_translation": "انقطع نفسه",
+      "categories": [
+        "physiology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 169
+    },
+    {
+      "headword": "ní",
+      "headword_simple": "ni",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 512"
+      ],
+      "english": [
+        "last year"
+      ],
+      "object_form": "nígı˘c., níg˘v.c., nígi˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘nín˘íu-taran",
+          "english": "this is last year's grain."
+        },
+        {
+          "nubian": "nín˘áru˘dígr˘εgó",
+          "english": "last year's rain was much."
+        },
+        {
+          "nubian": "nírtōn˘índ˘ágran",
+          "english": "they have been (lived) here since last year."
+        }
+      ],
+      "arabic_translation": "العام الماضي",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 169
+    },
+    {
+      "headword": "nígı˘c., níg˘v.c., nígi˘",
+      "headword_simple": "nigic, nig, nigi",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§ 4665",
+        "§ 534",
+        "§ 625",
+        "§ 707"
+      ],
+      "english": [
+        "last year"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "níd˘dígón",
+          "english": "(s)he (it) died last year."
+        },
+        {
+          "nubian": "nín˘nókkoran",
+          "english": "they went last year."
+        },
+        {
+          "nubian": "nít˘tắgoran",
+          "english": "they came last year."
+        },
+        {
+          "nubian": "nígongı˘tắgoran",
+          "english": "they came last year too."
+        }
+      ],
+      "arabic_translation": "في العام الماضي",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 169
+    },
+    {
+      "headword": "nín-d(i)˘",
+      "headword_simple": "nin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545ff."
+      ],
+      "english": [
+        "last year's",
+        "of last year"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘íu˘níndı-taran",
+          "english": "this grain is last year's."
+        },
+        {
+          "nubian": "ín˘íu˘níndıré?",
+          "english": "is this grain last year's?"
+        }
+      ],
+      "arabic_translation": "للعام الماضي",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 169
+    },
+    {
+      "headword": "ní... ?",
+      "headword_simple": "ni",
+      "pos": "interrr. pron.",
+      "grammar_refs": [
+        "§ 1125",
+        "§ 1051",
+        "§§ 2652",
+        "5131ff."
+      ],
+      "english": [
+        "who?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. bīdágón Y. ní? esmánó?",
+          "english": "X. he has come. Y. who? Othman?"
+        },
+        {
+          "nubian": "X. nogóskón Y. ní? álió?",
+          "english": "X. he has gone. Y. who? Ali?"
+        },
+        {
+          "nubian": "n˘árg˘āgúwen?",
+          "english": "who is calling us?"
+        }
+      ],
+      "etymology": "[RSN, §§ 73-4, 164, TOB, § 115, 3]",
+      "arabic_translation": "من؟",
+      "categories": [
+        "interrogatives"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 169
+    },
+    {
+      "headword": "ní...?",
+      "headword_simple": "ni",
+      "pos": "interrog. pron.",
+      "grammar_refs": [
+        "§601",
+        "§592",
+        "§624",
+        "§625",
+        "§707"
+      ],
+      "english": [
+        "who?"
+      ],
+      "verb_forms": {
+        "present": "-n˘n- < -g˘n- §625; -m˘m- < -g˘m- §601; -m˘b- < -n˘b- §592; -n˘n- < -d˘n- §624"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ní-˘ékkı˘tíkkó?",
+          "english": "who gave (has given) it to you?"
+        },
+        {
+          "nubian": "íngı˘n-˘áukó?",
+          "english": "who did (has done) this?"
+        },
+        {
+          "nubian": "nín˘nálkoran?",
+          "english": "whom did they see? (whom have they seen?)"
+        },
+        {
+          "nubian": "nít˘tíddı?",
+          "english": "whom shall I give it (them) to?"
+        },
+        {
+          "nubian": "íngı˘ní-g˘erán?",
+          "english": "(a) what do they call this person?, i.e. what is this person’s name?; (b, = íngı˘míng˘erán?) what is this thing called?, i.e. what’s the name of this?"
+        },
+        {
+          "nubian": "ékkı˘ní-g˘erán?",
+          "english": "what is your name?"
+        },
+        {
+          "nubian": "εr˘nín˘hánug˘éttagon?",
+          "english": "whose donkey did you bring (have you brought)?"
+        },
+        {
+          "nubian": "ní˘té? εσμάν˘τέ!",
+          "english": "who is he? Osman!"
+        },
+        {
+          "nubian": "tér˘ní˘té?",
+          "english": "who’s that?, who is (s)he?"
+        },
+        {
+          "nubian": "ír˘nígu˘té?",
+          "english": "who are you (pl.)?"
+        },
+        {
+          "nubian": "mám˘bódılı˘nígu˘téddé?",
+          "english": "who are those (over there) running?"
+        }
+      ],
+      "arabic_translation": "man?",
+      "arabic_script": "من؟",
+      "ipa": "niː",
+      "categories": [
+        "interrogatives",
+        "pronouns"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 169
+    },
+    {
+      "headword": "ní-te˘...?",
+      "headword_simple": "ni-te",
+      "pos": "interrog. pron.",
+      "grammar_refs": [
+        "§5854"
+      ],
+      "english": [
+        "who's that (over there)?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ní-te˘mán˘ǧúhbūl?",
+          "english": "who’s that (over there) coming?"
+        },
+        {
+          "nubian": "nígu-te˘mán˘ǧúhbūlī?",
+          "english": "who are those (over there) coming?"
+        }
+      ],
+      "categories": [
+        "interrogatives",
+        "pronouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 169
+    },
+    {
+      "headword": "ní-˘... ? with -do˘...",
+      "headword_simple": "ni with -do",
+      "grammar_refs": [
+        "§535"
+      ],
+      "english": [
+        "whose duty?",
+        "who owes?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘níddo˘kúǧın?",
+          "english": "whose duty is this?"
+        },
+        {
+          "nubian": "dén˘níddo˘tébın?",
+          "english": "who owes the (a) debt?"
+        }
+      ],
+      "categories": [
+        "interrogatives",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 169
+    },
+    {
+      "headword": "ní-˘... ? with -dotōn˘",
+      "headword_simple": "ni with -doton",
+      "grammar_refs": [
+        "s.v. -rtōn˘"
+      ],
+      "english": [
+        "from whom?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "níddotōn˘dıgrıgırsándın?",
+          "english": "whom are you (is (s)he, it) so much afraid of?"
+        }
+      ],
+      "categories": [
+        "interrogatives",
+        "pronouns"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 169
+    },
+    {
+      "headword": "nín-d(ı)˘...?",
+      "headword_simple": "nindi",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to whom?",
+        "of whom?",
+        "whose?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘hánu˘níndıré?",
+          "english": "whose is this donkey?"
+        },
+        {
+          "nubian": "ándín",
+          "english": "it's mine (ours)."
+        },
+        {
+          "nubian": "hánug˘éttagoran",
+          "english": "they (have) brought the (a) donkey."
+        },
+        {
+          "nubian": "níndıgı?",
+          "english": "whose?"
+        }
+      ],
+      "arabic_translation": "liman?",
+      "arabic_script": "لمن؟",
+      "categories": [
+        "interrogatives",
+        "pronouns",
+        "possessives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 169
+    },
+    {
+      "headword": "níndı-kırı˘...?",
+      "headword_simple": "nindi-kiri",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§2539-40"
+      ],
+      "english": [
+        "resembling that appertaining to whom?",
+        "like whose?"
+      ],
+      "categories": [
+        "interrogatives",
+        "pronouns",
+        "comparisons"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 169
+    },
+    {
+      "headword": "nıgún-d(ı)˘...?",
+      "headword_simple": "nigundi",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to whom (pl.)?",
+        "of whom (pl.)?",
+        "whose (pl.)?"
+      ],
+      "categories": [
+        "interrogatives",
+        "pronouns",
+        "possessives",
+        "plural"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 169
+    },
+    {
+      "headword": "nıgúndı-kırı˘...?",
+      "headword_simple": "nigundi-kiri",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§2539-41"
+      ],
+      "english": [
+        "resembling that appertaining to whom (pl.)?",
+        "like whose (pl.)?"
+      ],
+      "categories": [
+        "interrogatives",
+        "pronouns",
+        "comparisons",
+        "plural"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 169
+    },
+    {
+      "headword": "nīndínčı-kırı˘...?",
+      "headword_simple": "nindinci-kiri",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§2539-41"
+      ],
+      "english": [
+        "resembling those appertaining to whom?"
+      ],
+      "categories": [
+        "interrogatives",
+        "pronouns",
+        "comparisons"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 169
+    },
+    {
+      "headword": "nıgundínčı-kırı˘...?",
+      "headword_simple": "nigundinci-kiri",
+      "pos": "interr. pron. adj.",
+      "grammar_refs": [
+        "§§2539-41"
+      ],
+      "english": [
+        "resembling those appertaining to whom (pl.)?"
+      ],
+      "categories": [
+        "interrogatives",
+        "pronouns",
+        "comparisons",
+        "plural"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 169
+    },
+    {
+      "headword": "ní-re˘...?",
+      "headword_simple": "nire",
+      "pos": "interrog. pron.",
+      "grammar_refs": [
+        "§2653"
+      ],
+      "english": [
+        "who?"
+      ],
+      "arabic_translation": "man?",
+      "arabic_script": "من؟",
+      "categories": [
+        "interrogatives",
+        "pronouns"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 169
+    }
+  ]
+}

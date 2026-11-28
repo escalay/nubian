@@ -1,0 +1,619 @@
+{
+  "book_page_number": 85,
+  "letter_section": "J",
+  "entries": [
+    {
+      "headword": "jor",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jor"
+        },
+        {
+          "dialect": "M",
+          "form": "jĕr"
+        }
+      ],
+      "english": [
+        "urinate"
+      ],
+      "usage_examples": [
+        "s. jĕr."
+      ],
+      "cognates": [],
+      "arabic_translation": "تبول",
+      "arabic_script": "بال",
+      "ipa": "/dʒɛr/",
+      "simple_roman": "jer",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ai jer-ri. = I urinate."
+    },
+    {
+      "headword": "jōr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "jōr"
+        },
+        {
+          "dialect": "KDM",
+          "form": "jūr"
+        }
+      ],
+      "english": [
+        "go",
+        "depart"
+      ],
+      "usage_examples": [
+        "for jūr go, depart."
+      ],
+      "cognates": [],
+      "arabic_translation": "ذهب",
+      "arabic_script": "ذهب",
+      "ipa": "/dʒoːr/",
+      "simple_roman": "joor",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ter jōr-i. = He goes away."
+    },
+    {
+      "headword": "jōr",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "jōr"
+        },
+        {
+          "dialect": "M",
+          "form": "gōr"
+        }
+      ],
+      "english": [
+        "reap",
+        "mow",
+        "cut"
+      ],
+      "variant_forms": [
+        "jōr-ar harvest",
+        "jōr-il harvester"
+      ],
+      "cognates": [],
+      "arabic_translation": "حصد",
+      "arabic_script": "حصد",
+      "ipa": "/dʒoːr/",
+      "simple_roman": "joor",
+      "categories": [
+        "agriculture",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Eesi jōr-ar. = Harvest the corn."
+    },
+    {
+      "headword": "jōr-ē",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jōr-ē"
+        }
+      ],
+      "english": [
+        "weep",
+        "scream",
+        "make a noise"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "nuḥur",
+          "meaning": "weep"
+        }
+      ],
+      "arabic_translation": "صرخ",
+      "arabic_script": "بكى",
+      "ipa": "/dʒoːˈreː/",
+      "simple_roman": "jooree",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Tōd jōr-ē-ri. = The boy is screaming."
+    },
+    {
+      "headword": "joro",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "joro"
+        },
+        {
+          "dialect": "M",
+          "form": "jura"
+        }
+      ],
+      "english": [
+        "for the sake of"
+      ],
+      "cognates": [],
+      "arabic_translation": "لأجل",
+      "arabic_script": "لأجل",
+      "ipa": "/ˈdʒo.ro/",
+      "simple_roman": "joro",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ai ten joro tō-ri. = I came for his sake."
+    },
+    {
+      "headword": "jōwwi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jōwwi"
+        },
+        {
+          "dialect": "D",
+          "form": "jüllē"
+        }
+      ],
+      "english": [
+        "Egyptian acacia",
+        "Acacia nilotica"
+      ],
+      "cognates": [],
+      "arabic_translation": "سنط",
+      "arabic_script": "سنط",
+      "ipa": "/ˈdʒoːw.wi/",
+      "simple_roman": "jowwi",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Jōwwi iwi-n dōl-ir bā-sum. = The acacia grew by the river."
+    },
+    {
+      "headword": "ju",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ju"
+        }
+      ],
+      "english": [
+        "root"
+      ],
+      "cognates": [],
+      "arabic_translation": "جذر",
+      "arabic_script": "جذْر",
+      "ipa": "/dʒu/",
+      "simple_roman": "ju",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Galan-ju kōn-ir. = The root of the tree is in the ground."
+    },
+    {
+      "headword": "jū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "jū"
+        },
+        {
+          "dialect": "M",
+          "form": "jau"
+        },
+        {
+          "dialect": "Dai",
+          "form": "toi"
+        }
+      ],
+      "english": [
+        "nether-millstone",
+        "lower millstone"
+      ],
+      "variant_forms": [
+        "jū-n tōd upper millstone",
+        "jū-ni K. crank which turns upper millstone",
+        "jū-ferrāj wooden axle of a mill",
+        "jū-n nĕl molar teeth",
+        "jáman-jū mortar",
+        "jáman-jūni pestle"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "jū",
+          "meaning": "grind"
+        },
+        {
+          "language": "Nilotic",
+          "form": "yo",
+          "meaning": "millstone"
+        }
+      ],
+      "arabic_translation": "حجر الرحى",
+      "arabic_script": "حجر الطاحونة السفلي",
+      "ipa": "/dʒuː/",
+      "simple_roman": "juu",
+      "categories": [
+        "tool",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Jū tĕnĕ-ri. = The millstone turns."
+    },
+    {
+      "headword": "jū",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jū"
+        },
+        {
+          "dialect": "KDM",
+          "form": "jūr"
+        }
+      ],
+      "english": [
+        "go",
+        "come"
+      ],
+      "usage_examples": [
+        "jū nūtin Matt. xxvii. 23, every one that comes."
+      ],
+      "cognates": [],
+      "arabic_translation": "ذهب",
+      "arabic_script": "ذهب",
+      "ipa": "/dʒuː/",
+      "simple_roman": "juu",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Jū nūtin. = Every one that comes."
+    },
+    {
+      "headword": "jūd",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jūd"
+        }
+      ],
+      "english": [
+        "melt",
+        "dissolve"
+      ],
+      "cognates": [],
+      "arabic_translation": "ذاب",
+      "arabic_script": "ذاب",
+      "ipa": "/dʒuːd/",
+      "simple_roman": "juud",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Aman-ir jūd-i. = It dissolves in water."
+    },
+    {
+      "headword": "jūd-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jūd-ē"
+        }
+      ],
+      "english": [
+        "polish a newly-spun rope"
+      ],
+      "cognates": [],
+      "arabic_translation": "صقل",
+      "arabic_script": "صقل الحبل",
+      "ipa": "/dʒuːˈdeː/",
+      "simple_roman": "juudee",
+      "categories": [
+        "tool",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Irī-gi jūd-ē. = Polish the rope."
+    },
+    {
+      "headword": "jud-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jud-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "juddi"
+        }
+      ],
+      "english": [
+        "heir",
+        "sister's son",
+        "nephew"
+      ],
+      "cognates": [],
+      "arabic_translation": "وريث",
+      "arabic_script": "وريث",
+      "ipa": "/ˈdʒud.ti/",
+      "simple_roman": "judti",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ter ai-n jud-ti. = He is my nephew."
+    },
+    {
+      "headword": "jūg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jūg"
+        }
+      ],
+      "english": [
+        "be hot",
+        "burn",
+        "blaze",
+        "heat",
+        "fire"
+      ],
+      "variant_forms": [
+        "jūga-dē M. burning",
+        "jug-īl D. hot",
+        "jūgjūg K. itch, burn",
+        "jūg-ir set fire to",
+        "jūgrī-kir KD. heat (v.t.)",
+        "jūg-utti K. cautery"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "šaḳū",
+          "meaning": "hot/burn"
+        },
+        {
+          "language": "Nilotic",
+          "form": "taku",
+          "meaning": "hot"
+        }
+      ],
+      "arabic_translation": "احترق",
+      "arabic_script": "حرق",
+      "ipa": "/dʒuːɡ/",
+      "simple_roman": "juug",
+      "categories": [
+        "nature",
+        "weather",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ur-ro jūgel-í. = May it burn on your head!"
+    },
+    {
+      "headword": "jugod",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jugod"
+        }
+      ],
+      "english": [
+        "knead",
+        "press"
+      ],
+      "cognates": [],
+      "arabic_translation": "عجن",
+      "arabic_script": "عجن",
+      "ipa": "/ˈdʒu.ɡod/",
+      "simple_roman": "jugod",
+      "categories": [
+        "food",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Kā-gi jugod-i. = Knead the bread."
+    },
+    {
+      "headword": "jugūt-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jugūt-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "dugūt-ti"
+        }
+      ],
+      "english": [
+        "pot-carrying wheel"
+      ],
+      "cognates": [],
+      "arabic_translation": "عجلة",
+      "arabic_script": "عجلة حمل الجرار",
+      "ipa": "/dʒuˈɡuːt.ti/",
+      "simple_roman": "jugutti",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jūk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jūk"
+        },
+        {
+          "dialect": "M",
+          "form": "jōk"
+        }
+      ],
+      "english": [
+        "suck"
+      ],
+      "cognates": [],
+      "arabic_translation": "مص",
+      "arabic_script": "مص",
+      "ipa": "/dʒuːk/",
+      "simple_roman": "juuk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Tōd era-gi jūk-i. = The baby sucks the milk."
+    },
+    {
+      "headword": "jüll-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jüll-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "jüll-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "jōwwi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tui"
+        }
+      ],
+      "english": [
+        "Egyptian acacia",
+        "Acacia nilotica"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "dalāû",
+          "meaning": "Acacia ehrenbergiana"
+        }
+      ],
+      "arabic_translation": "سنط",
+      "arabic_script": "السنط العربي",
+      "ipa": "/ˈdʒul.leː/",
+      "simple_roman": "jullee",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "jum(b)",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jum(b)"
+        }
+      ],
+      "english": [
+        "spit"
+      ],
+      "variant_forms": [
+        "jūmb-ud K. saliva",
+        "jūmm-ut KM. saliva",
+        "jummūt-ti sĭči-sum he defiled by spitting"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "jabab",
+          "meaning": "spit"
+        },
+        {
+          "language": "Hamitic",
+          "form": "tumbud",
+          "meaning": "vomit"
+        }
+      ],
+      "arabic_translation": "بصق",
+      "arabic_script": "بصق",
+      "ipa": "/dʒumb/",
+      "simple_roman": "jumb",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Ter jumm-ud jummūt-ti. = He spat saliva."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 85. Entries focus on the root 'j' including variants of 'jūr' (go) and the solar/heat related word 'jūg'. The word for Acacia nilotica is listed twice with different dialect focuses (K vs D)."
+}

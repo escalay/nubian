@@ -1,0 +1,904 @@
+{
+  "page_number": 50,
+  "total_entries": 37,
+  "entries": [
+    {
+      "headword": "bélen",
+      "headword_simple": "belen",
+      "pos": "n.",
+      "english": [
+        "village",
+        "district"
+      ],
+      "verb_forms": {
+        "present": "béledın (pl. gen.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "béledn˘ábtır˘ (and) bélenn˘áttır˘",
+          "english": "by the village."
+        },
+        {
+          "nubian": "béledn˘áttır˘ ( -enn˘át- )",
+          "english": "(s)he (it) is (they are) by the village."
+        },
+        {
+          "nubian": "belén˘kél˘",
+          "english": "the boundary of the district."
+        },
+        {
+          "nubian": "bélenn˘túr˘",
+          "english": "in the district (etc.)."
+        },
+        {
+          "nubian": "bélenn˘túr˘ ( -εn˘t- )",
+          "english": "(s)he (it) is (they are) in the district (etc.)."
+        },
+        {
+          "nubian": "ám˘beledırtōn˘ tīm˘bélen˘bókkos˘ sán˘kémsırén˘",
+          "english": "from my (our) village to their village is a quarter of an hour."
+        }
+      ],
+      "arabic_translation": "بلد / قرية",
+      "arabic_script": "بلد",
+      "categories": [
+        "settlements"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 50
+    },
+    {
+      "headword": "belén-d(ı)˘",
+      "headword_simple": "belendi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the district"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tékkon˘ám˘beléndín˘",
+          "english": "(s)he too is of my (our) country (village)."
+        }
+      ],
+      "categories": [
+        "description"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 50
+    },
+    {
+      "headword": "beledíje˘",
+      "headword_simple": "beledije",
+      "pos": "n.",
+      "english": [
+        "one belonging to the district",
+        "native of the district",
+        "countryman",
+        "compatriot"
+      ],
+      "object_form": "-j˘eg˘",
+      "plural_form": "-j˘enč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "tén˘haddám˘ám˘beledíjen˘",
+          "english": "his (her) servant is from my (our) country."
+        }
+      ],
+      "etymology": "[بَلَدِيّ my countryman]",
+      "categories": [
+        "people"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 50
+    },
+    {
+      "headword": "béledn˘íd˘",
+      "headword_simple": "belednid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2363"
+      ],
+      "english": [
+        "person of the country",
+        "inhabitant",
+        "native",
+        "countryman",
+        "rustic"
+      ],
+      "object_form": "béledn˘ídk(ı)˘, íɩtk(ı)˘, íɩtt(ı)˘",
+      "plural_form": "béledn˘írı˘ and belédnırı˘",
+      "categories": [
+        "people"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 50
+    },
+    {
+      "headword": "belednırín-d(ı)˘",
+      "headword_simple": "belednirindi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the inhabitants",
+        "native",
+        "countrified",
+        "rustic"
+      ],
+      "categories": [
+        "description"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 50
+    },
+    {
+      "headword": "bélli-n˘",
+      "headword_simple": "bellin",
+      "english": [
+        "I shall find"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bélli-n˘",
+          "english": "I shall find (s.v. él)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 50
+    },
+    {
+      "headword": "bénder˘",
+      "headword_simple": "bender",
+      "pos": "n.",
+      "english": [
+        "town"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bénder˘ = bándȧr˘",
+          "english": "town"
+        }
+      ],
+      "categories": [
+        "settlements"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 50
+    },
+    {
+      "headword": "béndıg",
+      "headword_simple": "bendig",
+      "pos": "v.t./v.i.",
+      "english": [
+        "beg",
+        "ask as alms",
+        "be a mendicant"
+      ],
+      "verb_forms": {
+        "present": "aī˘béndıg(ı)rı-n˘, er˘béndıgı-n˘ (-gĩ-, -gí-); perf. aī˘bendígkori-n˘ (-díkkori-). § 947; -díŋnunu-n˘ § 661"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ar˘íng˘énnartōm˘béndıg'ru˘",
+          "english": "we beg this of you."
+        },
+        {
+          "nubian": "tén˘kálgı˘béndıgı-n˘",
+          "english": "(s)he begs his (her) bread."
+        },
+        {
+          "nubian": "aī˘bendígmunu-n˘",
+          "english": "I do not beg (I am not a beggar)."
+        }
+      ],
+      "etymology": "[with bénd- cp. bédd(ı) entreat; -ıg frequentative § 2893]",
+      "categories": [
+        "actions",
+        "social status"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 50
+    },
+    {
+      "headword": "béndıgar˘",
+      "headword_simple": "bendigar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200 ff.",
+        "§§ 2256 ff."
+      ],
+      "english": [
+        "begging",
+        "mendicancy"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "béndıgar˘ and béndıgíd˘",
+          "english": "begging, mendicancy."
+        }
+      ],
+      "categories": [
+        "concepts"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 50
+    },
+    {
+      "headword": "béndıg-an",
+      "headword_simple": "bendigan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff."
+      ],
+      "english": [
+        "tell to beg",
+        "let beg"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 50
+    },
+    {
+      "headword": "-bénna",
+      "headword_simple": "benna",
+      "pos": "n.",
+      "english": [
+        "paternal uncle",
+        "father's brother"
+      ],
+      "object_form": "-bénnag˘",
+      "plural_form": "-bénnanč(ı)˘",
+      "verb_forms": {
+        "participle": "Always with a form of the possessive personal pronoun (§ 2629) prefixed"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ambénna˘",
+          "english": "my father's brother."
+        },
+        {
+          "nubian": "ımbé nna˘",
+          "english": "your father's brother."
+        },
+        {
+          "nubian": "timbénna˘",
+          "english": "his (her) father's brother."
+        }
+      ],
+      "etymology": "[< -*bāb-énna˘ § 2300]",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 50
+    },
+    {
+      "headword": "-bēnnám-buru˘",
+      "headword_simple": "bennam-buru",
+      "pos": "n.",
+      "english": [
+        "father's brother's daughter",
+        "cousin"
+      ],
+      "object_form": "-búrugu˘",
+      "plural_form": "-búrui˘",
+      "verb_forms": {
+        "present": "Always with a form of the possessive personal pronoun (§2629) prefixed"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ambēnnámburu˘",
+          "english": "my father's brother's daughter"
+        },
+        {
+          "nubian": "imbēnnámburu˘",
+          "english": "your father's brother's daughter"
+        }
+      ],
+      "categories": [
+        "kinship",
+        "family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 50
+    },
+    {
+      "headword": "-bēnnan-tőd˘",
+      "headword_simple": "bennan-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2462",
+        "§§778-88",
+        "§2629"
+      ],
+      "english": [
+        "father's brother's son",
+        "cousin"
+      ],
+      "object_form": "-tődk(i)˘, -tőtk(i)˘, -tőkk(i)˘, -tőtt(i)˘; -ki˘, -ti˘",
+      "plural_form": "-bēnnán-toni˘",
+      "usage_examples": [
+        {
+          "nubian": "ambēnnantőd˘",
+          "english": "my father's brother's son"
+        },
+        {
+          "nubian": "imbēnnantőd˘",
+          "english": "your father's brother's son"
+        }
+      ],
+      "categories": [
+        "kinship",
+        "family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 50
+    },
+    {
+      "headword": "bennāg˘",
+      "headword_simple": "bennag",
+      "pos": "n.",
+      "english": [
+        "cotton",
+        "cotton plant",
+        "cotton wool",
+        "thread",
+        "cloth"
+      ],
+      "object_form": "-ágk(i)˘, -ákk(i)˘, -āugk(i)˘, -āukk(i)˘, -ki˘",
+      "plural_form": "-ági˘, -āugi˘",
+      "verb_forms": {
+        "present": "bennáug˘ (less common alternative)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ím˘bennágun˘",
+          "english": "this (one) is cotton"
+        },
+        {
+          "nubian": "ím˘bennágırtónun˘",
+          "english": "this is made of cotton"
+        }
+      ],
+      "etymology": "like Ger. Baumwolle < bεrn-ábug˘ tree's wool (RN, §47); -nn- < -rn- §628",
+      "categories": [
+        "agriculture",
+        "materials",
+        "textiles"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 50
+    },
+    {
+      "headword": "bennāgn-ūl˘",
+      "headword_simple": "bennagn-ul",
+      "pos": "n.",
+      "english": [
+        "cotton thread"
+      ],
+      "categories": [
+        "textiles",
+        "materials"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 50
+    },
+    {
+      "headword": "bennāñ-d(i)˘",
+      "headword_simple": "bennan-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§643",
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to cotton",
+        "of cotton"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ūl˘bennánd(i)˘",
+          "english": "cotton thread"
+        }
+      ],
+      "categories": [
+        "adjective",
+        "materials"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 50
+    },
+    {
+      "headword": "bennāñ-kole˘",
+      "headword_simple": "bennan-kole",
+      "pos": "n.",
+      "english": [
+        "gin",
+        "wooden machine for removing the seeds from cotton"
+      ],
+      "object_form": "-legu˘",
+      "plural_form": "-lénč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "bennáñkole˘bennákk˘éwırın˘kukkőskős˘rέgi˘",
+          "english": "the gin gins the cotton to take out the seeds (§6222)"
+        }
+      ],
+      "categories": [
+        "tools",
+        "agriculture",
+        "textiles"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 50
+    },
+    {
+      "headword": "bént(i)˘",
+      "headword_simple": "benti",
+      "pos": "n.",
+      "english": [
+        "date",
+        "date palm",
+        "date fruit"
+      ],
+      "object_form": "-tīgu˘",
+      "plural_form": "-tınč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "bénti˘dígırın˘",
+          "english": "the dates fall down"
+        },
+        {
+          "nubian": "bénti˘bőgın˘",
+          "english": "the dates fall down"
+        },
+        {
+          "nubian": "bénti˘børın˘",
+          "english": "the date-palm falls (palms fall) down"
+        },
+        {
+          "nubian": "béntınčı˘turúŋkaram˘bőrran˘",
+          "english": "the palms fall because of the wind, i.e. are thrown down by the wind"
+        },
+        {
+          "nubian": "béntı˘béntırtőn˘āddígırın˘",
+          "english": "the dates (keep on) dropping from the palm(s)"
+        },
+        {
+          "nubian": "béntı˘kúrusankó˘",
+          "english": "the dates (have) got stale"
+        },
+        {
+          "nubian": "béntı˘duráŋkó˘",
+          "english": "the date-palm(s) (has/have) got old"
+        }
+      ],
+      "etymology": "< Eg. bnj, Copt. ϐⲛⲛⲉ id. (RSN, §129)+-t (§2323); cp. ON. ⲁⲡⲉⲛⲧⲓ id. GNT, s.v.",
+      "categories": [
+        "plants",
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 50
+    },
+    {
+      "headword": "béntın˘áro˘",
+      "headword_simple": "bentin-aro",
+      "grammar_refs": [
+        "§§ 4964-5"
+      ],
+      "english": [
+        "pale one(s) of the dates",
+        "dates beginning to ripen"
+      ],
+      "ipa": "/bɛntɪnˈaɾo/",
+      "categories": [
+        "botany",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "bént˘arōānóskó˘",
+      "headword_simple": "bent-aroanosko",
+      "english": [
+        "dates turned yellow (lit. white)",
+        "dates beginning to ripen"
+      ],
+      "ipa": "/bɛnt ˌaɾoːaˈnosko/",
+      "categories": [
+        "botany",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntın˘áss(ı)˘",
+      "headword_simple": "bentin-assi",
+      "english": [
+        "shoot(s) of date-palm"
+      ],
+      "plural_form": "béntın˘ássı˘",
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntın˘ért(ı)˘",
+      "headword_simple": "bentin-erti",
+      "english": [
+        "date-bearing stem(s) of palm"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntın˘fás˘",
+      "headword_simple": "bentin-fas",
+      "english": [
+        "date-stone(s)"
+      ],
+      "compounds": [
+        {
+          "form": "-tım˘fás˘",
+          "meaning": "date-stone(s) variant"
+        }
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntıŋ˘gól˘",
+      "headword_simple": "benting-gol",
+      "english": [
+        "cluster of leaves at top of date-palm"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntın˘hášma˘",
+      "headword_simple": "bentin-hashma",
+      "english": [
+        "fibre (from bark) of date-palm"
+      ],
+      "compounds": [
+        {
+          "form": "béntın˘ášma˘",
+          "meaning": "fibre (from bark) of date-palm (variant)"
+        }
+      ],
+      "categories": [
+        "botany",
+        "materials"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntın˘hāú(ı)rtɛ˘",
+      "headword_simple": "bentin-haurte",
+      "english": [
+        "branch(es) or frond(s) of date-palm"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntı˘kárr(ı)˘",
+      "headword_simple": "benti-karri",
+      "english": [
+        "female date-palm"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntıŋ˘kárro˘",
+      "headword_simple": "benting-karro",
+      "english": [
+        "midrib(s) of date-palm branch(es)"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntın˘ónd(ı)˘",
+      "headword_simple": "bentin-ondi",
+      "english": [
+        "male date-palm"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntın˘šéɡɛ˘",
+      "headword_simple": "bentin-shege",
+      "english": [
+        "young date-palm plant(s)"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntın˘úmbu˘",
+      "headword_simple": "bentin-umbu",
+      "english": [
+        "trunk(s) of date-palm"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntın˘úrsɛ˘",
+      "headword_simple": "bentin-urse",
+      "english": [
+        "root(s) of date-palm"
+      ],
+      "categories": [
+        "botany"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntín-d(ı)˘",
+      "headword_simple": "bentin-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the date",
+        "of the date"
+      ],
+      "verb_forms": {
+        "present": "béntıkon˘, -kōñ, -kón˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "béntín-d(ı)˘",
+          "english": "of the date"
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béntı-kō-",
+      "headword_simple": "benti-ko",
+      "pos": "v.i.",
+      "english": [
+        "have date-palms"
+      ],
+      "verb_forms": {
+        "participle": "béntıkōl˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "árid˘béntıkon˘",
+          "english": "the land has date-palms (on it)."
+        },
+        {
+          "nubian": "árid˘béntıkõmunun˘",
+          "english": "the land has no date-palms (on it)."
+        },
+        {
+          "nubian": "óɡıǰ˘béntıkōl˘dámunun˘",
+          "english": "the man that owns date-palms is absent."
+        },
+        {
+          "nubian": "árid˘béntıkōlɡı˘kó˘",
+          "english": "(s)he has land with date-palms."
+        }
+      ],
+      "categories": [
+        "possession"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béñ",
+      "headword_simple": "ben",
+      "pos": "n.",
+      "english": [
+        "small skin bag",
+        "milk skin"
+      ],
+      "verb_forms": {
+        "present": "béñɡ(ı)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íččım˘béñ˘",
+          "english": "the skin for milk; a skin (full) of milk."
+        },
+        {
+          "nubian": "íččım˘béñ-wēɡ˘éttaɡon˘",
+          "english": "(s)he (has) brought a skin (full) of milk."
+        }
+      ],
+      "categories": [
+        "containers",
+        "materials"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "béñ-d(ı)˘",
+      "headword_simple": "ben-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to the small skin bag"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "béñ-d(ı)˘",
+          "english": "of the small skin bag"
+        }
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    },
+    {
+      "headword": "bér˘",
+      "headword_simple": "ber",
+      "pos": "n.",
+      "english": [
+        "wood",
+        "timber",
+        "trunk",
+        "wooden object",
+        "pole",
+        "beam"
+      ],
+      "verb_forms": {
+        "present": "bérk(ı)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ɡ̆ówwım˘bér˘",
+          "english": "wood or trunk of a tree."
+        },
+        {
+          "nubian": "núbrom˘bér˘",
+          "english": "pillar of spindle."
+        },
+        {
+          "nubian": "núrɛm˘bér˘",
+          "english": "post in the center of a threshing floor."
+        },
+        {
+          "nubian": "tɛleɡrám˘bér˘",
+          "english": "telegraph pole."
+        }
+      ],
+      "categories": [
+        "materials",
+        "objects"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 50
+    }
+  ]
+}

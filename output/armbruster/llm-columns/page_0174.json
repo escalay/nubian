@@ -1,0 +1,693 @@
+{
+  "page_number": 174,
+  "total_entries": 29,
+  "entries": [
+    {
+      "headword": "nós-an-",
+      "headword_simple": "nos-an-",
+      "pos": "v.i.",
+      "english": [
+        "become long",
+        "lengthen",
+        "grow tall"
+      ],
+      "verb_forms": {
+        "present": "nós-an-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "nosám-bū-",
+      "headword_simple": "nosam-buu-",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in the state or condition of becoming or having become long"
+      ],
+      "verb_forms": {
+        "present": "nosám-bū-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "nosanεd-ā́g-",
+      "headword_simple": "nosaned-aag-",
+      "pos": "v.i.",
+      "english": [
+        "be in the condition of having become long"
+      ],
+      "verb_forms": {
+        "present": "nosanεd-ā́g-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "nosṓg-ır",
+      "headword_simple": "nosoog-ir",
+      "pos": "v.t.",
+      "english": [
+        "cause or allow to be long",
+        "lengthen"
+      ],
+      "verb_forms": {
+        "present": "nosṓg-ır"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tén˘nosogíttı˘nál˘",
+          "english": "see what its length is."
+        },
+        {
+          "nubian": "šā́n˘nósogıt˘kḗu˘tóskın˘",
+          "english": "the length of the measuring-rod is three cubits."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "núba˘",
+      "headword_simple": "nuba",
+      "pos": "n.",
+      "english": [
+        "Nubian",
+        "the Nubian language"
+      ],
+      "verb_forms": {
+        "present": "núba˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "er˘núbag˘uñúnná?",
+          "english": "do you know (understand) Nubian?"
+        },
+        {
+          "nubian": "núbab˘báññı!",
+          "english": "talk Nubian!"
+        },
+        {
+          "nubian": "núbageb˘báññı!",
+          "english": "talk Nubian!"
+        }
+      ],
+      "etymology": "[< Ar نوبة Nubians, § 84]",
+      "categories": [
+        "peoples",
+        "languages"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "núbro˘",
+      "headword_simple": "nubro",
+      "pos": "n.",
+      "english": [
+        "spindle"
+      ],
+      "verb_forms": {
+        "present": "núbro˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ē̓nčı˘núbrogeb˘bennákkı˘wédran˘",
+          "english": "the women spin cotton with a spindle."
+        }
+      ],
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "núd˘",
+      "headword_simple": "nud",
+      "pos": "n.",
+      "english": [
+        "head",
+        "ear",
+        "spike (of cereal, spica)"
+      ],
+      "verb_forms": {
+        "present": "núd˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íllεn˘núd˘",
+          "english": "ear(s) of wheat."
+        },
+        {
+          "nubian": "íun˘núd˘",
+          "english": "ear(s) of corn, head(s) of millet."
+        },
+        {
+          "nubian": "márεn˘núd˘",
+          "english": "head(s) of millet."
+        }
+      ],
+      "etymology": "[< -n-úd˘ < -n-√ū́*d˘ head (§ 4596a); § 2171a]",
+      "categories": [
+        "agriculture",
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "nuggā́ra˘",
+      "headword_simple": "nuggaara",
+      "pos": "n.",
+      "english": [
+        "drum",
+        "war-drum"
+      ],
+      "verb_forms": {
+        "present": "nuggā́ra˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "nuggā́rağ˘ğóm-",
+          "english": "beat the drum."
+        }
+      ],
+      "etymology": "[< Sudan Ar. نَقَّارَة noggārâ id.]",
+      "categories": [
+        "music"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "núgta˘",
+      "headword_simple": "nugta",
+      "pos": "n.",
+      "english": [
+        "dot",
+        "point",
+        "spot"
+      ],
+      "verb_forms": {
+        "present": "núgta˘"
+      },
+      "etymology": "[< نُقْطَة id.]",
+      "categories": [
+        "general"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "núgud˘",
+      "headword_simple": "nugud",
+      "pos": "n.",
+      "english": [
+        "male slave"
+      ],
+      "verb_forms": {
+        "present": "núgud˘"
+      },
+      "etymology": "[?cogn. Amh. ንግድ: trade; or perhaps núg- cogn. with nóg- of nógo˘ female slave; § 2340]",
+      "categories": [
+        "people"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "nugúdkanε˘",
+      "headword_simple": "nugudkane",
+      "pos": "n.",
+      "english": [
+        "slavery"
+      ],
+      "verb_forms": {
+        "present": "nugúdkanε˘"
+      },
+      "categories": [
+        "society"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "nugún-d(ı)˘",
+      "headword_simple": "nugun-di",
+      "pos": "adj.",
+      "english": [
+        "appertaining to a (male) slave"
+      ],
+      "verb_forms": {
+        "present": "nugún-d(ı)˘"
+      },
+      "categories": [
+        "descriptors"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "nugúd-an-",
+      "headword_simple": "nugud-an",
+      "pos": "v.i.",
+      "english": [
+        "become a slave"
+      ],
+      "verb_forms": {
+        "present": "nugúd-an-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 174
+    },
+    {
+      "headword": "núkta",
+      "headword_simple": "nukta",
+      "pos": "n.",
+      "english": [
+        "dot"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "arabic_translation": "نقطة",
+      "arabic_script": "نقطة",
+      "categories": [
+        "orthography"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 174
+    },
+    {
+      "headword": "númmε",
+      "headword_simple": "numme",
+      "pos": "v.i.",
+      "english": [
+        "smell sweet",
+        "be sweet-scented"
+      ],
+      "verb_forms": {
+        "present": "aī˘númméri, er˘númmεn (-mẽ, -númmén, -mế, -mé))er˘númmεn (-mẽ, -númmén, -mế, -mé))er˘númmεn (-mẽ, -númmén, -mế, -mé))er˘númmεn (-mẽ, -númmén, -mế, -mé))aī˘númméri, er˘númmεn (-mẽ, -númmén, -mế, -mé))er˘númmεn (-mẽ, -númmén, -mế, -mé))aī˘númméri, er˘númmεn (-mẽ, -númmén, -mế, -mé))aī˘númméri, er˘númmεn (-mẽ, -númmén, -mế, -mé))aī˘númméri, er˘númméri, er˘númmεn (-mẽ, -númmén, -mế, -mé))aī˘númméri, er˘númmεn (-mẽ, -númmén, -mế, -mé))aī˘númméri, er˘númmεn (-mẽ, -númmén, -mế, -mé))aī˘númméri, er˘númmεn (-mẽ, -númmén, -mế, -mé))aī˘númméri, er˘númmεn (-mẽ, -númmén, -mế, -mé))aī˘númméri, er˘númmεn (-mẽ, -númmén, -mế, -mé))er˘númmεn (-mẽ, -númmén, -mế, -mé))er˘númmεn (-mẽ, -númmén, -mế, -mé))er˘númmεn (-mẽ, -númmén, -mế, -mé))er˘númmεn (-mẽ, -númmén, -mế, -mé))aī˘númméri, er˘númmεn (-mẽ, -númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))aī˘númméri, er˘númmεn (númméri, -mẽ, númmén, -mế, -mé))"
+      },
+      "usage_examples": [
+        {
+          "nubian": "māman˘ígı˘númmelín",
+          "english": "those flowers (over there) are sweet-scented."
+        }
+      ],
+      "etymology": "[< imperf. stem of نَمَّ id. + -ε §3612]",
+      "ipa": "/ˈnummɛ/",
+      "categories": [
+        "physical sensations",
+        "botany"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 174
+    },
+    {
+      "headword": "nūr",
+      "headword_simple": "nur",
+      "pos": "v.t.",
+      "english": [
+        "thresh (by causing cattle to tread out)"
+      ],
+      "verb_forms": {
+        "present": "aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))aī˘núrri, er˘núrin (-rĩ, -rī))"
+      },
+      "ipa": "/nuːr/",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 174
+    },
+    {
+      "headword": "núrε",
+      "headword_simple": "nure",
+      "pos": "n.",
+      "english": [
+        "threshing",
+        "treading out"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ín˘tínčıíllen˘núren˘íller",
+          "english": "these cattle are for treading out the corn."
+        }
+      ],
+      "etymology": "[> نَوْرَج drag or sledge for threshing]",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 174
+    },
+    {
+      "headword": "nūr-an",
+      "headword_simple": "nuran",
+      "pos": "v.t.",
+      "english": [
+        "tell to thresh",
+        "let thresh"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 174
+    },
+    {
+      "headword": "nūr-bü-",
+      "headword_simple": "nurbu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a threshed state or condition"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 174
+    },
+    {
+      "headword": "nūrr-ε-nóg",
+      "headword_simple": "nurrenog",
+      "pos": "v.t.",
+      "english": [
+        "go to thresh"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 174
+    },
+    {
+      "headword": "nūrr-ε-tā́",
+      "headword_simple": "nurretaa",
+      "pos": "v.t.",
+      "english": [
+        "come to thresh"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 174
+    },
+    {
+      "headword": "nūr-kattı-",
+      "headword_simple": "nurkatti",
+      "pos": "v.p.",
+      "english": [
+        "be threshed"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ílle˘núrkattin",
+          "english": "the wheat is trodden out (teritur)."
+        },
+        {
+          "nubian": "máro˘núrkattıgon, símsım˘ólgon˘nūrkattıgómunun",
+          "english": "the millet has been trodden out, the sesame has not yet been trodden out."
+        }
+      ],
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 174
+    },
+    {
+      "headword": "nušū́g˘",
+      "headword_simple": "nušuug",
+      "pos": "n.",
+      "english": [
+        "snuff"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "nušúkkı˘sórıñır˘undúkkó",
+          "english": "he (has) put snuff up his nose."
+        }
+      ],
+      "etymology": "[< نُشُوق id. §1336]",
+      "arabic_script": "نُشُوق",
+      "categories": [
+        "stimulants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 174
+    },
+    {
+      "headword": "ñárr(ı)",
+      "headword_simple": "ñarri",
+      "pos": "v.i.",
+      "english": [
+        "(of dog) growl"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[onom.]",
+      "categories": [
+        "animals",
+        "sounds"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 174
+    },
+    {
+      "headword": "ñúrr(ı)",
+      "headword_simple": "ñurri",
+      "pos": "v.i.",
+      "english": [
+        "growl",
+        "purr"
+      ],
+      "verb_forms": {
+        "present": "ter˘ñúrrin˘ (-ríñ, -ríñ), pl. tır˘ñúrriran˘ (-ráñ, -ráñ); perf. ter˘ñúrrigon˘ (-góñ, -góñ; N. -íkon˘, -ıkõñ, -ıkóñ, -íhon˘, -ıhõñ, -ıhóñ)"
+      },
+      "categories": [
+        "animal sounds",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 174
+    },
+    {
+      "headword": "-ŋŋon",
+      "headword_simple": "ŋŋon",
+      "pos": "suffix",
+      "english": [
+        "particle"
+      ],
+      "verb_forms": {
+        "participle": "ñúrrar (-rảr; §§ 2200ff.) and ñurríd (§§ 2256ff.) n. growling; purring."
+      },
+      "usage_examples": [
+        {
+          "nubian": "kó˘sínnebūgıñ˘ñúrrin, nebūgın˘írrin˘",
+          "english": "when the lion is angry he growls, when he is very angry he roars."
+        },
+        {
+          "nubian": "sáb˘ğúrrēbūgiññoñ˘ñúrrin˘sínnebūgıññoñ˘ñúrrin˘",
+          "english": "the cat purrs when it's pleased and growls when it's angry."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "particles"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 174
+    },
+    {
+      "headword": "-ó!",
+      "headword_simple": "o",
+      "pos": "suffix",
+      "english": [
+        "imperative marker",
+        "shut it!"
+      ],
+      "verb_forms": {
+        "imperative": "-ó! < -os! (§§ 962, 3801 ff.)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kóp!",
+          "english": "shut it (in general)."
+        },
+        {
+          "nubian": "koból!",
+          "english": "shut it! (now)."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "imperatives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 174
+    },
+    {
+      "headword": "-ó˘",
+      "headword_simple": "o",
+      "pos": "particle",
+      "english": [
+        "well",
+        "at any rate"
+      ],
+      "verb_forms": {
+        "present": "X. ál˘índo˘bıtúbbıná? téf˘férıš˘índo˘būná? (§ 542)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "X. ál˘índo˘bıtúbbıná? téf˘férıš˘índo˘būná? Y. téf˘férıš˘índo˘būñó˘",
+          "english": "X. will Áli sleep here? is his bed here? Y. well, his bed is here."
+        }
+      ],
+      "categories": [
+        "affirmative particles",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 174
+    },
+    {
+      "headword": "-ó?",
+      "headword_simple": "o",
+      "pos": "particle",
+      "english": [
+        "interrogative particle",
+        "deictic question marker"
+      ],
+      "verb_forms": {
+        "present": "-jó? (-’jó? §§ 1986, 4267-72, 5844-6)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "X. nókkon˘ Y. énó?",
+          "english": "X. (s)he (it) went. Y. the woman?"
+        },
+        {
+          "nubian": "X. táğon˘ Y. álíó?",
+          "english": "X. (s)he (it) came. Y. Áli?"
+        },
+        {
+          "nubian": "X. nogεdólın˘ Y. ğádíó?",
+          "english": "X. (s)he (it) is just going to go. Y. the judge?"
+        },
+        {
+          "nubian": "X. kánd˘ısıé? Y. dūló?",
+          "english": "X. where is the knife? Y. the big one?"
+        },
+        {
+          "nubian": "X. bıtíğırın˘ Y. áıó?",
+          "english": "X. you will fall. Y. I?"
+        },
+        {
+          "nubian": "X. áı˘ánnı˘óddın˘ Y. oŋğárró?",
+          "english": "X. my hand hurts. Y. both?"
+        },
+        {
+          "nubian": "W. šảntả˘sé? X. áı˘sókkerıó? Y. áı˘sókkesıó? Z. áı˘sokkεdáğrıó?",
+          "english": "W. where is the valise? X. the one I take? Y. the one I took? Z. the one I am carrying?"
+        },
+        {
+          "nubian": "V. káğ˘sé? W. ér˘bεsünó? X. áı˘bεsıó?",
+          "english": "V. where is the snake? W. that you killed? X. that I killed?"
+        }
+      ],
+      "categories": [
+        "grammar",
+        "interrogatives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 174
+    }
+  ]
+}

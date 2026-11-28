@@ -1,0 +1,997 @@
+{
+  "page_number": 149,
+  "total_entries": 44,
+  "entries": [
+    {
+      "headword": "kúm˘",
+      "headword_simple": "kum",
+      "pos": "c. gen.",
+      "english": [
+        "genitive of boat"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "grammar",
+        "transport"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kumáttɛ",
+      "headword_simple": "kumatte",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2226",
+        "§2325γ",
+        "§4696a"
+      ],
+      "english": [
+        "vulva"
+      ],
+      "object_form": "-tɛg˘",
+      "plural_form": "-tɛnč(ı)˘",
+      "compounds": [
+        {
+          "form": "kumáttɛn˘dílt(ı)˘",
+          "meaning": "pubes about vulva"
+        },
+        {
+          "form": "kumáttɛn˘ǧέmb(ı)˘",
+          "meaning": "labium"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ınέɲ˘kumáttɛ!",
+          "english": "matris tuae vulva! (vulgar curse)"
+        },
+        {
+          "nubian": "ınέɲ˘kumáttegi!",
+          "english": "matris tuae vulvam! (a vulgar curse كُسّ أُمَّك)"
+        }
+      ],
+      "etymology": "[< *kumártɛ (§713) < kúm- protuberance + -ar nominal -ing (§§2200) + -t dim. (§2325 γ) + -ɛ of n. ess. (§2234 β), so *what is a little protuberance; cp. mons Veneris; §2226]",
+      "arabic_translation": "فرج",
+      "arabic_script": "كُسّ",
+      "ipa": "/kuˈmatːɛ/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kumattέn-d(ı)˘",
+      "headword_simple": "kumatten-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the vulva",
+        "vulvar"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kumáttέn-tu˘",
+      "headword_simple": "kumatten-tu",
+      "pos": "n.",
+      "english": [
+        "uterus"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kumattɛn-tún-d(ı)˘",
+      "headword_simple": "kumatten-tun-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§5021"
+      ],
+      "english": [
+        "appertaining to the uterus",
+        "uterine"
+      ],
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kúmbu˘",
+      "headword_simple": "kumbu",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696d"
+      ],
+      "english": [
+        "egg"
+      ],
+      "object_form": "-bug˘",
+      "plural_form": "-bunč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "sorón˘kúmbu˘",
+          "english": "testicle(s)"
+        }
+      ],
+      "etymology": "[§§2299, 2337; cp. ON. коϒмпоϒ id. GNT s.v.]",
+      "arabic_translation": "بيضة",
+      "ipa": "/ˈkumbu/",
+      "categories": [
+        "nature",
+        "food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kúmbu-kıri˘",
+      "headword_simple": "kumbu-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2539-40"
+      ],
+      "english": [
+        "resembling the (an) egg",
+        "oval"
+      ],
+      "categories": [
+        "shape"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kumbúnčı-kıri˘",
+      "headword_simple": "kumbunci-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2539-40"
+      ],
+      "english": [
+        "resembling (the) eggs"
+      ],
+      "categories": [
+        "shape"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kumbún-d(ı)˘",
+      "headword_simple": "kumbun-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the (an) egg",
+        "of the (an) egg",
+        "egg's"
+      ],
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kúmd(ı)˘",
+      "headword_simple": "kumdi",
+      "pos": "n. gen.",
+      "english": [
+        "boat's"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "transport"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kúmmɛ-bǔ-",
+      "headword_simple": "kumme-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3927 ff."
+      ],
+      "english": [
+        "be in an insane state or condition",
+        "be possessed by an evil spirit"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mán˘έn˘tekkól˘ágkın˘tέnn˘ágonon˘ābbáññıñ˘kúmmebūn˘",
+          "english": "when that woman is alone she talks to herself, she is mad"
+        }
+      ],
+      "categories": [
+        "mental state",
+        "spirituality"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kummɛg(ı)ríd˘",
+      "headword_simple": "kummegrid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff.",
+        "§2265"
+      ],
+      "english": [
+        "insanity",
+        "possession by evil spirit"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tɛr˘kummɛgrídkı˘kúmmebūn˘",
+          "english": "(s)he is quite mad."
+        }
+      ],
+      "categories": [
+        "mental state",
+        "spirituality"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kumúnd(ı)˘",
+      "headword_simple": "kumundi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4696a",
+        "§4556a",
+        "§4596",
+        "§2545ff.",
+        "§2301α"
+      ],
+      "english": [
+        "elbow"
+      ],
+      "object_form": "-dıg˘",
+      "plural_form": "-dınč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "ín˘kumúnd(ı)˘",
+          "english": "elbow(s)"
+        },
+        {
+          "nubian": "óssıŋ˘kumúnd(ı)˘",
+          "english": "ankle(s)"
+        }
+      ],
+      "etymology": "[< √kúm- protuberance (§4556a)+-u˘ dem. (§4596)+-n-d(ı)˘ appertaining to (§§2545ff.), so *appertaining to that protuberance, that protuberant part §2301α]",
+      "arabic_translation": "كوع",
+      "ipa": "/kuˈmundi/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 149
+    },
+    {
+      "headword": "kunús",
+      "headword_simple": "kunus",
+      "pos": "n.",
+      "english": [
+        "variant of kunúz"
+      ],
+      "verb_forms": {
+        "present": "kunúsk(ı)˘, -ki"
+      },
+      "usage_examples": [],
+      "categories": [
+        "ethnology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kunúsn-d(ı)˘",
+      "headword_simple": "kunusndi",
+      "pos": "adj.",
+      "english": [
+        "variant of kunúznd(ı)"
+      ],
+      "categories": [
+        "ethnology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kunúsín-d(ı)˘",
+      "headword_simple": "kunusindi",
+      "pos": "adj. and n.",
+      "english": [
+        "variant of kunūznd(ı)"
+      ],
+      "categories": [
+        "ethnology",
+        "language"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kunúz˘",
+      "headword_simple": "kunuz",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2405",
+        "§ 6240"
+      ],
+      "english": [
+        "Kénzi",
+        "a tribe whose name was identified with that of the inhabitants of the Eg. kns-t das nördliche Nubien"
+      ],
+      "object_form": "-núzk(ı)˘, -núsk(ı)˘, -ki˘",
+      "plural_form": "-núzi˘",
+      "usage_examples": [
+        {
+          "nubian": "tén˘tabbáh˘dúngulārtōndé?",
+          "english": "is his (her) cook from Dongola?"
+        },
+        {
+          "nubian": "wáran˘kunúzun",
+          "english": "no, he's a Kenzi (§ 6240)."
+        }
+      ],
+      "etymology": "[كُنُوز < كَنْزي] pl. (§ 2405) of بَنِي كَنْز",
+      "arabic_translation": "كنوز",
+      "arabic_script": "كُنُوز",
+      "categories": [
+        "ethnology"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kunúzn-d(ı)˘",
+      "headword_simple": "kunuzndi",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the (a) Kénzi (كَنْزي)"
+      ],
+      "categories": [
+        "ethnology"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kunūzin-d(ı)˘",
+      "headword_simple": "kunuzindi",
+      "pos": "adj., n.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the Kunūz",
+        "language of the Kunūz",
+        "Kenzi Nubian"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kunūzíndıb˘báññıran",
+          "english": "they speak Kenzi."
+        },
+        {
+          "nubian": "kunūzíndıgeb˘báññıran",
+          "english": "they speak Kenzi."
+        }
+      ],
+      "categories": [
+        "ethnology",
+        "language"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kúñ",
+      "headword_simple": "kun",
+      "pos": "v.i.",
+      "english": [
+        "sink",
+        "descend",
+        "be buried"
+      ],
+      "verb_forms": {
+        "present": "ấ˘kúñ(ı)rı˘; perf. ấ˘kúñkorı˘. subj. past ấ˘kúñ(ı)sı˘ (-su˘)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kúb˘kuñóskō",
+          "english": "the boat has sunk."
+        },
+        {
+          "nubian": "síu˘éssır˘kuñóskó",
+          "english": "the sand has disappeared under the water (sc. as the river rose)."
+        },
+        {
+          "nubian": "kát'rē-síwır˘kuñóskō",
+          "english": "the wall has got buried under the sand."
+        },
+        {
+          "nubian": "úŋ˘kuñóskon",
+          "english": "the moon has set."
+        },
+        {
+          "nubian": "ter˘kúñım˘bádır˘béddıran",
+          "english": "after (s)he is buried they pray."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kúñar˘",
+      "headword_simple": "kunar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200 ff."
+      ],
+      "english": [
+        "sinking",
+        "descent",
+        "being buried",
+        "burial"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kuñíd˘",
+      "headword_simple": "kunid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256 ff."
+      ],
+      "english": [
+        "sinking",
+        "descent",
+        "being buried",
+        "burial"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kúñ-bū-",
+      "headword_simple": "kun-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 635",
+        "§ 3931 a"
+      ],
+      "english": [
+        "be in a sunken state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tém˘míssı˘kúñbūn",
+          "english": "his (her, its) eye is (eyes are) bunged up."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kúñ-ur˘",
+      "headword_simple": "kun-ur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3673"
+      ],
+      "english": [
+        "bury"
+      ],
+      "verb_forms": {
+        "present": "ấ˘kuñúrrı˘; perf. ấ˘kuñúrkorı˘"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kúñurar˘",
+      "headword_simple": "kunurar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200 ff.",
+        "2212"
+      ],
+      "english": [
+        "burying",
+        "burial"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kuñuríd˘",
+      "headword_simple": "kunurid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256 ff.",
+        "2265"
+      ],
+      "english": [
+        "burying",
+        "burial"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kúñur-an˘",
+      "headword_simple": "kunuran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff.",
+        "3904"
+      ],
+      "english": [
+        "tell to bury",
+        "let bury"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúñurwan˘",
+          "english": "tell them to bury him (her, it § 5083)."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kuñúr-kattı-",
+      "headword_simple": "kunur-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 1940",
+        "§ 4093"
+      ],
+      "english": [
+        "be buried"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kúr˘",
+      "headword_simple": "kur",
+      "pos": "n.",
+      "english": [
+        "a large Nile fish, dark in colour, Clarias anguillaris"
+      ],
+      "object_form": "kúrk(ı)˘, -ki˘",
+      "plural_form": "kúrū˘",
+      "usage_examples": [
+        {
+          "nubian": "kúr˘urúmmegonnenın˘nosógonnenın",
+          "english": "Clarias anguillaris is black and long (s.v. -gen)."
+        }
+      ],
+      "categories": [
+        "fish",
+        "fauna"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kúr˘",
+      "headword_simple": "kur",
+      "pos": "v.t.",
+      "english": [
+        "learn"
+      ],
+      "verb_forms": {
+        "present": "ấ˘kúrri˘, er˘kúrın˘ (-rı̃˘, -rı́˘); perf. ấ˘kúrkori˘"
+      },
+      "categories": [
+        "verbs",
+        "education"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 149
+    },
+    {
+      "headword": "kúrar˘",
+      "headword_simple": "kurar",
+      "pos": "n.",
+      "english": [
+        "learning"
+      ],
+      "verb_forms": {
+        "participle": "kúril˘, kúrel˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ólgon˘ǧéllık˘kúrkōmun˘",
+          "english": "(s)he hasn't learnt the work yet."
+        }
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kūríd˘",
+      "headword_simple": "kurid",
+      "pos": "n.",
+      "english": [
+        "learning"
+      ],
+      "verb_forms": {
+        "present": "kúril˘ (one) that learns, learner, pupil, learning; obj. kūrílg(ı)˘, -gi˘"
+      },
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kúr-an˘",
+      "headword_simple": "kur-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to learn",
+        "let learn"
+      ],
+      "verb_forms": {
+        "present": "kur-an"
+      },
+      "categories": [
+        "educational"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kúr-bū-",
+      "headword_simple": "kur-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in an instructed state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tímbεs˘mádrȧsȧr˘séna˘kémskı˘tógon, ékkenε˘kūrbūn˘",
+          "english": "his (her) brother has been four years at school, he is now instructed."
+        }
+      ],
+      "categories": [
+        "educational"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kūre̜d-āg-",
+      "headword_simple": "kured-ag",
+      "pos": "v.t.",
+      "english": [
+        "be in the condition of having learnt"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "búru˘tınéndotōn˘kūre̜dāgın˘",
+          "english": "the girl has learnt (it) from her mother."
+        }
+      ],
+      "categories": [
+        "educational"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kúrk-ır",
+      "headword_simple": "kurk-ir",
+      "pos": "v.t. caus.",
+      "english": [
+        "cause or allow to learn",
+        "teach",
+        "instruct"
+      ],
+      "verb_forms": {
+        "present": "āi˘kúrkıddı, er˘kúrkırın (-rin˘, -ri˘)"
+      },
+      "categories": [
+        "educational"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kúrkır-an",
+      "headword_simple": "kurkir-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to teach",
+        "let teach"
+      ],
+      "categories": [
+        "educational"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kúr-kattı-",
+      "headword_simple": "kur-katti",
+      "pos": "v.p.",
+      "english": [
+        "be learnt"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "gorā́n˘kúrkattın˘",
+          "english": "the Coran is learnt (...can be learnt)"
+        }
+      ],
+      "categories": [
+        "educational"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kúra˘",
+      "headword_simple": "kura",
+      "pos": "n.",
+      "english": [
+        "soft dates in mass"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "áǧwa˘",
+          "english": "soft dates"
+        }
+      ],
+      "etymology": "[> Sudan Ar. كُرِيقة kurḗg id. § 2412]",
+      "arabic_translation": "kurḗg",
+      "arabic_script": "كُرِيقة",
+      "categories": [
+        "food",
+        "botany"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kúra˘",
+      "headword_simple": "kura",
+      "pos": "n.",
+      "english": [
+        "ball"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúragεǧ˘ǧómran˘",
+          "english": "instrument for hitting ball, bat, racquet, polo-stick, golf-club."
+        }
+      ],
+      "etymology": "[< Sudan Ar. كُورة id., كُرَة id.]",
+      "arabic_script": "كُورة",
+      "categories": [
+        "games and sports"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kúra˘",
+      "headword_simple": "kura",
+      "pos": "n.",
+      "english": [
+        "bowl",
+        "basin"
+      ],
+      "etymology": "[< Sudan Ar. كُورة id., كُرَة sphere]",
+      "arabic_script": "كُورة",
+      "categories": [
+        "domestic"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kūríjε˘",
+      "headword_simple": "kurije",
+      "pos": "n.",
+      "english": [
+        "bowl",
+        "basin"
+      ],
+      "verb_forms": {
+        "participle": "-íjȧ˘, -fjȧ˘"
+      },
+      "etymology": "[> Sudan Ar. كُورِيّة id. < كُرِيّة spherical]",
+      "arabic_script": "كُورِيّة",
+      "categories": [
+        "domestic"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kúrǐ˘, -ri-",
+      "headword_simple": "kuri",
+      "pos": "n.",
+      "english": [
+        "Kuri (on map), a village on the right bank of the Nile, about 34 miles above Ed-Débbȧh"
+      ],
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 149
+    },
+    {
+      "headword": "kuriččε˘",
+      "headword_simple": "kuricce",
+      "pos": "n.",
+      "english": [
+        "switch",
+        "rod for cattle"
+      ],
+      "verb_forms": {
+        "present": "-rúč-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "bıtā́n˘kólεn˘gúrık˘kuríččεgεš˘šúgın˘",
+          "english": "the boy drives the bulls of the water-wheel with a switch."
+        }
+      ],
+      "categories": [
+        "agriculture",
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 149
+    }
+  ]
+}

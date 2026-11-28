@@ -1,0 +1,560 @@
+{
+  "page_number": 185,
+  "total_entries": 16,
+  "entries": [
+    {
+      "headword": "-ré?",
+      "headword_simple": "re",
+      "grammar_refs": [
+        "§ 5145",
+        "§ 1007",
+        "§ 1009",
+        "§ 1003",
+        "§ 1004"
+      ],
+      "english": [
+        "interrogative suffix",
+        "used in alternative questions"
+      ],
+      "verb_forms": {
+        "present": "ter˘kár˘ and kár˘ (s)he (it) is in the house"
+      },
+      "usage_examples": [
+        {
+          "nubian": "gadfjer˘nıre˘meglúb!ré?",
+          "english": "who is the loser in the lawsuit?"
+        },
+        {
+          "nubian": "mám˘mínın˘ğínís!ré?",
+          "english": "(a) of what kind is that (yonder)?; (b) of what tribe is that person over there (that other)?"
+        },
+        {
+          "nubian": "tír˘séna˘mukóttēg˘índoré?",
+          "english": "how many years have they been here?"
+        },
+        {
+          "nubian": "ín˘ısáıtōndé?",
+          "english": "where is this (one) from?"
+        },
+        {
+          "nubian": "kál˘kúbıré?",
+          "english": "is the food in the boat?"
+        },
+        {
+          "nubian": "kám˘hálaré?",
+          "english": "is the camel in the desert?"
+        },
+        {
+          "nubian": "kúshar˘énnaré?",
+          "english": "have you got the key?"
+        },
+        {
+          "nubian": "ter˘índoré˘wálla˘mándoré?",
+          "english": "is (s)he (it) here or over there?"
+        }
+      ],
+      "categories": [
+        "Grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 185
+    },
+    {
+      "headword": "r e d d é",
+      "headword_simple": "redde",
+      "pos": "v . i .",
+      "english": [
+        "answer"
+      ],
+      "verb_forms": {
+        "present": "rȧddé"
+      },
+      "categories": [
+        "C o m m u n i c a t i o n"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 185
+    },
+    {
+      "headword": "r é d d ( i )",
+      "headword_simple": "reddi",
+      "pos": "n.",
+      "english": [
+        "answer"
+      ],
+      "verb_forms": {
+        "present": "rȧdd(i)"
+      },
+      "categories": [
+        "C o m m u n i c a t i o n"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 185
+    },
+    {
+      "headword": "r é i s ( r é ı ˘ s )",
+      "headword_simple": "reis",
+      "pos": "n.",
+      "english": [
+        "steersman",
+        "captain of ship"
+      ],
+      "object_form": "reísk(i)˘, reísk(i)˘, -ki˘",
+      "plural_form": "reísi˘, réisi˘, réisı˘",
+      "etymology": "[id. رئيس <]",
+      "arabic_translation": "رئيس",
+      "arabic_script": "رئيس",
+      "categories": [
+        "O c c u p a t i o n s",
+        "N a u t i c a l"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 185
+    },
+    {
+      "headword": "r e j j i h é",
+      "headword_simple": "rejjihe",
+      "pos": "v.t.",
+      "english": [
+        "quiet",
+        "leave in quiet",
+        "set at rest",
+        "leave at rest"
+      ],
+      "verb_forms": {
+        "present": "ā˘rejjihéri; perf. ā˘rejjihégori (N. -éko-, -ího-). imperative. rejjihé!"
+      },
+      "etymology": "[< imperat. or imperf. stem of ريح id. + -é § 3640]",
+      "arabic_translation": "يريّح",
+      "arabic_script": "ريح",
+      "categories": [
+        "M e n t a l S t a t e",
+        "A c t i o n"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 185
+    },
+    {
+      "headword": "r e j j i h é r a r",
+      "headword_simple": "rejjiherar",
+      "pos": "n.",
+      "english": [
+        "quieting"
+      ],
+      "verb_forms": {
+        "present": "(-rår; §§2200ff., 2207) and rejjihérīd (§§2256ff., 2260)"
+      },
+      "categories": [
+        "M e n t a l S t a t e"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 185
+    },
+    {
+      "headword": "r e j j i h é r - a n -",
+      "headword_simple": "rejjiheran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to quiet",
+        "let quiet"
+      ],
+      "categories": [
+        "M e n t a l S t a t e",
+        "A c t i o n"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 185
+    },
+    {
+      "headword": "r e j j i h é - b ū -",
+      "headword_simple": "rejjihebu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a quieted state or condition"
+      ],
+      "categories": [
+        "M e n t a l S t a t e"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 185
+    },
+    {
+      "headword": "r e i j j i h ē r e d - ā g -",
+      "headword_simple": "rejjiheredag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877ff."
+      ],
+      "english": [
+        "be in the situation of having quieted"
+      ],
+      "categories": [
+        "M e n t a l S t a t e"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 185
+    },
+    {
+      "headword": "r e j j i h é - k a t t i -",
+      "headword_simple": "rejjihekatti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be quieted"
+      ],
+      "categories": [
+        "M e n t a l S t a t e"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 185
+    },
+    {
+      "headword": "r i j á l",
+      "headword_simple": "rijal",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696d",
+        "§ 580"
+      ],
+      "english": [
+        "dollar"
+      ],
+      "object_form": "-ālg(1)˘, -gi˘",
+      "plural_form": "-āl˘",
+      "usage_examples": [
+        {
+          "nubian": "dúngular˘gírish˘árı˘rijál˘lérun, sāuákíndo˘gírish˘dímin˘rijál˘lérun",
+          "english": "in Dongola 20 piastres are one dollar, at Suakin 10 piastres are one dollar."
+        }
+      ],
+      "etymology": "[< ريال id. < Sp. real]",
+      "arabic_translation": "ريال",
+      "arabic_script": "ريال",
+      "categories": [
+        "C u r r e n c y",
+        "E c o n o m y"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 185
+    },
+    {
+      "headword": "-ro˘",
+      "headword_simple": "ro",
+      "pos": "postp.",
+      "grammar_refs": [
+        "-r˘"
+      ],
+      "english": [
+        "on",
+        "in",
+        "at",
+        "to"
+      ],
+      "arabic_translation": "في، على، عند",
+      "arabic_script": "رُو",
+      "categories": [
+        "Grammar",
+        "Preposition"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 185
+    },
+    {
+      "headword": "-r-tõn˘",
+      "headword_simple": "r-ton",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§939",
+        "§§4306-10",
+        "§4288",
+        "§§5858-60",
+        "§1008"
+      ],
+      "english": [
+        "from",
+        "since",
+        "from among",
+        "of",
+        "made of",
+        "consisting of",
+        "arising from",
+        "because of",
+        "by",
+        "at"
+      ],
+      "compounds": [
+        {
+          "form": "níddotõn˘...?",
+          "meaning": "from whom...?"
+        },
+        {
+          "form": "níndotõn˘...?",
+          "meaning": "from whom...?"
+        },
+        {
+          "form": "wíldotõn˘",
+          "meaning": "since yesterday"
+        },
+        {
+          "form": "sıntágırrotõn?",
+          "meaning": "since when?"
+        },
+        {
+          "form": "sıntágırotõn?",
+          "meaning": "since when?"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kárton˘tágoran˘",
+          "english": "they came (have come) from the house."
+        },
+        {
+          "nubian": "íng˘úrdırtōn˘ɛttarɛdágri",
+          "english": "I have brought this from El-Órdi."
+        },
+        {
+          "nubian": "índotōn˘",
+          "english": "from this (from here)."
+        },
+        {
+          "nubian": "mándotōn˘",
+          "english": "from that (yonder, from that other, from there)."
+        },
+        {
+          "nubian": "áddotōn˘",
+          "english": "from me."
+        },
+        {
+          "nubian": "éddotōn˘",
+          "english": "from you."
+        },
+        {
+          "nubian": "téddotōn˘",
+          "english": "from him (her, it)."
+        },
+        {
+          "nubian": "áddotōn˘",
+          "english": "from us."
+        },
+        {
+          "nubian": "íddotōn˘",
+          "english": "from you (pl.)."
+        },
+        {
+          "nubian": "tíddotōn˘",
+          "english": "from them."
+        },
+        {
+          "nubian": "hánu˘kırágertōn˘nalkattıgómunun-.",
+          "english": "the donkey has not been seen since Sunday."
+        },
+        {
+          "nubian": "éndıncırtów-wēg˘étta",
+          "english": "bring one of yours."
+        },
+        {
+          "nubian": "téddotōf˘fadlēgon-.",
+          "english": "some of it was (is) left."
+        },
+        {
+          "nubian": "íccırtōm˘marıssoddēd˘déŋkoran-.",
+          "english": "they gave (have given) me a very little of the milk."
+        },
+        {
+          "nubian": "míndotōn˘áukattıgon?",
+          "english": "what was it (has it been) made of?"
+        },
+        {
+          "nubian": "āı˘téddotōn˘zālēbūgori.",
+          "english": "I was angry with him (her, at it)."
+        },
+        {
+          "nubian": "tír˘éddotōn˘howwılēgoran-.",
+          "english": "they were surprised at you."
+        },
+        {
+          "nubian": "ɛr˘tíddotōm˘bastēgoná?",
+          "english": "are you pleased with them?"
+        },
+        {
+          "nubian": "ékk˘én˘nogídırtōn˘uñúrkori.",
+          "english": "I knew you by your gait."
+        },
+        {
+          "nubian": "sandúkkı˘tógortōn˘árwé",
+          "english": "grip (pl.) the box by its lower part, i.e. grip it underneath."
+        }
+      ],
+      "etymology": "[with -tõn cp. ON. -ωπ, -αοπ from GNT s.v.; RP, §47 fin., RSN, §§100e, 174b]",
+      "arabic_translation": "من، منذ",
+      "arabic_script": "من، منذ",
+      "categories": [
+        "Grammar",
+        "Preposition",
+        "Time",
+        "Place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 185
+    },
+    {
+      "headword": "máŋge˘",
+      "headword_simple": "mange",
+      "pos": "n.",
+      "english": [
+        "direction",
+        "side"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ká˘mǎrrotōn˘íŋge",
+          "english": "the house is on this side of (i.e. between us and) the village, lit. from the village the house is in this direction."
+        },
+        {
+          "nubian": "kólε˘mám˘mǎrrotōm˘mángé",
+          "english": "the water-wheel (irrigable estate) is on the other side of that village."
+        },
+        {
+          "nubian": "béndigıl˘ǧṓwwırtōm˘mánged˘āgın",
+          "english": "the beggar is on the other side of the tree, lit. ...squats in that direction from the tree."
+        },
+        {
+          "nubian": "ḗn˘kärtōm˘mánged˘āgın",
+          "english": "the woman is (sitting) on the other side of the house."
+        }
+      ],
+      "categories": [
+        "position",
+        "direction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 185
+    },
+    {
+      "headword": "-do˘tōn",
+      "headword_simple": "doton",
+      "pos": "postp.",
+      "english": [
+        "from the place that",
+        "from where",
+        "from the time that",
+        "since"
+      ],
+      "verb_forms": {
+        "present": "-tỗn, -tõn, -tőn"
+      },
+      "usage_examples": [
+        {
+          "nubian": "índotốnun",
+          "english": "(s)he (it) is from here (it is from this)."
+        },
+        {
+          "nubian": "gūssa˘síbertốnun",
+          "english": "the corn-bin is made of clay."
+        },
+        {
+          "nubian": "káde˘bennágırtốnun",
+          "english": "the cloth is made out of cotton."
+        },
+        {
+          "nubian": "ín˘óddε˘háwartốnun",
+          "english": "this pain is due to (is the result of) the weather."
+        },
+        {
+          "nubian": "mándotōndé?",
+          "english": "is (s)he (it) from over there?"
+        },
+        {
+          "nubian": "ter˘āgsíndotōm˘beltāgon",
+          "english": "(s)he (it) came (has come) out from where (s)he (it) was (sitting)."
+        },
+        {
+          "nubian": "aī˘tékkı˘nalsíddotōn˘jṓm˘tóskı˘anóskó",
+          "english": "it's now (lit. it has become) three days since I saw him (her, it)."
+        },
+        {
+          "nubian": "aī˘uskursíddotōn˘sán˘tórtı˘taran",
+          "english": "it's half an hour since I put it."
+        },
+        {
+          "nubian": "ar˘mánd˘uskursúddotōn˘sówwu˘gō",
+          "english": "since we put it over there it has got dry."
+        }
+      ],
+      "categories": [
+        "grammar",
+        "conjunctions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 185
+    },
+    {
+      "headword": "rúbb(1)˘",
+      "headword_simple": "rubb",
+      "pos": "n.",
+      "english": [
+        "measure of capacity of 8 1/4 litres",
+        "half of a kela"
+      ],
+      "verb_forms": {
+        "participle": "-binẽ(1)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kḗla˘wḗr˘rúbb˘ówwin",
+          "english": "1 kḗla = 2 rúbbi."
+        }
+      ],
+      "arabic_translation": "ربع",
+      "arabic_script": "ربع",
+      "categories": [
+        "units",
+        "measurements"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 185
+    }
+  ]
+}

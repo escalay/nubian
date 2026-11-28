@@ -1,0 +1,567 @@
+{
+  "book_page_number": 98,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "kīdi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kīdi"
+        }
+      ],
+      "english": [
+        "own"
+      ],
+      "usage_examples": [
+        "in kā anna kīd-um — this house is mine.",
+        "anna kīdi-čī-gi ā-iyir-rin — I know my own.",
+        "tenna kīdi-rton — of itself, on its own.",
+        "kīd-ir K. advb. quite, actually."
+      ],
+      "arabic_translation": "khass",
+      "arabic_script": "خاص",
+      "ipa": "/ˈkiː.di/",
+      "simple_roman": "kiidi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "in kā anna kīd-um. = This house is mine."
+    },
+    {
+      "headword": "kidir-iṅ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kidir-iṅ"
+        }
+      ],
+      "english": [
+        "large snake"
+      ],
+      "arabic_translation": "thu'ban kabir",
+      "arabic_script": "ثعبان كبير",
+      "ipa": "/kiˈdir.iŋ/",
+      "simple_roman": "kidiring",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "kidir-iṅ dūle ko-re. = I saw a large snake."
+    },
+    {
+      "headword": "kidyaṅ",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kidyaṅ"
+        },
+        {
+          "dialect": "Gulf",
+          "form": "kisan"
+        }
+      ],
+      "english": [
+        "tame pig"
+      ],
+      "arabic_translation": "khinzir",
+      "arabic_script": "خنزير",
+      "ipa": "/kiˈdjaŋ/",
+      "simple_roman": "kidyang",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "kidyaṅ ag-ir kōn-ir. = There is a pig in the field."
+    },
+    {
+      "headword": "kifit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "kifit"
+        }
+      ],
+      "english": [
+        "people"
+      ],
+      "usage_examples": [
+        "only in κιντ O.N. people."
+      ],
+      "arabic_translation": "nas",
+      "arabic_script": "ناس",
+      "ipa": "/ˈki.fit/",
+      "simple_roman": "kifit",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kijir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kijir"
+        },
+        {
+          "dialect": "KD",
+          "form": "kišir"
+        }
+      ],
+      "english": [
+        "shell",
+        "husk",
+        "pod"
+      ],
+      "arabic_translation": "qishra",
+      "arabic_script": "قشرة",
+      "ipa": "/ˈki.dʒir/",
+      "simple_roman": "kijir",
+      "categories": [
+        "nature",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kīka-r",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kīka-r"
+        }
+      ],
+      "english": [
+        "flat",
+        "even",
+        "not hilly"
+      ],
+      "variant_forms": [
+        "HAM. Bil. šakā"
+      ],
+      "arabic_translation": "musattah",
+      "arabic_script": "مسطح",
+      "ipa": "/ˈkiː.kar/",
+      "simple_roman": "kiikar",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kike",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kike"
+        },
+        {
+          "dialect": "KM",
+          "form": "kikk"
+        }
+      ],
+      "english": [
+        "come up to",
+        "complete",
+        "be as much as",
+        "resemble",
+        "meet with",
+        "obtain"
+      ],
+      "usage_examples": [
+        "werē-kodōn kikke-kir — resembling each other.",
+        "kikke-bū — be sufficient.",
+        "er kikkem-á ? kikkéssi — Did you get it ? I got it."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kek",
+          "meaning": "meet"
+        }
+      ],
+      "arabic_translation": "yukammil",
+      "arabic_script": "يكمل",
+      "ipa": "/ˈki.kɛ/",
+      "simple_roman": "kike",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "er kikkem-á? = Did you get it?"
+    },
+    {
+      "headword": "kīkelaya",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kīkelaya"
+        }
+      ],
+      "english": [
+        "a sling"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "miḵla",
+          "meaning": "sling"
+        }
+      ],
+      "arabic_translation": "miqla'",
+      "arabic_script": "مقلاع",
+      "ipa": "/ˌkiː.kɛˈla.ja/",
+      "simple_roman": "kiikelaya",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kīki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kīki"
+        }
+      ],
+      "english": [
+        "catfish"
+      ],
+      "arabic_translation": "qarmut",
+      "arabic_script": "قرموط",
+      "ipa": "/ˈkiː.ki/",
+      "simple_roman": "kiiki",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kil"
+        }
+      ],
+      "english": [
+        "robber"
+      ],
+      "variant_forms": [
+        "kil-ū Kdr."
+      ],
+      "arabic_translation": "liss",
+      "arabic_script": "لص",
+      "ipa": "/kil/",
+      "simple_roman": "kil",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "killi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "killi"
+        }
+      ],
+      "english": [
+        "kite"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kilil",
+          "meaning": "hawk"
+        },
+        {
+          "language": "Central African",
+          "form": "kulli",
+          "meaning": "bird"
+        }
+      ],
+      "arabic_translation": "hida'a",
+      "arabic_script": "حدأة",
+      "ipa": "/ˈkil.li/",
+      "simple_roman": "killi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kilille",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kilille"
+        }
+      ],
+      "english": [
+        "ululation",
+        "neighing"
+      ],
+      "arabic_translation": "zaghruda",
+      "arabic_script": "زغرودة",
+      "ipa": "/kiˈlil.lɛ/",
+      "simple_roman": "kilille",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kilkil",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kilkil"
+        },
+        {
+          "dialect": "M",
+          "form": "kilikili"
+        },
+        {
+          "dialect": "K",
+          "form": "kilkile"
+        },
+        {
+          "dialect": "D",
+          "form": "gilligilli"
+        }
+      ],
+      "english": [
+        "tickle"
+      ],
+      "variant_forms": [
+        "kilikili M.",
+        "kilkile K.",
+        "gilligilli D."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kilkil",
+          "meaning": "tickle"
+        },
+        {
+          "language": "Nilotic",
+          "form": "killikillā",
+          "meaning": "tickle"
+        }
+      ],
+      "arabic_translation": "yuda'di'",
+      "arabic_script": "يدغدغ",
+      "ipa": "/ˈkil.kil/",
+      "simple_roman": "kilkil",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kill",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kill"
+        }
+      ],
+      "english": [
+        "leap upon"
+      ],
+      "arabic_translation": "yaqfiz 'ala",
+      "arabic_script": "يقفز على",
+      "ipa": "/kil/",
+      "simple_roman": "kill",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "killāb",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "killāb"
+        },
+        {
+          "dialect": "KM",
+          "form": "gillāb"
+        }
+      ],
+      "english": [
+        "bow",
+        "trap for birds"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "killāb",
+          "meaning": "any curved instrument"
+        }
+      ],
+      "arabic_translation": "fakh lil-tuyur",
+      "arabic_script": "فخ للطيور",
+      "ipa": "/kilˈlaːb/",
+      "simple_roman": "killab",
+      "categories": [
+        "tool",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "kilū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "kilū"
+        }
+      ],
+      "english": [
+        "war"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "ōkil",
+          "meaning": "fight"
+        }
+      ],
+      "arabic_translation": "harb",
+      "arabic_script": "حرب",
+      "ipa": "/kiˈluː/",
+      "simple_roman": "kiluu",
+      "categories": [
+        "military"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kīm",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "kīm"
+        }
+      ],
+      "english": [
+        "corner"
+      ],
+      "arabic_translation": "rukn",
+      "arabic_script": "ركن",
+      "ipa": "/kiːm/",
+      "simple_roman": "kiim",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kimbe",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kimbe"
+        },
+        {
+          "dialect": "M",
+          "form": "kimme"
+        },
+        {
+          "dialect": "D",
+          "form": "kim"
+        }
+      ],
+      "english": [
+        "bracelet"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ḳame",
+          "meaning": ""
+        },
+        {
+          "language": "Hamitic",
+          "form": "kama",
+          "meaning": "bracelet"
+        }
+      ],
+      "arabic_translation": "siwar",
+      "arabic_script": "سوار",
+      "ipa": "/ˈkim.be/",
+      "simple_roman": "kimbe",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 98 starting with 'kīdi' and ending with 'kimbe'. Includes several Dairawi and Old Nubian specialized terms. Forms like 'gillāb' listed as variants for 'killāb' based on phonological similarity."
+}

@@ -1,0 +1,490 @@
+{
+  "book_page_number": 71,
+  "letter_section": "I",
+  "entries": [
+    {
+      "headword": "íči",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "íči"
+        },
+        {
+          "dialect": "Dai",
+          "form": "idy"
+        },
+        {
+          "dialect": "Kold",
+          "form": "eš"
+        },
+        {
+          "dialect": "Bir",
+          "form": "eši"
+        },
+        {
+          "dialect": "Mid",
+          "form": "iči-ri"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ēju",
+          "plural": "sour milk"
+        }
+      ],
+      "english": [
+        "milk",
+        "curdled milk",
+        "sour milk",
+        "fresh milk"
+      ],
+      "usage_examples": [
+        "íči komb-an-būl curdled milk",
+        "ē swē fresh milk"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "če",
+          "meaning": "milk"
+        },
+        {
+          "language": "Nilotic",
+          "form": "ča",
+          "meaning": "milk"
+        }
+      ],
+      "arabic_translation": "حليب",
+      "arabic_script": "حليب",
+      "ipa": "/ˈitʃi/",
+      "simple_roman": "ichi",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "íči komb-an-būl. = Milk is curdled."
+    },
+    {
+      "headword": "íči",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "íči"
+        },
+        {
+          "dialect": "KD",
+          "form": "éčče-1"
+        }
+      ],
+      "english": [
+        "other"
+      ],
+      "variant_forms": [
+        "iji",
+        "idi"
+      ],
+      "arabic_translation": "آخر",
+      "arabic_script": "آخر",
+      "ipa": "/ˈitʃi/",
+      "simple_roman": "ichi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "íči gā gáre. = Look at the other house."
+    },
+    {
+      "headword": "ičín",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ičín"
+        }
+      ],
+      "english": [
+        "scorpion"
+      ],
+      "variant_forms": [
+        "iči"
+      ],
+      "arabic_translation": "عقرب",
+      "arabic_script": "عقرب",
+      "ipa": "/iˈtʃin/",
+      "simple_roman": "ichin",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ičín-ni ai-g ka-kōn. = A scorpion bit me."
+    },
+    {
+      "headword": "íd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "íd"
+        },
+        {
+          "dialect": "ON",
+          "form": "errt"
+        },
+        {
+          "dialect": "Dai",
+          "form": "iid",
+          "plural": "ind-i"
+        },
+        {
+          "dialect": "Mid",
+          "form": "ett"
+        }
+      ],
+      "english": [
+        "man",
+        "husband"
+      ],
+      "variant_forms": [
+        "id-an",
+        "id-ań"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "ed",
+          "meaning": "man"
+        },
+        {
+          "language": "Hamitic",
+          "form": "id",
+          "meaning": "man"
+        }
+      ],
+      "arabic_translation": "رجل",
+      "arabic_script": "رجل",
+      "ipa": "/id/",
+      "simple_roman": "id",
+      "categories": [
+        "family",
+        "body"
+      ],
+      "difficulty": "beginner",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id-an KD. = To grow to manhood."
+    },
+    {
+      "headword": "íd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "íd"
+        },
+        {
+          "dialect": "ON",
+          "form": "errtṗ"
+        }
+      ],
+      "english": [
+        "send",
+        "scream"
+      ],
+      "variant_forms": [
+        "id-ir"
+      ],
+      "usage_examples": [
+        "hisi-g' íd scream",
+        "íd-ir-tir have someone sent for"
+      ],
+      "arabic_translation": "أرسل",
+      "arabic_script": "أرسل",
+      "ipa": "/id/",
+      "simple_roman": "id",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "hisi-g' íd = To scream (lit. send a cry)."
+    },
+    {
+      "headword": "iddir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "iddir"
+        }
+      ],
+      "english": [
+        "vegetables",
+        "cooked food"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "adri",
+          "meaning": "vegetable"
+        }
+      ],
+      "arabic_translation": "خضروات",
+      "arabic_script": "خضروات",
+      "ipa": "/ˈidːir/",
+      "simple_roman": "iddir",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "iddir kal-mun. = I am eating cooked food."
+    },
+    {
+      "headword": "idé",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "idé"
+        }
+      ],
+      "english": [
+        "human skin"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "öd-du",
+          "meaning": "flay"
+        }
+      ],
+      "arabic_translation": "جلد بشري",
+      "arabic_script": "جلد بشري",
+      "ipa": "/iˈde/",
+      "simple_roman": "ide",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "té-n idé dūl-an. = His skin is tough."
+    },
+    {
+      "headword": "īde",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "īde"
+        }
+      ],
+      "english": [
+        "wound"
+      ],
+      "variant_forms": [
+        "idde"
+      ],
+      "arabic_translation": "جرح",
+      "arabic_script": "جرح",
+      "ipa": "/ˈiːde/",
+      "simple_roman": "iide",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "er ai-g īde-m-ni. = You wounded me."
+    },
+    {
+      "headword": "idēn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "idēn"
+        }
+      ],
+      "english": [
+        "married woman",
+        "wife"
+      ],
+      "arabic_translation": "زوجة",
+      "arabic_script": "زوجة",
+      "ipa": "/iˈdeːn/",
+      "simple_roman": "ideen",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "root": "ēd-ēn",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "té-n idēn tō-lo. = His wife is in the house."
+    },
+    {
+      "headword": "idhu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "idhu"
+        }
+      ],
+      "english": [
+        "baobab"
+      ],
+      "arabic_translation": "تبلدي",
+      "arabic_script": "تبلدي",
+      "ipa": "/ˈidhu/",
+      "simple_roman": "idhu",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "idhu gū dūl-on. = The baobab is a big tree."
+    },
+    {
+      "headword": "ídi",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ídi"
+        }
+      ],
+      "english": [
+        "this",
+        "the one that",
+        "where"
+      ],
+      "variant_forms": [
+        "édi",
+        "édi-sai"
+      ],
+      "usage_examples": [
+        "atra-n ídī things that cause stumbling",
+        "ter zara-čī-na édi dūl ter-an it is the one that is greater than the herbs",
+        "ídi-sai where?"
+      ],
+      "arabic_translation": "هذا",
+      "arabic_script": "هذا",
+      "ipa": "/ˈidi/",
+      "simple_roman": "idi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "išē ídi-sai er tēg-in? = In which village do you live?"
+    },
+    {
+      "headword": "idī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "idī"
+        }
+      ],
+      "english": [
+        "another",
+        "somebody else"
+      ],
+      "variant_forms": [
+        "idī-ndi"
+      ],
+      "arabic_translation": "آخر",
+      "arabic_script": "آخر",
+      "ipa": "/iˈdiː/",
+      "simple_roman": "idii",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ídī-n ittille dabir-ōs-menu! = Don't touch the needle, it belongs to somebody else."
+    },
+    {
+      "headword": "īdi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "īdi"
+        }
+      ],
+      "english": [
+        "firewood"
+      ],
+      "variant_forms": [
+        "ídōd"
+      ],
+      "arabic_translation": "حطب",
+      "arabic_script": "حطب",
+      "ipa": "/ˈiːdi/",
+      "simple_roman": "iidi",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "root": "ig-di",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "īdi jukk-on. = The firewood is gathered."
+    },
+    {
+      "headword": "ídir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "ídir"
+        },
+        {
+          "dialect": "KD",
+          "form": "ūnd-ur"
+        }
+      ],
+      "english": [
+        "admit",
+        "put in",
+        "place in"
+      ],
+      "variant_forms": [
+        "idd-ir"
+      ],
+      "arabic_translation": "أدخل",
+      "arabic_script": "أدخل",
+      "ipa": "/ˈidir/",
+      "simple_roman": "idir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "ind",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kōn-ir ídir. = Put it in the river."
+    }
+  ],
+  "extraction_notes": "Extracted multiple entries for 'íči' and 'íd' acknowledging dialectal shifts and semantic differences (e.g., 'milk' vs 'other' and 'man' vs 'send'). 'īd-ir' was merged into 'íd' as its primary verb form in Mahas. Dialect codes Bir. (Birked) and Kold. (Koldaji) were observed in the text."
+}

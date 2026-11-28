@@ -1,0 +1,621 @@
+{
+  "book_page_number": 128,
+  "letter_section": "N",
+  "entries": [
+    {
+      "headword": "nārah",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nārah"
+        }
+      ],
+      "english": [
+        "unripe dates bigger than gállo"
+      ],
+      "variant_forms": [],
+      "arabic_translation": "tamr ghayr nadij",
+      "arabic_script": "تمر غير ناضج",
+      "ipa": "/ˈnaː.rah/",
+      "simple_roman": "naarah",
+      "categories": [
+        "food",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nardi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "nardi"
+        },
+        {
+          "dialect": "M",
+          "form": "narri"
+        },
+        {
+          "dialect": "KD",
+          "form": "naddi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "gar"
+        }
+      ],
+      "english": [
+        "bitter",
+        "salt",
+        "liquor",
+        "strong drink"
+      ],
+      "variant_forms": [
+        "kalisse naddi"
+      ],
+      "usage_examples": [
+        "kalisse naddi K. leaven"
+      ],
+      "arabic_translation": "murr, malih, khamr",
+      "arabic_script": "مر، مالح، خمر",
+      "ipa": "/ˈnar.di/",
+      "simple_roman": "nardi",
+      "categories": [
+        "food",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman naddi tōr. = The water is salty."
+    },
+    {
+      "headword": "nǎrk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "nǎrk"
+        },
+        {
+          "dialect": "K",
+          "form": "nakk"
+        },
+        {
+          "dialect": "M",
+          "form": "nark-ād"
+        },
+        {
+          "dialect": "M",
+          "form": "nakk-ad"
+        },
+        {
+          "dialect": "K",
+          "form": "nakka"
+        }
+      ],
+      "english": [
+        "drip",
+        "drop"
+      ],
+      "variant_forms": [
+        "nark-ād",
+        "nakk-ad",
+        "nakka"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "naka",
+          "meaning": "pour (Galla)"
+        }
+      ],
+      "arabic_translation": "yaqtur",
+      "arabic_script": "يقطر",
+      "ipa": "/nark/",
+      "simple_roman": "nark",
+      "categories": [
+        "water",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nasi-(r)",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nasi-(r)"
+        },
+        {
+          "dialect": "KD",
+          "form": "nosō-(r)"
+        },
+        {
+          "dialect": "Dai",
+          "form": "dodyi"
+        },
+        {
+          "dialect": "Dai",
+          "form": "dohi"
+        }
+      ],
+      "english": [
+        "big",
+        "long",
+        "high"
+      ],
+      "variant_forms": [
+        "nasi-kanē",
+        "nosō-kanē",
+        "nosō-gid",
+        "nasir-añ"
+      ],
+      "cognates": [
+        {
+          "language": "Coptic",
+          "form": "nos, nox",
+          "meaning": "big"
+        },
+        {
+          "language": "Central African",
+          "form": "dūsi",
+          "meaning": "big (Zaghawa)"
+        }
+      ],
+      "arabic_translation": "kabir, tawil, ali",
+      "arabic_script": "كبير، طويل، عالي",
+      "ipa": "/ˈna.si/",
+      "simple_roman": "nasir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā nasi-re. = The house is big."
+    },
+    {
+      "headword": "nassa",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nassa"
+        }
+      ],
+      "english": [
+        "parrot"
+      ],
+      "variant_forms": [
+        "aman-nassa"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "nasṣa-t",
+          "meaning": "sparrow"
+        }
+      ],
+      "arabic_translation": "babghaa",
+      "arabic_script": "ببغاء",
+      "ipa": "/ˈnas.sa/",
+      "simple_roman": "nassa",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "root": "",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "nauar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nauar"
+        },
+        {
+          "dialect": "Dai",
+          "form": "dor"
+        }
+      ],
+      "english": [
+        "skin",
+        "leather"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "ndara",
+          "meaning": "Bagirmi"
+        },
+        {
+          "language": "Nilotic",
+          "form": "dēl",
+          "meaning": "Dinka/Shilluk"
+        }
+      ],
+      "arabic_translation": "jild",
+      "arabic_script": "جلد",
+      "ipa": "/ˈna.war/",
+      "simple_roman": "nauar",
+      "categories": [
+        "body",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "naubr-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "naubr-ē"
+        },
+        {
+          "dialect": "K",
+          "form": "nobr-ē"
+        }
+      ],
+      "english": [
+        "gold"
+      ],
+      "arabic_translation": "thahab",
+      "arabic_script": "ذهب",
+      "ipa": "/nawˈbreː/",
+      "simple_roman": "naubree",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "nab",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nawid",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "nawid"
+        },
+        {
+          "dialect": "KD",
+          "form": "nawite"
+        },
+        {
+          "dialect": "KD",
+          "form": "nawī"
+        },
+        {
+          "dialect": "KD",
+          "form": "nau-r"
+        },
+        {
+          "dialect": "M",
+          "form": "nagit-an"
+        },
+        {
+          "dialect": "M",
+          "form": "nahit-an"
+        }
+      ],
+      "english": [
+        "like",
+        "as"
+      ],
+      "variant_forms": [
+        "nawi-kir",
+        "nakariy-an"
+      ],
+      "usage_examples": [
+        "adin-gi manī-n nau-r au K. make this like those.",
+        "éddi weia-fīn, ūwitti nagit-a M. the hand grew well, like the other."
+      ],
+      "arabic_translation": "mithl",
+      "arabic_script": "مثل",
+      "ipa": "/ˈna.wid/",
+      "simple_roman": "nawid",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "adin-gi manī-n nau-r au. = Make this like those."
+    },
+    {
+      "headword": "nāwin",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "nāwin"
+        },
+        {
+          "dialect": "M",
+          "form": "náu"
+        }
+      ],
+      "english": [
+        "mew"
+      ],
+      "arabic_translation": "mu'a'a",
+      "arabic_script": "ماء",
+      "ipa": "/ˈnaː.win/",
+      "simple_roman": "naawin",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "náwud",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "náwud"
+        },
+        {
+          "dialect": "KDM",
+          "form": "náwwid"
+        },
+        {
+          "dialect": "KDM",
+          "form": "nauid"
+        }
+      ],
+      "english": [
+        "axe",
+        "hammer"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "nágolo",
+          "meaning": "Shilluk"
+        },
+        {
+          "language": "Nilotic",
+          "form": "láusā",
+          "meaning": "Kulanji"
+        }
+      ],
+      "arabic_translation": "fa's, mitraqa",
+      "arabic_script": "فأس، مطرقة",
+      "ipa": "/ˈna.wud/",
+      "simple_roman": "nawud",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-nčí",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "-nčí"
+        },
+        {
+          "dialect": "K",
+          "form": "-čí"
+        },
+        {
+          "dialect": "M",
+          "form": "-gū"
+        }
+      ],
+      "english": [
+        "plural suffix"
+      ],
+      "arabic_translation": "alamat al-jam'",
+      "arabic_script": "علامة الجمع",
+      "ipa": "/ntʃi/",
+      "simple_roman": "nchi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ndi",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "-ndi"
+        }
+      ],
+      "english": [
+        "in",
+        "on"
+      ],
+      "variant_forms": [
+        "-ndoai",
+        "-ndoandi"
+      ],
+      "arabic_translation": "fi, ala",
+      "arabic_script": "في، على",
+      "ipa": "/ndi/",
+      "simple_roman": "ndi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "neb",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "neb"
+        }
+      ],
+      "english": [
+        "spin",
+        "weave"
+      ],
+      "variant_forms": [
+        "naba-r",
+        "nibare",
+        "nóbro"
+      ],
+      "arabic_translation": "ghazala, nasaja",
+      "arabic_script": "غزل، نسج",
+      "ipa": "/neb/",
+      "simple_roman": "neb",
+      "categories": [
+        "action",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nebed",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "nebed"
+        }
+      ],
+      "english": [
+        "cream"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "laban",
+          "meaning": "milk (Arabic)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "laben",
+          "meaning": "cream (Somali)"
+        }
+      ],
+      "arabic_translation": "qishda",
+      "arabic_script": "قشدة",
+      "ipa": "/ˈne.bed/",
+      "simple_roman": "nebed",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "nébed",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "nébed"
+        },
+        {
+          "dialect": "KD",
+          "form": "nébet"
+        }
+      ],
+      "english": [
+        "blink",
+        "glance at"
+      ],
+      "arabic_translation": "yughmid, yalmah",
+      "arabic_script": "يغمض، يلمح",
+      "ipa": "/ˈne.bed/",
+      "simple_roman": "nebed",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "nébid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "nébid"
+        },
+        {
+          "dialect": "K",
+          "form": "níbit"
+        }
+      ],
+      "english": [
+        "mat",
+        "bedding"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "nbti",
+          "meaning": "Ancient Egyptian"
+        },
+        {
+          "language": "Coptic",
+          "form": "nebt",
+          "meaning": "mat"
+        },
+        {
+          "language": "Hamitic",
+          "form": "énbad",
+          "meaning": "Beja"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kebed",
+          "meaning": "Somali"
+        }
+      ],
+      "arabic_translation": "hasir, firash",
+      "arabic_script": "حصير، فراش",
+      "ipa": "/ˈne.bid/",
+      "simple_roman": "nebid",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 128. Entries cover the letter N, including several words related to household items, natural qualities like 'bitter', and common adjectives like 'big'. Cognates suggest connections with Ancient Egyptian, Coptic, and various Hamitic/Nilotic languages."
+}

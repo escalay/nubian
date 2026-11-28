@@ -1,0 +1,944 @@
+{
+  "page_number": 37,
+  "total_entries": 43,
+  "entries": [
+    {
+      "headword": "ārtín-d(i)˘",
+      "headword_simple": "artind(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to the (an) island",
+        "of the (an) island",
+        "insular"
+      ],
+      "categories": [
+        "topography",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "artıgáša˘",
+      "headword_simple": "artigasha",
+      "pos": "n.",
+      "english": [
+        "Artigashi (on map), an island just north of Argo"
+      ],
+      "object_form": "-šagu",
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "artımőga˘",
+      "headword_simple": "artimoga",
+      "pos": "n.",
+      "english": [
+        "Artimoga (on map), a village on the left bank of the Nile, about 24 miles above Débba"
+      ],
+      "object_form": "-gagu",
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "áru˘",
+      "headword_simple": "aru",
+      "pos": "n.",
+      "english": [
+        "rain"
+      ],
+      "object_form": "árugu, -gi",
+      "plural_form": "arúnč(i)˘",
+      "verb_forms": {
+        "present": "ābbógın"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ár˘ābbógın?",
+          "english": "the rain is (keeps on) coming down."
+        },
+        {
+          "nubian": "ár-ón˘tágın",
+          "english": "if (when) (the) rain comes."
+        }
+      ],
+      "etymology": "[< √ár- §4493; ON. ⲁⲣⲟⲩ GNT, s.v.]",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "arún-d(i)˘",
+      "headword_simple": "arund(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to (the) rain",
+        "of (the) rain"
+      ],
+      "categories": [
+        "weather",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "ás",
+      "headword_simple": "as",
+      "pos": "v.t.",
+      "english": [
+        "measure",
+        "ascertain the length, area or volume of"
+      ],
+      "verb_forms": {
+        "present": "ái˘ás(ı)rì, ɛr˘ásın ( Jásı˘, Jásí˘ ) ; perf. âi˘áskorì . imperat. ás !, pl. áswe! ( -wé! , ásse! §687 , -sé! ) . írıɡ˘ókkɛd˘ásran they measure rope by the fathom ( óɡ˘ ) . kádɛk˘kέuɡed˘ásran they measure cloth by the cubit. arítkı˘šáɡed˘ásran they measure (the) land with a (the) fathom rod. arítk˘āsóskoran they have measured the land. íuk˘kέlaɡed˘ásran they measure grain ( a ) with a measure; ( b ) by the kέla ( q.v. ) . íuɡ˘āskorandέ? did they measure (have they measured ) the grain? ásar˘ ( ásår ; §§2200ff. ) and asíd ( §§2256ff. ) n. measuring . asídd ( i ) ˘ n. measured amount, measure [ ás- > as- §1062 ; §§2271-2 ] . obj. -díɡ˘ . pl. -dınč ( i ) ˘ . kέla˘ɡánɡıbūɡoná ? ter˘asíddıɡ˘ošőη - koná ? was the measure (vessel) full?, did ( s ) he shake the measure (amount) down? "
+      },
+      "categories": [
+        "measurements"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "ásar˘",
+      "headword_simple": "asar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "measuring"
+      ],
+      "categories": [
+        "measurements"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "asídd(i)˘",
+      "headword_simple": "asiddi",
+      "pos": "n.",
+      "english": [
+        "measured amount",
+        "measure"
+      ],
+      "object_form": "-dígu",
+      "plural_form": "-dınč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "kέla˘ǧángıbūgoná? ter˘asíddıg˘ošőηkoná?",
+          "english": "was the measure (vessel) full?, did (s)he shake the measure (amount) down?"
+        }
+      ],
+      "etymology": "[ás- > as- §1062; §§2271-2]",
+      "categories": [
+        "measurements"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "ás-an",
+      "headword_simple": "asan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3890"
+      ],
+      "english": [
+        "tell to measure",
+        "let measure"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "áz-bū-",
+      "headword_simple": "az-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§727, 3931β"
+      ],
+      "english": [
+        "be in a measured state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íu˘ázbūn",
+          "english": "the grain is (has been) measured."
+        }
+      ],
+      "categories": [
+        "verbs",
+        "stative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "ās-ɛ-má-",
+      "headword_simple": "as-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4036",
+        "§4041"
+      ],
+      "english": [
+        "become unable to measure"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ās(ı)r-ɛ-má-",
+          "english": "become unable to measure"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "āsɛd-ág-",
+      "headword_simple": "ased-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in the situation of having measured"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "ás-kattı-",
+      "headword_simple": "as-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be measured"
+      ],
+      "categories": [
+        "verbs",
+        "passive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "ásab˘",
+      "headword_simple": "asab",
+      "pos": "n.",
+      "english": [
+        "sinew",
+        "muscle"
+      ],
+      "object_form": "asábk(i)˘, -ápk(ı)˘, -ki",
+      "plural_form": "asábı",
+      "etymology": "[< عصب id.]",
+      "arabic_translation": "عصب",
+      "arabic_script": "عصب",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "asám-d(i)˘",
+      "headword_simple": "asamd(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545ff."
+      ],
+      "english": [
+        "appertaining to the (a) sinew (muscle)",
+        "of the (a) sinew (muscle)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ódd˘asámd(i)˘",
+          "english": "muscular pain."
+        }
+      ],
+      "categories": [
+        "anatomy",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 37
+    },
+    {
+      "headword": "ásal˘",
+      "headword_simple": "asal",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2193",
+        "§1175",
+        "§2277",
+        "§2545"
+      ],
+      "english": [
+        "morrow",
+        "to-morrow",
+        "next day"
+      ],
+      "verb_forms": {
+        "present": "asálg(ı)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ásal˘bušnőñ-taran., ásal˘bušnőñ-tánnan. and ásal˘bušnőñun. (-ñū., -ñú.)",
+          "english": "to-morrow is Tuesday."
+        },
+        {
+          "nubian": "asáln˘íčč(ı)",
+          "english": "to-morrow's milk (milk for to-morrow)."
+        },
+        {
+          "nubian": "asálg(ı)˘, -gi.",
+          "english": "to-morrow."
+        },
+        {
+          "nubian": "asálgı˘bıtáran.",
+          "english": "they will come to-morrow."
+        },
+        {
+          "nubian": "asál˘šáreg(ı)˘",
+          "english": "to-morrow evening."
+        },
+        {
+          "nubian": "asál˘wȧhákk(ı)˘",
+          "english": "the day after to-morrow."
+        }
+      ],
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 37
+    },
+    {
+      "headword": "asáln-d(ı)˘",
+      "headword_simple": "asaln-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§807",
+        "§2545"
+      ],
+      "english": [
+        "of to-morrow",
+        "to-morrow's"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 37
+    },
+    {
+      "headword": "ásal˘",
+      "headword_simple": "asal",
+      "pos": "n.",
+      "english": [
+        "honey"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "asáln˘kúlt(ı)",
+          "english": "bee(s)"
+        }
+      ],
+      "etymology": "[< عسل id.]",
+      "arabic_translation": "عسل",
+      "arabic_script": "عسل",
+      "categories": [
+        "Food",
+        "Nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 37
+    },
+    {
+      "headword": "asánd(ı)˘",
+      "headword_simple": "asandi",
+      "pos": "adj.",
+      "english": [
+        "to-morrow's"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 37
+    },
+    {
+      "headword": "asídd(ı)",
+      "headword_simple": "asiddi",
+      "pos": "n.",
+      "english": [
+        "measured amount"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "Measurement"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 37
+    },
+    {
+      "headword": "asíkk(ı)",
+      "headword_simple": "asikki",
+      "pos": "v.t.",
+      "english": [
+        "borrow"
+      ],
+      "verb_forms": {
+        "present": "âı˘asíkkıri. (indicative pres.)-ıko-), -ıho-). asíkkı. (§§ 3890 ff.) v.t. tell to borrow, let borrow. (§§ 3996–7) v.t. lend (to the speaker). ind. pres. εr˘asíkkıděnın. (-nĭ., -ní.). imperat. asíkkıděn! (-dě́!, -dě́!, -dě́!, -dε!). ɛsmán˘âıgı˘rıjál˘árıg˘asíkkıděŋkó. εoθmán (has) lent me twenty dollars. (§§ 3998–9) v.t. lend (to other than the speaker). ind. pres. âı˘asíkkıtiddi. imperat. asíkkıtır! âı˘tékkı˘rıjál˘kemísk˘asíkkıtíkkori. I (have) lent him (her) four dollars. asíl v.t. fry [identified in AZN, s.v. with roast; § 2844]. ind. pres. âı˘asíllı., εr˘ásılın. (-li., -lí.); fut. âı˘basíllı.; perf. âı˘asíl- kori. kárɛd˘déskɛb˘ubásılın. (-d˘ud- < -g˘ud- § 534, -b˘ub- < -d˘ub- § 518) (s)he will fry the fish in (lit. with) butter. ásılar (-lår.; §§ 2200 ff.) and asılíd (§§ 2256 ff.) n. frying. asíl-an (§§ 3890 ff.) v.t. tell to fry, let fry. asíl-bū- (§ 3931 β) v.i. stat. be in a fried state or condition. kár˘asílbūn. the fish is (has been) fried. asíl-kattı- (§ 4093) v.p. be fried. áskar˘ n. soldier, policeman [< troops § 2403]. obj. askárk(ı)˘, -ki. pl. áskarı. 20 asíkkı-tır asíl asíl-kattı- أَصْلَى عَسْكَرْ"
+      },
+      "etymology": "[< *an-síkk(ı) ask saying § 2861]",
+      "categories": [
+        "Finance",
+        "Actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 37
+    },
+    {
+      "headword": "asíkkı-děn",
+      "headword_simple": "asikki-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3996-7"
+      ],
+      "english": [
+        "lend to the speaker"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ɛsmán˘âıgı˘rıjál˘árıg˘asíkkıděŋkó.",
+          "english": "Othman (has) lent me twenty dollars."
+        }
+      ],
+      "categories": [
+        "Actions",
+        "Finance"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 37
+    },
+    {
+      "headword": "asíkkı-tır",
+      "headword_simple": "asikki-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3998-9"
+      ],
+      "english": [
+        "lend to other than the speaker"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âı˘tékkı˘rıjál˘kemísk˘asíkkıtíkkori.",
+          "english": "I (have) lent him (her) four dollars."
+        }
+      ],
+      "categories": [
+        "Actions",
+        "Finance"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 37
+    },
+    {
+      "headword": "ásıl",
+      "headword_simple": "asil",
+      "pos": "v.t.",
+      "english": [
+        "fry"
+      ],
+      "verb_forms": {
+        "present": "âı˘asíllı., εr˘ásılın. (-li., -lí.)"
+      },
+      "etymology": "[identified in AZN, s.v. with أصلى roast; § 2844]",
+      "arabic_translation": "قلى",
+      "arabic_script": "أصلى",
+      "categories": [
+        "Cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 37
+    },
+    {
+      "headword": "áskar˘",
+      "headword_simple": "askar",
+      "pos": "n.",
+      "english": [
+        "soldier",
+        "policeman"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< عسكر troops § 2403]",
+      "arabic_translation": "عسكر",
+      "arabic_script": "عسكر",
+      "categories": [
+        "People",
+        "Law",
+        "Military"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sabré-",
+      "headword_simple": "as-sabre",
+      "pos": "v.i. and t.",
+      "english": [
+        "be engaged in having patience (with)",
+        "continually (habitually) have patience (with)"
+      ],
+      "verb_forms": {
+        "present": "āk-sab- or āg-sab-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sādé-",
+      "headword_simple": "as-sade",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in helping",
+        "continually (habitually) help"
+      ],
+      "verb_forms": {
+        "present": "āk-sā- or āg-sā-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-saffīré-",
+      "headword_simple": "as-saffire",
+      "pos": "v.i.",
+      "english": [
+        "be engaged in whistling (with instrument)",
+        "continually (habitually) whistle"
+      ],
+      "verb_forms": {
+        "present": "āk-saf- or āg-saf-"
+      },
+      "categories": [
+        "verbs",
+        "music"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-saggīré-",
+      "headword_simple": "as-saggire",
+      "pos": "v.i.",
+      "english": [
+        "be in process of rusting",
+        "continually rust"
+      ],
+      "verb_forms": {
+        "present": "āk-sag- or āg-sag-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sallé-",
+      "headword_simple": "as-salle",
+      "pos": "v.i.",
+      "english": [
+        "be engaged in praying",
+        "continually (habitually) pray"
+      ],
+      "verb_forms": {
+        "present": "āk-sal- or āg-sal-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tín˘kúpki˘tolléngon˘āssalléran",
+          "english": "they are chanting (habitually chant) while towing their boat"
+        }
+      ],
+      "categories": [
+        "verbs",
+        "religion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sám-",
+      "headword_simple": "as-sam",
+      "pos": "v.i.",
+      "english": [
+        "be engaged in becoming intoxicated",
+        "continually (habitually) become intoxicated"
+      ],
+      "verb_forms": {
+        "present": "āk-sám- or āg-sám"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sándı-",
+      "headword_simple": "as-sandi",
+      "pos": "v.i. and t.",
+      "english": [
+        "be afraid (of)",
+        "be frightened (of)",
+        "continually (habitually) be afraid (of)"
+      ],
+      "verb_forms": {
+        "present": "āk-sán- or āg-sán-"
+      },
+      "categories": [
+        "verbs",
+        "emotions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sándigir-",
+      "headword_simple": "as-sandigir",
+      "pos": "v.t. caus.",
+      "english": [
+        "be engaged in frightening",
+        "continually (habitually) frighten"
+      ],
+      "verb_forms": {
+        "present": "āk-sán- or āg-sán-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "assára",
+      "headword_simple": "assara",
+      "pos": "n.",
+      "english": [
+        "oil-press"
+      ],
+      "object_form": "-rag˘",
+      "plural_form": "-ranč(i)˘",
+      "etymology": "[< عصّارة id.]",
+      "arabic_translation": "معصرة",
+      "arabic_script": "عصّارة",
+      "categories": [
+        "agriculture",
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sā́u-",
+      "headword_simple": "as-sau",
+      "pos": "v.i.",
+      "english": [
+        "be (in process of) mingling",
+        "continually (habitually) mingle"
+      ],
+      "verb_forms": {
+        "present": "āk-sā́u- or āg-sā́u-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sā́wir-",
+      "headword_simple": "as-sawir",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in mingling",
+        "continually (habitually) mingle"
+      ],
+      "verb_forms": {
+        "present": "āk-sā́- or āg-sā́-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sejjidé-",
+      "headword_simple": "as-sejjide",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in hunting",
+        "continually (habitually) hunt"
+      ],
+      "verb_forms": {
+        "present": "āk-sεj- or āg-sεj-"
+      },
+      "categories": [
+        "verbs",
+        "activities"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-selgé-",
+      "headword_simple": "as-selge",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in boiling (in a liquid)",
+        "continually (habitually) boil"
+      ],
+      "verb_forms": {
+        "present": "āk-sel- or āg-sel-"
+      },
+      "categories": [
+        "verbs",
+        "cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sellimé-",
+      "headword_simple": "as-sellime",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in greeting",
+        "continually (habitually) greet"
+      ],
+      "verb_forms": {
+        "present": "āk-sεl- or āg-sεl-"
+      },
+      "categories": [
+        "verbs",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sendé-",
+      "headword_simple": "as-sende",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in supporting",
+        "continually (habitually) support"
+      ],
+      "verb_forms": {
+        "present": "āk-sεn- or āg-sεn-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-sér-",
+      "headword_simple": "as-ser",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in chopping",
+        "continually (habitually) chop"
+      ],
+      "verb_forms": {
+        "present": "āk-sér- or āg-sér-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "ās-serēgirmér-",
+      "headword_simple": "as-seregirmer",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in cutting well",
+        "continually (habitually) cut well"
+      ],
+      "verb_forms": {
+        "present": "āk-sε- or āg-sε-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "éñ˘kánd˘ékken˘āsserēgirmérın",
+          "english": "now your knife is cutting well"
+        },
+        {
+          "nubian": "éñ˘kánd˘ékken˘serēgirāmmérın",
+          "english": "your knife is cutting well (§5634)"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    },
+    {
+      "headword": "áss(i)˘",
+      "headword_simple": "assi",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2319",
+        "§4696c",
+        "§68o"
+      ],
+      "english": [
+        "small branch",
+        "twig",
+        "shoot"
+      ],
+      "etymology": "[< *áns(i)˘ (§68o) < án- become, grow + -s dim., so *little growth §2319]",
+      "categories": [
+        "nature",
+        "plants"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 37
+    }
+  ]
+}

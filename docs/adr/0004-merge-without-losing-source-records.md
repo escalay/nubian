@@ -25,6 +25,6 @@ variety with the original code kept (`f69a18b`).
 
 ## Consequences
 
-- Only `output/corpus/` is tracked. The rest of `output/` stays local.
+- All extraction JSON and OCR HTML is tracked (since 2026-11-28; before that only `output/corpus/`).
 - The 279 canonical words are suggestions until someone reviews them.
-- The corpus is rebuilt from local stage folders, which aren't in git.
+- The corpus can be rebuilt from a clone; only page images stay local.

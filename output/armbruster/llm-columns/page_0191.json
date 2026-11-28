@@ -1,0 +1,1108 @@
+{
+  "page_number": 191,
+  "total_entries": 50,
+  "entries": [
+    {
+      "headword": "sεlgé-tır",
+      "headword_simple": "selge-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3998-9"
+      ],
+      "english": [
+        "after boiling give (to other than the speaker)",
+        "boil for (other than the speaker)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúmbu˘tóskısı˘sεlgέtır-",
+          "english": "boil him (her) three eggs."
+        }
+      ],
+      "categories": [
+        "cooking",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "séllε",
+      "headword_simple": "selle",
+      "pos": "n.",
+      "grammar_refs": [
+        "RSN, § 200"
+      ],
+      "english": [
+        "centre"
+      ],
+      "object_form": "-lεg˘",
+      "categories": [
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "sεllenárt(ı)˘",
+      "headword_simple": "sellenarti",
+      "pos": "n.",
+      "english": [
+        "Sellenarti (on map)",
+        "a village on the left bank of the Nile about three miles below Old Dongola"
+      ],
+      "object_form": "-tıg˘",
+      "etymology": "[Middle Island; but now joined to the left bank]",
+      "categories": [
+        "places"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "sellén-d(ı)˘",
+      "headword_simple": "sellen-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "central"
+      ],
+      "categories": [
+        "descriptors"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "séllén-kǎ",
+      "headword_simple": "sellen-ka",
+      "english": [
+        "central hole or square in the game síğă (q.v.)"
+      ],
+      "categories": [
+        "games"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "séllεr",
+      "headword_simple": "seller",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§ 6007"
+      ],
+      "english": [
+        "in (to) the centre"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "séllεr˘",
+          "english": "(s)he (it) is (they are) in the centre."
+        }
+      ],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "sellımέ",
+      "headword_simple": "sellime",
+      "pos": "v.t.",
+      "english": [
+        "greet",
+        "salute",
+        "hand over",
+        "deliver",
+        "surrender"
+      ],
+      "verb_forms": {
+        "present": "ā˘sellımέri˘",
+        "perfect": "ā˘sellımέgori˘",
+        "imperative": "sellımέ!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "áskar˘tén˘zabídkı˘sellımέgon",
+          "english": "the soldier (has) saluted his officer."
+        },
+        {
+          "nubian": "dúngıs˘samílgı˘ténn-īr˘sellımέgori˘",
+          "english": "I (have) delivered the money to the chief, into his hand."
+        },
+        {
+          "nubian": "bendérkı˘sellımέgoran˘",
+          "english": "they (have) surrendered the town."
+        }
+      ],
+      "etymology": "[< imperf. or imperat. stem of سَلَّمَ + -ε § 3636]",
+      "arabic_translation": "سلّم",
+      "arabic_script": "سَلَّمَ",
+      "categories": [
+        "communication",
+        "commerce"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "sellımέrar˘",
+      "headword_simple": "sellimerar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200 ff., 2207"
+      ],
+      "english": [
+        "greeting",
+        "delivery",
+        "surrender"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "sellımέr-an",
+      "headword_simple": "sellimer-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff., 3899"
+      ],
+      "english": [
+        "tell to greet",
+        "let greet"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "sellımέ-dε̌n",
+      "headword_simple": "sellime-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3996-7"
+      ],
+      "english": [
+        "give a greeting or salute to (the speaker)",
+        "greet",
+        "salute"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "sellımέ-tır",
+      "headword_simple": "sellime-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3998-9"
+      ],
+      "english": [
+        "give a greeting or salute to (other than the speaker)"
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "séllım-kattı-",
+      "headword_simple": "sellim-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§§ 4093, 4100"
+      ],
+      "english": [
+        "be greeted",
+        "handed over",
+        "surrendered"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "dúngı˘ténnar˘séllımkattın˘",
+          "english": "the money is handed over to him (her)."
+        }
+      ],
+      "categories": [
+        "commerce",
+        "legal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "séllu˘álέ!",
+      "headword_simple": "sellu ale",
+      "pos": "interj.",
+      "english": [
+        "used (sung) by sailors when hauling, yoho!"
+      ],
+      "etymology": "[= sálέ!; < صَلُّوا عَلَيْهِ bless Him (sc. the Prophet)]",
+      "arabic_script": "صَلُّوا عَلَيْهِ",
+      "categories": [
+        "nautical",
+        "songs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "sέm˘",
+      "headword_simple": "sem",
+      "pos": "n.",
+      "english": [
+        "poison"
+      ],
+      "object_form": "sέmg(ı)˘, -gi˘",
+      "plural_form": "sέmı˘",
+      "usage_examples": [
+        {
+          "nubian": "sέmgı˘kǒ˘",
+          "english": "(a) (s)he has (the) poison; (b) it is poisonous, lit. it has poison = sémkǒ˘"
+        }
+      ],
+      "etymology": "[< Ar. id. § 1370]",
+      "arabic_translation": "سم",
+      "arabic_script": "سَمّ",
+      "categories": [
+        "hazards"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "sέm-ko",
+      "headword_simple": "sem-ko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 4119"
+      ],
+      "english": [
+        "be poisonous"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘kắgı˘sέmkǒ, ín˘sέmkómunũ˘",
+          "english": "this snake is poisonous, that isn't."
+        }
+      ],
+      "categories": [
+        "biology"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "séma˘",
+      "headword_simple": "sema",
+      "pos": "n.",
+      "english": [
+        "sky"
+      ],
+      "object_form": "-mag˘",
+      "etymology": "[< Ar. id.]",
+      "arabic_translation": "سماء",
+      "arabic_script": "سَمَاء",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "sεmán-d(ı)˘",
+      "headword_simple": "seman-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to the sky",
+        "of the sky"
+      ],
+      "categories": [
+        "descriptors"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 191
+    },
+    {
+      "headword": "semafór˘",
+      "headword_simple": "semafor",
+      "pos": "n.",
+      "english": [
+        "semaphore",
+        "railway signal"
+      ],
+      "object_form": "-órk(ι)˘, -ki˘",
+      "plural_form": "-órι˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< sémaphore < سيمافور]",
+      "arabic_translation": "سيمافور",
+      "arabic_script": "سيمافور",
+      "categories": [
+        "transportation",
+        "technology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sén˘",
+      "headword_simple": "sen",
+      "pos": "n.",
+      "grammar_refs": [
+        "§956d"
+      ],
+      "english": [
+        "navel"
+      ],
+      "object_form": "séng(ι)˘",
+      "plural_form": "sénι˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[perhaps contains -én˘ mother]",
+      "arabic_translation": "سرة",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "áttın˘sén˘",
+      "headword_simple": "attinsen",
+      "pos": "n.",
+      "english": [
+        "rope binding together the shoreward ends of all the transverse limbs of spokes of wheel raising water"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "agriculture",
+        "tools"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sendé",
+      "headword_simple": "sende",
+      "pos": "v.t.",
+      "english": [
+        "support",
+        "prop up"
+      ],
+      "verb_forms": {
+        "present": "âı˘sendérι˘ (§3648 index pres.) or §3648 ind. pres. âı˘sendérι˘; perf. âı˘sendégorι˘ (N. -éko-, -ého-). imperat. sendé!"
+      },
+      "etymology": "[< imperat. or similar stem of سَانَدَ id. + -έ §3648]",
+      "arabic_translation": "يسند",
+      "arabic_script": "سَانَدَ",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sendérar˘",
+      "headword_simple": "senderar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "2207"
+      ],
+      "english": [
+        "supporting"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sendé-kattι-",
+      "headword_simple": "sende-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be supported"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sendēréd-dā-",
+      "headword_simple": "sendered-da-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3991",
+        "§§3993-4"
+      ],
+      "english": [
+        "be going along supporting"
+      ],
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "dungurkı˘sendēréddān˘",
+          "english": "(s)he is supporting the blind (person) along."
+        }
+      ],
+      "categories": [],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "séna˘",
+      "headword_simple": "sena",
+      "pos": "n.",
+      "english": [
+        "year"
+      ],
+      "object_form": "-nag˘",
+      "plural_form": "-nanč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "ɛr˘séna˘mukóttēg˘indoré?",
+          "english": "how many years have you been here?"
+        }
+      ],
+      "etymology": "[< سَنَة id.]",
+      "arabic_translation": "سنة",
+      "arabic_script": "سَنَة",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sénε",
+      "headword_simple": "sene",
+      "pos": "n.",
+      "english": [
+        "senna"
+      ],
+      "object_form": "séneg˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "plants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sénε",
+      "headword_simple": "sene",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4695"
+      ],
+      "english": [
+        "colossus",
+        "colossal statue"
+      ],
+      "object_form": "-nεg˘",
+      "plural_form": "-nεnč(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "árgo˘sénεn˘darípked˘âı˘nókkori˘",
+          "english": "(it was) by the way of (past) the Argo colossi (that) I went."
+        }
+      ],
+      "etymology": "[cp. Eg. śn Bruder, śn zwei EÆGr, p. 23*, Copt. сннт brothers SKG, p. 77*]",
+      "categories": [
+        "art",
+        "archaeology"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sɛnɛmékkε",
+      "headword_simple": "senemekke",
+      "pos": "n.",
+      "english": [
+        "true or Alexandrine senna",
+        "Cassia acutifolia"
+      ],
+      "object_form": "-kɛg˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< سَنَا مَكِّي id. (BSP, 166)]",
+      "arabic_translation": "سنا مكي",
+      "arabic_script": "سَنَا مَكِّي",
+      "categories": [
+        "plants",
+        "medicine"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sɛptέ",
+      "headword_simple": "septe",
+      "english": [
+        "be firm"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sér˘",
+      "headword_simple": "ser",
+      "pos": "n.",
+      "english": [
+        "thong",
+        "strap"
+      ],
+      "object_form": "sérk(ι)˘, -ki˘",
+      "plural_form": "sérι˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[< سَيْر id.]",
+      "arabic_translation": "سير",
+      "arabic_script": "سَيْر",
+      "categories": [
+        "tools"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sér˘",
+      "headword_simple": "ser",
+      "pos": "n.",
+      "english": [
+        "gravel"
+      ],
+      "object_form": "sérk(ι)˘, -ki˘",
+      "plural_form": "sérι˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[cogn. with sér cut small §2053]",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sér",
+      "headword_simple": "ser",
+      "pos": "v.t.",
+      "english": [
+        "chop",
+        "cut up",
+        "cut small"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[cogn. with sér˘ gravel §2053]",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 191
+    },
+    {
+      "headword": "sēr",
+      "headword_simple": "ser",
+      "pos": "v.t.",
+      "english": [
+        "chop",
+        "cut up",
+        "chopper",
+        "chopping"
+      ],
+      "verb_forms": {
+        "present": "āi˘sērrin, er˘sērin (sērĩ˘, sērí˘n); perf. āi˘sērkori˘. part. pres. sēril˘; past sērel˘"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sērar˘ (-rár˘)",
+      "headword_simple": "serar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200ff."
+      ],
+      "english": [
+        "chopping"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sēríd˘",
+      "headword_simple": "serid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2256ff."
+      ],
+      "english": [
+        "chopping"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sēr-an˘",
+      "headword_simple": "ser-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to chop",
+        "let chop"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sēr-bṓg˘",
+      "headword_simple": "ser-bog",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3747ε'"
+      ],
+      "english": [
+        "pour out after chopping"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sēr-bṓg-bū-˘",
+      "headword_simple": "ser-bog-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 4216"
+      ],
+      "english": [
+        "be in a chopped and poured state",
+        "be in a chopped and poured condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bille˘súŋ˘kóččir˘sērbṓgbūn˘",
+          "english": "the onions are (have been) cut up and poured over the cake (s.v. súg˘)."
+        }
+      ],
+      "categories": [
+        "status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sēr-bū-˘",
+      "headword_simple": "ser-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a chopped state",
+        "be in a chopped condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bille˘sērbūn˘",
+          "english": "the onion is (has been, onions are, have been) cut up."
+        }
+      ],
+      "categories": [
+        "status"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sēred-ā́g-˘",
+      "headword_simple": "sered-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3877ff."
+      ],
+      "english": [
+        "be in the situation of having chopped"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sērr-εg-ā́g-˘",
+      "headword_simple": "serr-eg-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4071ff."
+      ],
+      "english": [
+        "be in the situation of having chopped"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sēr-ε-dól-",
+      "headword_simple": "ser-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 4022"
+      ],
+      "english": [
+        "be about to chop"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sērr-ε-dól-",
+      "headword_simple": "serr-e-dol",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4027"
+      ],
+      "english": [
+        "be about to chop"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sēr-ε-mā́-",
+      "headword_simple": "ser-e-ma",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4036"
+      ],
+      "english": [
+        "become unable to chop"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sērr-ε-mā́-",
+      "headword_simple": "serr-e-ma",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4041"
+      ],
+      "english": [
+        "become unable to chop"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sēr-katti-˘",
+      "headword_simple": "ser-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be chopped"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sēr̃έ",
+      "headword_simple": "sere",
+      "pos": "adj.",
+      "english": [
+        "good",
+        "in good condition",
+        "health",
+        "well"
+      ],
+      "plural_form": "-rέri˘ and -rέnč(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "isā́i-τε˘sērε?",
+          "english": "which is the good (better, best) one?"
+        },
+        {
+          "nubian": "sēr̃έ˘hālīsun˘",
+          "english": "(s)he (it) is very good."
+        },
+        {
+          "nubian": "sēr̃έ˘hālīsun!",
+          "english": "very good! (all right!)"
+        },
+        {
+          "nubian": "sēren!",
+          "english": "good! (very well!, all right!), lit. (it) is good!"
+        },
+        {
+          "nubian": "ín˘sērέn",
+          "english": "this is good."
+        },
+        {
+          "nubian": "ín˘sērέmunun˘",
+          "english": "this is not good."
+        },
+        {
+          "nubian": "X. kāre˘sēr˘égoná?",
+          "english": "was the fish good?"
+        },
+        {
+          "nubian": "Y. siél˘egón",
+          "english": "it was stinking."
+        },
+        {
+          "nubian": "sērέ-wēg˘étta˘",
+          "english": "bring a good one."
+        },
+        {
+          "nubian": "timbáb˘sērέrέ?",
+          "english": "(a) is his (her) father good? (pious, honest, kind, etc.); (b) is his (her) father well?"
+        }
+      ],
+      "etymology": "[§§ 2520-1; RSN, § 129]",
+      "arabic_translation": "طيب",
+      "arabic_script": "طَيِّب",
+      "categories": [
+        "quality"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sērέgid˘",
+      "headword_simple": "seregid",
+      "pos": "n.",
+      "english": [
+        "goodness",
+        "good condition",
+        "virtue"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "[§§ 2247-8]",
+      "categories": [
+        "quality",
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sērέ-kane˘",
+      "headword_simple": "sere-kane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2295",
+        "§ 613"
+      ],
+      "english": [
+        "virtue"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ēn˘sērέkane˘",
+          "english": "(the, a) woman's virtue."
+        }
+      ],
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    },
+    {
+      "headword": "sér-an-",
+      "headword_simple": "ser-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3910α"
+      ],
+      "english": [
+        "become good",
+        "get well",
+        "improve",
+        "get better"
+      ],
+      "verb_forms": {
+        "present": "āi˘sérandi˘, er˘séranin˘ (nĩ, -nín˘)"
+      },
+      "categories": [
+        "status"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 191
+    }
+  ]
+}

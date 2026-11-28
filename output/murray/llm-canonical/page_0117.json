@@ -1,0 +1,965 @@
+{
+  "book_page_number": 69,
+  "letter_section": "H",
+  "entries": [
+    {
+      "headword": "haty-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "haty-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "hatā",
+          "plural": "hatāgu"
+        },
+        {
+          "dialect": "M",
+          "form": "hātī"
+        },
+        {
+          "dialect": "K",
+          "form": "hāti"
+        },
+        {
+          "dialect": "DM",
+          "form": "hawatti"
+        }
+      ],
+      "english": [
+        "sin against",
+        "sin",
+        "sinner"
+      ],
+      "variant_forms": [
+        "hatā",
+        "hātī",
+        "hāti",
+        "hawatti"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥaty",
+          "meaning": "sin"
+        }
+      ],
+      "arabic_translation": "خطيئة",
+      "arabic_script": "خطيئة",
+      "ipa": "/ˈhat.jeː/",
+      "simple_roman": "hatye",
+      "categories": [
+        "religion",
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "haty",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Hatā-ka gōss-ī. = I have seen the sin."
+    },
+    {
+      "headword": "hayir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hayir"
+        }
+      ],
+      "english": [
+        "frighten"
+      ],
+      "variant_forms": [
+        "hayir-takk"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥīr",
+          "meaning": "to confuse, to frighten"
+        }
+      ],
+      "arabic_translation": "يروع / يخوف",
+      "arabic_script": "روّع",
+      "ipa": "/ˈha.jir/",
+      "simple_roman": "hayir",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Tar-ka hayir-takk-ir. = He is being frightened."
+    },
+    {
+      "headword": "he",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "he"
+        }
+      ],
+      "english": [
+        "speech"
+      ],
+      "arabic_translation": "كلام",
+      "arabic_script": "حديث",
+      "ipa": "/he/",
+      "simple_roman": "he",
+      "categories": [
+        "action",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "hega",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hega"
+        }
+      ],
+      "english": [
+        "argument"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "hiḡḡa-t",
+          "meaning": "proof, argument"
+        }
+      ],
+      "arabic_translation": "حجة",
+      "arabic_script": "حجة",
+      "ipa": "/ˈhe.ɡa/",
+      "simple_roman": "hega",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hel",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "hel"
+        },
+        {
+          "dialect": "D",
+          "form": "hell"
+        },
+        {
+          "dialect": "M",
+          "form": "helli-kir"
+        },
+        {
+          "dialect": "D",
+          "form": "helle-kir"
+        }
+      ],
+      "english": [
+        "be late",
+        "out of the way",
+        "put out of the way"
+      ],
+      "variant_forms": [
+        "helli-kir",
+        "helle-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥala'",
+          "meaning": "dismiss, repudiate"
+        }
+      ],
+      "arabic_translation": "تأخر",
+      "arabic_script": "تأخر",
+      "ipa": "/hel/",
+      "simple_roman": "hel",
+      "categories": [
+        "action",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Helli-kir-min! = Do not put it out of the way!"
+    },
+    {
+      "headword": "helbet",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "helbet"
+        }
+      ],
+      "english": [
+        "certainly",
+        "doubtless"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "el batta-t",
+          "meaning": "definitively"
+        }
+      ],
+      "arabic_translation": "بالتأكيد",
+      "arabic_script": "بتة",
+      "ipa": "/helˈbet/",
+      "simple_roman": "helbet",
+      "categories": [
+        "emotion",
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hel-lo",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hel-lo"
+        }
+      ],
+      "english": [
+        "very",
+        "entirely"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥīl",
+          "meaning": "abundance"
+        }
+      ],
+      "arabic_translation": "جداً / تماماً",
+      "arabic_script": "تماماً",
+      "ipa": "/ˈhel.lo/",
+      "simple_roman": "hello",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hēm",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "hēm"
+        }
+      ],
+      "english": [
+        "chicken-louse"
+      ],
+      "arabic_translation": "قمل الدجاج",
+      "arabic_script": "قمل الدجاج",
+      "ipa": "/heːm/",
+      "simple_roman": "heem",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "herb-ē",
+      "pos": "adv",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "herb-ē"
+        }
+      ],
+      "english": [
+        "in haste"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥarab",
+          "meaning": "depart hastily"
+        }
+      ],
+      "arabic_translation": "على عجل",
+      "arabic_script": "بعجلة",
+      "ipa": "/ˈher.beː/",
+      "simple_roman": "herbe",
+      "categories": [
+        "action",
+        "time"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hi",
+      "pos": "pron",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "hi"
+        }
+      ],
+      "english": [
+        "who?",
+        "which?",
+        "where?",
+        "whence?"
+      ],
+      "variant_forms": [
+        "híddo",
+        "híddo-tōn"
+      ],
+      "arabic_translation": "من / أي",
+      "arabic_script": "من",
+      "ipa": "/hi/",
+      "simple_roman": "hi",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "higit",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "higit"
+        }
+      ],
+      "english": [
+        "liver"
+      ],
+      "arabic_translation": "كبد",
+      "arabic_script": "كبد",
+      "ipa": "/ˈhi.ɡit/",
+      "simple_roman": "higit",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "hik",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "hik"
+        },
+        {
+          "dialect": "M",
+          "form": "hikki-gir"
+        }
+      ],
+      "english": [
+        "kneel down",
+        "make camels kneel down"
+      ],
+      "variant_forms": [
+        "hikki-gir"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "āḥ",
+          "meaning": "make camels kneel with sound iḥ!"
+        }
+      ],
+      "arabic_translation": "يبرك (للجمل)",
+      "arabic_script": "برك",
+      "ipa": "/hik/",
+      "simple_roman": "hik",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "Hikki-gir-ia. = Make the camel kneel."
+    },
+    {
+      "headword": "hilal",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "hilal"
+        }
+      ],
+      "english": [
+        "hair-pin used by men"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "kelal",
+          "meaning": "pin (Tigre)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "hilál",
+          "meaning": "pin (Beja)"
+        }
+      ],
+      "arabic_translation": "دبوس شعر",
+      "arabic_script": "دبوس شعر",
+      "ipa": "/hiˈlal/",
+      "simple_roman": "hilal",
+      "categories": [
+        "clothing",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hilatōd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hilatōd"
+        }
+      ],
+      "english": [
+        "only daughter"
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "ḥilt",
+          "meaning": "only child (dial.)"
+        }
+      ],
+      "arabic_translation": "ابنة وحيدة",
+      "arabic_script": "بنت وحيدة",
+      "ipa": "/hi.laˈtoːd/",
+      "simple_roman": "hilatood",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "root": "tōd",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hilli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "hilli"
+        }
+      ],
+      "english": [
+        "pudenda viri"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "sil",
+          "meaning": "vagina (Somali)"
+        }
+      ],
+      "arabic_translation": "ذكر (أعضاء تناسلية)",
+      "arabic_script": "ذكر",
+      "ipa": "/ˈhil.li/",
+      "simple_roman": "hilli",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "hilli",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hilli"
+        }
+      ],
+      "english": [
+        "game played with stones"
+      ],
+      "arabic_translation": "لعبة شعبية بالحجارة",
+      "arabic_script": "لعبة الحجارة",
+      "ipa": "/ˈhil.li/",
+      "simple_roman": "hilli",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hinn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "hinn"
+        }
+      ],
+      "english": [
+        "waterskin"
+      ],
+      "arabic_translation": "قربة ماء",
+      "arabic_script": "قربة",
+      "ipa": "/hin/",
+      "simple_roman": "hinn",
+      "categories": [
+        "water",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "hinne",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "hinne"
+        },
+        {
+          "dialect": "DM",
+          "form": "hiń"
+        }
+      ],
+      "english": [
+        "bray",
+        "whinny",
+        "neigh"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "han",
+          "meaning": "sound (Beja)"
+        }
+      ],
+      "arabic_translation": "صهيل / نهيق",
+      "arabic_script": "صهيل",
+      "ipa": "/ˈhin.ne/",
+      "simple_roman": "hinne",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hissi",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "hissi"
+        }
+      ],
+      "english": [
+        "voice"
+      ],
+      "variant_forms": [
+        "hiss"
+      ],
+      "usage_examples": [
+        "an hissi dīel-un (D.) = my voice is hoarse",
+        "hiss an dīa-fīn (M.) = my voice is hoarse"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥiss",
+          "meaning": "feeling, sound"
+        }
+      ],
+      "arabic_translation": "صوت",
+      "arabic_script": "صوت",
+      "simple_roman": "hissi",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "híšiši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "híšiši"
+        },
+        {
+          "dialect": "K",
+          "form": "hūši"
+        }
+      ],
+      "english": [
+        "thorn-bushes",
+        "high grass in the way"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥiš",
+          "meaning": "thicket"
+        }
+      ],
+      "arabic_translation": "أحراش / ديس",
+      "arabic_script": "أدغال",
+      "ipa": "/ˈhi.ʃi.ʃi/",
+      "simple_roman": "hishishi",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hišši",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "hišši"
+        }
+      ],
+      "english": [
+        "enemy"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "ḥš-t",
+          "meaning": "foreign land (Ancient Egyptian)"
+        }
+      ],
+      "arabic_translation": "عدو",
+      "arabic_script": "عدو",
+      "ipa": "/ˈhiʃ.ʃi/",
+      "simple_roman": "hishshi",
+      "categories": [
+        "emotion",
+        "military"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hoi",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hoi"
+        }
+      ],
+      "english": [
+        "Ahoy!",
+        "reply when called"
+      ],
+      "variant_forms": [
+        "hoi"
+      ],
+      "usage_examples": [
+        "wo Hasan! answer hoi!"
+      ],
+      "arabic_translation": "لبيك / نعم (رد)",
+      "arabic_script": "أهلاً",
+      "simple_roman": "hoi",
+      "categories": [
+        "greeting"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hōl",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "hōl"
+        }
+      ],
+      "english": [
+        "circle",
+        "year"
+      ],
+      "variant_forms": [
+        "jen hōl"
+      ],
+      "usage_examples": [
+        "jen hōl the whole year round"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥawal",
+          "meaning": "around, year"
+        },
+        {
+          "language": "Hamitic",
+          "form": "hawil",
+          "meaning": "around (Beja)"
+        }
+      ],
+      "arabic_translation": "سنة / عام",
+      "arabic_script": "حول",
+      "simple_roman": "hool",
+      "categories": [
+        "time",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "holi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "holi"
+        }
+      ],
+      "english": [
+        "subordinate sheikh",
+        "steward"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥūly",
+          "meaning": "steward"
+        }
+      ],
+      "arabic_translation": "خولي / وكيل",
+      "arabic_script": "خولي",
+      "ipa": "/ˈho.li/",
+      "simple_roman": "holi",
+      "categories": [
+        "place"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": true
+    },
+    {
+      "headword": "hon",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "hon"
+        }
+      ],
+      "english": [
+        "safety",
+        "ease"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "hūn",
+          "meaning": "facility, ease"
+        }
+      ],
+      "arabic_translation": "راحة / يسر",
+      "arabic_script": "هون",
+      "ipa": "/hon/",
+      "simple_roman": "hon",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hoń",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "hoń"
+        }
+      ],
+      "english": [
+        "bray",
+        "whinny"
+      ],
+      "arabic_translation": "نهيق",
+      "arabic_script": "نهيق",
+      "ipa": "/hoɲ/",
+      "simple_roman": "hony",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "hinne",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "hor",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "hor"
+        }
+      ],
+      "english": [
+        "writing",
+        "amulet",
+        "medicine"
+      ],
+      "variant_forms": [
+        "sor",
+        "šōr"
+      ],
+      "arabic_translation": "حجاب / رقية",
+      "arabic_script": "حجاب",
+      "ipa": "/hor/",
+      "simple_roman": "hor",
+      "categories": [
+        "religion",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "hosig",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "hosig"
+        }
+      ],
+      "english": [
+        "gallows"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḥuzak",
+          "meaning": "stake, gallows"
+        }
+      ],
+      "arabic_translation": "خازوق",
+      "arabic_script": "خازوق",
+      "ipa": "/ˈho.siɡ/",
+      "simple_roman": "hosig",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "hunge-r",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "hunge-r"
+        }
+      ],
+      "english": [
+        "shoulders"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "súnka",
+          "meaning": "shoulder (Beja)"
+        },
+        {
+          "language": "Central African",
+          "form": "suggu",
+          "meaning": "shoulder (Zaghawa)"
+        }
+      ],
+      "arabic_translation": "أكتاف",
+      "arabic_script": "أكتاف",
+      "ipa": "/ˈhuŋ.ɡer/",
+      "simple_roman": "hunger",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 69. Most terms in this section beginning with 'h' are notes as loanwords from Arabic by Murray, or are specialized Dairawi dialect terms (often archaic). Cross-referencing between hinne/hoń and si/hi was noted."
+}

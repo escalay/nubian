@@ -1,0 +1,729 @@
+{
+  "book_page_number": 163,
+  "letter_section": "T",
+  "entries": [
+    {
+      "headword": "tern-do",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "tern-do"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ter-do"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ter-de"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "tern-de"
+        },
+        {
+          "dialect": "Bir",
+          "form": "taran-ti"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tuddi"
+        }
+      ],
+      "english": [
+        "girl",
+        "daughter"
+      ],
+      "cognates": [
+        {
+          "language": "Central African",
+          "form": "tellē",
+          "meaning": "Zaghawa form"
+        }
+      ],
+      "arabic_translation": "بنت / ابنة",
+      "arabic_script": "بنت",
+      "ipa": "/ˈtɛrn.dɔ/",
+      "simple_roman": "tern-do",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Tern-do in-ga elli. = The girl is coming here."
+    },
+    {
+      "headword": "terré",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "terré"
+        }
+      ],
+      "english": [
+        "ox"
+      ],
+      "arabic_translation": "ثور",
+      "arabic_script": "ثور",
+      "ipa": "/tɛrˈrɛ/",
+      "simple_roman": "terre",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ters-ē",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ters-ē"
+        }
+      ],
+      "english": [
+        "to enclose",
+        "to fortify"
+      ],
+      "usage_examples": [
+        "beriči-ged bi-tersō-ran = shall enclose thee with fortifications?"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "tarras",
+          "meaning": "cover oneself with a shield"
+        }
+      ],
+      "arabic_translation": "يحيط أو يحصن",
+      "arabic_script": "يحصن",
+      "ipa": "/ˈtɛrs.eː/",
+      "simple_roman": "ters-ee",
+      "categories": [
+        "military",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tētū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "tētū"
+        }
+      ],
+      "english": [
+        "belly"
+      ],
+      "arabic_translation": "بطن",
+      "arabic_script": "بطن",
+      "ipa": "/ˈteː.tuː/",
+      "simple_roman": "teetuu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tetti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tetti"
+        }
+      ],
+      "english": [
+        "midday interval",
+        "break while water-wheel stops"
+      ],
+      "arabic_translation": "فترة توقف الساقية عند الظهر",
+      "arabic_script": "فترة استراحة الظهر",
+      "ipa": "/ˈtɛt.ti/",
+      "simple_roman": "tetti",
+      "categories": [
+        "time",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "téwir",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "téwir"
+        }
+      ],
+      "english": [
+        "squinting"
+      ],
+      "arabic_translation": "أحول",
+      "arabic_script": "أحول",
+      "ipa": "/ˈtɛ.wir/",
+      "simple_roman": "tewir",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "-ti",
+      "pos": "grammar",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-ti"
+        },
+        {
+          "dialect": "KDM",
+          "form": "-te"
+        },
+        {
+          "dialect": "KDM",
+          "form": "-tē"
+        },
+        {
+          "dialect": "ON",
+          "form": "-TOO"
+        },
+        {
+          "dialect": "Dai",
+          "form": "-do"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "-dū"
+        },
+        {
+          "dialect": "Bir",
+          "form": "-di"
+        }
+      ],
+      "english": [
+        "nominal suffix"
+      ],
+      "variant_forms": [
+        "kúr-ti",
+        "kawár-ti"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "-tā, -tō",
+          "meaning": "Saho/Afar suffix"
+        }
+      ],
+      "simple_roman": "-ti",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tī"
+        },
+        {
+          "dialect": "ON",
+          "form": "TOO"
+        },
+        {
+          "dialect": "Dai",
+          "form": "tī"
+        },
+        {
+          "dialect": "Bir",
+          "form": "tei"
+        },
+        {
+          "dialect": "Mid",
+          "form": "tu-r"
+        }
+      ],
+      "english": [
+        "cow"
+      ],
+      "variant_forms": [
+        "tī-n erti",
+        "hāla-n tī"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "taiń",
+          "meaning": "Suk dialect"
+        },
+        {
+          "language": "Nilotic",
+          "form": "dī",
+          "meaning": "Shilluk"
+        }
+      ],
+      "arabic_translation": "بقرة",
+      "arabic_script": "بقرة",
+      "ipa": "/tiː/",
+      "simple_roman": "ti",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "Tī āman-ka nī-re. = The cow drinks water."
+    },
+    {
+      "headword": "tī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "tī"
+        }
+      ],
+      "english": [
+        "sheep"
+      ],
+      "arabic_translation": "خروف",
+      "arabic_script": "خروف",
+      "ipa": "/tiː/",
+      "simple_roman": "ti",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tib",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tib"
+        },
+        {
+          "dialect": "K",
+          "form": "tub"
+        },
+        {
+          "dialect": "M",
+          "form": "tif"
+        }
+      ],
+      "english": [
+        "cleanse",
+        "clean"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "zabad",
+          "meaning": "foam"
+        }
+      ],
+      "arabic_translation": "ينظف",
+      "arabic_script": "ينظف",
+      "ipa": "/tib/",
+      "simple_roman": "tib",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tíbid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "tíbid"
+        },
+        {
+          "dialect": "DM",
+          "form": "díbit"
+        }
+      ],
+      "english": [
+        "wave",
+        "billow"
+      ],
+      "arabic_translation": "موجة",
+      "arabic_script": "موجة",
+      "ipa": "/ˈti.bid/",
+      "simple_roman": "tibid",
+      "categories": [
+        "water",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tibil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tibil"
+        }
+      ],
+      "english": [
+        "temples",
+        "cheeks"
+      ],
+      "arabic_translation": "صدغ / عارض",
+      "arabic_script": "صدغ",
+      "ipa": "/ˈti.bil/",
+      "simple_roman": "tibil",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tíbiltibil-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tíbiltibil-ē"
+        }
+      ],
+      "english": [
+        "pencil for collyrium",
+        "kohl applicator"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "tabbil",
+          "meaning": "baste"
+        }
+      ],
+      "arabic_translation": "مرود الكحل",
+      "arabic_script": "مرود",
+      "ipa": "/ˈti.bilˌti.bi.leː/",
+      "simple_roman": "tibiltibil-ee",
+      "categories": [
+        "tool",
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "tibíssi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "tibíssi"
+        }
+      ],
+      "english": [
+        "chisel",
+        "drill"
+      ],
+      "variant_forms": [
+        "ūlug tibíssi"
+      ],
+      "arabic_translation": "إزميل أو مثقاب",
+      "arabic_script": "مثقاب",
+      "ipa": "/tiˈbis.si/",
+      "simple_roman": "tibissi",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tíbiš",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "tíbiš"
+        }
+      ],
+      "english": [
+        "large gourd",
+        "cucumber"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "tebbis",
+          "meaning": "Beja name for Tristachya barbata"
+        }
+      ],
+      "arabic_translation": "قرع أو خيار كبير",
+      "arabic_script": "قرع",
+      "ipa": "/ˈti.biʃ/",
+      "simple_roman": "tibish",
+      "categories": [
+        "plant",
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tič",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tič"
+        }
+      ],
+      "english": [
+        "cry aloud"
+      ],
+      "arabic_translation": "يصرخ بصوت عالي",
+      "arabic_script": "يصرخ",
+      "ipa": "/titʃ/",
+      "simple_roman": "tich",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "tig-j",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tíčri",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tíčri"
+        }
+      ],
+      "english": [
+        "honest",
+        "upright",
+        "straight"
+      ],
+      "arabic_translation": "صادق أو مستقيم",
+      "arabic_script": "صادق",
+      "ipa": "/ˈti.tʃri/",
+      "simple_roman": "tichri",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tif",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tif"
+        }
+      ],
+      "english": [
+        "cleanse"
+      ],
+      "arabic_translation": "ينظف",
+      "arabic_script": "ينظف",
+      "ipa": "/tif/",
+      "simple_roman": "tif",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "tib",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tig",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "tig"
+        }
+      ],
+      "english": [
+        "seek out",
+        "trace out"
+      ],
+      "arabic_translation": "يبحث عن أو يتتبع",
+      "arabic_script": "يبحث",
+      "ipa": "/tiɡ/",
+      "simple_roman": "tig",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tīg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tīg"
+        },
+        {
+          "dialect": "KD",
+          "form": "tēg"
+        }
+      ],
+      "english": [
+        "stay",
+        "live",
+        "exist",
+        "stop",
+        "reside"
+      ],
+      "arabic_translation": "يبقى / يسكن / يقيم",
+      "arabic_script": "يبقى",
+      "ipa": "/tiːɡ/",
+      "simple_roman": "tiig",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "hiss' en tig = hold your tongue!"
+    },
+    {
+      "headword": "tīg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tīg"
+        },
+        {
+          "dialect": "ON",
+          "form": "δerri"
+        }
+      ],
+      "english": [
+        "cover",
+        "conceal",
+        "hide"
+      ],
+      "variant_forms": [
+        "tīg-ir"
+      ],
+      "arabic_translation": "يغطي أو يخفي",
+      "arabic_script": "يغطي",
+      "ipa": "/tiːɡ/",
+      "simple_roman": "tiig",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "deg",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tīg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "tīg"
+        }
+      ],
+      "english": [
+        "cry aloud",
+        "make a noise"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "takk",
+          "meaning": "make a noise"
+        }
+      ],
+      "arabic_translation": "يصيح أو يصرخ",
+      "arabic_script": "يصيح",
+      "ipa": "/tiːɡ/",
+      "simple_roman": "tiig",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "root": "tič",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "tigan",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "tigan"
+        }
+      ],
+      "english": [
+        "goat",
+        "sheep"
+      ],
+      "variant_forms": [
+        "tigan ōndi",
+        "tigan-tōd"
+      ],
+      "arabic_translation": "ماعز أو غنم",
+      "arabic_script": "ماعز",
+      "ipa": "/ˈti.ɡan/",
+      "simple_roman": "tigan",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted from page 163. The headword 'tīg' appears multiple times in the Mahas dialect with distinct meanings: stay/reside vs cover/conceal vs cry aloud. These have been listed as separate entries per their semantic roots and cognate groups."
+}

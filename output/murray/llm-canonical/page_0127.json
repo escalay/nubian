@@ -1,0 +1,550 @@
+{
+  "book_page_number": 79,
+  "letter_section": "J",
+  "entries": [
+    {
+      "headword": "jäg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jäg"
+        }
+      ],
+      "english": [
+        "fear"
+      ],
+      "variant_forms": [
+        "jäg-ar",
+        "däg-ar",
+        "jäg-kid",
+        "jákki",
+        "jäg-ir"
+      ],
+      "usage_examples": [
+        "jäg-ar, däg-ar cowardly, afraid.",
+        "jäg-kid, jäkki fear, fright.",
+        "jäg-ir v.t. frighten, threaten."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "güág-in",
+          "meaning": "fear"
+        },
+        {
+          "language": "Hamitic",
+          "form": "guī",
+          "meaning": "fear"
+        },
+        {
+          "language": "Central African",
+          "form": "jü",
+          "meaning": "fear"
+        }
+      ],
+      "arabic_translation": "خاف",
+      "arabic_script": "خاف",
+      "ipa": "/ˈdʒɛg/",
+      "simple_roman": "jeg",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay jäg-ir. = I fear."
+    },
+    {
+      "headword": "jäg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "jäg"
+        }
+      ],
+      "english": [
+        "mix a small loaf of leavened bread with the dough",
+        "hibiscus leaves mixed with dura to make it rise"
+      ],
+      "variant_forms": [
+        "jag-ē"
+      ],
+      "usage_examples": [
+        "känisse-n jagē the loaf aforesaid.",
+        "jag-ē Hibiscus mixed with 'dura' to make the latter rise."
+      ],
+      "arabic_translation": "خلط",
+      "arabic_script": "خلط",
+      "ipa": "/ˈdʒɛg/",
+      "simple_roman": "jeg",
+      "categories": [
+        "food",
+        "action",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jag-ē dura-lo jañ-ir. = The hibiscus rises the dura."
+    },
+    {
+      "headword": "jágad",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jágad"
+        },
+        {
+          "dialect": "DM",
+          "form": "jágad"
+        },
+        {
+          "dialect": "DM",
+          "form": "jágat"
+        }
+      ],
+      "english": [
+        "melt",
+        "become soft",
+        "be moved",
+        "feeble",
+        "timid"
+      ],
+      "variant_forms": [
+        "jágad-kōl",
+        "jágad-kanē",
+        "jagád-il",
+        "jagat-tōd",
+        "jagär"
+      ],
+      "usage_examples": [
+        "jágad-kōl merciful.",
+        "jágad-kanē softness, sickness, moral weakness.",
+        "jagád-il soft, flexible.",
+        "jágad, jágat feeble, timid.",
+        "jagat-tōd weak, feeble.",
+        "jagär cowardly."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "jalhat",
+          "meaning": "slip, slide"
+        },
+        {
+          "language": "Hamitic",
+          "form": "šehāt",
+          "meaning": "slip, slide"
+        }
+      ],
+      "arabic_translation": "ذوبان",
+      "arabic_script": "ذاب",
+      "ipa": "/ˈdʒa.gad/",
+      "simple_roman": "jagad",
+      "categories": [
+        "action",
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tenna dúgus-ī jágad-an-san. = He was moved with compassion."
+    },
+    {
+      "headword": "jägēdū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "jägēdū"
+        }
+      ],
+      "english": [
+        "under part of the chin"
+      ],
+      "arabic_translation": "ذقن",
+      "arabic_script": "ذقن",
+      "ipa": "/dʒɛˈgeː.duː/",
+      "simple_roman": "jegeeduu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "jägēdū-gi šab-ir. = Look at the chin."
+    },
+    {
+      "headword": "jágin",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jágin"
+        },
+        {
+          "dialect": "DM",
+          "form": "jaṅg"
+        }
+      ],
+      "english": [
+        "reject",
+        "shove",
+        "push back",
+        "deliver over to"
+      ],
+      "usage_examples": [
+        "jágn-ed-tair compel them to come in.",
+        "arti-na werē-gi jágin-lufōssum he made void the word of God."
+      ],
+      "arabic_translation": "رفض",
+      "arabic_script": "رفض",
+      "ipa": "/ˈdʒa.gin/",
+      "simple_roman": "jagin",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jágn-ed-tair. = Compel them to come in."
+    },
+    {
+      "headword": "jágis",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jágis"
+        }
+      ],
+      "english": [
+        "break",
+        "be broken"
+      ],
+      "usage_examples": [
+        "jágis-bū be broken."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šaḳḳas",
+          "meaning": "divide and distribute in equal parts"
+        }
+      ],
+      "arabic_translation": "انكسر",
+      "arabic_script": "انكسر",
+      "ipa": "/ˈdʒa.gis/",
+      "simple_roman": "jagis",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "kal jágis-būm. = The bread is broken."
+    },
+    {
+      "headword": "jágis-é",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jágis-é"
+        }
+      ],
+      "english": [
+        "adhere",
+        "stick together"
+      ],
+      "usage_examples": [
+        "jágis-é-bū adhere, stick together."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "ḍaḡath",
+          "meaning": "collect, bundle of reeds"
+        }
+      ],
+      "arabic_translation": "التصق",
+      "arabic_script": "التصق",
+      "ipa": "/ˈdʒa.gi.seː/",
+      "simple_roman": "jagisee",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "bétti jágis-é-būl. = A mass of dates sticks together."
+    },
+    {
+      "headword": "jágujágu",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "jágujágu"
+        },
+        {
+          "dialect": "M",
+          "form": "jákujáku"
+        }
+      ],
+      "english": [
+        "sandgrouse"
+      ],
+      "arabic_translation": "قطا",
+      "arabic_script": "قطا",
+      "ipa": "/dʒa.guˈdʒa.gu/",
+      "simple_roman": "jagujagu",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jágujágu ūr-ir. = The sandgrouse flies."
+    },
+    {
+      "headword": "jáhhár",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jáhhár"
+        },
+        {
+          "dialect": "M",
+          "form": "jákkar"
+        }
+      ],
+      "english": [
+        "fish-hook"
+      ],
+      "arabic_translation": "صنارة",
+      "arabic_script": "صنارة",
+      "ipa": "/ˈdʒah.haːr/",
+      "simple_roman": "jahhaar",
+      "categories": [
+        "tool",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jáhhár-gi ay-k té-rē. = Give me the fish-hook."
+    },
+    {
+      "headword": "jáhom",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "MD",
+          "form": "jáhom"
+        },
+        {
+          "dialect": "KM",
+          "form": "jákum"
+        }
+      ],
+      "english": [
+        "jawbone",
+        "cheek"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "čehem",
+          "meaning": "jaw"
+        },
+        {
+          "language": "Hamitic",
+          "form": "čehúm",
+          "meaning": "jaw"
+        }
+      ],
+      "arabic_translation": "فك",
+      "arabic_script": "فك",
+      "ipa": "/ˈdʒa.hom/",
+      "simple_roman": "jahom",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "jáhm-in tōndi. = High cheek-bones."
+    },
+    {
+      "headword": "jak",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "jak"
+        },
+        {
+          "dialect": "ON",
+          "form": "δακ"
+        }
+      ],
+      "english": [
+        "strike",
+        "trample on"
+      ],
+      "variant_forms": [
+        "jak-id",
+        "jak-kir",
+        "jak-tor"
+      ],
+      "usage_examples": [
+        "jak-id s. a blow.",
+        "jak-kir fight, quarrel.",
+        "jak-tor dive into."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "jog",
+          "meaning": "strike"
+        }
+      ],
+      "arabic_translation": "يضرب",
+      "arabic_script": "ضرب",
+      "ipa": "/dʒak/",
+      "simple_roman": "jak",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay tan-gi jak-ir. = I strike him."
+    },
+    {
+      "headword": "jakk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "jakk"
+        },
+        {
+          "dialect": "KDM",
+          "form": "jūk"
+        }
+      ],
+      "english": [
+        "suck"
+      ],
+      "arabic_translation": "يمص",
+      "arabic_script": "مص",
+      "ipa": "/dʒakk/",
+      "simple_roman": "jakk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tōd jakk-ir. = The child sucks."
+    },
+    {
+      "headword": "jákki-d",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "jákki-d"
+        },
+        {
+          "dialect": "M",
+          "form": "jaki-t"
+        }
+      ],
+      "english": [
+        "gold necklet"
+      ],
+      "variant_forms": [
+        "šenki",
+        "šekki"
+      ],
+      "usage_examples": [
+        "also šenki, šekki"
+      ],
+      "arabic_translation": "قلادة ذهبية",
+      "arabic_script": "قلادة",
+      "ipa": "/ˈdʒak.kid/",
+      "simple_roman": "jakkid",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "tēn jákki-d mēl-il. = Her necklet is beautiful."
+    },
+    {
+      "headword": "jákkar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "jákkar"
+        },
+        {
+          "dialect": "KDM",
+          "form": "jékkar"
+        },
+        {
+          "dialect": "D",
+          "form": "jáhhár"
+        }
+      ],
+      "english": [
+        "hook",
+        "fish-hook"
+      ],
+      "variant_forms": [
+        "jakkir"
+      ],
+      "usage_examples": [
+        "jakkir v.t. fish."
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "šankal",
+          "meaning": "hook"
+        },
+        {
+          "language": "Semitic",
+          "form": "šankar",
+          "meaning": "nail"
+        }
+      ],
+      "arabic_translation": "خطاف",
+      "arabic_script": "خطاف",
+      "ipa": "/ˈdʒak.kar/",
+      "simple_roman": "jakkar",
+      "categories": [
+        "tool",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "jákkar-kōn kal-ir. = He catches with a hook."
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 79. Noted the phonetic variations between dialects K, M, and D, and the common replacement of Arabic 'sh' sounds with Nubian 'j' in loanwords."
+}

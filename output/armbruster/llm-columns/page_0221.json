@@ -1,0 +1,1195 @@
+{
+  "page_number": 221,
+  "total_entries": 49,
+  "entries": [
+    {
+      "headword": "tóskan˘abā́n-wıss(ı)˘",
+      "headword_simple": "toskanaban-wissi",
+      "pos": "n.",
+      "english": [
+        "Sirius",
+        "the star of the back of tóska˘"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tóskan˘abā́n-wıss(ı)˘",
+          "english": "Sirius, lit. the star of the back of tóska˘."
+        }
+      ],
+      "ipa": "/ˈtɔskan.aˌbaːn.wisːi/",
+      "categories": [
+        "astronomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "toskín-d(ı)˘",
+      "headword_simple": "toskin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2737a"
+      ],
+      "english": [
+        "appertaining to three",
+        "of three",
+        "three's"
+      ],
+      "ipa": "/tɔsˈkin.di/",
+      "categories": [
+        "numerals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "toskınčín-d(ı)˘",
+      "headword_simple": "toskinchin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2737b"
+      ],
+      "english": [
+        "appertaining to three",
+        "of three",
+        "three's"
+      ],
+      "ipa": "/tɔs.kinˈtʃindi/",
+      "categories": [
+        "numerals"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tosk-ínt(ı)˘",
+      "headword_simple": "tosk-inti",
+      "pos": "ord. num.",
+      "grammar_refs": [
+        "§2740"
+      ],
+      "english": [
+        "third"
+      ],
+      "ipa": "/tɔsˈkinti/",
+      "categories": [
+        "numerals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "toskıntín-d(ı)˘",
+      "headword_simple": "toskintin-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2743"
+      ],
+      "english": [
+        "appertaining to the third"
+      ],
+      "ipa": "/tɔskinˈtindi/",
+      "categories": [
+        "numerals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "toskıngā́r˘",
+      "headword_simple": "toskingaar",
+      "pos": "num.",
+      "grammar_refs": [
+        "§§2753, 5261-7"
+      ],
+      "english": [
+        "the whole three",
+        "all three"
+      ],
+      "object_form": "-ārk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "ter˘toskıngā́rk˘étta˘",
+          "english": "bring the three of them."
+        },
+        {
+          "nubian": "ɛr˘ğawāb˘toskıngā́rkı˘sókkɛgoná?",
+          "english": "did you take (have you taken) all three letters?"
+        }
+      ],
+      "ipa": "/tɔskinˈgaːr/",
+      "categories": [
+        "numerals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tóskırɛ˘",
+      "headword_simple": "toskire",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2745",
+        "§2287"
+      ],
+      "english": [
+        "third part",
+        "one third"
+      ],
+      "object_form": "-rɛg˘",
+      "plural_form": "-rɛnč(ı)˘",
+      "etymology": "[< tósk- 3 + -ır *(action of) making + -ɛ˘ of n. ess., so *one of what makes into 3 §2287]",
+      "ipa": "/ˈtɔskirɛ/",
+      "categories": [
+        "numerals",
+        "fractions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tóskı-kı́rı˘",
+      "headword_simple": "toski-kiri",
+      "pos": "num. adj.",
+      "grammar_refs": [
+        "§2736"
+      ],
+      "english": [
+        "about three"
+      ],
+      "ipa": "/ˈtɔskiˌkiri/",
+      "categories": [
+        "numerals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tósk-an-",
+      "headword_simple": "tosk-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§2760"
+      ],
+      "english": [
+        "become three",
+        "become treble"
+      ],
+      "ipa": "/ˈtɔskan/",
+      "categories": [
+        "numerals",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tóskam-bū-",
+      "headword_simple": "toskam-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§2761"
+      ],
+      "english": [
+        "be in a state or condition of becoming three"
+      ],
+      "ipa": "/ˈtɔskambuː/",
+      "categories": [
+        "numerals",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tóskıg-ır",
+      "headword_simple": "toskig-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§2759"
+      ],
+      "english": [
+        "make into three"
+      ],
+      "ipa": "/ˈtɔskigir/",
+      "categories": [
+        "numerals",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "toskıgır-árbır",
+      "headword_simple": "toskigir-arbir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4141",
+        "§707"
+      ],
+      "english": [
+        "fold in three"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kádet˘toskıgırárbır˘",
+          "english": "fold the cloth in three."
+        }
+      ],
+      "ipa": "/tɔskigirˈarbir/",
+      "categories": [
+        "numerals",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "toskıgır-bā́g",
+      "headword_simple": "toskigir-baag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "divide into three"
+      ],
+      "verb_forms": {
+        "imperative": "toskıgırbā́k!"
+      },
+      "ipa": "/tɔskigirˈbaːg/",
+      "categories": [
+        "numerals",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "toskıgır-bagíttɛ",
+      "headword_simple": "toskigir-bagitte",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4140"
+      ],
+      "english": [
+        "divide into three"
+      ],
+      "ipa": "/tɔskigirbaˈgitːɛ/",
+      "categories": [
+        "numerals",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "toskıgır-mér",
+      "headword_simple": "toskigir-mer",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§4138"
+      ],
+      "english": [
+        "cut into three"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âı˘warákkı˘toskıgırmérri˘",
+          "english": "I cut the paper into three."
+        },
+        {
+          "nubian": "súkkı˘toskıgırmérkori˘",
+          "english": "I (have) cut the cake (s.v. súg˘) into three."
+        }
+      ],
+      "ipa": "/tɔskigirˈmɛr/",
+      "categories": [
+        "numerals",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tósk(ı)˘",
+      "headword_simple": "toski",
+      "pos": "v.i.",
+      "english": [
+        "cough"
+      ],
+      "verb_forms": {
+        "present": "âı˘tóskıri˘",
+        "perfect": "âı˘tóskıgori˘",
+        "imperative": "tóski!"
+      },
+      "etymology": "[onom., cp. tussire id.]",
+      "ipa": "/ˈtɔski/",
+      "categories": [
+        "health",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tóskar",
+      "headword_simple": "toskar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff."
+      ],
+      "english": [
+        "coughing"
+      ],
+      "usage_examples": [],
+      "ipa": "/ˈtɔskar/",
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "toskíd˘",
+      "headword_simple": "toskid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "coughing"
+      ],
+      "ipa": "/tɔsˈkid/",
+      "categories": [
+        "health"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tóskıdɛ˘",
+      "headword_simple": "toskide",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff.",
+        "§§2234β, 2273"
+      ],
+      "english": [
+        "coughing",
+        "cough"
+      ],
+      "object_form": "-dɛg˘",
+      "usage_examples": [
+        {
+          "nubian": "tóskıd˘âıg˘āredā́gın˘",
+          "english": "I have a cough."
+        },
+        {
+          "nubian": "tóskıd˘âıg˘élgom˘mukkómunun˘",
+          "english": "the cough has not yet left me."
+        }
+      ],
+      "etymology": "[< tósk- cough + -ıd gerundial -ing (§§2256ff.) + -ɛ˘ of n. ess. §§2234β, 2273]",
+      "ipa": "/ˈtɔskidɛ/",
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tóskıg-ır",
+      "headword_simple": "toskig-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3682"
+      ],
+      "english": [
+        "cause to cough",
+        "allow to cough"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "án˘zíkm˘âıgı˘tóskıgırın˘",
+          "english": "my cold makes me cough."
+        }
+      ],
+      "ipa": "/ˈtɔskigir/",
+      "categories": [
+        "health",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tót!",
+      "headword_simple": "tot",
+      "pos": "voc.",
+      "english": [
+        "child"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tót!",
+          "english": "vocative of child."
+        }
+      ],
+      "ipa": "/tɔt/",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "tū́˘",
+      "headword_simple": "tuu",
+      "pos": "v., n.",
+      "grammar_refs": [
+        "§2059",
+        "§129",
+        "§624"
+      ],
+      "english": [
+        "inside",
+        "interior",
+        "belly",
+        "stomach"
+      ],
+      "object_form": "tū́g˘",
+      "plural_form": "tū́nč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "éssı˘māsū́ran˘túgen˘nógın˘",
+          "english": "the water passes through the pipe."
+        }
+      ],
+      "etymology": "[cp. ON TOY (GNT s.v.), MN. to (KBW s.v.) tür (MZM, p. 338) id.; cogn. tó enter §2059; RSN, §129]",
+      "ipa": "/tuː/",
+      "categories": [
+        "anatomy",
+        "prepositions"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 221
+    },
+    {
+      "headword": "án-tu",
+      "headword_simple": "antu",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1671",
+        "§2374b"
+      ],
+      "english": [
+        "my stomach"
+      ],
+      "object_form": "ántūg˘ and án˘tū́g˘",
+      "usage_examples": [
+        {
+          "nubian": "ántūg˘˘ómkon˘",
+          "english": "(s)he (it) (has) hit my stomach."
+        },
+        {
+          "nubian": "ántu˘nógın˘",
+          "english": "I have diarrhoea."
+        },
+        {
+          "nubian": "tún˘nógar˘ (-gár˘) and tún˘nogíd˘",
+          "english": "diarrhoea."
+        },
+        {
+          "nubian": "ánt˘ʷā́ı̂˘óddın˘",
+          "english": "my stomach hurts me, I have a stomach-ache."
+        }
+      ],
+      "arabic_translation": "بطني",
+      "ipa": "/ˈantu/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "én-tu",
+      "headword_simple": "entu",
+      "pos": "n.",
+      "english": [
+        "your stomach"
+      ],
+      "object_form": "éntūg˘ and én˘tū́g˘",
+      "arabic_translation": "بطنك",
+      "ipa": "/ˈentu/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "tén-tu",
+      "headword_simple": "tentu",
+      "pos": "n.",
+      "english": [
+        "his stomach",
+        "her stomach",
+        "its stomach"
+      ],
+      "object_form": "téntūg˘ and tén˘tū́g˘",
+      "arabic_translation": "بطنه",
+      "ipa": "/ˈtentu/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "tín˘tū́nĕ(ı)˘",
+      "headword_simple": "tintune",
+      "pos": "n.",
+      "english": [
+        "their stomachs"
+      ],
+      "arabic_translation": "بطونهم",
+      "ipa": "/ˈtin.tuː.ne/",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "-t˘, -tw˘",
+      "headword_simple": "t, tw",
+      "pos": "suffix",
+      "grammar_refs": [
+        "§1135"
+      ],
+      "english": [
+        "variant form of tu before a vowel"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "ín-tu˘",
+      "headword_simple": "intu",
+      "pos": "n.",
+      "grammar_refs": [
+        "s.v. ı̄˘"
+      ],
+      "english": [
+        "palm (of hand)"
+      ],
+      "arabic_translation": "راحة اليد",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "káñ-tu˘",
+      "headword_simple": "kantu",
+      "pos": "n.",
+      "grammar_refs": [
+        "s.v. ká˘"
+      ],
+      "english": [
+        "interior of house"
+      ],
+      "arabic_translation": "داخل البيت",
+      "categories": [
+        "household"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "kumáttén-tu˘",
+      "headword_simple": "kumattentu",
+      "pos": "n.",
+      "grammar_refs": [
+        "s.v. kumátte˘"
+      ],
+      "english": [
+        "uterus"
+      ],
+      "arabic_translation": "رحم",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "óssín-tu˘",
+      "headword_simple": "ossintu",
+      "pos": "n.",
+      "grammar_refs": [
+        "s.v. óss(ı)˘",
+        "s.v. ós"
+      ],
+      "english": [
+        "sole of foot"
+      ],
+      "arabic_translation": "باطن القدم",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "tū́r˘",
+      "headword_simple": "tur",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§6007"
+      ],
+      "english": [
+        "in the interior",
+        "to the interior",
+        "inside",
+        "in the stomach",
+        "to the stomach"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "tū́r˘",
+          "english": "(s)he (it) is (they) are inside."
+        }
+      ],
+      "ipa": "/tuːr/",
+      "categories": [
+        "location"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "˘tū́r˘",
+      "headword_simple": "tur",
+      "pos": "postp.",
+      "grammar_refs": [
+        "§4372",
+        "5908",
+        "§4287",
+        "§4373"
+      ],
+      "english": [
+        "inside",
+        "in",
+        "into"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "máren-tūr˘tókoran˘",
+          "english": "they went into the growing crop of great millet."
+        },
+        {
+          "nubian": "káñ˘tū́r˘",
+          "english": "inside the house, indoors."
+        },
+        {
+          "nubian": "káñ˘tū́r˘ǎkkoran˘",
+          "english": "they were (stayed) in the house."
+        },
+        {
+          "nubian": "káñ˘tū́r˘undúkkori˘",
+          "english": "I have put them inside the house."
+        },
+        {
+          "nubian": "dárum˘tū́r˘",
+          "english": "on the path."
+        },
+        {
+          "nubian": "érıd˘urún-tūr˘ágın˘",
+          "english": "the hippopotamus is in the river."
+        },
+        {
+          "nubian": "íččín-tūr˘éssı˘dágon˘",
+          "english": "there was water in the milk."
+        },
+        {
+          "nubian": "fɛǧın-tū́g˘",
+          "english": "at dawn, in the morning."
+        }
+      ],
+      "etymology": "[Sudan Ar. في بطن]",
+      "arabic_translation": "في بطن",
+      "arabic_script": "في بطن",
+      "categories": [
+        "grammar",
+        "location"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "tū́n-d(ı)˘",
+      "headword_simple": "tundi",
+      "pos": "adj. n.",
+      "grammar_refs": [
+        "§2545ff",
+        "§2408"
+      ],
+      "english": [
+        "interior",
+        "inner",
+        "appertaining to the belly",
+        "abdominal",
+        "girth (securing saddle)",
+        "spoke of cog-wheel",
+        "woof",
+        "weft"
+      ],
+      "object_form": "-dıg˘",
+      "plural_form": "-dınĕ(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "árgaden˘túndınĕ(ı)˘",
+          "english": "spokes of cog-wheel."
+        },
+        {
+          "nubian": "káñ˘tū́nd(ı)˘",
+          "english": "girths for saddle of horse."
+        },
+        {
+          "nubian": "hánun˘tū́nd(ı)˘",
+          "english": "girth(s for saddle) of donkey."
+        }
+      ],
+      "categories": [
+        "tools",
+        "anatomy",
+        "technical"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 221
+    },
+    {
+      "headword": "tú-kōl",
+      "headword_simple": "tu-kol",
+      "pos": "adj.",
+      "english": [
+        "obese"
+      ],
+      "verb_forms": {
+        "present": "tūkōlg(ı)˘, -gi̮"
+      },
+      "usage_examples": [],
+      "categories": [
+        "body",
+        "description"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "túb",
+      "headword_simple": "tub",
+      "pos": "v.t.",
+      "english": [
+        "sweep",
+        "brush"
+      ],
+      "verb_forms": {
+        "present": "āı̮tubri̮; ind. pres. āı̮tubri̮; perf. āı̮túbkori̮ (túpk-). impt. túp!, pl. túbwε! (túbwέ!, túbbε! § 517, -bέ!). def. impt. túbos! (tubó! § 962), pl. tubóswe! (-bówwe! § 724, -wέ!, -bóssε! § 687, -sέ!)."
+      },
+      "arabic_translation": "كنس",
+      "categories": [
+        "household",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "túbar˘",
+      "headword_simple": "tubar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§ 2200 ff."
+      ],
+      "english": [
+        "sweeping"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "tubínd(ı)˘",
+      "headword_simple": "tubindi",
+      "pos": "adj./n.",
+      "english": [
+        "appertaining to sweeping",
+        "sweepings",
+        "litter"
+      ],
+      "verb_forms": {
+        "present": "obj. -dı̮g˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "wasáha˘tubíndı̮s˘sókkeran̮",
+          "english": "let him (her) take away the sweepings of dirt, lit. ...the dirt of sweeping."
+        }
+      ],
+      "categories": [
+        "household"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "túb-an",
+      "headword_simple": "tub-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff."
+      ],
+      "english": [
+        "tell to sweep",
+        "let sweep"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "household",
+        "causative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "túb-bŭ-",
+      "headword_simple": "tub-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931β"
+      ],
+      "english": [
+        "be in a swept state or condition"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "household",
+        "stative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "tub-géndı̮gı̮r",
+      "headword_simple": "tub-gendigir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4132, 5623"
+      ],
+      "english": [
+        "set right by sweeping",
+        "sweep clean"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kát˘tubgéndı̮gı̮ddan̮",
+          "english": "they sweep the house clean."
+        }
+      ],
+      "categories": [
+        "household",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "tuhgéndı̮gı̮r-an",
+      "headword_simple": "tuhgendigir-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff., 3905"
+      ],
+      "english": [
+        "tell to sweep clean",
+        "let sweep clean"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "household",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "tub-sókke",
+      "headword_simple": "tub-sokke",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 3747ε"
+      ],
+      "english": [
+        "take up by sweeping",
+        "sweep up",
+        "sweep away"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íngı̮bıtubsókkeran̮",
+          "english": "they will sweep this (that) away."
+        }
+      ],
+      "categories": [
+        "household",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "tubsókker-an",
+      "headword_simple": "tubsokker-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff., 3905"
+      ],
+      "english": [
+        "tell to sweep up",
+        "let sweep up"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "household",
+        "causative"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "tub-šugúdd(ı)",
+      "headword_simple": "tub-shuguddi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4132"
+      ],
+      "english": [
+        "cause to descend by sweeping",
+        "sweep down"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "wasáha˘mállet˘tubšugúddı̮gori̮",
+          "english": "I (have) swept down all the dirt."
+        }
+      ],
+      "categories": [
+        "household",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "tubšugúdd-an",
+      "headword_simple": "tubshugudd-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890 ff., 3905"
+      ],
+      "english": [
+        "tell to sweep down",
+        "let sweep down"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "household",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "túb˘",
+      "headword_simple": "tub",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 4696 d"
+      ],
+      "english": [
+        "brick (sun-dried)"
+      ],
+      "verb_forms": {
+        "present": "obj. túbk(ı)˘, túpk(ı)˘, -ki̮; gen. túbn˘v., túm˘c."
+      },
+      "usage_examples": [],
+      "etymology": "[< طوب Copt. τωβ id. RSN, § 129]",
+      "arabic_translation": "طوبة",
+      "arabic_script": "طوب",
+      "categories": [
+        "construction",
+        "materials"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "túm-d(ı)˘",
+      "headword_simple": "tum-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§ 2545 ff."
+      ],
+      "english": [
+        "appertaining to brick",
+        "of brick"
+      ],
+      "usage_examples": [],
+      "categories": [
+        "construction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 221
+    },
+    {
+      "headword": "tubbé",
+      "headword_simple": "tubbe",
+      "pos": "v.t. and i.",
+      "english": [
+        "curse (at)",
+        "swear (at)"
+      ],
+      "verb_forms": {
+        "present": "āı̮tubbéri̮; ind. pres. āı̮tubbéri̮; perf. āı̮tubbé-gori̮ (N. -έko-, -έho-). impt. tubbé!"
+      },
+      "usage_examples": [
+        {
+          "nubian": "âı̮gı̮tubbégoran̮",
+          "english": "they swore (have sworn) at me."
+        },
+        {
+          "nubian": "tókkon˘tubbémen̮",
+          "english": "don't swear (at him, her, it, them)."
+        }
+      ],
+      "etymology": "[< tubb- < tább- in تَبًّا in woe to...!, perish...!, probably influenced by čubbé, + -έ § 3623]",
+      "arabic_translation": "لعن / سب",
+      "arabic_script": "تَبًّا",
+      "categories": [
+        "expression",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 221
+    }
+  ]
+}

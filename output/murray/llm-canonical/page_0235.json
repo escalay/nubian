@@ -1,0 +1,598 @@
+{
+  "book_page_number": 187,
+  "letter_section": "W",
+  "entries": [
+    {
+      "headword": "wil",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wil"
+        }
+      ],
+      "english": [
+        "be ruined",
+        "dilapidated",
+        "pull down",
+        "ruin"
+      ],
+      "variant_forms": [
+        "wil-essum",
+        "wil-össan"
+      ],
+      "usage_examples": [
+        "katarē wil-essum — the wall was ruined.",
+        "katarē-gi wil-össan — they pulled down the wall."
+      ],
+      "arabic_translation": "يتحطم/يخرب",
+      "arabic_script": "خرب",
+      "ipa": "/wil/",
+      "simple_roman": "wil",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wil",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wil"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ual"
+        },
+        {
+          "dialect": "Dai",
+          "form": "wal"
+        },
+        {
+          "dialect": "Mid",
+          "form": "pēlō"
+        }
+      ],
+      "english": [
+        "yesterday",
+        "yesterday evening"
+      ],
+      "variant_forms": [
+        "wil-dib",
+        "widdub",
+        "udub",
+        "wil-tūr",
+        "widdūr",
+        "wil ugú-gi",
+        "wil-tiwir-ki"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "māle",
+          "meaning": "yesterday"
+        },
+        {
+          "language": "Hamitic",
+          "form": "ki-māl",
+          "meaning": "yesterday"
+        },
+        {
+          "language": "Nilotic",
+          "form": "wali",
+          "meaning": "last year"
+        }
+      ],
+      "arabic_translation": "أمس",
+      "arabic_script": "أمس",
+      "ipa": "/wil/",
+      "simple_roman": "wil",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wilk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wilk"
+        }
+      ],
+      "english": [
+        "throw away"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "wulga",
+          "meaning": "throw"
+        }
+      ],
+      "arabic_translation": "يرمي بعيداً",
+      "arabic_script": "يرمي",
+      "ipa": "/wilk/",
+      "simple_roman": "wilk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "wir-k",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wilki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wilki"
+        }
+      ],
+      "english": [
+        "thigh"
+      ],
+      "arabic_translation": "فخذ",
+      "arabic_script": "فخذ",
+      "simple_roman": "wilki",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "root": "wirk",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "wille",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "wille"
+        },
+        {
+          "dialect": "KD",
+          "form": "weri-d"
+        }
+      ],
+      "english": [
+        "vein",
+        "artery"
+      ],
+      "arabic_translation": "وريد",
+      "arabic_script": "وريد",
+      "ipa": "/ˈwil.le/",
+      "simple_roman": "wille",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "winč-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "winč-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "winti"
+        }
+      ],
+      "english": [
+        "pus",
+        "matter"
+      ],
+      "arabic_translation": "قيح",
+      "arabic_script": "قيح",
+      "ipa": "/ˈwin.tʃeː/",
+      "simple_roman": "winchee",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "root": "wint",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "winji",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "winji"
+        },
+        {
+          "dialect": "KD",
+          "form": "wissi"
+        },
+        {
+          "dialect": "ON",
+          "form": "ορεφδι"
+        },
+        {
+          "dialect": "Dai",
+          "form": "orn-do"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "ūn-dū"
+        },
+        {
+          "dialect": "Mid",
+          "form": "oñye-di"
+        }
+      ],
+      "english": [
+        "star",
+        "comet"
+      ],
+      "variant_forms": [
+        "winji segettū",
+        "winji-nan wislañgi",
+        "iskirī-n winji"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "wini",
+          "meaning": "star"
+        },
+        {
+          "language": "Meroitic",
+          "form": "wa-yenki",
+          "meaning": "star"
+        }
+      ],
+      "arabic_translation": "نجم",
+      "arabic_script": "نجم",
+      "ipa": "/ˈwin.dʒi/",
+      "simple_roman": "winji",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wint",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wint"
+        }
+      ],
+      "english": [
+        "suppurate"
+      ],
+      "variant_forms": [
+        "wint-añ",
+        "ur-wint-a"
+      ],
+      "arabic_translation": "تقيح",
+      "arabic_script": "تقيح",
+      "ipa": "/wint/",
+      "simple_roman": "wint",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wir"
+        }
+      ],
+      "english": [
+        "swing"
+      ],
+      "variant_forms": [
+        "wawir"
+      ],
+      "arabic_translation": "يتأرجح",
+      "arabic_script": "تأرجح",
+      "ipa": "/wir/",
+      "simple_roman": "wir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wir",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wir"
+        },
+        {
+          "dialect": "KD",
+          "form": "wari"
+        }
+      ],
+      "english": [
+        "far",
+        "remote"
+      ],
+      "variant_forms": [
+        "wiri",
+        "wīri-añ"
+      ],
+      "arabic_translation": "بعيد",
+      "arabic_script": "بعيد",
+      "ipa": "/wir/",
+      "simple_roman": "wir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wiri",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "wiri"
+        }
+      ],
+      "english": [
+        "a fish species"
+      ],
+      "arabic_translation": "سمكة وير",
+      "arabic_script": "ویر",
+      "simple_roman": "wiri",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Sudanese Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "wirj",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "wirj"
+        },
+        {
+          "dialect": "M",
+          "form": "urj"
+        }
+      ],
+      "english": [
+        "undress",
+        "naked",
+        "nakedness"
+      ],
+      "variant_forms": [
+        "wirji-gid",
+        "wirij-būl",
+        "wirja-fī",
+        "urja-fī"
+      ],
+      "arabic_translation": "يتعرى",
+      "arabic_script": "تعرى",
+      "ipa": "/wirdʒ/",
+      "simple_roman": "wirj",
+      "categories": [
+        "action",
+        "clothing"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wīr-k",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wīr-k"
+        }
+      ],
+      "english": [
+        "throw away",
+        "throw into"
+      ],
+      "variant_forms": [
+        "wīrk-ud",
+        "tura-wīrk"
+      ],
+      "arabic_translation": "يرمي",
+      "arabic_script": "رمى",
+      "ipa": "/wiːrk/",
+      "simple_roman": "wiirk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wīrkī",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wīrkī"
+        },
+        {
+          "dialect": "KD",
+          "form": "wiggid"
+        },
+        {
+          "dialect": "Dai",
+          "form": "birge-ti"
+        }
+      ],
+      "english": [
+        "worm",
+        "leech"
+      ],
+      "arabic_translation": "دودة",
+      "arabic_script": "دودة",
+      "ipa": "/ˈwiːr.kiː/",
+      "simple_roman": "wiirkii",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wīs",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wīs"
+        }
+      ],
+      "english": [
+        "rob",
+        "plunder"
+      ],
+      "arabic_translation": "يسرق",
+      "arabic_script": "سرق",
+      "ipa": "/wiːs/",
+      "simple_roman": "wiis",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wīs-k",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wīs-k"
+        }
+      ],
+      "english": [
+        "change",
+        "exchange",
+        "loan",
+        "debt"
+      ],
+      "variant_forms": [
+        "wīs-kid",
+        "wīs-kir"
+      ],
+      "arabic_translation": "يتبادل",
+      "arabic_script": "بدل",
+      "ipa": "/wiːsk/",
+      "simple_roman": "wiisk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wisla",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "wisla"
+        },
+        {
+          "dialect": "KDM",
+          "form": "wisla-ni"
+        },
+        {
+          "dialect": "M",
+          "form": "mislā-ni"
+        }
+      ],
+      "english": [
+        "snake"
+      ],
+      "arabic_translation": "ثعبان",
+      "arabic_script": "ثعبان",
+      "ipa": "/ˈwis.la/",
+      "simple_roman": "wisla",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "wíssi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "wíssi"
+        },
+        {
+          "dialect": "D",
+          "form": "ūssi"
+        }
+      ],
+      "english": [
+        "snake",
+        "horned viper"
+      ],
+      "variant_forms": [
+        "wíssi-dūgur",
+        "ūssi-duñ"
+      ],
+      "arabic_translation": "أفعى",
+      "arabic_script": "حية",
+      "ipa": "/ˈwis.si/",
+      "simple_roman": "wissi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 187, carefully distinguishing variants across dialects like Mahas (M), Kenzi (K), Dongolawi (D), and Dairawi (Dai). Note that 'winji' (star) has a remarkably wide distribution across Nilotic and Meroitic contexts as cited in the source."
+}

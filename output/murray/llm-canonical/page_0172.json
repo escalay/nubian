@@ -1,0 +1,511 @@
+{
+  "book_page_number": 124,
+  "letter_section": "M",
+  "entries": [
+    {
+      "headword": "mon-do",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "mon-do"
+        }
+      ],
+      "english": [
+        "hay",
+        "grass"
+      ],
+      "variant_forms": [
+        "mon-do tedýé"
+      ],
+      "arabic_translation": "qash",
+      "arabic_script": "قش",
+      "simple_roman": "mondo",
+      "categories": [
+        "nature",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mor",
+      "pos": "v.i.",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "ⲙⲟⲣ"
+        }
+      ],
+      "english": [
+        "be dismissed"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "more",
+          "meaning": "be dismissed"
+        },
+        {
+          "language": "Central African",
+          "form": "morī",
+          "meaning": "freedman"
+        }
+      ],
+      "arabic_translation": "yuṣraf",
+      "arabic_script": "يُصرف",
+      "simple_roman": "mor",
+      "categories": [
+        "religion",
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "mōr",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mōr"
+        }
+      ],
+      "english": [
+        "fasten",
+        "tie",
+        "bind",
+        "gird"
+      ],
+      "variant_forms": [
+        "mur-ti",
+        "mōr-an",
+        "mōr-id",
+        "mōr-indi",
+        "moro-gir"
+      ],
+      "usage_examples": [
+        "in-gū mallē-gi an áffi-kanē-rtōn moro-gr-ed-ág-ir-rin : all these things have I observed from my youth up."
+      ],
+      "cognates": [
+        {
+          "language": "Egyptian",
+          "form": "mr",
+          "meaning": "bind"
+        },
+        {
+          "language": "Coptic",
+          "form": "ⲙⲟⲣⲡ",
+          "meaning": "bind"
+        },
+        {
+          "language": "Somali",
+          "form": "bur",
+          "meaning": "be united"
+        }
+      ],
+      "arabic_translation": "rabat",
+      "arabic_script": "ربط",
+      "ipa": "/ˈmoːr/",
+      "simple_roman": "moor",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kū-ka mōr-ōs. = Tie the door."
+    },
+    {
+      "headword": "mōr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mōr"
+        },
+        {
+          "dialect": "K",
+          "form": "mur"
+        }
+      ],
+      "english": [
+        "measure of capacity",
+        "ardeb of 100 okes"
+      ],
+      "arabic_translation": "irdab",
+      "arabic_script": "إردب",
+      "simple_roman": "moor",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "is_archaic": true
+    },
+    {
+      "headword": "more",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "more"
+        }
+      ],
+      "english": [
+        "camel fodder",
+        "fodder plant"
+      ],
+      "arabic_translation": "nabāt 'alaf lil-jimāl",
+      "arabic_script": "نبات علف للجِمال",
+      "simple_roman": "more",
+      "categories": [
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mori",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "mori"
+        }
+      ],
+      "english": [
+        "wild cat"
+      ],
+      "variant_forms": [
+        "sāb mori"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "barie",
+          "meaning": "cat"
+        }
+      ],
+      "arabic_translation": "qiṭṭ barri",
+      "arabic_script": "قط بري",
+      "simple_roman": "mori",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mormok",
+      "pos": "v.i.",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mormok"
+        }
+      ],
+      "english": [
+        "wallow",
+        "roll"
+      ],
+      "variant_forms": [
+        "marmak"
+      ],
+      "arabic_translation": "tamarragha",
+      "arabic_script": "تمرغ",
+      "ipa": "/ˈmormok/",
+      "simple_roman": "mormok",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mormon-dē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mormon-dē"
+        }
+      ],
+      "english": [
+        "plant"
+      ],
+      "arabic_translation": "nabāt",
+      "arabic_script": "نبات",
+      "simple_roman": "mormondee",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "móros",
+      "pos": "v.i.",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "móros"
+        }
+      ],
+      "english": [
+        "overflow"
+      ],
+      "usage_examples": [
+        "demīra móros-an-ōs-on : the flood grew overwhelming."
+      ],
+      "arabic_translation": "fāḍa",
+      "arabic_script": "فاض",
+      "simple_roman": "moros",
+      "categories": [
+        "nature",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "moróssi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "moróssi"
+        }
+      ],
+      "english": [
+        "stale"
+      ],
+      "arabic_translation": "bā'it",
+      "arabic_script": "بائت",
+      "simple_roman": "morossi",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kabar moróssi. = Stale bread."
+    },
+    {
+      "headword": "mósiba",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mósiba"
+        }
+      ],
+      "english": [
+        "distressed",
+        "unlucky"
+      ],
+      "arabic_translation": "mankūb",
+      "arabic_script": "منكوب",
+      "simple_roman": "mosiba",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mošād",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "mošād"
+        }
+      ],
+      "english": [
+        "female hair-dresser"
+      ],
+      "arabic_translation": "mashshāṭa",
+      "arabic_script": "مشاطة",
+      "simple_roman": "moshad",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "mudul",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "mudul"
+        }
+      ],
+      "english": [
+        "thumb"
+      ],
+      "variant_forms": [
+        "modu-l"
+      ],
+      "arabic_translation": "ibhām",
+      "arabic_script": "إبهام",
+      "simple_roman": "mudul",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mudul",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "mudul"
+        },
+        {
+          "dialect": "KM",
+          "form": "mugil"
+        }
+      ],
+      "english": [
+        "sever",
+        "break in two"
+      ],
+      "arabic_translation": "qaṭa'a",
+      "arabic_script": "قطع",
+      "simple_roman": "mudul",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "muēnū",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Kdr",
+          "form": "muēnū"
+        },
+        {
+          "dialect": "Dai",
+          "form": "moini"
+        }
+      ],
+      "english": [
+        "back"
+      ],
+      "variant_forms": [
+        "moē-koīdū",
+        "oše-n muēnū"
+      ],
+      "arabic_translation": "ẓahr",
+      "arabic_script": "ظهر",
+      "simple_roman": "mueenu",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "mug",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "mug",
+          "plural": "mug-rī"
+        }
+      ],
+      "english": [
+        "dog"
+      ],
+      "variant_forms": [
+        "mǔg-in ūr",
+        "mǔgri-sīm"
+      ],
+      "arabic_translation": "kalb",
+      "arabic_script": "كلب",
+      "ipa": "/ˈmug/",
+      "simple_roman": "mug",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mug-ri dōl-on. = The dogs are big."
+    },
+    {
+      "headword": "mug",
+      "pos": "v.t.",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "mug"
+        }
+      ],
+      "english": [
+        "leave",
+        "cease",
+        "stop",
+        "lay an egg",
+        "resign"
+      ],
+      "variant_forms": [
+        "mug-tir",
+        "mug-ōt-tir"
+      ],
+      "usage_examples": [
+        "árij-ja kabji-san, gísir-ka mugsan : they ate the meat and left the bone.",
+        "bainiran-gi mug : stop talking!",
+        "kúmbu-ga mug : lay an egg."
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "baqā",
+          "meaning": "leave"
+        },
+        {
+          "language": "Hamitic",
+          "form": "baka",
+          "meaning": "leave"
+        }
+      ],
+      "arabic_translation": "taraka",
+      "arabic_script": "ترك",
+      "simple_roman": "mug",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mug-ōs leave it alone!"
+    }
+  ],
+  "extraction_notes": "Page 124 covers various entries from 'mon-do' to 'mug'. Noteworthy is the dual entry for 'mug', representing both the noun for dog in Mahas and the common verb for 'leave/stop' across KDM dialects. The entry for 'mósiba' is clearly related to the Arabic 'muṣība' (calamity), though the dictionary notes a likely relationship to 'ṣa'b' (difficult)."
+}

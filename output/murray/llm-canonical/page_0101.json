@@ -1,0 +1,661 @@
+{
+  "book_page_number": 53,
+  "letter_section": "F",
+  "entries": [
+    {
+      "headword": "firr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "firr"
+        },
+        {
+          "dialect": "D",
+          "form": "firr"
+        },
+        {
+          "dialect": "M",
+          "form": "firr"
+        }
+      ],
+      "english": [
+        "fly",
+        "row",
+        "flit",
+        "whir",
+        "chirp"
+      ],
+      "variant_forms": [
+        "firr-ijja s. wasp",
+        "aw-wir s. wing"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "barara",
+          "meaning": "fly (Amharic)"
+        },
+        {
+          "language": "Arabic",
+          "form": "farr",
+          "meaning": "flee"
+        },
+        {
+          "language": "Hamitic",
+          "form": "fir",
+          "meaning": "flee"
+        },
+        {
+          "language": "Nilotic",
+          "form": "faro",
+          "meaning": "flee"
+        }
+      ],
+      "arabic_translation": "يطير",
+      "arabic_script": "يطير",
+      "ipa": "/ˈfir/",
+      "simple_roman": "firr",
+      "categories": [
+        "action",
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kā firri-re. = The bird flies."
+    },
+    {
+      "headword": "firr",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "firr"
+        }
+      ],
+      "english": [
+        "be whole",
+        "safe",
+        "correct",
+        "in good health"
+      ],
+      "variant_forms": [
+        "firra-fī",
+        "firra-kir"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "bar-i",
+          "meaning": "be safe (Somali)"
+        }
+      ],
+      "arabic_translation": "سليم",
+      "arabic_script": "سليم",
+      "ipa": "/ˈfir/",
+      "simple_roman": "firr",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "firra-fi. = Be safe."
+    },
+    {
+      "headword": "fiss",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fiss"
+        },
+        {
+          "dialect": "M",
+          "form": "fiss"
+        }
+      ],
+      "english": [
+        "unravel",
+        "spread out",
+        "sprinkle"
+      ],
+      "usage_examples": [
+        "ai ašman-gi fissi-ri I pick palm-fibre."
+      ],
+      "arabic_translation": "ينشر",
+      "arabic_script": "ينشر",
+      "ipa": "/ˈfis/",
+      "simple_roman": "fiss",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai ašman-gi fissi-ri. = I pick palm-fibre."
+    },
+    {
+      "headword": "fiš",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fiš"
+        }
+      ],
+      "english": [
+        "snort",
+        "spit"
+      ],
+      "arabic_translation": "يبصق",
+      "arabic_script": "يبصق",
+      "ipa": "/ˈfiʃ/",
+      "simple_roman": "fish",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "mūš fiš-re. = The cat spits."
+    },
+    {
+      "headword": "fit",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fit"
+        }
+      ],
+      "english": [
+        "kick"
+      ],
+      "arabic_translation": "يركل",
+      "arabic_script": "يركل",
+      "ipa": "/ˈfit/",
+      "simple_roman": "fit",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fitti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fitti"
+        }
+      ],
+      "english": [
+        "new-baked bread"
+      ],
+      "variant_forms": [
+        "fitti-kūlum"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "fitt",
+          "meaning": "crumble"
+        }
+      ],
+      "arabic_translation": "خبز",
+      "arabic_script": "خبز",
+      "ipa": "/ˈfit.ti/",
+      "simple_roman": "fitti",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "fog",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "ON",
+          "form": "fog"
+        }
+      ],
+      "english": [
+        "lift up"
+      ],
+      "arabic_translation": "يرفع",
+      "arabic_script": "يرفع",
+      "ipa": "/ˈfoɡ/",
+      "simple_roman": "fog",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "fōg",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fōg"
+        },
+        {
+          "dialect": "KD",
+          "form": "bog"
+        }
+      ],
+      "english": [
+        "gush out",
+        "be dispersed",
+        "fall",
+        "tumble down in ruins"
+      ],
+      "variant_forms": [
+        "fog-kir v.t. pull down"
+      ],
+      "arabic_translation": "يندفع",
+      "arabic_script": "يندفع",
+      "ipa": "/ˈfoːɡ/",
+      "simple_roman": "foog",
+      "categories": [
+        "action",
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fōgor",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fōgor"
+        }
+      ],
+      "english": [
+        "limp",
+        "be lame",
+        "lame"
+      ],
+      "arabic_translation": "أعرج",
+      "arabic_script": "أعرج",
+      "ipa": "/ˈfoː.ɡor/",
+      "simple_roman": "foogor",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fōi",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "fōi"
+        },
+        {
+          "dialect": "K",
+          "form": "fuya"
+        },
+        {
+          "dialect": "M",
+          "form": "fōn"
+        }
+      ],
+      "english": [
+        "bald",
+        "devoid of a thing"
+      ],
+      "variant_forms": [
+        "nēl-fuya toothless"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "fōi",
+          "meaning": "peel (Kunama)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "paiy-os",
+          "meaning": "bald (Suk)"
+        }
+      ],
+      "arabic_translation": "أصلع",
+      "arabic_script": "أصلع",
+      "ipa": "/ˈfoː.i/",
+      "simple_roman": "fooi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "foja",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "foja"
+        }
+      ],
+      "english": [
+        "young bird",
+        "sparrow"
+      ],
+      "arabic_translation": "عصفور",
+      "arabic_script": "عصفور",
+      "ipa": "/ˈfo.dʒa/",
+      "simple_roman": "foja",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fōk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fōk"
+        },
+        {
+          "dialect": "KD",
+          "form": "bōk"
+        }
+      ],
+      "english": [
+        "miscarry"
+      ],
+      "arabic_translation": "أجهضت",
+      "arabic_script": "جهض",
+      "ipa": "/ˈfoːk/",
+      "simple_roman": "fook",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fokk",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fokk"
+        },
+        {
+          "dialect": "D",
+          "form": "bokk"
+        }
+      ],
+      "english": [
+        "take down",
+        "unload"
+      ],
+      "arabic_translation": "أنزل",
+      "arabic_script": "أنزل",
+      "ipa": "/ˈfok/",
+      "simple_roman": "fokk",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fōkki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fōkki"
+        },
+        {
+          "dialect": "KD",
+          "form": "bokki"
+        }
+      ],
+      "english": [
+        "thigh",
+        "hip"
+      ],
+      "arabic_translation": "فخذ",
+      "arabic_script": "فخذ / ورك",
+      "ipa": "/ˈfoːk.ki/",
+      "simple_roman": "fookki",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fońóssi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fońóssi"
+        },
+        {
+          "dialect": "D",
+          "form": "bońóssi"
+        }
+      ],
+      "english": [
+        "blossoms"
+      ],
+      "arabic_translation": "أزهار",
+      "arabic_script": "أزهار",
+      "ipa": "/foˈɲos.si/",
+      "simple_roman": "fonyossi",
+      "categories": [
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fōń",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fōń"
+        }
+      ],
+      "english": [
+        "bald"
+      ],
+      "arabic_translation": "أصلع",
+      "arabic_script": "أصلع",
+      "ipa": "/ˈfoːɲ/",
+      "simple_roman": "foony",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "forn-do",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "forn-do"
+        }
+      ],
+      "english": [
+        "brains",
+        "marrow"
+      ],
+      "arabic_translation": "مخ",
+      "arabic_script": "مخ / نخاع",
+      "ipa": "/ˈforn.do/",
+      "simple_roman": "forndo",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "forōn",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "forōn"
+        }
+      ],
+      "english": [
+        "ankle"
+      ],
+      "arabic_translation": "كاحل",
+      "arabic_script": "كاحل",
+      "ipa": "/foˈroːn/",
+      "simple_roman": "foroon",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fōt",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fōt"
+        },
+        {
+          "dialect": "KD",
+          "form": "bōtt"
+        }
+      ],
+      "english": [
+        "be skinned",
+        "flayed"
+      ],
+      "variant_forms": [
+        "fott-ād skinned",
+        "fott-ir v.t. flay"
+      ],
+      "arabic_translation": "سلخ",
+      "arabic_script": "سلخ",
+      "ipa": "/ˈfoːt/",
+      "simple_roman": "foot",
+      "categories": [
+        "body",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ōi anni fōta-fīn. = My leg is skinned."
+    },
+    {
+      "headword": "fūd",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "DM",
+          "form": "fūd"
+        }
+      ],
+      "english": [
+        "navel"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "fod",
+          "meaning": "hole (Somali)"
+        }
+      ],
+      "arabic_translation": "سرة",
+      "arabic_script": "سرة",
+      "ipa": "/ˈfuːd/",
+      "simple_roman": "fuud",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "fūd-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "fūd-ē"
+        }
+      ],
+      "english": [
+        "dung",
+        "dirt"
+      ],
+      "variant_forms": [
+        "fūdē-n bābo dung-beetle"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "fandiyya",
+          "meaning": "dung (Amharic)"
+        },
+        {
+          "language": "Hamitic",
+          "form": "findo",
+          "meaning": "dung (Beja)"
+        }
+      ],
+      "arabic_translation": "روث",
+      "arabic_script": "روث",
+      "ipa": "/ˈfuː.deː/",
+      "simple_roman": "fuudee",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from 'firr' to 'fūd-ē' on page 53. Note the frequent alternation between Mahas (f-) and Kenzi/Dongola (b-) initial consonants in this section (e.g., fōg/bog, fōk/bōk, fokk/bokk)."
+}

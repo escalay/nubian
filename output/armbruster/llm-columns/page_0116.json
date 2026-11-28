@@ -1,0 +1,828 @@
+{
+  "page_number": 116,
+  "total_entries": 35,
+  "entries": [
+    {
+      "headword": "hāmɛdnártı˘",
+      "headword_simple": "hamɛdnartı",
+      "english": [
+        "Argo Island",
+        "right bank",
+        "Ḥāmıd's Island"
+      ],
+      "object_form": "-tıg˘",
+      "verb_forms": {
+        "present": "hāmɛdnártı˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "hāmɛdnártı˘maltanóskó˘",
+          "english": "Ḥāmıd's Island has become part of the east bank."
+        }
+      ],
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hamí˘s",
+      "headword_simple": "hamis",
+      "pos": "n.",
+      "english": [
+        "Thursday"
+      ],
+      "verb_forms": {
+        "present": "(xa-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ásal˘xamísun˘ (-ísū˘, -ísū˘ § 939)",
+          "english": "tomorrow is Thursday."
+        }
+      ],
+      "arabic_translation": "الخميس",
+      "arabic_script": "الْخَمِيس",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hamísn-d(ı)˘",
+      "headword_simple": "hamisn-d(ı)",
+      "pos": "adj.",
+      "english": [
+        "appertaining to Thursday",
+        "Thursday's"
+      ],
+      "verb_forms": {
+        "present": "(xa-)"
+      },
+      "categories": [
+        "adjective"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hammám˘",
+      "headword_simple": "hammam",
+      "pos": "n.",
+      "english": [
+        "bath"
+      ],
+      "object_form": "-ámg(ı)˘, -gi˘",
+      "plural_form": "-ámı˘",
+      "arabic_translation": "حمام",
+      "arabic_script": "حَمَّام",
+      "categories": [
+        "household"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hammúr˘",
+      "headword_simple": "hammur",
+      "pos": "n.",
+      "english": [
+        "Hamur",
+        "an island about 3 miles above Old Dóngola"
+      ],
+      "object_form": "-úrk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "hammúrnárt(ı)˘",
+          "english": "the island of Hamur"
+        },
+        {
+          "nubian": "hammūnnárt(ı)˘",
+          "english": "the island of Hamur"
+        }
+      ],
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hamsín˘",
+      "headword_simple": "hamsin",
+      "pos": "card. num.",
+      "english": [
+        "fifty"
+      ],
+      "verb_forms": {
+        "present": "(xa-)"
+      },
+      "arabic_translation": "خمسين",
+      "arabic_script": "خَمْسِين",
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hamsín-d(ı)˘",
+      "headword_simple": "hamsin-d(ı)",
+      "pos": "adj.",
+      "english": [
+        "appertaining to 50",
+        "of 50",
+        "50's"
+      ],
+      "verb_forms": {
+        "present": "(xa-)"
+      },
+      "categories": [
+        "adjective",
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hamsín-ínt(ı)˘",
+      "headword_simple": "hamsin-int(ı)",
+      "pos": "ord. num.",
+      "english": [
+        "fiftieth"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hamsíŋ-kırı˘",
+      "headword_simple": "hamsiŋ-kırı",
+      "pos": "num. adj.",
+      "english": [
+        "about fifty"
+      ],
+      "categories": [
+        "numbers"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hánag˘",
+      "headword_simple": "hanag",
+      "pos": "n.",
+      "english": [
+        "palate",
+        "lower jaw"
+      ],
+      "object_form": "hanágk(ı)˘, -ákk(ı)˘, -ki˘",
+      "plural_form": "hánagı˘",
+      "etymology": "[< حَنَك id.]",
+      "categories": [
+        "anatomy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hánag˘, -ak˘",
+      "headword_simple": "hanag, ak",
+      "pos": "n.",
+      "english": [
+        "Hannek",
+        "a village on the left bank of the Nile about 7 miles below Kérma, just in Máḥas"
+      ],
+      "object_form": "hanákk(ı)˘, -ki˘",
+      "usage_examples": [
+        {
+          "nubian": "hánagır˘",
+          "english": "at (to) Hannek"
+        },
+        {
+          "nubian": "hánagır˘",
+          "english": "(s)he (it) is (they are) at Hannek"
+        }
+      ],
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hándag˘",
+      "headword_simple": "handag",
+      "pos": "n.",
+      "english": [
+        "El-Xándaq",
+        "a small town (and district) on the left bank of the Nile, forty-four miles south of El-Ordi"
+      ],
+      "object_form": "handágk(ı)˘, -ákk(ı)˘, -ki˘",
+      "etymology": "[Called by the Arabs الْخَنْدَق the trench, moat, of which I see no traces at Hándag; possibly Κανδάκη (Strabo, Bk. xvii, chap. 1, § 54, Acts viii. 27) = handákki˘; see Budge in Cook's Handbook for Egypt and the Sudan (1906), p. 737].",
+      "arabic_translation": "الخندق",
+      "arabic_script": "الْخَنْدَق",
+      "categories": [
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 116
+    },
+    {
+      "headword": "hándagır˘",
+      "headword_simple": "handagir",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§1532",
+        "§6007"
+      ],
+      "english": [
+        "at (to) El-Xándaq",
+        "(s)he (it) is (they are) at El-Xándaq"
+      ],
+      "categories": [
+        "place names",
+        "position"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "hándag-an-",
+      "headword_simple": "handag-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910β"
+      ],
+      "english": [
+        "go to El-Xándaq"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hándagaŋkoran˘",
+          "english": "they went (have gone) to El-Xándaq."
+        },
+        {
+          "nubian": "bıhándagandan˘",
+          "english": "they will go to El-Xándaq."
+        },
+        {
+          "nubian": "handaganóskorandé?",
+          "english": "have they gone to El-Xándaq?"
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "hándagam-bū-",
+      "headword_simple": "handagam-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3950β"
+      ],
+      "english": [
+        "be in a state of motion towards El-Xándaq",
+        "be on one's way to El-Xándaq"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "bıhándagambūran˘",
+          "english": "they will be on their way to El-Xándaq."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "handaganed-á̰g-",
+      "headword_simple": "handaganed-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966β"
+      ],
+      "english": [
+        "be in the situation of having gone to El-Xándaq"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "handaganedágran˘",
+          "english": "they have gone to El-Xándaq."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "handagan-nog(ı)r-eg-á̰g-",
+      "headword_simple": "handagan-nogreg-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3980"
+      ],
+      "english": [
+        "be about to go off to El-Xándaq"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "handagannogedól-.",
+          "english": "(see cross-reference)"
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "handagan-nog-ε-dól-",
+      "headword_simple": "handagan-nog-e-dol-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§1178",
+        "§3979",
+        "§3981"
+      ],
+      "english": [
+        "be about to go off to El-Xándaq"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "handagannogrεdóllan˘",
+          "english": "they are just going to go off to El-Xándaq."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "handagan-nog-ε-mā́-",
+      "headword_simple": "handagan-nog-e-maa-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3982",
+        "§3983"
+      ],
+      "english": [
+        "become unable to go off to El-Xándaq"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "handagannogεmā́goran˘",
+          "english": "they couldn't (have become unable to) go off to El-Xándaq."
+        }
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "hannā́g˘",
+      "headword_simple": "hannag",
+      "pos": "n.",
+      "english": [
+        "Khanag (on map), a village on the left bank of the Nile about 2 miles above El-Ordi"
+      ],
+      "object_form": "-ā́gk(ı)˘, -ā́kk(ı)˘, -kī˘",
+      "categories": [
+        "place names"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "hánu˘",
+      "headword_simple": "hanu",
+      "pos": "n.",
+      "english": [
+        "ass",
+        "donkey"
+      ],
+      "object_form": "hánug˘",
+      "plural_form": "hánuı˘, -nwı˘",
+      "verb_forms": {
+        "present": "hóng(ı)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "aî˘tén˘dógor˘hánun˘nalkómunun˘",
+          "english": "I never saw (have never seen) a greater donkey than him."
+        }
+      ],
+      "etymology": "[< hán- onom. (cp. hóng(ı) bray حَنَّ (of camel) whinny LA, s.v., SNR, x, p. 212, 40)+-u §2337; RSN, §129]",
+      "arabic_translation": "حمار",
+      "arabic_script": "حَنَّ",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "hanún-d(ı)˘",
+      "headword_simple": "hanun-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to the (an) ass",
+        "asinine"
+      ],
+      "categories": [
+        "animals",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "hánu-kırı˘",
+      "headword_simple": "hanu-kiri",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2539-40"
+      ],
+      "english": [
+        "like an ass",
+        "resembling an ass"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hánukırı́nčín˘",
+          "english": "they are like asses."
+        }
+      ],
+      "categories": [
+        "comparisons",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "hánu-kōl˘",
+      "headword_simple": "hanu-kol",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2576"
+      ],
+      "english": [
+        "possessing a donkey or donkeys"
+      ],
+      "object_form": "hanukōlg(ı)˘, -gı˘",
+      "usage_examples": [
+        {
+          "nubian": "ógıǧ˘hánukōl-lēn˘nálkori˘",
+          "english": "I saw a man with a donkey."
+        }
+      ],
+      "categories": [
+        "possession",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "hánuı-kōl˘",
+      "headword_simple": "hanui-kol",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2577"
+      ],
+      "english": [
+        "possessing donkeys"
+      ],
+      "categories": [
+        "possession",
+        "adjectives"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 116
+    },
+    {
+      "headword": "hanun-tő d˘",
+      "headword_simple": "hanun-tod",
+      "pos": "n.",
+      "english": [
+        "ass’s colt",
+        "foal"
+      ],
+      "plural_form": "hánuntonı˘",
+      "verb_forms": {
+        "present": "-tődn v.˘, -tőnn v.c.˘, -tőn c.˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "hanuntődun˘",
+          "english": "it’s an (the) ass’s colt (foal)."
+        }
+      ],
+      "categories": [
+        "Animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 116
+    },
+    {
+      "headword": "hánu-tod˘",
+      "headword_simple": "hanu-tod",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2369"
+      ],
+      "english": [
+        "poor donkey",
+        "indifferent donkey"
+      ],
+      "plural_form": "hánutonı˘",
+      "usage_examples": [
+        {
+          "nubian": "hánutodun˘",
+          "english": "it’s a (poor) donkey."
+        },
+        {
+          "nubian": "hánutokk˘étta˘",
+          "english": "bring the donkey."
+        }
+      ],
+      "categories": [
+        "Animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 116
+    },
+    {
+      "headword": "*hárab-",
+      "headword_simple": "harab",
+      "pos": "v.t.",
+      "english": [
+        "ruin"
+      ],
+      "verb_forms": {
+        "present": "hárab-"
+      },
+      "etymology": "[< خَرَّبَ]",
+      "categories": [
+        "Actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 116
+    },
+    {
+      "headword": "hárab-katti-",
+      "headword_simple": "harab-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§§4093, 4101"
+      ],
+      "english": [
+        "be ruined",
+        "be destroyed",
+        "be spoilt"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "harbé˘katti-",
+          "english": "be ruined, be destroyed, be spoilt"
+        }
+      ],
+      "categories": [
+        "States"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 116
+    },
+    {
+      "headword": "hárag˘",
+      "headword_simple": "harag",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1357"
+      ],
+      "english": [
+        "sound of moving object(s)",
+        "noise made by movement",
+        "motion",
+        "stirring"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "hárag˘nalkáttımunun, ulúkkeg˘gíğırkattın˘",
+          "english": "hárag cannot be seen, it is perceived by the ear."
+        },
+        {
+          "nubian": "tén˘hárag˘dúlun˘",
+          "english": "the noise (s)he (it) makes (in moving) is great."
+        },
+        {
+          "nubian": "túruñ˘hárag˘dúlun˘",
+          "english": "the wind makes a great noise."
+        },
+        {
+          "nubian": "gátırn˘hárag˘v.˘",
+          "english": "the sound of the train."
+        },
+        {
+          "nubian": "gátırn˘harákk(ı)˘",
+          "english": "the sound (obj.) of the train."
+        },
+        {
+          "nubian": "gátırn˘harákkı˘gığírran˘",
+          "english": "they hear the sound of the train."
+        },
+        {
+          "nubian": "turumbíl˘nokkáttın, harákk˘aúmunun˘",
+          "english": "the car goes well and makes no noise."
+        },
+        {
+          "nubian": "harákkı˘kőmunan˘",
+          "english": "they make (lit. have) no noise (in moving)."
+        }
+      ],
+      "etymology": "(= háraka˘) [< Ar. حَرَّك]",
+      "categories": [
+        "Sensory",
+        "Motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 116
+    },
+    {
+      "headword": "haráğ˘",
+      "headword_simple": "harağ",
+      "pos": "n.",
+      "english": [
+        "tax"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "árın˘haráğ˘",
+          "english": "land-tax."
+        }
+      ],
+      "etymology": "[< Ar. خَرَاج id.]",
+      "categories": [
+        "Finance"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 116
+    },
+    {
+      "headword": "haráñ-d(ı)˘",
+      "headword_simple": "harañ-d(i)",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "appertaining to a (the) tax"
+      ],
+      "categories": [
+        "Finance"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 116
+    },
+    {
+      "headword": "háraka˘",
+      "headword_simple": "haraka",
+      "pos": "n.",
+      "english": [
+        "sound of moving object(s)",
+        "noise made by movement",
+        "motion",
+        "stirring",
+        "sound or noise of motion"
+      ],
+      "etymology": "[= hárag˘] [< Ar. حَرَكة]",
+      "categories": [
+        "Sensory",
+        "Motion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 116
+    },
+    {
+      "headword": "háram˘",
+      "headword_simple": "haram",
+      "pos": "n.",
+      "english": [
+        "pyramid"
+      ],
+      "etymology": "[< Ar. هَرَم id.]",
+      "categories": [
+        "Architecture",
+        "History"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 116
+    },
+    {
+      "headword": "harbán˘",
+      "headword_simple": "harban",
+      "pos": "adj.",
+      "english": [
+        "ruined",
+        "destroyed",
+        "spoilt"
+      ],
+      "etymology": "[< Ar. خَرْبَان id.]",
+      "categories": [
+        "States"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 116
+    }
+  ]
+}

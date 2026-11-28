@@ -1,0 +1,851 @@
+{
+  "page_number": 45,
+  "total_entries": 40,
+  "entries": [
+    {
+      "headword": "bāğíd",
+      "headword_simple": "bağid",
+      "pos": "n.",
+      "english": [
+        "writing",
+        "inscription"
+      ],
+      "verb_forms": {
+        "present": "-ğĭd˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "kúlu˘bāğíttĭ˘kṓmunun",
+          "english": "the stone has (stones have) no inscription(s)."
+        }
+      ],
+      "categories": [
+        "communication",
+        "academic"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "báčč(ĭ)˘",
+      "headword_simple": "báčči",
+      "pos": "n.",
+      "english": [
+        "the action of writing"
+      ],
+      "verb_forms": {
+        "present": "báčč(ĭ)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ĭnnówwĭm˘mektébĭr˘báččĭ˘dígr˘egó",
+          "english": "today in the office there was (has been) much writing (done)."
+        },
+        {
+          "nubian": "báččĭr˘tégĭn",
+          "english": "he is sitting and (lit. at) writing (he is busy writing)."
+        }
+      ],
+      "categories": [
+        "communication"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "báğ-an",
+      "headword_simple": "bağ-an",
+      "pos": "v.t.",
+      "english": [
+        "tell to write",
+        "let write"
+      ],
+      "verb_forms": {
+        "present": "báğ-an"
+      },
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "báğ-bū-",
+      "headword_simple": "bağ-bu",
+      "pos": "v.i. stat.",
+      "english": [
+        "be in a written or inscribed state",
+        "be in writing",
+        "be written on"
+      ],
+      "verb_forms": {
+        "present": "báğğŭ-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "wāîkĭn˘kúlunčĭ˘báğğŭlĭ˘dā́ran",
+          "english": "there are ancient stones with inscriptions."
+        }
+      ],
+      "categories": [
+        "academic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "bāğ(ĭ)r-eg-ā́ğ-",
+      "headword_simple": "bağreg-ağ",
+      "pos": "v.t.",
+      "english": [
+        "be about to write"
+      ],
+      "verb_forms": {
+        "present": "bāğ(ĭ)r-eg-ā́ğ-"
+      },
+      "categories": [
+        "academic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "bāğ-ε-dól-",
+      "headword_simple": "bağ-e-dol",
+      "pos": "v.t.",
+      "english": [
+        "be about to write"
+      ],
+      "verb_forms": {
+        "present": "bāğ-ε-dól- (-ğ°dól-)"
+      },
+      "categories": [
+        "academic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "bāğ(ĭ)r-ε-ğū́-bū-",
+      "headword_simple": "bağre-ğu-bu",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on one's way (coming) to write"
+      ],
+      "verb_forms": {
+        "present": "bāğ(ĭ)r-ε-ğū́-bū-"
+      },
+      "categories": [
+        "academic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "bāğ-ε-mā́-",
+      "headword_simple": "bağ-e-ma",
+      "pos": "v.t.",
+      "english": [
+        "become unable to write"
+      ],
+      "verb_forms": {
+        "present": "bāğ-ε-mā́-"
+      },
+      "categories": [
+        "academic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "bāğ(ĭ)r-ε-nóg-",
+      "headword_simple": "bağre-nog",
+      "pos": "v.t.",
+      "english": [
+        "go to write"
+      ],
+      "verb_forms": {
+        "present": "bāğ(ĭ)r-ε-nóg-"
+      },
+      "categories": [
+        "academic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "bāğ(ĭ)r-ε-nóg-bū-",
+      "headword_simple": "bağre-nog-bu",
+      "pos": "v.t. stat.",
+      "english": [
+        "be on one's way (going) to write"
+      ],
+      "verb_forms": {
+        "present": "bāğ(ĭ)r-ε-nóg-bū- (-nóggŭ-)"
+      },
+      "categories": [
+        "academic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "bāğ(ĭ)r-ε-tā-",
+      "headword_simple": "bağre-ta",
+      "pos": "v.t.",
+      "english": [
+        "come to write"
+      ],
+      "verb_forms": {
+        "present": "bāğ(ĭ)r-ε-tā-"
+      },
+      "categories": [
+        "academic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "bāğe d-ā́ğ-",
+      "headword_simple": "bağe d-ağ",
+      "pos": "v.t.",
+      "english": [
+        "be in the situation of having written"
+      ],
+      "verb_forms": {
+        "present": "bāğe d-ā́ğ-"
+      },
+      "categories": [
+        "academic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "báğ-kattĭ-",
+      "headword_simple": "bağ-katti",
+      "pos": "v.p.",
+      "english": [
+        "be written"
+      ],
+      "verb_forms": {
+        "present": "báğ-kattĭ- (báčk-, -ğk-, -čk-)"
+      },
+      "categories": [
+        "academic"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "báğ",
+      "headword_simple": "bağ",
+      "pos": "v.t.",
+      "english": [
+        "divorce"
+      ],
+      "verb_forms": {
+        "present": "āî˘báğ(ĭ)rĭ"
+      },
+      "categories": [
+        "legal",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "báğar˘",
+      "headword_simple": "bağar",
+      "pos": "n.",
+      "english": [
+        "divorcing"
+      ],
+      "verb_forms": {
+        "present": "-ğår˘"
+      },
+      "categories": [
+        "legal",
+        "social"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "báğ-kattĭ-",
+      "headword_simple": "bağ-katti",
+      "pos": "v.p.",
+      "english": [
+        "be divorced"
+      ],
+      "verb_forms": {
+        "present": "báğ-kattĭ- (báčk-, -ğk-, -čk-)"
+      },
+      "categories": [
+        "legal",
+        "social"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 45
+    },
+    {
+      "headword": "bâi-",
+      "headword_simple": "bai-",
+      "pos": "verbal particle",
+      "grammar_refs": [
+        "§2967",
+        "§2604",
+        "§2974"
+      ],
+      "english": [
+        "I shall"
+      ],
+      "categories": [
+        "grammar",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "bái, báj, bâi",
+      "headword_simple": "bai, baj",
+      "pos": "v.i.",
+      "english": [
+        "be distant",
+        "be far (away)",
+        "remain distant",
+        "keep away",
+        "be averse"
+      ],
+      "verb_forms": {
+        "present": "âi˘bâiri- (˘báj(i)ri-), er˘bájin- (-ji-, -jí- )unct-mark: ˘báj(i)ri-), er˘bájinː (-jiː, -jíː); perf. âi˘bâikoriː (N. ˘bâího-). imperat. bâi!, pl. bâiwε! (bâiwέ!). índotńm˘bâiː keep away from here (from this, from there, from that, s.v. ínː). sáb˘έssirtŁm˘bájinː the (a) cat keeps away from (the) water. έn˘safárrotŁm˘bájinː the (a) woman is averse from travelling."
+      },
+      "arabic_translation": "بعيد",
+      "categories": [
+        "distance"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "bájεl",
+      "headword_simple": "bajel",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§2523a"
+      ],
+      "english": [
+        "distant"
+      ],
+      "object_form": "bájεlg(i)˘",
+      "usage_examples": [
+        {
+          "nubian": "tín˘ká˘án˘kártōm˘bájεlun˘",
+          "english": "their house is far from my (our) house."
+        }
+      ],
+      "categories": [
+        "adjectives"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "báj-an-",
+      "headword_simple": "baj-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to be distant",
+        "let be distant"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "bájiŋ-ir",
+      "headword_simple": "bajing-ir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§1799",
+        "§3688"
+      ],
+      "english": [
+        "cause to be distant",
+        "allow to be distant",
+        "render distant",
+        "keep away"
+      ],
+      "verb_forms": {
+        "present": "âi˘bájiŋgiddi˘"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "bái, báj, bâi",
+      "headword_simple": "bai, baj",
+      "pos": "v.t.",
+      "english": [
+        "procure on hire"
+      ],
+      "verb_forms": {
+        "present": "âi˘bâiri- (báj(i)ri-), er˘bájin- (-ji-, -jí- )unct-mark: (báj(i)riː), er˘bájinː (-jiː, -jíː); perf. âi˘bâikoriː (N. ˘bâího-). imperat. bâi!"
+      },
+      "arabic_translation": "يستأجر",
+      "categories": [
+        "economics",
+        "renting"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "báj-an",
+      "headword_simple": "baj-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890ff."
+      ],
+      "english": [
+        "tell to procure on hire",
+        "let procure on hire"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "bâi-bŭ-",
+      "headword_simple": "bai-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§3931β"
+      ],
+      "english": [
+        "be in a hired state or condition"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "bâi-dε̌n",
+      "headword_simple": "bai-den",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3996-7"
+      ],
+      "english": [
+        "grant on hire",
+        "let (to the speaker)"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "bájεd-ág-",
+      "headword_simple": "bajed-ag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§3877"
+      ],
+      "english": [
+        "be in a position of having procured on hire",
+        "hold on hire",
+        "be the tenant of"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ín˘káb˘bájεdágran˘",
+          "english": "they are the tenants of this house."
+        },
+        {
+          "nubian": "ín˘hánub˘bájεdágri˘",
+          "english": "I have (taken) this donkey on hire."
+        }
+      ],
+      "categories": [
+        "economics",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "bâi-kattı-",
+      "headword_simple": "bai-katti",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§4093"
+      ],
+      "english": [
+        "be procured on hire"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "bâı-tır",
+      "headword_simple": "bai-tir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3998-9"
+      ],
+      "english": [
+        "grant on hire",
+        "let (to other than the speaker)"
+      ],
+      "verb_forms": {
+        "participle": "bâitırıl"
+      },
+      "usage_examples": [
+        {
+          "nubian": "káb˘bájil˘úḡred˘defέn, bâitırıl˘ıstelemέν-",
+          "english": "the tenant of the house pays the rent, the landlord receives it."
+        }
+      ],
+      "categories": [
+        "economics",
+        "verbs"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "bákır",
+      "headword_simple": "bakir",
+      "pos": "n.",
+      "english": [
+        "El-Bakri (on map), name of a village on the left bank of the Nile about 19 miles above Hāndag"
+      ],
+      "object_form": "bakírk(i)˘, -ki˘",
+      "etymology": "[بَكْر §1359]",
+      "arabic_translation": "البكري",
+      "arabic_script": "بَكْر",
+      "categories": [
+        "geography",
+        "places"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 45
+    },
+    {
+      "headword": "bakírro˘",
+      "headword_simple": "bakirro",
+      "pos": "adv.",
+      "grammar_refs": [
+        "s.v. -r˘"
+      ],
+      "english": [
+        "at El-Bakri",
+        "to El-Bakri"
+      ],
+      "categories": [
+        "location",
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 45
+    },
+    {
+      "headword": "bakírron˘",
+      "headword_simple": "bakirron",
+      "pos": "stat.",
+      "grammar_refs": [
+        "§6007"
+      ],
+      "english": [
+        "he is at El-Bakri",
+        "she is at El-Bakri",
+        "it is at El-Bakri",
+        "they are at El-Bakri"
+      ],
+      "categories": [
+        "location"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 45
+    },
+    {
+      "headword": "bakırnárt(ı)˘",
+      "headword_simple": "bakirnarti",
+      "pos": "n.",
+      "english": [
+        "small island north of El-Bakri"
+      ],
+      "object_form": "-tıg˘",
+      "etymology": "Bakr’s Island",
+      "categories": [
+        "geography",
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 45
+    },
+    {
+      "headword": "bál˘",
+      "headword_simple": "bal",
+      "pos": "n.",
+      "english": [
+        "attention",
+        "mind"
+      ],
+      "object_form": "bálg(ı)˘, -gi˘",
+      "usage_examples": [
+        {
+          "nubian": "ém˘bálgı˘dáran˘",
+          "english": "pay attention (to him, her, it, them), take care"
+        },
+        {
+          "nubian": "kár˘ém˘bálgı˘dáran˘",
+          "english": "take care of the house."
+        }
+      ],
+      "etymology": "[< بال id.]",
+      "arabic_translation": "بال",
+      "arabic_script": "بال",
+      "categories": [
+        "abstract"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 45
+    },
+    {
+      "headword": "bál-ko",
+      "headword_simple": "balko",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§4122",
+        "§3533"
+      ],
+      "english": [
+        "pay attention",
+        "attend",
+        "take care",
+        "mind",
+        "heed",
+        "notice"
+      ],
+      "verb_forms": {
+        "present": "āı˘bālkori˘, εr˘bālkon˘ (-kō˘, -kó˘); N. -óko-, -óho-, -oko-, -oho-Z0-oho-).Z0-oho-); N. -óko-, -óho-, -oko-, -oho-).oho-).ho-).o-).o-).o-).ho-).oho-).o-).o-).o-).ho-).o-).o-).o-).oho-).-(óko-, -óho-, -oko-, -oho-).oho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-).o-).o-).o-).o-).ho-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).o-).oho-).ho-).o-).o-).o-).ho-).o-).o-).o-).oho-).o-).o-), perf: āı˘bālkógori˘ (˘˘˘˘; N. -óko-, -óho-, -oko-, -oho-), imperat: bálko!, pl. bálkowεl (˘˘˘)"
+      },
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 45
+    },
+    {
+      "headword": "bálkor-an",
+      "headword_simple": "balkoran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§3890, 3899"
+      ],
+      "english": [
+        "tell to pay attention",
+        "let pay attention"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ká˘súdun, álıb˘bálkoran˘",
+          "english": "the house is empty; tell εáli to take care of it."
+        }
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 45
+    },
+    {
+      "headword": "bámbar˘",
+      "headword_simple": "bambar",
+      "pos": "n.",
+      "english": [
+        "stool"
+      ],
+      "object_form": "bambark(ı)˘, -ki˘",
+      "plural_form": "bámbarı˘",
+      "etymology": "[< Sudan Ar. بمبر id. منبر < HESA, s.v. stool]",
+      "arabic_translation": "بمبر",
+      "arabic_script": "بمبر",
+      "categories": [
+        "furniture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 45
+    },
+    {
+      "headword": "bán˘",
+      "headword_simple": "ban",
+      "pos": "v.",
+      "grammar_refs": [
+        "s.v. bū˘"
+      ],
+      "english": [
+        "let him lie",
+        "let her lie",
+        "let it lie"
+      ],
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 45
+    },
+    {
+      "headword": "bán",
+      "headword_simple": "ban",
+      "pos": "v.i.",
+      "english": [
+        "dance"
+      ],
+      "verb_forms": {
+        "present": "āı˘bāndi˘, εr˘bānın˘ (˘bāní˘, bání˘ §939); perf. āı˘bāŋkori˘."
+      },
+      "etymology": "[WS, p. 108, 5]",
+      "categories": [
+        "verb",
+        "culture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 45
+    },
+    {
+      "headword": "bāníd˘",
+      "headword_simple": "banid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "dancing"
+      ],
+      "categories": [
+        "abstract",
+        "culture"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 45
+    },
+    {
+      "headword": "bánt(ı)˘",
+      "headword_simple": "banti",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2325α"
+      ],
+      "english": [
+        "dance",
+        "dancing"
+      ],
+      "object_form": "-tıg˘",
+      "categories": [
+        "culture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 45
+    }
+  ]
+}

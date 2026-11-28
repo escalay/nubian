@@ -1,0 +1,1001 @@
+{
+  "page_number": 158,
+  "total_entries": 42,
+  "entries": [
+    {
+      "headword": "mensúr˘ (mån-, man-)",
+      "headword_simple": "mensur",
+      "pos": "adj., n.",
+      "english": [
+        "victorious",
+        "winning",
+        "victor",
+        "winner"
+      ],
+      "object_form": "-úrk(i)˘, -ki˘",
+      "plural_form": "-úri˘",
+      "verb_forms": {
+        "present": "mensúr˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "er˘én˘gadíjer˘mensúrré?",
+          "english": "are you the winner in your lawsuit?"
+        }
+      ],
+      "arabic_translation": "منصور",
+      "arabic_script": "منصور",
+      "ipa": "/menˈsuːr/",
+      "categories": [
+        "sociopolitical",
+        "personal trait"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 158
+    },
+    {
+      "headword": "mensūrkútt(i)˘, -ti˘",
+      "headword_simple": "mensurkutti",
+      "pos": "n.",
+      "english": [
+        "Mansurkotti (on map), a village on the left bank of the Nile, about 28 miles above Ed-Débbah",
+        "Mansur Knoll"
+      ],
+      "object_form": "-tig˘",
+      "verb_forms": {},
+      "usage_examples": [],
+      "categories": [
+        "geography",
+        "toponym"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 158
+    },
+    {
+      "headword": "mér",
+      "headword_simple": "mer",
+      "pos": "v.t., v.i.",
+      "grammar_refs": [
+        "§2782",
+        "§672"
+      ],
+      "english": [
+        "cut",
+        "cut off",
+        "cut out",
+        "cut up",
+        "cut down",
+        "circumcise",
+        "cross",
+        "go across",
+        "traverse (river, desert)",
+        "get cut",
+        "tear",
+        "get torn",
+        "break",
+        "get broken",
+        "snap",
+        "slit"
+      ],
+      "verb_forms": {
+        "present": "ind. pres. ai˘mérri˘, er˘mérin˘ (˘méri˘, ˘méri˘)\"; \"pl.-obj. mérir.\", \"ind. pres. ai˘meríddi˘, er˘méririn˘.\") \", \"present\": \"ind. pres. ai˘mérri˘, er˘mérin˘ (˘méri˘, ˘méri˘)\", \"perfect\": \"perf. ai˘mérkori˘\", \"imperative\": \"mér!, pl. mérwe! (-wé!, mérre! (§672), -ré!)\", \"participle\": \"part. pres. méril (one) that cuts, etc., cutter, etc., cutting, etc.; past mérel˘ (one) that cut, etc., cutter, etc., cutting, etc."
+      },
+      "usage_examples": [
+        {
+          "nubian": "íngem˘mér˘",
+          "english": "(a) cut it (them) with this (that); (b) cut (some, off, out) here."
+        },
+        {
+          "nubian": "kādem˘meróskon˘",
+          "english": "(s)he has (you have) cut the cloth."
+        },
+        {
+          "nubian": "kāde˘meróskon˘",
+          "english": "the cloth has torn (slit)."
+        },
+        {
+          "nubian": "súlu˘merkúbkı˘mérkó",
+          "english": "the shoemaker (has) cut out the shoe(s)"
+        },
+        {
+          "nubian": "ğówwim˘meróskoran˘",
+          "english": "they have cut down the tree(s)"
+        },
+        {
+          "nubian": "tónim˘mérin˘",
+          "english": "he circumcises the boys."
+        },
+        {
+          "nubian": "úskar˘búrum˘mérin˘",
+          "english": "the midwife circumcises the (a) girl."
+        },
+        {
+          "nubian": "úskar˘búruim˘mérin˘",
+          "english": "the midwife circumcises the girls."
+        },
+        {
+          "nubian": "úrum˘mérkori˘",
+          "english": "I crossed the river (قطعت البحر)."
+        },
+        {
+          "nubian": "ágabam˘mérkori˘",
+          "english": "I crossed the desert."
+        },
+        {
+          "nubian": "ín˘íri˘kómbomunum˘bumérin˘",
+          "english": "this rope is not strong, it will break."
+        },
+        {
+          "nubian": "tómbıgõ, úl˘mérkõ",
+          "english": "it broke, the thread snapped (it has broken, the thread has snapped)."
+        }
+      ],
+      "etymology": "cp. ON. *мєρ in мєρ-кι (§571) scrap, small piece, GNT s.v.; §2782; RSN, §129",
+      "ipa": "/mɛr/",
+      "categories": [
+        "action",
+        "physical process"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 158
+    },
+    {
+      "headword": "mérar (-rár; §§2200ff.)",
+      "headword_simple": "merar",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2200ff.",
+        "§§2256ff."
+      ],
+      "english": [
+        "cutting",
+        "circumcision"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/mɛrar/",
+      "categories": [
+        "action",
+        "ceremony"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 158
+    },
+    {
+      "headword": "meríd",
+      "headword_simple": "merid",
+      "pos": "n.",
+      "grammar_refs": [
+        "§§2256ff."
+      ],
+      "english": [
+        "cutting",
+        "circumcision"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "ipa": "/merid/",
+      "categories": [
+        "action",
+        "ceremony"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 158
+    },
+    {
+      "headword": "mére˘",
+      "headword_simple": "mere",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2234e"
+      ],
+      "english": [
+        "pool (more or less circular)",
+        "standing water"
+      ],
+      "object_form": "méreg˘",
+      "plural_form": "merénč(i)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "kámli˘mérer tōn˘nígoran˘",
+          "english": "the camels drank (have drunk) at (lit. from) the pool."
+        }
+      ],
+      "etymology": "lit. cutting, what is cut, or. sc. in sand by current and eddies of falling river; -ε˘ of n. act. §2234e",
+      "ipa": "/mɛrɛ/",
+      "categories": [
+        "geography",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 158
+    },
+    {
+      "headword": "mermétt(i)˘",
+      "headword_simple": "mermetti",
+      "pos": "n.",
+      "grammar_refs": [
+        "§713"
+      ],
+      "english": [
+        "sorghum cut while still green"
+      ],
+      "verb_forms": {},
+      "usage_examples": [],
+      "etymology": "< *mermért(i)˘ (§713) cuttings",
+      "ipa": "/merˈmɛtti/",
+      "categories": [
+        "agriculture",
+        "plants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 158
+    },
+    {
+      "headword": "mér-an",
+      "headword_simple": "mer-an",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff."
+      ],
+      "english": [
+        "tell to cut",
+        "let cut"
+      ],
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "mér-bū-",
+      "headword_simple": "mer-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§ 3931 β"
+      ],
+      "english": [
+        "be in a cut state or condition"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "merr-εg-ág-",
+      "headword_simple": "merr-eg-ag-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§§ 4071 ff."
+      ],
+      "english": [
+        "be about to cut"
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "mer-ε-dól-",
+      "headword_simple": "mer-e-dol-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 4022",
+        "§ 4027"
+      ],
+      "english": [
+        "be about to cut"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "káde˘merεdólĭn",
+          "english": "the cloth is just going to tear"
+        }
+      ],
+      "categories": [
+        "aspect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "meridd-εg-ág-",
+      "headword_simple": "meridd-eg-ag-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4071 ff."
+      ],
+      "english": [
+        "be about to cut (more than one object)"
+      ],
+      "categories": [
+        "plurality"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "meridd-ε-dól-",
+      "headword_simple": "meridd-e-dol-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 1178",
+        "§ 4030"
+      ],
+      "english": [
+        "be about to cut (more than one object)"
+      ],
+      "categories": [
+        "plurality"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "merr-ε-ğú-bū-",
+      "headword_simple": "merr-e-gu-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 4069"
+      ],
+      "english": [
+        "be on one's way (coming) to cut"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "mer-ε-má-",
+      "headword_simple": "mer-e-ma-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 4036",
+        "§ 4041"
+      ],
+      "english": [
+        "become unable to cut"
+      ],
+      "categories": [
+        "inability"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "merr-ε-nóg-",
+      "headword_simple": "merr-e-nog-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4048 ff."
+      ],
+      "english": [
+        "go to cut"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "merr-ε-nóg-bū-",
+      "headword_simple": "merr-e-nog-bu-",
+      "pos": "v.t. stat.",
+      "grammar_refs": [
+        "§ 546",
+        "§ 4058"
+      ],
+      "english": [
+        "be on one's way (going) to cut"
+      ],
+      "categories": [
+        "movement",
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "merr-ε-tá-",
+      "headword_simple": "merr-e-ta-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4060 ff."
+      ],
+      "english": [
+        "come to cut"
+      ],
+      "categories": [
+        "movement"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "merεd-ág-",
+      "headword_simple": "mered-ag-",
+      "pos": "v.t. and v.i.",
+      "grammar_refs": [
+        "§§ 3877 ff."
+      ],
+      "english": [
+        "be in the situation of having cut",
+        "be in the condition of having got cut"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "mér-kattĭ-",
+      "headword_simple": "mer-katti-",
+      "pos": "v.p.",
+      "grammar_refs": [
+        "§ 4093"
+      ],
+      "english": [
+        "be cut"
+      ],
+      "categories": [
+        "passive"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "meros-ắu",
+      "headword_simple": "meros-au",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 4180-84",
+        "§ 4185"
+      ],
+      "english": [
+        "make after cutting"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "súlu˘merkŭbkĭ˘meroggắwĭn",
+          "english": "the shoemaker cuts out and makes shoes"
+        }
+      ],
+      "categories": [
+        "craft"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "√ mér-",
+      "headword_simple": "mer-",
+      "pos": "root",
+      "english": [
+        "ferment"
+      ],
+      "categories": [
+        "cooking",
+        "chemistry"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "mérελ",
+      "headword_simple": "merel",
+      "pos": "adj. and n.",
+      "grammar_refs": [
+        "§ 2523 a",
+        "§ 1522",
+        "§ 604"
+      ],
+      "english": [
+        "curdled milk",
+        "sour milk",
+        "curdled",
+        "sour"
+      ],
+      "verb_forms": {
+        "present": "mērέlg(ĭ)˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "íččĭm˘mérελ",
+          "english": "sour milk"
+        }
+      ],
+      "categories": [
+        "food",
+        "dairy"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "mérελ-an-",
+      "headword_simple": "merel-an-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3910 α"
+      ],
+      "english": [
+        "become curdled",
+        "curdle",
+        "turn sour"
+      ],
+      "categories": [
+        "cooking"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "mérελam-bū-",
+      "headword_simple": "merelam-bu-",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§ 3949 ff."
+      ],
+      "english": [
+        "be in a curdling state",
+        "be in a curdled condition"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "mērεlanεd-ág-",
+      "headword_simple": "merelaned-ag-",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 3966 α"
+      ],
+      "english": [
+        "be in the condition of having curdled"
+      ],
+      "categories": [
+        "state"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "mérsε",
+      "headword_simple": "merse",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 625"
+      ],
+      "english": [
+        "beer made from millet and dates"
+      ],
+      "verb_forms": {
+        "present": "mérsen˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "mérsen˘nígorĭ",
+          "english": "I drank (have drunk) the beer"
+        }
+      ],
+      "etymology": "[< *mérsε (§ 1048) < √ mér- ferment + -s dem. + -ε of n. ess., so *that fermented thing; less prob. < máre˘ millet + éss(ĭ)˘ water RNW s.v. merisa; SMN, p. 451 s.v. merisa; > Sudan Ar. مريسة id.]",
+      "arabic_translation": "marisa",
+      "arabic_script": "مريسة",
+      "categories": [
+        "food",
+        "drink"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "mérkεz˘",
+      "headword_simple": "merkez",
+      "pos": "n.",
+      "english": [
+        "government district",
+        "government district office",
+        "police-station"
+      ],
+      "verb_forms": {
+        "present": "merkέzk(ĭ)˘"
+      },
+      "usage_examples": [],
+      "etymology": "[Ar. märkiz id.]",
+      "arabic_translation": "markiz",
+      "arabic_script": "مَرْكَز",
+      "categories": [
+        "administration"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "merkŭb˘",
+      "headword_simple": "merkub",
+      "pos": "n.",
+      "english": [
+        "slipper"
+      ],
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 158
+    },
+    {
+      "headword": "mermétt(i)",
+      "headword_simple": "mermetti",
+      "pos": "n.",
+      "grammar_refs": [
+        "s.v. mér"
+      ],
+      "english": [
+        "sorghum cut while still green"
+      ],
+      "categories": [
+        "agriculture",
+        "botany"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "mérse˘",
+      "headword_simple": "merse",
+      "grammar_refs": [
+        "s.v. √mér-"
+      ],
+      "english": [
+        "beer"
+      ],
+      "categories": [
+        "food and drink"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "mértaba˘",
+      "headword_simple": "mertaba",
+      "pos": "n.",
+      "english": [
+        "mattress"
+      ],
+      "object_form": "-bag˘",
+      "plural_form": "-banč(i)˘",
+      "verb_forms": {
+        "present": "id."
+      },
+      "etymology": "[مرتبة id.]",
+      "categories": [
+        "furniture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "meskín˘",
+      "headword_simple": "meskin",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§956a"
+      ],
+      "english": [
+        "poor",
+        "humble",
+        "inoffensive"
+      ],
+      "object_form": "-íng(i)˘, -gi˘",
+      "plural_form": "-íni˘",
+      "etymology": "[مسكين id.]",
+      "categories": [
+        "social description"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "méu˘, méw˘",
+      "headword_simple": "meu, mew",
+      "pos": "adj.",
+      "english": [
+        "pregnant (of woman or female animal)"
+      ],
+      "object_form": "méug(i)˘, mếwg(i)˘, -gi˘",
+      "plural_form": "méwi˘",
+      "usage_examples": [
+        {
+          "nubian": "tıntınén˘mếwun˘",
+          "english": "their mother is pregnant"
+        },
+        {
+          "nubian": "hánu˘mếug˘éttāgoran˘",
+          "english": "they (have) brought the (an) ass in foal"
+        },
+        {
+          "nubian": "tır˘mếwin˘",
+          "english": "they are pregnant"
+        }
+      ],
+      "categories": [
+        "biology",
+        "reproduction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "méukanɛ˘",
+      "headword_simple": "meukane",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2295"
+      ],
+      "english": [
+        "pregnancy"
+      ],
+      "categories": [
+        "health"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "mếw-an-",
+      "headword_simple": "mew-an",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3910α"
+      ],
+      "english": [
+        "become pregnant"
+      ],
+      "verb_forms": {
+        "present": "ai˘mếwandi˘, er˘mếwanın˘ (-nǐ˘, -nǐn˘ )ensı˘ (-assı˘ §680), -su˘).ai˘mếwanıŋıddi˘; perf. ai˘mếwanıŋırkori˘. subj. past ai˘mếwanıŋırsı˘ (-su˘).ai˘mếugıddi˘, er˘mếugırın˘ (-rǐ˘, -rǐn˘); perf. ai˘mếugírkori˘. subj. past ai˘mếugırsı˘ (-su˘).ai˘mírri˘; perf. ai˘mírkori˘. part. pres. mírıl˘ (one) that hinders, etc., hinderer, etc., hindering, etc.; past mírel˘ (one) that hindered, etc., hinderer, etc., hindering, etc."
+      },
+      "categories": [
+        "health",
+        "reproduction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "mếwam-bū-",
+      "headword_simple": "mewam-bu",
+      "pos": "v.i. stat.",
+      "grammar_refs": [
+        "§§3949ff."
+      ],
+      "english": [
+        "be in a pregnant state or condition"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ter˘mếwambūn˘",
+          "english": "she has become pregnant"
+        }
+      ],
+      "categories": [
+        "health",
+        "reproduction"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "mēwanɛd-āg-",
+      "headword_simple": "mewaned-ag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§3966α"
+      ],
+      "english": [
+        "be in the condition of having become pregnant"
+      ],
+      "categories": [
+        "health",
+        "reproduction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "mếwanıŋ-ır",
+      "headword_simple": "mewanıŋ-ır",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§4213"
+      ],
+      "english": [
+        "cause or allow to become pregnant"
+      ],
+      "verb_forms": {
+        "present": "ai˘mếwanıŋıddi˘"
+      },
+      "categories": [
+        "reproduction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "mếug-ır",
+      "headword_simple": "meug-ır",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§3701"
+      ],
+      "english": [
+        "cause or allow to be pregnant",
+        "render pregnant",
+        "impregnate"
+      ],
+      "verb_forms": {
+        "present": "ai˘mếugıddi˘"
+      },
+      "categories": [
+        "reproduction"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "mínč(i)˘",
+      "headword_simple": "minči",
+      "pos": "n.",
+      "grammar_refs": [
+        "§4623",
+        "§5456"
+      ],
+      "english": [
+        "hunger"
+      ],
+      "object_form": "-čig˘",
+      "usage_examples": [
+        {
+          "nubian": "mínč˘aıg˘árı˘",
+          "english": "hunger seizes me, so (a) I get hungry; (b) I am hungry"
+        },
+        {
+          "nubian": "tírgı˘mínč˘árırın˘",
+          "english": "they get (are) hungry (individually)"
+        },
+        {
+          "nubian": "X. tér˘sé? Y. bēledır; mínč˘arkım˘bután˘",
+          "english": "X. where is (s)he (it)? Y. in the village; when (s)he (it) gets hungry (s)he (it) will come back"
+        }
+      ],
+      "etymology": "[< *mín̄t(i)˘ (§901a) < *mírñt(i) (cp. §852) < mír prevent + -ñ dim. (§4572) + -t of n. act. (§2325α), so *little prevention sc. of action, life, quasi *destitution; §2228]",
+      "categories": [
+        "sensation"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 158
+    },
+    {
+      "headword": "mír",
+      "headword_simple": "mir",
+      "pos": "v.t.",
+      "english": [
+        "hinder",
+        "impede",
+        "keep back",
+        "restrain",
+        "check",
+        "stop",
+        "not allow",
+        "prevent",
+        "cause not to"
+      ],
+      "verb_forms": {
+        "present": "ai˘mírri˘"
+      },
+      "etymology": "[< neg. m- (§4561) + í˘ hand + -r in, so not (sc. allow) in the hand, not make (ír, q.v.) §2848a]",
+      "categories": [
+        "actions"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 158
+    }
+  ]
+}

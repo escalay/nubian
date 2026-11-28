@@ -1,0 +1,582 @@
+{
+  "book_page_number": 94,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "k-áwwir-té",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "k-áwwir-té"
+        },
+        {
+          "dialect": "D",
+          "form": "k-áwwer-te"
+        },
+        {
+          "dialect": "M",
+          "form": "k-awár-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "k-awur-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "ka'ar-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "k-awir-ti"
+        },
+        {
+          "dialect": "Kargo",
+          "form": "kaban-du"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kommel"
+        }
+      ],
+      "english": [
+        "bird",
+        "small bird"
+      ],
+      "variant_forms": [
+        "k-awur-ti",
+        "ka'ar-ti"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "k-in-bir-tā",
+          "meaning": "Saho/Afar"
+        },
+        {
+          "language": "Hamitic",
+          "form": "š-ím-bir",
+          "meaning": "Somali"
+        },
+        {
+          "language": "Hamitic",
+          "form": "š-in-bir-o",
+          "meaning": "Bedauye pelican"
+        },
+        {
+          "language": "Central African",
+          "form": "g-om-bor-i",
+          "meaning": "Buduma crown-bird"
+        },
+        {
+          "language": "Central African",
+          "form": "keebri",
+          "meaning": "Teda"
+        }
+      ],
+      "arabic_translation": "طائر",
+      "arabic_script": "طائر",
+      "ipa": "/ˈkaːw.wir.teː/",
+      "simple_roman": "kawwirtee",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "beginner",
+      "root": "wir",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "k-awwir-tē kaw-ir-ā. = The bird is in the nest."
+    },
+    {
+      "headword": "kay",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kay"
+        },
+        {
+          "dialect": "KD",
+          "form": "kai"
+        }
+      ],
+      "english": [
+        "cut out",
+        "make metal tools",
+        "shape wood"
+      ],
+      "arabic_translation": "نحت أو صاغ",
+      "arabic_script": "نحت",
+      "ipa": "/kaj/",
+      "simple_roman": "kay",
+      "categories": [
+        "action",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay ur-ki kay-ri. = I shape the wood."
+    },
+    {
+      "headword": "kay-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kay-ē"
+        }
+      ],
+      "english": [
+        "thick cakes of bread"
+      ],
+      "arabic_translation": "أقراص خبز غليظة",
+      "arabic_script": "خبز قرص",
+      "ipa": "/kaˈjeː/",
+      "simple_roman": "kayee",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kebbāba",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kebbāba"
+        },
+        {
+          "dialect": "M",
+          "form": "kobōba"
+        }
+      ],
+      "english": [
+        "basket"
+      ],
+      "variant_forms": [
+        "kobōba"
+      ],
+      "simple_roman": "kebbaaba",
+      "categories": [
+        "tool",
+        "house"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "keb-di",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "keb-di"
+        }
+      ],
+      "english": [
+        "guinea-fowl"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kaw",
+          "meaning": "Bedauye"
+        }
+      ],
+      "arabic_translation": "دجاج غيني",
+      "arabic_script": "دجاج غيني",
+      "ipa": "/ˈkeb.di/",
+      "simple_roman": "kebdi",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "keb-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "keb-ē"
+        },
+        {
+          "dialect": "KD",
+          "form": "kebē"
+        }
+      ],
+      "english": [
+        "pumpkin",
+        "gourd"
+      ],
+      "usage_examples": [
+        "esi-n kebē a half pumpkin to bale water with."
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "gaba",
+          "meaning": "Tigre"
+        },
+        {
+          "language": "Hamitic",
+          "form": "gábō",
+          "meaning": "Saho"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kabéwa",
+          "meaning": "Hausa"
+        },
+        {
+          "language": "Central African",
+          "form": "kebéwa",
+          "meaning": "Teda"
+        }
+      ],
+      "arabic_translation": "يقطين",
+      "arabic_script": "يقظين",
+      "ipa": "/keˈbeː/",
+      "simple_roman": "kebee",
+      "categories": [
+        "food",
+        "plant",
+        "water"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "keč",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "keč"
+        }
+      ],
+      "english": [
+        "cut off",
+        "cut out"
+      ],
+      "usage_examples": [
+        "intensive form of keg"
+      ],
+      "arabic_translation": "قطع المكثف",
+      "arabic_script": "قطع",
+      "ipa": "/ketʃ/",
+      "simple_roman": "kech",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "keg",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "keče-ddi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Mid",
+          "form": "keče-ddi"
+        }
+      ],
+      "english": [
+        "beard"
+      ],
+      "arabic_translation": "لحية",
+      "arabic_script": "لحية",
+      "ipa": "/keˈtʃed.di/",
+      "simple_roman": "kecheddi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kedd",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kedd"
+        }
+      ],
+      "english": [
+        "pluck",
+        "gather"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kwödd",
+          "meaning": "Bari"
+        }
+      ],
+      "arabic_translation": "قطف أو جمع",
+      "arabic_script": "قطف",
+      "ipa": "/ked/",
+      "simple_roman": "kedd",
+      "categories": [
+        "agriculture",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ai ílle-gi bi-keddi-ri. = I will gather some wheat."
+    },
+    {
+      "headword": "kedyer",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kedyer"
+        }
+      ],
+      "english": [
+        "split",
+        "break"
+      ],
+      "arabic_translation": "كسر أو شق",
+      "arabic_script": "كسر",
+      "ipa": "/ˈked.jer/",
+      "simple_roman": "kedyer",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "kēg",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kēg"
+        },
+        {
+          "dialect": "KM",
+          "form": "kēk"
+        },
+        {
+          "dialect": "D",
+          "form": "kēkk"
+        }
+      ],
+      "english": [
+        "cut off",
+        "slice",
+        "mince",
+        "cut out",
+        "scoop out"
+      ],
+      "variant_forms": [
+        "kēk",
+        "kēkk",
+        "kēč"
+      ],
+      "usage_examples": [
+        "tibiš-ki kēč-ekkir-u = cut and serve the melon!",
+        "éged-ki kēg-u = shear the sheep!",
+        "sibē-tōd kēč-att = scoop out and bring a lump of mud!"
+      ],
+      "arabic_translation": "قطع أو شق أو جرف",
+      "arabic_script": "قطع",
+      "ipa": "/keːɡ/",
+      "simple_roman": "keeg",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kēg",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kēg"
+        }
+      ],
+      "english": [
+        "sheepfold"
+      ],
+      "usage_examples": [
+        "éged-in kēg = sheepfold"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "keji",
+          "meaning": "Bari"
+        }
+      ],
+      "arabic_translation": "حظيرة غنم",
+      "arabic_script": "حظيرة غنم",
+      "ipa": "/keːɡ/",
+      "simple_roman": "keeg",
+      "categories": [
+        "agriculture",
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kēgid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kēgid"
+        },
+        {
+          "dialect": "K",
+          "form": "kéffid"
+        }
+      ],
+      "english": [
+        "shoulder"
+      ],
+      "variant_forms": [
+        "kéffid"
+      ],
+      "arabic_translation": "كتف",
+      "arabic_script": "كتف",
+      "ipa": "/ˈkeː.ɡid/",
+      "simple_roman": "keegid",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kēgid",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kēgid"
+        },
+        {
+          "dialect": "K",
+          "form": "kénid"
+        }
+      ],
+      "english": [
+        "sister"
+      ],
+      "variant_forms": [
+        "kénid"
+      ],
+      "arabic_translation": "أخت",
+      "arabic_script": "أخت",
+      "ipa": "/ˈkeː.ɡid/",
+      "simple_roman": "keegid",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kei",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "kei"
+        },
+        {
+          "dialect": "K",
+          "form": "keyi-bū"
+        }
+      ],
+      "english": [
+        "sprout",
+        "shoot",
+        "grow"
+      ],
+      "variant_forms": [
+        "keyi-bū"
+      ],
+      "arabic_translation": "نبت أو نما",
+      "arabic_script": "نبت",
+      "ipa": "/kej/",
+      "simple_roman": "kei",
+      "categories": [
+        "nature",
+        "plant",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "kekk",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kekk"
+        },
+        {
+          "dialect": "M",
+          "form": "kēk"
+        }
+      ],
+      "english": [
+        "be swollen with food",
+        "colic",
+        "globe-fish"
+      ],
+      "usage_examples": [
+        "kekki KD., kekko-bazu M. = globe-fish (Tetrodon fahaka)"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kok",
+          "meaning": "Dinka: eat greedily"
+        }
+      ],
+      "arabic_translation": "متورم أو سمك فُهقَة",
+      "arabic_script": "انتفاخ",
+      "ipa": "/kek/",
+      "simple_roman": "kekk",
+      "categories": [
+        "action",
+        "food",
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "an tū kekki-būm. = My belly is swollen (I have colic)."
+    }
+  ],
+  "extraction_notes": "Extracted entries from 'k-áwwir-té' to 'kekk'. Note that 'kēgid' refers to both 'shoulder' and 'sister' in different contexts and dialects. The entries for globe-fish were included under the root 'kekk' (swollen) due to its morphology."
+}

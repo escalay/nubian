@@ -1,0 +1,980 @@
+{
+  "page_number": 38,
+  "total_entries": 41,
+  "entries": [
+    {
+      "headword": "ās-sigíddı-",
+      "headword_simple": "as-sigiddi-",
+      "pos": "v.i.",
+      "english": [
+        "be engaged in praying",
+        "be engaged in saying one's prayers",
+        "continually (habitually) pray"
+      ],
+      "verb_forms": {
+        "present": "āk-sı-, āg-sı-"
+      },
+      "categories": [
+        "religion",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-síkkı-",
+      "headword_simple": "as-sikki-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in asking",
+        "continually (habitually) ask"
+      ],
+      "verb_forms": {
+        "present": "āk-sík-, āg-sík-"
+      },
+      "categories": [
+        "communication",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-síllı-",
+      "headword_simple": "as-silli-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in winnowing",
+        "continually (habitually) winnow"
+      ],
+      "verb_forms": {
+        "present": "āk-síl-, āg-síl-"
+      },
+      "categories": [
+        "agriculture",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sínnɛgı r-",
+      "headword_simple": "as-sinnegir-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in vexing",
+        "continually (habitually) vex"
+      ],
+      "verb_forms": {
+        "present": "āk-sín-, āg-sín- / N. -ɛkır-, -ɛhır"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ássŏd˘",
+      "headword_simple": "assod",
+      "pos": "n.",
+      "english": [
+        "my sister's child"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "béntin˘áss(ı)",
+          "english": "shoot(s) of date-palm"
+        }
+      ],
+      "categories": [
+        "family"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sóg-",
+      "headword_simple": "as-sog-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in accompanying",
+        "continually (habitually) accompany"
+      ],
+      "verb_forms": {
+        "present": "āk-sóg-, āg-sóg-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sōkɛrέ-",
+      "headword_simple": "as-sokere-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in registering (at post-office)",
+        "continually (habitually) register"
+      ],
+      "verb_forms": {
+        "present": "āk-sō-, āg-sō-"
+      },
+      "categories": [
+        "administration",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sókkɛ-",
+      "headword_simple": "as-sokke-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in taking up",
+        "continually (habitually) take up"
+      ],
+      "verb_forms": {
+        "present": "āk-sók-, āg-sók-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sóllıgı r-",
+      "headword_simple": "as-solligir-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in suspending",
+        "continually (habitually) suspend"
+      ],
+      "verb_forms": {
+        "present": "āk-sól-, āg-sól- / N. -ıkır, -ıhır-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sǒwwı-",
+      "headword_simple": "as-sowwi-",
+      "pos": "v.i.",
+      "english": [
+        "be (in process of) getting dry",
+        "continually (habitually) get dry"
+      ],
+      "verb_forms": {
+        "present": "āk-sǒw-, āg-sǒw-"
+      },
+      "categories": [
+        "nature",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sǒwwíddı-",
+      "headword_simple": "as-sowwiddi-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in drying",
+        "continually (habitually) dry"
+      ],
+      "verb_forms": {
+        "present": "āk-sǒw-, āg-sǒw- / -wúd-"
+      },
+      "categories": [
+        "household",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-súd-",
+      "headword_simple": "as-sud-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in missing",
+        "continually (habitually) miss"
+      ],
+      "verb_forms": {
+        "present": "āk-súd-, āg-súd-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-súg-",
+      "headword_simple": "as-sug-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in baking",
+        "continually (habitually) bake"
+      ],
+      "verb_forms": {
+        "present": "āk-súg-, āg-súg-"
+      },
+      "categories": [
+        "cooking",
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-súkkı-",
+      "headword_simple": "as-sukki-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in chewing (tobacco)",
+        "continually (habitually) chew"
+      ],
+      "verb_forms": {
+        "present": "āk-súk-, āg-súk-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-súndɛ-",
+      "headword_simple": "as-sunde-",
+      "pos": "v.t.",
+      "english": [
+        "be engaged in sniffing",
+        "continually (habitually) sniff"
+      ],
+      "verb_forms": {
+        "present": "āk-sún-, āg-sún- / -súnnɛ-"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sunúkkı-",
+      "headword_simple": "aas-sunukki",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§ 679",
+        "§ 3838"
+      ],
+      "english": [
+        "be engaged in pinching",
+        "continually (habitually) pinch"
+      ],
+      "verb_forms": {
+        "present": "āk-su- or āg-su-"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sursúkkı-",
+      "headword_simple": "aas-sursukki",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§ 679",
+        "§ 3838"
+      ],
+      "english": [
+        "be (in process of) stumbling, etc.",
+        "continually (habitually) stumble, etc."
+      ],
+      "verb_forms": {
+        "present": "āk-sur- or āg-sur-"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sursúkkıgır-",
+      "headword_simple": "aas-sursukkigir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 679",
+        "§ 3838"
+      ],
+      "english": [
+        "be causing or allowing to stumble, etc.",
+        "continually cause or allow to stumble, etc."
+      ],
+      "verb_forms": {
+        "present": "N. āk-sur-; āg-sur- (N. -ıkır-, -ıhır-)"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sursurúkkı-",
+      "headword_simple": "aas-sursurukki",
+      "pos": "v.i.",
+      "english": [
+        "be (in process of) stumbling, etc.",
+        "continually (habitually) stumble, etc."
+      ],
+      "verb_forms": {
+        "present": "N. āk-sur-; āg-sur-"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 38
+    },
+    {
+      "headword": "ās-sursurúkkıgır-",
+      "headword_simple": "aas-sursurukkigir",
+      "pos": "v.t. caus.",
+      "english": [
+        "be causing or allowing to stumble, etc.",
+        "continually cause or allow to stumble, etc."
+      ],
+      "verb_forms": {
+        "present": "N. āk-sur-; āg-sur-; N. -ıkır-, -ıhır-"
+      },
+      "categories": [
+        "Action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 38
+    },
+    {
+      "headword": "ásur˘",
+      "headword_simple": "asur",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 1363"
+      ],
+      "english": [
+        "(late) afternoon (about 3 p.m. to 5 p.m.)"
+      ],
+      "object_form": "asúrk(ı)˘",
+      "verb_forms": {},
+      "usage_examples": [
+        {
+          "nubian": "asúrro˘ nókkoran",
+          "english": "they went in the (late) afternoon."
+        },
+        {
+          "nubian": "asúrr˘índ˘egó",
+          "english": "(s)he (it) was here late in the afternoon."
+        },
+        {
+          "nubian": "asúrro˘",
+          "english": "it is in the (late) afternoon."
+        }
+      ],
+      "etymology": "[< عَصْر id. § 1363]",
+      "arabic_translation": "عصر",
+      "arabic_script": "عَصْر",
+      "categories": [
+        "Time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 38
+    },
+    {
+      "headword": "áša˘",
+      "headword_simple": "asha",
+      "pos": "n.",
+      "english": [
+        "dinner"
+      ],
+      "object_form": "ášag˘, -gi˘",
+      "plural_form": "āšánč(ı)˘",
+      "usage_examples": [
+        {
+          "nubian": "ášar˘águran",
+          "english": "they are at dinner."
+        }
+      ],
+      "etymology": "[< عشاء id.]",
+      "arabic_translation": "عشاء",
+      "arabic_script": "عشاء",
+      "categories": [
+        "Dining",
+        "Food"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 38
+    },
+    {
+      "headword": "āšâı˘",
+      "headword_simple": "aashai",
+      "pos": "n.",
+      "grammar_refs": [
+        "§ 2191"
+      ],
+      "english": [
+        "place",
+        "region"
+      ],
+      "object_form": "āšâı̆g˘, -gi˘",
+      "plural_form": "āšâı̆ı˘, āšajı˘",
+      "usage_examples": [
+        {
+          "nubian": "āı̆˘í˘āšâığ˘uñúmmunun",
+          "english": "I don't know this place."
+        },
+        {
+          "nubian": "āšâı̆˘ğúgrın",
+          "english": "the weather is hot"
+        },
+        {
+          "nubian": "āšâı̆˘dúgbūn",
+          "english": "it (the weather) is misty."
+        },
+        {
+          "nubian": "āšâı̆˘orōfóskó",
+          "english": "it (the weather) has turned cold."
+        },
+        {
+          "nubian": "āšâı̆˘urúmm˘áŋkon",
+          "english": "it (i.e. the day) (has) got dark"
+        },
+        {
+          "nubian": "āšâı̆˘urúm-maŋkon",
+          "english": "it (i.e. the day) (has) got dark"
+        },
+        {
+          "nubian": "āšâı̆˘úg˘éŋged˘árgı˘busursukkígırın",
+          "english": "because it's dark it'll make us stumble"
+        },
+        {
+          "nubian": "mán˘ugréšk˘āšâı˘níčč˘egón",
+          "english": "on that day it was cloudy"
+        },
+        {
+          "nubian": "āšâı̆˘síélun",
+          "english": "there is a stink."
+        }
+      ],
+      "etymology": "[cp. Sudan Ar. أَشُّو aššū country (as opposed to town); see K. éšei Land in SNK, 2, 1008; RSN, § 129 s.v. Īšey; cp. Kh. šēwā Ebene RCh. § 74, Ka. šawō Erde, Land RK, s.v., Qw. sawā Feld, Landschaft, Bezirk RQ, s.v.; § 2191]",
+      "arabic_translation": "دنيا, وِطاء",
+      "categories": [
+        "Nature",
+        "Environment"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 38
+    },
+    {
+      "headword": "aškán",
+      "headword_simple": "ashkan",
+      "pos": "n.",
+      "english": [
+        "a village on the right bank of the Nile opposite Kabrınárti, near Abufátna, about ten miles below Argo."
+      ],
+      "object_form": "-áñg(ı)˘, -gi˘",
+      "categories": [
+        "Geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 38
+    },
+    {
+      "headword": "ášk(ı)˘",
+      "headword_simple": "ashki",
+      "pos": "n.",
+      "english": [
+        "large lizard, monitor, Varanus niloticus."
+      ],
+      "object_form": "-kıg˘",
+      "categories": [
+        "Animals",
+        "Reptiles"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 38
+    },
+    {
+      "headword": "áshma˘",
+      "headword_simple": "ashma",
+      "pos": "n.",
+      "english": [
+        "fibre (from bark) of date-palm"
+      ],
+      "verb_forms": {
+        "present": "áshma˘"
+      },
+      "usage_examples": [
+        {
+          "nubian": "háshma˘",
+          "english": "fibre (from bark) of date-palm"
+        }
+      ],
+      "arabic_translation": "ليف النخيل",
+      "categories": [
+        "nature",
+        "plants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "ashrāfnárt(ı)˘",
+      "headword_simple": "ashrafnarti",
+      "pos": "n.",
+      "english": [
+        "Lebab (on map), an island about 12 miles south of Urdi"
+      ],
+      "object_form": "-tı̄g˘",
+      "etymology": "[Island of the أشراف]",
+      "arabic_translation": "جزيرة لبيب / جزيرة الأشراف",
+      "arabic_script": "جزيرة الأشراف",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "ašraŋkāñ˘",
+      "headword_simple": "ashrankaan",
+      "pos": "n.",
+      "grammar_refs": [
+        "§2304"
+      ],
+      "english": [
+        "bean"
+      ],
+      "object_form": "-káññ(ı)˘, -gi˘",
+      "plural_form": "-káñı˘",
+      "etymology": "[-ñ dim. §2304]",
+      "arabic_translation": "فاصوليا / لوبيا",
+      "categories": [
+        "plants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "ašráŋkε˘",
+      "headword_simple": "ashranke",
+      "pos": "n.",
+      "grammar_refs": [
+        "§1573",
+        "§2389"
+      ],
+      "english": [
+        "bean",
+        "Phaseolus mungo"
+      ],
+      "object_form": "-kεg˘, -gi˘",
+      "etymology": "[? cp. Copt. ⲁⲣϣⲓⲛ Linse (SKG, p. 65*), ⲁⲛϣⲓⲣⲓ species phaseoli viridis (PLC); §2389]",
+      "arabic_translation": "فاصوليا",
+      "categories": [
+        "plants"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "āš-šākılé-",
+      "headword_simple": "aaš-shaakile-",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§697",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in quarrelling (with)",
+        "continually (habitually) quarrel (with)"
+      ],
+      "verb_forms": {
+        "present": "āk-šā- (stems: āk-šā-, āg-šā-)"
+      },
+      "arabic_translation": "تشاجر باستمرار",
+      "categories": [
+        "human activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "āš-šákkı-",
+      "headword_simple": "aaš-shakki-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§697",
+        "§3831"
+      ],
+      "english": [
+        "be engaged in shaking (milk) in a skin",
+        "continually (habitually) shake in a skin"
+      ],
+      "verb_forms": {
+        "present": "āk-šák- (stems: āk-šák-, āg-šák-)"
+      },
+      "arabic_translation": "خض اللبن باستمرار",
+      "categories": [
+        "domestic life"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "áššāu˘",
+      "headword_simple": "ashshau",
+      "pos": "n.",
+      "english": [
+        "Ashau (on map), a village on the left bank of the Nile"
+      ],
+      "object_form": "áššāug˘",
+      "compounds": [
+        {
+          "form": "áššāun˘árt(ı)˘",
+          "meaning": "the island of Ashau"
+        }
+      ],
+      "arabic_translation": "عشاو (قرية)",
+      "categories": [
+        "geography"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "āš-šég-",
+      "headword_simple": "aaš-sheg-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§697",
+        "§3831"
+      ],
+      "english": [
+        "be engaged in implanting",
+        "continually (habitually) implant"
+      ],
+      "verb_forms": {
+        "present": "āk-šég- (stems: āk-šég-, āg-šég-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "béntın˘šétlıg˘āššég'ran˘",
+          "english": "they are planting (habitually plant) out the palm-shoots"
+        }
+      ],
+      "arabic_translation": "غرس باستمرار",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "āš-šégıģ-",
+      "headword_simple": "aaš-shegig-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§697",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in implanting in several places",
+        "continually (habitually) implant in several places"
+      ],
+      "verb_forms": {
+        "present": "āk-šέ- (stems: āk-šέ-, āg-šέ-)"
+      },
+      "arabic_translation": "زرع في عدة أماكن باستمرار",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "āš-šεkkέ-",
+      "headword_simple": "aaš-shekke-",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§697",
+        "§3838",
+        "§5601",
+        "§5605"
+      ],
+      "english": [
+        "be engaged in complaining (of)",
+        "continually (habitually) complain (of)"
+      ],
+      "verb_forms": {
+        "present": "āk-šεk- (stems: āk-šεk-, āg-šεk-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "έr˘míŋg˘āššεkkέn?",
+          "english": "what are you (always) complaining of?"
+        },
+        {
+          "nubian": "έr˘ā́m-míŋgı-šεkkέn?",
+          "english": "what are you (always) complaining of?"
+        },
+        {
+          "nubian": "ír˘níg˘āššεkkέru?",
+          "english": "whom are you (pl.) (always) complaining about?"
+        },
+        {
+          "nubian": "tír˘mén˘āššεkkέran?",
+          "english": "why are they (continually) complaining?"
+        }
+      ],
+      "arabic_translation": "تذمر أو اشتكى باستمرار",
+      "categories": [
+        "human activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "āš-šεklέ-",
+      "headword_simple": "aaš-shekle-",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§697",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in quarrelling (with)",
+        "continually (habitually) quarrel (with)"
+      ],
+      "verb_forms": {
+        "present": "āk-šεk- (stems: āk-šεk-, āg-šεk-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āš-šεklέ- = āš-šākılé-",
+          "english": "see āš-šākılé-"
+        }
+      ],
+      "arabic_translation": "تشاجر باستمرار",
+      "categories": [
+        "human activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "āš-šēlog-",
+      "headword_simple": "aaš-sheelog-",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§697",
+        "§3831"
+      ],
+      "english": [
+        "be engaged in harvesting",
+        "continually harvest"
+      ],
+      "verb_forms": {
+        "present": "āk-šέ- (stems: āk-šέ-, āg-šέ-)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "āš-šēlog- = āš-šúlug-",
+          "english": "see āš-šúlug-"
+        }
+      ],
+      "arabic_translation": "حصد باستمرار",
+      "categories": [
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "āš-šεŋkılέ-",
+      "headword_simple": "aaš-shenkile-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§697",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in hooking",
+        "continually (habitually) hook"
+      ],
+      "verb_forms": {
+        "present": "āk-šεŋ- (stems: āk-šεŋ-, āg-šεŋ-)"
+      },
+      "arabic_translation": "علق أو ربط باستمرار",
+      "categories": [
+        "human activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "āš-šerkέ-",
+      "headword_simple": "aaš-sherke-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§697",
+        "§3838"
+      ],
+      "english": [
+        "be engaged in sharing",
+        "continually (habitually) share"
+      ],
+      "verb_forms": {
+        "present": "āk-šer- (stems: āk-šer-, āg-šer-)"
+      },
+      "arabic_translation": "شارك باستمرار",
+      "categories": [
+        "human activity"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "ášš(ı)˘",
+      "headword_simple": "ashshi",
+      "pos": "n.",
+      "english": [
+        "Varanus niloticus"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ášk(ı)˘",
+          "english": "Varanus niloticus"
+        }
+      ],
+      "arabic_translation": "ورل النيل",
+      "categories": [
+        "animals"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    },
+    {
+      "headword": "āš-šír-",
+      "headword_simple": "aaš-shiir-",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§697",
+        "§3831"
+      ],
+      "english": [
+        "be engaged in plaiting",
+        "continually (habitually) plait"
+      ],
+      "verb_forms": {
+        "present": "āk-šír- (stems: āk-šír-, āg-šír-)"
+      },
+      "arabic_translation": "ضفر باستمرار",
+      "categories": [
+        "crafts"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 38
+    }
+  ]
+}

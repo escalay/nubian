@@ -1,0 +1,576 @@
+{
+  "book_page_number": 99,
+  "letter_section": "K",
+  "entries": [
+    {
+      "headword": "-kin",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "-kin"
+        },
+        {
+          "dialect": "KD",
+          "form": "-gir"
+        },
+        {
+          "dialect": "ON",
+          "form": "-ιλ"
+        }
+      ],
+      "english": [
+        "to",
+        "at",
+        "in",
+        "after"
+      ],
+      "usage_examples": [
+        "fī-ṣs-on auel-kini nagitāni he lay down as at first."
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "-ngin"
+        }
+      ],
+      "arabic_translation": "ila",
+      "arabic_script": "إلى",
+      "ipa": "/kin/",
+      "simple_roman": "kin",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "orre-kini southwards. = Southwards."
+    },
+    {
+      "headword": "kīna",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kīna"
+        },
+        {
+          "dialect": "KD",
+          "form": "kine"
+        },
+        {
+          "dialect": "KD",
+          "form": "kiṇa"
+        }
+      ],
+      "english": [
+        "small",
+        "little"
+      ],
+      "variant_forms": [
+        "kīn-ēr",
+        "kīna-tōd",
+        "kīna-tōd-eddo",
+        "kīna-gid",
+        "kīna-kanē"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gin-āy"
+        }
+      ],
+      "arabic_translation": "saghir",
+      "arabic_script": "صغير",
+      "ipa": "/ˈkiː.na/",
+      "simple_roman": "kiina",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "duṅgi kīna small change. = Small change."
+    },
+    {
+      "headword": "kina",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kina"
+        }
+      ],
+      "english": [
+        "closet",
+        "privy"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kin",
+          "meaning": "human excrement"
+        }
+      ],
+      "arabic_translation": "mirhad",
+      "arabic_script": "مرحاض",
+      "ipa": "/ˈki.na/",
+      "simple_roman": "kina",
+      "categories": [
+        "house"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kina-ir tēr-r. = He is in the closet."
+    },
+    {
+      "headword": "kindi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kindi"
+        },
+        {
+          "dialect": "D",
+          "form": "ōsi-n-kendi"
+        },
+        {
+          "dialect": "M",
+          "form": "ōi-n kéndē"
+        }
+      ],
+      "english": [
+        "ankle"
+      ],
+      "arabic_translation": "kahil",
+      "arabic_script": "كاحل",
+      "ipa": "/ˈkin.di/",
+      "simple_roman": "kindi",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kindi bōn-ir. = The ankle is strong."
+    },
+    {
+      "headword": "kin-ísse",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kin-ísse"
+        },
+        {
+          "dialect": "K",
+          "form": "kirg-issē"
+        },
+        {
+          "dialect": "D",
+          "form": "kal-isse"
+        }
+      ],
+      "english": [
+        "thorn"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "giṇa",
+          "meaning": "tear"
+        },
+        {
+          "language": "Nilotic",
+          "form": "kiṇo",
+          "meaning": "thorn"
+        }
+      ],
+      "arabic_translation": "shawka",
+      "arabic_script": "شوكة",
+      "ipa": "/kinˈis.se/",
+      "simple_roman": "kin-isse",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kin-isse-ka šu-r. = I see the thorn."
+    },
+    {
+      "headword": "kin-kir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kin-kir"
+        }
+      ],
+      "english": [
+        "cause to come"
+      ],
+      "arabic_translation": "yuhdir",
+      "arabic_script": "يُحضر",
+      "ipa": "/ˈkin.kir/",
+      "simple_roman": "kin-kir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "kir",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kin-kir-e! = Make [him] come!"
+    },
+    {
+      "headword": "kiṇ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "kiṇ"
+        }
+      ],
+      "english": [
+        "remain over"
+      ],
+      "arabic_translation": "yatabaqqa",
+      "arabic_script": "يتبقى",
+      "ipa": "/kiɳ/",
+      "simple_roman": "kiny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true,
+      "example_sentence": "kiṇ-i. = It remains."
+    },
+    {
+      "headword": "kiṇ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kiṇ"
+        },
+        {
+          "dialect": "ON",
+          "form": "ἰϣ"
+        }
+      ],
+      "english": [
+        "be empty",
+        "exhausted",
+        "be without"
+      ],
+      "variant_forms": [
+        "kiṇin",
+        "kiṇi",
+        "-kiṇ",
+        "-kiṇir",
+        "kiṇ-ir"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "hīn",
+          "meaning": "without"
+        }
+      ],
+      "arabic_translation": "yafrugh",
+      "arabic_script": "يفرغ",
+      "ipa": "/kiɳ/",
+      "simple_roman": "kiny",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nunē-kiṇir. = Without shade."
+    },
+    {
+      "headword": "kiṇa",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "kiṇa"
+        },
+        {
+          "dialect": "D",
+          "form": "kiṇ-an"
+        }
+      ],
+      "english": [
+        "small",
+        "less",
+        "diminish"
+      ],
+      "arabic_translation": "qalil",
+      "arabic_script": "قليل",
+      "ipa": "/ˈki.ɳa/",
+      "simple_roman": "kinya",
+      "categories": [
+        "number"
+      ],
+      "difficulty": "intermediate",
+      "root": "kīna",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kiṇ-an-i. = It diminished."
+    },
+    {
+      "headword": "kiṇ-ar",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kiṇ-ar"
+        }
+      ],
+      "english": [
+        "dust"
+      ],
+      "arabic_translation": "ghubar",
+      "arabic_script": "غبار",
+      "ipa": "/ˈki.ɳar/",
+      "simple_roman": "kinyar",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "root": "kirṇ",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kiṇ-ar bō-r. = There is dust."
+    },
+    {
+      "headword": "kiṇug",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "kiṇug"
+        }
+      ],
+      "english": [
+        "wrathful",
+        "passionate"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "kangā"
+        }
+      ],
+      "arabic_translation": "ghadib",
+      "arabic_script": "غاضب",
+      "ipa": "/ˈki.ɳug/",
+      "simple_roman": "kinyug",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kiṇug tēr-r. = He is wrathful."
+    },
+    {
+      "headword": "-kir",
+      "pos": "postpos",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "-kir"
+        },
+        {
+          "dialect": "K",
+          "form": "-kiyr"
+        }
+      ],
+      "english": [
+        "like",
+        "resembling"
+      ],
+      "arabic_translation": "mitl",
+      "arabic_script": "مثل",
+      "ipa": "/kir/",
+      "simple_roman": "kir",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "gir",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "aman-kir. = Like water."
+    },
+    {
+      "headword": "kir",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kir"
+        },
+        {
+          "dialect": "Bir",
+          "form": "kī"
+        },
+        {
+          "dialect": "ON",
+          "form": "κι"
+        },
+        {
+          "dialect": "ON",
+          "form": "κιρ"
+        }
+      ],
+      "english": [
+        "come"
+      ],
+      "arabic_translation": "ya'ti",
+      "arabic_script": "يأتي",
+      "ipa": "/kir/",
+      "simple_roman": "kir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ábal-la mīra kir-a. = Come immediately!"
+    },
+    {
+      "headword": "kir",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "KDM",
+          "form": "kir"
+        }
+      ],
+      "english": [
+        "make",
+        "cause"
+      ],
+      "variant_forms": [
+        "kin-kir",
+        "nok-kir"
+      ],
+      "arabic_translation": "yaj'al",
+      "arabic_script": "يجعل",
+      "ipa": "/kir/",
+      "simple_roman": "kir",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "root": "gir",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "nok-kir. = Make go."
+    },
+    {
+      "headword": "kīra",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kīra"
+        }
+      ],
+      "english": [
+        "knife"
+      ],
+      "arabic_translation": "sikkin",
+      "arabic_script": "سكين",
+      "ipa": "/ˈkiː.ra/",
+      "simple_roman": "kiira",
+      "categories": [
+        "tool"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kīra-ka tēn-e! = Give me the knife!"
+    },
+    {
+      "headword": "kiragē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "kiragē"
+        },
+        {
+          "dialect": "K",
+          "form": "kirage"
+        },
+        {
+          "dialect": "D",
+          "form": "kirahē"
+        },
+        {
+          "dialect": "ON",
+          "form": "κυριακε"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kidegé"
+        }
+      ],
+      "english": [
+        "Sunday"
+      ],
+      "variant_forms": [
+        "kerake",
+        "grahe"
+      ],
+      "arabic_translation": "al-ahad",
+      "arabic_script": "الأحد",
+      "simple_roman": "kiragee",
+      "categories": [
+        "time",
+        "religion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "loanword_source": "Greek",
+      "is_archaic": false
+    },
+    {
+      "headword": "kirg-issē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "kirg-issē"
+        }
+      ],
+      "english": [
+        "thorn"
+      ],
+      "arabic_translation": "shawka",
+      "arabic_script": "شوكة",
+      "ipa": "/kirɡˈis.se/",
+      "simple_roman": "kirg-isse",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "kin-isse",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "kirg-issē gō-r. = There is a thorn."
+    }
+  ],
+  "extraction_notes": "Extracted multiple entries from page 99. Noted the linguistic shift from Greek κυριακή for 'Sunday' across various Nubian dialects and reconstructed dialect-specific forms for thorns and smallness. Postpositions were categorized as grammar."
+}

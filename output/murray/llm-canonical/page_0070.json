@@ -1,0 +1,597 @@
+{
+  "book_page_number": 22,
+  "letter_section": "B",
+  "entries": [
+    {
+      "headword": "beē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "beē"
+        }
+      ],
+      "english": [
+        "word"
+      ],
+      "usage_examples": [
+        "only recorded in objective beē-gi"
+      ],
+      "arabic_translation": "كلمة",
+      "arabic_script": "كلمة",
+      "ipa": "/beː/",
+      "simple_roman": "bee",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "beg-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "beg-ē"
+        },
+        {
+          "dialect": "D",
+          "form": "bojé"
+        }
+      ],
+      "english": [
+        "dish",
+        "platter"
+      ],
+      "arabic_translation": "طبق",
+      "arabic_script": "طبق",
+      "ipa": "/beˈgeː/",
+      "simple_roman": "begee",
+      "categories": [
+        "house",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bei",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "bei"
+        },
+        {
+          "dialect": "D",
+          "form": "beń"
+        }
+      ],
+      "english": [
+        "leather milk-pail"
+      ],
+      "arabic_translation": "وعاء حليب جلدي",
+      "arabic_script": "وعاء حليب جلدي",
+      "ipa": "/bej/",
+      "simple_roman": "bei",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bei-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KM",
+          "form": "bei-ē"
+        }
+      ],
+      "english": [
+        "fringed leather girdle worn by young girls"
+      ],
+      "variant_forms": [
+        "beia-kōl (young girl, virgin)"
+      ],
+      "arabic_translation": "حزام جلدي",
+      "arabic_script": "حزام جلدي",
+      "ipa": "/beɪˈeː/",
+      "simple_roman": "beiee",
+      "categories": [
+        "clothing"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "béjir",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "béjir"
+        },
+        {
+          "dialect": "M",
+          "form": "féjir"
+        }
+      ],
+      "english": [
+        "early morning"
+      ],
+      "variant_forms": [
+        "féjir"
+      ],
+      "usage_examples": [
+        "s. féjir M. early morning"
+      ],
+      "arabic_translation": "فجر",
+      "arabic_script": "فجر",
+      "ipa": "/ˈbe.dʒir/",
+      "simple_roman": "bejir",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "root": "fajr",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "békki",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "békki"
+        }
+      ],
+      "english": [
+        "exterior",
+        "outside"
+      ],
+      "variant_forms": [
+        "békki-r (outside)"
+      ],
+      "arabic_translation": "خارج",
+      "arabic_script": "خارج",
+      "ipa": "/ˈbek.ki/",
+      "simple_roman": "bekki",
+      "categories": [
+        "grammar",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "bel"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "bēl-ū"
+        }
+      ],
+      "english": [
+        "God"
+      ],
+      "arabic_translation": "الله",
+      "arabic_script": "الله",
+      "ipa": "/bel/",
+      "simple_roman": "bel",
+      "categories": [
+        "religion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bēl",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bēl"
+        },
+        {
+          "dialect": "M",
+          "form": "fāl"
+        },
+        {
+          "dialect": "ON",
+          "form": "πΑΛ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "bal"
+        }
+      ],
+      "english": [
+        "go out",
+        "go away",
+        "fall out",
+        "emerge",
+        "appear",
+        "be distinct",
+        "rise"
+      ],
+      "variant_forms": [
+        "bēli",
+        "bēl-ē"
+      ],
+      "usage_examples": [
+        "dib bēlō the Aswan road.",
+        "gēu bēl-ar-ki mōnōssum the blood refused to come out.",
+        "írsa sī ā-bēl-in there is a bad smell.",
+        "bēl-tir appear.",
+        "bēl-jū(r) KD., fāla-jū M. depart."
+      ],
+      "arabic_translation": "خرج",
+      "arabic_script": "خرج",
+      "ipa": "/beːl/",
+      "simple_roman": "beel",
+      "categories": [
+        "action",
+        "nature"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bel-ē",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bel-ē"
+        },
+        {
+          "dialect": "M",
+          "form": "fal-ē"
+        }
+      ],
+      "english": [
+        "desert"
+      ],
+      "arabic_translation": "صحراء",
+      "arabic_script": "صحراء",
+      "ipa": "/beˈleː/",
+      "simple_roman": "belee",
+      "categories": [
+        "nature",
+        "place"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "belendi",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "belendi"
+        }
+      ],
+      "english": [
+        "grease",
+        "fat"
+      ],
+      "arabic_translation": "شحم",
+      "arabic_script": "شحم",
+      "ipa": "/beˈlen.di/",
+      "simple_roman": "belendi",
+      "categories": [
+        "food",
+        "agriculture"
+      ],
+      "difficulty": "intermediate",
+      "root": "balansam",
+      "is_loanword": true,
+      "is_archaic": false
+    },
+    {
+      "headword": "bel-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bel-ti"
+        }
+      ],
+      "english": [
+        "abscess",
+        "boil"
+      ],
+      "arabic_translation": "دمل",
+      "arabic_script": "دمل",
+      "ipa": "/ˈbel.ti/",
+      "simple_roman": "belti",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ben-d",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "ben-d"
+        },
+        {
+          "dialect": "K",
+          "form": "bedd"
+        },
+        {
+          "dialect": "M",
+          "form": "fend"
+        },
+        {
+          "dialect": "M",
+          "form": "fedd"
+        }
+      ],
+      "english": [
+        "beg",
+        "pray"
+      ],
+      "variant_forms": [
+        "bendigil (beggar)",
+        "bend-ōs-tir (bless)"
+      ],
+      "arabic_translation": "صلى",
+      "arabic_script": "صلى",
+      "ipa": "/bend/",
+      "simple_roman": "bend",
+      "categories": [
+        "religion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bennaua",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bennaua"
+        }
+      ],
+      "english": [
+        "bark"
+      ],
+      "arabic_translation": "لحاء",
+      "arabic_script": "لحاء",
+      "ipa": "/benˈna.wa/",
+      "simple_roman": "bennaua",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "bĕr-n nauar",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bénnauk",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bénnauk"
+        }
+      ],
+      "english": [
+        "cotton"
+      ],
+      "arabic_translation": "قطن",
+      "arabic_script": "قطن",
+      "ipa": "/ˈben.nauk/",
+      "simple_roman": "bennauk",
+      "categories": [
+        "agriculture",
+        "plant"
+      ],
+      "difficulty": "intermediate",
+      "root": "bĕr-n ábuk",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bén-ti",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bén-ti"
+        },
+        {
+          "dialect": "K",
+          "form": "bétti"
+        },
+        {
+          "dialect": "M",
+          "form": "fén-ti"
+        },
+        {
+          "dialect": "M",
+          "form": "fét-ti"
+        },
+        {
+          "dialect": "ON",
+          "form": "ⲁⲛⲉⲛⲧⲓ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "hen-do"
+        }
+      ],
+      "english": [
+        "date",
+        "date-palm"
+      ],
+      "arabic_translation": "بلح",
+      "arabic_script": "بلح",
+      "ipa": "/ˈben.ti/",
+      "simple_roman": "benti",
+      "categories": [
+        "food",
+        "plant",
+        "agriculture"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "beṅ",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "beṅ"
+        },
+        {
+          "dialect": "K",
+          "form": "bāṅ"
+        }
+      ],
+      "english": [
+        "low",
+        "bleat"
+      ],
+      "arabic_translation": "ثغاء",
+      "arabic_script": "ثغاء",
+      "ipa": "/beŋ/",
+      "simple_roman": "beny",
+      "categories": [
+        "animal",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bēń",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "bēń"
+        },
+        {
+          "dialect": "K",
+          "form": "bei"
+        }
+      ],
+      "english": [
+        "leather milk-pail"
+      ],
+      "arabic_translation": "وعاء حليب جلدي",
+      "arabic_script": "وعاء حليب جلدي",
+      "ipa": "/beːɲ/",
+      "simple_roman": "beeny",
+      "categories": [
+        "agriculture",
+        "tool"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ber",
+      "pos": "num",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "ber"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "bēr"
+        }
+      ],
+      "english": [
+        "one",
+        "indefinite article"
+      ],
+      "variant_forms": [
+        "berbera-ṅ (one of those)"
+      ],
+      "arabic_translation": "واحد",
+      "arabic_script": "واحد",
+      "ipa": "/ber/",
+      "simple_roman": "ber",
+      "categories": [
+        "number",
+        "grammar"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "bĕr",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "KD",
+          "form": "bĕr"
+        },
+        {
+          "dialect": "Dai",
+          "form": "for"
+        }
+      ],
+      "english": [
+        "wood",
+        "tree",
+        "firewood"
+      ],
+      "usage_examples": [
+        "bĕr arō acacia.",
+        "bĕr-in kušar wooden key.",
+        "bĕr-ro sōli-gir crucify."
+      ],
+      "arabic_translation": "خشب",
+      "arabic_script": "خشب",
+      "ipa": "/ber/",
+      "simple_roman": "ber",
+      "categories": [
+        "nature",
+        "plant"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 22. Note phonetic distinctions between beń (pail) and bĕr (wood). Linked compound words like bennaua to their likely roots mentioned in the text."
+}

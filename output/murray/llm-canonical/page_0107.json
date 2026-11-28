@@ -1,0 +1,625 @@
+{
+  "book_page_number": 59,
+  "letter_section": "G",
+  "entries": [
+    {
+      "headword": "gei",
+      "pos": "v.t",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gei"
+        },
+        {
+          "dialect": "M",
+          "form": "gei"
+        }
+      ],
+      "english": [
+        "roof over with palm-trunks"
+      ],
+      "variant_forms": [
+        "geiyi (s.) float, raft of palm-trunks"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "hayi",
+          "meaning": "roof with grass"
+        }
+      ],
+      "arabic_translation": "سقف بجذوع النخل",
+      "arabic_script": "سقف بـجذوع النخل",
+      "ipa": "/ɡɛi/",
+      "simple_roman": "gei",
+      "categories": [
+        "house",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ay nōgga gei-re. = I roofed the house."
+    },
+    {
+      "headword": "gel",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gel"
+        },
+        {
+          "dialect": "D",
+          "form": "gel"
+        },
+        {
+          "dialect": "D",
+          "form": "gël"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kil-do"
+        },
+        {
+          "dialect": "Kdr",
+          "form": "kël"
+        }
+      ],
+      "english": [
+        "gazelle"
+      ],
+      "usage_examples": [
+        "gel-n bütul buck gazelle"
+      ],
+      "arabic_translation": "غزال",
+      "arabic_script": "غزال",
+      "ipa": "/ɡɛl/",
+      "simple_roman": "gel",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gel-n bütul bāre-re. = The buck gazelle jumped."
+    },
+    {
+      "headword": "gëledün",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "D",
+          "form": "gëledün"
+        },
+        {
+          "dialect": "M",
+          "form": "gëredün"
+        }
+      ],
+      "english": [
+        "swallow"
+      ],
+      "cognates": [
+        {
+          "language": "Greek",
+          "form": "χελιδών",
+          "meaning": "swallow"
+        }
+      ],
+      "arabic_translation": "سنونو",
+      "arabic_script": "سنونو",
+      "ipa": "/ɡɛ.lɛ.ˈdun/",
+      "simple_roman": "geledun",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "loanword_source": "Greek",
+      "is_archaic": false
+    },
+    {
+      "headword": "gëli",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gëli"
+        },
+        {
+          "dialect": "D",
+          "form": "gëli"
+        },
+        {
+          "dialect": "M",
+          "form": "gëli"
+        },
+        {
+          "dialect": "ON",
+          "form": "σελ"
+        },
+        {
+          "dialect": "Dai",
+          "form": "kellé"
+        },
+        {
+          "dialect": "Mid",
+          "form": "këli"
+        }
+      ],
+      "english": [
+        "red"
+      ],
+      "variant_forms": [
+        "gël-an (v.i.) grow red",
+        "gëla-kir (v.t.) redden",
+        "gëliyar (adj.) reddish"
+      ],
+      "usage_examples": [
+        "šärti gëli copper",
+        "wíssi gëli Venus",
+        "gëllad a very red sort of date"
+      ],
+      "cognates": [
+        {
+          "language": "Nilotic",
+          "form": "kwaro",
+          "meaning": "red"
+        },
+        {
+          "language": "Hamitic",
+          "form": "kiri",
+          "meaning": "colored"
+        }
+      ],
+      "arabic_translation": "أحمر",
+      "arabic_script": "أحمر",
+      "ipa": "/ˈɡɛ.li/",
+      "simple_roman": "geli",
+      "categories": [
+        "color"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "id-n gëli en-e? = Is it a red man?"
+    },
+    {
+      "headword": "geli-tō",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "geli-tō"
+        },
+        {
+          "dialect": "K",
+          "form": "gelil-tōní",
+          "plural": "plural"
+        }
+      ],
+      "english": [
+        "little",
+        "few"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "qalil",
+          "meaning": "few"
+        }
+      ],
+      "arabic_translation": "قليل",
+      "arabic_script": "قليل",
+      "ipa": "/ɡɛ.li.ˈtoː/",
+      "simple_roman": "geli-too",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "intermediate",
+      "root": "tōd",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false,
+      "example_sentence": "gelitō gelitō-rini. = little by little."
+    },
+    {
+      "headword": "gem",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gem"
+        },
+        {
+          "dialect": "M",
+          "form": "gen"
+        }
+      ],
+      "english": [
+        "year"
+      ],
+      "usage_examples": [
+        "gem gōro last year"
+      ],
+      "arabic_translation": "سنة",
+      "arabic_script": "سنة",
+      "ipa": "/ɡɛm/",
+      "simple_roman": "gem",
+      "categories": [
+        "time"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "gem gōro ay dakkir. = I stayed last year."
+    },
+    {
+      "headword": "gëm",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gëm"
+        },
+        {
+          "dialect": "M",
+          "form": "gëm"
+        }
+      ],
+      "english": [
+        "cloud"
+      ],
+      "cognates": [
+        {
+          "language": "Arabic",
+          "form": "gaim",
+          "meaning": "cloud"
+        }
+      ],
+      "arabic_translation": "غيم",
+      "arabic_script": "غيم",
+      "ipa": "/ɡɛm/",
+      "simple_roman": "gem",
+      "categories": [
+        "nature",
+        "weather"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Arabic",
+      "is_archaic": false
+    },
+    {
+      "headword": "gen",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gen"
+        },
+        {
+          "dialect": "D",
+          "form": "gen"
+        },
+        {
+          "dialect": "M",
+          "form": "gen"
+        },
+        {
+          "dialect": "ON",
+          "form": "von-ð"
+        }
+      ],
+      "english": [
+        "be",
+        "stand"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "gan",
+          "meaning": "be"
+        },
+        {
+          "language": "Nilotic",
+          "form": "gin",
+          "meaning": "stand"
+        }
+      ],
+      "arabic_translation": "يكون",
+      "arabic_script": "كَوْن",
+      "ipa": "/ɡɛn/",
+      "simple_roman": "gen",
+      "categories": [
+        "grammar",
+        "action"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gen",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gen"
+        },
+        {
+          "dialect": "M",
+          "form": "gen"
+        },
+        {
+          "dialect": "M",
+          "form": "gën"
+        },
+        {
+          "dialect": "Dai",
+          "form": "ken"
+        }
+      ],
+      "english": [
+        "good",
+        "better"
+      ],
+      "variant_forms": [
+        "gen-kidir (v.t.) prefer"
+      ],
+      "arabic_translation": "جيد",
+      "arabic_script": "جيد",
+      "ipa": "/ɡɛn/",
+      "simple_roman": "gen",
+      "categories": [
+        "emotion"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false,
+      "example_sentence": "ter gen-e. = It is good."
+    },
+    {
+      "headword": "gend",
+      "pos": "v.i",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gend"
+        },
+        {
+          "dialect": "M",
+          "form": "gend"
+        }
+      ],
+      "english": [
+        "make peace",
+        "be reconciled",
+        "sanctify",
+        "go in peace"
+      ],
+      "variant_forms": [
+        "gend-īd (s.) departure",
+        "gendi-kir (v.t.) reconcile",
+        "gen-gid (s.) peace",
+        "gen-kanē (s.) gratitude"
+      ],
+      "cognates": [
+        {
+          "language": "Semitic",
+          "form": "geled",
+          "meaning": "treaty of peace"
+        }
+      ],
+      "arabic_translation": "يصالح",
+      "arabic_script": "يصالح",
+      "ipa": "/ɡɛnd/",
+      "simple_roman": "gend",
+      "categories": [
+        "emotion",
+        "action"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "loanword_source": "Semitic",
+      "is_archaic": false
+    },
+    {
+      "headword": "ger",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ger"
+        },
+        {
+          "dialect": "K",
+          "form": "gëu"
+        },
+        {
+          "dialect": "D",
+          "form": "gëu"
+        },
+        {
+          "dialect": "Dai",
+          "form": "oger"
+        },
+        {
+          "dialect": "Mid",
+          "form": "uggur"
+        }
+      ],
+      "english": [
+        "blood"
+      ],
+      "variant_forms": [
+        "gëw-an (v.i.) bleed",
+        "guw (v.t.) cup for bleeding"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "goror",
+          "meaning": "nose-bleeding"
+        },
+        {
+          "language": "Central African",
+          "form": "aghūi",
+          "meaning": "blood"
+        }
+      ],
+      "arabic_translation": "دم",
+      "arabic_script": "دم",
+      "ipa": "/ɡɛr/",
+      "simple_roman": "ger",
+      "categories": [
+        "body"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "geran",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "Dai",
+          "form": "geran"
+        }
+      ],
+      "english": [
+        "brother-in-law"
+      ],
+      "arabic_translation": "صهر",
+      "arabic_script": "صهر",
+      "ipa": "/ˈɡɛ.ran/",
+      "simple_roman": "geran",
+      "categories": [
+        "family"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": true
+    },
+    {
+      "headword": "gerbur",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "M",
+          "form": "gerbur"
+        }
+      ],
+      "english": [
+        "sort of fish"
+      ],
+      "arabic_translation": "نوع من السمك",
+      "arabic_script": "نوع من السمك",
+      "ipa": "/ˈɡɛr.bur/",
+      "simple_roman": "gerbur",
+      "categories": [
+        "animal",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "ger-ō",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "ger-ō"
+        },
+        {
+          "dialect": "Dai",
+          "form": "koré"
+        }
+      ],
+      "english": [
+        "flour and water mixture"
+      ],
+      "cognates": [
+        {
+          "language": "Hamitic",
+          "form": "garo",
+          "meaning": "beverage"
+        }
+      ],
+      "arabic_translation": "عصيدة",
+      "arabic_script": "عصيدة",
+      "ipa": "/ɡɛ.ˈroː/",
+      "simple_roman": "ger-oo",
+      "categories": [
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "geren",
+      "pos": "adj",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "geren"
+        },
+        {
+          "dialect": "D",
+          "form": "geren"
+        }
+      ],
+      "english": [
+        "uneven",
+        "rugged"
+      ],
+      "arabic_translation": "وعر",
+      "arabic_script": "وعر",
+      "ipa": "/ˈɡɛ.rɛn/",
+      "simple_roman": "geren",
+      "categories": [
+        "nature"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    },
+    {
+      "headword": "gergad-āy",
+      "pos": "n",
+      "forms": [
+        {
+          "dialect": "K",
+          "form": "gergad-āy"
+        },
+        {
+          "dialect": "D",
+          "form": "gergad-āy"
+        },
+        {
+          "dialect": "KD",
+          "form": "gölgöd-āy"
+        }
+      ],
+      "english": [
+        "frog"
+      ],
+      "arabic_translation": "ضفدع",
+      "arabic_script": "ضفدع",
+      "ipa": "/ɡɛr.ɡad.ˈaːi/",
+      "simple_roman": "gergadaay",
+      "categories": [
+        "animal"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "is_archaic": false
+    }
+  ],
+  "extraction_notes": "Extracted entries from page 59. Note the phonetic variation between 'l' and 'r' in dialects (gëledün vs gëredün). 'ger-ō' refers to a specific traditional preparation of flour and water."
+}

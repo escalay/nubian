@@ -1,0 +1,1618 @@
+{
+  "page_number": 207,
+  "total_entries": 73,
+  "entries": [
+    {
+      "headword": "ta˘ǧóm",
+      "headword_simple": "tagom",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and strike"
+      ],
+      "verb_forms": {
+        "imperative": "táǧom!, taǧóm! (§ 1912)"
+      },
+      "arabic_translation": "يأتي ويضرب",
+      "categories": [
+        "verb",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "taǧóm˘an",
+      "headword_simple": "tagoman",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and strike",
+        "let come and strike"
+      ],
+      "arabic_translation": "يأمر بالضرب",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘ǧór",
+      "headword_simple": "tagor",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and reap"
+      ],
+      "verb_forms": {
+        "imperative": "táǧōr!, taǧór! (§ 1913)"
+      },
+      "arabic_translation": "يأتي ويحصد",
+      "categories": [
+        "verb",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "taǧór˘an",
+      "headword_simple": "tagoran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and reap",
+        "let come and reap"
+      ],
+      "arabic_translation": "يأمر بالحصد",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘ǧú",
+      "headword_simple": "tagu",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and go",
+        "come and proceed"
+      ],
+      "verb_forms": {
+        "imperative": "táǧu!, taǧú! (§ 1912)"
+      },
+      "arabic_translation": "يأتي ويذهب",
+      "categories": [
+        "verb",
+        "motion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "taǧŭ˘an",
+      "headword_simple": "taguan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3858",
+        "3905"
+      ],
+      "english": [
+        "tell to come and go",
+        "let come and go"
+      ],
+      "arabic_translation": "يأمر بالذهاب",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘ǧúgur",
+      "headword_simple": "tagugur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and burn"
+      ],
+      "arabic_translation": "يأتي ويحرق",
+      "categories": [
+        "verb",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "taǧúgur˘an",
+      "headword_simple": "taguguran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and burn",
+        "let come and burn"
+      ],
+      "arabic_translation": "يأمر بالحرق",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘haddıré",
+      "headword_simple": "tahaddire",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and make ready",
+        "come and prepare"
+      ],
+      "arabic_translation": "يأتي ويجهز",
+      "categories": [
+        "verb",
+        "preparation"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "tahaddırér˘an",
+      "headword_simple": "tahaddireran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and make ready",
+        "let come and make ready"
+      ],
+      "arabic_translation": "يأمر بالتجهيز",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘haddırégır",
+      "headword_simple": "tahaddiregir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and make ready",
+        "come and prepare"
+      ],
+      "arabic_translation": "يأتي ويجهز",
+      "categories": [
+        "verb",
+        "dialect"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "tahaddırégır˘an",
+      "headword_simple": "tahaddiregiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and make ready",
+        "let come and make ready"
+      ],
+      "arabic_translation": "يأمر بالتجهيز",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘hallısé",
+      "headword_simple": "tahallise",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and save",
+        "come and finish"
+      ],
+      "arabic_translation": "يأتي ويخلص",
+      "categories": [
+        "verb",
+        "completion"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "tahallısér˘an",
+      "headword_simple": "tahalliseran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and save",
+        "let come and save"
+      ],
+      "arabic_translation": "يأمر بالخلاص",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘ír",
+      "headword_simple": "tair",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and count"
+      ],
+      "arabic_translation": "يأتي ويعد",
+      "categories": [
+        "verb",
+        "count"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "taír˘an",
+      "headword_simple": "tairan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and count",
+        "let come and count"
+      ],
+      "arabic_translation": "يأمر بالعد",
+      "arabic_script": "",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘ídd(ı)",
+      "headword_simple": "taidd(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and ask"
+      ],
+      "verb_forms": {
+        "imperative": "taíddı!"
+      },
+      "arabic_translation": "يأتي ويسأل",
+      "categories": [
+        "verb",
+        "communication"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "taídd˘an",
+      "headword_simple": "taiddan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and ask",
+        "let come and ask"
+      ],
+      "arabic_translation": "يأمر بالسؤال",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘ıgídd(ı)",
+      "headword_simple": "taigidd(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and water"
+      ],
+      "verb_forms": {
+        "imperative": "taıgíddı!"
+      },
+      "arabic_translation": "يأتي ويسقي",
+      "categories": [
+        "verb",
+        "agriculture"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "taıgídd˘an",
+      "headword_simple": "taigiddan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and water",
+        "let come and water"
+      ],
+      "arabic_translation": "يأمر بالسقاية",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘índ(ı)",
+      "headword_simple": "taind(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and lift"
+      ],
+      "verb_forms": {
+        "imperative": "taíndı!"
+      },
+      "arabic_translation": "يأتي ويرفع",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "taínd˘an",
+      "headword_simple": "taindan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and lift",
+        "let come and lift"
+      ],
+      "arabic_translation": "يأمر بالرفع",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘íñır",
+      "headword_simple": "tainir",
+      "pos": "v.i. and t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and wait for",
+        "come and wait"
+      ],
+      "arabic_translation": "يأتي وينتظر",
+      "categories": [
+        "verb"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "taíñır˘an",
+      "headword_simple": "tainiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and wait for",
+        "let come and wait for"
+      ],
+      "arabic_translation": "يأمر بالانتظار",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘káčč(ı)",
+      "headword_simple": "takacc(i)",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and play"
+      ],
+      "verb_forms": {
+        "imperative": "takáččı!"
+      },
+      "arabic_translation": "يأتي ويلعب",
+      "categories": [
+        "verb",
+        "leisure"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "takáčč˘an",
+      "headword_simple": "takaccan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and play",
+        "let come and play"
+      ],
+      "arabic_translation": "يأمر باللعب",
+      "categories": [
+        "verb",
+        "causative"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘kál",
+      "headword_simple": "takal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and eat"
+      ],
+      "verb_forms": {
+        "present": "butakállan",
+        "imperative": "tákal!, takál! (§ 1912)"
+      },
+      "arabic_translation": "يأتي ويأكل",
+      "categories": [
+        "verb",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 207
+    },
+    {
+      "headword": "takál˘an",
+      "headword_simple": "takalan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and eat",
+        "let come and eat"
+      ],
+      "arabic_translation": "قل له يأتي ويأكل، دعه يأتي ويأكل",
+      "categories": [
+        "action",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘kálgır",
+      "headword_simple": "takalgir",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and make bread"
+      ],
+      "arabic_translation": "يأتي ويخبز",
+      "categories": [
+        "action",
+        "food"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "takálgır˘an",
+      "headword_simple": "takalgiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and make bread",
+        "let come and make bread"
+      ],
+      "arabic_translation": "قل له يأتي ويخبز",
+      "categories": [
+        "action",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘kalgídd(ı)",
+      "headword_simple": "takalgiddi",
+      "pos": "v.t.",
+      "english": [
+        "come and feed (t.)"
+      ],
+      "verb_forms": {
+        "imperative": "takalgíddi! (N. -lkí-)"
+      },
+      "etymology": "[N. -lkí-; §§ 3866-7]",
+      "arabic_translation": "يأتي ويطعم",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "takalgídd˘an",
+      "headword_simple": "takalgiddan",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and feed (t.)",
+        "let come and feed (t.)"
+      ],
+      "etymology": "[N. -lkí-; §§ 3890ff., 3905]",
+      "arabic_translation": "قل له يأتي ويطعم",
+      "categories": [
+        "action",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘káŕğ(ı)",
+      "headword_simple": "takarg(i)",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and testify"
+      ],
+      "verb_forms": {
+        "imperative": "takáŕği!, -káğği!"
+      },
+      "arabic_translation": "يأتي ويشهد",
+      "categories": [
+        "legal",
+        "speech"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "takáŕğ˘an",
+      "headword_simple": "takargan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and testify",
+        "let come and testify"
+      ],
+      "etymology": "(-káğğ-)",
+      "arabic_translation": "قل له يأتي ويشهد",
+      "categories": [
+        "legal",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘kás",
+      "headword_simple": "takas",
+      "pos": "v.t. and i.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and draw"
+      ],
+      "verb_forms": {
+        "imperative": "tákas!, takás! (§ 1912)"
+      },
+      "arabic_translation": "يأتي ويغرف",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "takás˘an",
+      "headword_simple": "takasan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and draw",
+        "let come and draw"
+      ],
+      "arabic_translation": "قل له يأتي ويغرف",
+      "categories": [
+        "action",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘kób",
+      "headword_simple": "takob",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and shut"
+      ],
+      "verb_forms": {
+        "imperative": "tákop!, takóp! (§ 1912)"
+      },
+      "arabic_translation": "يأتي ويغلق",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "takób˘an",
+      "headword_simple": "takoban",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and shut",
+        "let come and shut"
+      ],
+      "verb_forms": {
+        "participle": "-k˘k- < -g˘k- (§ 569), -t˘t- < -g˘t- (§ 707)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "álık˘kób dıt˘takóbıran",
+          "english": "let come and shut the doors."
+        }
+      ],
+      "arabic_translation": "قل له يأتي ويغلق",
+      "categories": [
+        "action",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘kúddeğır",
+      "headword_simple": "takuddegir",
+      "pos": "v.t.",
+      "english": [
+        "come and burn"
+      ],
+      "etymology": "[N. -ekır-, -ehır-; §§ 3866-7]",
+      "arabic_translation": "يأتي ويحرق",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "takúddeğır˘an",
+      "headword_simple": "takuddegiran",
+      "pos": "v.t.",
+      "english": [
+        "tell to come and burn",
+        "let come and burn"
+      ],
+      "etymology": "[N. -ekır-, -ehır-; §§ 3890ff., 3905]",
+      "arabic_translation": "قل له يأتي ويحرق",
+      "categories": [
+        "action",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘kúğur",
+      "headword_simple": "takugur",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and place on"
+      ],
+      "arabic_translation": "يأتي ويضع فوق",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "takúğur˘an",
+      "headword_simple": "takuguran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and place on",
+        "let come and place on"
+      ],
+      "arabic_translation": "قل له يأتي ويضع فوق",
+      "categories": [
+        "action",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘kús",
+      "headword_simple": "takus",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and open"
+      ],
+      "verb_forms": {
+        "imperative": "tákus!, takús! (§ 1912)"
+      },
+      "arabic_translation": "يأتي ويفتح",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "takús˘an",
+      "headword_simple": "takusan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and open",
+        "let come and open"
+      ],
+      "arabic_translation": "قل له يأتي ويفتح",
+      "categories": [
+        "action",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘mắğ",
+      "headword_simple": "tamag",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and steal"
+      ],
+      "verb_forms": {
+        "imperative": "támāk!, tamák! (§ 1913)"
+      },
+      "arabic_translation": "يأتي ويسرق",
+      "categories": [
+        "crime",
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "tamắğ˘an",
+      "headword_simple": "tamagan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and steal",
+        "let come and steal"
+      ],
+      "arabic_translation": "قل له يأتي ويسرق",
+      "categories": [
+        "crime",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘mér",
+      "headword_simple": "tamer",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and cut"
+      ],
+      "verb_forms": {
+        "imperative": "támer!, tamér! (§ 1912)"
+      },
+      "arabic_translation": "يأتي ويقطع",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "tamér˘an",
+      "headword_simple": "tameran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and cut",
+        "let come and cut"
+      ],
+      "arabic_translation": "قل له يأتي ويقطع",
+      "categories": [
+        "action",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘mṓr",
+      "headword_simple": "tamoor",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and bind"
+      ],
+      "verb_forms": {
+        "imperative": "támor!, tamór! (§ 1913)"
+      },
+      "arabic_translation": "يأتي ويربط",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "tamṓr˘an",
+      "headword_simple": "tamooran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and bind",
+        "let come and bind"
+      ],
+      "arabic_translation": "قل له يأتي ويربط",
+      "categories": [
+        "action",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘nál",
+      "headword_simple": "tanal",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and see",
+        "come and look"
+      ],
+      "verb_forms": {
+        "imperative": "tánal!, tanál! (§ 1912)"
+      },
+      "arabic_translation": "يأتي ويرى، يأتي وينظر",
+      "categories": [
+        "perception"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "tanál˘an",
+      "headword_simple": "tanalan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and see",
+        "let come and see"
+      ],
+      "arabic_translation": "قل له يأتي ويرى",
+      "categories": [
+        "perception",
+        "jussive"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "ta˘nḗr",
+      "headword_simple": "taneer",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and sleep"
+      ],
+      "verb_forms": {
+        "imperative": "tánēr!, tanḗr! (§ 1913)"
+      },
+      "arabic_translation": "يأتي وينام",
+      "categories": [
+        "action"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 207
+    },
+    {
+      "headword": "tanér-an",
+      "headword_simple": "taneran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and sleep",
+        "let come and sleep"
+      ],
+      "arabic_translation": "قل له أن يأتي وينام",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "ta-ní",
+      "headword_simple": "tani",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and drink"
+      ],
+      "verb_forms": {
+        "imperative": "tánıl (occ. táníl!), taníl (occ. taníl!)"
+      },
+      "arabic_translation": "يأتي ويشرب",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "taní-an",
+      "headword_simple": "tanian",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and drink",
+        "let come and drink"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "âı˘butanírı",
+          "english": "and (§ 5609)"
+        },
+        {
+          "nubian": "âı˘tabunírı",
+          "english": "I shall come and drink."
+        }
+      ],
+      "arabic_translation": "قل له أن يأتي ويشرب",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "ta-nóg",
+      "headword_simple": "tanog",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and go"
+      ],
+      "verb_forms": {
+        "imperative": "tánok!, tanók!"
+      },
+      "arabic_translation": "يأتي ويذهب",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "tanóg-an",
+      "headword_simple": "tanogan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and go",
+        "let come and go"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ékkonom˘bıtanógrı",
+          "english": "I shall (I'll § 5383) come (sc. to you) and go with you."
+        },
+        {
+          "nubian": "tékk˘árgonon˘tanógan",
+          "english": "tell him (her) to come and go with us."
+        }
+      ],
+      "arabic_translation": "قل له أن يأتي ويذهب",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "táŋg-ır",
+      "headword_simple": "tanggir",
+      "pos": "v.t. caus.",
+      "grammar_refs": [
+        "§ 3688"
+      ],
+      "english": [
+        "cause or allow to come",
+        "send"
+      ],
+      "verb_forms": {
+        "present": "âı˘táŋgıddı (§ 1806), er˘táŋgírı (-rı, -rı̈); fut. âı˘bıtáŋgıddı (but-); perf. âı˘táŋgırkorı"
+      },
+      "arabic_translation": "يجعله يأتي / يرسل",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "táñgır-an",
+      "headword_simple": "tangiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3904"
+      ],
+      "english": [
+        "tell to cause or allow to come",
+        "let send"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "ta-óbır",
+      "headword_simple": "taobir",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and invert (etc.)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "taóbır",
+          "english": "see s.v. óbır"
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "taóbır-an",
+      "headword_simple": "taobiran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and invert (etc.)",
+        "let come and invert (etc.)"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "ta-óčč(ı)",
+      "headword_simple": "taočči",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and drag (etc.)"
+      ],
+      "verb_forms": {
+        "imperative": "taóččı!"
+      },
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "taóčč-an",
+      "headword_simple": "taoččan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and drag (etc.)",
+        "let come and drag (etc.)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "kúbkı˘taóččıwé",
+          "english": "come (pl.) and tow the boat."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "ta-óǧı",
+      "headword_simple": "taoǧi",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and carry (etc.)"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "taóǧ-an",
+      "headword_simple": "taoǧan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and carry (etc.)",
+        "let come and carry (etc.)"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "ta-ós",
+      "headword_simple": "taos",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and cause to issue (etc.)"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "íw˘wélgı˘taós (-w˘w- < -n˘w- § 720)",
+          "english": "come and turn this dog out."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "taós-an",
+      "headword_simple": "taosan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and cause to issue (etc.)",
+        "let come and cause to issue (etc.)"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "ta-ošóšk(ı)",
+      "headword_simple": "taošoški",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3866-7"
+      ],
+      "english": [
+        "come and drag (etc.)"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "taošóšk-an",
+      "headword_simple": "taošoškan",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3905"
+      ],
+      "english": [
+        "tell to come and drag (etc.)",
+        "let come and drag (etc.)"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "tár-an",
+      "headword_simple": "taran",
+      "pos": "v.t.",
+      "grammar_refs": [
+        "§§ 3890ff.",
+        "3899"
+      ],
+      "english": [
+        "tell to come",
+        "let come"
+      ],
+      "verb_forms": {
+        "imperative": "táran! (-rá!, tárál!)"
+      },
+      "arabic_translation": "يطلب منه الحضور",
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "tār-ɛg-ā́g-",
+      "headword_simple": "taregaag",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 4071ff."
+      ],
+      "english": [
+        "be about to come"
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    },
+    {
+      "headword": "tār-ɛ-dól-",
+      "headword_simple": "taredol",
+      "pos": "v.i.",
+      "grammar_refs": [
+        "§§ 4016-17",
+        "4022",
+        "4027",
+        "§ 1178"
+      ],
+      "english": [
+        "be about to come"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "ǧéksum˘bāšā˘tārɛdólsuw˘wɛkídkı˘gɛndıgírkorā (-w˘w- < -n˘w- § 720)",
+          "english": "when Jackson Pasha was about to come they mended it, i.e. they mended it just before J.P. came."
+        }
+      ],
+      "categories": [
+        "verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 207
+    }
+  ]
+}

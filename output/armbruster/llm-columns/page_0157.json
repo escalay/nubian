@@ -1,0 +1,695 @@
+{
+  "page_number": 157,
+  "total_entries": 23,
+  "entries": [
+    {
+      "headword": "mέdı˘",
+      "headword_simple": "medi",
+      "grammar_refs": [
+        "§1930",
+        "§§3877ff"
+      ],
+      "english": [
+        "to sign",
+        "to seal"
+      ],
+      "verb_forms": {
+        "present": "medēred-άg-"
+      },
+      "usage_examples": [
+        {
+          "nubian": "mεdέbūlgı˘nálkori",
+          "english": "(a) I saw (have seen) the one that is signed; (b) I saw (have seen) that it was signed."
+        },
+        {
+          "nubian": "ğawáb˘hıtmέbūn, mεdέbūmunun",
+          "english": "the letter is sealed, not signed."
+        }
+      ],
+      "categories": [
+        "Verbs"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mέdı˘",
+      "headword_simple": "medi",
+      "pos": "indef. pron.",
+      "grammar_refs": [
+        "§2672",
+        "§§5169, 5476"
+      ],
+      "english": [
+        "very little",
+        "hardly anything",
+        "almost nothing"
+      ],
+      "object_form": "-dıg˘",
+      "verb_forms": {
+        "present": "mέdı - -menın?"
+      },
+      "usage_examples": [
+        {
+          "nubian": "tεr˘mέdıgı˘íwmunun",
+          "english": "(s)he hardly forgets the slightest thing."
+        },
+        {
+          "nubian": "tεr˘mέdıgı˘uñúrmunū, lákın˘tέm˘báfiñıd˘digrí",
+          "english": "(s)he knows (lit. doesn't know) hardly anything, but (s)he talks much, lit. ...his (her) talk is much."
+        }
+      ],
+      "arabic_script": "ميدي",
+      "categories": [
+        "Grammar: Pronoun"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mέdnε˘",
+      "headword_simple": "medne",
+      "pos": "n.",
+      "english": [
+        "Cairo",
+        "city"
+      ],
+      "object_form": "mέdnεg˘",
+      "verb_forms": {
+        "present": "mednan-an- (§3910β) v.i."
+      },
+      "usage_examples": [
+        {
+          "nubian": "mέdnεr˘nókkoran",
+          "english": "they went (have gone) to Cairo."
+        },
+        {
+          "nubian": "mέdn˘áŋkoran",
+          "english": "they went (have gone) to Cairo."
+        },
+        {
+          "nubian": "mέdnεrtōn˘tăgoran",
+          "english": "they came (have come) from Cairo."
+        }
+      ],
+      "etymology": "[ مدينة < city ]",
+      "arabic_translation": "مدينة",
+      "arabic_script": "مدينة",
+      "categories": [
+        "Location"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mεdnέn-d(i)˘",
+      "headword_simple": "mednen-di",
+      "pos": "adj.",
+      "grammar_refs": [
+        "§§2545 ff."
+      ],
+      "english": [
+        "Cairene"
+      ],
+      "categories": [
+        "Adjective"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": false,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mέdresa˘",
+      "headword_simple": "medresa",
+      "pos": "n.",
+      "english": [
+        "school"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mέdresa˘",
+          "english": "= madrăsă˘"
+        }
+      ],
+      "categories": [
+        "Education"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mεglúb˘",
+      "headword_simple": "meglub",
+      "pos": "adj., n.",
+      "english": [
+        "defeated",
+        "overcome",
+        "defeated party",
+        "loser"
+      ],
+      "object_form": "-úbk(ı)˘, -úpk(ı)˘, -ki˘",
+      "plural_form": "-úbı˘",
+      "etymology": "[ مغلوب < id. ]",
+      "arabic_script": "مغلوب",
+      "categories": [
+        "Adjective",
+        "People"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mεhεdi˘",
+      "headword_simple": "mehedi",
+      "pos": "n.",
+      "english": [
+        "the Mahdi",
+        "Guided"
+      ],
+      "object_form": "-dıg˘",
+      "verb_forms": {
+        "present": "mehedín-d(i) (§§2545 ff.) adj."
+      },
+      "usage_examples": [
+        {
+          "nubian": "mεhεdi˘",
+          "english": "= máhdı˘"
+        }
+      ],
+      "etymology": "[ مَهْدِيّ < Guided §1389 ]",
+      "arabic_script": "مَهْدِي",
+      "categories": [
+        "People",
+        "Religion",
+        "History"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mεhεdíje˘",
+      "headword_simple": "mehedije",
+      "pos": "n.",
+      "english": [
+        "time of the Mahdi"
+      ],
+      "object_form": "-jεg˘",
+      "etymology": "[ مَهْدِيَّة < id. ]",
+      "arabic_script": "مَهْدِيَّة",
+      "categories": [
+        "History"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mεhéla˘",
+      "headword_simple": "mehela",
+      "pos": "n.",
+      "english": [
+        "El-Maheila",
+        "name of the desert track from Timenár to Mérowe"
+      ],
+      "object_form": "-lag˘",
+      "usage_examples": [
+        {
+          "nubian": "mεhέlagen˘nókkoran",
+          "english": "they went (have gone) by the mehéla."
+        }
+      ],
+      "etymology": "[ سِكَّة المَحيلة sīkkat elmehēla ]",
+      "arabic_script": "سِكَّة المَحيلة",
+      "categories": [
+        "Location"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mεhéll(i)˘",
+      "headword_simple": "mehelli",
+      "pos": "n.",
+      "english": [
+        "place"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mεhéll(i)˘",
+          "english": "= máháll(i)˘"
+        }
+      ],
+      "categories": [
+        "General"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mέkkı˘",
+      "headword_simple": "mekki",
+      "pos": "n.",
+      "english": [
+        "Mekki",
+        "a man's name"
+      ],
+      "object_form": "-kıg˘",
+      "etymology": "[ مَكِّي Meccan ]",
+      "arabic_script": "مَكِّي",
+      "categories": [
+        "People"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mέksεb˘",
+      "headword_simple": "mekseb",
+      "pos": "n.",
+      "english": [
+        "gain",
+        "profit"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mέksεb˘",
+          "english": "= máksáb˘"
+        }
+      ],
+      "categories": [
+        "Economic"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 1,
+      "_page": 157
+    },
+    {
+      "headword": "mékseb",
+      "headword_simple": "mekseb",
+      "pos": "n.",
+      "english": [
+        "gain",
+        "profit"
+      ],
+      "object_form": "mɛksébk(ı)˘, -épk(ı)˘, -ki˘.",
+      "plural_form": "méksɛbı˘",
+      "verb_forms": {
+        "present": "méksɛhn˘u, -sɛm˘c"
+      },
+      "usage_examples": [],
+      "arabic_translation": "مكسب",
+      "arabic_script": "مكسب",
+      "categories": [
+        "economy"
+      ],
+      "difficulty": "intermediate",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 157
+    },
+    {
+      "headword": "mékteb˘",
+      "headword_simple": "mekteb",
+      "pos": "n.",
+      "english": [
+        "place for writing, etc."
+      ],
+      "etymology": "[= máktåb˘]",
+      "arabic_translation": "مكتب",
+      "arabic_script": "مكتب",
+      "ipa": "/ˈmektɛb/",
+      "categories": [
+        "education",
+        "place"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 2,
+      "_page": 157
+    },
+    {
+      "headword": "-mɛn˘",
+      "headword_simple": "-men",
+      "pos": "particle",
+      "grammar_refs": [
+        "§4279",
+        "§§3087, 3075",
+        "§951",
+        "§§4256-8",
+        "§§2919ff."
+      ],
+      "english": [
+        "not",
+        "isn't it?"
+      ],
+      "verb_forms": {
+        "present": "-mendi? (am I not?), -menın? (are you not?), -mɛn? (is (s)he not?), -mendu? (are we/you pl. not?), -mɛndan? (are they not?)"
+      },
+      "usage_examples": [
+        {
+          "nubian": "X. tágoná? Y. álımen? (don't you mean) 'áli?, lit. isn't it 'áli?",
+          "english": "Did (has) he come? (Don't you mean) Ali?, lit. isn't it Ali?"
+        },
+        {
+          "nubian": "X. íŋgı˘sókke˘. Y. telegráfmɛn?",
+          "english": "Take this. (It's) a telegram (isn't it)?"
+        },
+        {
+          "nubian": "X. dénı. Y. mındílgımɛn?",
+          "english": "Give it me. (You mean give you) the handkerchief (don't you)?"
+        },
+        {
+          "nubian": "X. kıtápk˘étta˘. Y. gέlemmé? (-mm- < -gm- §601)",
+          "english": "Bring the book. (Am I not to bring) the red one?"
+        },
+        {
+          "nubian": "kám˘halármɛnın? and kám˘halármɛn?",
+          "english": "Isn't the camel in the desert?"
+        },
+        {
+          "nubian": "kámıl˘halármɛndan?",
+          "english": "Aren't the camels in the desert?"
+        },
+        {
+          "nubian": "X. rijál˘goríččɛǧ˘ǧāntíkkoran? (-ǧ-u-ǧ- < -d-u-ǧ- §550) Y. gálımɛnın?",
+          "english": "They (have) sold it for six dollars. Isn't it dear?"
+        }
+      ],
+      "etymology": "[< m- negative (§4561) + -ɛn˘ is, or. it is not]",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 157
+    },
+    {
+      "headword": "-mɛn˘?",
+      "headword_simple": "-men?",
+      "pos": "particle",
+      "grammar_refs": [
+        "§4280",
+        "§§3118-19"
+      ],
+      "english": [
+        "not?"
+      ],
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 157
+    },
+    {
+      "headword": "-mɛn-, -mén-",
+      "headword_simple": "-men, -men",
+      "pos": "conj.",
+      "grammar_refs": [
+        "§1998",
+        "§1999",
+        "§§6093-4",
+        "§§6095-6"
+      ],
+      "english": [
+        "but",
+        "on the contrary",
+        "however",
+        "yes but"
+      ],
+      "compounds": [
+        {
+          "form": "-mɛn˘",
+          "meaning": "suffix form"
+        }
+      ],
+      "usage_examples": [
+        {
+          "nubian": "X. ɛsmán˘sέ? Y. bímɛntān˘.",
+          "english": "Where's 'Othman? Well, he'll come (quasi he's not here now but...)."
+        },
+        {
+          "nubian": "X. tágomɛn? Y. ólgonun, bímɛntān˘.",
+          "english": "Hasn't (s)he (it) come? Not yet, but (s)he (it) will."
+        },
+        {
+          "nubian": "Z. ólgonun, búmɛntān˘.",
+          "english": "Not yet, but (s)he (it) will."
+        },
+        {
+          "nubian": "X. tágorandέ? Y. ólgonum˘bímɛntāran˘ and Z. ólgonum˘búmɛntāran˘",
+          "english": "Have they come? Not yet; however, they will."
+        },
+        {
+          "nubian": "X. nókkorandέ? Y. ólgonum˘bímɛnnogran˘ and Z. ólgonum˘búmɛnnogran˘",
+          "english": "Have they gone? Not yet, but they will."
+        }
+      ],
+      "etymology": "[= بَلْ AZN, p. 319] [< m- negative (§4561) + -ɛn˘ is, or. it is not sc. as you say]",
+      "arabic_translation": "بل",
+      "arabic_script": "بَلْ",
+      "categories": [
+        "grammar"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 2,
+      "_page": 157
+    },
+    {
+      "headword": "˘mén...?",
+      "headword_simple": "men",
+      "pos": "particle",
+      "grammar_refs": [
+        "§5605"
+      ],
+      "english": [
+        "and"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "˘mén...?",
+          "english": "and (infixed in verb-complex)"
+        }
+      ],
+      "ipa": "/mɛn/",
+      "categories": [
+        "grammar",
+        "conjunctions"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 157
+    },
+    {
+      "headword": "-mɛn-?",
+      "headword_simple": "men",
+      "pos": "adv.",
+      "grammar_refs": [
+        "§4423",
+        "§5962-3",
+        "§4560"
+      ],
+      "english": [
+        "why...?"
+      ],
+      "verb_forms": {
+        "present": "always preceded by personal or demonstrative pronoun; constructed with positive verb or negative interrogative verb or interrogative sign of predication"
+      },
+      "usage_examples": [
+        {
+          "nubian": "ɛr˘mém˘bódin?",
+          "english": "why do you run?"
+        },
+        {
+          "nubian": "tér˘mén˘nógin?",
+          "english": "why does (s)he (it) go?"
+        },
+        {
+          "nubian": "tír˘mén˘nógran?",
+          "english": "why do they go?"
+        },
+        {
+          "nubian": "tér˘mén˘nókkõ?",
+          "english": "why did (s)he (it) go? (why has (s)he (it) gone?)"
+        },
+        {
+          "nubian": "tír˘mén˘nókkoran?",
+          "english": "why did they go? (why have they gone?)"
+        },
+        {
+          "nubian": "mám˘méf˘fadlégó?",
+          "english": "why did that one yonder (that other one) stay (why has that one yonder (that other one) stayed) behind? (-f˘f- < -n˘f- §542)"
+        },
+        {
+          "nubian": "ér˘mén˘āššakilén?",
+          "english": "why are you (always) quarrelling?"
+        },
+        {
+          "nubian": "ɛr˘mén˘nógmɛnin?",
+          "english": "why don't you go?"
+        },
+        {
+          "nubian": "ir˘mén˘nógmɛndu?",
+          "english": "why don't you (pl.) go?"
+        },
+        {
+          "nubian": "ɛr˘mén˘nókkomɛnin?",
+          "english": "why didn't you go? (why haven't you gone?)"
+        },
+        {
+          "nubian": "ir˘mén˘nókkomɛndu?",
+          "english": "why didn't you (pl.) go? (why haven't you (pl.) gone?)"
+        },
+        {
+          "nubian": "áli˘tɛr˘mén˘támɛnin?",
+          "english": "why doesn't Ali come?"
+        },
+        {
+          "nubian": "ím˘mén˘iŋkóttēré?",
+          "english": "why is this so much (...in such a quantity)?"
+        },
+        {
+          "nubian": "tér˘mén˘āššɛkkɛ́n?",
+          "english": "why is (s)he (does (s)he keep on) complaining?"
+        },
+        {
+          "nubian": "tér˘āg-mén-šɛkkɛ́n?",
+          "english": "why is (s)he (does (s)he keep on) complaining?"
+        },
+        {
+          "nubian": "tér˘āmméššɛkkɛ́n?",
+          "english": "why is (s)he (does (s)he keep on) complaining?"
+        }
+      ],
+      "ipa": "/mɛn/",
+      "categories": [
+        "grammar",
+        "interrogatives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 157
+    },
+    {
+      "headword": "míndɛ́˘tír˘mén˘tágoran?",
+      "headword_simple": "minde tir men tagoran",
+      "pos": "adv. phrase",
+      "english": [
+        "why ever did (have) they come?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "míndɛ́˘tír˘mén˘tágoran?",
+          "english": "why ever did (have) they come?"
+        }
+      ],
+      "ipa": "/ˈmindɛ tiːr mɛn ˈtaːɡoran/",
+      "categories": [
+        "grammar",
+        "interrogatives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 157
+    },
+    {
+      "headword": "-mɛndan?, -mɛndi?, -mɛndu?",
+      "headword_simple": "mendan, mendi, mendu",
+      "pos": "adv. (variants)",
+      "english": [
+        "why...?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "-mɛndan?, -mɛndi?, -mɛndu?",
+          "english": "forms of the interrogative 'why'; s.v. -mɛn?"
+        }
+      ],
+      "categories": [
+        "grammar",
+        "interrogatives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 157
+    },
+    {
+      "headword": "mɛndíl",
+      "headword_simple": "mendil",
+      "pos": "n.",
+      "english": [
+        "napkin",
+        "handkerchief"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "mɛndíl",
+          "english": "napkin or handkerchief (same as mindíl)"
+        }
+      ],
+      "arabic_translation": "منديل",
+      "arabic_script": "منديل",
+      "ipa": "/mɛnˈdiːl/",
+      "categories": [
+        "household",
+        "clothing"
+      ],
+      "difficulty": "beginner",
+      "is_loanword": true,
+      "_column": 3,
+      "_page": 157
+    },
+    {
+      "headword": "-mɛnɪn?",
+      "headword_simple": "menin",
+      "pos": "suffix",
+      "english": [
+        "are you not?",
+        "is (s)he (it) not?"
+      ],
+      "usage_examples": [
+        {
+          "nubian": "-mɛnɪn? (-mɛnī?, -mɛní?)",
+          "english": "neg. interr. sign of predication: are you not?, is (s)he (it) not? s.v. -mɛn?"
+        }
+      ],
+      "ipa": "/mɛnɪn/",
+      "categories": [
+        "grammar",
+        "interrogatives"
+      ],
+      "difficulty": "advanced",
+      "is_loanword": false,
+      "_column": 3,
+      "_page": 157
+    }
+  ]
+}
