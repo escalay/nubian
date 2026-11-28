@@ -1,0 +1,126 @@
+{
+  "generatedAt": "2026-11-28T08:20:12.299Z",
+  "count": 11,
+  "missingFrontMatter": [],
+  "products": {
+    "nubian": [
+      "nubian-adr-0001",
+      "nubian-adr-0002",
+      "nubian-adr-0003",
+      "nubian-adr-0004",
+      "nubian-adr-0005",
+      "nubian-context",
+      "nubian-glossary",
+      "nubian-invariants",
+      "nubian-notes",
+      "nubian-pipelines",
+      "nubian-timeline"
+    ]
+  },
+  "entries": [
+    {
+      "id": "nubian-adr-0001",
+      "type": "adr",
+      "product": "nubian",
+      "title": "0001 — Route each book to its own extraction method",
+      "status": "accepted",
+      "summary": "Each book gets the extraction method its layout needs; the single local-GPU pipeline was dropped for Datalab OCR plus per-book parsers.",
+      "path": "adr/0001-route-each-book-to-its-own-extraction-method.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-adr-0002",
+      "type": "adr",
+      "product": "nubian",
+      "title": "0002 — LLM vision for Murray",
+      "status": "accepted",
+      "summary": "Murray is extracted by Gemini vision with a Zod schema and OCR HTML as a hint; the canonical prompt adds LLM enrichment that isn't yet marked apart.",
+      "path": "adr/0002-llm-vision-for-murray.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-adr-0003",
+      "type": "adr",
+      "product": "nubian",
+      "title": "0003 — Split Armbruster into 4x columns",
+      "status": "accepted",
+      "summary": "Armbruster pages are cut into single columns at 4x resolution before OCR or LLM, the only way the ˘ sign survives.",
+      "path": "adr/0003-split-armbruster-into-4x-columns.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-adr-0004",
+      "type": "adr",
+      "product": "nubian",
+      "title": "0004 — Merge without losing source records",
+      "status": "accepted",
+      "summary": "The unified corpus keeps every source record with provenance; cross-book matches are a separate, conservative layer with review and rejected lists.",
+      "path": "adr/0004-merge-without-losing-source-records.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-adr-0005",
+      "type": "adr",
+      "product": "nubian",
+      "title": "0005 — DMLex as the dictionary standard",
+      "status": "accepted",
+      "summary": "Exports target OASIS DMLex 1.0 JSON, validated against the pinned official schema and the source records; unclear records are held, not guessed.",
+      "path": "adr/0005-dmlex-as-the-dictionary-standard.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-context",
+      "type": "context",
+      "product": "nubian",
+      "title": "nubian — orientation",
+      "summary": "Orientation for nubian — load this first. What the repo is, its current state, and where to read next.",
+      "path": "CONTEXT.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-glossary",
+      "type": "glossary",
+      "product": "nubian",
+      "title": "Glossary — nubian",
+      "summary": "Canonical nubian terms — ˘, attestation codes, unified corpus vs canonical words, candidate vs held, attested vs enriched.",
+      "path": "glossary.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-invariants",
+      "type": "invariant",
+      "product": "nubian",
+      "title": "Invariants — nubian",
+      "summary": "Rules that must always hold — keep ˘, keep source records and provenance, never treat shared codes as dialects, never put keys in code.",
+      "path": "invariants.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-notes",
+      "type": "note",
+      "product": "nubian",
+      "title": "Notes & follow-ups — nubian",
+      "summary": "Running follow-ups and open questions. Newest at top.",
+      "path": "notes.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-pipelines",
+      "type": "runbook",
+      "product": "nubian",
+      "title": "Pipelines",
+      "summary": "How each book is extracted, the commands to rebuild the corpus, required keys, and where every stage writes.",
+      "path": "pipelines.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-timeline",
+      "type": "reference",
+      "product": "nubian",
+      "title": "Timeline",
+      "summary": "Dated history of the repo, phase by phase, with the commit behind each step and why the approach changed.",
+      "path": "timeline.md",
+      "hasFrontMatter": true
+    }
+  ]
+}

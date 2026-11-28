@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "kbHome": ".",
+  "layout": "in-repo",
+  "name": "nubian",
+  "remote": "escalay/nubian",
+  "description": "nubian \u2014 digitizing five printed Nubian dictionaries into one provenance-tracked JSON corpus, with DMLex exports, for a future learning app.",
+  "topics": [
+    "nubian",
+    "lexicography",
+    "ocr",
+    "llm-vision",
+    "corpus",
+    "dmlex",
+    "endangered-language"
+  ],
+  "defaults": {
+    "watermarkFile": ".state.json",
+    "contextFile": "CONTEXT.md",
+    "indexFile": "kb.index.json"
+  },
+  "products": [
+    {
+      "key": "nubian",
+      "section": ".",
+      "name": "nubian",
+      "sourceRepo": "escalay/nubian",
+      "inRepo": true,
+      "repoMatch": {
+        "remotes": [
+          "escalay/nubian"
+        ],
+        "folderNames": [
+          "nubian"
+        ],
+        "pathContains": [
+          "escalay/nubian",
+          "escalay/nubian"
+        ]
+      }
+    }
+  ]
+}

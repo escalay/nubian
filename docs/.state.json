@@ -1,0 +1,12 @@
+{
+  "product": "nubian",
+  "repo": "escalay/nubian",
+  "lastSwept": {
+    "pr": 0,
+    "commit": "f69a18b",
+    "date": "2026-11-28",
+    "method": "retrospective backfill from git log, README, dmlex/README, corpus metadata",
+    "by": "abdallah"
+  },
+  "note": "Backfilled retrospectively from 3bf117f..f69a18b. No PRs exist; sweep by commit."
+}
