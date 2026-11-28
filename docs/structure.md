@@ -15,7 +15,7 @@ flowchart LR
   books --> api["pipeline-api/<br/>OCR + parsers, Python"]
   llm --> stages["output/&lt;book&gt;/<br/>stages, local"]
   api --> stages
-  stages --> merger["pipeline-api/<br/>unified_corpus_merger.py"]
+  stages --> merger["corpus/<br/>merger.py"]
   merger --> corpus["output/corpus/<br/>tracked"]
   merger --> app["output/app/<br/>local"]
   corpus --> dmlex["dmlex/<br/>exports"]
@@ -27,9 +27,14 @@ flowchart LR
 ```
 nubian/
 ├── README.md, AGENTS.md, CLAUDE.md    entry points (CLAUDE.md only imports AGENTS.md)
+├── pyproject.toml                     Python dependencies (uv)
 ├── docs/                              this KB: CONTEXT, timeline, pipelines, structure, adr/, notes
-├── pipeline/                          superseded local-GPU prototype (Chandra OCR); reference only
-├── pipeline-api/                      Python, run from the repo root
+├── archive/prototype/                 superseded local-GPU prototype (Chandra OCR); reference only
+├── corpus/
+│   ├── merger.py                      books → corpus, canonical words, app datasets, conventions
+│   └── README.md                      steps, guarantees, known issue
+├── pipeline-api/                      Python; run from inside this folder (it loads local.env)
+│   ├── README.md                      scripts by book, setup
 │   ├── stage1_ocr_api.py              first standalone Datalab OCR script (full-page Armbruster); each book pipeline now calls Datalab itself
 │   ├── sambaj_*.py                    Sambaj: pipeline, schema, enrichment, manual fixes
 │   ├── satzinger_pipeline.py          Satzinger
@@ -37,9 +42,9 @@ nubian/
 │   ├── murray_pipeline.py             Murray OCR parser (superseded by the LLM read; kept as baseline)
 │   ├── armbruster_pipeline.py         Armbruster column split + OCR + parser (pp. 18–103)
 │   ├── run_armbruster_llm_pages.py    Armbruster LLM column reads, page by page (rest of the book)
-│   ├── unified_schema.py              the shared NubianEntry shape
-│   └── unified_corpus_merger.py       books → corpus, canonical words, app datasets, conventions
-├── pipeline-llm/                      TypeScript (npm, tsx): funcai + Gemini through OpenRouter
+│   └── unified_schema.py              the shared NubianEntry shape
+├── pipeline-llm/                      TypeScript (npm, tsx): funcai + Gemini through OpenRouter; run from inside
+│   ├── README.md                      scripts, which ones the corpus uses
 │   └── src/                           murray-{extract,hybrid,canonical}.ts, armbruster-{columns,canonical}.ts
 ├── dmlex/                             OASIS DMLex 1.0 exports
 │   ├── proverbs.py                    500 proverbs → DMLex, validated
@@ -48,6 +53,7 @@ nubian/
 │   ├── tests/                         unittest, the repo's only tests
 │   └── README.md                      the module's own guide; read it before touching dmlex/
 └── output/corpus/                     the only tracked output
+    ├── README.md                      what each file is for
     ├── unified_corpus.json            14,140 source records (~26 MB)
     ├── canonical_words.json           279 proposed cross-book matches
     ├── source_conventions/            what each book's codes and signs mean
@@ -80,7 +86,8 @@ each spelling or meaning came from ([ADR 0005](./adr/0005-dmlex-as-the-dictionar
 
 ## Toolchains
 
-- Python: run from the repo root. There's no `pyproject.toml` or requirements file. Only `dmlex/`
-  declares its dependency (inline `uv` script metadata).
+- Python: dependencies are in the root `pyproject.toml` (`uv sync`). Run `corpus/` and `dmlex/` from
+  the repo root, and `pipeline-api/` scripts from inside their folder. `dmlex/proverbs.py` also
+  declares its own dependency inline, for `uv run`.
 - TypeScript: `pipeline-llm/` uses npm (`package-lock.json`) and runs with `npx tsx`.
 - Tests: only `dmlex/tests/`.

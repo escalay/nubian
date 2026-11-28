@@ -16,7 +16,7 @@ page. The learning app isn't built yet.
 ## Commands (repo root)
 
 ```bash
-python pipeline-api/unified_corpus_merger.py all     # rebuild output/corpus/ from local stages, no API calls
+python3 corpus/merger.py all                         # rebuild output/corpus/ from local stages, no API calls
 python3 dmlex/readiness.py                           # read-only DMLex coverage of non-proverb records
 uv run dmlex/proverbs.py --check                     # validate the local proverb DMLex export
 uv run --no-project --with jsonschema==4.26.0 python -m unittest discover -s dmlex/tests
@@ -35,5 +35,10 @@ come from the environment only. Ask before running anything that calls them.
 - Keep `˘` in forms. KD/KM/DM/KDM are shared-attestation markers, not dialects.
 - "Canonical" means two things: Murray's LLM prompt (`murray-canonical.ts`) and cross-book matches
   (`canonical_words.json`). Neither has been reviewed by hand.
-- `pipeline/` is the superseded local-GPU prototype; don't extend it.
+- `archive/` holds superseded code; don't extend it.
+- `pipeline-api/` and `pipeline-llm/` scripts run from inside their own folder (relative paths,
+  `local.env`). `corpus/` and `dmlex/` run from the repo root.
+- `canonical_id` values change between merger runs (hash seed). Don't store them elsewhere until
+  that's fixed.
+- Each folder has a README; update it when you change what the folder does.
 - `blog-post*.md` are untracked drafts; leave them out of commits.

@@ -29,8 +29,16 @@ last_verified: 2026-11-28 f69a18b
   - Kabbara's *Nubian Language: How We Write It*
 
   The grammar and Old Nubian books matter most for the Nubian-script OCR work.
-- **No Python dependency manifest.** Only `dmlex/` pins its dependency. Rebuilding the pipelines on
-  a new machine means reading the imports: `datalab_sdk`, `python-dotenv`, `pypdfium2`. The README's
-  Tech Stack lists NumPy and Pillow, but no tracked Python file imports them.
+- **Done:** `pyproject.toml` lists the Python dependencies (`datalab-python-sdk`, `python-dotenv`,
+  `pypdfium2`, and Pillow, which pypdfium2's `to_pil()` needs). Versions aren't pinned because no
+  install recorded them.
+- **Done:** merger moved to `corpus/merger.py`, prototype to `archive/prototype/`, a README in each
+  folder. The rebuilt corpus matched HEAD except for the `canonical_id` issue below.
+- **`canonical_id` changes between runs.** The gloss words in an ID come out in a different order
+  depending on Python's hash seed (checked with `PYTHONHASHSEED=1` vs `2`). The matches are stable;
+  only the IDs move. Fix by sorting the words in `canonical_id_for` (`corpus/merger.py`).
+- **The Armbruster column-split script isn't tracked.** Only its 615 images exist in
+  `output/armbruster/columns/`.
+- **Leftover empty folders** `pipeline-api/schemas/` and `pipeline-api/tests/` (untracked) can be deleted.
 - **About 1.2 GB of local stage output has no backup.** See [structure.md](./structure.md).
 - **The blog drafts** (`blog-post.md`, `blog-post-personal.md`) are untracked on purpose.
