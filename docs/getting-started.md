@@ -62,7 +62,11 @@ in git, so this works on a fresh clone with no keys and no API calls:
 python3 corpus/merger.py all
 ```
 
-See [corpus/README.md](../corpus/README.md) for the individual steps.
+On a fresh clone, `unified_corpus.json` and `canonical_words.json` come out identical to the
+committed ones. `output/qa_report.json` reports one expected error,
+`armbruster_missing_column_images`, because page images aren't in git. Ignore that, and don't commit
+the rebuilt manifest or QA report from a clone. See [corpus/README.md](../corpus/README.md) for the
+individual steps.
 
 ## 4. Re-run extraction
 
