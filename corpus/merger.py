@@ -598,7 +598,6 @@ def build_manifest() -> dict[str, Any]:
 
     manifest: dict[str, Any] = {
         "generated_at": utc_now(),
-        "root": str(ROOT_DIR),
         "sources": {},
         "artifacts": {
             "books_file_count": count_files(ROOT_DIR / "books"),
