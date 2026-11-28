@@ -4,7 +4,7 @@ type: adr
 product: nubian
 summary: The unified corpus keeps every source record with provenance; cross-book matches are a separate, conservative layer with review and rejected lists.
 status: accepted
-sources: ["e5c8112", "f69a18b", "pipeline-api/unified_corpus_merger.py", "output/corpus/canonical_words.json (metadata)"]
+sources: ["e5c8112", "f69a18b", "corpus/merger.py", "output/corpus/canonical_words.json (metadata)"]
 last_verified: 2026-11-28 f69a18b
 ---
 
@@ -17,7 +17,7 @@ Murray) and dialect codes. Merging on spelling alone would erase which book said
 
 ## Decision
 
-`unified_corpus_merger.py` normalizes every book into one corpus of **source records** (14,140),
+The merger (`corpus/merger.py`, first added as `pipeline-api/unified_corpus_merger.py`) normalizes every book into one corpus of **source records** (14,140),
 each with its book, page and ID. Cross-book matching (`canonical` step) is a separate layer. It
 needs two or more sources, splits homographs by English gloss overlap, keeps every spelling, and
 writes `needs_review` and `rejected_candidates` instead of guessing. Shared dialect codes expand per

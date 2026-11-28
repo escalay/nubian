@@ -139,7 +139,7 @@ for p in range(${startPage - 1}, min(${endPage}, len(pdf))):
 `;
 
   try {
-    const result = execSync(`../pipeline/.venv/bin/python3 -c '${script.replace(/'/g, "'\\''")}'`, {
+    const result = execSync(`../archive/prototype/.venv/bin/python3 -c '${script.replace(/'/g, "'\\''")}'`, {
       cwd: path.resolve('..'),
       encoding: 'utf-8',
       timeout: 120000,

@@ -11,7 +11,7 @@ last_verified: 2026-11-28 f69a18b
 
 ## 2026-03-27: first attempt, local GPU
 
-- `3bf117f`: the `pipeline/` prototype. Chandra OCR on Apple Silicon plus a 581-line rule parser
+- `3bf117f`: the `pipeline/` prototype (now `archive/prototype/`). Chandra OCR on Apple Silicon plus a 581-line rule parser
   for Armbruster.
 - Result: the output looked plausible, but every ˘ was lost and some entries were mis-segmented.
   This led to [ADR 0001](./adr/0001-route-each-book-to-its-own-extraction-method.md).
@@ -41,7 +41,7 @@ No commits. The time went to queued LLM passes, spot checks and parser fixes (pe
 
 ## 2026-04-25: unified corpus
 
-- `e5c8112`: `unified_corpus_merger.py`, which builds the manifest, QA, merge, canonical words and app
+- `e5c8112`: `unified_corpus_merger.py` (now `corpus/merger.py`), which builds the manifest, QA, merge, canonical words and app
   datasets. `output/corpus/` became the only tracked output. Added `run_armbruster_llm_pages.py`, which
   extracted the remaining Armbruster pages one at a time with retries. Datalab runs now fail when a
   column fails. See [ADR 0004](./adr/0004-merge-without-losing-source-records.md).
@@ -53,3 +53,5 @@ No commits. The time went to queued LLM passes, spot checks and parser fixes (pe
 - `f69a18b`: the April conventions and dialect-evidence work committed, with the corpus regenerated.
 - The same day, uncommitted: the `dmlex/` module (500 proverbs exported, a readiness check for the
   rest) and this KB. See [ADR 0005](./adr/0005-dmlex-as-the-dictionary-standard.md).
+- Light restructure: the merger moved to `corpus/`, the prototype to `archive/`, `pyproject.toml`
+  added, and every folder got a README.

@@ -1,5 +1,9 @@
 # Dongolese Nubian Lexicon Digitization Pipeline
 
+> **Archived.** This is the March 2026 prototype. It lost the ˘ sign and was replaced by
+> `pipeline-api/` and `pipeline-llm/`. Paths below refer to its old location, `pipeline/`. See
+> [../README.md](../README.md).
+
 Transforms Armbruster's *Dongolese Nubian: A Lexicon* (CUP, 1965) from a scanned PDF
 into structured, machine-readable JSON.
 

@@ -7,12 +7,12 @@ records, then derives app-facing datasets for search, flashcards, dialect
 comparison, and proverb practice.
 
 Usage:
-    python pipeline-api/unified_corpus_merger.py all
-    python pipeline-api/unified_corpus_merger.py source-conventions
-    python pipeline-api/unified_corpus_merger.py source-sampling
-    python pipeline-api/unified_corpus_merger.py qa
-    python pipeline-api/unified_corpus_merger.py merge
-    python pipeline-api/unified_corpus_merger.py canonical
+    python corpus/merger.py all
+    python corpus/merger.py source-conventions
+    python corpus/merger.py source-sampling
+    python corpus/merger.py qa
+    python corpus/merger.py merge
+    python corpus/merger.py canonical
 """
 
 from __future__ import annotations

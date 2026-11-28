@@ -1,0 +1,17 @@
+[project]
+name = "nubian"
+version = "0.1.0"
+description = "Digitize printed Nubian dictionaries into one provenance-tracked JSON corpus."
+requires-python = ">=3.10"
+dependencies = [
+  "datalab-python-sdk",
+  "python-dotenv",
+  "pypdfium2",
+  "pillow",
+]
+
+[dependency-groups]
+dev = ["jsonschema==4.26.0"]
+
+[tool.uv]
+package = false

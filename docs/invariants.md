@@ -3,7 +3,7 @@ id: nubian-invariants
 type: invariant
 product: nubian
 summary: Rules that must always hold — keep ˘, keep source records and provenance, never treat shared codes as dialects, never put keys in code.
-sources: ["output/corpus/source_conventions/*.json", "pipeline-api/unified_corpus_merger.py", "dc4826b", "dmlex/README.md"]
+sources: ["output/corpus/source_conventions/*.json", "corpus/merger.py", "dc4826b", "dmlex/README.md"]
 last_verified: 2026-11-28 f69a18b
 ---
 

@@ -3,7 +3,7 @@ id: nubian-pipelines
 type: runbook
 product: nubian
 summary: How each book is extracted, the commands to rebuild the corpus, required keys, and where every stage writes.
-sources: ["README.md", "pipeline-api/unified_corpus_merger.py (main)", "pipeline-api/run_armbruster_llm_pages.py", "dmlex/README.md"]
+sources: ["README.md", "corpus/merger.py (main)", "pipeline-api/run_armbruster_llm_pages.py", "dmlex/README.md"]
 last_verified: 2026-11-28 f69a18b
 ---
 
@@ -30,7 +30,7 @@ last_verified: 2026-11-28 f69a18b
 From the repo root, with the local `output/<book>/` stages present:
 
 ```bash
-python pipeline-api/unified_corpus_merger.py all
+python corpus/merger.py all
 ```
 
 `all` runs the steps below. Each one can also be run on its own:

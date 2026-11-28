@@ -239,7 +239,7 @@ def main():
     print(f"  Pages: {range_start}-{range_end} ({total_pages} total)")
     print(f"  Total time: {total_time:.1f}s ({total_time/max(total_pages,1):.1f}s/page avg)")
     print(f"  Output: {output_dir}")
-    print(f"\nNext step: python ../pipeline/stage2_parse.py -i {output_dir} -o ./lexicon.json --validate --pretty")
+    print(f"\nNext step: python ../archive/prototype/stage2_parse.py -i {output_dir} -o ./lexicon.json --validate --pretty")
 
 
 if __name__ == "__main__":

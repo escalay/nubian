@@ -26,5 +26,5 @@ vision LLMs or column splitting (ADRs 0002, 0003). Every book's output maps into
 ## Consequences
 
 - Five pipelines to maintain instead of one, but each stays small.
-- `pipeline/` stays in the repo as a reference only.
+- The prototype stays in the repo as a reference only, now at `archive/prototype/`.
 - Datalab costs credits. Runs now fail when a column fails (`e5c8112`) instead of passing silently.

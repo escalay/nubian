@@ -54,8 +54,9 @@ rather than repeating it.
 | Path | What |
 |---|---|
 | `books/` | Source PDFs (git-ignored) |
-| `pipeline/` | First local-GPU prototype (Chandra OCR). Superseded, kept for reference |
-| `pipeline-api/` | Python: Datalab OCR, per-book parsers, `unified_schema.py`, `unified_corpus_merger.py` |
+| `archive/prototype/` | First local-GPU prototype (Chandra OCR). Superseded, kept for reference |
+| `pipeline-api/` | Python: Datalab OCR, per-book parsers, `unified_schema.py` |
+| `corpus/` | `merger.py`: books → unified corpus, canonical words, app datasets |
 | `pipeline-llm/` | TypeScript: funcai + Gemini vision extractors (Murray, Armbruster columns) |
 | `dmlex/` | DMLex export, readiness check, tests, pinned schema |
 | `output/<book>/` | Every pipeline stage per book (git-ignored) |
