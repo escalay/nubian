@@ -33,12 +33,15 @@ last_verified: 2026-11-28 f69a18b
   `pypdfium2`, and Pillow, which pypdfium2's `to_pil()` needs). Versions aren't pinned because no
   install recorded them.
 - **Done:** merger moved to `corpus/merger.py`, prototype to `archive/prototype/`, a README in each
-  folder. The rebuilt corpus matched HEAD except for the `canonical_id` issue below.
-- **`canonical_id` changes between runs.** The gloss words in an ID come out in a different order
-  depending on Python's hash seed (checked with `PYTHONHASHSEED=1` vs `2`). The matches are stable;
-  only the IDs move. Fix by sorting the words in `canonical_id_for` (`corpus/merger.py`).
-- **The Armbruster column-split script isn't tracked.** Only its 615 images exist in
-  `output/armbruster/columns/`.
-- **Leftover empty folders** `pipeline-api/schemas/` and `pipeline-api/tests/` (untracked) can be deleted.
+  folder. The rebuilt corpus matched HEAD apart from the `canonical_id` order, fixed below.
+- **Fixed:** `canonical_id` used to change between runs, because tied gloss words came out in
+  hash-seed order. Ties now break alphabetically. 154 of 279 IDs changed once; the output is now
+  identical under any `PYTHONHASHSEED`.
+- **Fixed:** the Armbruster column split is reproducible. The original script was never committed.
+  `pipeline-api/armbruster_split_columns.py` re-cuts the pages from
+  `armbruster_column_boxes.json`, the exact crop boxes recovered from the 615 original images. Its
+  `--check` mode reports 615/615 matching pixel for pixel. Pages beyond 222 (the English–Nubian
+  section) have no boxes yet.
+- **Removed:** the leftover untracked folders `pipeline-api/schemas/` and `pipeline-api/tests/`.
 - **About 1.2 GB of local stage output has no backup.** See [structure.md](./structure.md).
 - **The blog drafts** (`blog-post.md`, `blog-post-personal.md`) are untracked on purpose.

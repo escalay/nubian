@@ -40,7 +40,8 @@ nubian/
 │   ├── satzinger_pipeline.py          Satzinger
 │   ├── proverbs_pipeline.py           Habbob proverbs
 │   ├── murray_pipeline.py             Murray OCR parser (superseded by the LLM read; kept as baseline)
-│   ├── armbruster_pipeline.py         Armbruster column split + OCR + parser (pp. 18–103)
+│   ├── armbruster_split_columns.py    Armbruster pages → 3 column images at 4x, from armbruster_column_boxes.json
+│   ├── armbruster_pipeline.py         Armbruster column OCR + parser (pp. 18–103)
 │   ├── run_armbruster_llm_pages.py    Armbruster LLM column reads, page by page (rest of the book)
 │   └── unified_schema.py              the shared NubianEntry shape
 ├── pipeline-llm/                      TypeScript (npm, tsx): funcai + Gemini through OpenRouter; run from inside

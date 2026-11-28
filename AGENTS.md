@@ -38,7 +38,7 @@ come from the environment only. Ask before running anything that calls them.
 - `archive/` holds superseded code; don't extend it.
 - `pipeline-api/` and `pipeline-llm/` scripts run from inside their own folder (relative paths,
   `local.env`). `corpus/` and `dmlex/` run from the repo root.
-- `canonical_id` values change between merger runs (hash seed). Don't store them elsewhere until
-  that's fixed.
+- Merger output must stay deterministic. Sort anything built from a set or dict before it reaches
+  an ID or an ordering, and check with two different `PYTHONHASHSEED` values.
 - Each folder has a README; update it when you change what the folder does.
 - `blog-post*.md` are untracked drafts; leave them out of commits.
