@@ -123,6 +123,10 @@ All books feed into a unified `NubianEntry` schema (`pipeline-api/unified_schema
 - **Difficulty level** (beginner, intermediate, advanced)
 - **Source provenance** (book, page, screenshot path)
 
+### DMLex dictionary exports
+
+The [DMLex module guide](dmlex/README.md) explains which corpus file to use, how to build and validate the 500-proverb dictionary, and how to check the remaining records before exporting them.
+
 ## How to Continue
 
 ### Finish Armbruster (pages 104-222)
