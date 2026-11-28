@@ -1,0 +1,119 @@
+{
+  "generated_at": "2026-04-25T05:38:05+00:00",
+  "source": "murray",
+  "title": "An English-Nubian Comparative Dictionary",
+  "source_language_labels": {
+    "K": "Kenus",
+    "D": "Dongola",
+    "M": "Mahass",
+    "KD": "Kenzi-Dongola shared attestation",
+    "KM": "Kenzi-Mahass shared attestation",
+    "DM": "Dongola-Mahass shared attestation",
+    "KDM": "Kenzi-Dongola-Mahass shared attestation",
+    "Dai": "Dair",
+    "Kdr": "Kundugr",
+    "Mid": "Midob",
+    "ON": "Old Nubian"
+  },
+  "shared_attestation_codes": {
+    "KD": {
+      "members": [
+        "K",
+        "D"
+      ],
+      "label": "Shared Kenzi-Dongola attestation"
+    },
+    "KM": {
+      "members": [
+        "K",
+        "M"
+      ],
+      "label": "Shared Kenzi-Mahass attestation"
+    },
+    "DM": {
+      "members": [
+        "D",
+        "M"
+      ],
+      "label": "Shared Dongola-Mahass attestation"
+    },
+    "KDM": {
+      "members": [
+        "K",
+        "D",
+        "M"
+      ],
+      "label": "Shared Kenzi-Dongola-Mahass attestation"
+    }
+  },
+  "comparative_markers": {
+    "AR.": "Arabic",
+    "HAM.": "Hamitic",
+    "SEM.": "Semitic",
+    "NIL.": "Nilotic",
+    "CENT.": "Central African",
+    "EG.": "Egyptian",
+    "SUD. AR.": "Sudan Arabic",
+    "Cf.": "compare"
+  },
+  "interpretation_notes": [
+    "K, D, M, Dai, Mid, Kdr, and ON are Murray source labels, not modern product labels.",
+    "KD, KM, DM, and KDM mark shared attestation across multiple Nubian varieties and should not be treated as standalone dialects.",
+    "Right-column ham./sem./nil./Arabic material is comparative evidence, not a Nubian gloss.",
+    "Murray entry senses can split by variety inside a single headword entry."
+  ],
+  "primary_nubian_labels": [
+    {
+      "code": "K",
+      "source_label": "Kenus",
+      "variety_id": "kenzi_mattokki",
+      "label": "Kenzi / Mattokki",
+      "language": "Kenzi",
+      "scope": "Nile Nubian"
+    },
+    {
+      "code": "D",
+      "source_label": "Dongola",
+      "variety_id": "dongolawi_andaandi",
+      "label": "Dongolawi / Andaandi",
+      "language": "Dongolawi",
+      "scope": "Nile Nubian"
+    },
+    {
+      "code": "M",
+      "source_label": "Mahass",
+      "variety_id": "mahas_nobiin",
+      "label": "Mahas / Mahasi / Nobiin",
+      "language": "Nobiin",
+      "scope": "Nile Nubian"
+    },
+    {
+      "code": "Dai",
+      "source_label": "Dair",
+      "variety_id": "dair",
+      "label": "Dair / Dai",
+      "language": "Hill Nubian",
+      "scope": "non-Nile Nubian"
+    },
+    {
+      "code": "Kdr",
+      "source_label": "Kundugr"
+    },
+    {
+      "code": "Mid",
+      "source_label": "Midob",
+      "variety_id": "midob",
+      "label": "Midob",
+      "language": "Midob",
+      "scope": "Western Nubian"
+    },
+    {
+      "code": "ON",
+      "source_label": "Old Nubian",
+      "variety_id": "old_nubian",
+      "label": "Old Nubian",
+      "language": "Old Nubian",
+      "scope": "historical"
+    }
+  ]
+}

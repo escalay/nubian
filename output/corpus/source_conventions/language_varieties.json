@@ -1,0 +1,110 @@
+{
+  "generated_at": "2026-04-25T05:38:05+00:00",
+  "varieties": [
+    {
+      "code": "D",
+      "variety_id": "dongolawi_andaandi",
+      "label": "Dongolawi / Andaandi",
+      "language": "Dongolawi",
+      "scope": "Nile Nubian"
+    },
+    {
+      "code": "DM",
+      "variety_id": "dongolawi_mahas_comparative",
+      "label": "Dongolawi-Mahas shared attestation marker",
+      "language": "Dongolawi / Nobiin",
+      "scope": "source grouping"
+    },
+    {
+      "code": "Dai",
+      "variety_id": "dair",
+      "label": "Dair / Dai",
+      "language": "Hill Nubian",
+      "scope": "non-Nile Nubian"
+    },
+    {
+      "code": "F",
+      "variety_id": "fadijja_nobiin",
+      "label": "Fijadica / Fadijja subdialect of Mahas",
+      "language": "Nobiin",
+      "scope": "Nile Nubian"
+    },
+    {
+      "code": "FM",
+      "variety_id": "fadija_mahas_nobiin",
+      "label": "Fadijja-Mahas / Nobiin",
+      "language": "Nobiin",
+      "scope": "Nile Nubian"
+    },
+    {
+      "code": "K",
+      "variety_id": "kenzi_mattokki",
+      "label": "Kenzi / Mattokki",
+      "language": "Kenzi",
+      "scope": "Nile Nubian"
+    },
+    {
+      "code": "KD",
+      "variety_id": "kenzi_dongolawi_comparative",
+      "label": "Kenzi-Dongolawi comparative column",
+      "language": "Kenzi-Dongolawi",
+      "scope": "source grouping"
+    },
+    {
+      "code": "KDM",
+      "variety_id": "kenzi_dongolawi_mahas_comparative",
+      "label": "Kenzi-Dongolawi-Mahas comparative marker",
+      "language": "Kenzi / Dongolawi / Nobiin",
+      "scope": "source grouping"
+    },
+    {
+      "code": "KM",
+      "variety_id": "kenzi_mahas_comparative",
+      "label": "Kenzi-Mahas shared attestation marker",
+      "language": "Kenzi / Nobiin",
+      "scope": "source grouping"
+    },
+    {
+      "code": "M",
+      "variety_id": "mahas_nobiin",
+      "label": "Mahas / Mahasi / Nobiin",
+      "language": "Nobiin",
+      "scope": "Nile Nubian"
+    },
+    {
+      "code": "MN",
+      "variety_id": "mountain_nubian",
+      "label": "Mountain Nubian",
+      "language": "Hill / Kordofan Nubian",
+      "scope": "non-Nile Nubian"
+    },
+    {
+      "code": "Mid",
+      "variety_id": "midob",
+      "label": "Midob",
+      "language": "Midob",
+      "scope": "Western Nubian"
+    },
+    {
+      "code": "N",
+      "variety_id": "northern_pronunciation",
+      "label": "Northern pronunciation or form",
+      "language": "Dongolawi regional form",
+      "scope": "regional pronunciation"
+    },
+    {
+      "code": "ON",
+      "variety_id": "old_nubian",
+      "label": "Old Nubian",
+      "language": "Old Nubian",
+      "scope": "historical"
+    },
+    {
+      "code": "S",
+      "variety_id": "southern_pronunciation",
+      "label": "Southern pronunciation or form",
+      "language": "Dongolawi regional form",
+      "scope": "regional pronunciation"
+    }
+  ]
+}

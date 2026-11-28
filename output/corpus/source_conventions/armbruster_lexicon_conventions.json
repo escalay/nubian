@@ -1,0 +1,80 @@
+{
+  "generated_at": "2026-04-25T05:38:05+00:00",
+  "source": "armbruster",
+  "title": "Dongolese Nubian: A Lexicon",
+  "default_variety": {
+    "code": "D",
+    "variety_id": "dongolawi_andaandi",
+    "label": "Dongolawi / Andaandi",
+    "language": "Dongolawi",
+    "scope": "Nile Nubian"
+  },
+  "marked_varieties": [
+    {
+      "code": "K",
+      "variety_id": "kenzi_mattokki",
+      "label": "Kenzi / Mattokki",
+      "language": "Kenzi",
+      "scope": "Nile Nubian"
+    },
+    {
+      "code": "M",
+      "variety_id": "mahas_nobiin",
+      "label": "Mahas / Mahasi / Nobiin",
+      "language": "Nobiin",
+      "scope": "Nile Nubian"
+    },
+    {
+      "code": "F",
+      "variety_id": "fadijja_nobiin",
+      "label": "Fijadica / Fadijja subdialect of Mahas",
+      "language": "Nobiin",
+      "scope": "Nile Nubian"
+    },
+    {
+      "code": "ON",
+      "variety_id": "old_nubian",
+      "label": "Old Nubian",
+      "language": "Old Nubian",
+      "scope": "historical"
+    },
+    {
+      "code": "MN",
+      "variety_id": "mountain_nubian",
+      "label": "Mountain Nubian",
+      "language": "Hill / Kordofan Nubian",
+      "scope": "non-Nile Nubian"
+    },
+    {
+      "code": "N",
+      "variety_id": "northern_pronunciation",
+      "label": "Northern pronunciation or form",
+      "language": "Dongolawi regional form",
+      "scope": "regional pronunciation"
+    },
+    {
+      "code": "S",
+      "variety_id": "southern_pronunciation",
+      "label": "Southern pronunciation or form",
+      "language": "Dongolawi regional form",
+      "scope": "regional pronunciation"
+    }
+  ],
+  "signs": {
+    "§": "grammar paragraph reference",
+    "=": "equivalent to",
+    "<": "arises from / developed from",
+    ">": "becomes / develops into",
+    "˘": "liaison: adjacent written words are pronounced continuously",
+    "|": "syllable division",
+    "†": "not in general use, neologism, or foreign word",
+    "*": "hypothetical or reconstructed form",
+    "√": "root",
+    "...": "repeated or unknown words"
+  },
+  "interpretation_notes": [
+    "Armbruster defaults to Dongolawi unless another variety code is explicitly marked.",
+    "The liaison sign ˘ is phonologically meaningful and should be preserved in display forms.",
+    "Terminal and analytic hyphens can mark stems or internal morphology, not just punctuation."
+  ]
+}

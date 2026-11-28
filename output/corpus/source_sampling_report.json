@@ -1,0 +1,1041 @@
+{
+  "generated_at": "2026-04-25T05:38:07+00:00",
+  "sources": {
+    "armbruster": {
+      "entry_count": 8218,
+      "sample_entries": [
+        {
+          "entry_id": "armbruster_214_4405",
+          "entry_type": "word",
+          "headword": "tér",
+          "page": 214,
+          "english": [
+            "he",
+            "she",
+            "it"
+          ],
+          "forms": [
+            {
+              "dialect": "D",
+              "romanization": "tér"
+            }
+          ],
+          "usage_examples": [
+            {
+              "nubian": "tér˘ogíč-taran˘",
+              "english": "he's the man."
+            },
+            {
+              "nubian": "tér˘ēn-un˘",
+              "english": "she's a woman."
+            }
+          ]
+        },
+        {
+          "entry_id": "armbruster_141_1595",
+          "entry_type": "word",
+          "headword": "˘kól",
+          "page": 141,
+          "english": [
+            "alone",
+            "by oneself",
+            "of one's own accord",
+            "only"
+          ],
+          "forms": [
+            {
+              "dialect": "D",
+              "romanization": "˘kól"
+            }
+          ],
+          "usage_examples": [
+            {
+              "nubian": "éndı˘kólgı˘íʃíŋkori",
+              "english": "I (have) sent yours alone (...yours by itself)"
+            },
+            {
+              "nubian": "âîkól˘āgri",
+              "english": "I am (live, etc.) alone, by myself."
+            }
+          ]
+        },
+        {
+          "entry_id": "armbruster_127_1073",
+          "entry_type": "word",
+          "headword": "ír",
+          "page": 127,
+          "english": [
+            "you (plural)"
+          ],
+          "forms": [
+            {
+              "dialect": "D",
+              "romanization": "ír"
+            }
+          ],
+          "usage_examples": [
+            {
+              "nubian": "írg(ı)˘",
+              "english": "you (plural, objective form)"
+            },
+            {
+              "nubian": "írgonom˘bınógru˘",
+              "english": "we shall go with you (pl.)."
+            }
+          ]
+        },
+        {
+          "entry_id": "armbruster_153_2078",
+          "entry_type": "word",
+          "headword": "málle",
+          "page": 153,
+          "english": [
+            "every",
+            "everyone",
+            "everybody",
+            "everything"
+          ],
+          "forms": [
+            {
+              "dialect": "D",
+              "romanization": "málle"
+            }
+          ],
+          "usage_examples": [
+            {
+              "nubian": "tır˘mállenčı˘tóran˘",
+              "english": "they all enter (= every single one of them enters)"
+            },
+            {
+              "nubian": "tır˘málle˘ká˘wérro˘tóran˘",
+              "english": "they all (the whole lot of them) go into one house"
+            }
+          ]
+        },
+        {
+          "entry_id": "armbruster_183_3142",
+          "entry_type": "word",
+          "headword": "dén",
+          "page": 183,
+          "english": [
+            "debt"
+          ],
+          "forms": [
+            {
+              "dialect": "D",
+              "romanization": "dén"
+            }
+          ],
+          "usage_examples": [
+            {
+              "nubian": "dén˘áddo˘tébin",
+              "english": "I (we) owe the (a) debt (lit. the (a) debt stands against me (us))."
+            },
+            {
+              "nubian": "dén˘téddo˘tébná?",
+              "english": "do you owe the (a) debt?"
+            }
+          ]
+        }
+      ]
+    },
+    "murray": {
+      "entry_count": 3517,
+      "sample_entries": [
+        {
+          "entry_id": "murray_159_2957",
+          "entry_type": "word",
+          "headword": "tag",
+          "page": 159,
+          "english": [
+            "be covered",
+            "cover",
+            "lid",
+            "cloak"
+          ],
+          "forms": [
+            {
+              "romanization": "tag",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "K",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "D",
+                "M"
+              ],
+              "variety_id": "kenzi_mattokki",
+              "variety_label": "Kenzi / Mattokki",
+              "language": "Kenzi"
+            },
+            {
+              "romanization": "tag",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "D",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "K",
+                "M"
+              ],
+              "variety_id": "dongolawi_andaandi",
+              "variety_label": "Dongolawi / Andaandi",
+              "language": "Dongolawi"
+            },
+            {
+              "romanization": "tag",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "M",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "K",
+                "D"
+              ],
+              "variety_id": "mahas_nobiin",
+              "variety_label": "Mahas / Mahasi / Nobiin",
+              "language": "Nobiin"
+            },
+            {
+              "romanization": "tág-ir",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "K",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "D",
+                "M"
+              ],
+              "variety_id": "kenzi_mattokki",
+              "variety_label": "Kenzi / Mattokki",
+              "language": "Kenzi"
+            }
+          ],
+          "cognates": [
+            {
+              "language": "Nilotic",
+              "form": "tāgo",
+              "meaning": "a cover"
+            },
+            {
+              "language": "Hamitic",
+              "form": "tuk",
+              "meaning": "to cover"
+            }
+          ],
+          "variety_evidence": [
+            {
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "attestation_scope": "shared",
+              "expanded_varieties": [
+                "K",
+                "D",
+                "M"
+              ],
+              "form": "tag"
+            },
+            {
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "attestation_scope": "shared",
+              "expanded_varieties": [
+                "K",
+                "D",
+                "M"
+              ],
+              "form": "tág-ir"
+            },
+            {
+              "source_attestation_code": "K",
+              "source_attestation_label": "Kenus",
+              "attestation_scope": "direct",
+              "expanded_varieties": [
+                "K"
+              ],
+              "form": "tage-dí"
+            }
+          ]
+        },
+        {
+          "entry_id": "murray_185_3441",
+          "entry_type": "word",
+          "headword": "wēr",
+          "page": 185,
+          "english": [
+            "one"
+          ],
+          "forms": [
+            {
+              "romanization": "wēr",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "K",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "D",
+                "M"
+              ],
+              "variety_id": "kenzi_mattokki",
+              "variety_label": "Kenzi / Mattokki",
+              "language": "Kenzi"
+            },
+            {
+              "romanization": "wēr",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "D",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "K",
+                "M"
+              ],
+              "variety_id": "dongolawi_andaandi",
+              "variety_label": "Dongolawi / Andaandi",
+              "language": "Dongolawi"
+            },
+            {
+              "romanization": "wēr",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "M",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "K",
+                "D"
+              ],
+              "variety_id": "mahas_nobiin",
+              "variety_label": "Mahas / Mahasi / Nobiin",
+              "language": "Nobiin"
+            },
+            {
+              "romanization": "wēl",
+              "source_attestation_code": "KD",
+              "source_attestation_label": "Kenzi-Dongola shared attestation",
+              "dialect": "K",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "D"
+              ],
+              "variety_id": "kenzi_mattokki",
+              "variety_label": "Kenzi / Mattokki",
+              "language": "Kenzi"
+            }
+          ],
+          "cognates": [
+            {
+              "language": "Nilotic",
+              "form": "kyel"
+            },
+            {
+              "language": "Hamitic",
+              "form": "kēr"
+            }
+          ],
+          "variety_evidence": [
+            {
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "attestation_scope": "shared",
+              "expanded_varieties": [
+                "K",
+                "D",
+                "M"
+              ],
+              "form": "wēr"
+            },
+            {
+              "source_attestation_code": "KD",
+              "source_attestation_label": "Kenzi-Dongola shared attestation",
+              "attestation_scope": "shared",
+              "expanded_varieties": [
+                "K",
+                "D"
+              ],
+              "form": "wēl"
+            },
+            {
+              "source_attestation_code": "ON",
+              "source_attestation_label": "Old Nubian",
+              "attestation_scope": "direct",
+              "expanded_varieties": [
+                "ON"
+              ],
+              "form": "ⲟⲩⲉⲗ"
+            }
+          ]
+        },
+        {
+          "entry_id": "murray_76_1437",
+          "entry_type": "word",
+          "headword": "iskīn-tē",
+          "page": 76,
+          "english": [
+            "rat",
+            "mouse"
+          ],
+          "forms": [
+            {
+              "romanization": "iskīn-tē",
+              "source_attestation_code": "M",
+              "source_attestation_label": "Mahass",
+              "dialect": "M",
+              "attestation_scope": "direct",
+              "variety_id": "mahas_nobiin",
+              "variety_label": "Mahas / Mahasi / Nobiin",
+              "language": "Nobiin"
+            },
+            {
+              "romanization": "iskit-tē",
+              "source_attestation_code": "K",
+              "source_attestation_label": "Kenus",
+              "dialect": "K",
+              "attestation_scope": "direct",
+              "variety_id": "kenzi_mattokki",
+              "variety_label": "Kenzi / Mattokki",
+              "language": "Kenzi"
+            },
+            {
+              "romanization": "sikit",
+              "source_attestation_code": "KM",
+              "source_attestation_label": "Kenzi-Mahass shared attestation",
+              "dialect": "K",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "M"
+              ],
+              "variety_id": "kenzi_mattokki",
+              "variety_label": "Kenzi / Mattokki",
+              "language": "Kenzi"
+            },
+            {
+              "romanization": "sikit",
+              "source_attestation_code": "KM",
+              "source_attestation_label": "Kenzi-Mahass shared attestation",
+              "dialect": "M",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "K"
+              ],
+              "variety_id": "mahas_nobiin",
+              "variety_label": "Mahas / Mahasi / Nobiin",
+              "language": "Nobiin"
+            }
+          ],
+          "variety_evidence": [
+            {
+              "source_attestation_code": "M",
+              "source_attestation_label": "Mahass",
+              "attestation_scope": "direct",
+              "expanded_varieties": [
+                "M"
+              ],
+              "form": "iskīn-tē"
+            },
+            {
+              "source_attestation_code": "K",
+              "source_attestation_label": "Kenus",
+              "attestation_scope": "direct",
+              "expanded_varieties": [
+                "K"
+              ],
+              "form": "iskit-tē"
+            },
+            {
+              "source_attestation_code": "KM",
+              "source_attestation_label": "Kenzi-Mahass shared attestation",
+              "attestation_scope": "shared",
+              "expanded_varieties": [
+                "K",
+                "M"
+              ],
+              "form": "sikit"
+            }
+          ]
+        },
+        {
+          "entry_id": "murray_86_1617",
+          "entry_type": "word",
+          "headword": "jū(r)",
+          "page": 86,
+          "english": [
+            "go",
+            "go away",
+            "vanish"
+          ],
+          "forms": [
+            {
+              "romanization": "jū(r)",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "K",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "D",
+                "M"
+              ],
+              "variety_id": "kenzi_mattokki",
+              "variety_label": "Kenzi / Mattokki",
+              "language": "Kenzi"
+            },
+            {
+              "romanization": "jū(r)",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "D",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "K",
+                "M"
+              ],
+              "variety_id": "dongolawi_andaandi",
+              "variety_label": "Dongolawi / Andaandi",
+              "language": "Dongolawi"
+            },
+            {
+              "romanization": "jū(r)",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "M",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "K",
+                "D"
+              ],
+              "variety_id": "mahas_nobiin",
+              "variety_label": "Mahas / Mahasi / Nobiin",
+              "language": "Nobiin"
+            },
+            {
+              "romanization": "jōr",
+              "source_attestation_code": "M",
+              "source_attestation_label": "Mahass",
+              "dialect": "M",
+              "attestation_scope": "direct",
+              "variety_id": "mahas_nobiin",
+              "variety_label": "Mahas / Mahasi / Nobiin",
+              "language": "Nobiin"
+            }
+          ],
+          "cognates": [
+            {
+              "language": "Hamitic",
+              "form": "čor",
+              "meaning": "to go"
+            },
+            {
+              "language": "Nilotic",
+              "form": "čoro",
+              "meaning": "to go"
+            }
+          ],
+          "usage_examples": [
+            "jūr-ar D. journey",
+            "jū-bū K. be on the way"
+          ],
+          "variety_evidence": [
+            {
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "attestation_scope": "shared",
+              "expanded_varieties": [
+                "K",
+                "D",
+                "M"
+              ],
+              "form": "jū(r)"
+            },
+            {
+              "source_attestation_code": "M",
+              "source_attestation_label": "Mahass",
+              "attestation_scope": "direct",
+              "expanded_varieties": [
+                "M"
+              ],
+              "form": "jōr"
+            },
+            {
+              "source_attestation_code": "ON",
+              "source_attestation_label": "Old Nubian",
+              "attestation_scope": "direct",
+              "expanded_varieties": [
+                "ON"
+              ],
+              "form": "δο"
+            }
+          ]
+        },
+        {
+          "entry_id": "murray_90_1686",
+          "entry_type": "word",
+          "headword": "kām",
+          "page": 90,
+          "english": [
+            "camel",
+            "shaduf beam",
+            "camel dung"
+          ],
+          "forms": [
+            {
+              "romanization": "kām",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "K",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "D",
+                "M"
+              ],
+              "variety_id": "kenzi_mattokki",
+              "variety_label": "Kenzi / Mattokki",
+              "language": "Kenzi"
+            },
+            {
+              "romanization": "kām",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "D",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "K",
+                "M"
+              ],
+              "variety_id": "dongolawi_andaandi",
+              "variety_label": "Dongolawi / Andaandi",
+              "language": "Dongolawi"
+            },
+            {
+              "romanization": "kām",
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "dialect": "M",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "K",
+                "D"
+              ],
+              "variety_id": "mahas_nobiin",
+              "variety_label": "Mahas / Mahasi / Nobiin",
+              "language": "Nobiin"
+            },
+            {
+              "romanization": "káml-ī",
+              "plural": "káml-ī",
+              "source_attestation_code": "KD",
+              "source_attestation_label": "Kenzi-Dongola shared attestation",
+              "dialect": "K",
+              "attestation_scope": "shared",
+              "shared_with": [
+                "D"
+              ],
+              "variety_id": "kenzi_mattokki",
+              "variety_label": "Kenzi / Mattokki",
+              "language": "Kenzi"
+            }
+          ],
+          "cognates": [
+            {
+              "language": "Semitic",
+              "form": "gamal",
+              "meaning": "camel"
+            },
+            {
+              "language": "Arabic",
+              "form": "ǧamal",
+              "meaning": "camel"
+            },
+            {
+              "language": "Hamitic",
+              "form": "kām",
+              "meaning": "camel"
+            }
+          ],
+          "usage_examples": [
+            "kiye-n kām beam of a 'shadúf'",
+            "kam-karō camel-dung"
+          ],
+          "variety_evidence": [
+            {
+              "source_attestation_code": "KDM",
+              "source_attestation_label": "Kenzi-Dongola-Mahass shared attestation",
+              "attestation_scope": "shared",
+              "expanded_varieties": [
+                "K",
+                "D",
+                "M"
+              ],
+              "form": "kām"
+            },
+            {
+              "source_attestation_code": "KD",
+              "source_attestation_label": "Kenzi-Dongola shared attestation",
+              "attestation_scope": "shared",
+              "expanded_varieties": [
+                "K",
+                "D"
+              ],
+              "form": "káml-ī"
+            },
+            {
+              "source_attestation_code": "M",
+              "source_attestation_label": "Mahass",
+              "attestation_scope": "direct",
+              "expanded_varieties": [
+                "M"
+              ],
+              "form": "kamrī"
+            }
+          ]
+        }
+      ]
+    },
+    "proverbs": {
+      "entry_count": 500,
+      "sample_entries": [
+        {
+          "entry_id": "proverbs_32_30",
+          "entry_type": "proverb",
+          "headword": "Aadem doosh hataban kidil marra nuwwog usheen",
+          "page": 32,
+          "english": [
+            "Only an idiot hits the threshold twice."
+          ],
+          "forms": [
+            {
+              "dialect": "FM",
+              "romanization": "Aadem doosh hataban kidil marra nuwwog usheen."
+            }
+          ]
+        },
+        {
+          "entry_id": "proverbs_114_366",
+          "entry_type": "proverb",
+          "headword": "Aadem inni taa innilin",
+          "page": 114,
+          "english": [
+            "Whatever happens, your people are your people."
+          ],
+          "forms": [
+            {
+              "dialect": "FM",
+              "romanization": "Aadem inni taa innilin."
+            }
+          ]
+        },
+        {
+          "entry_id": "proverbs_75_209",
+          "entry_type": "proverb",
+          "headword": "Aadem jagadta feleen ukki wee dege",
+          "page": 75,
+          "english": [
+            "A weak person can be tied with onion leaves. 15 Cows are more beneficial to the rural than the bulls because they give birth and their newborn can be sold in addition to their milk."
+          ],
+          "forms": [
+            {
+              "dialect": "FM",
+              "romanization": "Aadem jagadta feleen ukki wee dege."
+            }
+          ]
+        },
+        {
+          "entry_id": "proverbs_56_130",
+          "entry_type": "proverb",
+          "headword": "Aadem jer tannga nammun",
+          "page": 56,
+          "english": [
+            "A person does not see his back."
+          ],
+          "forms": [
+            {
+              "dialect": "FM",
+              "romanization": "Aadem jer tannga nammun."
+            }
+          ]
+        },
+        {
+          "entry_id": "proverbs_48_96",
+          "entry_type": "proverb",
+          "headword": "Aadem noogiltoon fakkan errayikkangoon tabagi",
+          "page": 48,
+          "english": [
+            "If a person leaves his home, he encounters many things, good or bad."
+          ],
+          "forms": [
+            {
+              "dialect": "FM",
+              "romanization": "Aadem noogiltoon fakkan errayikkangoon tabagi."
+            }
+          ]
+        }
+      ]
+    },
+    "sambaj": {
+      "entry_count": 1664,
+      "sample_entries": [
+        {
+          "entry_id": "sambaj_23_141",
+          "entry_type": "word",
+          "headword": "beri",
+          "page": 23,
+          "screenshot": "screenshots/page_0023.png",
+          "english": [
+            "bent",
+            "(ants)"
+          ],
+          "forms": [
+            {
+              "dialect": "KD",
+              "romanization": "beri"
+            },
+            {
+              "dialect": "KD",
+              "romanization": "arri"
+            },
+            {
+              "dialect": "KD",
+              "romanization": "seew"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "filli"
+            }
+          ]
+        },
+        {
+          "entry_id": "sambaj_38_392",
+          "entry_type": "word",
+          "headword": "goal",
+          "page": 38,
+          "screenshot": "screenshots/page_0038.png",
+          "english": [
+            "dig"
+          ],
+          "forms": [
+            {
+              "dialect": "KD",
+              "romanization": "goal"
+            },
+            {
+              "dialect": "KD",
+              "romanization": "but"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "find"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "but"
+            }
+          ]
+        },
+        {
+          "entry_id": "sambaj_47_520",
+          "entry_type": "word",
+          "headword": "deri - gi",
+          "page": 47,
+          "screenshot": "screenshots/page_0047.png",
+          "english": [
+            "fasten"
+          ],
+          "forms": [
+            {
+              "dialect": "KD",
+              "romanization": "deri - gi"
+            },
+            {
+              "dialect": "KD",
+              "romanization": "kogi"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "missé - ga kagin"
+            },
+            {
+              "dialect": "KD",
+              "script": "ديرَتى"
+            }
+          ]
+        },
+        {
+          "entry_id": "sambaj_21_93",
+          "entry_type": "word",
+          "headword": "uffi",
+          "page": 21,
+          "screenshot": "screenshots/page_0021.png",
+          "english": [
+            "baby",
+            "child"
+          ],
+          "forms": [
+            {
+              "dialect": "KD",
+              "romanization": "uffi"
+            },
+            {
+              "dialect": "KD",
+              "romanization": "bitan"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "ussur"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "bitan"
+            }
+          ]
+        },
+        {
+          "entry_id": "sambaj_37_372",
+          "entry_type": "word",
+          "headword": "allé",
+          "page": 37,
+          "screenshot": "screenshots/page_0037.png",
+          "english": [
+            "decorate"
+          ],
+          "forms": [
+            {
+              "dialect": "KD",
+              "romanization": "allé"
+            },
+            {
+              "dialect": "KD",
+              "romanization": "say"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "say"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "shee"
+            }
+          ]
+        }
+      ]
+    },
+    "satzinger": {
+      "entry_count": 241,
+      "sample_entries": [
+        {
+          "entry_id": "satzinger_17_189",
+          "entry_type": "word",
+          "headword": "butter",
+          "page": 17,
+          "english": [
+            "butter"
+          ],
+          "forms": [
+            {
+              "dialect": "FM",
+              "romanization": "singii"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "silee",
+              "plural": "sileegíu",
+              "notes": "fat"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "furú",
+              "notes": "cream"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "nóoy",
+              "notes": "all kinds of fat and oil"
+            }
+          ]
+        },
+        {
+          "entry_id": "satzinger_19_227",
+          "entry_type": "word",
+          "headword": "Tuesday",
+          "page": 19,
+          "english": [
+            "Tuesday"
+          ],
+          "forms": [
+            {
+              "dialect": "FM",
+              "romanization": "nogún"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "fush-n ugu"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "taláata"
+            }
+          ]
+        },
+        {
+          "entry_id": "satzinger_19_228",
+          "entry_type": "word",
+          "headword": "Wednesday",
+          "page": 19,
+          "english": [
+            "Wednesday"
+          ],
+          "forms": [
+            {
+              "dialect": "FM",
+              "romanization": "muso"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "fush-n ondi"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "arbáa"
+            }
+          ]
+        },
+        {
+          "entry_id": "satzinger_19_230",
+          "entry_type": "word",
+          "headword": "Friday",
+          "page": 19,
+          "english": [
+            "Friday"
+          ],
+          "forms": [
+            {
+              "dialect": "FM",
+              "romanization": "misée"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "júma"
+            }
+          ]
+        },
+        {
+          "entry_id": "satzinger_8_11",
+          "entry_type": "greeting",
+          "headword": "Good-bye ; (said to person leaving)",
+          "page": 8,
+          "english": [
+            "Good-bye ; (said to person leaving)"
+          ],
+          "forms": [
+            {
+              "dialect": "FM",
+              "romanization": "ir nóogàfi"
+            },
+            {
+              "dialect": "FM",
+              "romanization": "“are you",
+              "notes": "really"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

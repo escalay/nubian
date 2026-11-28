@@ -8,6 +8,8 @@ comparison, and proverb practice.
 
 Usage:
     python pipeline-api/unified_corpus_merger.py all
+    python pipeline-api/unified_corpus_merger.py source-conventions
+    python pipeline-api/unified_corpus_merger.py source-sampling
     python pipeline-api/unified_corpus_merger.py qa
     python pipeline-api/unified_corpus_merger.py merge
     python pipeline-api/unified_corpus_merger.py canonical
@@ -31,9 +33,12 @@ CORPUS_DIR = OUTPUT_DIR / "corpus"
 APP_DIR = OUTPUT_DIR / "app"
 
 MURRAY_CANONICAL_DIR = OUTPUT_DIR / "murray" / "llm-canonical"
+MURRAY_RAW_DIR = OUTPUT_DIR / "murray" / "llm"
 MURRAY_COMBINED_PATH = MURRAY_CANONICAL_DIR / "murray_canonical.json"
 UNIFIED_CORPUS_PATH = CORPUS_DIR / "unified_corpus.json"
 CANONICAL_WORDS_PATH = CORPUS_DIR / "canonical_words.json"
+SOURCE_CONVENTIONS_DIR = CORPUS_DIR / "source_conventions"
+SOURCE_SAMPLING_REPORT_PATH = CORPUS_DIR / "source_sampling_report.json"
 
 
 SOURCE_INFO = {
@@ -113,6 +118,158 @@ GLOSS_STOPWORDS = {
     "had",
     "being",
 }
+NON_CANONICAL_FORM_TYPES = {
+    "stem",
+    "prefix_or_bound_form",
+    "suffix_or_bound_form",
+    "abbreviated_or_incomplete_form",
+    "bound_form",
+}
+VARIETY_CODES = {
+    "D": {
+        "variety_id": "dongolawi_andaandi",
+        "label": "Dongolawi / Andaandi",
+        "language": "Dongolawi",
+        "scope": "Nile Nubian",
+    },
+    "K": {
+        "variety_id": "kenzi_mattokki",
+        "label": "Kenzi / Mattokki",
+        "language": "Kenzi",
+        "scope": "Nile Nubian",
+    },
+    "KD": {
+        "variety_id": "kenzi_dongolawi_comparative",
+        "label": "Kenzi-Dongolawi comparative column",
+        "language": "Kenzi-Dongolawi",
+        "scope": "source grouping",
+    },
+    "KM": {
+        "variety_id": "kenzi_mahas_comparative",
+        "label": "Kenzi-Mahas shared attestation marker",
+        "language": "Kenzi / Nobiin",
+        "scope": "source grouping",
+    },
+    "DM": {
+        "variety_id": "dongolawi_mahas_comparative",
+        "label": "Dongolawi-Mahas shared attestation marker",
+        "language": "Dongolawi / Nobiin",
+        "scope": "source grouping",
+    },
+    "KDM": {
+        "variety_id": "kenzi_dongolawi_mahas_comparative",
+        "label": "Kenzi-Dongolawi-Mahas comparative marker",
+        "language": "Kenzi / Dongolawi / Nobiin",
+        "scope": "source grouping",
+    },
+    "FM": {
+        "variety_id": "fadija_mahas_nobiin",
+        "label": "Fadijja-Mahas / Nobiin",
+        "language": "Nobiin",
+        "scope": "Nile Nubian",
+    },
+    "F": {
+        "variety_id": "fadijja_nobiin",
+        "label": "Fijadica / Fadijja subdialect of Mahas",
+        "language": "Nobiin",
+        "scope": "Nile Nubian",
+    },
+    "M": {
+        "variety_id": "mahas_nobiin",
+        "label": "Mahas / Mahasi / Nobiin",
+        "language": "Nobiin",
+        "scope": "Nile Nubian",
+    },
+    "ON": {
+        "variety_id": "old_nubian",
+        "label": "Old Nubian",
+        "language": "Old Nubian",
+        "scope": "historical",
+    },
+    "MN": {
+        "variety_id": "mountain_nubian",
+        "label": "Mountain Nubian",
+        "language": "Hill / Kordofan Nubian",
+        "scope": "non-Nile Nubian",
+    },
+    "Mid": {
+        "variety_id": "midob",
+        "label": "Midob",
+        "language": "Midob",
+        "scope": "Western Nubian",
+    },
+    "Dai": {
+        "variety_id": "dair",
+        "label": "Dair / Dai",
+        "language": "Hill Nubian",
+        "scope": "non-Nile Nubian",
+    },
+    "N": {
+        "variety_id": "northern_pronunciation",
+        "label": "Northern pronunciation or form",
+        "language": "Dongolawi regional form",
+        "scope": "regional pronunciation",
+    },
+    "S": {
+        "variety_id": "southern_pronunciation",
+        "label": "Southern pronunciation or form",
+        "language": "Dongolawi regional form",
+        "scope": "regional pronunciation",
+    },
+}
+ARMBRUSTER_SIGNS = {
+    "§": "grammar paragraph reference",
+    "=": "equivalent to",
+    "<": "arises from / developed from",
+    ">": "becomes / develops into",
+    "˘": "liaison: adjacent written words are pronounced continuously",
+    "|": "syllable division",
+    "†": "not in general use, neologism, or foreign word",
+    "*": "hypothetical or reconstructed form",
+    "√": "root",
+    "...": "repeated or unknown words",
+}
+MURRAY_SOURCE_LABELS = {
+    "K": "Kenus",
+    "D": "Dongola",
+    "M": "Mahass",
+    "KD": "Kenzi-Dongola shared attestation",
+    "KM": "Kenzi-Mahass shared attestation",
+    "DM": "Dongola-Mahass shared attestation",
+    "KDM": "Kenzi-Dongola-Mahass shared attestation",
+    "Dai": "Dair",
+    "Kdr": "Kundugr",
+    "Mid": "Midob",
+    "ON": "Old Nubian",
+}
+MURRAY_SHARED_CODES = {
+    "KD": {
+        "members": ["K", "D"],
+        "label": "Shared Kenzi-Dongola attestation",
+    },
+    "KM": {
+        "members": ["K", "M"],
+        "label": "Shared Kenzi-Mahass attestation",
+    },
+    "DM": {
+        "members": ["D", "M"],
+        "label": "Shared Dongola-Mahass attestation",
+    },
+    "KDM": {
+        "members": ["K", "D", "M"],
+        "label": "Shared Kenzi-Dongola-Mahass attestation",
+    },
+}
+MURRAY_COMPARATIVE_MARKERS = {
+    "AR.": "Arabic",
+    "HAM.": "Hamitic",
+    "SEM.": "Semitic",
+    "NIL.": "Nilotic",
+    "CENT.": "Central African",
+    "EG.": "Egyptian",
+    "SUD. AR.": "Sudan Arabic",
+    "Cf.": "compare",
+}
 
 
 def utc_now() -> str:
@@ -156,6 +313,17 @@ def clean_list(value: Any) -> list[str]:
     return values
 
 
+def clean_mapping(value: Any) -> dict[str, Any]:
+    if not isinstance(value, dict):
+        return {}
+    cleaned: dict[str, Any] = {}
+    for key, item in value.items():
+        if item in ("", [], {}, None):
+            continue
+        cleaned[key] = item
+    return cleaned
+
+
 def normalize_key(value: str) -> str:
     normalized = unicodedata.normalize("NFKD", value)
     normalized = "".join(char for char in normalized if not unicodedata.combining(char))
@@ -188,6 +356,10 @@ def source_ref(book: str, page: int | None = None, screenshot: str | None = None
     return ref
 
 
+def relative_to_root(path: Path) -> str:
+    return str(path.relative_to(ROOT_DIR))
+
+
 def count_files(path: Path, pattern: str = "*") -> int:
     if not path.exists():
         return 0
@@ -197,6 +369,138 @@ def count_files(path: Path, pattern: str = "*") -> int:
 def page_number_from_path(path: Path) -> int:
     match = re.search(r"page_(\d+)", path.name)
     return int(match.group(1)) if match else 0
+
+
+def unique_records(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    seen = set()
+    unique = []
+    for record in records:
+        signature = json.dumps(record, ensure_ascii=False, sort_keys=True)
+        if signature in seen:
+            continue
+        seen.add(signature)
+        unique.append(record)
+    return unique
+
+
+def expand_murray_form(form: dict[str, Any]) -> list[dict[str, Any]]:
+    raw_code = clean_string(form.get("dialect")).rstrip(".")
+    romanization = clean_string(first_non_empty(form.get("form"), form.get("romanization")))
+    script = clean_string(form.get("script"))
+    plural = clean_string(form.get("plural"))
+    notes = clean_list([form.get("notes"), form.get("note")])
+
+    if not raw_code:
+        return []
+
+    base = {
+        "romanization": romanization,
+        "script": script,
+        "plural": plural,
+        "notes": notes,
+        "source_attestation_code": raw_code,
+        "source_attestation_label": MURRAY_SOURCE_LABELS.get(raw_code, raw_code),
+    }
+
+    if raw_code in MURRAY_SHARED_CODES:
+        shared = MURRAY_SHARED_CODES[raw_code]
+        expanded = []
+        for member in shared["members"]:
+            variety = VARIETY_CODES.get(member, {})
+            expanded.append(clean_mapping({
+                **base,
+                "dialect": member,
+                "attestation_scope": "shared",
+                "shared_with": [code for code in shared["members"] if code != member],
+                "variety_id": variety.get("variety_id"),
+                "variety_label": variety.get("label"),
+                "language": variety.get("language"),
+            }))
+        return expanded
+
+    variety = VARIETY_CODES.get(raw_code, {})
+    return [clean_mapping({
+        **base,
+        "dialect": raw_code,
+        "attestation_scope": "direct",
+        "variety_id": variety.get("variety_id"),
+        "variety_label": variety.get("label"),
+        "language": variety.get("language"),
+    })]
+
+
+def build_murray_variety_evidence(forms: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    evidence = []
+    for form in forms:
+        raw_code = clean_string(form.get("dialect")).rstrip(".")
+        romanization = clean_string(first_non_empty(form.get("form"), form.get("romanization")))
+        if not raw_code:
+            continue
+
+        if raw_code in MURRAY_SHARED_CODES:
+            members = MURRAY_SHARED_CODES[raw_code]["members"]
+            evidence.append(clean_mapping({
+                "source_attestation_code": raw_code,
+                "source_attestation_label": MURRAY_SOURCE_LABELS.get(raw_code, raw_code),
+                "attestation_scope": "shared",
+                "expanded_varieties": members,
+                "form": romanization,
+            }))
+            continue
+
+        evidence.append(clean_mapping({
+            "source_attestation_code": raw_code,
+            "source_attestation_label": MURRAY_SOURCE_LABELS.get(raw_code, raw_code),
+            "attestation_scope": "direct",
+            "expanded_varieties": [raw_code],
+            "form": romanization,
+        }))
+    return unique_records(evidence)
+
+
+def source_sample_snapshot(entry: dict[str, Any]) -> dict[str, Any]:
+    source_page = None
+    screenshot = ""
+    for ref in entry.get("sources", []):
+        if isinstance(ref, dict):
+            source_page = source_page or ref.get("page")
+            screenshot = screenshot or clean_string(ref.get("screenshot"))
+
+    snapshot = {
+        "entry_id": entry.get("id", ""),
+        "entry_type": entry.get("entry_type", ""),
+        "headword": entry.get("headword", ""),
+        "page": source_page,
+        "screenshot": screenshot,
+        "english": entry.get("english", [])[:4],
+        "forms": entry.get("forms", [])[:4],
+    }
+    if entry.get("cognates"):
+        snapshot["cognates"] = entry["cognates"][:3]
+    if entry.get("usage_examples"):
+        snapshot["usage_examples"] = entry["usage_examples"][:2]
+    if entry.get("variety_evidence"):
+        snapshot["variety_evidence"] = entry["variety_evidence"][:3]
+    return clean_mapping(snapshot)
+
+
+def select_source_samples(entries: list[dict[str, Any]], limit: int = 5) -> list[dict[str, Any]]:
+    def is_bound_like(entry: dict[str, Any]) -> bool:
+        headword = clean_string(entry.get("headword"))
+        return headword.startswith("-") or headword.endswith("-")
+
+    ranked = sorted(
+        entries,
+        key=lambda entry: (
+            is_bound_like(entry),
+            -len(entry.get("forms", [])),
+            -len(entry.get("usage_examples", [])),
+            -len(entry.get("cognates", [])),
+            -len(entry.get("english", [])),
+            entry.get("headword", ""),
+        ),
+    )
+    return [source_sample_snapshot(entry) for entry in ranked[:limit]]
 
 
 def rebuild_murray_canonical() -> dict[str, Any]:
@@ -239,13 +543,48 @@ def rebuild_murray_canonical() -> dict[str, Any]:
     return combined["metadata"]
 
 
+def pair_murray_raw_entries(
+    canonical_entries: list[dict[str, Any]],
+    raw_entries: list[dict[str, Any]],
+) -> list[dict[str, Any] | None]:
+    if len(canonical_entries) == len(raw_entries):
+        normalized_pairs_match = sum(
+            1
+            for canonical_entry, raw_entry in zip(canonical_entries, raw_entries)
+            if normalize_key(canonical_entry.get("headword", "")) == normalize_key(raw_entry.get("headword", ""))
+        )
+        if normalized_pairs_match >= max(1, len(canonical_entries) * 0.8):
+            return list(raw_entries)
+
+    buckets: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for raw_entry in raw_entries:
+        buckets[normalize_key(raw_entry.get("headword", ""))].append(raw_entry)
+
+    paired: list[dict[str, Any] | None] = []
+    for canonical_entry in canonical_entries:
+        bucket = buckets.get(normalize_key(canonical_entry.get("headword", "")), [])
+        paired.append(bucket.pop(0) if bucket else None)
+    return paired
+
+
 def load_murray_page_entries() -> list[tuple[int, dict[str, Any]]]:
     entries = []
     for page_path in sorted(MURRAY_CANONICAL_DIR.glob("page_*.json")):
         page = read_json(page_path)
         page_number = int(page.get("book_page_number") or page_number_from_path(page_path))
-        for entry in page.get("entries", []):
-            entries.append((page_number, entry))
+        canonical_entries = [entry for entry in page.get("entries", []) if isinstance(entry, dict)]
+        raw_entries = []
+        raw_page_path = MURRAY_RAW_DIR / page_path.name
+        if raw_page_path.exists():
+            raw_entries = [entry for entry in read_json(raw_page_path).get("entries", []) if isinstance(entry, dict)]
+
+        paired_raw_entries = pair_murray_raw_entries(canonical_entries, raw_entries) if raw_entries else [None] * len(canonical_entries)
+        for canonical_entry, raw_entry in zip(canonical_entries, paired_raw_entries):
+            merged_entry = dict(canonical_entry)
+            if raw_entry:
+                merged_entry["_raw_forms"] = raw_entry.get("forms", [])
+                merged_entry["_raw_english"] = raw_entry.get("english", [])
+            entries.append((page_number, merged_entry))
     return entries
 
 
@@ -300,6 +639,100 @@ def build_manifest() -> dict[str, Any]:
 
     write_json(OUTPUT_DIR / "manifest.json", manifest)
     return manifest
+
+
+def build_source_conventions() -> dict[str, Any]:
+    language_varieties = {
+        "generated_at": utc_now(),
+        "varieties": [
+            {"code": code, **details}
+            for code, details in sorted(VARIETY_CODES.items())
+        ],
+    }
+    murray_conventions = {
+        "generated_at": utc_now(),
+        "source": "murray",
+        "title": SOURCE_INFO["murray"]["title"],
+        "source_language_labels": MURRAY_SOURCE_LABELS,
+        "shared_attestation_codes": MURRAY_SHARED_CODES,
+        "comparative_markers": MURRAY_COMPARATIVE_MARKERS,
+        "interpretation_notes": [
+            "K, D, M, Dai, Mid, Kdr, and ON are Murray source labels, not modern product labels.",
+            "KD, KM, DM, and KDM mark shared attestation across multiple Nubian varieties and should not be treated as standalone dialects.",
+            "Right-column ham./sem./nil./Arabic material is comparative evidence, not a Nubian gloss.",
+            "Murray entry senses can split by variety inside a single headword entry.",
+        ],
+        "primary_nubian_labels": [
+            {
+                "code": code,
+                "source_label": MURRAY_SOURCE_LABELS[code],
+                **VARIETY_CODES.get(code, {}),
+            }
+            for code in ("K", "D", "M", "Dai", "Kdr", "Mid", "ON")
+        ],
+    }
+    armbruster_conventions = {
+        "generated_at": utc_now(),
+        "source": "armbruster",
+        "title": SOURCE_INFO["armbruster"]["title"],
+        "default_variety": {
+            "code": "D",
+            **VARIETY_CODES["D"],
+        },
+        "marked_varieties": [
+            {"code": code, **VARIETY_CODES[code]}
+            for code in ("K", "M", "F", "ON", "MN", "N", "S")
+        ],
+        "signs": ARMBRUSTER_SIGNS,
+        "interpretation_notes": [
+            "Armbruster defaults to Dongolawi unless another variety code is explicitly marked.",
+            "The liaison sign ˘ is phonologically meaningful and should be preserved in display forms.",
+            "Terminal and analytic hyphens can mark stems or internal morphology, not just punctuation.",
+        ],
+    }
+
+    artifacts = {
+        SOURCE_CONVENTIONS_DIR / "language_varieties.json": language_varieties,
+        SOURCE_CONVENTIONS_DIR / "murray_dictionary_conventions.json": murray_conventions,
+        SOURCE_CONVENTIONS_DIR / "armbruster_lexicon_conventions.json": armbruster_conventions,
+    }
+    for path, payload in artifacts.items():
+        write_json(path, payload)
+
+    return {
+        "generated_at": utc_now(),
+        "files": {
+            path.name: relative_to_root(path)
+            for path in artifacts
+        },
+    }
+
+
+def build_source_sampling_report(corpus: dict[str, Any] | None = None) -> dict[str, Any]:
+    entries = corpus.get("entries", []) if corpus else load_normalized_entries()
+    entries_by_source: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for entry in entries:
+        entries_by_source[entry.get("source", "")].append(entry)
+
+    report = {
+        "generated_at": utc_now(),
+        "sources": {},
+    }
+    for source, source_entries in sorted(entries_by_source.items()):
+        report["sources"][source] = {
+            "entry_count": len(source_entries),
+            "sample_entries": select_source_samples(source_entries),
+        }
+
+    write_json(SOURCE_SAMPLING_REPORT_PATH, report)
+    return {
+        "generated_at": report["generated_at"],
+        "sources": {
+            source: len(data.get("sample_entries", []))
+            for source, data in report["sources"].items()
+        },
+        "file": relative_to_root(SOURCE_SAMPLING_REPORT_PATH),
+    }
 
 
 def qa_issue(severity: str, code: str, message: str, **details: Any) -> dict[str, Any]:
@@ -494,19 +927,18 @@ def normalize_murray(entries: list[tuple[int, dict[str, Any]]]) -> list[dict[str
     normalized = []
     for index, (page, entry) in enumerate(entries, start=1):
         forms = []
-        for form in as_list(entry.get("forms")):
+        source_forms = [
+            form for form in as_list(entry.get("_raw_forms") or entry.get("forms"))
+            if isinstance(form, dict)
+        ]
+        for form in source_forms:
             if not isinstance(form, dict):
                 continue
-            form_record = {
-                "dialect": clean_string(form.get("dialect")),
-                "romanization": clean_string(form.get("form")),
-            }
-            if form.get("plural"):
-                form_record["plural"] = clean_string(form.get("plural"))
-            forms.append({key: value for key, value in form_record.items() if value})
+            forms.extend(expand_murray_form(form))
+        forms = unique_records(forms)
 
         arabic = clean_list([entry.get("arabic_translation"), entry.get("arabic_script")])
-        normalized.append(normalize_entry(
+        record = normalize_entry(
             source="murray",
             source_index=index,
             page=page,
@@ -529,7 +961,14 @@ def normalize_murray(entries: list[tuple[int, dict[str, Any]]]) -> list[dict[str
             is_archaic=entry.get("is_archaic", False),
             generated_example=entry.get("example_sentence", ""),
             raw_entry=entry,
-        ))
+        )
+        variety_evidence = build_murray_variety_evidence(source_forms)
+        if variety_evidence:
+            record["variety_evidence"] = variety_evidence
+            record["source_conventions_ref"] = relative_to_root(
+                SOURCE_CONVENTIONS_DIR / "murray_dictionary_conventions.json"
+            )
+        normalized.append(record)
     return normalized
 
 
@@ -1249,13 +1688,16 @@ def build_app_datasets() -> dict[str, Any]:
 
 def run_all() -> dict[str, Any]:
     murray = rebuild_murray_canonical()
+    source_conventions = build_source_conventions()
     manifest = build_manifest()
     qa = run_qa()
     corpus = merge_corpus()
     canonical = build_canonical_words(corpus)
     app = build_app_datasets()
+    source_sampling = build_source_sampling_report(corpus)
     return {
         "murray": murray,
+        "source_conventions": source_conventions["files"],
         "manifest_sources": {
             source: data["entry_count"] for source, data in manifest["sources"].items()
         },
@@ -1263,6 +1705,7 @@ def run_all() -> dict[str, Any]:
         "corpus": corpus["metadata"]["stats"],
         "canonical": canonical["metadata"]["stats"],
         "app": app["datasets"],
+        "source_sampling": source_sampling["sources"],
     }
 
 
@@ -1270,13 +1713,27 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Build the unified Nubian corpus.")
     parser.add_argument(
         "command",
-        choices=["refresh-murray", "manifest", "qa", "merge", "canonical", "app-datasets", "all"],
+        choices=[
+            "refresh-murray",
+            "source-conventions",
+            "source-sampling",
+            "manifest",
+            "qa",
+            "merge",
+            "canonical",
+            "app-datasets",
+            "all",
+        ],
         help="Pipeline step to run.",
     )
     args = parser.parse_args()
 
     if args.command == "refresh-murray":
         result = rebuild_murray_canonical()
+    elif args.command == "source-conventions":
+        result = build_source_conventions()
+    elif args.command == "source-sampling":
+        result = build_source_sampling_report()
     elif args.command == "manifest":
         result = build_manifest()
     elif args.command == "qa":
