@@ -7,8 +7,9 @@ of Armbruster ([ADR 0002](../docs/adr/0002-llm-vision-for-murray.md)).
 
 ## Before you run anything
 
-1. `npm install` inside `pipeline-llm/`.
-2. Set `OPENROUTER_API_KEY` in your environment. There's no fallback in code.
+1. `npm install` inside `pipeline-llm/`. Node 20.12 or newer.
+2. Set `OPENROUTER_API_KEY` in the repo-root `.env` (copy `.env.example`) or in your shell.
+   `src/env.ts` loads it; a shell variable wins over the file.
 3. **Run from inside `pipeline-llm/`.** Paths like `../output/murray/screenshots` resolve from here.
 4. The page screenshots and column images must already exist under `../output/<book>/`. The Python
    pipelines and the column split produce them.

@@ -28,12 +28,14 @@ flowchart LR
 nubian/
 ├── README.md, AGENTS.md, CLAUDE.md    entry points (CLAUDE.md only imports AGENTS.md)
 ├── pyproject.toml                     Python dependencies (uv)
+├── .env.example                       every environment variable, documented; copy to .env (git-ignored)
 ├── docs/                              this KB: CONTEXT, timeline, pipelines, structure, adr/, notes
 ├── archive/prototype/                 superseded local-GPU prototype (Chandra OCR); reference only
 ├── corpus/
 │   ├── merger.py                      books → corpus, canonical words, app datasets, conventions
 │   └── README.md                      steps, guarantees, known issue
-├── pipeline-api/                      Python; run from inside this folder (it loads local.env)
+├── pipeline-api/                      Python; run from inside this folder
+│   ├── env.py                         reads API keys from the shell or the root .env
 │   ├── README.md                      scripts by book, setup
 │   ├── stage1_ocr_api.py              first standalone Datalab OCR script (full-page Armbruster); each book pipeline now calls Datalab itself
 │   ├── sambaj_*.py                    Sambaj: pipeline, schema, enrichment, manual fixes
@@ -46,7 +48,8 @@ nubian/
 │   └── unified_schema.py              the shared NubianEntry shape
 ├── pipeline-llm/                      TypeScript (npm, tsx): funcai + Gemini through OpenRouter; run from inside
 │   ├── README.md                      scripts, which ones the corpus uses
-│   └── src/                           murray-{extract,hybrid,canonical}.ts, armbruster-{columns,canonical}.ts
+│   └── src/                           env.ts reads OPENROUTER_API_KEY from the shell or the root .env
+│                                 murray-{extract,hybrid,canonical}.ts, armbruster-{columns,canonical}.ts
 ├── dmlex/                             OASIS DMLex 1.0 exports
 │   ├── proverbs.py                    500 proverbs → DMLex, validated
 │   ├── readiness.py                   read-only: which other records can be exported as they are
@@ -90,5 +93,5 @@ each spelling or meaning came from ([ADR 0005](./adr/0005-dmlex-as-the-dictionar
 - Python: dependencies are in the root `pyproject.toml` (`uv sync`). Run `corpus/` and `dmlex/` from
   the repo root, and `pipeline-api/` scripts from inside their folder. `dmlex/proverbs.py` also
   declares its own dependency inline, for `uv run`.
-- TypeScript: `pipeline-llm/` uses npm (`package-lock.json`) and runs with `npx tsx`.
+- TypeScript: `pipeline-llm/` uses npm and runs with `npx tsx`. Its `.gitignore` excludes `package-lock.json`, so installs are not pinned.
 - Tests: only `dmlex/tests/`.

@@ -23,7 +23,9 @@ last_verified: 2026-11-28 f69a18b
 
 - `DATALAB_API_KEY` for OCR (`pipeline-api/`).
 - `OPENROUTER_API_KEY` for Gemini through OpenRouter (`pipeline-llm/`, `run_armbruster_llm_pages.py`).
-- Environment only, with no fallbacks in code (`dc4826b`).
+- Put them in the repo-root `.env` (template: `.env.example`) or export them. `pipeline-api/env.py`
+  and `pipeline-llm/src/env.ts` load them; a shell variable wins. No keys in code (`dc4826b`).
+  Setup walkthrough: [getting-started.md](./getting-started.md).
 
 ## Rebuild the corpus (no API calls)
 

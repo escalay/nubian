@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T08:39:22.670Z",
-  "count": 12,
+  "generatedAt": "2026-11-28T08:44:48.024Z",
+  "count": 13,
   "missingFrontMatter": [],
   "products": {
     "nubian": [
@@ -10,6 +10,7 @@
       "nubian-adr-0004",
       "nubian-adr-0005",
       "nubian-context",
+      "nubian-getting-started",
       "nubian-glossary",
       "nubian-invariants",
       "nubian-notes",
@@ -76,6 +77,15 @@
       "title": "nubian — orientation",
       "summary": "Orientation for nubian — load this first. What the repo is, its current state, and where to read next.",
       "path": "CONTEXT.md",
+      "hasFrontMatter": true
+    },
+    {
+      "id": "nubian-getting-started",
+      "type": "runbook",
+      "product": "nubian",
+      "title": "Getting started",
+      "summary": "From a fresh clone to exploring the corpus, running the checks, and (with books and API keys) re-running extraction; lists every environment variable.",
+      "path": "getting-started.md",
       "hasFrontMatter": true
     },
     {

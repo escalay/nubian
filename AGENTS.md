@@ -22,8 +22,10 @@ uv run dmlex/proverbs.py --check                     # validate the local prover
 uv run --no-project --with jsonschema==4.26.0 python -m unittest discover -s dmlex/tests
 ```
 
-Extraction reruns cost money: `DATALAB_API_KEY` (OCR) and `OPENROUTER_API_KEY` (Gemini). Both
-come from the environment only. Ask before running anything that calls them.
+Extraction reruns cost money: `DATALAB_API_KEY` (OCR) and `OPENROUTER_API_KEY` (Gemini). Both are
+read only through `pipeline-api/env.py` and `pipeline-llm/src/env.ts`, from the shell or the
+git-ignored root `.env` (documented in `.env.example`). A new variable goes in all three places.
+Ask before running anything that calls them. Setup from a fresh clone: `docs/getting-started.md`.
 
 ## Gotchas
 
@@ -36,8 +38,8 @@ come from the environment only. Ask before running anything that calls them.
 - "Canonical" means two things: Murray's LLM prompt (`murray-canonical.ts`) and cross-book matches
   (`canonical_words.json`). Neither has been reviewed by hand.
 - `archive/` holds superseded code; don't extend it.
-- `pipeline-api/` and `pipeline-llm/` scripts run from inside their own folder (relative paths,
-  `local.env`). `corpus/` and `dmlex/` run from the repo root.
+- `pipeline-api/` and `pipeline-llm/` scripts run from inside their own folder (relative paths).
+  `corpus/` and `dmlex/` run from the repo root.
 - Merger output must stay deterministic. Sort anything built from a set or dict before it reaches
   an ID or an ordering, and check with two different `PYTHONHASHSEED` values.
 - Each folder has a README; update it when you change what the folder does.

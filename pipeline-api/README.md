@@ -7,9 +7,10 @@ shared entry schema. The corpus merger used to live here and is now in [`corpus/
 ## Before you run anything
 
 1. Install the dependencies from the repo root: `uv sync` (see `pyproject.toml`).
-2. Put `DATALAB_API_KEY` in `pipeline-api/local.env` (git-ignored) or in your environment. Scripts
-   load `local.env` from the current folder, so **run them from inside `pipeline-api/`**.
-3. The PDFs live in `../books/` (git-ignored).
+2. Set `DATALAB_API_KEY` in the repo-root `.env` (copy `.env.example`) or in your shell.
+   `env.py` loads it; a shell variable wins over the file.
+3. **Run the scripts from inside `pipeline-api/`.** Their usage examples use `../books` and `../output`.
+4. The PDFs live in `../books/` (git-ignored; bring your own copies).
 
 OCR runs cost Datalab credits. Every stage caches its output under `../output/<book>/`, so a rerun
 skips pages that are already done unless told otherwise.

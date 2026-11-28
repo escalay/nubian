@@ -17,7 +17,7 @@ doesn't exist yet.
 
 ## Read in this order
 
-1. **This page** for the current state.
+1. **This page** for the current state. Just cloned? [getting-started.md](./getting-started.md) first.
 2. [timeline.md](./timeline.md): what was built when, and why the approach changed.
 3. [pipelines.md](./pipelines.md): how each book is extracted, the commands, and where the output lands.
    [structure.md](./structure.md) maps every folder, tracked or local.

@@ -68,19 +68,18 @@ the parser turns back into `˘`), and so does the LLM. Details are in
 
 ## Quick start
 
-Everything runs from the repo root. Rebuilding the corpus needs only the standard library and the
-local `output/<book>/` folders:
+A fresh clone has the code and the merged corpus, and needs no keys to explore it:
 
 ```bash
-python3 corpus/merger.py all          # rebuild output/corpus/ and output/app/
+git clone https://github.com/escalay/nubian.git && cd nubian
+jq '.metadata.stats.source_counts' output/corpus/unified_corpus.json
 python3 dmlex/readiness.py            # which records can go to DMLex as they are
-uv run dmlex/proverbs.py --check      # validate the proverb DMLex export
 ```
 
-Re-running extraction needs the Python dependencies (`uv sync`), the TypeScript ones
-(`npm install` in `pipeline-llm/`), the PDFs in `books/`, and `DATALAB_API_KEY` or
-`OPENROUTER_API_KEY` in the environment. These runs cost money. See
-[docs/pipelines.md](docs/pipelines.md).
+Rebuilding the corpus needs the local extraction folders, which aren't in git. Re-running
+extraction needs your own copies of the books and API keys: copy [`.env.example`](.env.example) to
+`.env` and fill in `DATALAB_API_KEY` (OCR) or `OPENROUTER_API_KEY` (Gemini). Those runs cost money.
+The full walkthrough is in **[docs/getting-started.md](docs/getting-started.md)**.
 
 ## History
 

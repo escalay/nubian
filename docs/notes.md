@@ -42,6 +42,11 @@ last_verified: 2026-11-28 f69a18b
   `armbruster_column_boxes.json`, the exact crop boxes recovered from the 615 original images. Its
   `--check` mode reports 615/615 matching pixel for pixel. Pages beyond 222 (the English–Nubian
   section) have no boxes yet.
+- **Done:** API keys load through `pipeline-api/env.py` and `pipeline-llm/src/env.ts` from the
+  repo-root `.env` or the shell, documented in `.env.example`. `pipeline-api/local.env` is no longer
+  read; move its key into `.env`. Fresh-clone walkthrough: [getting-started.md](./getting-started.md).
+- **`pipeline-llm/.gitignore` excludes `package-lock.json`**, so TypeScript installs aren't pinned.
+  Tracking the lockfile would make LLM runs reproducible.
 - **Removed:** the leftover untracked folders `pipeline-api/schemas/` and `pipeline-api/tests/`.
 - **About 1.2 GB of local stage output has no backup.** See [structure.md](./structure.md).
 - **The blog drafts** (`blog-post.md`, `blog-post-personal.md`) are untracked on purpose.
