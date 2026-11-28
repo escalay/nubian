@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.1.0",
-    "generated_at": "2026-04-25T05:38:06+00:00",
+    "generated_at": "2026-11-28T08:38:39+00:00",
     "minimum_sources": 2,
     "match_strategy": "normalized_headword + source-count + English-gloss sense overlap",
     "stats": {
@@ -21,7 +21,7 @@
   },
   "canonical_words": [
     {
-      "canonical_id": "canonical_abag_1_end_posterior_rear",
+      "canonical_id": "canonical_abag_1_end_posterior_back",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "abag",
       "canonical_headword": "abág",
@@ -656,7 +656,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ada_1_basket_work_plate",
+      "canonical_id": "canonical_ada_1_basket_plate_tray",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "ada",
       "canonical_headword": "áda˘",
@@ -1410,7 +1410,7 @@
       }
     },
     {
-      "canonical_id": "canonical_aglo_1_between_rung_water",
+      "canonical_id": "canonical_aglo_1_between_bars_cables",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "aglo",
       "canonical_headword": "áglo˘",
@@ -1660,7 +1660,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ale_1_true_truth_genuine",
+      "canonical_id": "canonical_ale_1_true_truth_authentic",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "ale",
       "canonical_headword": "alé",
@@ -2188,7 +2188,7 @@
       }
     },
     {
-      "canonical_id": "canonical_aradeb_1_tamarind_tamarindus_171",
+      "canonical_id": "canonical_aradeb_1_tamarind_171_bsp",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "aradeb",
       "canonical_headword": "aradéb",
@@ -2527,7 +2527,7 @@
       }
     },
     {
-      "canonical_id": "canonical_are_1_interior_referring_water",
+      "canonical_id": "canonical_are_1_interior_inside_referring",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "are",
       "canonical_headword": "áre˘",
@@ -3175,7 +3175,7 @@
       }
     },
     {
-      "canonical_id": "canonical_arid_1_earth_soil_ground",
+      "canonical_id": "canonical_arid_1_earth_earthquake_ground",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "arid",
       "canonical_headword": "árid",
@@ -4379,7 +4379,7 @@
       }
     },
     {
-      "canonical_id": "canonical_asal_1_tomorrow_dies_mane",
+      "canonical_id": "canonical_asal_1_tomorrow_agere_crastinus",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "asal",
       "canonical_headword": "ásal",
@@ -4871,7 +4871,7 @@
       }
     },
     {
-      "canonical_id": "canonical_aur_1_wing_branch_twig",
+      "canonical_id": "canonical_aur_1_branch_wing_act",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "aur",
       "canonical_headword": "áur",
@@ -5201,7 +5201,7 @@
       }
     },
     {
-      "canonical_id": "canonical_awir_1_wing_branch_shoulder",
+      "canonical_id": "canonical_awir_1_branch_wing_shoulder",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "awir",
       "canonical_headword": "áwir",
@@ -5853,7 +5853,7 @@
       }
     },
     {
-      "canonical_id": "canonical_bab_1_father_our_6292",
+      "canonical_id": "canonical_bab_1_father_6292_anod",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "bab",
       "canonical_headword": "-báb-",
@@ -6443,7 +6443,7 @@
       }
     },
     {
-      "canonical_id": "canonical_bag_1_distribute_divide_share",
+      "canonical_id": "canonical_bag_1_distribute_divide_money",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "bag",
       "canonical_headword": "bág",
@@ -7450,7 +7450,7 @@
       }
     },
     {
-      "canonical_id": "canonical_bar_1_choose_select_every",
+      "canonical_id": "canonical_bar_1_choose_select_all",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "bar",
       "canonical_headword": "bár",
@@ -8091,7 +8091,7 @@
       }
     },
     {
-      "canonical_id": "canonical_basir_1_carpenter_discerning_5083",
+      "canonical_id": "canonical_basir_1_carpenter_5083_artisan",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "basir",
       "canonical_headword": "basír",
@@ -8393,7 +8393,7 @@
       }
     },
     {
-      "canonical_id": "canonical_baskal_1_tweezers_take_pincers",
+      "canonical_id": "canonical_baskal_1_tweezers_forceps_hair",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "baskal",
       "canonical_headword": "báskal",
@@ -8676,7 +8676,7 @@
       }
     },
     {
-      "canonical_id": "canonical_bel_1_out_emerge_fall",
+      "canonical_id": "canonical_bel_1_out_appear_away",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "bel",
       "canonical_headword": "bēl",
@@ -9119,7 +9119,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ber_1_wood_tree_beam",
+      "canonical_id": "canonical_ber_1_wood_tree_4696",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "ber",
       "canonical_headword": "bér",
@@ -10188,7 +10188,7 @@
       }
     },
     {
-      "canonical_id": "canonical_beshe_1_water_wheel_jar",
+      "canonical_id": "canonical_beshe_1_water_jar_wheel",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "beshe",
       "canonical_headword": "běše˘",
@@ -11752,7 +11752,7 @@
       }
     },
     {
-      "canonical_id": "canonical_bocci_1_exterior_referring_water",
+      "canonical_id": "canonical_bocci_1_exterior_outside_referring",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "bocci",
       "canonical_headword": "bóčč(ı)˘",
@@ -12042,7 +12042,7 @@
       }
     },
     {
-      "canonical_id": "canonical_bod_1_run_off_escape",
+      "canonical_id": "canonical_bod_1_run_away_escape",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "bod",
       "canonical_headword": "bód",
@@ -13087,7 +13087,7 @@
       }
     },
     {
-      "canonical_id": "canonical_bud_1_dislocated_limb_get",
+      "canonical_id": "canonical_bud_1_dislocated_broken_get",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "bud",
       "canonical_headword": "búd",
@@ -13677,7 +13677,7 @@
       }
     },
     {
-      "canonical_id": "canonical_dalal_1_cock_wattle_collective",
+      "canonical_id": "canonical_dalal_1_cock_collective_wattle",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "dalal",
       "canonical_headword": "dalál",
@@ -13896,7 +13896,7 @@
       }
     },
     {
-      "canonical_id": "canonical_dar_1_heap_threshing_grain",
+      "canonical_id": "canonical_dar_1_heap_chaff_floor",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "dar",
       "canonical_headword": "dar",
@@ -14149,7 +14149,7 @@
       }
     },
     {
-      "canonical_id": "canonical_darub_1_road_path",
+      "canonical_id": "canonical_darub_1_path_road",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "darub",
       "canonical_headword": "dárub",
@@ -14383,7 +14383,7 @@
       }
     },
     {
-      "canonical_id": "canonical_deg_1_saddle_hide_cover",
+      "canonical_id": "canonical_deg_1_saddle_cover_hide",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "deg",
       "canonical_headword": "dég",
@@ -15218,7 +15218,7 @@
       }
     },
     {
-      "canonical_id": "canonical_des_1_butter_fatty_milk",
+      "canonical_id": "canonical_des_1_butter_fat_fatty",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "des",
       "canonical_headword": "dés",
@@ -15533,7 +15533,7 @@
       }
     },
     {
-      "canonical_id": "canonical_dessi_1_raw_green_blue",
+      "canonical_id": "canonical_dessi_1_green_raw_blue",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "dessi",
       "canonical_headword": "dessi",
@@ -16081,7 +16081,7 @@
       }
     },
     {
-      "canonical_id": "canonical_det_1_pick_firewood_collect",
+      "canonical_id": "canonical_det_1_pick_collect_firewood",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "det",
       "canonical_headword": "dět",
@@ -17176,7 +17176,7 @@
       }
     },
     {
-      "canonical_id": "canonical_dog_1_kiss_kissed_dokko",
+      "canonical_id": "canonical_dog_1_kiss_dokko_kissed",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "dog",
       "canonical_headword": "dóg",
@@ -17487,7 +17487,7 @@
       }
     },
     {
-      "canonical_id": "canonical_dol_1_love_desire_like",
+      "canonical_id": "canonical_dol_1_desire_like_love",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "dol",
       "canonical_headword": "dól",
@@ -18236,7 +18236,7 @@
       }
     },
     {
-      "canonical_id": "canonical_doro_1_thick_strong_fat",
+      "canonical_id": "canonical_doro_1_thick_fat_strong",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "doro",
       "canonical_headword": "dōro",
@@ -18588,7 +18588,7 @@
       }
     },
     {
-      "canonical_id": "canonical_dugus_1_entrails_intestine_gut",
+      "canonical_id": "canonical_dugus_1_entrails_gut_intestine",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "dugus",
       "canonical_headword": "dúgus",
@@ -18845,7 +18845,7 @@
       }
     },
     {
-      "canonical_id": "canonical_dul_1_old_great_voice",
+      "canonical_id": "canonical_dul_1_great_old_aged",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "dul",
       "canonical_headword": "dúl",
@@ -19235,7 +19235,7 @@
       }
     },
     {
-      "canonical_id": "canonical_dur_1_catch_reach_but",
+      "canonical_id": "canonical_dur_1_catch_reach_after",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "dur",
       "canonical_headword": "dúr",
@@ -19661,7 +19661,7 @@
       }
     },
     {
-      "canonical_id": "canonical_duru_1_old_aged_cow",
+      "canonical_id": "canonical_duru_1_aged_old_animate",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "duru",
       "canonical_headword": "dúru",
@@ -19977,7 +19977,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ebette_1_date_clitoris_dongola",
+      "canonical_id": "canonical_ebette_1_clitoris_date_barakaw",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "ebette",
       "canonical_headword": "ebétte",
@@ -20309,7 +20309,7 @@
       }
     },
     {
-      "canonical_id": "canonical_eged_1_sheep_wether_ram",
+      "canonical_id": "canonical_eged_1_sheep_ram_wether",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "eged",
       "canonical_headword": "éged",
@@ -21049,7 +21049,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ekked_1_urine_faeces_dung",
+      "canonical_id": "canonical_ekked_1_urine_animal_donkey",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "ekked",
       "canonical_headword": "ékked",
@@ -21605,7 +21605,7 @@
       }
     },
     {
-      "canonical_id": "canonical_elew_1_rinse_wash_out",
+      "canonical_id": "canonical_elew_1_rinse_dishes_out",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "elew",
       "canonical_headword": "élew",
@@ -21846,7 +21846,7 @@
       }
     },
     {
-      "canonical_id": "canonical_elgon_1_yet_still_not",
+      "canonical_id": "canonical_elgon_1_still_yet_not",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "elgon",
       "canonical_headword": "élgon",
@@ -22459,7 +22459,7 @@
       }
     },
     {
-      "canonical_id": "canonical_erig_1_understanding_thought_sense",
+      "canonical_id": "canonical_erig_1_thought_understanding_having",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "erig",
       "canonical_headword": "éríg",
@@ -22781,7 +22781,7 @@
       }
     },
     {
-      "canonical_id": "canonical_erti_1_breast_teat_pap",
+      "canonical_id": "canonical_erti_1_breast_pap_teat",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "erti",
       "canonical_headword": "er-ti",
@@ -23104,7 +23104,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ese_1_thin_slender_narrow",
+      "canonical_id": "canonical_ese_1_thin_narrow_slender",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "ese",
       "canonical_headword": "esē",
@@ -23507,7 +23507,7 @@
       }
     },
     {
-      "canonical_id": "canonical_esked_1_dust_gnt_earth",
+      "canonical_id": "canonical_esked_1_dust_cleaned_crumbled",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "esked",
       "canonical_headword": "ésked",
@@ -24249,7 +24249,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ewir_1_cultivate_not_land",
+      "canonical_id": "canonical_ewir_1_cultivate_agriculture_crop",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "ewir",
       "canonical_headword": "éwir",
@@ -24573,7 +24573,7 @@
       }
     },
     {
-      "canonical_id": "canonical_gabad_1_bark_trunk_tree",
+      "canonical_id": "canonical_gabad_1_bark_shaving_tree",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "gabad",
       "canonical_headword": "gábad",
@@ -24882,7 +24882,7 @@
       }
     },
     {
-      "canonical_id": "canonical_gallo_1_unripe_date_collective",
+      "canonical_id": "canonical_gallo_1_unripe_collective_date",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "gallo",
       "canonical_headword": "gállo",
@@ -25439,7 +25439,7 @@
       }
     },
     {
-      "canonical_id": "canonical_gande_1_acacia_bsp_spirocarpa",
+      "canonical_id": "canonical_gande_1_acacia_181_bsp",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "gande",
       "canonical_headword": "gánde",
@@ -25682,7 +25682,7 @@
       }
     },
     {
-      "canonical_id": "canonical_gar_1_bank_side_shore",
+      "canonical_id": "canonical_gar_1_bank_shore_side",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "gar",
       "canonical_headword": "gár",
@@ -26045,7 +26045,7 @@
       }
     },
     {
-      "canonical_id": "canonical_gede_1_circle_vertical_water",
+      "canonical_id": "canonical_gede_1_circle_ball_cog",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "gede",
       "canonical_headword": "géde",
@@ -26356,7 +26356,7 @@
       }
     },
     {
-      "canonical_id": "canonical_geger_1_roll_129_rsn",
+      "canonical_id": "canonical_geger_1_roll_129_ball",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "geger",
       "canonical_headword": "géger",
@@ -26662,7 +26662,7 @@
       }
     },
     {
-      "canonical_id": "canonical_gel_1_gazelle_buck_2297",
+      "canonical_id": "canonical_gel_1_gazelle_2297_buck",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "gel",
       "canonical_headword": "gél",
@@ -26966,7 +26966,7 @@
       }
     },
     {
-      "canonical_id": "canonical_gelli_1_work_job_matter",
+      "canonical_id": "canonical_gelli_1_work_affair_business",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "gelli",
       "canonical_headword": "ğέllı",
@@ -27581,7 +27581,7 @@
       }
     },
     {
-      "canonical_id": "canonical_gen_2_good_better_satisfactory",
+      "canonical_id": "canonical_gen_2_better_good_satisfactory",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "gen",
       "canonical_headword": "gén",
@@ -27976,7 +27976,7 @@
       }
     },
     {
-      "canonical_id": "canonical_geu_1_blood_enn_hed",
+      "canonical_id": "canonical_geu_1_blood_enj_enn",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "geu",
       "canonical_headword": "géu",
@@ -28572,7 +28572,7 @@
       }
     },
     {
-      "canonical_id": "canonical_gor_1_reap_fodder_cut",
+      "canonical_id": "canonical_gor_1_cut_fodder_reap",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "gor",
       "canonical_headword": "ǧór",
@@ -29003,7 +29003,7 @@
       }
     },
     {
-      "canonical_id": "canonical_gor_2_ant_large_winged",
+      "canonical_id": "canonical_gor_2_ant_guar_large",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "gor",
       "canonical_headword": "gór",
@@ -29696,7 +29696,7 @@
       }
     },
     {
-      "canonical_id": "canonical_gulla_1_water_which_bottle",
+      "canonical_id": "canonical_gulla_1_water_bottle_earthenware",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "gulla",
       "canonical_headword": "gúlla",
@@ -30282,7 +30282,7 @@
       }
     },
     {
-      "canonical_id": "canonical_hage_1_stalk_millet_esp",
+      "canonical_id": "canonical_hage_1_stalk_esp_millet",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "hage",
       "canonical_headword": "hágɛ˘",
@@ -30585,7 +30585,7 @@
       }
     },
     {
-      "canonical_id": "canonical_hambu_1_palm_dom_hyphaene",
+      "canonical_id": "canonical_hambu_1_dom_palm_600",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "hambu",
       "canonical_headword": "hámbu˘",
@@ -30886,7 +30886,7 @@
       }
     },
     {
-      "canonical_id": "canonical_hamsin_1_fifty_days_may",
+      "canonical_id": "canonical_hamsin_1_fifty_april_days",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "hamsin",
       "canonical_headword": "hamsín˘",
@@ -31575,7 +31575,7 @@
       }
     },
     {
-      "canonical_id": "canonical_hissi_1_voice_sound_noise",
+      "canonical_id": "canonical_hissi_1_voice_noise_sound",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "hissi",
       "canonical_headword": "híss(ı)˘",
@@ -31869,7 +31869,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ibirti_1_strength_storm_power",
+      "canonical_id": "canonical_ibirti_1_strength_power_storm",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "ibirti",
       "canonical_headword": "ibir-ti",
@@ -33011,7 +33011,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ind_1_take_pick_lift",
+      "canonical_id": "canonical_ind_1_pick_take_away",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "ind",
       "canonical_headword": "índ(1)˘",
@@ -33391,7 +33391,7 @@
       }
     },
     {
-      "canonical_id": "canonical_indi_1_yours_your_plural",
+      "canonical_id": "canonical_indi_1_your_yours_language",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "indi",
       "canonical_headword": "ín-d(ı)˘",
@@ -33782,7 +33782,7 @@
       }
     },
     {
-      "canonical_id": "canonical_indikegid_1_aunt_sister_mother",
+      "canonical_id": "canonical_indikegid_1_aunt_maternal_mother",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "indikegid",
       "canonical_headword": "índikeɡid˘",
@@ -35620,7 +35620,7 @@
       }
     },
     {
-      "canonical_id": "canonical_isai_1_who_which_what",
+      "canonical_id": "canonical_isai_1_which_who_what",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "isai",
       "canonical_headword": "ísái",
@@ -36815,7 +36815,7 @@
       }
     },
     {
-      "canonical_id": "canonical_issod_1_sister_your_child",
+      "canonical_id": "canonical_issod_1_sister_child_nephew",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "issod",
       "canonical_headword": "íssōd˘",
@@ -37360,7 +37360,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kade_1_clothes_linen_dress",
+      "canonical_id": "canonical_kade_1_clothes_cotton_dress",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kade",
       "canonical_headword": "káde",
@@ -38106,7 +38106,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kag_2_keep_carry_bring",
+      "canonical_id": "canonical_kag_2_keep_bring_carry",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "kag",
       "canonical_headword": "kág",
@@ -38675,7 +38675,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kagrussi_1_mange_itch_irritating",
+      "canonical_id": "canonical_kagrussi_1_itch_mange_disease",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kagrussi",
       "canonical_headword": "kaɡrúss(ı)˘",
@@ -38989,7 +38989,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kal_1_food_bread_eat",
+      "canonical_id": "canonical_kal_1_food_bite_bread",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kal",
       "canonical_headword": "kál",
@@ -39636,7 +39636,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kale_1_bride_feast_parents",
+      "canonical_id": "canonical_kale_1_bride_bridegroom_cost",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "kale",
       "canonical_headword": "kále",
@@ -39963,7 +39963,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kalo_1_water_wheel_half",
+      "canonical_id": "canonical_kalo_1_water_wheel_bearing",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "kalo",
       "canonical_headword": "kálo˘",
@@ -40255,7 +40255,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kam_1_camel_shaduf_beam",
+      "canonical_id": "canonical_kam_1_camel_beam_dung",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kam",
       "canonical_headword": "kám˘",
@@ -42531,7 +42531,7 @@
       }
     },
     {
-      "canonical_id": "canonical_karum_1_fenugreek_faenum_trigonella",
+      "canonical_id": "canonical_karum_1_fenugreek_faenum_fennel",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "karum",
       "canonical_headword": "kárum˘",
@@ -42824,7 +42824,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kas_1_out_water_draw",
+      "canonical_id": "canonical_kas_1_draw_out_water",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kas",
       "canonical_headword": "kás",
@@ -43209,7 +43209,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kaukau_1_shy_cowardly_timid",
+      "canonical_id": "canonical_kaukau_1_cowardly_shy_shyness",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kaukau",
       "canonical_headword": "káukaū",
@@ -43515,7 +43515,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kaw_1_hands_gather_both",
+      "canonical_id": "canonical_kaw_1_hands_both_collect",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "kaw",
       "canonical_headword": "kaw",
@@ -43767,7 +43767,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kebe_1_gourd_bowl_rind",
+      "canonical_id": "canonical_kebe_1_gourd_bowl_cucurbita",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "kebe",
       "canonical_headword": "kébɛ˘",
@@ -44581,7 +44581,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kerker_1_tremble_shake_quiver",
+      "canonical_id": "canonical_kerker_1_tremble_quiver_shake",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "kerker",
       "canonical_headword": "kérker",
@@ -45426,7 +45426,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kidd_1_drown_immerse_drowned",
+      "canonical_id": "canonical_kidd_1_drown_drowned_immerse",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kidd",
       "canonical_headword": "kídd",
@@ -46932,7 +46932,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kinna_1_small_young_little",
+      "canonical_id": "canonical_kinna_1_small_little_young",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kinna",
       "canonical_headword": "kínna˘",
@@ -49190,7 +49190,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kod_1_scratch_scrape_rub",
+      "canonical_id": "canonical_kod_1_scrape_scratch_dig",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kod",
       "canonical_headword": "kód",
@@ -49496,7 +49496,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kode_1_water_wheel_vertical",
+      "canonical_id": "canonical_kode_1_water_wheel_cattle",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "kode",
       "canonical_headword": "kódɛ",
@@ -49789,7 +49789,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kogor_1_hard_strong_tough",
+      "canonical_id": "canonical_kogor_1_hard_powerful_solid",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "kogor",
       "canonical_headword": "kógor˘",
@@ -50345,7 +50345,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kol_1_alone_oneself_only",
+      "canonical_id": "canonical_kol_1_alone_accord_oneself",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kol",
       "canonical_headword": "kól˘",
@@ -51156,7 +51156,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kole_1_water_wheel_fields",
+      "canonical_id": "canonical_kole_1_water_wheel_area",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kole",
       "canonical_headword": "kólε˘",
@@ -51984,7 +51984,7 @@
       }
     },
     {
-      "canonical_id": "canonical_koman_1_shirt_outer_garment",
+      "canonical_id": "canonical_koman_1_shirt_garment_outer",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "koman",
       "canonical_headword": "kóman˘",
@@ -52247,7 +52247,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kombo_1_strong_fat_powerful",
+      "canonical_id": "canonical_kombo_1_fat_powerful_strong",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "kombo",
       "canonical_headword": "kómbo˘",
@@ -52810,7 +52810,7 @@
       }
     },
     {
-      "canonical_id": "canonical_komis_1_wipe_rub_erase",
+      "canonical_id": "canonical_komis_1_wipe_efface_erase",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "komis",
       "canonical_headword": "kómıs",
@@ -53601,7 +53601,7 @@
       }
     },
     {
-      "canonical_id": "canonical_konte_1_basket_rigid_corn",
+      "canonical_id": "canonical_konte_1_basket_big_corn",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "konte",
       "canonical_headword": "kónte˘",
@@ -53906,7 +53906,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kor_1_wound_ulcer_sore",
+      "canonical_id": "canonical_kor_1_wound_carrion_corpse",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "kor",
       "canonical_headword": "kór˘",
@@ -54405,7 +54405,7 @@
       }
     },
     {
-      "canonical_id": "canonical_korab_1_spider_wasp_poisonous",
+      "canonical_id": "canonical_korab_1_spider_poisonous_wasp",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "korab",
       "canonical_headword": "kōrāb",
@@ -55229,7 +55229,7 @@
       }
     },
     {
-      "canonical_id": "canonical_korse_1_palm_young_date",
+      "canonical_id": "canonical_korse_1_palm_date_frond",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "korse",
       "canonical_headword": "kórsɛ",
@@ -56027,7 +56027,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kub_1_ship_vessel_weaving",
+      "canonical_id": "canonical_kub_1_ship_boat_shuttle",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kub",
       "canonical_headword": "kúb˘",
@@ -56415,7 +56415,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kul_1_hole_cavity_grave",
+      "canonical_id": "canonical_kul_1_hole_bottom_cave",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "kul",
       "canonical_headword": "kúl˘",
@@ -57160,7 +57160,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kulti_1_fly_insect_small",
+      "canonical_id": "canonical_kulti_1_fly_butterfly_insect",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kulti",
       "canonical_headword": "kúlt(i)˘",
@@ -57500,7 +57500,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kulu_1_stone_rock_millstone",
+      "canonical_id": "canonical_kulu_1_stone_hill_millstone",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "kulu",
       "canonical_headword": "kúlu˘",
@@ -58554,7 +58554,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kun_1_buried_sink_descend",
+      "canonical_id": "canonical_kun_1_buried_descend_plunged",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "kun",
       "canonical_headword": "kúñ",
@@ -58915,7 +58915,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kur_1_fish_colour_nile",
+      "canonical_id": "canonical_kur_1_fish_anguillaris_black",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "kur",
       "canonical_headword": "kúr˘",
@@ -59881,7 +59881,7 @@
       }
     },
     {
-      "canonical_id": "canonical_kuru_1_dove_pigeon_palm",
+      "canonical_id": "canonical_kuru_1_dove_palm_pigeon",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "kuru",
       "canonical_headword": "kúru⌢",
@@ -62859,7 +62859,7 @@
       }
     },
     {
-      "canonical_id": "canonical_malti_1_east_nile_right",
+      "canonical_id": "canonical_malti_1_east_bank_nile",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "malti",
       "canonical_headword": "mált(ı)˘",
@@ -63250,7 +63250,7 @@
       }
     },
     {
-      "canonical_id": "canonical_man_1_over_other_absent",
+      "canonical_id": "canonical_man_1_over_absent_distant",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "man",
       "canonical_headword": "mān˘",
@@ -63970,7 +63970,7 @@
       }
     },
     {
-      "canonical_id": "canonical_maro_1_manure_sites_old",
+      "canonical_id": "canonical_maro_1_manure_sites_ancient",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "maro",
       "canonical_headword": "mắro˘",
@@ -64507,7 +64507,7 @@
       }
     },
     {
-      "canonical_id": "canonical_masil_1_sun_sunshine_rays",
+      "canonical_id": "canonical_masil_1_sun_ant_large",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "masil",
       "canonical_headword": "másıl˘",
@@ -64963,7 +64963,7 @@
       }
     },
     {
-      "canonical_id": "canonical_mekki_1_name_man_mekki",
+      "canonical_id": "canonical_mekki_1_man_name_common",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "mekki",
       "canonical_headword": "mέkkı˘",
@@ -65217,7 +65217,7 @@
       }
     },
     {
-      "canonical_id": "canonical_mer_1_cut_circumcise_tear",
+      "canonical_id": "canonical_mer_1_cut_circumcise_across",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "mer",
       "canonical_headword": "mér",
@@ -66031,7 +66031,7 @@
       }
     },
     {
-      "canonical_id": "canonical_mere_1_pool_standing_water",
+      "canonical_id": "canonical_mere_1_pool_circular_less",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "mere",
       "canonical_headword": "mére˘",
@@ -67675,7 +67675,7 @@
       }
     },
     {
-      "canonical_id": "canonical_misor_1_nile_inundation_high",
+      "canonical_id": "canonical_misor_1_nile_flood_high",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "misor",
       "canonical_headword": "mısṓr˘",
@@ -67981,7 +67981,7 @@
       }
     },
     {
-      "canonical_id": "canonical_missi_1_eye_water_spring",
+      "canonical_id": "canonical_missi_1_eye_evil_spring",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "missi",
       "canonical_headword": "míss(ı)˘",
@@ -68299,7 +68299,7 @@
       }
     },
     {
-      "canonical_id": "canonical_mitar_1_well_water_wheel",
+      "canonical_id": "canonical_mitar_1_water_well_wheel",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "mitar",
       "canonical_headword": "mítar˘",
@@ -68644,7 +68644,7 @@
       }
     },
     {
-      "canonical_id": "canonical_mizan_1_weighing_machine_scales",
+      "canonical_id": "canonical_mizan_1_machine_weighing_balance",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "mizan",
       "canonical_headword": "mizā́n",
@@ -68939,7 +68939,7 @@
       }
     },
     {
-      "canonical_id": "canonical_mor_1_tie_bind_fasten",
+      "canonical_id": "canonical_mor_1_bind_fasten_tie",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "mor",
       "canonical_headword": "mṓr",
@@ -69470,7 +69470,7 @@
       }
     },
     {
-      "canonical_id": "canonical_mug_1_lay_egg_leave",
+      "canonical_id": "canonical_mug_1_egg_lay_leave",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "mug",
       "canonical_headword": "múg",
@@ -69958,7 +69958,7 @@
       }
     },
     {
-      "canonical_id": "canonical_naddi_1_bitter_sour_brackish",
+      "canonical_id": "canonical_naddi_1_bitter_brackish_liquor",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "naddi",
       "canonical_headword": "náddi",
@@ -70337,7 +70337,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nal_1_look_see_out",
+      "canonical_id": "canonical_nal_1_look_see_ascertain",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "nal",
       "canonical_headword": "nál",
@@ -71077,7 +71077,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nar_1_side_beside_river",
+      "canonical_id": "canonical_nar_1_beside_side_bank",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "nar",
       "canonical_headword": "nár˘",
@@ -71842,7 +71842,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nardi_1_bitter_salt_sour",
+      "canonical_id": "canonical_nardi_1_bitter_salt_drink",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "nardi",
       "canonical_headword": "nárd(ı)˘",
@@ -72981,7 +72981,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ned_1_tongue_edge_sword",
+      "canonical_id": "canonical_ned_1_tongue_dialect_edge",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "ned",
       "canonical_headword": "néd˘",
@@ -74300,7 +74300,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nerissi_1_bread_yesterday_unfresh",
+      "canonical_id": "canonical_nerissi_1_bread_unfresh_yesterday",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "nerissi",
       "canonical_headword": "nerissi",
@@ -74546,7 +74546,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nib_1_roast_grill_bake",
+      "canonical_id": "canonical_nib_1_roast_bake_grill",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "nib",
       "canonical_headword": "níb",
@@ -74855,7 +74855,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nibid_1_mat_leaf_fibre",
+      "canonical_id": "canonical_nibid_1_leaf_mat_fibre",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "nibid",
       "canonical_headword": "nıbíd˘",
@@ -75549,7 +75549,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nimne_1_antimony_used_blacking",
+      "canonical_id": "canonical_nimne_1_antimony_blacking_eyelids",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "nimne",
       "canonical_headword": "nímnε",
@@ -75784,7 +75784,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nisid_1_before_year_last",
+      "canonical_id": "canonical_nisid_1_before_last_year",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "nisid",
       "canonical_headword": "nísıd˘",
@@ -76451,7 +76451,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nob_1_nubian_member_esp",
+      "canonical_id": "canonical_nob_1_nubian_between_dar",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "nob",
       "canonical_headword": "nób˘",
@@ -76804,7 +76804,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nob_2_cook_stew_beat",
+      "canonical_id": "canonical_nob_2_cook_beat_boil",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "nob",
       "canonical_headword": "nób",
@@ -77378,7 +77378,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nog_1_depart_precede_walk",
+      "canonical_id": "canonical_nog_1_depart_precede_along",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "nog",
       "canonical_headword": "nóg",
@@ -78028,7 +78028,7 @@
       }
     },
     {
-      "canonical_id": "canonical_nore_1_white_ant_termite",
+      "canonical_id": "canonical_nore_1_ant_termite_white",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "nore",
       "canonical_headword": "nórɛ",
@@ -78374,7 +78374,7 @@
       }
     },
     {
-      "canonical_id": "canonical_noso_1_long_tall_space",
+      "canonical_id": "canonical_noso_1_long_high_persons",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "noso",
       "canonical_headword": "nósŏ",
@@ -79302,7 +79302,7 @@
       }
     },
     {
-      "canonical_id": "canonical_odd_1_ill_pain_diseased",
+      "canonical_id": "canonical_odd_1_ill_pain_cause",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "odd",
       "canonical_headword": "ódd-",
@@ -79719,7 +79719,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ogol_1_beginning_foremost_front",
+      "canonical_id": "canonical_ogol_1_beginning_earlier_earliest",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "ogol",
       "canonical_headword": "ógol",
@@ -80019,7 +80019,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ogollo_1_before_sooner_ahead",
+      "canonical_id": "canonical_ogollo_1_before_ahead_beginning",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "ogollo",
       "canonical_headword": "ogóllo˘",
@@ -80394,7 +80394,7 @@
       }
     },
     {
-      "canonical_id": "canonical_olgon_1_yet_still_not",
+      "canonical_id": "canonical_olgon_1_still_yet_not",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "olgon",
       "canonical_headword": "ólgon˘",
@@ -81375,7 +81375,7 @@
       }
     },
     {
-      "canonical_id": "canonical_olos_1_rope_yoke_attaching",
+      "canonical_id": "canonical_olos_1_attaching_rope_yoke",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "olos",
       "canonical_headword": "ólos˘",
@@ -83645,7 +83645,7 @@
       }
     },
     {
-      "canonical_id": "canonical_ossi_1_foot_leg_track",
+      "canonical_id": "canonical_ossi_1_foot_leg_footprint",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "ossi",
       "canonical_headword": "óss(ı)˘",
@@ -84103,7 +84103,7 @@
       }
     },
     {
-      "canonical_id": "canonical_sab_1_cat_which_block",
+      "canonical_id": "canonical_sab_1_cat_axle_block",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "sab",
       "canonical_headword": "sáb˘",
@@ -84501,7 +84501,7 @@
       }
     },
     {
-      "canonical_id": "canonical_sablo_1_water_through_urowwa",
+      "canonical_id": "canonical_sablo_1_water_flows_larger",
       "confidence": "confirmed_3plus_sources",
       "normalized_headword": "sablo",
       "canonical_headword": "sáblo˘",
@@ -86714,7 +86714,7 @@
       }
     },
     {
-      "canonical_id": "canonical_silti_1_straw_grain_winnowed",
+      "canonical_id": "canonical_silti_1_straw_chaff_chooped",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "silti",
       "canonical_headword": "sílt(ı)˘",
@@ -86978,7 +86978,7 @@
       }
     },
     {
-      "canonical_id": "canonical_siu_1_sand_dune_bank",
+      "canonical_id": "canonical_siu_1_sand_bank_dune",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "siu",
       "canonical_headword": "síu˘",
@@ -88430,7 +88430,7 @@
       }
     },
     {
-      "canonical_id": "canonical_sud_1_empty_bare_mere",
+      "canonical_id": "canonical_sud_1_empty_bare_emptiness",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "sud",
       "canonical_headword": "súd˘",
@@ -89549,7 +89549,7 @@
       }
     },
     {
-      "canonical_id": "canonical_sunti_1_hoof_nail_talon",
+      "canonical_id": "canonical_sunti_1_hoof_nail_claw",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "sunti",
       "canonical_headword": "súnt(ı)",
@@ -90564,7 +90564,7 @@
       }
     },
     {
-      "canonical_id": "canonical_tag_1_covered_get_cover",
+      "canonical_id": "canonical_tag_1_covered_cover_get",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "tag",
       "canonical_headword": "tág",
@@ -91442,7 +91442,7 @@
       }
     },
     {
-      "canonical_id": "canonical_tamug_1_fight_quarrel_contend",
+      "canonical_id": "canonical_tamug_1_fight_contend_quarrel",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "tamug",
       "canonical_headword": "támug",
@@ -92137,7 +92137,7 @@
       }
     },
     {
-      "canonical_id": "canonical_tarkin_1_fish_small_nile",
+      "canonical_id": "canonical_tarkin_1_fish_small_appearing",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "tarkin",
       "canonical_headword": "tarkíñ",
@@ -92413,7 +92413,7 @@
       }
     },
     {
-      "canonical_id": "canonical_tattur_1_colocynth_citrullus_apple",
+      "canonical_id": "canonical_tattur_1_colocynth_apple_bitter",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "tattur",
       "canonical_headword": "tattúr",
@@ -93171,7 +93171,7 @@
       }
     },
     {
-      "canonical_id": "canonical_teg_1_sit_reside_live",
+      "canonical_id": "canonical_teg_1_live_reside_sit",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "teg",
       "canonical_headword": "tég",
@@ -95892,7 +95892,7 @@
       }
     },
     {
-      "canonical_id": "canonical_tin_1_west_nile_bank",
+      "canonical_id": "canonical_tin_1_west_bank_left",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "tin",
       "canonical_headword": "tín˘",
@@ -97537,7 +97537,7 @@
       }
     },
     {
-      "canonical_id": "canonical_tod_1_boy_son_child",
+      "canonical_id": "canonical_tod_1_boy_child_son",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "tod",
       "canonical_headword": "tód˘",
@@ -98144,7 +98144,7 @@
       }
     },
     {
-      "canonical_id": "canonical_tog_1_strike_beat_hit",
+      "canonical_id": "canonical_tog_1_beat_strike_break",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "tog",
       "canonical_headword": "tóg",
@@ -99205,7 +99205,7 @@
       }
     },
     {
-      "canonical_id": "canonical_toll_1_drag_easily_draw",
+      "canonical_id": "canonical_toll_1_drag_draw_easily",
       "confidence": "confirmed_exact_gloss",
       "normalized_headword": "toll",
       "canonical_headword": "tōll",
@@ -99587,7 +99587,7 @@
       }
     },
     {
-      "canonical_id": "canonical_torbar_1_peasant_agricultural_field",
+      "canonical_id": "canonical_torbar_1_peasant_agricultural_farmer",
       "confidence": "probable_single_shared_token",
       "normalized_headword": "torbar",
       "canonical_headword": "tórbar",
@@ -99919,7 +99919,7 @@
       }
     },
     {
-      "canonical_id": "canonical_tore_1_axle_wheel_water",
+      "canonical_id": "canonical_tore_1_axle_wheel_horizontal",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "tore",
       "canonical_headword": "tórε˘",
@@ -100313,7 +100313,7 @@
       }
     },
     {
-      "canonical_id": "canonical_tub_1_brush_sweep_displace",
+      "canonical_id": "canonical_tub_1_brush_sweep_away",
       "confidence": "confirmed_shared_glosses",
       "normalized_headword": "tub",
       "canonical_headword": "túb",

@@ -44,11 +44,12 @@ Or one step at a time:
 - **Matching is conservative.** A cross-book match needs two or more books and overlapping English.
   Unclear groups go to `needs_review` or `rejected_candidates` instead of being merged.
 
-## Known issue
+## Stable output
 
-The `canonical_id` values change from run to run: the words that make up an ID come out in a
-different order depending on Python's hash seed. The matches themselves are stable. Fixing this needs
-a sorted word order in `canonical_id_for`. Until then, don't store canonical IDs elsewhere.
+Rebuilding from the same inputs gives the same files, apart from `generated_at`. A
+`canonical_id` is the normalized headword plus the three most frequent gloss words, with ties broken
+alphabetically, for example `canonical_abag_1_end_posterior_rear`. Checked by rebuilding under three
+different `PYTHONHASHSEED` values.
 
 ## Before you commit
 

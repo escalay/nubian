@@ -1431,7 +1431,8 @@ def choose_canonical_headword(entries: list[dict[str, Any]]) -> str:
 
 def canonical_id_for(key: str, index: int, entries: list[dict[str, Any]]) -> str:
     tokens = Counter(token for entry in entries for token in gloss_tokens(entry))
-    sense = "_".join(token for token, _ in tokens.most_common(3)) or "sense"
+    ranked = sorted(tokens.items(), key=lambda item: (-item[1], item[0]))
+    sense = "_".join(token for token, _ in ranked[:3]) or "sense"
     return f"canonical_{key}_{index}_{sense}"
 
 
